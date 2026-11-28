@@ -1,0 +1,40 @@
+{
+  "nexara_work_offer_03": {
+    "name": "nexara_work_offer_03",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\b(offer|hire|hiring|contract|vacanc|opening|wage|paid|job)"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Arena"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Korrvane — Arena Night Crew",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThan",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "query": "At The Arena, the player has sought or discussed tournament registration, food service or equipment preparation and an actual willing counterpart has presented a concrete compatible offer. Mere arrival, background employment or somebody needing help does not satisfy this; the player has not already refused this offer."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Korrvane — Arena Night Crew"
+      }
+    ]
+  }
+}

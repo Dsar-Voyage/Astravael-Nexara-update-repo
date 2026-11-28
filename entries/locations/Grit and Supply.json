@@ -1,0 +1,207 @@
+{
+  "Grit and Supply": {
+    "name": "Grit and Supply",
+    "region": "The Sand Scatter",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 1,
+    "basicInfo": "Veyra Corsair's supply house is Dustfall's most dependable connection to broader Nexaran trade, which is not the same as a reliable one. It occupies a long building of cargo modules and reinforced frontage with a high roll-door bay at the back, lit by hard overhead lamps that leave nothing on the shelves flattering. Ammunition, secondhand Contair stock, medical supply and gate components pass across its counters when they arrive at all. Corsair shipments come irregularly and never cheaply, so stock is deep in some lines and simply absent in others, and regulars learn to buy the compatible part rather than the ideal one. None of the equipment here is primitive; the constraints are cost, compatibility, maintenance and whether a load reached the settlement. The floor is crowded, commercially sharp and irregularly stocked, and the people working it range from crews resupplying for a route to a parent buying a replacement seal for a child's room. Veyra runs it without ceremony, prices it without apology, and keeps a posted sign about her relative that has become a landmark in its own right.\n\nWork on offer here: Dust On The Route (ask Veyra Corsair).",
+    "hiddenInfo": "A Corsair shipment carrying Contair equipment has not arrived, and it held ammunition, medical stock, spare parts and Lunar Gate components on one manifest. Veyra reported it missing and may be carrying a Corsair-side contract complication she has not described to anyone in Dustfall. The Gate Component Cage is the part that matters most: if the missing component is not locally replaceable, the Lunar Gate begins failing and the settlement's argument turns from prices to isolation. The shop also runs a Bent Halo counter for genuinely legitimate parts, a boundary the smugglers observe because losing the supply relationship would cost them more than the deception would gain. Hidden humanitarian cargo, counterfeit goods, Corsair route politics and equipment bound for outer Quilrath buyers all move through the same rear bay, and Veyra prefers not to know which is which until a ledger entry forces her to. Dravon inspection pressure reaches her through intermediaries rather than directly.",
+    "areas": {
+      "Main Supply Floor": {
+        "description": "Crowded aisles of shelving, crates and hanging stock under hard overhead lighting, with a posted sign forbidding Xyren Corsair from inspecting, borrowing, testing, improving or emotionally supporting any merchandise on the property. The aisles are narrow enough that two loaded customers have to negotiate, and the stock runs from domestic seals and heating elements to field kits, tool sets and armour fittings. Dust comes in with every customer and is swept out several times a day. Prices move with supply and are never apologised for. Households, crews and technicians shop the same shelves, and a shortage shows here before it shows anywhere else in Dustfall. Regulars check the shelves before asking, because asking wastes Veyra's time.",
+        "paths": [
+          "Ammunition Counter",
+          "Secondhand Contair Shelves",
+          "Shipment Ledger Desk",
+          "Unclaimed Package Rack",
+          "Bent Halo legitimate-parts counter",
+          "Rear Cargo Bay"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b52fe9e3-4842-43d3-b14d-bdcf88fc32f1.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Ammunition Counter": {
+        "description": "A reinforced service counter where munitions are sold by type, condition and quantity, with nothing left on open shelf. Everything is behind plate and lock, drawn out on request and checked in front of the buyer, including the converters and adapters that let one household's weapon feed on another's stock. Stock levels here are the town's most honest anxiety indicator. Buyers are ordinary: patrol volunteers, householders, crews heading out, a parent replacing what a training session consumed. During the current shortage the counter is thinner than anyone remembers, and Veyra has started rationing by relationship rather than by credit, which she states openly and argues about daily.",
+        "paths": [
+          "Main Supply Floor",
+          "Secondhand Contair Shelves"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d46e4a9-5350-49b7-8176-eb3470d2849b.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Secondhand Contair Shelves": {
+        "description": "Used consoles, housings, interface strips and control modules of Contair manufacture, most already repaired once by somebody else. The shelves are racked by generation and compatibility, each item tagged by hand with what is known about it and what is not, because Dustfall's infrastructure runs on hardware with no local supplier and a wrong guess strands a household's systems. Buyers test before purchase and Veyra expects them to; a bench and a power feed sit at the end of the aisle for exactly that. The shelves are also where a knowledgeable customer can spot a component whose serial markings have been stripped rather than worn away.",
+        "paths": [
+          "Main Supply Floor",
+          "Ammunition Counter"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b8e4e8c-1640-4c53-b039-2b25b8bc5c7f.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Shipment Ledger Desk": {
+        "description": "Veyra's working desk of manifests, receipts and outstanding deliveries, all of it digital and none of it shown to browsers. The desk sits where she can see the floor, the rear bay and the door at once, backed by the cages and the locked cabinet, and she works it standing more often than sitting. This is where a missing shipment becomes a documented problem instead of a rumour. Credits are the common currency, but barter, sponsorship and personal credit are settled here too, and a household short this month is dealt with privately rather than at the counter. She answers questions about it in order of who is actually owed something, which is not the same order as who is asking loudest.",
+        "paths": [
+          "Main Supply Floor",
+          "Locked Medical Cabinet",
+          "Gate Component Cage",
+          "Rear Cargo Bay",
+          "Unclaimed Package Rack"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bc29d1c7-db1b-4702-9545-bf310d7741da.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Locked Medical Cabinet": {
+        "description": "A sealed cabinet behind the counter holding the medicines, sterile stock and treatment consumables that the Frontier Care House cannot obtain elsewhere. It is a heavy unit set into the wall, climate-held and alarmed, with its contents listed only in Veyra's ledger. Access is Veyra's decision alone, and she has refused people with money and released stock to people with none on the same afternoon. Withdrawals move by hand to the Care House rather than by any delivery arrangement, usually carried by whoever is trusted and going that way. Every withdrawal is recorded, because medical supply theft in Dustfall is the kind of act that ends a person's welcome permanently.",
+        "paths": [
+          "Shipment Ledger Desk"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b91b7580-2fe5-4942-88da-8b116b2e9287.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Gate Component Cage": {
+        "description": "A caged section for Lunar Gate stabiliser parts, calibration modules and the specific fittings the patched gate consumes faster than it should. The mesh is doubled, the lock is good, and what sits inside is labelled in two hands, Veyra's and Halvora's, because the two of them keep separate counts and compare them. Stock is thin, expensive and watched, and none of it has a local manufacturer, which is the whole difficulty: the technology is not beyond the settlement, the supply chain is. Halvora Orvantis checks it personally whenever a delivery lands, and her face after looking is a settlement-wide signal.",
+        "paths": [
+          "Shipment Ledger Desk",
+          "Rear Cargo Bay"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/532a5d92-2ac6-42c9-bec7-3cf633f7b9f3.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Rear Cargo Bay": {
+        "description": "A high roll-door bay where loads are received, broken down and re-sorted for local carriers. The door faces away from the strip onto hard standing wide enough for a hauler to turn, and the light inside swings between glare and shadow as the door goes up and down through the day. Dust drifts in constantly and is swept out constantly. Incoming freight is divided by cargo type, terrain, current warnings and passenger need, and honest and criminal work pass across the same floor without the floor distinguishing them. Crews wait here rather than on the shop floor, which keeps arguments about delivery condition away from paying customers.",
+        "paths": [
+          "Main Supply Floor",
+          "Shipment Ledger Desk",
+          "Gate Component Cage",
+          "Bent Halo legitimate-parts counter"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c02d763-1ac2-440d-ac39-23ca4d6f17cc.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Unclaimed Package Rack": {
+        "description": "Shelving for consignments whose recipients never came, never paid or are no longer alive to collect. The rack is plain salvage, each item tagged with a date and a name, some of the tags faded almost to nothing. Veyra holds them longer than she is obliged to, and refuses to sell off the contents while anyone is still asking after the person. Families come and read the tags, which is not a service she advertises and not one she has ever refused. The rack is quietly one of Dustfall's better sources of missing-person information, since a package with nobody to claim it usually means something happened on a route.",
+        "paths": [
+          "Main Supply Floor",
+          "Shipment Ledger Desk"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c1d918f-0246-42b3-aec5-37527c31f2b8.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Bent Halo legitimate-parts counter": {
+        "description": "A separate counter where Saevik Ruun's smuggling crew buys components entirely above board, at posted prices, with receipts. It stands apart from the main floor with its own counter and its own queue, and the crew members who use it behave impeccably, which regular customers find funnier than the crew does. The arrangement is public and slightly absurd, and both sides protect it, because losing the supply relationship would cost the Halo more than any deception would gain. Fuel cells, charge modules, sling hardware and structural fittings move across it. Anything the Halo would rather not have on a receipt is bought somewhere else, which is exactly the point.",
+        "paths": [
+          "Main Supply Floor",
+          "Rear Cargo Bay"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dc034d31-33d1-4eeb-ba40-74af217431c3.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": 30,
+    "y": -135,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/16748df7-ba45-4bc8-b5aa-1ccc6a8ab9e0.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

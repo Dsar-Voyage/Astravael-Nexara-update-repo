@@ -1,0 +1,47 @@
+{
+  "intro_caivan_castro_to_sevran_castro": {
+    "name": "intro_caivan_castro_to_sevran_castro",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Caivan Castro",
+        "operator": "greaterThanOrEqual",
+        "value": 41
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.intro_caivan_castro_to_sevran_castro",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Castro Citadel"
+      },
+      {
+        "type": "story",
+        "query": "The player is currently interacting with or near Caivan Castro in a conversational context"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Sevran Castro",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Caivan Castro mentions Sevran Castro — someone the player should know. This is a genuine introduction, not a plot device."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.intro_caivan_castro_to_sevran_castro",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

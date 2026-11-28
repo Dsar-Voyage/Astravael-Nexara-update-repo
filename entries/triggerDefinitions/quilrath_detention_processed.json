@@ -1,0 +1,36 @@
+{
+  "quilrath_detention_processed": {
+    "name": "quilrath_detention_processed",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "quilrath.detained",
+        "operator": "equals",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The detained player has been formally processed — the offense has been reviewed by a supervisor, a decision has been made, and the outcome has been communicated to the player"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "quilrath.detained",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "instruction": "Processing is complete. The outcome has been decided and recorded. If released: the player returns to their registered address or designated area with the mark on their file. If confined: they are moved to the appropriate holding facility — a ward block for short confinement, Bastion Hard for extended sentences. Confinement means restricted movement, supervised meal access, assigned work duties appropriate to the facility, and a review date. The player keeps their identity and their relationships but loses free movement. Family and known associates may be notified through the standard process. Contraband is confiscated; personal effects are inventoried."
+      }
+    ],
+    "script": "const t=String(check({type:'story'})||'');if(/\\b(sentenced|ordered|committed|assigned|remanded)\\b[^.]{0,80}\\b(confinement|holding|detention|work assignment)\\b/i.test(t)){const W={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,twelve:12,fourteen:14,fifteen:15,twenty:20,thirty:30};let n=3;const d=t.match(/\\b(\\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|twelve|fourteen|fifteen|twenty|thirty)[\\s-]+(day|shift)s?\\b/i);const w=t.match(/\\b(a|one|two|three)\\s+(tenday|week)s?\\b/i);if(d){n=/^\\d+$/.test(d[1])?parseInt(d[1],10):(W[d[1].toLowerCase()]||3);}else if(w){const q=w[1].toLowerCase();n=((q==='a'||q==='one')?1:q==='two'?2:3)*(w[2].toLowerCase()==='week'?7:10);}n=Math.max(1,Math.min(30,n));effects.push({type:'write-number',key:'quilrath.confined',operator:'set',value:n});}"
+  }
+}

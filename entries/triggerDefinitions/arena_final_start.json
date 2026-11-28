@@ -1,0 +1,54 @@
+{
+  "arena_final_start": {
+    "name": "arena_final_start",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "arena.stage",
+        "operator": "equals",
+        "value": 2
+      },
+      {
+        "type": "read-number",
+        "key": "arena.round",
+        "operator": "equals",
+        "value": 4
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.day_of_tenday",
+        "operator": "equals",
+        "value": 9
+      },
+      {
+        "type": "story",
+        "query": "The player's weekly final at the Tournament Grounds is about to begin or is being called"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "weekly_final"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.weekly_final",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

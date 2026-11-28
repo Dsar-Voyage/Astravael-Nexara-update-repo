@@ -1,0 +1,47 @@
+{
+  "event_start_vexorath_fabrication_defect": {
+    "name": "event_start_vexorath_fabrication_defect",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "vexorath_fabrication_defect",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Fabrication Yards"
+      },
+      {
+        "type": "story",
+        "query": "A manufacturing defect or production line fault has been discovered in the Fabrication Yards and the player is present or nearby"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "vexorath_fabrication_defect"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.vexorath_fabrication_defect",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

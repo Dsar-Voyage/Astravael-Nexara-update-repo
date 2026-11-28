@@ -1,0 +1,37 @@
+{
+  "city_gain_vexorath": {
+    "name": "city_gain_vexorath",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "value": 1,
+        "operator": "greaterThanOrEqual"
+      },
+      {
+        "type": "story",
+        "query": "The player has just aided citadel operations, completed security tasks, assisted Vexorath governance, resolved threats to the fortress-city, or demonstrated loyalty to its chain of command"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "vexorath"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "city.vexorath",
+        "operator": "add",
+        "value": 3
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Civic Systems Level|Cloud-Bank Air|The Eastward Face|The Gate Approach|Vexorath High Air');if(!_rx.test(_r)){skip=true;}else{}if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"city_gain_vexorath\"]!==undefined&&_tk-_cd[\"city_gain_vexorath\"]<3){skip=true;}else{_cd[\"city_gain_vexorath\"]=_tk;storage.cooldown=_cd;}}"
+  }
+}

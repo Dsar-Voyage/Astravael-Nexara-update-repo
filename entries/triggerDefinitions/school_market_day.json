@@ -1,0 +1,30 @@
+{
+  "school_market_day": {
+    "name": "school_market_day",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.day_of_tenday",
+        "operator": "equals",
+        "value": 9
+      },
+      {
+        "type": "story",
+        "query": "The player is at or near a school, academy or training annex"
+      }
+    ],
+    "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}",
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Ninth day of the tenday — market day, and the schools keep it too. No lessons or assessments: open lectures in the rotundas, public demonstrations on the practice courts, showcases and club fairs, house societies recruiting, alumni and employers visiting, families touring. Students trade, perform, sell what they made or simply go into the city. Instructors are present but off the roster. It is a day for opportunities that a class day would not allow."
+      }
+    ]
+  }
+}

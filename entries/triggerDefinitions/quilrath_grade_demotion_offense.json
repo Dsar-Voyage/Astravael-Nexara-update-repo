@@ -1,0 +1,47 @@
+{
+  "quilrath_grade_demotion_offense": {
+    "name": "quilrath_grade_demotion_offense",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "quilrath.grade",
+        "operator": "lessThanOrEqual",
+        "value": 4
+      },
+      {
+        "type": "read-number",
+        "key": "quilrath.marks",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "query": "The player's accumulated marks have triggered an automatic grade review and the audit has formally lowered their standing"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "quilrath.grade",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "quilrath.marks",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "instruction": "Grade lowered. The accumulated marks triggered the review and the result is recorded. The practical effects are immediate: different queues, different ring-gate access, different audit frequency, different shelf at the Provision Hall. Neighbors notice. Family on the rows feels it. The people's name for the new grade is what matters on the street, not the number."
+      }
+    ]
+  }
+}

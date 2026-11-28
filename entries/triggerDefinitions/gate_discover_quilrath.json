@@ -1,0 +1,43 @@
+{
+  "gate_discover_quilrath": {
+    "name": "gate_discover_quilrath",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Quilrath Gate"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.gate_discover_quilrath",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Quilrath Gate",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-number",
+        "key": "gate.quilrath",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player has discovered The Quilrath Gate in Quilrath. The Quilrath Gate — the city's single Lunar Gate, old and Contair-built before the permanent bar, kept barely functional by Dravon engineers without Contair support. One destination only: Relstaris. The gate stands in a working yard of staging areas and escort stations, watched by Dravon security. This gate is now available as a fast travel point."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.gate_discover_quilrath",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

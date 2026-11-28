@@ -1,0 +1,37 @@
+{
+  "discover_region_the_stacked_city": {
+    "name": "discover_region_the_stacked_city",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "The Stacked City"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_the_stacked_city",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Stacked City",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered The Stacked City for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Korrvane."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_the_stacked_city",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

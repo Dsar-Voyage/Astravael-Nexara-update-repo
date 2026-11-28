@@ -1,0 +1,47 @@
+{
+  "intro_cassor_dravon_to_mavrek_dravon": {
+    "name": "intro_cassor_dravon_to_mavrek_dravon",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Cassor Dravon",
+        "operator": "greaterThanOrEqual",
+        "value": 41
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.intro_cassor_dravon_to_mavrek_dravon",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Dravon Compound"
+      },
+      {
+        "type": "story",
+        "query": "The player is currently interacting with or near Cassor Dravon in a conversational context"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Mavrek Dravon",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Cassor Dravon mentions Mavrek Dravon — someone the player should know. This is a genuine introduction, not a plot device."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.intro_cassor_dravon_to_mavrek_dravon",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

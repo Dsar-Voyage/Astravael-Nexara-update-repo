@@ -1,0 +1,47 @@
+{
+  "intro_quenna_sil_to_maelrix_corsair": {
+    "name": "intro_quenna_sil_to_maelrix_corsair",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Quenna Sil",
+        "operator": "greaterThanOrEqual",
+        "value": 41
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.intro_quenna_sil_to_maelrix_corsair",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Open Circle"
+      },
+      {
+        "type": "story",
+        "query": "The player is currently interacting with or near Quenna Sil in a conversational context"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Maelrix Corsair",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Quenna Sil mentions Maelrix Corsair — someone the player should know. This is a genuine introduction, not a plot device."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.intro_quenna_sil_to_maelrix_corsair",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

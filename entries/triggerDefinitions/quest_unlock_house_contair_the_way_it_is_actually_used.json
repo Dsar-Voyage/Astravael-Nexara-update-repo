@@ -1,0 +1,52 @@
+{
+  "quest_unlock_house_contair_the_way_it_is_actually_used": {
+    "name": "quest_unlock_house_contair_the_way_it_is_actually_used",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Civic Systems Quarter"
+      },
+      {
+        "type": "read-number",
+        "key": "rep.house_contair",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "quest-status",
+        "questId": "House Contair — The Way It Is Actually Used",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThan",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "query": "Maelis Contair has, in play and to the player's face, shown the record of a workaround in the Modular Family Rows and asked the player to find out from residents how the system is actually used."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Operational Custodian Offices in Civic Systems Quarter, Maelis Contair can offer this work during a direct conversation: Learn from the residents themselves how the Modular Family Rows work around the system, and bring Maelis Contair a usability finding at the Public Systems Review Hall that names the fault and no resident. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "House Contair — The Way It Is Actually Used"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.house_contair_the_way_it_is_actually_used",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.house_contair_the_way_it_is_actually_used'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.house_contair_the_way_it_is_actually_used'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.house_contair_the_way_it_is_actually_used',operator:'set',value:_d});}}}"
+  }
+}

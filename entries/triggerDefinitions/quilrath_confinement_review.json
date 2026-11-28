@@ -1,0 +1,35 @@
+{
+  "quilrath_confinement_review": {
+    "name": "quilrath_confinement_review",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-boolean",
+        "key": "quilrath.review_pending",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "The player's confinement review date has arrived and they are brought before the reviewing authority"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Confinement review. A supervisor and a records clerk assess the file: the original offense, behavior during confinement, work reports, any new incidents, the player's grade and current marks. Outcomes: release to registered address with continuing supervision; release with grade adjustment; extended confinement if behavior warrants it; or, for a Grade 5 resident, transfer to permanent assignment in the outer facilities. The review is procedural — it follows the file, and the player's conduct during confinement is the strongest factor they control. An advocate or family member may speak if present and permitted."
+      },
+      {
+        "type": "write-boolean",
+        "key": "quilrath.review_pending",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

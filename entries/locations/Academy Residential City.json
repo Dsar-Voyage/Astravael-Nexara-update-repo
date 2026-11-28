@@ -1,0 +1,337 @@
+{
+  "Academy Residential City": {
+    "name": "Academy Residential City",
+    "region": "Academy Quarter",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "The Academy's residential district, large enough to hold several completely different ways of living: supervised first-cycle housing, independent towers, house-sponsored residences and low-cost rooms for unsponsored students. Faculty live here too, a few streets and a large social distance away. It is busy, social, chaotic and emotionally immediate at all hours. The district is built tall and close in pale stone and star-glass, its towers linked by suspended bridges and public lifts, with older star-metal frames carrying newer floors and reused conduits threaded up the stairwells to feed rooms that were never in the original plan. Colour is not uniform: sponsored streets keep their frontages restored, the independent blocks are painted by their residents, and nobody has ever imposed a single scheme. Corelight sets the rhythm even here, with the towers waking as it rises toward the teaching hours and the food walk coming alive after it drops, and residents learn to expect the water pressure to fall through the maintenance window. Rent, deposits, meals and laundry all cost money, and the difference between a sponsored room and an unsponsored one is visible in the stairwell before anyone opens a door.",
+    "hiddenInfo": "Housing here maps wealth, sponsorship and house politics onto physical streets, and everyone living in it can read the map. The Resident Mediation Office is currently handling a case it cannot solve with rules: a Dravon student and a Castro student assigned to the same mixed-house dormitory, both refusing to request a transfer for reasons of pride. Several students are hiding academic failure from families who are still paying, and the Recovery House shelters at least one who has been publicly humiliated and has not left the building in days. The Empty Bed Office is tracking a withdrawal that does not add up — a student who stopped attending without notice, whose contacts in the residence all give slightly different accounts. Underworld recruitment reaches the Academy through this district rather than the campuses, arriving as a friendly neighbour with a small favour to ask and a job that pays too well. Food theft from the communal kitchens, meanwhile, is prosecuted socially with a seriousness that visiting parents find genuinely alarming.",
+    "areas": {
+      "First-Cycle Residences": {
+        "description": "Closely supervised housing for new arrivals, with staffed entries, shared study rooms and a curfew nobody admits to respecting. Most students meet their first friends and their first rival in these corridors. The walls carry a decade of names scratched near the door frames. The buildings are plain and solidly built, rooms shared in pairs along corridors wide enough for the traffic of arrival day, with a common room on every floor that is never quiet and never properly cleaned. Staff hold a desk at the entrance through the night and log who comes in. Rooms come furnished, charged by the term, and the charge is the same whether or not a student uses the room. Arrival day fills the stairs with crates, relatives and people learning that the lifts are already broken.",
+        "paths": [
+          "Mixed-House Dormitories",
+          "Communal Kitchens",
+          "Resident Mediation Office",
+          "Dormitory Flight Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/09a272c3-347c-4501-a771-bb955fea6cdd.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Advanced Student Towers": {
+        "description": "More independent apartments for experienced students, with private kitchens and no supervision beyond the building systems. Rooms here are won by seniority and traded at the end of every cycle. The upper floors have a view of the Grand Forum that the residents pretend not to care about. The towers are narrow and high, faced in pale stone with star-glass balconies, reached by lifts that are reliable except when the district's maintenance window takes them out together. Apartments are let individually and cost noticeably more than supervised housing, which sorts who applies. Residents arrange their own cleaning, their own food and their own disputes. The trading of rooms at the end of a cycle is conducted through a board in the lobby and a great deal of private negotiation nobody records.",
+        "paths": [
+          "Rooftop Study Gardens",
+          "Independent Student Housing",
+          "House-Sponsored Residences",
+          "Dormitory Flight Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b7146b7-874d-4716-85f3-01aa3c032615.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Mixed-House Dormitories": {
+        "description": "Students from different houses living together, some assigned and some by choice, in halls designed to make avoidance impossible. Shared washrooms have settled more cultural disputes than any seminar. Long friendships and permanent grudges both start on these landings. The halls are built around open landings rather than corridors, so every door faces the same shared space and nobody enters or leaves unobserved. Assignment is made by the residential office and appeals are heard but rarely granted. House markings are permitted on doors and not on shared walls, a rule tested every cycle. The landings collect furniture nobody owns, a rota nobody follows and the particular quiet of two people who have agreed not to discuss something.",
+        "paths": [
+          "First-Cycle Residences",
+          "Communal Kitchens",
+          "Resident Mediation Office",
+          "Student Laundry Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ac64895-e72b-43a0-9f52-86291443e5a8.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "House-Sponsored Residences": {
+        "description": "Privately funded housing where the quality of the rooms and the weight of the expectations both depend on the sponsoring house. Some offer cultural support and a cook from home; others offer surveillance. Students who lose a sponsorship move out within the week. The residences sit behind their own gates with their own staff, restored and maintained to whatever standard the house considers appropriate, and the frontages are the most obviously expensive thing in the district. Residents are not charged rent and are expected to attend house functions. The gate staff record arrivals and departures for the house rather than for the Academy. Each residence keeps a room ready for a visiting representative, and the students know exactly which room it is and what it means when it is occupied.",
+        "paths": [
+          "Advanced Student Towers",
+          "Independent Student Housing",
+          "Family Visit Residences"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a02a887c-77c7-4569-a8fa-25f9ad860142.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Independent Student Housing": {
+        "description": "Lower-cost residences for unsponsored students, cheaply built and fiercely defended by the people in them. Rent is posted publicly so nobody can be quietly overcharged. There is a permanent waiting list and a culture of leaving useful things behind on moving out. The blocks are older and plainer than anything around them, painted by residents in whatever colour was cheapest, their stairwells fitted with reused conduit that the district has repaired rather than replaced. Rooms are small, single and unfurnished beyond a bed and a shelf. The residents run their own noticeboard for work, tutoring and shared meals. The cupboard by each entrance holds the things left behind by people who have moved on, and taking from it carries no shame at all.",
+        "paths": [
+          "Advanced Student Towers",
+          "House-Sponsored Residences",
+          "Late-Night Food Walk",
+          "Resident Mediation Office"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1d88053-54cb-4cb9-b747-41d85b1ad42f.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Faculty Housing Court": {
+        "description": "Homes for instructors, researchers and visiting faculty around a walled court with old trees, a short walk and a considerable social distance from the student blocks. Students come here for supervision meetings and leave quickly. Faculty gossip here is the fastest information network on campus. The houses are old, restored more than once, their frontages carrying the marks of several custodial eras and their interiors rebuilt around whatever the current occupant needs. Tenancy comes with the post and ends with it, which makes the court's politics quietly vicious. Visiting faculty are lodged at the far side on short terms. The court gate is closed but not locked, and the bench beside it is where students wait, visibly, for an appointment they were told not to be early for.",
+        "paths": [
+          "Rooftop Study Gardens",
+          "Family Visit Residences",
+          "Academic Recovery House"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f24592ce-54a2-439a-912e-1f2a50e337c2.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Communal Kitchens": {
+        "description": "Long shared kitchens where culinary experiments, social conflict, stolen food and late-night friendships all happen at once. Regional dishes get cooked badly by homesick students and corrected by strangers. The theft board by the door is taken extremely seriously by everyone except the faculty. The kitchens are tiled, hard-lit and fitted with equipment from several different eras of purchasing, half of it labelled with the block that paid for it. Cupboards are assigned and locked; the cold store is shared and is the source of most of the trouble. Cleaning is rostered and enforced by other residents rather than by staff. The notice above the sink about what happens to unwashed pans has been rewritten by successive residents into something considerably less polite than it started.",
+        "paths": [
+          "First-Cycle Residences",
+          "Mixed-House Dormitories",
+          "Late-Night Food Walk",
+          "Student Laundry Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45af330e-03e0-4796-b376-e61fe65fc0cc.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Rooftop Study Gardens": {
+        "description": "Planted roof terraces used for quiet work, dates, arguments and informal training at hours when nobody official is watching. The city glow makes reading possible past midnight. Every garden has an unofficial owner group and a negotiated arrangement about the good corner. The terraces are laid over the tower roofs in raised beds and gravel, planted by residents and watered from a line that the district charges for, which is why half the beds are thriving and half are not. Access is open to the building's residents and closed to everyone else by a door that is propped anyway. Furniture arrives by stages and is never removed. The best corner on each roof has a mismatched set of chairs and an understanding about who sits there that nobody has ever written down.",
+        "paths": [
+          "Advanced Student Towers",
+          "Faculty Housing Court",
+          "Dormitory Flight Court",
+          "Academic Recovery House"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5e8f8c6-f070-4498-970f-cd0edfc883c4.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Student Laundry Court": {
+        "description": "A mundane hall of shared machines and folding tables where house prestige provides no protection at all from lost clothing. Students wait out cycles doing coursework on the benches. More cross-house conversation happens here than in any organized cultural programme. The hall is warm, damp and loud, floored in scuffed composite, its machines paid for by the cycle and its drying racks claimed by anyone quick enough. Two of the machines have been out of service long enough that their notices have faded. Attendants are on duty at posted hours only, which is not when most students come. The lost property rail by the door carries a season's worth of unclaimed clothing, and the rule that anything left past the cycle's end goes to the independent blocks is universally accepted.",
+        "paths": [
+          "Mixed-House Dormitories",
+          "Communal Kitchens",
+          "Resident Mediation Office"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/19f7d4c0-7ddb-4635-ac9f-c3c1c2a1c2c5.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Resident Mediation Office": {
+        "description": "Handles roommates, cultural misunderstandings, noise, property and harassment, with the authority to reassign housing and a strong preference for not using it. The staff hear the same six disputes in endless variation. Some of what walks through the door is much worse than that. The office is a counter and two closed rooms on the ground floor of a residential block, deliberately placed where residents can enter without crossing an open court. Appointments are free and can be made without naming the other party. Staff can move a student the same day in a serious case and will say plainly when a matter belongs with the review court instead. A worn card on the counter lists what the office cannot do, which is the first thing most visitors read.",
+        "paths": [
+          "First-Cycle Residences",
+          "Mixed-House Dormitories",
+          "Independent Student Housing",
+          "Student Laundry Court",
+          "The Empty Bed Office"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/91975842-5c77-4676-b648-98312240dd48.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Late-Night Food Walk": {
+        "description": "A run of affordable stalls and small counters serving students long after formal dining closes, lit in warm strips against the pale district stone. Vendors know which students are eating properly and which are not. Some of them say something about it. The walk is a narrow street between two tower blocks, roofed in places, its counters fitted into ground-floor units that were storage before somebody saw the opportunity. Stalls pay a pitch fee to the district and open on their own hours, which means the walk thins and thickens through the night. Prices are low and posted, and the portions are sized for people who have not eaten since morning. Somebody is always sitting on the step at the far end, eating slowly and not going home yet.",
+        "paths": [
+          "Communal Kitchens",
+          "Independent Student Housing",
+          "Dormitory Flight Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d659c4a7-8bae-4db3-a101-0315ce0c1fdb.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Dormitory Flight Court": {
+        "description": "An open court with marked landing rings for safe arrivals and movement practice, used equally for reckless shortcuts between towers at speed. Traffic rules are posted and routinely ignored. The Arrival Ward's flight instructors quietly describe it as a bad influence. The court is a paved square between the tower blocks with the rings picked out in worn paint, a soft-surface strip along one side and a rail where people sit to watch. Fast flight is restricted across the district and the restriction stops at the court's edge, which is precisely why it is used as it is. Residents land here with shopping, with luggage, and occasionally with each other. The repair notice on the lamp standard at the corner has been replaced so often that the bracket is wider than the post.",
+        "paths": [
+          "First-Cycle Residences",
+          "Advanced Student Towers",
+          "Rooftop Study Gardens",
+          "Late-Night Food Walk"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6c940f1c-c9f3-4909-8b85-86a07c2fabe8.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Family Visit Residences": {
+        "description": "Temporary lodging for visiting relatives, furnished for comfort and arranged so a family can stay a week without living inside a dormitory. Rooms fill at graduation and at term start. Some visits are celebration; some are an intervention arriving without warning. The building is quiet and plainly comfortable, rooms let by the night at a rate families find high and pay anyway, with a common room where relatives from several cities wait out an afternoon together. Bookings are made through the residential office and the best rooms go months in advance. Staff are used to arrivals who have not told the student they are coming. A shelf in the entrance holds district guidance in several forms, and the most-handled sheet is the one explaining how the transit rings work.",
+        "paths": [
+          "House-Sponsored Residences",
+          "Faculty Housing Court",
+          "Academic Recovery House"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ac3b3b7-7547-4bf1-a008-8d9aa90ae9e0.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Academic Recovery House": {
+        "description": "A quiet residence for students returning after injury, breakdown, scandal or long absence, with staff trained to manage a return rather than hurry one. Nobody is asked why they are here. Residents come and go by a side entrance for reasons the house understands perfectly. The house is low and plain behind a planted screen, its rooms single and its corridors carpeted so that movement is not announced, and the common room is arranged in small separated groups rather than one table. Placement is arranged through the Academy and the residence is not charged to the student. Clinicians and counsellors visit on a posted schedule. The kitchen keeps food available at any hour, which is the detail most residents mention afterward as the one that mattered.",
+        "paths": [
+          "Faculty Housing Court",
+          "Rooftop Study Gardens",
+          "Family Visit Residences",
+          "The Empty Bed Office"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e966fe44-5bf2-47d2-8799-ecd7ba8b1b7f.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "The Empty Bed Office": {
+        "description": "A small office that follows up on students who disappear, withdraw or simply stop attending, contacting families and tracing last known movements. Most cases end in a quiet withdrawal form. A few do not, and those files stay open on the wall behind the desk. The office is one room at the end of a residential corridor with a single desk, a filing wall and a window onto the flight court, and it is staffed by people who are also doing other jobs. Referrals come from tutors, residence staff and friends, and anyone may make one. The office works by asking rather than by authority, which means it depends entirely on people being willing to answer. The open files are turned face out, a decision the staff made deliberately and have never reversed.",
+        "paths": [
+          "Resident Mediation Office",
+          "Academic Recovery House"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e02f76a-597f-406f-9990-9eb91aa2adf3.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": 40,
+    "y": -118,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6374ae2d-60ba-4def-a288-46d80bd96402.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

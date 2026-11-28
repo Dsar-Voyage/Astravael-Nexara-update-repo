@@ -1,101 +1,70 @@
-# Astravael: Nexara — Update Repository
+# Astravael: Nexara — Public Update Repository
 
-Public distribution point for the **latest production version** of the Voyage world
-**Astravael: Nexara** (world `W1KX_CXxd4JS`).
+The world JSON of the Voyage world **Astravael: Nexara** by Dsar (world `W1KX_CXxd4JS`), split into sections so anyone
+can bring their own save or remix up to date with an update.
 
-Purpose of this repository: test whether Voyage Studio can pull the current production
-world from a public URL into a player's private save, so a playthrough can be fully
-updated without losing the save.
+The world has remixing on, so its full build is public anyway. This repository makes it easy to use: every section
+and every big entry (each trigger, NPC, location, event, trait, quest ...) has its own file, and every published
+update lists exactly which sections and entries changed.
 
-This repository holds **released world data only**. Canon, lore sources, tooling and
-work in progress stay in the private `Dsar-Voyage/Astravael` repository.
+**Nexara is part of our maintenance program.** Comments, requests and feedback on the world are read and addressed
+much faster now, and every fix that ships is published here with its change list.
 
-## Current release
+## What's here
 
-| Field | Value |
+| Path | What it is |
 |---|---|
-| World | Astravael: Nexara (`W1KX_CXxd4JS`) |
-| Schema | Voyage V36 (`heroesVersion` 36) |
-| Released | 2026-10-05 |
-| Contents | Batches 81–82 (small-steps ability ladder) and the music fallback |
-| Creator API revision | `wbwaTvZgEk5ZuORTMkkO3-8hqdV7UWXnrzYACc_ky6g` |
+| [`CHANGES.md`](CHANGES.md) | **Start here.** One entry per published update: what changed, why, and which files to copy. |
+| [`SECTIONS.md`](SECTIONS.md) | Every section with its category, size, entry count and whether it changed in the latest update. |
+| [`sections/`](sections/) | One file per section: the exact value of that section. |
+| [`entries/`](entries/) | The big sections split into one file per entry, each folder with an `INDEX.md` (entry name → file). |
+| [`world/Astravael_Nexara.json`](world/Astravael_Nexara.json) | The complete world document (`data.world`), as published. |
+| [`world/Astravael_Nexara.studio.json`](world/Astravael_Nexara.studio.json) | `initialGameState` only, the editor's world JSON. |
+| [`releases/`](releases/) | Per release: `<release>.changes.md` (machine list of changed sections and entries) and `<release>.hashes.json`. |
+| [`MANIFEST.json`](MANIFEST.json) | Current release, schema version and file hashes. |
 
-Full provenance, byte counts and SHA-256 hashes are in [`nexara/MANIFEST.json`](nexara/MANIFEST.json).
+The files use Voyage's current layout: triggers are in `triggerDefinitions`, and quests, quest triggers, arcs and
+narrative events are inside `parties` (the files `parties.quests`, `parties.questTriggers`, `parties.arcs`,
+`parties.narrativeEvents`).
 
-## Files
+## Updating your own save or remix
 
-| File | What it is | Raw URL |
-|---|---|---|
-| `nexara/Astravael_Nexara.json` | The complete Creator API world document (`data.world`, including `initialGameState`). Byte-identical to the private production source. | [raw](https://raw.githubusercontent.com/Dsar-Voyage/Astravael-Nexara-update-repo/ccr-33d24ab8-74agcd/nexara/Astravael_Nexara.json) |
-| `nexara/Astravael_Nexara.studio.json` | `initialGameState` only: the V36 world JSON exactly as the Studio editor presents a world. Use this for a paste-import into Studio. | [raw](https://raw.githubusercontent.com/Dsar-Voyage/Astravael-Nexara-update-repo/ccr-33d24ab8-74agcd/nexara/Astravael_Nexara.studio.json) |
-| `nexara/MANIFEST.json` | Release metadata, source commit and SHA-256 hashes. | [raw](https://raw.githubusercontent.com/Dsar-Voyage/Astravael-Nexara-update-repo/ccr-33d24ab8-74agcd/nexara/MANIFEST.json) |
+**The easiest way to get an update is to start a new game.** To keep a save going, or to update your own remix,
+follow the step-by-step guide with its diagram: **[UPDATE_GUIDE.md](UPDATE_GUIDE.md)**.
 
-## Per-section files (copy and paste)
+The short version:
+1. **Back up** your save's or remix's JSON.
+2. Check [`CHANGES.md`](CHANGES.md) for every update newer than your save.
+3. In a running game, open **Settings → Creator Tools → State Editor**. Sections have the same names as the files in
+   [`sections/`](sections/), except triggers, quests, quest triggers, arcs and narrative events, which live under
+   **parties → (your party)**.
+4. In a running save, copy **trigger, quest and event entries one by one** (from `entries/`), never the whole
+   `parties` section: it holds your game's own progress. **Never paste over a save's whole `npcs` section**: the save
+   holds NPCs your story created and a `status` field on each; update NPCs field by field instead (see the guide).
+   Other sections can be pasted whole.
+   Never paste anything from `releases/`: those files are fingerprints, not game data.
+5. **Review changes**, **Save changes**, reload, and play a turn.
 
-The world is also split into **one file per section** under
-[`nexara/sections/`](nexara/sections/). Each file holds exactly the value of that
-section, so you can open it, copy everything, and paste it into the matching section of
-the Studio editor without touching the rest of your save.
+## Feedback
 
-- [`nexara/SECTIONS.md`](nexara/SECTIONS.md) — every section with its category, size,
-  and whether it changed in the last update or since the previous release. **Only paste
-  `content` and `settings` sections. Never paste `state` or `meta` sections**, those are
-  your save's own runtime data.
-- [`nexara/CHANGES.md`](nexara/CHANGES.md) — release notes naming the sections each
-  release changed, why, and the minimum set of files to paste.
-- `nexara/releases/*.hashes.json` — per-section SHA-256 for each release, so a future
-  release can list exactly what changed.
+Send **/feedback** in game on the turn where something went wrong, or leave a comment on the world. Both reach the
+maintenance queue.
 
-Sections updated in the current release (2026-10-05b): `abilities`,
-`progressionSettings`, `worldLore`, `quests`, `questTriggers`, `triggers`, `locations`,
-`factions`, `aiInstructions`, `gameplayMusicSettings`.
+## Rules for this repository
 
-Raw URL pattern for a single section:
+- It holds **published releases only**. A draft or test build never appears here before it's published.
+- Every published update gets a [`CHANGES.md`](CHANGES.md) entry naming the changed sections and entries.
+- Files are generated by [`tools/build_release.py`](tools/build_release.py) from the published world
+  document; nothing is edited by hand.
+- Images, music and voices are hosted by Voyage and are not copied here; the files point to them.
+- The world document includes NPC hidden information and plot facts. Reading them spoils the world.
 
-```
-https://raw.githubusercontent.com/Dsar-Voyage/Astravael-Nexara-update-repo/ccr-33d24ab8-74agcd/nexara/sections/<section>.json
-```
-
-## Test procedure: pull the update into a private save
-
-1. Open the save (or the private copy of the world) in Voyage Studio.
-2. Fetch the world JSON from the raw URL above. Use `Astravael_Nexara.studio.json`
-   when Studio expects the editor's world JSON; use `Astravael_Nexara.json` when the
-   import path expects the Creator API document.
-3. Import or paste it over the existing world content and let Studio validate.
-4. Confirm the save still loads and the new content is present. Quick checks for this
-   release:
-   - the ability ladder grants a technique every five skill points;
-   - music slots that were not re-hosted fall back to their original songs.
-5. Record the result (works / fails, and the exact error if any) so the update path can
-   be adopted or fixed.
-
-Verify a download before importing it:
+## Release process (maintainers)
 
 ```sh
-sha256sum Astravael_Nexara.json
-# expected: see nexara/MANIFEST.json
+python tools/build_release.py --label <release> --source <published world.json> \
+    --previous releases/<previous release>.hashes.json --published <YYYY-MM-DD>
 ```
 
-## Updating this repository
-
-1. Copy the new production `Astravael_Nexara.json` over `nexara/Astravael_Nexara.json`.
-2. Run the build script with the new label and the previous release's hash file:
-
-   ```sh
-   python3 tools/build_release.py --label <YYYY-MM-DD> \
-       --previous nexara/releases/<previous-label>.hashes.json \
-       --previous-doc /path/to/previous/Astravael_Nexara.json
-   ```
-
-   It rewrites the Studio variant, every `sections/*.json`, `SECTIONS.md` and the new
-   `releases/<label>.hashes.json`, and prints which sections and entries changed.
-3. Add a release entry to `nexara/CHANGES.md` and update `nexara/MANIFEST.json`.
-4. Commit everything in one commit.
-
-## Notes
-
-- The world document contains NPC hidden information, faction secrets and plot facts.
-  Anything in this repository is readable by anyone.
-- The document references one installed mod (`oDe5ickqJRiH`, version 1) and Voyage-hosted
-  image and music URLs. Those assets are not mirrored here.
+Then add the release's entry at the top of `CHANGES.md` (copy the section list from
+`releases/<release>.changes.md` and add the why), and commit everything in one commit.

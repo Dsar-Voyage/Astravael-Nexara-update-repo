@@ -1,0 +1,35 @@
+{
+  "rhythm_helvyra_barge_arrival_r1": {
+    "name": "rhythm_helvyra_barge_arrival_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player notices a barge arriving, trade goods being offloaded, or increased dock activity in Helvyra"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "helvyra"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "A barge has arrived at Helvyra. The docks transform — cranes swing cargo from the hold, dock workers shout inventory numbers, merchants jostle for position near the offloading zones. Prices shift with every crate that comes off. The trade captains are already calculating margins."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Waypoint\\ Sprawl|The\\ Cold\\ Steps|Hauler\\'s\\ Row|Forgeworks\\ Ground|The\\ Ledger\\ Terraces|Skyhook\\ Clearing|The\\ Barge\\ Terrace|Barge\\ Country)$').test(_rg)){skip=true;}"
+  }
+}

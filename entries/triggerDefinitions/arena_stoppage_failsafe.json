@@ -1,0 +1,22 @@
+{
+  "arena_stoppage_failsafe": {
+    "name": "arena_stoppage_failsafe",
+    "phase": "planning",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Arena"
+      },
+      {
+        "type": "npc-health-percent",
+        "npc": "anySceneNPC",
+        "operator": "lessThanOrEqual",
+        "value": 15
+      }
+    ],
+    "script": "(function(){\nvar p=check({type:'npc-health-percent',npc:'anySceneNPC'})||{},h=check({type:'npc-health',npc:'anySceneNPC'})||{};\nvar old=storage.arenaStop||{},keep={},names=[],k,n=0;\nfor(k in p){if(p[k]>15)continue;keep[k]=1;\nif(!(h[k]>=1)){effects.push({type:'npc-health',npc:k,operator:'set',value:1});n++;}\nif(!old[k])names.push(k);}\nstorage.arenaStop=keep;\nif(names.length)effects.unshift({type:'story',instruction:'Arena stoppage: the officials stop the bout for '+names.join(', ')+'. Beaten but alive; the Medic Gate team takes over and the result stands. Arena defeat is nonlethal: no one dies here.'});\nelse if(!n)skip=true;\n})();",
+    "effects": []
+  }
+}

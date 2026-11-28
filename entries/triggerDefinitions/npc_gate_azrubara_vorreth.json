@@ -1,0 +1,47 @@
+{
+  "npc_gate_azrubara_vorreth": {
+    "name": "npc_gate_azrubara_vorreth",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Vorreth Quarter"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_azrubara_vorreth",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Vorreth Quarter where they could plausibly encounter Azrubara Vorreth — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Azrubara Vorreth",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Azrubara Vorreth of House Vorreth. Introduce them properly: appearance, manner, what makes them distinctive. Azrubara Vorreth treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_azrubara_vorreth",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "arena_beyond_first_gate": {
+    "name": "arena_beyond_first_gate",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "Alcandrus"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "[Title] Beyond the First Gate"
+      },
+      {
+        "type": "story",
+        "query": "The player has defeated Alcandrus Genesis in a certified Genesis Ladder attempt, with the result ruled by the judges"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "korrvane"
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_r)){skip=true;}",
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "[Title] Beyond the First Gate",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "write-number",
+        "key": "city.korrvane",
+        "operator": "add",
+        "value": 25
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_genesis",
+        "operator": "add",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "instruction": "This has never happened. The silence breaks into something the Arena has no rehearsed sound for. Tacitus and Corvinus Genesis confer in view of the crowd about whether any further stage is offered, to whom, and whether it would be ceremonial, technical or fully competitive; they weigh the champion's condition and the risk to everyone in the bowl. Alcandrus laughs, then does not. Every minor house re-reads the impossible standard tonight. Do not stage a numbered sequence of Genesis relatives."
+      }
+    ],
+    "scope": "player"
+  }
+}

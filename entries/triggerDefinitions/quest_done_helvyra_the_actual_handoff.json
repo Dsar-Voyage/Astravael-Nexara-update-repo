@@ -1,0 +1,42 @@
+{
+  "quest_done_helvyra_the_actual_handoff": {
+    "name": "quest_done_helvyra_the_actual_handoff",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Helvyra — A Run on the Skyhooks"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 110
+      },
+      {
+        "type": "write-number",
+        "key": "city.helvyra",
+        "operator": "add",
+        "value": 10
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_contair",
+        "operator": "add",
+        "value": 8
+      },
+      {
+        "type": "story",
+        "instruction": "The handoff is complete. Helvyra's trade captains value reliability above all, and the player has demonstrated it. House Contair takes note."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

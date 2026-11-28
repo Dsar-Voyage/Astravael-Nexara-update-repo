@@ -1,0 +1,52 @@
+{
+  "quest_unlock_corridor_past_the_quiet_mile": {
+    "name": "quest_unlock_corridor_past_the_quiet_mile",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Southreach"
+      },
+      {
+        "type": "read-number",
+        "key": "city.quilrath",
+        "operator": "greaterThanOrEqual",
+        "value": 3
+      },
+      {
+        "type": "quest-status",
+        "questId": "Corridor — Past the Quiet Mile",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Corridor — Names That Hold"
+      },
+      {
+        "type": "story",
+        "query": "Cadi Selm has, in play, told the player the household from the Ashrings is ready and asked whether they walk the Quiet Mile with her, naming the stretch and the fallback."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At The Quiet Mile in The Southreach, Cadi Selm can offer this work during a direct conversation: Bring the household from the Southreach through the Quiet Mile and across to the Handoff's Receiving Apron with Cadi Selm, or get them safely back to the Ashrings, and settle at the Exchange Bench what arrived and what did not. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Corridor — Past the Quiet Mile"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.corridor_past_the_quiet_mile",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.corridor_past_the_quiet_mile'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.corridor_past_the_quiet_mile'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.corridor_past_the_quiet_mile',operator:'set',value:_d});}}}"
+  }
+}

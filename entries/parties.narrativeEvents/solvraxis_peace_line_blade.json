@@ -1,0 +1,19 @@
+{
+  "solvraxis_peace_line_blade": {
+    "title": "The Blade at the Peace Line",
+    "beats": "At the Civic Peace Stations a weapon is flagged, the player's own or a visitor's beside them: a blade bought legally elsewhere, ordinary property everywhere but here. Stage it without a police state: Neressa Valcoro's peace-station staff de-escalate rather than seize by force; the choices are bonded storage with a receipt through the Veyth Notary, refusal and a return through the Lunar Gate District where Calessa Orvessa handles stranded guests, or leaving. Someone in the queue argues that the ban is naive; a Valcoro restraint demonstration on the City Core Walk answers them without a fight. The prohibition applies to everyone, including someone important, and it is civic trust rather than disarmament; nobody is hunted, humiliated or made an example. The object's ownership stays real and recorded. The event is complete when the weapon's custody is settled on the record and the visitor or the player is admitted, escorted out, or has chosen to leave.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.solvraxis",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "Custody is settled and Solvraxis is unchanged by it. Let the receipt, the storage terms and any onward plans persist exactly as agreed; a blade in bonded storage is still owned and still not in the city."
+      }
+    ]
+  }
+}

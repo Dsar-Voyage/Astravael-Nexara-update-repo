@@ -1,0 +1,37 @@
+{
+  "discover_location_the_hollow_ring": {
+    "name": "discover_location_the_hollow_ring",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Hollow Ring"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_the_hollow_ring",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Hollow Ring",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found The Hollow Ring for the first time. The Hollow Ring is a secretive illegal combat and training district built for fighters and spectators who want results official institutions will not permit. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_the_hollow_ring",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

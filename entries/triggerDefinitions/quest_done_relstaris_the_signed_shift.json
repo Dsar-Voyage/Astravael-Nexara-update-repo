@@ -1,0 +1,42 @@
+{
+  "quest_done_relstaris_the_signed_shift": {
+    "name": "quest_done_relstaris_the_signed_shift",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Relstaris — The Signed Shift"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 300
+      },
+      {
+        "type": "write-number",
+        "key": "city.relstaris",
+        "operator": "add",
+        "value": 6
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_corsair",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "Calia Varriko's ruling stands in the Closed Contract Archive and is cited by Branna Sol and by employers who lost. The signers remember who spoke for them. Tavik Corsair remembers whether the player's work helped or cost the cargo crews. Whether the workers strike remains their own decision, unsettled by this ruling."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

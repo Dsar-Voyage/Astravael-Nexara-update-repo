@@ -1,0 +1,32 @@
+{
+  "rep_stage_unbroken_accord_cold": {
+    "name": "rep_stage_unbroken_accord_cold",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.unbroken_accord",
+        "operator": "lessThanOrEqual",
+        "value": -30
+      },
+      {
+        "type": "read-number",
+        "key": "rep_stage.unbroken_accord_cold",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep_stage.unbroken_accord_cold",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player's reputation with The Unbroken Accord has dropped into hostile territory. The Unbroken Accord members are now guarded, withhold information, refuse favors, and may actively work against the player's interests."
+      }
+    ]
+  }
+}

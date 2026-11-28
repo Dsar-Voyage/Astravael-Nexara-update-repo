@@ -1,0 +1,48 @@
+{
+  "quest_done_house_dravon_processed_like_anyone_else": {
+    "name": "quest_done_house_dravon_processed_like_anyone_else",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "House Dravon — Walk the Gates Unknown"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 600
+      },
+      {
+        "type": "write-number",
+        "key": "city.quilrath",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_dravon",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "write-number",
+        "key": "rep.unbroken_accord",
+        "operator": "subtract",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "Orvane Dravon has an outsider's exact account of his own house's gate and a file with the player's name in it, which is what trust looks like in Quilrath. Tarsen Dravon now knows the face and may or may not know why. Whatever access was raised for the walk is withdrawn afterwards; nothing about the player's classification is improved. Anyone in the outer rings who learns who the report went to will draw their own conclusion."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

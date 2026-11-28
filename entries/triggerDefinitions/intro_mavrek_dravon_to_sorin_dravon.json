@@ -1,0 +1,47 @@
+{
+  "intro_mavrek_dravon_to_sorin_dravon": {
+    "name": "intro_mavrek_dravon_to_sorin_dravon",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Mavrek Dravon",
+        "operator": "greaterThanOrEqual",
+        "value": 41
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.intro_mavrek_dravon_to_sorin_dravon",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Ascendant Keep"
+      },
+      {
+        "type": "story",
+        "query": "The player is currently interacting with or near Mavrek Dravon in a conversational context"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Sorin Dravon",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Mavrek Dravon mentions Sorin Dravon — someone the player should know. This is a genuine introduction, not a plot device."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.intro_mavrek_dravon_to_sorin_dravon",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "hollow_ring_champion": {
+    "name": "hollow_ring_champion",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Hollow Ring"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "[Title] The Hollow Champion"
+      },
+      {
+        "type": "story",
+        "query": "The player has won the headline match of the Hollow Ring and the crowd or the Ruin Board is calling them the Hollow Champion"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "[Title] The Hollow Champion",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "write-number",
+        "key": "rep.relstaris_academy",
+        "operator": "subtract",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "The Ring's crowd has a new name for the player and no institution recognises it. Varek Zelvaris settles the books; the Recruitment Balcony makes offers; the Match-Fixing Office has a use for a champion; Syla Volen watches how they won. Outside: Kira Dorr's investigations, Valerius Genesis deciding whether enforcement protects or scatters the fighters, and any sanctioned registration desk that checks records. Money, secrecy and debt are the Ring's currencies. Nothing here reaches the Victory Wall."
+      }
+    ],
+    "scope": "player"
+  }
+}

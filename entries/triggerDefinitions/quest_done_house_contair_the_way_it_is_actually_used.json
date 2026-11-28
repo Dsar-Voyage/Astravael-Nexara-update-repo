@@ -1,0 +1,42 @@
+{
+  "quest_done_house_contair_the_way_it_is_actually_used": {
+    "name": "quest_done_house_contair_the_way_it_is_actually_used",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "House Contair — The Way It Is Actually Used"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 195
+      },
+      {
+        "type": "write-number",
+        "key": "city.vexorath",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_contair",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "story",
+        "instruction": "The fault, if it was one, is on the Civic Systems Quarter's review record as a usability finding and not as a violation, and the residents who explained it are not in the record at all. Maelis Contair knows the player can be told things a Contair cannot. What she does with the finding is hers; the residents keep whatever workaround still works until the change lands, and the question of what monitoring should have shown is as open as it was."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "discover_region_the_eastward_face": {
+    "name": "discover_region_the_eastward_face",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "The Eastward Face"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_the_eastward_face",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Eastward Face",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered The Eastward Face for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Vexorath."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_the_eastward_face",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

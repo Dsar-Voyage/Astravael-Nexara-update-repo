@@ -1,0 +1,42 @@
+{
+  "compound_frontier_solidarity": {
+    "name": "compound_frontier_solidarity",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "The player has just demonstrated significant loyalty to Dustfall's frontier community — not to one faction specifically, but to the settlement's shared survival. Defending the walls, fixing shared infrastructure, or standing with locals against outside threats"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "dustfall"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.house_corsair",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "write-number",
+        "key": "rep.iron_jackals",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "Dustfall's frontier community recognizes people who contribute to shared survival. Word spreads — both Corsair traders and Jackal muscle take notice of someone pulling their weight."
+      }
+    ],
+    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"compound_frontier_solidarity\"]!==undefined&&_tk-_cd[\"compound_frontier_solidarity\"]<3){skip=true;}else{_cd[\"compound_frontier_solidarity\"]=_tk;storage.cooldown=_cd;}}"
+  }
+}

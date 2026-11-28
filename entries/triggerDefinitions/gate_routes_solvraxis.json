@@ -1,0 +1,29 @@
+{
+  "gate_routes_solvraxis": {
+    "name": "gate_routes_solvraxis",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Lunar Gate District"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Lunar Gate District",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "The player is at Lunar Gate District and is considering travel, asking about destinations, or looking at departure options"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The player is at Lunar Gate District. Available Lunar Gate destinations from Solvraxis: Relstaris, Korrvane and Helvyra. The player can travel to any destination whose gate they have previously discovered. Undiscovered destinations are listed on the boards but marked as requiring prior registration at the destination — the player needs to have been there before. Describe the boards and the departure process; whether a departure goes through is settled when the party steps through the gate, so do not narrate a transfer or an arrival from this note. Passage through the gate carries no fare; permits, inspection and processing still apply."
+      }
+    ]
+  }
+}

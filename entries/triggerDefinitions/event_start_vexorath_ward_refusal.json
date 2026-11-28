@@ -1,0 +1,47 @@
+{
+  "event_start_vexorath_ward_refusal": {
+    "name": "event_start_vexorath_ward_refusal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "vexorath_ward_refusal",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Armada Holds"
+      },
+      {
+        "type": "story",
+        "query": "A live civic emergency in Vexorath has put Ward-class security drones into deployment with the player present at Armada Holds or in the emergency's path"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "vexorath_ward_refusal"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.vexorath_ward_refusal",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

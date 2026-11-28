@@ -1,0 +1,37 @@
+{
+  "discover_location_summit_ridgewing_territory": {
+    "name": "discover_location_summit_ridgewing_territory",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Summit Ridgewing Territory"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_summit_ridgewing_territory",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Summit Ridgewing Territory",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found Summit Ridgewing Territory for the first time. High mountain terrain above the treeline where bare rock ridges and alpine scrub provide hunting territory for Ridgewing pairs. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_summit_ridgewing_territory",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

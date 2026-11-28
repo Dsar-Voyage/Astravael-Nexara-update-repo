@@ -1,0 +1,31 @@
+{
+  "compound_open_circle_neutrality": {
+    "name": "compound_open_circle_neutrality",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.open_circle",
+        "operator": "greaterThanOrEqual",
+        "value": 40
+      },
+      {
+        "type": "story",
+        "query": "The player has just taken a strongly partisan action — publicly siding with one faction against another in a dispute, or using Open Circle diplomatic channels for factional advantage"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.open_circle",
+        "operator": "subtract",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "instruction": "The Open Circle values neutrality. Using diplomatic channels for factional advantage, or taking loudly partisan positions while claiming Circle backing, costs trust fast. Circle contacts grow noticeably cooler."
+      }
+    ],
+    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"compound_open_circle_neutrality\"]!==undefined&&_tk-_cd[\"compound_open_circle_neutrality\"]<3){skip=true;}else{_cd[\"compound_open_circle_neutrality\"]=_tk;storage.cooldown=_cd;}}"
+  }
+}

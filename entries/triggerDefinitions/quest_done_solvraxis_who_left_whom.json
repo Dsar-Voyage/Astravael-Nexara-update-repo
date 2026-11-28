@@ -1,0 +1,36 @@
+{
+  "quest_done_solvraxis_who_left_whom": {
+    "name": "quest_done_solvraxis_who_left_whom",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Solvraxis — Who Left Whom"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 220
+      },
+      {
+        "type": "write-number",
+        "key": "city.solvraxis",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "The Bellovaris of both cities remember who carried the invitation and what was said at the Silver Cup. Liora repeats none of it and decides a great deal by what she chooses not to repeat. The question of who left whom is exactly as alive as it was, only now with one more evening attached to it."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

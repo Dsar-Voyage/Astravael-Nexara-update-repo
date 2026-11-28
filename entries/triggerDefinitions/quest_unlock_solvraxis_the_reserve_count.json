@@ -1,0 +1,53 @@
+{
+  "quest_unlock_solvraxis_the_reserve_count": {
+    "name": "quest_unlock_solvraxis_the_reserve_count",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Orvessa Welfare District"
+      },
+      {
+        "type": "read-number",
+        "key": "city.solvraxis",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "quest-status",
+        "questId": "Solvraxis — The Reserve Count",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Renzo Orvessa",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Renzo Orvessa has asked the player in person to work the emergency reserve reconciliation with Jovian Orvessa before the count is certified."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Public Clinic Recovery Room in Orvessa Welfare District, Renzo Orvessa can offer this work during a direct conversation: Complete the reconciliation of the emergency reserves and have Renzo Orvessa enter the certified count, or the recorded shortfall, in the welfare ledger. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Solvraxis — The Reserve Count"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.solvraxis_the_reserve_count",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.solvraxis_the_reserve_count'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.solvraxis_the_reserve_count'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.solvraxis_the_reserve_count',operator:'set',value:_d});}}}"
+  }
+}

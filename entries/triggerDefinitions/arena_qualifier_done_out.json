@@ -1,0 +1,25 @@
+{
+  "arena_qualifier_done_out": {
+    "name": "arena_qualifier_done_out",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Korrvane — The Qualifier"
+      },
+      {
+        "type": "read-number",
+        "key": "arena.stage",
+        "operator": "lessThan",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The qualifier is over and the player is not in the thirty-two this cycle. In Korrvane a clean loss is remembered as a clean loss; the next tenday's qualifiers are open to anyone still cleared, and a qualifier performance can earn seeding consideration later. Play the recovery, the reaction of whoever vouched for them, and the ordinary life that continues around the Arena."
+      }
+    ]
+  }
+}

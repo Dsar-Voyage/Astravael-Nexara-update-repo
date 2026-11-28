@@ -1,0 +1,35 @@
+{
+  "rep_shift_open_circle_help": {
+    "name": "rep_shift_open_circle_help",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "Open Circle|the Circle"
+      },
+      {
+        "type": "story",
+        "query": "The player has just taken an action that meaningfully supports the Open Circle — mediating disputes, sharing information across faction lines, or actively working toward cross-faction cooperation"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.open_circle",
+        "operator": "add",
+        "value": 8
+      },
+      {
+        "type": "story",
+        "instruction": "The Open Circle takes note of the player's support. Members of The Open Circle should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
+      }
+    ],
+    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_open_circle_help\"]!==undefined&&_tk-_cd[\"rep_shift_open_circle_help\"]<3){skip=true;}else{_cd[\"rep_shift_open_circle_help\"]=_tk;storage.cooldown=_cd;}}"
+  }
+}

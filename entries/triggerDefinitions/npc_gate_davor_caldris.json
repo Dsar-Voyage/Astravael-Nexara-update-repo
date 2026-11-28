@@ -1,0 +1,47 @@
+{
+  "npc_gate_davor_caldris": {
+    "name": "npc_gate_davor_caldris",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Caldris Wallworks"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_davor_caldris",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.ignivex",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Caldris Wallworks where they could plausibly encounter Davor Caldris — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Davor Caldris",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Davor Caldris of House Caldris. Introduce them properly: appearance, manner, what makes them distinctive. Davor Caldris treats the player as a stranger who has earned enough standing in Ignivex to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_davor_caldris",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Species health worker: Elyri": {
+    "name": "Species health worker: Elyri",
+    "scope": "player",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Elyri"
+      },
+      {
+        "type": "player-level",
+        "operator": "greaterThanOrEqual",
+        "value": 0
+      },
+      {
+        "type": "player-level",
+        "operator": "lessThanOrEqual",
+        "value": 0
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      }
+    ],
+    "effects": []
+  }
+}

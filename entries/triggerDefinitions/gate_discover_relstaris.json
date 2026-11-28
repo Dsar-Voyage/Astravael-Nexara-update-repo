@@ -1,0 +1,43 @@
+{
+  "gate_discover_relstaris": {
+    "name": "gate_discover_relstaris",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Grand Lunar Gate Hub"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.gate_discover_relstaris",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Grand Lunar Gate Hub",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-number",
+        "key": "gate.relstaris",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player has discovered Grand Lunar Gate Hub in Relstaris. The Grand Lunar Gate Hub — the largest shared passenger interchange in the Nexaran capital. Gate platforms line the concourse, each marked with its destination city. This is the hub of the network: every major approved planetary destination is reachable from here. This gate is now available as a fast travel point."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.gate_discover_relstaris",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

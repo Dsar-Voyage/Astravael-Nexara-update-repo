@@ -1,0 +1,35 @@
+{
+  "npc_regard_tyra_volen_harm": {
+    "name": "npc_regard_tyra_volen_harm",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\bTyra\\b"
+      },
+      {
+        "type": "story",
+        "query": "The player has just wronged Tyra Volen — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Tyra Volen knows it happened"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Volen Compound"
+      }
+    ],
+    "effects": [
+      {
+        "type": "npc-relationship",
+        "npc": "Tyra Volen",
+        "operator": "subtract",
+        "value": 3
+      }
+    ]
+  }
+}

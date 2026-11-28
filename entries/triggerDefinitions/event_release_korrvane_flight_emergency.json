@@ -1,0 +1,34 @@
+{
+  "event_release_korrvane_flight_emergency": {
+    "name": "event_release_korrvane_flight_emergency",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "korrvane_flight_emergency",
+        "operator": "regex",
+        "value": "completed|stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.korrvane_flight_emergency",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.korrvane_flight_emergency",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

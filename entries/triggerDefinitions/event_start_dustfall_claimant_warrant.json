@@ -1,0 +1,47 @@
+{
+  "event_start_dustfall_claimant_warrant": {
+    "name": "event_start_dustfall_claimant_warrant",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "dustfall_claimant_warrant",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The North Routehead"
+      },
+      {
+        "type": "story",
+        "query": "The Claimants have posted or are pressing a Dravon-aligned warrant at the North Routehead for someone in Dustfall, and the player is present or has been drawn into the dispute"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "dustfall_claimant_warrant"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.dustfall_claimant_warrant",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

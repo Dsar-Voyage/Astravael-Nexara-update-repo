@@ -1,0 +1,85 @@
+{
+  "Saltwind Route Waystation": {
+    "name": "Saltwind Route Waystation",
+    "region": "Saltwind Fringe",
+    "complexityType": "wilderness",
+    "detailType": "detailed",
+    "radius": 4,
+    "x": 0,
+    "y": 0,
+    "basicInfo": "An unmanned waystation along the coastal freight corridor where route teamsters rest and check loads. The station itself is a reinforced composite shelter with basic water supply, but the surrounding salt scrub attracts Tideclaws from the nearby shore and Trailhounds from the inland routes.",
+    "hiddenInfo": "The waystation is officially maintained by Helvyra's route administration but visits are infrequent. Tideclaws scavenge dropped cargo and food waste. Trailhound packs treat the station perimeter as territorial boundary — they do not enter but patrol the approaches. Occasional smuggler crews use the station as a transfer point outside city jurisdiction.",
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/06481abe-e63b-4c24-bddc-088d98feb3df.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "areas": {
+      "Waystation Shelter": {
+        "description": "A reinforced composite shelter with a sealed water tap, cargo inspection platform and basic overhead cover. The structure is functional but weather-worn. Cargo marks and route team scratches cover the interior walls. A defensible position with clear sightlines from the entrance.",
+        "paths": [
+          "Cargo Staging Flat",
+          "Salt Scrub Perimeter"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/87dbf52e-65e2-470e-ab6d-54c8429ffe87.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Cargo Staging Flat": {
+        "description": "A cleared hard-packed area beside the waystation where cargo is set down for inspection and redistribution. Tideclaw tracks and scratchings mark the surface where the scavengers investigate dropped loads. Open and exposed but close to the shelter.",
+        "paths": [
+          "Waystation Shelter",
+          "Salt Scrub Perimeter"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e49c8a39-f5bf-4897-8c42-b53560ba67c4.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Salt Scrub Perimeter": {
+        "description": "The ring of salt-tolerant scrub surrounding the waystation, dense enough to screen small fauna and low enough to see over. Trailhound packs patrol the outer edge at dawn and dusk. The transition zone between maintained station ground and open wilderness.",
+        "paths": [
+          "Waystation Shelter",
+          "Cargo Staging Flat"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cc134367-15fa-493b-a425-8d1c942c8a24.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "initialKnown": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "gate_restrict_quilrath_dravon": {
+    "name": "gate_restrict_quilrath_dravon",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Quilrath Gate"
+      },
+      {
+        "type": "read-number",
+        "key": "rep.house_dravon",
+        "operator": "lessThan",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "query": "The player is attempting to use the Lunar Gate at The Quilrath Gate but may face restriction from House Dravon"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The Quilrath Gate is Dravon territory. Without at least basic standing with House Dravon, the security detail turns travelers away at the staging area. Compliance first, travel second."
+      }
+    ]
+  }
+}

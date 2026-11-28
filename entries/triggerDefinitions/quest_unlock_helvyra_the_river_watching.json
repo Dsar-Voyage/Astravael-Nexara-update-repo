@@ -1,0 +1,53 @@
+{
+  "quest_unlock_helvyra_the_river_watching": {
+    "name": "quest_unlock_helvyra_the_river_watching",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Barge Quays"
+      },
+      {
+        "type": "read-number",
+        "key": "city.helvyra",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "quest-status",
+        "questId": "Helvyra — The River Watching",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Juna Dray",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Juna Dray has told the player in person that her solo skyhook certification is set and that Imma Dray refuses to watch, and has asked the player to stand with her."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Main Berth Line in The Barge Quays, Juna Dray can offer this work during a direct conversation: Stand with Juna Dray through her solo skyhook certification and bring Imma Dray to say, to Juna's face, whether she will watch. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Helvyra — The River Watching"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.helvyra_the_river_watching",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.helvyra_the_river_watching'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.helvyra_the_river_watching'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.helvyra_the_river_watching',operator:'set',value:_d});}}}"
+  }
+}

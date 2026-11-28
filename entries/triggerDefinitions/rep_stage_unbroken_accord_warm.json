@@ -1,0 +1,32 @@
+{
+  "rep_stage_unbroken_accord_warm": {
+    "name": "rep_stage_unbroken_accord_warm",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.unbroken_accord",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "rep_stage.unbroken_accord_warm",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep_stage.unbroken_accord_warm",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player has built enough goodwill with The Unbroken Accord to be recognized as a friend. The Unbroken Accord members now volunteer information, offer help unprompted, and treat the player as someone worth investing in."
+      }
+    ]
+  }
+}

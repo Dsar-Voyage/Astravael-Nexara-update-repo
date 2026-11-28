@@ -1,0 +1,21 @@
+{
+  "time_day_counter": {
+    "name": "time_day_counter",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "time.day_count",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

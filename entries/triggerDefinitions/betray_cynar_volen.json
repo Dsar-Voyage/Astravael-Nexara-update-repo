@@ -1,0 +1,26 @@
+{
+  "betray_cynar_volen": {
+    "name": "betray_cynar_volen",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Cynar Volen",
+        "operator": "lessThanOrEqual",
+        "value": -31
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.house_volen",
+        "operator": "subtract",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "instruction": "Word of the player's treatment of Cynar Volen is spreading through House Volen. Doors are closing."
+      }
+    ]
+  }
+}

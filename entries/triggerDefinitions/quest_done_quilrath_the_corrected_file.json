@@ -1,0 +1,36 @@
+{
+  "quest_done_quilrath_the_corrected_file": {
+    "name": "quest_done_quilrath_the_corrected_file",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Quilrath — The Corrected File"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 160
+      },
+      {
+        "type": "write-number",
+        "key": "city.quilrath",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "story",
+        "instruction": "The corrected file sits in the outer-ring record exactly as entered. Dalan remembers what his father said and Odrin remembers whether the player let Dalan carry it himself. Jorek remembers a name attached to a clean correction. No grade moved, no permit was granted that was not owed, and the Kathvar counters treat the player as someone who understands the paperwork."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

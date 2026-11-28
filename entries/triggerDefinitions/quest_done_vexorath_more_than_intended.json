@@ -1,0 +1,42 @@
+{
+  "quest_done_vexorath_more_than_intended": {
+    "name": "quest_done_vexorath_more_than_intended",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Vexorath — More Than Intended"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 195
+      },
+      {
+        "type": "write-number",
+        "key": "city.vexorath",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_contair",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The Privacy Challenge Chamber holds the decision and residents cite it the next time a connected system reveals more than it should. Maelis Contair remembers how the player handled a confused resident's evidence. Paul Thovex remembers who took his household seriously. Lumina Major said what she chose to and no more, and that stands."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

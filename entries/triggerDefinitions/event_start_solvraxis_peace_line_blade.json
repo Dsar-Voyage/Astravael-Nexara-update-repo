@@ -1,0 +1,47 @@
+{
+  "event_start_solvraxis_peace_line_blade": {
+    "name": "event_start_solvraxis_peace_line_blade",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "solvraxis_peace_line_blade",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Solvraxis"
+      },
+      {
+        "type": "story",
+        "query": "A weapon the player or a companion carries, declared or not, has been flagged at a Civic Peace Station or the Luminous Gatecourt in Solvraxis, or a visitor is arguing with the weapon prohibition in the player's presence"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "solvraxis_peace_line_blade"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.solvraxis_peace_line_blade",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

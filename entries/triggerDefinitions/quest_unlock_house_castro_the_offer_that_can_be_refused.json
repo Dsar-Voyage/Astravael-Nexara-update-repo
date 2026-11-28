@@ -1,0 +1,52 @@
+{
+  "quest_unlock_house_castro_the_offer_that_can_be_refused": {
+    "name": "quest_unlock_house_castro_the_offer_that_can_be_refused",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Castro Compound"
+      },
+      {
+        "type": "read-number",
+        "key": "rep.house_castro",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "quest-status",
+        "questId": "House Castro — The Offer That Can Be Refused",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThan",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "query": "Lucan Castro or Mariel Valcoro has, in play and to the player's face, described a specific household harmed by a major-house quarrel and asked the player to carry the compound's offer of aid because a Castro cannot."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At House Delegation Hall in Castro Compound, Lucan Castro can offer this work during a direct conversation: Carry the Public Aid Office offer to the household in Low Relstaris so that the choice is actually theirs, and bring their answer, accepted or refused, back to Lucan Castro at the Castro Compound. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "House Castro — The Offer That Can Be Refused"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.house_castro_the_offer_that_can_be_refused",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.house_castro_the_offer_that_can_be_refused'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.house_castro_the_offer_that_can_be_refused'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.house_castro_the_offer_that_can_be_refused',operator:'set',value:_d});}}}"
+  }
+}

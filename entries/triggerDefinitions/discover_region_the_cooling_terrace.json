@@ -1,0 +1,37 @@
+{
+  "discover_region_the_cooling_terrace": {
+    "name": "discover_region_the_cooling_terrace",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "The Cooling Terrace"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_the_cooling_terrace",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Cooling Terrace",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered The Cooling Terrace for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Ignivex."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_the_cooling_terrace",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

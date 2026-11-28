@@ -1,0 +1,49 @@
+{
+  "quest_unlock_solvraxis_archive_assistance": {
+    "name": "quest_unlock_solvraxis_archive_assistance",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "known-entity",
+        "entity": "Relstaris Academy",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "city.solvraxis",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "quest-status",
+        "questId": "Solvraxis — The Misfiled Box",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Ravello Archive House"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Ravello Archive House, someone who actually works at Ravello Archive House can offer this work during a direct conversation: Complete the permitted archive task and hand the result to its responsible recipient. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Solvraxis — The Misfiled Box"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.solvraxis_archive_assistance",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.solvraxis_archive_assistance'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.solvraxis_archive_assistance'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.solvraxis_archive_assistance',operator:'set',value:_d});}}}"
+  }
+}

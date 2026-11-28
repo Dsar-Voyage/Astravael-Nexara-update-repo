@@ -1,0 +1,19 @@
+{
+  "ignivex_hearth_refusal": {
+    "title": "The Door That Stayed Shut",
+    "beats": "A household in the Hearth Rows refuses an Accord census-taker entry. The census-taker's authority is documented. The household's reasons are personal and loud enough for the neighbors to hear through the walls.\n\nBEAT 1 — ARRIVAL: An Accord census-taker knocks on a household door in the Hearth Rows. The household representative opens it, reads the documentation, and says no. The census-taker repeats the legal basis. The door stays where it is — open, but not inviting.\nBEAT 2 — ARGUMENT: The household representative says the census serves Dravon mapping interests, not Ignivex community needs. The census-taker says the Accord mandates the count regardless of who benefits. Both are citing documents the other has read.\nBEAT 3 — NEIGHBORS: The argument draws attention. A neighbor opens their door and says they completed their census without trouble. Another says they refused three seasons ago and nothing happened. A third says something did happen, just not immediately.\nBEAT 4 — ESCALATION: The census-taker says they will record the refusal and it will affect the household's Accord standing. The representative says their Accord standing already reflects what the Accord thinks of Ignivex families. The personal cost of refusal is real; the principle is also real.\nBEAT 5 — COMMUNITY: The argument becomes a Hearth Row conversation. Families discuss whether unified refusal would carry weight or simply punish everyone equally. The census-taker stands in the street, waiting for someone to end the discussion with a decision.\nBEAT 6 — OUTCOME: The household decides. The census-taker records what they can. The neighbors return to their homes with opinions that have solidified. The smell of reheated Korrin comes through a kitchen window.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "event.count.ignivex_hearth_refusal",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The narrative event \"The Door That Stayed Shut\" has concluded. Briefly acknowledge the outcome in the next scene transition without replaying beats."
+      }
+    ]
+  }
+}

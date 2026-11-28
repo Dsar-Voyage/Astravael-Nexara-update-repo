@@ -1,0 +1,102 @@
+{
+  "Blackrock Tidal Shelf": {
+    "name": "Blackrock Tidal Shelf",
+    "region": "Tilted Slab Coast",
+    "complexityType": "wilderness",
+    "detailType": "detailed",
+    "radius": 5,
+    "x": 0,
+    "y": 0,
+    "basicInfo": "A broad tidal shelf of dark tilted rock slabs exposed at low water, colonised by Tideclaw populations and scavenging shore fauna. Rock pools trap marine life between tides. The cliff behind the shelf is sheer and wind-blasted, with Eavesdart colonies nesting in the upper faces.",
+    "hiddenInfo": "Tideclaw colonies defend their feeding pools aggressively — groups of three or more coordinate to drive competitors away. Eavesdarts nest in the cliff face and dive-mob anything that approaches their ledges. Tidal timing is critical: the shelf floods fast on the incoming tide and the retreat route to higher ground narrows to a single scramble path.",
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fec5cb5a-e067-4acb-8fa9-e6cc1fd0ff67.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "areas": {
+      "Tideclaw Pool Flats": {
+        "description": "Broad dark rock flats pocked with tidal pools, each pool a small ecosystem of trapped marine life. Tideclaws patrol between pools, scraping and feeding. The rock is slick with salt spray and algae, and the pools themselves are defended territory.",
+        "paths": [
+          "Cliff Base Scramble",
+          "Exposed Slab Ridge"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1090ed9c-142c-4e1a-b2de-a5ceb2d0f592.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Cliff Base Scramble": {
+        "description": "The narrow rocky scramble at the base of the sea cliff, the only reliable route between the tidal shelf and higher ground. Eavesdarts nest in crevices overhead and react to disturbance. Footing is poor and the path narrows at the waterline.",
+        "paths": [
+          "Tideclaw Pool Flats",
+          "Eavesdart Cliff Face"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa521441-366b-4757-80d3-5768b35f50c1.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Eavesdart Cliff Face": {
+        "description": "The sheer wind-blasted cliff face above the tidal shelf, riddled with nesting ledges occupied by Eavesdart colonies. The birds launch in aggressive spiralling dives at anything that climbs within range. A challenging vertical environment with loose rock and salt-weakened handholds.",
+        "paths": [
+          "Cliff Base Scramble"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/098ccfc4-2b15-42a0-a5f5-bb2d5a6f33eb.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Exposed Slab Ridge": {
+        "description": "A ridge of tilted dark rock slabs rising above the tidal shelf, dry at all tides and wind-exposed. Provides a vantage point over the pool flats below and the open water beyond. The rock is sharp-edged and fractured — good footing but harsh on equipment.",
+        "paths": [
+          "Tideclaw Pool Flats"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9018399-8552-4766-91d2-2961a268f82c.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "initialKnown": false
+  }
+}

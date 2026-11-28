@@ -1,0 +1,52 @@
+{
+  "quest_unlock_house_volen_through_the_heat": {
+    "name": "quest_unlock_house_volen_through_the_heat",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Caldris Wallworks"
+      },
+      {
+        "type": "read-number",
+        "key": "rep.house_volen",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "quest-status",
+        "questId": "House Volen — Through the Heat",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThan",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "query": "Varessa Volen has, in play and to the player's face, said that she wants a watchpoint on the contested ground held by someone whose face Dravon does not have on file and has named the player."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Firebreak Gate Control Rooms in Caldris Wallworks, Varessa Volen can offer this work during a direct conversation: Hold the assigned watchpoint in the contested outer territory through the full cycle with Orvak Caldris's patrol, and report to Varessa Volen at the Firebreak Gate Control Rooms what was actually seen. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "House Volen — Through the Heat"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.house_volen_through_the_heat",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.house_volen_through_the_heat'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.house_volen_through_the_heat'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.house_volen_through_the_heat',operator:'set',value:_d});}}}"
+  }
+}

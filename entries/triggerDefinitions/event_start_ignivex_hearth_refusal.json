@@ -1,0 +1,47 @@
+{
+  "event_start_ignivex_hearth_refusal": {
+    "name": "event_start_ignivex_hearth_refusal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "ignivex_hearth_refusal",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Hearth Rows"
+      },
+      {
+        "type": "story",
+        "query": "The player is in the Hearth Rows of Ignivex and a household refuses entry to an Accord census-taker, sparking a neighborhood argument about civic compliance"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "ignivex_hearth_refusal"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.ignivex_hearth_refusal",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

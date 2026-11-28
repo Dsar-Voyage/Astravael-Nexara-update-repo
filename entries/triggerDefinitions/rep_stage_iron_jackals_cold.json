@@ -1,0 +1,32 @@
+{
+  "rep_stage_iron_jackals_cold": {
+    "name": "rep_stage_iron_jackals_cold",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.iron_jackals",
+        "operator": "lessThanOrEqual",
+        "value": -30
+      },
+      {
+        "type": "read-number",
+        "key": "rep_stage.iron_jackals_cold",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep_stage.iron_jackals_cold",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player's reputation with Iron Jackals has dropped into hostile territory. Iron Jackals members are now guarded, withhold information, refuse favors, and may actively work against the player's interests."
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "compound_academy_republic_sync": {
+    "name": "compound_academy_republic_sync",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "The player has just made a significant contribution to or caused notable harm to the Relstaris Academy — completing research, aiding students, or damaging academic resources"
+      },
+      {
+        "type": "read-number",
+        "key": "rep.relstaris_academy",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.starian_republic",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "The Academy's institutional weight carries Republic influence. The player's academic reputation is quietly opening doors in civic circles."
+      }
+    ],
+    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"compound_academy_republic_sync\"]!==undefined&&_tk-_cd[\"compound_academy_republic_sync\"]<3){skip=true;}else{_cd[\"compound_academy_republic_sync\"]=_tk;storage.cooldown=_cd;}}"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "quest_unlock_dustfall_the_yard_protection_debt": {
+    "name": "quest_unlock_dustfall_the_yard_protection_debt",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Long Shot"
+      },
+      {
+        "type": "read-number",
+        "key": "city.dustfall",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "quest-status",
+        "questId": "Dustfall — The Yard Protection Debt",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "The Iron Jackals",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Della Vossik or Sennra Sol has told the player in person about the Iron Jackals' protection demand on the Vossik crew and asked for help seating it at the Dispute Table."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At The Long Shot, Della Vossik can offer this work during a direct conversation: Bring the Vossik protection debt to a settlement at the Dispute Table that Kaedra Vossan, Ralven Nox and Della Vossik each acknowledge and that Sennra Sol records. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Dustfall — The Yard Protection Debt"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.dustfall_the_yard_protection_debt",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.dustfall_the_yard_protection_debt'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.dustfall_the_yard_protection_debt'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.dustfall_the_yard_protection_debt',operator:'set',value:_d});}}}"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "intro_syla_volen_to_cynar_volen": {
+    "name": "intro_syla_volen_to_cynar_volen",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Syla Volen",
+        "operator": "greaterThanOrEqual",
+        "value": 41
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.intro_syla_volen_to_cynar_volen",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Hollow Ring"
+      },
+      {
+        "type": "story",
+        "query": "The player is currently interacting with or near Syla Volen in a conversational context"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Cynar Volen",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Syla Volen mentions Cynar Volen — someone the player should know. This is a genuine introduction, not a plot device."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.intro_syla_volen_to_cynar_volen",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

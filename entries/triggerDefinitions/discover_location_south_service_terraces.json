@@ -1,0 +1,37 @@
+{
+  "discover_location_south_service_terraces": {
+    "name": "discover_location_south_service_terraces",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "South Service Terraces"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_south_service_terraces",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "South Service Terraces",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found South Service Terraces for the first time. Stepped residential terraces housing the gate, market, cargo, maintenance and service workers who keep Relstaris moving while remaining nearly invisible in formal accounts of the city. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_south_service_terraces",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

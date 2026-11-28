@@ -1,0 +1,16 @@
+{
+  "Species health: scheduler": {
+    "name": "Species health: scheduler",
+    "scope": "player",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      }
+    ],
+    "script": "(function(){\nvar D={Starian:5,Elyri:3,Olyth:2,Human:1,Kharai:1},B=[1,2,4,8,16,32,64,128,256],P='[Species health capacity] ';\nvar lv=check({type:'player-level'})||{},tr=check({type:'player-traits'})||{},need=[],sig=null,same=true,n,i;\nfunction full(sp,l){var v=D[sp]*(Math.min(Math.max(l,1),100)-1),f=[];for(i=0;i<B.length;i++)f.push({type:'player-traits',operator:(v&B[i])?'add':'remove',value:P+B[i],target:'satisfyingPlayers'});return f;}\nfor(n in lv){var t=tr[n]||[],sp=null,s;for(s in D)if(t.indexOf(s)>=0){sp=s;break;}\nvar a=[],r=[];if(sp){var v=D[sp]*(Math.min(Math.max(lv[n],1),100)-1);for(i=0;i<B.length;i++){var h=t.indexOf(P+B[i])>=0,w=(v&B[i])>0;if(w&&!h)a.push(B[i]);if(!w&&h)r.push(B[i]);}}\nvar g=a.join()+'|'+r.join();if(sig===null)sig=g;else if(g!==sig)same=false;if(a.length||r.length)need.push({sp:sp,l:lv[n],a:a,r:r});}\nif(!need.length){skip=true;return;}\nif(same){var x=need[0];for(i=0;i<x.a.length;i++)effects.push({type:'player-traits',operator:'add',value:P+x.a[i],target:'satisfyingPlayers'});for(i=0;i<x.r.length;i++)effects.push({type:'player-traits',operator:'remove',value:P+x.r[i],target:'satisfyingPlayers'});return;}\nskip=true;var done={};for(i=0;i<need.length;i++){var q=need[i],k='Species health worker: '+q.sp;if(done[q.sp]||!triggers[k])continue;done[q.sp]=1;\nvar c=triggers[k].conditions;c[1].value=q.l;c[2].value=q.l;triggers[k].effects=full(q.sp,q.l);}\n})();",
+    "effects": []
+  }
+}

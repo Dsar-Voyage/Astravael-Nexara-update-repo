@@ -1,0 +1,47 @@
+{
+  "npc_gate_rhex_vaereth": {
+    "name": "npc_gate_rhex_vaereth",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Dustfall Residential Rows"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_rhex_vaereth",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.dustfall",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Dustfall Residential Rows where they could plausibly encounter Rhex Vaereth — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Rhex Vaereth",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Rhex Vaereth of The Black Pennant. Introduce them properly: appearance, manner, what makes them distinctive. Rhex Vaereth treats the player as a stranger who has earned enough standing in Dustfall to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_rhex_vaereth",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

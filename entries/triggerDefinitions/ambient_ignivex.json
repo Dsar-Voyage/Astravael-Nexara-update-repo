@@ -1,0 +1,29 @@
+{
+  "ambient_ignivex": {
+    "name": "ambient_ignivex",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Ignivex Lunar Gate"
+      },
+      {
+        "type": "story",
+        "query": "The player is arriving in, entering, or first exploring Ignivex and the scene has not yet established the city's atmosphere"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Set the atmosphere of Ignivex: volcanic, industrial, independent. The Cooling Steps descend from the Lunar Gate toward the Cinderline and the Kiln Slope. Heat rises from below and the air carries forge-smoke and mineral dust. Volen dark red and iron-grey is the dominant color. The Volen Compound is the city's center of gravity — Cynar Volen's authority is practical, not inherited. The Festival Kiln's terraces are visible, the Red Forges glow at the Forgelight, and the border with Quilrath's reach is a constant presence in conversation and posture. Ignivex builds, defends, and does not ask permission. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
+      }
+    ]
+  }
+}

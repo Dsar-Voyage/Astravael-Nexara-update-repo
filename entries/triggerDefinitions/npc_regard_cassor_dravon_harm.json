@@ -1,0 +1,35 @@
+{
+  "npc_regard_cassor_dravon_harm": {
+    "name": "npc_regard_cassor_dravon_harm",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\bCassor\\b"
+      },
+      {
+        "type": "story",
+        "query": "The player has just wronged Cassor Dravon — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Cassor Dravon knows it happened"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Dravon Compound"
+      }
+    ],
+    "effects": [
+      {
+        "type": "npc-relationship",
+        "npc": "Cassor Dravon",
+        "operator": "subtract",
+        "value": 3
+      }
+    ]
+  }
+}

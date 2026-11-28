@@ -1,0 +1,47 @@
+{
+  "npc_gate_cassian_genesis": {
+    "name": "npc_gate_cassian_genesis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Crucible Yard"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_cassian_genesis",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.ignivex",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at The Crucible Yard where they could plausibly encounter Cassian Genesis — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Cassian Genesis",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Cassian Genesis of House Genesis. Introduce them properly: appearance, manner, what makes them distinctive. Cassian Genesis treats the player as a stranger who has earned enough standing in Ignivex to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_cassian_genesis",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

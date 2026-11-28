@@ -1,0 +1,127 @@
+{
+  "Merchant Row": {
+    "name": "Merchant Row",
+    "region": "Hauler's Row",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "The residential face of Helvyra's commerce culture, a mid-level district of handsome stepped terraces where trade families live above their business relationships, mixed with the city's guest houses. Entry halls carry route-boards because visitors check departures before breakfast. Comfortable without being grand: this is prosperity, not aristocracy. It is a walk from the First Terrace, so a guest can be at the Waypoint or the market before the boards have finished their first refresh of the day. The terraces are pale composite and rope-tan with private frontages and doors opening onto the street, stepped so that every house has its own approach and its own view down the slope. Guests are in constant rotation, factors and buyers and house representatives not important enough for the Estate, and business is conducted at dinner as often as at a counter. There is no single authority here: private households and guest-house keepers run their own affairs and the district's discipline is entirely reputational. Corsair guest overflow lands here when the Estate is full, which regularly puts house representatives in the same breakfast room as the people they are negotiating against. The social bridge between the working city and the high terrace runs through these streets, and everyone living on them knows it.",
+    "hiddenInfo": "Guest-house keepers know their regulars' schedules better than the regulars do, and one current guest's movements do not match the manifest they arrived on. The district's whole economy runs on hospitality as an instrument: the Dinner Tables produce agreements with no minutes and no seals, held together by the expectation that they will hold, which makes a withdrawn invitation a genuine commercial weapon. The Caelrix Courier Office is here because clients stay next door, and private commissions taken at this office would be conspicuous if booked through the Waypoint's dispatch room, so the sensitive work goes through the Row. Corsair guest overflow lands here when the Estate is full, which regularly puts house representatives in the same breakfast room as the people they are negotiating against. A trade family in trouble is visible here long before it is legally visible: frontages stop having guests waiting outside them, and the street reads that immediately.",
+    "areas": {
+      "Guest House Row": {
+        "description": "A stepped street of guest houses catering to factors, buyers and house representatives not important enough for the Estate. Entry halls carry live route-boards and breakfast is served around departure times. Keepers know their regulars' schedules better than the regulars do, and notice when one stops matching. The houses are close-built and well kept, each with a lit frontage, a keeper's desk inside the door and a hall arranged so arrivals and departures do not collide. Breakfast runs early and long, and a guest can sit down opposite a stranger and be doing business by the time the plates are cleared, which is why the tables are shared.",
+        "paths": [
+          "Row Landing Steps",
+          "The Dinner Tables",
+          "Trade Family Terraces"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b10ec562-7e33-4faa-a2d7-1da6fcec4999.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Trade Family Terraces": {
+        "description": "Private frontages in pale composite and rope-tan, generations of the same families living above their business relationships. Doors open onto the street rather than onto courtyards, which is the district's entire social theory. A family's standing can be read from how often its frontage has guests waiting outside it. The frontages step along the slope, plain-faced, with lamps kept lit at the door and route-boards visible through the hall windows. Households are large and mixed, several generations and the business under one roof. Nothing is ostentatious, and the money shows only in maintenance, which is why a frontage that stops being repaired is read at once.",
+        "paths": [
+          "Guest House Row",
+          "Row Landing Steps",
+          "The Dinner Tables"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1878de3-8282-4b77-a024-1ca095e979f3.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "The Dinner Tables": {
+        "description": "The district's real institution: informal negotiation over dinner, in private dining rooms and at family tables where a deal is reached before the plates are cleared. No minutes, no seals, and an expectation that what was agreed will hold. Hospitality here is a currency, and it can be spent against someone. Physically it is a scatter of private dining rooms in the guest houses and family tables in the terraces, lit warm and unhurried and arranged so that six people can hear each other without anyone raising a voice. The food is good and deliberately not impressive. An invitation carries an obligation, and a withdrawn one carries a message.",
+        "paths": [
+          "Caelrix Courier Office",
+          "Guest House Row",
+          "Trade Family Terraces"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/50455e62-472b-4cbc-9f68-e6f300ec0840.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Caelrix Courier Office": {
+        "description": "The Caelrix firm's premises, sited here because couriers live where routes meet and clients stay in the houses next door. A dispatch board, sealed-pouch storage, and a flight frontage for departures. Private commissions are taken here that would be conspicuous if booked at the Waypoint's dispatch room. The office is a working frontage with a counter, storage behind a grille and an open flight ledge above the street, and couriers come and go at all hours without disturbing the district, which is part of why it is tolerated in it. Clients walk over from the houses next door rather than crossing the city to do business.",
+        "paths": [
+          "Row Landing Steps",
+          "The Dinner Tables"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/21438251-336a-49fd-8aae-3c4c2db5d694.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Row Landing Steps": {
+        "description": "Broad steps and a small landing apron where fliers set down and walk the last stretch, because arriving at a frontage directly is considered rude. Luggage handlers wait at the bottom. It is the district's front door and the place where a visitor's standing is first and most informally assessed. The steps are broad pale composite with a rail and lamps at the turns, kept clean because they are the first thing anybody sees. The handlers know most of the regulars by sight. Walking up is the polite form even for people who could fly to the door, and declining to walk is noticed. The apron at the top is small enough that two parties arriving at once have to acknowledge each other, which the district considers a feature.",
+        "paths": [
+          "Caelrix Courier Office",
+          "Guest House Row",
+          "Trade Family Terraces"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/52dbcae4-152e-412e-a7e1-5bbef6e61070.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": -167,
+    "y": 120,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/99e1529b-780c-4898-8f67-3bf7d5555164.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

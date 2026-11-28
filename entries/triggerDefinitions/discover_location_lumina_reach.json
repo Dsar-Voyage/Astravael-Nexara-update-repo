@@ -1,0 +1,37 @@
+{
+  "discover_location_lumina_reach": {
+    "name": "discover_location_lumina_reach",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Lumina Reach"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_lumina_reach",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Lumina Reach",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found Lumina Reach for the first time. Lumina Reach is Contair's sovereign orbital station, not a city district and not on the surface at all, but a ring structure in orbit above Nexara, reached by a private gate link rather than by any public route. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_lumina_reach",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

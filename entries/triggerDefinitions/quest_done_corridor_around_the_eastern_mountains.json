@@ -1,0 +1,48 @@
+{
+  "quest_done_corridor_around_the_eastern_mountains": {
+    "name": "quest_done_corridor_around_the_eastern_mountains",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Corridor — Around the Eastern Mountains"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 750
+      },
+      {
+        "type": "write-number",
+        "key": "city.dustfall",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.bent_halo",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "write-number",
+        "key": "rep.unbroken_accord",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "What reached the Handoff is on its receipt and nothing more; what was lost on the frontier stays lost unless someone goes back for it. Anyone hurt is in the Care Room or with their own people; anyone captured is with the force that took them. The way the crew went is one way among several, dated the day it was used, and it belongs to nobody."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "event_release_ignivex_hearth_refusal": {
+    "name": "event_release_ignivex_hearth_refusal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "ignivex_hearth_refusal",
+        "operator": "regex",
+        "value": "completed|stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.ignivex_hearth_refusal",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.ignivex_hearth_refusal",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

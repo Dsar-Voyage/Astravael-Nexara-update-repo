@@ -1,0 +1,42 @@
+{
+  "quilrath_grade_default": {
+    "name": "quilrath_grade_default",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "quilrath.grade",
+        "operator": "equals",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "query": "The player is an established resident of Quilrath who lives on the Civic Standing ladder — born into the city or classified into it — not a processed, escorted or unmarked visitor, and no grade has yet been stated for them"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "quilrath"
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}",
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "quilrath.grade",
+        "operator": "set",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "The player stands on the ladder as Grade 3, a Gray: the broad standard mass of the city. Nobody announces it; it is how the queues move for them, which ring gates open, how often the audit comes, which Provision Hall shelf they may use. The people's names for the grades are used on the rows and officially ignored. Do not state a number to the player unless a clerk, a record or an audit says it in the scene."
+      }
+    ]
+  }
+}

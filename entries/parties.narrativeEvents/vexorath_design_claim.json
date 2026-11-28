@@ -1,0 +1,19 @@
+{
+  "vexorath_design_claim": {
+    "title": "The Blueprint That Matched",
+    "beats": "An independent inventor presents a device at the Exchange tables. A Contair fabrication supervisor sees it and claims the design matches a project their team abandoned months ago. The inventor says they developed it independently. Exchange arbitration activates.\n\nBEAT 1 — PRESENTATION: An independent inventor demonstrates a working device at the Exchange's Independent Inventor Tables. The device performs well. A Contair fabrication supervisor in the audience watches the demonstration with increasing recognition and asks to examine the device more closely.\nBEAT 2 — CLAIM: The supervisor states that the core mechanism matches a design their team developed and shelved six months ago. They produce a project reference number. The inventor says they have never seen the Contair project and developed their design from first principles.\nBEAT 3 — ARBITRATION: An Exchange arbitration clerk opens a formal review. Both parties must submit documentation: the Contair project file and the inventor's development notes. The device is placed in Exchange custody during the review. The inventor objects — the device is their livelihood.\nBEAT 4 — EVIDENCE: The Contair project file shows a similar mechanism but different materials and a different application. The inventor's notes show independent development reaching the same solution by a different path. Convergent design is real; proving it is harder than demonstrating it.\nBEAT 5 — PRESSURE: Contair's legal position is strong — precedent favors the documented institutional project. The inventor's position is honest — independent work without access to proprietary files. A Contair junior engineer quietly mentions that the shelved project was known about in general terms outside the team.\nBEAT 6 — OUTCOME: The arbitration clerk issues a preliminary finding. The inventor keeps their device or licenses the mechanism. Contair preserves their claim or accepts convergent development. The Exchange tables remember who was fair.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "event.count.vexorath_design_claim",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The narrative event \"The Blueprint That Matched\" has concluded. Briefly acknowledge the outcome in the next scene transition without replaying beats."
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "quest_done_house_castro_the_offer_that_can_be_refused": {
+    "name": "quest_done_house_castro_the_offer_that_can_be_refused",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "House Castro — The Offer That Can Be Refused"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 190
+      },
+      {
+        "type": "write-number",
+        "key": "city.relstaris",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_castro",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_dravon",
+        "operator": "subtract",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The household's answer is what Lucan Castro acts on, and the house remembers that it was carried straight. If they refused, the Public Aid Office keeps the file open and nobody presses; if they accepted, the help arrives without a Castro name on it, and Cassor Dravon has one more thing to call patronage. The player is known at the compound as someone who can be sent where a Castro cannot go, which is trust, not a post."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "event_start_dustfall_cargo_mystery": {
+    "name": "event_start_dustfall_cargo_mystery",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "dustfall_cargo_mystery",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Dustfall"
+      },
+      {
+        "type": "story",
+        "query": "A cargo shipment arrives in Dustfall and someone discovers the weight does not match the manifest, suggesting tampering or hidden goods in transit"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "dustfall_cargo_mystery"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.dustfall_cargo_mystery",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

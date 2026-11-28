@@ -1,0 +1,36 @@
+{
+  "quest_done_dustfall_marrik_s_invitation": {
+    "name": "quest_done_dustfall_marrik_s_invitation",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Dustfall — Marrik's Invitation"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 80
+      },
+      {
+        "type": "write-number",
+        "key": "city.dustfall",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "story",
+        "instruction": "Marrik Hall remembers what Sev said and who was in the room when he said it. Darven and Mareva hold him to it in their different ways. Tiva Nhalor knows before anyone else outside the family. If Sev accepted, Korrvane knows nothing yet; if he refused, the invitation is a closed thing in the trophy alcove with the rest."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

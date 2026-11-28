@@ -1,0 +1,42 @@
+{
+  "quest_done_house_corsair_three_branches_one_answer": {
+    "name": "quest_done_house_corsair_three_branches_one_answer",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "House Corsair — Three Branches, One Answer"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 1000
+      },
+      {
+        "type": "write-number",
+        "key": "city.helvyra",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_corsair",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "story",
+        "instruction": "Xyren Corsair has one answer where he had three, and the branch that was wrong knows an outsider said so with the family listening. What the house does about the reroute, the escort or the ward-mark is Xyren's decision and is not made here. Varriko still has a loss on record and may still call it a claim. The player is known at the Corsair Estate as someone who can be asked for the truth across all three branches, which the family does not ask of many."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

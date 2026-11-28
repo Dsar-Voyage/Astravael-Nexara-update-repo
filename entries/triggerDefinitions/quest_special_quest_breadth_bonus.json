@@ -1,0 +1,41 @@
+{
+  "quest_special_quest_breadth_bonus": {
+    "name": "quest_special_quest_breadth_bonus",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Relstaris — A Shift at the Civic Desk"
+      },
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Korrvane — Arena Night Crew"
+      },
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Quilrath — A Day at the Permit Counter"
+      },
+      {
+        "type": "read-number",
+        "key": "rep.starian_republic",
+        "operator": "lessThan",
+        "value": 30
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.starian_republic",
+        "operator": "add",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "instruction": "The player has completed service work in three major Republic cities — Relstaris, Korrvane, and Quilrath. The Starian Republic values citizens who serve beyond their home district. A formal commendation is entered into Republic records."
+      }
+    ]
+  }
+}

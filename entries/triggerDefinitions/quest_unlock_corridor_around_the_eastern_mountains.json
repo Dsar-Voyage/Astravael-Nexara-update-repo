@@ -1,0 +1,52 @@
+{
+  "quest_unlock_corridor_around_the_eastern_mountains": {
+    "name": "quest_unlock_corridor_around_the_eastern_mountains",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The North Routehead"
+      },
+      {
+        "type": "read-number",
+        "key": "city.dustfall",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "quest-status",
+        "questId": "Corridor — Around the Eastern Mountains",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Corridor — The Manifest That Lies"
+      },
+      {
+        "type": "story",
+        "query": "With the load sealed, Neyra Vey, Saevik Ruun or Brannoc Kest has told the player in play when the run leaves and by what means, and asked whether they are on it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Bent Dock in The North Routehead, Neyra Vey can offer this work during a direct conversation: Get the load from the Crooked Landing across the shared eastern-Ignivex frontier to the Handoff's Receiving Apron, or bring it back, and settle with the crew what the crossing actually cost. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Corridor — Around the Eastern Mountains"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.corridor_around_the_eastern_mountains",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.corridor_around_the_eastern_mountains'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.corridor_around_the_eastern_mountains'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.corridor_around_the_eastern_mountains',operator:'set',value:_d});}}}"
+  }
+}

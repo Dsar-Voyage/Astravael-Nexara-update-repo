@@ -1,0 +1,19 @@
+{
+  "relstaris_feast_hall_incident": {
+    "title": "The Toast That Went Wrong",
+    "beats": "A formal toast at Hadavar's Feast Hall includes a remark about a Genesis competitor's training methods that Sorvina Genesis takes personally. The evening shifts from festive to tense before anyone can pretend it was a compliment.\n\nBEAT 1 — THE TOAST: A guest rises to toast a recent Arena result. The praise is genuine until it reaches the training comparison — calling one method 'refined' in a tone that makes the alternative clear. Sorvina Genesis sets down her glass.\nBEAT 2 — SILENCE: The table near Sorvina goes quiet. She does not raise her voice. She asks the toaster, clearly, to repeat the comparison. 'I want to hear it without the wine.' The toaster realizes what they said and looks for a graceful exit.\nBEAT 3 — DEFENSE: A mutual friend tries to reframe the remark as admiration. Sorvina says admiration does not usually come with a ranking. Someone across the hall laughs nervously. The feast continues around them, louder, as people try to fill the silence.\nBEAT 4 — INVOLVEMENT: Other guests take positions. Some think Sorvina is overreacting. Some think the toaster said what the room was thinking. Ark Genesis is mentioned by name — does he know about this comparison? The answer matters more than the toast.\nBEAT 5 — RESOLUTION: Sorvina offers the toaster a choice: apologize to the method, not to her, or explain the ranking to the competitors who train under it. The toaster can accept the correction or defend the comparison.\nBEAT 6 — AFTERMATH: The feast resumes with the undertone changed. Sorvina leaves or stays depending on the outcome. The comparison will be repeated outside the hall by morning, with or without context.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "event.count.relstaris_feast_hall_incident",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The narrative event \"The Toast That Went Wrong\" has concluded. Briefly acknowledge the outcome in the next scene transition without replaying beats."
+      }
+    ]
+  }
+}

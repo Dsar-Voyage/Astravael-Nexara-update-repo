@@ -1,0 +1,43 @@
+{
+  "gate_discover_dustfall": {
+    "name": "gate_discover_dustfall",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Lunar Gate Yard"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.gate_discover_dustfall",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Lunar Gate Yard",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-number",
+        "key": "gate.dustfall",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player has discovered Lunar Gate Yard in Dustfall. The Lunar Gate Yard — Dustfall's connection to the wider world: a patched, dust-scored gate with confirmed links to Relstaris, Ignivex, and Helvyra. The yard is open plated ground bounded by salvaged structures, scoured by desert wind. Not pretty, but it works. This gate is now available as a fast travel point."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.gate_discover_dustfall",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

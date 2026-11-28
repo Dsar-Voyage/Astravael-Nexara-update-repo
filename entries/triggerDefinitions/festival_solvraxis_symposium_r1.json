@@ -1,0 +1,41 @@
+{
+  "festival_solvraxis_symposium_r1": {
+    "name": "festival_solvraxis_symposium_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player notices a large-scale academic gathering in Solvraxis — researchers presenting findings, cross-discipline conferences, visiting scholars from other cities, or formal symposium activities"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "city.solvraxis",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "read-number",
+        "key": "rep.relstaris_academy",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The Grand Symposium at Solvraxis. Researchers from across the Academy network gather to present findings, debate theories, and establish the next cycle's research priorities. Visiting scholars from Relstaris bring Republic funding perspectives. The event draws attention from every faction with an interest in knowledge — which is all of them. Public lectures run alongside closed sessions, and the hallway conversations between presentations are where the real intellectual alliances form."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Castro\\ Heights|The\\ Academy\\ Sprawl|The\\ Archive\\ Quarter|The\\ Forest\\ Gate|Glowroot\\ Deep|The\\ Low\\ Shelf|The\\ Worked\\ Clearing)$').test(_rg)){skip=true;}"
+  }
+}

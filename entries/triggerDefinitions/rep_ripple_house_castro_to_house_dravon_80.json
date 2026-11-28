@@ -1,0 +1,38 @@
+{
+  "rep_ripple_house_castro_to_house_dravon_80": {
+    "name": "rep_ripple_house_castro_to_house_dravon_80",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.house_castro",
+        "operator": "greaterThanOrEqual",
+        "value": 80
+      },
+      {
+        "type": "read-number",
+        "key": "ripple.house_castro_to_house_dravon_80",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "ripple.house_castro_to_house_dravon_80",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_dravon",
+        "operator": "subtract",
+        "value": 8
+      },
+      {
+        "type": "story",
+        "instruction": "Castro's political maneuvering provokes Dravon's suspicion. The player's dominant position with House Castro is costing them ground with House Dravon. This should color interactions with House Dravon members — not dramatically, but perceptibly."
+      }
+    ]
+  }
+}

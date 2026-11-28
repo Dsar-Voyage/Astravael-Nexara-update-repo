@@ -1,0 +1,19 @@
+{
+  "pulse_memory_520": {
+    "name": "pulse_memory_520",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "equals",
+        "value": 520
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "A memory beat: a thread the player left open is quietly closed by other people, and the closing is visible where the player is. No failure entry unless a quest was actually accepted and abandoned."
+      }
+    ]
+  }
+}

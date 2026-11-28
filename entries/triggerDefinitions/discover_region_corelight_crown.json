@@ -1,0 +1,37 @@
+{
+  "discover_region_corelight_crown": {
+    "name": "discover_region_corelight_crown",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "Corelight Crown"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_corelight_crown",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Corelight Crown",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered Corelight Crown for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Relstaris."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_corelight_crown",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

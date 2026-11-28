@@ -1,0 +1,38 @@
+{
+  "event_echo_dustfall_longburn_route_hazard": {
+    "name": "event_echo_dustfall_longburn_route_hazard",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "dustfall_longburn_route_hazard",
+        "operator": "regex",
+        "value": "completed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.dustfall_longburn_route_hazard",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.dustfall_longburn_route_hazard",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "The Longburn storm has passed down the beacon line. Losses on the route are real and counted by the Vhaldrins at the Route Marker Post; the route reopens on their word. Sand is still in everything for days."
+      }
+    ]
+  }
+}

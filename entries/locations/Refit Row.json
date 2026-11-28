@@ -1,0 +1,438 @@
+{
+  "Refit Row": {
+    "name": "Refit Row",
+    "region": "Refit Strip",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "Refit Row is Dustfall's repair, salvage and modification district, anchored by Halvora Orvantis's bench and Korrik Caelthorn's Bolt n Break. It runs as a working lane of open frontage, gantried yards and roofed bays built from cargo modules, alien metal, old stone and reinforced glass, lit by work lamps and cutting light under hard desert daylight, with the dust kept down by hosing that nobody can quite justify. Weapons work, armour refitting, drone repair and salvage identification happen alongside the Iron Jackals' Vossan Yard compound and quieter specialist shops. The technology is not crude: advanced Contair and Starian hardware is opened, tested and rebuilt here by people working around missing parts rather than missing knowledge, and the constraint is always compatibility, cost and what the last shipment actually contained. Households come for domestic systems as often as crews come for weapons, apprentices are taught on the floor, and families live above several of the working yards. It is loud, inventive, indispensable and home to the settlement's least defensible interpretation of safety standards.\n\nWork on offer here: Dustfall — Patch It Before Dark; Trade — Parts That Can Take the Heat (ask Halvora Orvantis).",
+    "hiddenInfo": "The Row's technical knowledge is its real asset and its real exposure. Halvora can identify Dravon integration hidden inside modified Contair gear, which makes her bench the place where a supply theft turns into a political problem. Sura Venn, working behind the Dead Signal Bay, removes trackers and strips serial markers; she has recently pulled a device that reports to somebody other than Dravon, meaning a second party has learned the same control architecture. She insists she was a technician rather than an enforcer, and refugees point out that the systems she maintained still confined people. Korrik may have bought a component matching the missing Corsair manifest without realising it. The Iron Jackals may be auctioning stolen parts in complete good faith, and Kaedra Vossan's protection of local families is real at the same time as the debts it creates. Iven Torris's finds arrive here mislabelled often enough that Halvora audits everything he brings. Refit Row refers domestic work to Pella Mox and customers to Hana and Velan Pelorr's business, whose home and workshop stand in Dustfall Residential Rows; the Row contains no second Pelorr Stack.",
+    "areas": {
+      "Halvora's Main Bench": {
+        "description": "The district's centre of competence: a long illuminated bench with diagnostic gear, fine tooling and components sorted by a system only Halvora fully understands. The bay around it is clean by Refit Row standards, sealed against blown grit, and quiet enough to hear a fault before seeing it. She takes the work nobody else can do and refuses the work nobody should, and she says which is which in front of the customer. Gate parts, damaged field armour, questionable salvage and household systems all reach this bench, and the queue is ordered by consequence rather than by payment. Apprentices stand at her shoulder and are made to explain what they are looking at. Her verdict on a questionable part is treated in Dustfall as close to proof.",
+        "paths": [
+          "Bolt n Break",
+          "Salvage Identification Stall",
+          "Drone Repair Cage",
+          "Armor Refit Platform",
+          "Contair Parts Lockers",
+          "Dravon Component Bin",
+          "Vossan Yard",
+          "Mox Patchworks"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3e536e1-8a88-4bdb-abe2-84c200ff1877.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Bolt n Break": {
+        "description": "Korrik Caelthorn's weapons modification shop, where the walls are hung with test pieces and the tolerances are described as guidelines. The shop is a roofed bay open at the front, its benches buried under converters, dampeners, housings and half-finished ideas, and the noise coming out of it is a fair warning of what goes on inside. Custom work is fast, inventive and occasionally alarming, and he argues about the distinction between what can be repaired safely and what can merely be repaired. Customers are told the risk, loudly, and sign nothing. Stock is Refit Row salvage and whatever a customer brings in; certified and Masterwork weapons come from the Vexorath Exchange, and he says so. Korrik regards Pella Mox's refusal to modify weapons as a tragic waste of a genuinely good technician.",
+        "paths": [
+          "Halvora's Main Bench",
+          "Armor Refit Platform",
+          "Test-Fire Barrier"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/81b1be05-6f9b-45b3-a0b4-fd5c008363a5.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Salvage Identification Stall": {
+        "description": "An open stall where recovered parts are checked against known designs, markings and failure patterns before anyone pays for them. It is a counter under a shade hood with reference material, a test feed and a set of scales, positioned where the whole lane can watch a verdict being delivered. Sellers bring in wreckage by the crate and leave with a verdict they may not like. A current Dravon mark does not prove who built a thing, and a stripped marking does not prove theft, so the stall works from wear, design and failure rather than from stories. Disputes over identification are common and are settled by test rather than argument.",
+        "paths": [
+          "Halvora's Main Bench",
+          "Dravon Component Bin",
+          "Vossan Yard",
+          "Contair Parts Lockers"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c1f1620-de9c-4173-bb28-992560327996.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Drone Repair Cage": {
+        "description": "A meshed enclosure where survey, hauling and observation drones are stripped, repaired and flight-tested without endangering the street. The mesh runs floor to roof on a welded frame, patched where test flights have found the weak panels, and the light inside is flat and bright enough to work a fine joint under. Rotor wash kicks the dust into standing spirals, and anyone standing at the door gets a share of it. Work here is ordinary as often as not: a household's survey unit, a hauler's lifting drone, a shop's stock counter brought in with a seized bearing, an apprentice's first rebuild flown badly and brought back sheepishly. Units brought in with their identifiers removed are worked on at a higher price and a recorded note.",
+        "paths": [
+          "Halvora's Main Bench",
+          "Test-Fire Barrier",
+          "Contair Parts Lockers"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab3a3b2f-a195-49f4-aa4d-a6218c9ce701.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Armor Refit Platform": {
+        "description": "A raised platform with adjustable supports where personal armour is fitted, resized and repaired to actual bodies rather than assumed ones. Customers stand in the supports while plating is checked for balance, clearance and the points where a repair has stiffened something that should flex. Flight clearance and load balance matter more here than appearance, and the technicians will refuse a fit that looks better than it moves. Growing children are brought in for resizing as routinely as crews are refitted after damage. The plating racks are a museum of house patterns cut down and reissued to people with no house left.",
+        "paths": [
+          "Halvora's Main Bench",
+          "Bolt n Break",
+          "Test-Fire Barrier"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4144e554-297b-4ee7-ae26-88a8b2f1569e.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Contair Parts Lockers": {
+        "description": "Secured lockers of Contair-manufactured components, sorted by generation and compatibility, since Dustfall's infrastructure runs on hardware that has no local supplier. The lockers are a wall of salvaged cabinets refaced in matching plate, each drawer labelled by hand, standing in the coolest and driest corner the bay can offer. Nothing here is new. Every item carries its known history on a tag, including what it was pulled from and whether it has already been repaired once. Halvora keeps the key list short and the inventory accurate, because a wrong entry here strands somebody's home systems for a month.",
+        "paths": [
+          "Halvora's Main Bench",
+          "Salvage Identification Stall",
+          "Drone Repair Cage",
+          "The Dead Signal Bay"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/388e7539-63c5-49a2-aa74-2ac1b3b7e022.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Dravon Component Bin": {
+        "description": "A quarantined bin for recovered Dravon hardware awaiting identification, stripping or destruction. It is a heavy open-topped container set apart from the working benches, marked in paint rather than in any official notation, with a lid that is supposed to stay closed. Some of it is ordinary infrastructure; some of it is control equipment nobody wants reconnected. Inferior components turn up hidden inside better housings often enough that anything arriving in good condition is opened before it is believed. The bin is checked by more people than have any business checking it, and Halvora has stopped pretending otherwise.",
+        "paths": [
+          "Halvora's Main Bench",
+          "Salvage Identification Stall",
+          "The Dead Signal Bay"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/68a62732-6558-460c-b352-7334f3096899.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Test-Fire Barrier": {
+        "description": "A heaped berm of packed rock and salvage plate backing a short firing lane where modified weapons and repaired drives are proved. The berm is rebuilt after anything that takes a serious bite out of it, and the material going into it has come from three different structures that failed somewhere else first. The barrier has absorbed more than its designers intended, and the plate facing it is dished and silvered where it has been struck. Testing is announced by shouting rather than by any system, and the lane is cleared by whoever is nearest and loudest. Apprentices are made to watch a full test before they are allowed to run one. Bystanders stand behind a painted line that has been repainted further back twice.",
+        "paths": [
+          "Bolt n Break",
+          "Drone Repair Cage",
+          "Armor Refit Platform"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a6bd64b-fc21-4840-90ef-a56e6dc36a07.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Mox Patchworks": {
+        "description": "Pella Mox's low-cost domestic systems shop with her family's back rooms behind the counter: household power cells, heaters, water units, doors and child-safe equipment. The front is a plain counter and a wall of tested spares; the workshop behind it smells of hot insulation, and a door at the rear stands open onto rooms where a meal is usually in progress. She refuses weapon work and charges criminals extra when they pretend weapon damage came from a household fault. Most of her trade is collectors, seals and failed heating elements brought in by people who cannot afford to be without them for long. The shop is honest, affordable and permanently busy.",
+        "paths": [
+          "Halvora's Main Bench",
+          "The Dead Signal Bay"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a7f4999-a2dc-4160-8b24-816a4cbb00b1.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "The Dead Signal Bay": {
+        "description": "Sura Venn's concealed tracking-removal and signal-suppression workshop, with a sealed room behind the service bay where she lives. From the lane it reads as a closed service frontage; inside, it is shielded, quiet and equipped to a standard that sits oddly beside the rest of the district. Devices are removed, remote locks disabled and serial markers stripped, with the client present and told what is being taken out of them or their equipment. She insists she was a technician rather than an enforcer, and refugees point out that the systems she maintained still confined people. Tessik sends clients here without using her name, and Halvora audits every job that leaves the bay.",
+        "paths": [
+          "Mox Patchworks",
+          "Contair Parts Lockers",
+          "Dravon Component Bin"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11841e87-07f8-4150-85f2-32e523a95875.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Vossan Yard": {
+        "description": "The Iron Jackals' layered salvage compound: a walled, gantried yard that is simultaneously a business, a neighbourhood and a home. The wall is patchwork hull plate and structural offcuts, the gantries carry cutting light over stacked wreckage, and cargo homes rise along the inner face with laundry lines and painted doors. Kaedra Vossan runs processing, auctions and heavy hauling from here, along with protection arrangements that are genuinely protective and genuinely expensive. The Jackals are embedded residents rather than outside raiders, which is why a neighbour can be shielded and indebted by the same arrangement. Work runs in shifts, children cut through the yard on their way to lessons, and meals come out of the compound kitchen at fixed hours. Families live above the working floor.",
+        "paths": [
+          "Halvora's Main Bench",
+          "Salvage Identification Stall",
+          "Main Salvage Floor",
+          "Jackal Auction Rail",
+          "South Scrapwall Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69b8c0bd-5ce1-4821-8f42-e7603f6c9d5e.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Main Salvage Floor": {
+        "description": "The open working floor where wreckage is cut down, sorted and graded under salvage gantries. Cutting light throws hard shadows across stacked hulls and stripped housings, and the noise is constant enough that people speak in the gaps rather than over it. The ground is compacted metal dust that turns to a fine grey slick when anyone hoses it. Jackals work it in shifts, sorting by material, by compatibility and by what Halvora's stall is likely to certify, with apprentices learning cuts on the least valuable pieces. Protective gear is worn properly here, which is not universally true of Refit Row. A hauler arriving at an odd hour is the compound's most reliable sign that something has happened on a route.",
+        "paths": [
+          "Vossan Yard",
+          "Jackal Auction Rail",
+          "Ralven's Ledger Room",
+          "Locked Component Cage",
+          "Orenik's Training Corner",
+          "Rooftop Lookout Walk",
+          "Messa's Kitchen"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ba6d266d-e309-4abf-bc48-d7527d27253c.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Jackal Auction Rail": {
+        "description": "A railed lane where graded salvage is called and sold to Dustfall's technicians, crews and households. Lots are laid out along the rail under shade sheet, tagged by grade, and walked by buyers before the calling starts, with a power feed at one end for anyone who insists on testing before bidding. Bidding is fast, loud and largely honest, settled in credits or against standing accounts, and the occasional lot goes to a household at a price everyone present understands to be a favour. The crowd is half business and half entertainment, and the running commentary from the rail is part of what people come for. It is also where stolen components can enter local circulation without a single person in the chain knowing they are handling someone else's manifest.",
+        "paths": [
+          "Vossan Yard",
+          "Main Salvage Floor",
+          "Ralven's Ledger Room",
+          "South Scrapwall Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/117a34b6-6ae2-4650-b0ab-3d2a75af41ee.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Messa's Kitchen": {
+        "description": "Messa Taar's compound kitchen, feeding Jackals, their families and anyone she has decided is owed a meal. It is a long room of well-used cooking equipment, preservation units and a serving counter, opening onto tables that fill and empty through the day, and it is the warmest and least dusty space in the yard. Her informal food and shelter agreement with the Nhalor household runs out of this room, carried across by whoever is going that way. Children are fed first, argued with, and sent out again. She also works communal sessions at the Dustfall Meal Yard, and refuses to let either obligation swallow the other.",
+        "paths": [
+          "Family Cargo Homes",
+          "Orenik's Training Corner",
+          "Main Salvage Floor"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/121e3bc3-0fdf-4171-aa0f-428263d74b71.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Ralven's Ledger Room": {
+        "description": "Ralven Nox's accounts room, where protection payments, salvage shares and outstanding debts are tracked with uncomfortable precision. It is a small sealed room off the working floor, quiet by design, with a desk, a secure terminal and a chair for whoever has been asked to come in and explain themselves. He trades debt information with Tessik Luxaryn while withholding names, a distinction he considers principled. Households come here to renegotiate rather than to default, and he is more willing to restructure than his reputation suggests. The room's numbers are the Jackals' real weapon and everyone in the yard knows it.",
+        "paths": [
+          "Main Salvage Floor",
+          "Jackal Auction Rail",
+          "Locked Component Cage"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9f58c6ab-7acf-428b-a51a-e9e9207402a0.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Rooftop Lookout Walk": {
+        "description": "A railed walkway across the compound roofs with sightlines over Refit Row and out toward the perimeter. It is welded grating and salvaged rail bolted across module tops, with a shade panel at one end that is always occupied and a set of optics clamped to the rail beside it. It is a watch post, a smoking spot and where arguments go to be had privately. Off-shift Jackals sit along it through the cooler hours, children are chased off it and come back, and someone is always leaning out to shout something down into the yard. From up here the whole district reads as roofs, gantries and collector tanks. In the evening the dust turns the light orange and half the yard ends up leaning on the rail.",
+        "paths": [
+          "Main Salvage Floor",
+          "Family Cargo Homes"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4f8f0cbb-483c-4ff4-8245-39c352f68e52.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Orenik's Training Corner": {
+        "description": "A matted corner where Orenik Sol drills younger Jackals and neighbourhood kids in flight control, falls and basic equipment safety. The mats are salvaged padding, relaid often, under a shade frame that keeps the worst of the daylight off, with a rack of practice equipment against the wall and a water container that is refilled by whoever empties it. Sessions run in the cool hours and anyone's child can join, which is how half the district's parents know him. He works beside Draxen Sol during emergencies and argues with him afterwards about method. Nothing taught here is framed as preparation for gang work, which is a line he defends loudly and in front of the parents.",
+        "paths": [
+          "Main Salvage Floor",
+          "Messa's Kitchen",
+          "Family Cargo Homes"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5874dba1-e053-4d82-a274-945b5b40b9cd.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Family Cargo Homes": {
+        "description": "Stacked cargo modules converted into households, personalised with paint, fabric, tools and salvaged fittings. Access runs by external stair and short flights between roofs, doors carry hand-painted numbers and the odd cut-down house mark, and every unit has a collector on top and a seal somebody is arguing about. Children, elders and off-shift workers live here inside a compound that is also a criminal enterprise. Evenings are ordinary: meals, lessons finished at kitchen tables, somebody's music through a thin wall. Laundry lines cross above a yard where stolen goods are graded, and both facts are simply true at once.",
+        "paths": [
+          "Messa's Kitchen",
+          "Rooftop Lookout Walk",
+          "Orenik's Training Corner"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f9525a08-5443-4a09-84c1-86187c5223b9.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Locked Component Cage": {
+        "description": "The compound's secured cage for high-value salvage held back from open auction: control modules, powered assemblies, anything with markings worth examining. The cage is doubled mesh on a welded frame inside the working floor, lit separately, with its contents logged in Ralven's ledger rather than on any public list. Access runs through Kaedra and Ralven together, and neither will open it alone even when it would be quicker. Items sit here while somebody works out where they came from, who might recognise them and what selling them would start. What sits in here longest is usually what nobody has yet decided how to sell safely.",
+        "paths": [
+          "Main Salvage Floor",
+          "Ralven's Ledger Room"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/293ce183-1af1-47b1-b2f0-ff8c24fff5bf.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "South Scrapwall Court": {
+        "description": "A courtyard against the compound's scrap wall where hauled loads are staged and neighbours come to negotiate protection terms. It is open ground with a shade frame, a weighbridge plate set into the surface and benches along one side where people wait their turn. The wall is a patchwork of hull plate and structural offcuts, welded by three generations of different hands. Conversations here are conducted in the open and in front of witnesses, which suits both sides: the Jackals want their terms heard, and the households want their agreement remembered. It is the compound's public face and deliberately less guarded than it looks.",
+        "paths": [
+          "Vossan Yard",
+          "Jackal Auction Rail"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7e84c579-2d99-4fd8-a8b4-d6b4b7ff1215.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": -148,
+    "y": -32,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe542497-be20-47b5-9345-7eab53f98919.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

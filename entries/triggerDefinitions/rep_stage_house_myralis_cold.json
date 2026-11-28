@@ -1,0 +1,32 @@
+{
+  "rep_stage_house_myralis_cold": {
+    "name": "rep_stage_house_myralis_cold",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.house_myralis",
+        "operator": "lessThanOrEqual",
+        "value": -30
+      },
+      {
+        "type": "read-number",
+        "key": "rep_stage.house_myralis_cold",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep_stage.house_myralis_cold",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player's reputation with House Myralis has dropped into hostile territory. House Myralis members are now guarded, withhold information, refuse favors, and may actively work against the player's interests."
+      }
+    ]
+  }
+}

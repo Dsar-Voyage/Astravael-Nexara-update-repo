@@ -1,0 +1,47 @@
+{
+  "npc_gate_valerius_genesis": {
+    "name": "npc_gate_valerius_genesis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Public Protection District"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_valerius_genesis",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.relstaris",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Public Protection District where they could plausibly encounter Valerius Genesis — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Valerius Genesis",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Valerius Genesis of House Genesis. Introduce them properly: appearance, manner, what makes them distinctive. Valerius Genesis treats the player as a stranger who has earned enough standing in Relstaris to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_valerius_genesis",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

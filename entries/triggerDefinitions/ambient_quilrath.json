@@ -1,0 +1,29 @@
+{
+  "ambient_quilrath": {
+    "name": "ambient_quilrath",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Quilrath"
+      },
+      {
+        "type": "story",
+        "query": "The player is arriving in, entering, or first exploring Quilrath and the scene has not yet established the city's atmosphere"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Set the atmosphere of Quilrath: the polished inner city of the Dravon empire. Black star-glass towers, red command-light grids, and grade markers on every collar and cuff. The Ascendant Keep looms above the Black Star Rise. Civic Standing is visible — people carry their grade in their posture, their access, and their route through the city. Curfew awareness is constant even when curfew is not active. The Ashrings stack below, the Victory Walk displays official postings, and compliance officers move through the population without drawing attention. The city is beautiful, controlled, and watching. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
+      }
+    ]
+  }
+}

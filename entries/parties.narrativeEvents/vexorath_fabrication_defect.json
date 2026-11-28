@@ -1,0 +1,19 @@
+{
+  "vexorath_fabrication_defect": {
+    "title": "The Silent Flaw",
+    "beats": "Drexan Contair catches a defect in the Fabrication Yards: a production line has been outputting components with a tolerance error too subtle for standard inspection. The defective batch is already in the supply chain — some shipped to Helvyra for gate calibration, some to the Vexorath Exchange for open sale. Stage it: Drexan at the Fabrication Yards pulling the line and tracing the error, Rezulith Contair at her workshop taking the failure personally because Contair quality is her name, Paul Thovex reviewing the fabrication logs for signs the error was introduced deliberately, Lumina Minor at the Exchange flagging the sold units and dealing with buyers who already installed them, Solanis Contair on Lumina Reach running remote diagnostics on the Helvyra-bound shipment. The defect may be mechanical wear, sabotage, or a design flaw nobody caught. The player can help trace the defective units, investigate the cause, assist with the recall, or follow the Helvyra shipment. The event is complete when the defective components are accounted for and the production line fault is identified.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.vexorath",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The fabrication line is corrected and the recall is underway. Contair's quality reputation took a hit and Rezulith will not forget it. Drexan's vigilance prevented worse."
+      }
+    ]
+  }
+}

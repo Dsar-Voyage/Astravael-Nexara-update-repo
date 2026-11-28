@@ -1,0 +1,169 @@
+{
+  "The Gate Plazas": {
+    "name": "The Gate Plazas",
+    "region": "The Arena Bowl",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "Korrvane is too large for a single gate hub, so its Lunar Gates are distributed across upper, middle and lower elevations as a linked set of plazas. Each sorts a different kind of traveler, from invited Genesis traffic at the top to newcomers, non-fliers and heavy cargo at the bottom. The tone is busy, layered and precise, civic rather than militarized. The plazas are wide decks of heavy stone with bronze-black trim, built to absorb arrivals from the air and the ground at once, and each is ringed with directional lighting that sorts departing traffic before it reaches a live lane. Nothing resembling a challenge is permitted in gate approach airspace, and that rule is one of the few every district enforces identically. Contair personnel maintain the calibration and transit systems on a standing arrangement with the city, and they have opinions about the amount of impact damage Korrvane files under normal wear. Around the arrival cycles the plazas fill with porters, guides, house attendants meeting a representative, Corsair operators collecting sealed cargo and families waiting for someone who should have come through by now. Traffic swells and contracts with the bracket, overflow structure appears and goes dark again, and between cycles the decks are quiet enough to hear the banner lines working.",
+    "hiddenInfo": "The plazas are where Korrvane's self-image meets everyone else's expectations, and the friction is constant. Contair personnel maintain gate calibration and transit systems, and they are regularly exasperated by how much impact damage this city files under normal wear; the maintenance relationship runs through Tacitus's office and is more politically delicate than the technicians would like. Traveler sorting has its own quiet judgments, since routing someone to the Upper rather than the Mid plaza is a statement about their standing. Tournament Day Overflow platforms come online for major brackets and go dark again, which makes them a convenient place to arrive without joining the main record of the day. Corsair shipment lockers hold tournament goods and commercial deliveries under seal, and cargo problems here have a way of becoming everyone's problem by evening. Visitors who skip the orientation deck and walk straight into an active flight lane are a recurring source of both civic incident reports and local comedy.",
+    "areas": {
+      "Upper Gate Plaza": {
+        "description": "The highest of the gate plazas, serving elevated districts, invited Genesis traffic, officials and high-altitude routes. Etiquette here is formal and arrivals clear the pad quickly; lingering marks an arrival as someone who does not belong. Attendants work in small numbers because the traffic is expected to know the procedure, escorts wait at the edge for anyone bound for restricted airspace, and the onward routes are announced rather than explained. The wind is harder at this elevation and the banner lines are shorter for it. The plaza's finish is dark stone and bronze trim, kept immaculate against the wind.",
+        "paths": [
+          "Mid Gate Plaza",
+          "Contair Maintenance Alcove",
+          "Tournament Day Overflow"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4de98f97-c463-42c1-9d53-ccab8a3d11a6.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Mid Gate Plaza": {
+        "description": "The busiest of the three, handling the greatest volume of commerce, workers, tournament visitors and district transfers. Arrivals are sorted into onward routes by attendants working from live traffic displays. Cargo frames come off the pads on handling rigs while foot traffic is held behind marked lines, and the launch bands at the plaza edge are staggered so departures do not stack up into the transit lanes. Stalls around the perimeter sell food, transit necessities and nothing that takes long to buy. Regular commuters have worked out which corner of the deck clears fastest and defend the knowledge jealously. It runs at a steady roar from early shift through late evening and never quite empties.",
+        "paths": [
+          "Upper Gate Plaza",
+          "Lower Gate Plaza",
+          "Tournament Day Overflow",
+          "Corsair Shipment Lockers",
+          "Contair Maintenance Alcove"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1259cc7a-2f6d-4e95-bfb7-20a16e4b3ab4.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Lower Gate Plaza": {
+        "description": "The ground-level arrival point for newcomers, non-fliers, heavy cargo and travelers who have never seen the city before. It is the widest of the plazas because it has to hold people who stop walking to look up. Ramps lead outward to the ground arrival courts and inward to the lift heads, and the whole deck is laid out so that nobody is required to fly anywhere from it. Cargo is separated from foot traffic by fixed barriers rather than by instruction, because instruction has repeatedly failed. Guides and porters work the edges, and the first lane-safety warning of a visitor's stay is delivered here.",
+        "paths": [
+          "Mid Gate Plaza",
+          "Visitor Orientation Deck",
+          "Corsair Shipment Lockers",
+          "Tournament Day Overflow"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dce8ec72-30c4-4ad4-a0f1-14b493637988.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Tournament Day Overflow": {
+        "description": "Temporary arrival platforms brought online only for major brackets, extending out from the permanent plazas on deployable structure. They absorb crowds that would otherwise jam the main pads, then go dark once the bracket closes. The decking is ribbed storm-metal that sounds hollow underfoot, the lighting is bright and provisional, and the signage is the kind that gets re-lettered every season. Crews assemble and strike the platforms on a schedule set well in advance, and the last inspection before a bracket opens is a genuine source of tension for the people signing it off. Arriving through overflow is fast, anonymous and slightly chaotic.",
+        "paths": [
+          "Upper Gate Plaza",
+          "Mid Gate Plaza",
+          "Lower Gate Plaza",
+          "Visitor Orientation Deck"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15788acb-a0ab-47ae-9165-a1c7293068ef.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Visitor Orientation Deck": {
+        "description": "A staffed deck providing lane maps, challenge rules, lift information, district guidance and blunt warnings about walking into active flight traffic. The displays use symbols first because half the arrivals cannot read local text at speed. Attendants explain that slower traffic keeps to the outer bands, that emergency descent has right-of-way over everything, and that a challenge must be declared and moved into an approved lane before anything happens. Non-fliers are walked through the lift exchange and descent routes as a matter of course rather than as an accommodation. Attendants repeat the same three warnings several hundred times a day.",
+        "paths": [
+          "Lower Gate Plaza",
+          "Tournament Day Overflow"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/18c4aa52-399d-4f1f-acfa-3190929713d7.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Contair Maintenance Alcove": {
+        "description": "A technical service bay for gate calibration and transit system upkeep, tucked behind the public plaza floor. Contair personnel work here on a standing arrangement with the city and are regularly frustrated by the amount of impact damage Korrvane considers normal wear. The bay is orderly in a way the plazas outside it are not, with tools racked to a system and calibration equipment kept under cover against the grit. Work is scheduled around the arrival cycles, and a technician will hold a repair rather than rush it, whatever the plaza supervisor outside would prefer. Their logged complaints are extensive and politely worded.",
+        "paths": [
+          "Upper Gate Plaza",
+          "Mid Gate Plaza"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b4c3254-b043-412e-97da-708c0f887d3b.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Corsair Shipment Lockers": {
+        "description": "Secure cargo points holding tournament goods, commercial deliveries and travel supplies under seal until collection. Corsair operators handle their own manifests and the plaza staff handle the space, an arrangement that works until it does not. The lockers are heavy stone bays with storm-metal doors, numbered in a sequence that has been extended twice and makes sense to nobody, and collection requires a name matched against a manifest the plaza staff are not permitted to read. Shops along the Commerce Layer send runners down for stock on bracket weeks and complain about the wait every time. A misrouted locker on bracket week becomes a citywide inconvenience by evening.",
+        "paths": [
+          "Mid Gate Plaza",
+          "Lower Gate Plaza"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c0c4e4b6-6d48-43f6-a608-0d35b1666c80.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": -4,
+    "y": -199,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4aaa415a-847d-412f-8c00-15970fe616ea.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

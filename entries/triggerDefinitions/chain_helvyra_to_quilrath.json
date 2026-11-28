@@ -1,0 +1,30 @@
+{
+  "chain_helvyra_to_quilrath": {
+    "name": "chain_helvyra_to_quilrath",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Helvyra — A Run on the Skyhooks"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Quilrath — A Day at the Permit Counter",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Quilrath — A Day at the Permit Counter"
+      },
+      {
+        "type": "story",
+        "instruction": "Reliable trade work in Helvyra is exactly the kind of reference House Dravon values. Quilrath has assigned work for someone with a track record."
+      }
+    ]
+  }
+}

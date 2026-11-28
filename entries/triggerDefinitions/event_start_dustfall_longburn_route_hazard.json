@@ -1,0 +1,53 @@
+{
+  "event_start_dustfall_longburn_route_hazard": {
+    "name": "event_start_dustfall_longburn_route_hazard",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "dustfall_longburn_route_hazard",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The North Routehead"
+      },
+      {
+        "type": "story",
+        "query": "The player is setting out from or returning to the North Routehead on the open route with a sandstorm warning on the beacon line, or a route hazard has been reported on the road"
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.season_index",
+        "operator": "equals",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "dustfall_longburn_route_hazard"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.dustfall_longburn_route_hazard",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "korrvane_corsair_standing_sync": {
+    "name": "korrvane_corsair_standing_sync",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.house_corsair",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "lessThan",
+        "value": 40
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "city.korrvane",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "House Corsair's endorsement carries weight in Korrvane's arena culture. The matchmakers and house sponsors take note — someone with Corsair backing is worth watching."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
+  }
+}

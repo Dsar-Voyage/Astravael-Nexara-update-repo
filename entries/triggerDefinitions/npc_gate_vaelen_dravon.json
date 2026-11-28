@@ -1,0 +1,47 @@
+{
+  "npc_gate_vaelen_dravon": {
+    "name": "npc_gate_vaelen_dravon",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Ascendant Keep"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_vaelen_dravon",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.quilrath",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at The Ascendant Keep where they could plausibly encounter Vaelen Dravon — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Vaelen Dravon",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Vaelen Dravon of House Dravon. Introduce them properly: appearance, manner, what makes them distinctive. Vaelen Dravon treats the player as a stranger who has earned enough standing in Quilrath to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_vaelen_dravon",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

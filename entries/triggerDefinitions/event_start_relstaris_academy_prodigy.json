@@ -1,0 +1,53 @@
+{
+  "event_start_relstaris_academy_prodigy": {
+    "name": "event_start_relstaris_academy_prodigy",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "relstaris_academy_prodigy",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Academy Affinity and Combat Campus"
+      },
+      {
+        "type": "story",
+        "query": "A celebrated student is about to fight or has just fought a ranked challenge in the Public Challenge Ring while the player is present on the campus"
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.season_index",
+        "operator": "equals",
+        "value": 3
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "relstaris_academy_prodigy"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.relstaris_academy_prodigy",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

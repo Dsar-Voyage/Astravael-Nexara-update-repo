@@ -1,0 +1,47 @@
+{
+  "event_start_ignivex_smoke_court_after_the_raid": {
+    "name": "event_start_ignivex_smoke_court_after_the_raid",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "ignivex_smoke_court_after_the_raid",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Smoke Court"
+      },
+      {
+        "type": "story",
+        "query": "Casualty figures from a recent Dravon border strike are being brought to the Smoke Court, or the surrender argument is about to be heard on the Speaking Floor while the player is present"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "ignivex_smoke_court_after_the_raid"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.ignivex_smoke_court_after_the_raid",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

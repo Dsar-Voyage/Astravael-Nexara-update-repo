@@ -1,0 +1,53 @@
+{
+  "quest_unlock_dustfall_marrik_s_invitation": {
+    "name": "quest_unlock_dustfall_marrik_s_invitation",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Dustfall Residential Rows"
+      },
+      {
+        "type": "read-number",
+        "key": "city.dustfall",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "quest-status",
+        "questId": "Dustfall — Marrik's Invitation",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Sev Marrik",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Sev Marrik, Mareva Marrik or Darven Marrik has told the player in person about the Korrvane tournament invitation and asked for help with the answer."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Sev's Roof Lane in Dustfall Residential Rows, Sev Marrik can offer this work during a direct conversation: Help Sev Marrik reach an actual answer to the Korrvane invitation and have Darven and Mareva Marrik hear it from him. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Dustfall — Marrik's Invitation"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.dustfall_marrik_s_invitation",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.dustfall_marrik_s_invitation'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.dustfall_marrik_s_invitation'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.dustfall_marrik_s_invitation',operator:'set',value:_d});}}}"
+  }
+}

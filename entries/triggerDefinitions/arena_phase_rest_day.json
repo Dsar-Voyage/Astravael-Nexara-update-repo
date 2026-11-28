@@ -1,0 +1,36 @@
+{
+  "arena_phase_rest_day": {
+    "name": "arena_phase_rest_day",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.day_of_tenday",
+        "operator": "equals",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "query": "The player is at the Arena, the Recovery Yards or the Victory Wall, or is following the aftermath of the weekly final"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "korrvane"
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_r)){skip=true;}",
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Tenth day, rest: the Arena is quiet. The Victory Wall has last night's result; the Recovery Yards and the Injury Registry Desk are the busiest places in the district; the Zelvaris Recovery Annex runs its methods; bookmakers settle; the houses hold their own reckonings in their quarters. Registration for the next cycle opens tomorrow. Nothing official happens today."
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "event_echo_relstaris_academy_prodigy": {
+    "name": "event_echo_relstaris_academy_prodigy",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "relstaris_academy_prodigy",
+        "operator": "regex",
+        "value": "completed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.relstaris_academy_prodigy",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.relstaris_academy_prodigy",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "The ranked challenge is over and the irregularity is a question the Academy is asking quietly, not an answer. The defeated student keeps their real skill and their standing takes what the crowd gave it. Rumour about the bout is rumour; only what the player saw is theirs to know."
+      }
+    ]
+  }
+}

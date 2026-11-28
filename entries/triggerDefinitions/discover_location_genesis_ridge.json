@@ -1,0 +1,37 @@
+{
+  "discover_location_genesis_ridge": {
+    "name": "discover_location_genesis_ridge",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Genesis Ridge"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_genesis_ridge",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Genesis Ridge",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found Genesis Ridge for the first time. Genesis Ridge is the mountainside above the compound, wind-exposed and severe, where House Genesis finds the altitude and privacy the city below cannot offer. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_genesis_ridge",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

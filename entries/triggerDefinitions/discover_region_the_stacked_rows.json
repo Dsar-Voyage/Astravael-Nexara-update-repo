@@ -1,0 +1,37 @@
+{
+  "discover_region_the_stacked_rows": {
+    "name": "discover_region_the_stacked_rows",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "The Stacked Rows"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_the_stacked_rows",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Stacked Rows",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered The Stacked Rows for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Dustfall."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_the_stacked_rows",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

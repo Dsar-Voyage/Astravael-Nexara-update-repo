@@ -1,0 +1,47 @@
+{
+  "intro_jorrix_corsair_to_rux_corsair": {
+    "name": "intro_jorrix_corsair_to_rux_corsair",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Jorrix Corsair",
+        "operator": "greaterThanOrEqual",
+        "value": 41
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.intro_jorrix_corsair_to_rux_corsair",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Academy Affinity and Combat Campus"
+      },
+      {
+        "type": "story",
+        "query": "The player is currently interacting with or near Jorrix Corsair in a conversational context"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Rux Corsair",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Jorrix Corsair mentions Rux Corsair — someone the player should know. This is a genuine introduction, not a plot device."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.intro_jorrix_corsair_to_rux_corsair",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

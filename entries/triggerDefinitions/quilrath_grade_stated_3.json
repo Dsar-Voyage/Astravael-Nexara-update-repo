@@ -1,0 +1,47 @@
+{
+  "quilrath_grade_stated_3": {
+    "name": "quilrath_grade_stated_3",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "Grade (3|Three|III)\\b|a Gray\\b"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "quilrath.grade",
+        "operator": "notEquals",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "query": "A Standing Office record, an audit decision or a Kathvar clerk reading the file has explicitly stated the player's Civic Standing as Grade 3, a Gray"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "quilrath"
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}",
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "quilrath.grade",
+        "operator": "set",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "The record now carries the player as Grade 3, a Gray: the broad standard mass of the city. The grade decides housing ring, work assignment, movement radius, queue speed, audit frequency and a child's starting grade; audits weigh family association, so a relative's standing moves with it. Nivarek's Standing Offices decided this; the Kathvar clerk only handed it over."
+      }
+    ]
+  }
+}

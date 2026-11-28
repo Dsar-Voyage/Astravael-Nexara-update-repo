@@ -1,0 +1,34 @@
+{
+  "event_release_korrvane_ladder_dispute": {
+    "name": "event_release_korrvane_ladder_dispute",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "korrvane_ladder_dispute",
+        "operator": "regex",
+        "value": "completed|stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.korrvane_ladder_dispute",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.korrvane_ladder_dispute",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "arena_qualifier_done_through": {
+    "name": "arena_qualifier_done_through",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Korrvane — The Qualifier"
+      },
+      {
+        "type": "read-number",
+        "key": "arena.stage",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Korrvane — The Main Bracket"
+      }
+    ]
+  }
+}

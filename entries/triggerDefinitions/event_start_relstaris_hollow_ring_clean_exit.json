@@ -1,0 +1,47 @@
+{
+  "event_start_relstaris_hollow_ring_clean_exit": {
+    "name": "event_start_relstaris_hollow_ring_clean_exit",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "relstaris_hollow_ring_clean_exit",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Hollow Ring"
+      },
+      {
+        "type": "story",
+        "query": "A debt-queue fighter at the Hollow Ring is asking about or negotiating the Clean Exit Program, or the player has been drawn into a fighter's attempt to leave the ring"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "relstaris_hollow_ring_clean_exit"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.relstaris_hollow_ring_clean_exit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

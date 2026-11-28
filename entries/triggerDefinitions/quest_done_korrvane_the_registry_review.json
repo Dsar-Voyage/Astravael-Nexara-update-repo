@@ -1,0 +1,42 @@
+{
+  "quest_done_korrvane_the_registry_review": {
+    "name": "quest_done_korrvane_the_registry_review",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Korrvane — Wounds That Don't Match"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 600
+      },
+      {
+        "type": "write-number",
+        "key": "city.korrvane",
+        "operator": "add",
+        "value": 6
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_genesis",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The Injury Registry Desk keeps the finding and the Dais keeps its ruling; both are cited the next time a damage pattern looks wrong. Orvantis remembers who stood with Bostarix. Caelthorn remembers whether the player made an argument they could not answer. Hasdrovex heals at his own pace and the bracket record stands as ruled."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

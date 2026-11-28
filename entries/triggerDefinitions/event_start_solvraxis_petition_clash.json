@@ -1,0 +1,47 @@
+{
+  "event_start_solvraxis_petition_clash": {
+    "name": "event_start_solvraxis_petition_clash",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "solvraxis_petition_clash",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Citadel"
+      },
+      {
+        "type": "story",
+        "query": "The player is at the Citadel in Solvraxis and discovers that petition speaking orders have been manipulated, with minor House petitions reordered to disadvantage them"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "solvraxis_petition_clash"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.solvraxis_petition_clash",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

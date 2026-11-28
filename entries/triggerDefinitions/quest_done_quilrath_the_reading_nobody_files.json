@@ -1,0 +1,42 @@
+{
+  "quest_done_quilrath_the_reading_nobody_files": {
+    "name": "quest_done_quilrath_the_reading_nobody_files",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Quilrath — The Gate's Last Failure"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 320
+      },
+      {
+        "type": "write-number",
+        "key": "city.quilrath",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_contair",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The inspection log holds the entry as it was actually made and Pelna Ostrek lives with what it says about her. If the inspectors received the readings they hold them; if the report was withheld, Pelna and the player know it was. The gate is exactly as close to its last failure as before, and Tarsen Dravon knows who spent time at the Engineer Stations."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

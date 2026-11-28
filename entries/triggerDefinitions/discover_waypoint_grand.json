@@ -1,0 +1,37 @@
+{
+  "discover_waypoint_grand": {
+    "name": "discover_waypoint_grand",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Grand Waypoint"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_waypoint_grand",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Grand Waypoint",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has discovered The Grand Waypoint in Helvyra. The Grand Waypoint — Corsair's flagship logistics centre and the place where Nexara's economy is physically transacted. Cargo moves through here: bulk freight, specialty goods, emergency supplies. The player has discovered Nexara's commercial heart."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_waypoint_grand",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

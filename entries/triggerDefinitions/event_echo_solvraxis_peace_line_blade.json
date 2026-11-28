@@ -1,0 +1,38 @@
+{
+  "event_echo_solvraxis_peace_line_blade": {
+    "name": "event_echo_solvraxis_peace_line_blade",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "solvraxis_peace_line_blade",
+        "operator": "regex",
+        "value": "completed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.solvraxis_peace_line_blade",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.solvraxis_peace_line_blade",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "The flagged weapon is where the peace station left it: surrendered, stored, escorted out of the city or returned at the line. The station's record carries the visitor's name. Solvraxis stays weapon-free by trust, and the person it happened to is a little more known here."
+      }
+    ]
+  }
+}

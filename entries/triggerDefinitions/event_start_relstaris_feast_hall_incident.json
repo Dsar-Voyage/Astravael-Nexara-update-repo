@@ -1,0 +1,47 @@
+{
+  "event_start_relstaris_feast_hall_incident": {
+    "name": "event_start_relstaris_feast_hall_incident",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "relstaris_feast_hall_incident",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Luxaryn Quarter"
+      },
+      {
+        "type": "story",
+        "query": "The player is at a feast or gathering in the Luxaryn Quarter and someone makes a public remark about Genesis training methods that Sorvina Genesis takes as an insult"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "relstaris_feast_hall_incident"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.relstaris_feast_hall_incident",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

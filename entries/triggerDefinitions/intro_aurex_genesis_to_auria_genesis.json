@@ -1,0 +1,47 @@
+{
+  "intro_aurex_genesis_to_auria_genesis": {
+    "name": "intro_aurex_genesis_to_auria_genesis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Aurex Genesis",
+        "operator": "greaterThanOrEqual",
+        "value": 41
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.intro_aurex_genesis_to_auria_genesis",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Academy Affinity and Combat Campus"
+      },
+      {
+        "type": "story",
+        "query": "The player is currently interacting with or near Aurex Genesis in a conversational context"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Auria Genesis",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Aurex Genesis mentions Auria Genesis — someone the player should know. This is a genuine introduction, not a plot device."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.intro_aurex_genesis_to_auria_genesis",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

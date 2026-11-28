@@ -1,0 +1,19 @@
+{
+  "relstaris_academy_prodigy": {
+    "title": "The Prodigy Defeat",
+    "beats": "In the Public Challenge Ring a celebrated student, Auria Genesis or another sponsored prodigy present in the scene, is publicly defeated in a ranked challenge, and something about the bout is wrong in a way nobody can name in the moment: an irregularity in the conditions, a piece of equipment, a signal from the Instructor Observation Gallery. Stage it: the bout fought turn by turn and ruled, nonlethal; Aurex Genesis reading technique rather than glory; Saren Valcoro checking the loser for strain; the student news version reaching the Academy Commons before the faculty version; Caelir Thalen at the Faculty Council Hall deciding whether a review damages the ring or proves it works; sponsors and House societies moving. The player may have seen something, may be asked, may investigate, or may only feel the campus shift. Do not decide who cheated unless the story genuinely establishes it; the first public story may stay stronger than the truth. The event is complete when the faculty has issued a ruling on the ranking and the public version has settled, right or wrong, with the loser's standing recorded.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "rep.relstaris_academy",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The ruling stands and the campus carries two versions of the bout. Instructors treat it as information about what to teach next. Betting on student matches is illegal and anyone who took money on this one has a problem with the Combat Ethics Chamber."
+      }
+    ]
+  }
+}

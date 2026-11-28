@@ -1,0 +1,53 @@
+{
+  "event_start_helvyra_first_barge_refusal": {
+    "name": "event_start_helvyra_first_barge_refusal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "helvyra_first_barge_refusal",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Barge Quays"
+      },
+      {
+        "type": "story",
+        "query": "It is First Barge at the Barge Quays, or the Dray family's refused contract or Juna Dray's solo skyhook certification is coming to a head while the player is on the quays"
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.season_index",
+        "operator": "equals",
+        "value": 7
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "helvyra_first_barge_refusal"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.helvyra_first_barge_refusal",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "quest_done_trade_parts_that_can_take_the_heat": {
+    "name": "quest_done_trade_parts_that_can_take_the_heat",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Trade — Parts That Can Take the Heat"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 195
+      },
+      {
+        "type": "write-number",
+        "key": "city.dustfall",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_volen",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The workshop has what Halvora Orvantis said it would have and nothing she struck, and Ignivex has one Dustfall carrier on its gate record who arrived clean. Refit Row remembers who would not carry the cheap part. What the Dravon Component Bin piece was and where it came from is still Halvora's question. The carrier's share is paid on what was accepted, not on what was packed."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

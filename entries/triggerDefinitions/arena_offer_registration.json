@@ -1,0 +1,41 @@
+{
+  "arena_offer_registration": {
+    "name": "arena_offer_registration",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Arena"
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "quest-status",
+        "questId": "Korrvane — Fighting Your Way In",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player has actually sought or asked about entering Korrvane's Weekly Bracket and a registrar, sponsor or contender has responded with the entry route; not spectating, not hearing announcements, and the player has not already refused"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Korrvane — Fighting Your Way In"
+      }
+    ]
+  }
+}

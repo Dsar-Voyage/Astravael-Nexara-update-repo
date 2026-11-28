@@ -1,0 +1,42 @@
+{
+  "quest_done_dust_on_the_route": {
+    "name": "quest_done_dust_on_the_route",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Dust On The Route"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 900
+      },
+      {
+        "type": "write-number",
+        "key": "city.dustfall",
+        "operator": "add",
+        "value": 8
+      },
+      {
+        "type": "write-number",
+        "key": "rep.iron_jackals",
+        "operator": "add",
+        "value": 6
+      },
+      {
+        "type": "story",
+        "instruction": "The route is clear. Both Dustfall and the Iron Jackals recognize someone who can handle the frontier — this kind of work keeps the supply lines alive."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

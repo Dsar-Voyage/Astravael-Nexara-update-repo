@@ -1,0 +1,32 @@
+{
+  "time_atmosphere_dawn": {
+    "name": "time_atmosphere_dawn",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Dd]awn|[Ss]unrise|[Ff]irst light|[Mm]orning|[Dd]aybreak"
+      },
+      {
+        "type": "story",
+        "query": "It is dawn or early morning in the game world — first light is appearing, the sky is brightening, and the day is just beginning"
+      },
+      {
+        "type": "story",
+        "query": "The game world is transitioning to early morning — first light, quiet streets, the beginning of a new day"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Dawn breaks across the current location. Describe the shift — early light, the sounds of a world waking, the specific character of morning in this place. Dawn is different in every city: forge-glow in Ignivex, barge horns in Helvyra, the Academy bell in Solvraxis."
+      }
+    ]
+  }
+}

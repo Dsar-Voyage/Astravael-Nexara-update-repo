@@ -1,0 +1,59 @@
+{
+  "arena_disqualified": {
+    "name": "arena_disqualified",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "arena.stage",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "[Mark] Suspended from the Bracket"
+      },
+      {
+        "type": "story",
+        "query": "The player has been disqualified from Korrvane's bracket or removed by the judges or medics: undeclared equipment, endangering civilians, attacking outside the declared combat space, continuing after a medical stoppage, allies interfering, damaging Arena safety systems, coercive tactics, or refusing required treatment"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "arena.stage",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "write-number",
+        "key": "arena.round",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "write-number",
+        "key": "city.korrvane",
+        "operator": "subtract",
+        "value": 10
+      },
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "[Mark] Suspended from the Bracket",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "story",
+        "instruction": "The judges' ruling stands and the player is removed from sanctioned competition until cleared. Registrars will refuse entries, sponsors withdraw, the Injury Registry holds the record, and a house may protest a stoppage but the fighter stays out until cleared. Deliberate lethal escalation would carry severe civic consequences beyond the Arena. Clearance comes from the judges and medics after the required rest, treatment and any protest, not from persuasion."
+      }
+    ],
+    "scope": "player"
+  }
+}

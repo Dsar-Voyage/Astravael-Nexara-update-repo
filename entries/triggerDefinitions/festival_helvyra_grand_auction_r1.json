@@ -1,0 +1,41 @@
+{
+  "festival_helvyra_grand_auction_r1": {
+    "name": "festival_helvyra_grand_auction_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player notices an unusually large gathering of merchants, rare goods on display, or announcements about a major auction event in Helvyra — something beyond the regular market days"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "city.helvyra",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "read-number",
+        "key": "rep.house_contair",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The Grand Auction at Helvyra. House Contair has organized a city-scale commercial event — rare goods, exclusive contracts, bulk commodity lots, and one-of-a-kind items from across Nexara and beyond. The trade captains preside over the bidding. Outside the auction hall, satellite markets spring up, opportunistic merchants hawk secondary goods, and the taverns fill with deal-making conversations that matter more than anything happening on the auction floor."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Waypoint\\ Sprawl|The\\ Cold\\ Steps|Hauler\\'s\\ Row|Forgeworks\\ Ground|The\\ Ledger\\ Terraces|Skyhook\\ Clearing|The\\ Barge\\ Terrace|Barge\\ Country)$').test(_rg)){skip=true;}"
+  }
+}

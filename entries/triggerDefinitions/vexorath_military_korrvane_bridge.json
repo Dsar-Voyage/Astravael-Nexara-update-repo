@@ -1,0 +1,43 @@
+{
+  "vexorath_military_korrvane_bridge": {
+    "name": "vexorath_military_korrvane_bridge",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "city.vexorath",
+        "operator": "greaterThanOrEqual",
+        "value": 40
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "lessThan",
+        "value": 30
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "city.korrvane",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "Vexorath citadel clearance carries weight in Korrvane — anyone who survived the fortress-city's chain of command can probably handle themselves in the arena."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
+  }
+}

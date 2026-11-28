@@ -1,0 +1,29 @@
+{
+  "ambient_vexorath": {
+    "name": "ambient_vexorath",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Vexorath City"
+      },
+      {
+        "type": "story",
+        "query": "The player is arriving in, entering, or first exploring Vexorath City and the scene has not yet established the city's atmosphere"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Set the atmosphere of Vexorath: Contair's city, white architecture and charcoal technical surfaces, clean lines, precise engineering. The Gate District channels arrivals through orientation. The Fabrication Yards hum with production. The Vexorath Exchange trades components, tools, and prototypes. Lumina Minor's presence is felt in the smooth operation of civic systems — lifts, lighting, climate. The Outer Shell holds the Chronicle Hall where Contair history is documented. Above, Lumina Reach is occasionally visible as a pale point in the sky. Vexorath is built, maintained, and improved — the city is an argument that engineering is civilization. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
+      }
+    ]
+  }
+}

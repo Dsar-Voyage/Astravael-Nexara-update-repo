@@ -1,0 +1,47 @@
+{
+  "event_start_dustfall_long_shot_debt": {
+    "name": "event_start_dustfall_long_shot_debt",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "dustfall_long_shot_debt",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Long Shot"
+      },
+      {
+        "type": "story",
+        "query": "The player is present at The Long Shot bar in Dustfall where someone confronts another patron about an unpaid or disputed debt from a past job"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "dustfall_long_shot_debt"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.dustfall_long_shot_debt",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

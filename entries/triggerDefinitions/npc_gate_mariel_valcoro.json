@@ -1,0 +1,47 @@
+{
+  "npc_gate_mariel_valcoro": {
+    "name": "npc_gate_mariel_valcoro",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Castro Compound"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_mariel_valcoro",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.solvraxis",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Castro Compound where they could plausibly encounter Mariel Valcoro — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Mariel Valcoro",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Mariel Valcoro of House Valcoro. Introduce them properly: appearance, manner, what makes them distinctive. Mariel Valcoro treats the player as a stranger who has earned enough standing in Solvraxis to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_mariel_valcoro",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

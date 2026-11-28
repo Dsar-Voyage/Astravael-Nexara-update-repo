@@ -1,0 +1,47 @@
+{
+  "event_start_helvyra_forged_seal": {
+    "name": "event_start_helvyra_forged_seal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "helvyra_forged_seal",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Common Scale Hall"
+      },
+      {
+        "type": "story",
+        "query": "A cargo or goods with a Common Scale seal is being graded on the Public Grading Floor and the seal or its reference is in doubt, with the player present or involved"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "helvyra_forged_seal"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.helvyra_forged_seal",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

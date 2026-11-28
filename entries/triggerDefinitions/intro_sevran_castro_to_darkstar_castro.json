@@ -1,0 +1,47 @@
+{
+  "intro_sevran_castro_to_darkstar_castro": {
+    "name": "intro_sevran_castro_to_darkstar_castro",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Sevran Castro",
+        "operator": "greaterThanOrEqual",
+        "value": 41
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.intro_sevran_castro_to_darkstar_castro",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Castro Citadel"
+      },
+      {
+        "type": "story",
+        "query": "The player is currently interacting with or near Sevran Castro in a conversational context"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Darkstar Castro",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Sevran Castro mentions Darkstar Castro — someone the player should know. This is a genuine introduction, not a plot device."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.intro_sevran_castro_to_darkstar_castro",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

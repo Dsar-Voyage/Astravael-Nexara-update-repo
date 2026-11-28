@@ -1,0 +1,35 @@
+{
+  "rhythm_solvraxis_archive_opening_r1": {
+    "name": "rhythm_solvraxis_archive_opening_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player notices a new archive section opening, rare texts being displayed, or special academic events at Solvraxis"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "solvraxis"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "A restricted archive section has opened for limited access. Researchers queue with their credentials, debating which texts to prioritize in the narrow window. The archivists preside with the quiet authority of people who control access to irreplaceable knowledge. Every opening is an event — some of these texts haven't been read in decades."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Castro\\ Heights|The\\ Academy\\ Sprawl|The\\ Archive\\ Quarter|The\\ Forest\\ Gate|Glowroot\\ Deep|The\\ Low\\ Shelf|The\\ Worked\\ Clearing)$').test(_rg)){skip=true;}"
+  }
+}

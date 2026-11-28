@@ -1,0 +1,34 @@
+{
+  "event_release_quilrath_ashrings_enforcement": {
+    "name": "event_release_quilrath_ashrings_enforcement",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "quilrath_ashrings_enforcement",
+        "operator": "regex",
+        "value": "completed|stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.quilrath_ashrings_enforcement",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.quilrath_ashrings_enforcement",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

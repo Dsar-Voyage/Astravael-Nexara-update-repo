@@ -1,0 +1,36 @@
+{
+  "city_gate_vexorath_50": {
+    "name": "city_gate_vexorath_50",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "value": 1,
+        "operator": "greaterThanOrEqual"
+      },
+      {
+        "type": "read-number",
+        "key": "city.vexorath",
+        "operator": "lessThan",
+        "value": 50
+      },
+      {
+        "type": "story",
+        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Vexorath that would require Upper citadel-level standing"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "vexorath"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Your lower citadel clearance is valid, but the upper levels house sensitive operations and high-ranking officials. Further clearance requires documented contribution to citadel security or governance."
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Civic Systems Level|Cloud-Bank Air|The Eastward Face|The Gate Approach|Vexorath High Air');if(!_rx.test(_r)){skip=true;}else{}"
+  }
+}

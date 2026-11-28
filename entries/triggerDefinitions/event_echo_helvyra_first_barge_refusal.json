@@ -1,0 +1,38 @@
+{
+  "event_echo_helvyra_first_barge_refusal": {
+    "name": "event_echo_helvyra_first_barge_refusal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "helvyra_first_barge_refusal",
+        "operator": "regex",
+        "value": "completed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.helvyra_first_barge_refusal",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.helvyra_first_barge_refusal",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "First Barge is over. Imma Dray's refusal stood or was bought around, and the leverage used against her is spent or still in someone's hand. Berth priority, the insurance flag and the route-boards show the result; the quays talk about it for a tenday."
+      }
+    ]
+  }
+}

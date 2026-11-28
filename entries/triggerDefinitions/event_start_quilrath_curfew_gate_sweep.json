@@ -1,0 +1,47 @@
+{
+  "event_start_quilrath_curfew_gate_sweep": {
+    "name": "event_start_quilrath_curfew_gate_sweep",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "quilrath_curfew_gate_sweep",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Ashrings"
+      },
+      {
+        "type": "story",
+        "query": "The curfew gates of the Ashrings are closing or have just closed with the player on the rows, at the gates or at the Permit Desk, and someone is caught on the wrong side"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "quilrath_curfew_gate_sweep"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.quilrath_curfew_gate_sweep",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

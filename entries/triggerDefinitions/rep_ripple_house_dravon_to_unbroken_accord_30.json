@@ -1,0 +1,38 @@
+{
+  "rep_ripple_house_dravon_to_unbroken_accord_30": {
+    "name": "rep_ripple_house_dravon_to_unbroken_accord_30",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.house_dravon",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "ripple.house_dravon_to_unbroken_accord_30",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "ripple.house_dravon_to_unbroken_accord_30",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.unbroken_accord",
+        "operator": "subtract",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "Dravon's authoritarian grip tightens, and the Accord takes notice. The player's growing influence with House Dravon is costing them ground with The Unbroken Accord. This should color interactions with The Unbroken Accord members — not dramatically, but perceptibly."
+      }
+    ]
+  }
+}

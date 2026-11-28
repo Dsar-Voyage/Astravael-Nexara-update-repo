@@ -1,0 +1,24 @@
+{
+  "Field Bypass": {
+    "name": "Field Bypass",
+    "description": "Bypass a failed component so that a machine runs in a degraded state until proper repair.\n\nIt is a bypass, not a fix: the machine runs worse and may fail again; parts to hand only. One component, one machine, and a bypass that would be unsafe is not made.\n\n[practiced advantage, not a new power sys]",
+    "requirements": [
+      {
+        "type": "characterLevel",
+        "amount": 9
+      },
+      {
+        "type": "skill",
+        "variable": "Mechanics",
+        "amount": 25
+      },
+      {
+        "type": "trait",
+        "variable": "Technical Aptitude",
+        "amount": 1
+      }
+    ],
+    "bonus": 25,
+    "cooldown": 7
+  }
+}

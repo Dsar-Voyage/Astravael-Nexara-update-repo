@@ -1,0 +1,36 @@
+{
+  "quest_done_solvraxis_the_reserve_count": {
+    "name": "quest_done_solvraxis_the_reserve_count",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Solvraxis — The Reserve Count"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 195
+      },
+      {
+        "type": "write-number",
+        "key": "city.solvraxis",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "Renzo Orvessa's ledger carries the count as entered and he argues from it with everyone equally. Jovian remembers whether the player counted with him or around him. Amara knows the district's real reserve, and the welfare district treats the player as someone who has seen its shelves."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

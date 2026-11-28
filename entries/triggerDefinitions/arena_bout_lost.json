@@ -1,0 +1,53 @@
+{
+  "arena_bout_lost": {
+    "name": "arena_bout_lost",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "arena.stage",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "arena.stage",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "query": "The player has just lost a sanctioned Korrvane bout — a qualifier or a main-bracket round — with the result decided by surrender, incapacitation, ring or airspace conditions, technical stoppage or judge ruling"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "arena.losses",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "arena.stage",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "write-number",
+        "key": "arena.round",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "instruction": "The bout is lost and ruled, and the player's run in this cycle is over. Nobody dies in the Arena: the medics take over at the Medic Gate, the Recovery Yards and the Injury Registry Desk record what was actually damaged and what rest is required, and the result stands. Korrvane respects a clean loss, effort and the willingness to come back; it remembers excuses. Whoever vouched for the player has their own reaction."
+      }
+    ]
+  }
+}

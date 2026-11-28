@@ -1,0 +1,42 @@
+{
+  "quest_done_house_myralis_what_living_with_it_costs": {
+    "name": "quest_done_house_myralis_what_living_with_it_costs",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "House Myralis — What Living With It Costs"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 195
+      },
+      {
+        "type": "write-number",
+        "key": "city.vexorath",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_myralis",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "story",
+        "instruction": "The patient's answer is on the Continuum's own record in their own words, and what it costs to live with is theirs to carry with the house's help. Ilyan Myralis knows the player can sit in a room where a Myralis cannot be trusted yet. If the answer was refusal, the house holds the door open and nobody presses; if it was change, Neris has work and Caelor has time. The reasons the Modular Family Rows keep their distance from the Continuum are no better understood than before."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

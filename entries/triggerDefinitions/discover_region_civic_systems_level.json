@@ -1,0 +1,37 @@
+{
+  "discover_region_civic_systems_level": {
+    "name": "discover_region_civic_systems_level",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "Civic Systems Level"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_civic_systems_level",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Civic Systems Level",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered Civic Systems Level for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Vexorath."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_civic_systems_level",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "event_release_solvraxis_petition_clash": {
+    "name": "event_release_solvraxis_petition_clash",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "solvraxis_petition_clash",
+        "operator": "regex",
+        "value": "completed|stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.solvraxis_petition_clash",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.solvraxis_petition_clash",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

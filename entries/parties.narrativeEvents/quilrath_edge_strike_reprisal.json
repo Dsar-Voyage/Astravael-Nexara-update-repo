@@ -1,0 +1,19 @@
+{
+  "quilrath_edge_strike_reprisal": {
+    "title": "The Accord Argues With Itself",
+    "beats": "Classification infrastructure burns at a Standing Office and the reprisal list is published within a day. Stage it: Ferrik Nivarek, whose office was hit, precise and sleepless; the audit list landing on Archive families including Sedran Vaereth's; the Archive's escape lines going still because everything is watched; Rask Venn of the Edge and Edda Nhalor of the Archive meeting in the Deep Ashrings where the pylons do not reach, to decide again what the Accord is; Cadi Selm needing to move people south anyway. Names hold against a library never freed anyone; no wing wins and no central leader exists. The player can carry, hide, argue, or inform. The Red Ledger, the Erased and the Archive's suspected friend inside Nivarek are one connected mystery and are not answered here; Myrra Nivarek stays unconfirmed. Dustfall is not the Accord. The event is complete when the meeting ends with the cells' next moves decided and the reprisal list's consequences begun, with the Archive and Edge disagreement explicitly unresolved.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "rep.unbroken_accord",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The cells have moved and the audits have begun. Deepen the mystery of who inside Nivarek helps the Archive; never answer it. The player's choice tonight is known to at least one wing."
+      }
+    ]
+  }
+}

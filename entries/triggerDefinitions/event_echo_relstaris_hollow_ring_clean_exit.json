@@ -1,0 +1,38 @@
+{
+  "event_echo_relstaris_hollow_ring_clean_exit": {
+    "name": "event_echo_relstaris_hollow_ring_clean_exit",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "relstaris_hollow_ring_clean_exit",
+        "operator": "regex",
+        "value": "completed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.relstaris_hollow_ring_clean_exit",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.relstaris_hollow_ring_clean_exit",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "The Clean Exit was taken, refused or priced beyond reach, and the Ring remembers which. Varek Zelvaris keeps the sold match on his books either way. Whatever the player paid or promised is a debt on real terms that the Hollow Ring will collect in its own time."
+      }
+    ]
+  }
+}

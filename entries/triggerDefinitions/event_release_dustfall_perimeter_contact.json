@@ -1,0 +1,34 @@
+{
+  "event_release_dustfall_perimeter_contact": {
+    "name": "event_release_dustfall_perimeter_contact",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "dustfall_perimeter_contact",
+        "operator": "regex",
+        "value": "completed|stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.dustfall_perimeter_contact",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.dustfall_perimeter_contact",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

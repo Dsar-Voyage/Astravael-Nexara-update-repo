@@ -1,0 +1,25 @@
+{
+  "quest_special_quest_quilrath_claimants_tension": {
+    "name": "quest_special_quest_quilrath_claimants_tension",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Quilrath — A Day at the Permit Counter"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.claimants",
+        "operator": "subtract",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "The Claimants don't forget who works for Dravon. Completing official work in Quilrath marks the player as a Republic collaborator in separatist eyes."
+      }
+    ]
+  }
+}

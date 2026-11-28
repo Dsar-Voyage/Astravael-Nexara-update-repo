@@ -1,0 +1,36 @@
+{
+  "quest_done_relstaris_the_sealed_wing": {
+    "name": "quest_done_relstaris_the_sealed_wing",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Relstaris — The Sealed Wing"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 300
+      },
+      {
+        "type": "write-number",
+        "key": "city.relstaris",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "Hadrik and Iria remember exactly what was said in the sealed wing and hold each other to it. The households placed there or moved stay where the settlement put them. Elyss Auren and Daelor Ravello know the outcome; the ownership question Daelor raised remains open and nobody in the Hundred Houses Quarter treats it as closed."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

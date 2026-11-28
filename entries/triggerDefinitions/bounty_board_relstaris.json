@@ -1,0 +1,29 @@
+{
+  "bounty_board_relstaris": {
+    "name": "bounty_board_relstaris",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Relstaris Grand Market"
+      },
+      {
+        "type": "action",
+        "query": "The player reads, browses or asks about the bounty board or posted contracts at the Public Contract Hall"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The Public Contract Hall's bounty board has new postings. Generate a creature bounty appropriate to the Relstaris region, naming one of Nexara's ten authored fauna within its established range (Ridgewing, Dustrunner, Ventcrawler, Longreach Lurker, Glassmidge Swarm, Fieldmoth Swarm, Slowhide Grazer, Trailhound, Eavesdart or Tideclaw; never an invented creature) — something threatening trade routes, farmland, or the outskirts. The posting names the creature type, last known location, the threat it poses, a reward in Nexaran Credits the poster sets from the local price anchors for the danger and work, not from the player's level, and a contact to report to. Western Nexara's threats are wildlife and territorial predators, not political targets. The board also shows older completed and expired postings to make it feel lived-in."
+      }
+    ]
+  }
+}

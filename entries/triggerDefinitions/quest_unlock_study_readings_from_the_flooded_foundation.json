@@ -1,0 +1,53 @@
+{
+  "quest_unlock_study_readings_from_the_flooded_foundation": {
+    "name": "quest_unlock_study_readings_from_the_flooded_foundation",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Academy Research and Applied Sciences Campus"
+      },
+      {
+        "type": "read-number",
+        "key": "city.relstaris",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "quest-status",
+        "questId": "Study — Readings from the Flooded Foundation",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Relstaris Academy",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Nexis Contair has, in play and to the player's face, described a specific field study in Low Relstaris that the Ethics and Risk Review Court has conditioned on in-person resident consent and asked the player to run it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Applied Systems Institute in Academy Research and Applied Sciences Campus, Nexis Contair can offer this work during a direct conversation: Obtain Dessa Sol's and the residents' agreement, take the field readings at the Old Conduit Housing and the Flooded Foundation Walk, and deliver the data to Nexis Contair under the Ethics and Risk Review Court's conditions. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Study — Readings from the Flooded Foundation"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.study_readings_from_the_flooded_foundation",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.study_readings_from_the_flooded_foundation'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.study_readings_from_the_flooded_foundation'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.study_readings_from_the_flooded_foundation',operator:'set',value:_d});}}}"
+  }
+}

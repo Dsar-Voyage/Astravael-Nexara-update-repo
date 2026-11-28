@@ -1,0 +1,36 @@
+{
+  "city_gate_vexorath_20": {
+    "name": "city_gate_vexorath_20",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "value": 1,
+        "operator": "greaterThanOrEqual"
+      },
+      {
+        "type": "read-number",
+        "key": "city.vexorath",
+        "operator": "lessThan",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Vexorath that would require Lower citadel-level standing"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "vexorath"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The citadel guards check your clearance and redirect you to the outer walls. Lower citadel access requires demonstrated service — Vexorath doesn't admit curiosity seekers past the gate."
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Civic Systems Level|Cloud-Bank Air|The Eastward Face|The Gate Approach|Vexorath High Air');if(!_rx.test(_r)){skip=true;}else{}"
+  }
+}

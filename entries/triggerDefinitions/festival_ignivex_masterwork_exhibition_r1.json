@@ -1,0 +1,41 @@
+{
+  "festival_ignivex_masterwork_exhibition_r1": {
+    "name": "festival_ignivex_masterwork_exhibition_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player notices an exhibition of exceptional forge work in Ignivex — master craftspeople displaying their finest pieces, demonstrations of advanced techniques, or a competition among forge guilds"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "city.ignivex",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "ignivex"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The Masterwork Exhibition at Ignivex. The forge guilds display their finest work — weapons, tools, architectural components, and art pieces that demonstrate the peak of Ignivex craftsmanship. Guild masters judge each submission. The winning masterwork becomes the standard by which the next year's production is measured. Visiting buyers from other cities fill the galleries, and commissions for the best smiths are negotiated on the spot."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Emberward|The\\ Forgelight|Caldris\\ Stoneworks|The\\ Pale\\ Yards|The\\ Wellhead\\ Fields|The\\ Cooling\\ Terrace|Ashglass\\ Row|Cinderline\\ Junction|The\\ Hearth\\ Rows|Kiln\\ Slope|The\\ Stepped\\ Benches|Ash\\ Gully\\ Country|The\\ Basalt\\ Curtain|The\\ Cooling\\ Terraces|The\\ Wall\\ Routes|The\\ Firebreak\\ Wall|The\\ Close\\ Stacks|The\\ Copper\\ Fringe|The\\ Dustward\\ Works)$').test(_rg)){skip=true;}"
+  }
+}

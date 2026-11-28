@@ -1,0 +1,19 @@
+{
+  "ignivex_smoke_court_after_the_raid": {
+    "title": "The Court After the Raid",
+    "beats": "Casualty figures from a recent border strike are read onto the Speaking Floor at the Record Desk, and the argument Ignivex never finishes gets its hearing. Stage it: Seralyne Meravil and Caevan Meravil with the Civic Continuity records arguing negotiation before the city is broken by force, from fear and casualty ledgers rather than treason; Davor Caldris answering with what the walls cost and hold; Selyra Volen keeping the floor; the Verbal Duel Ring used for words, not blows; Cynar Volen's grief present in the room and not offered as an argument; the Grievance Benches full of the same households that go home together to the Hearth Rows. Nobody is a traitor by default and nobody agrees on every tactic. Ignivex is not conquered, Dravon has not committed to invasion, and whether a third conflict ever ignites stays open; the Court cannot decide it and does not. The player may speak, sit, record or carry a household's case. The event is complete when the Court has recorded positions and adjourned without a policy change, with the casualty record public.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.ignivex",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The Court is adjourned and the disagreement is on the record, unresolved. The casualty list is public; the households on both sides of the floor still share the Hearth Rows tonight."
+      }
+    ]
+  }
+}

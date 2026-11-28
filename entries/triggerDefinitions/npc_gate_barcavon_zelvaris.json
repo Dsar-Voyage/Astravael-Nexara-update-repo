@@ -1,0 +1,47 @@
+{
+  "npc_gate_barcavon_zelvaris": {
+    "name": "npc_gate_barcavon_zelvaris",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Zelvaris Quarter"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_barcavon_zelvaris",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Zelvaris Quarter where they could plausibly encounter Barcavon Zelvaris — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Barcavon Zelvaris",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Barcavon Zelvaris of House Zelvaris. Introduce them properly: appearance, manner, what makes them distinctive. Barcavon Zelvaris treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_barcavon_zelvaris",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

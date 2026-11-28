@@ -1,0 +1,327 @@
+{
+  "The Vein Market": {
+    "name": "The Vein Market",
+    "region": "The Grand Approach",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "The Vein Market is the best-known name for a market that never occupies one permanent shape, moving between old service spaces, closed legal businesses, hidden cargo routes, private residences and abandoned structures. Everyone in Low Relstaris knows it exists and knows how to ask after it; almost nobody knows where it will be next. It sells restricted goods, information, discreet services and emergency supply, and it can help people the official systems will not. Because it borrows its rooms, it has no architecture of its own: one cycle it fills a stripped service hall lined in old star-metal, the next a shuttered shopfront with the fittings still in place, and the colour of any given pitch belongs to whatever building is hosting it. What travels with the Market is the lighting, portable and harsh, and the layout, which always leaves sightlines to every entrance and a clear run toward the exit. Trading begins after the Corelight drops toward evening routing and thins before the maintenance windows, when crews are moving and attention is cheap. Everything is paid for, mostly in credit and sometimes in obligation, and the second kind is the expensive one. The Market's rules are real, locally enforced, and the only reason it is survivable.\n\nWork on offer here: Relstaris — The Deepways Passenger (ask Kessa Ruun).",
+    "hiddenInfo": "Only the Market's current pitch is concealed; the Market itself is common knowledge, and its reputation is the reason people find it. Its rules are real and locally enforced, which is what makes it survivable: the Underworld Food Hall is neutral ground, the Moving Exit is relocated on a schedule that defeats raids, and the peacekeepers protect customers the law failed. The cost is the Debt Ledger Hall, where informal loans convert into obligations and, eventually, into people used as collateral. Civic officials depend on the Scarcity Auction more than any of them will state publicly, and legal supply failures in the capital are followed within hours by price movements here. Right now the Reputation Knife Desk is running a fabricated-evidence campaign against an Academy student whose family cannot afford to contest it, and the Quiet Return Counter is holding house property nobody can be seen to reclaim.",
+    "areas": {
+      "Restricted Technology Stalls": {
+        "description": "Modified, stolen, prohibited and simply unsafe systems laid out on folding tables that can be gone in minutes. Sellers demonstrate rather than document. Provenance is never discussed and the buyer is expected to understand exactly what they are accepting. The tables are arranged in a loose run with power drawn from whatever the host building still carries, and the demonstrations are the only light some of the pitches have. Prices are high and firm, and nothing carries a warranty of any kind. Sellers will say what a unit does and refuse to say what it was. A buyer who asks the wrong question is answered with silence and a folded table, and the pitch beside it will not trade with them either for the rest of the night.",
+        "paths": [
+          "Hidden Cargo Exchange",
+          "No Questions Workshop",
+          "Underworld Food Hall"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/78014fdf-a50e-4395-bf03-cfa5d63f8065.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Information Broker Court": {
+        "description": "Political, commercial, academic and personal information traded in a cleared space with sightlines to every entrance. Brokers work from memory, not records. Price depends less on what is being sold than on who will be damaged when it moves. The court is kept deliberately empty of furniture beyond seating, so that every approach is visible and no conversation is closer to another than the brokers permit. Transactions are verbal and payment is immediate. A broker who is wrong twice is finished here, which keeps the standard higher than the setting suggests. The court's own rule is that nobody is sold information about a person standing in the room, and it is enforced by everyone present at once.",
+        "paths": [
+          "False Credential Office",
+          "Vein Market Contract Rooms",
+          "Reputation Knife Desk",
+          "Underworld Food Hall"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fdbb9a4-2885-4e66-8837-9d45ba568dc5.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Unlicensed Medical Room": {
+        "description": "Discreet treatment with no official record, run by practitioners whose licences are suspended, surrendered or never granted. Equipment is better than anyone expects. Patients here are usually people for whom an entry in a medical file is more dangerous than an untreated injury. The room is scrubbed, bright and better organised than the rest of the Market, with a curtain, a working table and supplies kept in a case that travels. Treatment is charged and the rates are not low, because the supplies are bought at Market prices. Practitioners take a history and do not write it down. Serious cases are referred onward with a name and a route, and the referral is the part of the service the patient is least likely to use.",
+        "paths": [
+          "False Credential Office",
+          "No Questions Workshop",
+          "The Moving Exit"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ac5e345-2564-48b9-ac0f-788ce95ea5e3.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "False Credential Office": {
+        "description": "Employment histories, Academy records, travel documents and identity papers produced to a standard that survives ordinary inspection. Work is slow and expensive. The office refuses commissions it judges likely to bring protection investigators down on the Market. The working space is small, screened and equipped with more care than anything else the Market moves between sites. Commissions are taken in person, quoted by difficulty and paid partly in advance. Turnaround is measured in cycles rather than hours, and pressing for speed raises the price and lowers the quality. The refusals are the office's real reputation: it has turned away work that would have paid extremely well and has explained itself to nobody.",
+        "paths": [
+          "Information Broker Court",
+          "Unlicensed Medical Room"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9697ffab-3e91-4ff0-b48b-2fb0ebfa80dc.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Hidden Cargo Exchange": {
+        "description": "A transfer floor for goods removed from legal Waypoint oversight, worked by crews who unload fast and ask nothing. Crates arrive labelled as something else. Volume rises sharply whenever inspection tightens on the legitimate cargo network. The floor is whatever the current site offers with enough clearance for a loader, usually an old service bay with doors at both ends and the marks of previous handling all over the surfacing. Crews are paid per load and rotate constantly. Nothing is stored here longer than it has to be. The only paperwork that matters is the receiving label, and the standing instruction to every crew is that a crate that has been opened does not move on.",
+        "paths": [
+          "Restricted Technology Stalls",
+          "Scarcity Auction",
+          "Smuggler's Passage",
+          "Stolen House Goods Market"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/315e554d-b964-44ca-8d4c-68f4e08a63f1.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Smuggler's Passage": {
+        "description": "The Market's working connection to the Deepways and to a handful of selected surface businesses, guarded at both ends. Guides take a fee per crossing. Which passage is live changes with the Market, and using last season's route is a well-known way to disappear. The live passage is whatever inherited corridor the current pitch can reach, so it may be stripped transit tunnel, conduit run or the back of a legal premises with the staff paid to look elsewhere. Guides carry their own light and set the pace. Fees are per person and per load, payable at the near end. Nobody is taken through who cannot keep up, and the refusal is made at the entrance rather than partway along.",
+        "paths": [
+          "Hidden Cargo Exchange",
+          "The Moving Exit"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c88c9cd6-9f76-48d2-bfda-207294b663a0.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Stolen House Goods Market": {
+        "description": "Property whose ownership is politically inconvenient: compound fittings, archives, ceremonial items and pieces that cannot be openly sold. Buyers are often connected to the houses that lost them. Nothing here is displayed with a name attached. Pieces are laid out on cloth or left in their transport cases, and a great deal of the stock is worth more for what it proves than for what it is. Viewing is by appointment within the trading period. Prices are negotiated privately and settled the same day. House marks are covered rather than removed, because a buyer who wants the piece usually wants the mark intact and a buyer who does not is in the wrong room.",
+        "paths": [
+          "Hidden Cargo Exchange",
+          "Quiet Return Counter"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ae212753-37ff-4952-9e5d-70d874b9b3bd.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Vein Market Contract Rooms": {
+        "description": "Sealed rooms where investigation, intimidation, recovery, theft and violence are commissioned in plain language. Terms are agreed in person only. The Market takes a cut and disclaims everything, which has been tested and held. The rooms are small, screened and furnished with nothing that could carry a record, and each is approached separately so that two clients need not meet. Nothing is written and nothing is repeated. The Market's cut is collected before the work begins. Contractors and clients are introduced by an intermediary who leaves before terms are discussed, an arrangement that exists precisely so that the intermediary can say, accurately, that they were not present.",
+        "paths": [
+          "Debt Ledger Hall",
+          "Information Broker Court",
+          "Quiet Return Counter",
+          "Underworld Food Hall"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/994d8c05-8079-4cc6-8db5-59cb3b538bb6.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Underworld Food Hall": {
+        "description": "A neutral eating space protected by local rules that hold even between crews actively in conflict. Food is cheap, hot and surprisingly good. Violence inside the hall ends a crew's welcome in the Market entirely, and everyone has seen that enforced. The hall runs on long shared tables and a single serving counter, lit warmer than the rest of the Market and kept clean by staff who have been doing it for years. Payment is at the counter and nobody eats on credit. Weapons are not collected, because the rule is about conduct rather than equipment. Crews who will not sit together sit at opposite ends and the staff seat them there without being asked, a piece of routine that is the hall's entire security arrangement.",
+        "paths": [
+          "Debt Ledger Hall",
+          "Information Broker Court",
+          "Vein Market Contract Rooms",
+          "Restricted Technology Stalls",
+          "Scarcity Auction",
+          "The Moving Exit"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/987eb5cc-d094-468b-bbeb-b4250029bfb9.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "The Moving Exit": {
+        "description": "The Market's primary escape route, relocated on a rotation known only to those who need it, marked each cycle by a changing sign. Crowds thin toward it when anything goes wrong. Its whole value is that no raid has yet arrived faster than the rotation. The exit is always a real route out of the host structure rather than a hiding place, kept clear, and checked before trading opens. The sign is a small, unremarkable mark placed where regular traders will find it and a first-time visitor will not. Anyone may use it. The rotation is maintained by a handful of people who are paid to do nothing else, and who are the only members of the Market permitted to close a pitch on their own authority.",
+        "paths": [
+          "Smuggler's Passage",
+          "Underworld Food Hall",
+          "Unlicensed Medical Room"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0d2af1a3-d9b4-4d78-8330-5ef3333dccfe.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Scarcity Auction": {
+        "description": "Emergency goods sold at open bid whenever legal supply fails in the capital: medicine, parts, water filtration, rations. Bidding is fast and merciless. Civic buyers attend through intermediaries and would deny it under oath. The auction is called from a crate or a counter with the lots stacked behind it, and it runs for as long as there is stock and no longer. Payment is immediate and goods leave with the buyer. Prices track the failure above almost exactly, which is why the Market learns about a supply collapse before most of the districts affected by it do. Nothing is reserved, and a bidder who is buying for a clinic gets no consideration for it whatsoever.",
+        "paths": [
+          "Hidden Cargo Exchange",
+          "Underworld Food Hall"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/38a1a054-9778-4645-bb28-512164421fff.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Reputation Knife Desk": {
+        "description": "Fabricated evidence, rumour placement and public humiliation sold as a service, with rates by target and reach. Work is commissioned discreetly and delivered publicly. It is the Market's most despised desk and one of its most reliably profitable. The desk is a single table set apart from the busier pitches, staffed by people who are polite, unhurried and entirely willing to explain the pricing structure. Commissions are quoted by how visible the target is and how far the material is meant to travel. Payment is staged against delivery. Other traders do not sit near it, do not eat with its staff and do not refuse its money when it is spent at their pitches.",
+        "paths": [
+          "Debt Ledger Hall",
+          "Information Broker Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/56e38d04-2dac-4059-a3ee-606ed6b95b47.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Quiet Return Counter": {
+        "description": "Stolen goods handed back for payment without anyone admitting who took them, a service that solves problems for thieves and victims alike. No names are recorded. A surprising amount of major-house property has passed across this counter and been quietly reinstalled. The counter is plain, positioned where both parties can approach without crossing, and staffed by people whose entire professional skill is failing to look closely. Items are described rather than identified. The fee is a share of the assessed value and is taken from the returning payment rather than charged separately. Goods held for collection are kept in a locked case behind the counter, and the case is the most closely watched object in the Market.",
+        "paths": [
+          "Vein Market Contract Rooms",
+          "Stolen House Goods Market"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3de9960-344e-468d-b71b-3009826c7f06.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "No Questions Workshop": {
+        "description": "Unauthorised repair and modification of equipment, prosthetics, flight gear and systems whose warranty conditions forbid exactly this. The work is skilled. The workshop's only stated rule is that it will not knowingly build something designed to fail under its user. The bench is properly equipped and better lit than anything around it, with tools racked in order and parts in labelled trays, because the technician working it is a professional whatever their licensing situation. Work is quoted by hour and part. Jobs are queued and the queue is honest. The rule is repeated to every new customer in the same words, and the work refused under it has included commissions from clients nobody in the Market would willingly disappoint.",
+        "paths": [
+          "Restricted Technology Stalls",
+          "Unlicensed Medical Room"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8d5fefb4-5823-4d90-912a-c59139637227.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Debt Ledger Hall": {
+        "description": "Where informal loans, obligations and favours are recorded and enforced, in a room lined with ledgers that do not exist legally. Repayment terms are flexible until they abruptly are not. People appear in these ledgers as collateral, and getting a name removed is the Market's hardest transaction. The hall is quiet, orderly and furnished like an office, which is a large part of what makes it frightening. Entries are read back aloud when a loan is taken so that the borrower cannot claim not to have understood. Terms are renegotiated freely and the renegotiations are recorded too. The ledgers travel with the Market in locked cases, and the keepers carry them personally rather than trusting a crew.",
+        "paths": [
+          "Vein Market Contract Rooms",
+          "Reputation Knife Desk",
+          "Underworld Food Hall"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cd676c2d-5926-486b-ac58-1e2660d8a67e.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": 162,
+    "y": -200,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5ea7ae4-1249-47e3-885a-d6a19be4b8bf.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

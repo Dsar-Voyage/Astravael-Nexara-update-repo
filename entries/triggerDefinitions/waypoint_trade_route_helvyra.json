@@ -1,0 +1,29 @@
+{
+  "waypoint_trade_route_helvyra": {
+    "name": "waypoint_trade_route_helvyra",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Grand Waypoint"
+      },
+      {
+        "type": "known-entity",
+        "entity": "The Grand Waypoint",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "The player is inquiring about cargo shipments, trade routes, or commercial logistics at The Grand Waypoint"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The Grand Waypoint handles cargo routing across Nexara. Corsair logistics officers can arrange shipments to any city with Waypoint infrastructure. The player can commission cargo transport, check incoming shipments, or inquire about trade routes. Freight costs vary by destination, weight, and urgency. The Waypoint is not passenger transport — that's what the Lunar Gates are for."
+      }
+    ]
+  }
+}

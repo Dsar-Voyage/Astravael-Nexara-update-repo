@@ -1,0 +1,121 @@
+{
+  "The Outer Yards": {
+    "name": "The Outer Yards",
+    "region": "The Outer Yards",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 1,
+    "x": 17,
+    "y": -7,
+    "basicInfo": "Quilrath's industrial perimeter — composite ranges set well apart with surfaced yards between them, fenced and gated at the road. This is where the city stores what it does not want near the centre: heavy equipment depots, salvage processing, drone maintenance facilities, and the cargo staging grounds that supply the outer districts. The yards are active during shift hours and patrolled at night. Red command-lights show on the gate posts and nowhere else along the fencing.",
+    "hiddenInfo": "The Outer Yards handle the logistics that keep Quilrath's outer districts supplied, and the supply chain passes through hands that Dravon monitors but cannot fully control. A cargo staging master has been skimming medical supplies to the Boundary Line for two seasons, covering the shortfall with inventory adjustments that Nivarek's audit cycle has not yet caught. Three of the drone maintenance bays are used after hours by Balrath technicians running unauthorized upgrades on patrol drones — improvements that Balrath's official procurement cannot fund.",
+    "areas": {
+      "Cargo Staging Ground": {
+        "description": "A wide surfaced yard where supply convoys from the southern routes unload for distribution to Quilrath's outer districts. Cargo containers sit in ranked rows awaiting inspection and allocation. A staging office at the yard's edge processes manifests and assigns distribution routes. The work is heavy, constant, and underpaid. Staging crews know what is in every container and who it is going to, which makes them valuable to anyone who needs to know what Quilrath consumes.",
+        "paths": [
+          "Drone Maintenance Bay",
+          "Salvage Processing Shed",
+          "Perimeter Fence Line"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bed7a252-ec91-477b-b5c1-69bd9c1773bd.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Drone Maintenance Bay": {
+        "description": "A long composite shed housing drone repair and maintenance for Quilrath's outer patrol fleet. Ward-Class security drones hang from ceiling racks in various states of assembly. Diagnostic stations line the walls. The bay runs two shifts and the backlog is visible — deferred repairs stacked in the corner, parts-waiting drones tagged with dates that are weeks old. The bay smells of ozone, lubricant, and the particular frustration of technicians working without the parts they need.",
+        "paths": [
+          "Cargo Staging Ground",
+          "Equipment Depot"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2cb182f4-f36d-4166-9275-6dde241ab81e.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Salvage Processing Shed": {
+        "description": "A shed where salvage from the waste and the southern routes is sorted, assessed, and either allocated to city maintenance or auctioned to licensed buyers. The shed is part warehouse, part workshop — cutting tools, weighing plates, a materials analyser that gives approximate readings. Salvage crews bring in what the frontier produces: broken drone chassis, stripped hauler parts, mineral samples, and occasionally something unusual enough that the processing foreman locks the shed and calls upward.",
+        "paths": [
+          "Cargo Staging Ground"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/663948d7-9fa7-4ab5-9ef1-4a0524c02014.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Equipment Depot": {
+        "description": "A secure compound within the yards storing heavy equipment — construction machinery, barrier components, gate hardware, and the replacement parts that keep Quilrath's infrastructure functional. The depot is fenced within the fence, locked with Balrath security codes, and inventoried by Nivarek. Access requires a work order and a gate pass. The depot master is a retired Balrath engineer who runs the inventory from memory and has not been wrong yet.",
+        "paths": [
+          "Drone Maintenance Bay"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d90bb8fe-7d32-4b6b-8638-b5832f4e129e.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Perimeter Fence Line": {
+        "description": "The outer fence of the Yards district — chain-link topped with sensor wire, broken by vehicle gates at intervals. Beyond the fence: the boundary road and the waste. The fence is maintained where it faces the road and neglected where it faces empty ground. A section near the salvage shed has been repaired so many times that the original mesh is unrecognizable. Patrol drones fly the fence line at intervals; the gap between passes is predictable.",
+        "paths": [
+          "Cargo Staging Ground"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4a997a98-ed0d-4857-9110-4ca0fe9f1bcb.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/84ce107f-59c8-4645-bb3d-c402358036fc.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

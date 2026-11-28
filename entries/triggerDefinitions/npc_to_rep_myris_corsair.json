@@ -1,0 +1,37 @@
+{
+  "npc_to_rep_myris_corsair": {
+    "name": "npc_to_rep_myris_corsair",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Myris Corsair",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "rep.house_corsair",
+        "operator": "lessThan",
+        "value": 20
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.house_corsair",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "Myris Corsair's positive regard for the player is becoming known within House Corsair. Their endorsement carries weight."
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "event_echo_helvyra_forged_seal": {
+    "name": "event_echo_helvyra_forged_seal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "helvyra_forged_seal",
+        "operator": "regex",
+        "value": "completed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.helvyra_forged_seal",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.helvyra_forged_seal",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "The grading dispute has a finding now, right or wrong, and the reference in the Sealed References is corrected or stands. Somebody lost credit and somebody kept it; the cargo went where the arbiter sent it. The Common Scale remembers who argued what in the open."
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "event_start_korrvane_training_clash": {
+    "name": "event_start_korrvane_training_clash",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "korrvane_training_clash",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Genesis Ridge"
+      },
+      {
+        "type": "story",
+        "query": "A training accident or injury has occurred on Genesis Ridge and the player is present or arrives at the training grounds"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "korrvane_training_clash"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.korrvane_training_clash",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

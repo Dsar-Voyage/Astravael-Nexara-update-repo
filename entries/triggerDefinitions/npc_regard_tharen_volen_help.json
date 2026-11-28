@@ -1,0 +1,41 @@
+{
+  "npc_regard_tharen_volen_help": {
+    "name": "npc_regard_tharen_volen_help",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\bTharen\\b"
+      },
+      {
+        "type": "story",
+        "query": "The player has just done something personally meaningful for Tharen Volen — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Tharen Volen set — and Tharen Volen knows it happened"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Geothermal Core Facilities"
+      },
+      {
+        "type": "npc-relationship",
+        "npc": "Tharen Volen",
+        "operator": "lessThanOrEqual",
+        "value": 78
+      }
+    ],
+    "effects": [
+      {
+        "type": "npc-relationship",
+        "npc": "Tharen Volen",
+        "operator": "add",
+        "value": 2
+      }
+    ]
+  }
+}

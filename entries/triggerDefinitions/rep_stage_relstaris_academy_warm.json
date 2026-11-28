@@ -1,0 +1,32 @@
+{
+  "rep_stage_relstaris_academy_warm": {
+    "name": "rep_stage_relstaris_academy_warm",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.relstaris_academy",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "rep_stage.relstaris_academy_warm",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep_stage.relstaris_academy_warm",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player has built enough goodwill with Relstaris Academy to be recognized as a friend. Relstaris Academy members now volunteer information, offer help unprompted, and treat the player as someone worth investing in."
+      }
+    ]
+  }
+}

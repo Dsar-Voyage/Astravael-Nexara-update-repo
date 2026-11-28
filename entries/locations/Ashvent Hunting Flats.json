@@ -1,0 +1,104 @@
+{
+  "Ashvent Hunting Flats": {
+    "name": "Ashvent Hunting Flats",
+    "region": "Clinker Fields",
+    "complexityType": "wilderness",
+    "detailType": "detailed",
+    "radius": 6,
+    "x": 0,
+    "y": 0,
+    "basicInfo": "A stretch of volcanic clinker and hardened ash flows punctuated by active geothermal vents. Ventcrawlers colonise the warm fissures and Glassmidge swarms pulse above the thermal updrafts. The ground is treacherous — thin crusts over hollow tubes and sudden temperature gradients.",
+    "hiddenInfo": "Ventcrawler colonies defend vent clusters aggressively. The thermal updrafts attract Glassmidge swarms that can disorient travellers. Rare mineral deposits exposed by recent vent activity draw occasional prospectors from Ignivex. Some fissures connect to deeper geothermal systems and produce unpredictable steam bursts.",
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/25fdbd0d-9fdf-45f2-9b54-8cff5379ee6b.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "areas": {
+      "Active Vent Cluster": {
+        "description": "A cluster of steaming geothermal vents surrounded by mineral-stained clinker. The air shimmers with heat and carries a sharp mineral tang. Ventcrawlers have colonised the warm fissures between vents, their territorial markings visible as scraped channels in the mineral crust.",
+        "paths": [
+          "Cooled Flow Corridor",
+          "Glassmidge Thermal"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d4b517e-d93b-4bee-9b34-c632691ed243.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Cooled Flow Corridor": {
+        "description": "A corridor of hardened lava flow between higher clinker ridges, cooled enough to walk but still warm underfoot. The surface is rough and dark, broken into plates with sharp edges. Shelter from wind but limited visibility beyond the next ridge.",
+        "paths": [
+          "Active Vent Cluster",
+          "Crust Shelf Overlook"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e563f426-d74f-4013-8b53-8a993f6ccfbd.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Glassmidge Thermal": {
+        "description": "An open flat where thermal updrafts from buried heat sources draw dense Glassmidge swarms into the air. The insects pulse in shifting columns of reflected light, beautiful and disorienting. The ground is stable here but the air itself is the hazard.",
+        "paths": [
+          "Active Vent Cluster",
+          "Crust Shelf Overlook"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4e4c8e44-4110-4715-b678-22bd2b559cca.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Crust Shelf Overlook": {
+        "description": "A raised shelf of hardened volcanic crust offering a broad view across the surrounding vent field. The surface is stable and wind-scoured clean. A good position for observing animal movement across the flats, and exposed enough that nothing approaches unseen.",
+        "paths": [
+          "Cooled Flow Corridor",
+          "Glassmidge Thermal"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e9520885-1ca8-46c9-bc9a-1eb99d645e02.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "initialKnown": false
+  }
+}

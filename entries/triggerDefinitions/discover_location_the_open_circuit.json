@@ -1,0 +1,37 @@
+{
+  "discover_location_the_open_circuit": {
+    "name": "discover_location_the_open_circuit",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Open Circuit"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_the_open_circuit",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Open Circuit",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found The Open Circuit for the first time. A public and commercial training district that exists entirely outside the Academy, serving residents who are not students, professionals after specialized instruction, visitors testing unfamiliar techniques and anyone who cannot or will not enter house-controlled training. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_the_open_circuit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

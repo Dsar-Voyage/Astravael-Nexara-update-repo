@@ -1,0 +1,35 @@
+{
+  "arena_suspension_cleared": {
+    "name": "arena_suspension_cleared",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "[Mark] Suspended from the Bracket"
+      },
+      {
+        "type": "story",
+        "query": "The judges and medics have formally cleared the player to compete again in Korrvane after a suspension, with the required rest, treatment and any protest resolved"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "[Mark] Suspended from the Bracket",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "story",
+        "instruction": "The suspension is lifted and the Injury Registry marks the player cleared. The record of why it happened does not vanish; registrars and bookmakers remember it, and the next registration is scrutinised."
+      }
+    ],
+    "scope": "player"
+  }
+}

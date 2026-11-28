@@ -1,0 +1,42 @@
+{
+  "quest_done_corridor_past_the_quiet_mile": {
+    "name": "quest_done_corridor_past_the_quiet_mile",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Corridor — Past the Quiet Mile"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 700
+      },
+      {
+        "type": "write-number",
+        "key": "rep.unbroken_accord",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_dravon",
+        "operator": "subtract",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "Whoever reached the apron is in the Care Room, the Household Walk or at the Common Table by need, not by merit. Whoever was taken is in Dravon custody with a file Kathvar staff will route; whoever turned back is in the Ashrings under the same audit. Cadi's memory of the list is all the Handoff knows of the household's true names. The Quiet Mile's arrangement stands as it did."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "discover_location_longreach_lurker_bend": {
+    "name": "discover_location_longreach_lurker_bend",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Longreach Lurker Bend"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_longreach_lurker_bend",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Longreach Lurker Bend",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found Longreach Lurker Bend for the first time. A wide bend in the Longreach where the river slows and deepens against an undercut bank. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_longreach_lurker_bend",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

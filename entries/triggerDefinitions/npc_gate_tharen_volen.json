@@ -1,0 +1,47 @@
+{
+  "npc_gate_tharen_volen": {
+    "name": "npc_gate_tharen_volen",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Geothermal Core Facilities"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_tharen_volen",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.ignivex",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Geothermal Core Facilities where they could plausibly encounter Tharen Volen — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Tharen Volen",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Tharen Volen of House Volen. Introduce them properly: appearance, manner, what makes them distinctive. Tharen Volen treats the player as a stranger who has earned enough standing in Ignivex to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_tharen_volen",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

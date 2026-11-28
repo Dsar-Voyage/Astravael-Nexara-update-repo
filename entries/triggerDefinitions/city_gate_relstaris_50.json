@@ -1,0 +1,36 @@
+{
+  "city_gate_relstaris_50": {
+    "name": "city_gate_relstaris_50",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "value": 1,
+        "operator": "greaterThanOrEqual"
+      },
+      {
+        "type": "read-number",
+        "key": "city.relstaris",
+        "operator": "lessThan",
+        "value": 50
+      },
+      {
+        "type": "story",
+        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Relstaris that would require House contact-level standing"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "relstaris"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Your standing in Relstaris gets you through most doors, but the House representatives maintain their own circles. You'll need to demonstrate more before they'll take a meeting."
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Academy Quarter|Corelight Crown|Forum Heights|Scrub-Thinned Rise|The Corelight Approach|The Deep Shade|The Grand Approach');if(!_rx.test(_r)){skip=true;}else{}"
+  }
+}

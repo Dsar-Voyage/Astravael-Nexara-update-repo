@@ -1,0 +1,40 @@
+{
+  "redcourt_challenge_won": {
+    "name": "redcourt_challenge_won",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Veltrax Redcourt District"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "[Title] Redcourt Challenge Victor"
+      },
+      {
+        "type": "story",
+        "query": "The player has won a formal, declared public challenge on the Public Challenge Floor of the Veltrax Redcourt District under House Veltrax's conditions"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "[Title] Redcourt Challenge Victor",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "story",
+        "instruction": "A formal Redcourt challenge, won under Veltrax conditions with the Instructor Gallery watching; the Trophy Wall notes it. Arvessa Veltrax's school is proud and competitive, never lawless; the win earns respect here and attention from Rux Corsair's students, especially if it was won in a Corsair style. It confers nothing in Korrvane."
+      }
+    ],
+    "scope": "player"
+  }
+}

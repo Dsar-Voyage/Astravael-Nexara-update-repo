@@ -1,0 +1,25 @@
+{
+  "vexorath_ward_refusal": {
+    "title": "The Ward That Refused",
+    "beats": "A live civic emergency, a breach drill turned real or a lift failure, passes emergency priority to the most relevant qualified person and to automated protocols, and in the Ward Deployment Hall a Ward-class drone refuses the order it was given because its casualty priorities conflict with it. Stage it: Tavris Contair in the Tactical Coordination Room reading the refusal in real time; the emergency handled with the drone's choice, which turns out correct and unacceptable; Maelis Contair and the Operational Custodian Offices reviewing it afterward in public, because Vexorath reviews everything; Sela Thovex translating for civilians who want to know why a machine chose them or did not; the personhood question raised, argued and not answered. Emergency control is temporary and its decisions are reviewed afterward; the Luminas are not drone classes; House Contair's military is its own and never Genesis's. The player may be in the emergency, in the review, or the person the Ward prioritised. The event is complete when the emergency is closed and the operational review has issued its finding on the refusal, with the drone's status recorded: returned to service, reset or held.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.vexorath",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_contair",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The review's finding is on record and the drone's status with it. The personhood boundary is no closer to settled; the people it touched remember which way the machine chose."
+      }
+    ]
+  }
+}

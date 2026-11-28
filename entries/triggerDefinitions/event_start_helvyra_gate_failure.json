@@ -1,0 +1,47 @@
+{
+  "event_start_helvyra_gate_failure": {
+    "name": "event_start_helvyra_gate_failure",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "helvyra_gate_failure",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Helvyra Lunar Gate Hub"
+      },
+      {
+        "type": "story",
+        "query": "The player is at the Helvyra Lunar Gate Hub and a gate fitting fails during peak transit hours, stranding travelers from multiple routes on the arrival platform"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "helvyra_gate_failure"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.helvyra_gate_failure",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

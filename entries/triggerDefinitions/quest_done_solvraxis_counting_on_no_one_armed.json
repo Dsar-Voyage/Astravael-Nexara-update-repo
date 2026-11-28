@@ -1,0 +1,42 @@
+{
+  "quest_done_solvraxis_counting_on_no_one_armed": {
+    "name": "quest_done_solvraxis_counting_on_no_one_armed",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Solvraxis — Counting on No One Armed"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 450
+      },
+      {
+        "type": "write-number",
+        "key": "city.solvraxis",
+        "operator": "add",
+        "value": 6
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_castro",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "Neressa Valcoro and the Civic Peace Stations remember that the player kept the peace unarmed. Lucera and Caivan Castro remember who stood near Selene. Whoever sent the visitor is not established and the family does not pretend otherwise. Any injury from the confrontation heals at its own pace."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

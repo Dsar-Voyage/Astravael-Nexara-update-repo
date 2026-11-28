@@ -1,0 +1,53 @@
+{
+  "quest_unlock_vexorath_the_layer_that_woke": {
+    "name": "quest_unlock_vexorath_the_layer_that_woke",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Outer Shell"
+      },
+      {
+        "type": "read-number",
+        "key": "city.vexorath",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "quest-status",
+        "questId": "Vexorath — The Layer That Woke",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Tavris Contair",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "An old Outer Shell layer has actually activated in play with residents caught inside it, and Tavris Contair or Torren Myralis has enlisted the player."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Outer Shell, Tavris Contair can offer this work during a direct conversation: Get the people caught in the active layer to the shelters and help bring the layer to a stand-down that Tavris Contair can record for review. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Vexorath — The Layer That Woke"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.vexorath_the_layer_that_woke",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.vexorath_the_layer_that_woke'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.vexorath_the_layer_that_woke'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.vexorath_the_layer_that_woke',operator:'set',value:_d});}}}"
+  }
+}

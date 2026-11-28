@@ -1,0 +1,52 @@
+{
+  "event_start_korrvane_ladder_dispute": {
+    "name": "event_start_korrvane_ladder_dispute",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Dd]isput|[Cc]ontest|[Rr]uling|[Ll]adder"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "korrvane_ladder_dispute",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Arena"
+      },
+      {
+        "type": "story",
+        "query": "A disputed result or contested ruling is happening on the Arena ladder and the player is at the Arena or watching from the Commerce Layer balconies"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "korrvane_ladder_dispute"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.korrvane_ladder_dispute",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

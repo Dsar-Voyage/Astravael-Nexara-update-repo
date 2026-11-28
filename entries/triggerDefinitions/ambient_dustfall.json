@@ -1,0 +1,29 @@
+{
+  "ambient_dustfall": {
+    "name": "ambient_dustfall",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Dustfall"
+      },
+      {
+        "type": "story",
+        "query": "The player is arriving in, entering, or first exploring Dustfall and the scene has not yet established the settlement's atmosphere"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Set the atmosphere of Dustfall: the frontier settlement, harsh and ungoverned. Stacked cargo homes, patched environmental towers, salvage-built structures held together by function. The Perimeter's beacon lines blink against the dust haze. The Informal Job Rail is covered in handwritten postings. Nobody here has a grade, a title, or a civic office — people are known by what they do and whether they showed up. The Long Shot serves as tavern, court, and public house. The Residential Rows are lived-in and loud. Route crews prep for the longburn roads at the North Routehead. Dustfall does not filter, does not pretend, and does not owe anyone an explanation. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Fatigue Memory": {
+    "name": "Fatigue Memory",
+    "description": "Perceive the accumulated fatigue in a material, whether it has been over-stressed before, how close it is to the end of its life under loading and where cracks will start when it goes.\n\nStructural Assessment mapped present stress; this tier reads the history of stress and the margin remaining. It tells whether a part is young or spent and where it is weakest, not how much longer it has in exact terms or when the final failure will come. Materials that fail without warning fatigue still fail without warning. Contact is required for each part read, and a large structure is read piece by piece. It does not strengthen or repair anything.\n\n[innate biological action]",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Material stress and integrity",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Affinity Control",
+        "amount": 20
+      },
+      {
+        "type": "characterLevel",
+        "amount": 8
+      }
+    ],
+    "bonus": 25,
+    "cooldown": 6
+  }
+}

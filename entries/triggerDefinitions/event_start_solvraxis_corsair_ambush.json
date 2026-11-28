@@ -1,0 +1,47 @@
+{
+  "event_start_solvraxis_corsair_ambush": {
+    "name": "event_start_solvraxis_corsair_ambush",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "solvraxis_corsair_ambush",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Corsair Estate"
+      },
+      {
+        "type": "story",
+        "query": "An injured escort or ambush survivor has returned to the Corsair Estate and the player is at or near the estate"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "solvraxis_corsair_ambush"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.solvraxis_corsair_ambush",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

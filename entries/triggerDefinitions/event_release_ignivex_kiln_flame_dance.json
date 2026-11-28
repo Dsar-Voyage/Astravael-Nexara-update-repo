@@ -1,0 +1,34 @@
+{
+  "event_release_ignivex_kiln_flame_dance": {
+    "name": "event_release_ignivex_kiln_flame_dance",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "ignivex_kiln_flame_dance",
+        "operator": "regex",
+        "value": "stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.ignivex_kiln_flame_dance",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.ignivex_kiln_flame_dance",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

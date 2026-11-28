@@ -1,0 +1,43 @@
+{
+  "relstaris_republic_standing_sync": {
+    "name": "relstaris_republic_standing_sync",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.starian_republic",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "city.relstaris",
+        "operator": "lessThan",
+        "value": 40
+      },
+      {
+        "type": "game-tick",
+        "value": 1,
+        "operator": "greaterThanOrEqual"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "city.relstaris",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The player's service to the Starian Republic is recognized in its capital. Civic officials extend courtesies normally reserved for established residents."
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Academy Quarter|Corelight Crown|Forum Heights|Scrub-Thinned Rise|The Corelight Approach|The Deep Shade|The Grand Approach');if(!_rx.test(_r)){skip=true;}else{}"
+  }
+}

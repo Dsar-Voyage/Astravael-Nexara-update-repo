@@ -1,0 +1,38 @@
+{
+  "rep_ripple_black_pennant_to_iron_jackals_30": {
+    "name": "rep_ripple_black_pennant_to_iron_jackals_30",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.black_pennant",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "ripple.black_pennant_to_iron_jackals_30",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "ripple.black_pennant_to_iron_jackals_30",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.iron_jackals",
+        "operator": "subtract",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "The Pennant's raids threaten Jackal-held territory. The player's growing influence with The Black Pennant is costing them ground with Iron Jackals. This should color interactions with Iron Jackals members — not dramatically, but perceptibly."
+      }
+    ]
+  }
+}

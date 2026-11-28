@@ -1,0 +1,37 @@
+{
+  "discover_waypoint_korrvane": {
+    "name": "discover_waypoint_korrvane",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Grand Waypoint and Cargo Exchange"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_waypoint_korrvane",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Grand Waypoint and Cargo Exchange",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has discovered Grand Waypoint and Cargo Exchange in Korrvane. The Grand Waypoint and Cargo Exchange — the largest Corsair logistics site outside Helvyra, handling cargo, delivery, commercial routing, and the disputes that follow. Korrvane's gate and arena traffic generate enormous demand for goods movement."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_waypoint_korrvane",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

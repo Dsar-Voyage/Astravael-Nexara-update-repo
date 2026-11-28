@@ -1,0 +1,37 @@
+{
+  "city_gain_relstaris": {
+    "name": "city_gain_relstaris",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "value": 1,
+        "operator": "greaterThanOrEqual"
+      },
+      {
+        "type": "story",
+        "query": "The player has just completed useful civic work, assisted Republic administration, aided Academy staff, or demonstrated good citizenship that Relstaris locals would recognize"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "relstaris"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "city.relstaris",
+        "operator": "add",
+        "value": 3
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Academy Quarter|Corelight Crown|Forum Heights|Scrub-Thinned Rise|The Corelight Approach|The Deep Shade|The Grand Approach');if(!_rx.test(_r)){skip=true;}else{}if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"city_gain_relstaris\"]!==undefined&&_tk-_cd[\"city_gain_relstaris\"]<3){skip=true;}else{_cd[\"city_gain_relstaris\"]=_tk;storage.cooldown=_cd;}}"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "event_start_quilrath_ashrings_enforcement": {
+    "name": "event_start_quilrath_ashrings_enforcement",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "quilrath_ashrings_enforcement",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Ashrings"
+      },
+      {
+        "type": "story",
+        "query": "The player is in the Ashrings of Quilrath and Accord enforcement arrives to search a prefab unit for unmarked components allegedly from a missing fabrication shipment"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "quilrath_ashrings_enforcement"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.quilrath_ashrings_enforcement",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

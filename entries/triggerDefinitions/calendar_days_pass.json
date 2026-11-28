@@ -1,0 +1,37 @@
+{
+  "calendar_days_pass": {
+    "name": "calendar_days_pass",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Dd]ays?\\b|[Nn]ights?\\b|[Ww]eeks?|[Tt]endays?|[Ff]ortnight|[Ll]ater"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "Several days pass at once: a multi-day journey, a long recovery, a stretch of routine work summarised in one step"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "calendar.day",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "write-number",
+        "key": "day.offers",
+        "operator": "set",
+        "value": 0
+      }
+    ],
+    "script": "const t=String(check({type:'story'})||'');const W={two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,fourteen:14,fifteen:15,twenty:20,thirty:30};let n=3;const d=t.match(/\\b(\\d{1,2}|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fourteen|fifteen|twenty|thirty)\\s+(days|nights)\\b/i);const w=t.match(/\\b(a|one|two|three|four)\\s+(tendays?|weeks?|fortnights?)\\b/i);if(d){n=/^\\d+$/.test(d[1])?parseInt(d[1],10):(W[d[1].toLowerCase()]||3);}else if(w){const q=w[1].toLowerCase();const k=(q==='a'||q==='one')?1:q==='two'?2:q==='three'?3:4;const u=w[2].toLowerCase();n=k*(u.indexOf('tenday')===0?10:u.indexOf('fortnight')===0?14:7);}n=Math.max(2,Math.min(60,n));if(storage.dayAdvanceTick===(Number(check({type:'game-tick'}))||0)){n=Math.max(1,n-1);}if(effects[0]&&effects[0].key==='calendar.day'){effects[0]={type:'write-number',key:'calendar.day',operator:'add',value:n};}const _tk2=Number(check({type:'game-tick'}))||0;const _same=(storage.dayAdvanceTick===_tk2);const _B=(_same&&storage.dayBaseTick===_tk2&&typeof storage.dayBase==='number')?storage.dayBase:(Number(check({type:'read-number',key:'calendar.day'}))||0);const _d=_B+n+(_same?1:0)+12;const _N=['Brightrise','Highfire','Longburn','Ashfall','Dimcycle','Deephold','Ironbreak','Greenward'];const _s=Math.floor((_d-1)/50)%8;effects.push({type:'write-number',key:'calendar.day_of_tenday',operator:'set',value:((_d-1)%10)+1});effects.push({type:'write-number',key:'calendar.tenday',operator:'set',value:Math.floor(((_d-1)%50)/10)+1});effects.push({type:'write-number',key:'calendar.season_index',operator:'set',value:_s});effects.push({type:'write-string',key:'calendar.season',operator:'set',value:_N[_s]});effects.push({type:'write-number',key:'calendar.year',operator:'set',value:Math.floor((_d-1)/400)+1});"
+  }
+}

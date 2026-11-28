@@ -1,0 +1,53 @@
+{
+  "quest_unlock_solvraxis_counting_on_no_one_armed": {
+    "name": "quest_unlock_solvraxis_counting_on_no_one_armed",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Solvraxis"
+      },
+      {
+        "type": "read-number",
+        "key": "city.solvraxis",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "quest-status",
+        "questId": "Solvraxis — Counting on No One Armed",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Neressa Valcoro",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Neressa Valcoro, Calessa Orvessa or Lucera Castro has told the player in person about the arrival shadowing Selene Castro and asked for help ending it without weapons."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Civic Peace Stations in Solvraxis, Neressa Valcoro can offer this work during a direct conversation: Identify what the visitor shadowing Selene Castro intends and end it without a weapon, through the Civic Peace Stations, the gate, or Caivan Castro's public defense. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Solvraxis — Counting on No One Armed"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.solvraxis_counting_on_no_one_armed",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.solvraxis_counting_on_no_one_armed'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.solvraxis_counting_on_no_one_armed'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.solvraxis_counting_on_no_one_armed',operator:'set',value:_d});}}}"
+  }
+}

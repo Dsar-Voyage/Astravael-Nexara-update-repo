@@ -1,0 +1,37 @@
+{
+  "discover_region_the_grand_approach": {
+    "name": "discover_region_the_grand_approach",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "The Grand Approach"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_the_grand_approach",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Grand Approach",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered The Grand Approach for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Relstaris."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_the_grand_approach",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

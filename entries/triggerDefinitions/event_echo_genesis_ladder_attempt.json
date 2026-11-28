@@ -1,0 +1,38 @@
+{
+  "event_echo_genesis_ladder_attempt": {
+    "name": "event_echo_genesis_ladder_attempt",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "genesis_ladder_attempt",
+        "operator": "regex",
+        "value": "completed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.genesis_ladder_attempt",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.genesis_ladder_attempt",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "The Genesis Ladder attempt has ended as it was ruled. Alcandrus Genesis remains first. Whatever the player did on the ladder is now the thing people at the Arena say about them; treatment, expense and standing follow, and no rank or title comes from it unless a judge ruled one."
+      }
+    ]
+  }
+}

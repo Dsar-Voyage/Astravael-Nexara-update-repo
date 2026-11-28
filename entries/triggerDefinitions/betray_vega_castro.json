@@ -1,0 +1,26 @@
+{
+  "betray_vega_castro": {
+    "name": "betray_vega_castro",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Vega Castro",
+        "operator": "lessThanOrEqual",
+        "value": -31
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.house_castro",
+        "operator": "subtract",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "instruction": "Word of the player's treatment of Vega Castro is spreading through House Castro. Doors are closing."
+      }
+    ]
+  }
+}

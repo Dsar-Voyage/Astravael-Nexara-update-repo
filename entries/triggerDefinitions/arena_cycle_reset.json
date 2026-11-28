@@ -1,0 +1,27 @@
+{
+  "arena_cycle_reset": {
+    "name": "arena_cycle_reset",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.day_of_tenday",
+        "operator": "equals",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "arena.stage",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "script": "const d=check({type:'read-number',key:'calendar.day'})||0;if(storage.lastReset===d){skip=true;}else{storage.lastReset=d;effects.push({type:'write-number',key:'arena.stage',operator:'set',value:0});effects.push({type:'write-number',key:'arena.round',operator:'set',value:0});effects.push({type:'story',instruction:'A new tenday and a new bracket cycle in Korrvane: last cycle\\'s results are on the Victory Wall and the Local Bracket Displays, the qualifier lists are open again, and any entrant who wants to compete registers afresh. Titles already won are kept as record; nothing is defended.'});}",
+    "effects": []
+  }
+}

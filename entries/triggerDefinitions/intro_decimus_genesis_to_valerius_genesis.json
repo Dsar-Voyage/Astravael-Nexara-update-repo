@@ -1,0 +1,47 @@
+{
+  "intro_decimus_genesis_to_valerius_genesis": {
+    "name": "intro_decimus_genesis_to_valerius_genesis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Decimus Genesis",
+        "operator": "greaterThanOrEqual",
+        "value": 41
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.intro_decimus_genesis_to_valerius_genesis",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Genesis Embassy"
+      },
+      {
+        "type": "story",
+        "query": "The player is currently interacting with or near Decimus Genesis in a conversational context"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Valerius Genesis",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Decimus Genesis mentions Valerius Genesis — someone the player should know. This is a genuine introduction, not a plot device."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.intro_decimus_genesis_to_valerius_genesis",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

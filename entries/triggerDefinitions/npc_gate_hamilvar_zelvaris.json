@@ -1,0 +1,47 @@
+{
+  "npc_gate_hamilvar_zelvaris": {
+    "name": "npc_gate_hamilvar_zelvaris",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Zelvaris Quarter"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_hamilvar_zelvaris",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Zelvaris Quarter where they could plausibly encounter Hamilvar Zelvaris — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Hamilvar Zelvaris",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Hamilvar Zelvaris of House Zelvaris. Introduce them properly: appearance, manner, what makes them distinctive. Hamilvar Zelvaris treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_hamilvar_zelvaris",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

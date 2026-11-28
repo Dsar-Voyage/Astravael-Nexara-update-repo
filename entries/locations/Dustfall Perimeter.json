@@ -1,0 +1,409 @@
+{
+  "Dustfall Perimeter": {
+    "name": "Dustfall Perimeter",
+    "region": "The Beacon Line",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "The Perimeter is Dustfall's immediate defensive edge: beacon lines, warning markers, barrier controls and a volunteer patrol yard that Draxen Sol organises without holding any rank. It is the most exposed ground in the settlement, open desert scrub and broken pale rock running out toward the corridor, with the wind carrying grit across everything and nothing overhead but hard daylight and, at night, the beacons. Structures here are welded salvage, old stone footings and cargo modules braced against the weather, lit by work lamps and strobes rather than by anything decorative. The Last Line Company's fortified barracks sits against it, and refugees arriving on foot come up the approach lane. Nothing here is a wall: the edge works through observation, warning and the speed with which volunteers can be raised, and town defence stays voluntary until danger reaches the street. Dustfall claims no corridor territory beyond its own edge, recognises no outside warrant automatically, and keeps water and shade at the head of the lane because people arrive needing both. It is exposed, watchful and improvised out of whatever the settlement could weld together.\n\nWork on offer here: Dustfall — The Contract Tavra Dropped (ask Tavra Korrin).",
+    "hiddenInfo": "Nothing here is a wall, and everyone defending it knows that. The perimeter works through observation, warning and the speed with which volunteers can be raised, not through fortification, and it claims no corridor territory beyond the settlement's own edge. Draxen has confirmed that the missing Corsair shipment was taken by an organised interception rather than lost to route conditions, which changes the question from recovery to who supplied the intelligence. Tavra Korrin's company is reliable, expensive and willing to break a contract when the work becomes indefensible — she recently abandoned an escort after learning the client intended to raid refugee housing, and the client has gone to the Claimants instead. That decision is still generating enemies. Bent Halo crews cross the line here on smuggler departures under an understanding nobody has written down. The Captured Equipment Rack holds Dravon hardware whose presence Dustfall has never formally explained, and Iven Torris keeps adding to it from checkpoint shells he should probably leave alone.",
+    "areas": {
+      "Northwatch Platform": {
+        "description": "A raised salvaged-steel platform facing the northern approach, fitted with optics and a warning horn. The structure is braced against the wind and reached by a welded stair, with a shade hood over the standing position and a bench that is too short for comfort on purpose. Two volunteers stand it in rotation, longer in bad dust, and the shift is passed over with a spoken handover rather than any log. From up here the route toward Quilrath is a smear of broken mesas, and everything moving on it has to be judged before it arrives: a carrier, a family on foot, a crew coming back early, a patrol that has no business this far south. Most of what is sighted turns out to be ordinary, which is the part newcomers find hardest to learn.",
+        "paths": [
+          "Volunteer Patrol Yard",
+          "Perimeter Beacon Line",
+          "Flight Warning Markers"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/546eb1f0-25f3-497e-9fed-d3cb52e6e8c1.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Perimeter Beacon Line": {
+        "description": "A strung line of dust-scored beacon towers marking where Dustfall considers itself to begin. The towers are mismatched, some of them old route infrastructure reused, some welded up locally, each with its own history of repair painted or scratched onto the base. Half of them work at any given time and the settlement argues about funding the rest, which is a maintenance and cost argument rather than a technical one. Their real function is social: crossing the beacons means local custom now applies to the traveller. Volunteers walk the line to check power feeds, children are told not to go past it, and crews use the working towers to fix their line in poor visibility.",
+        "paths": [
+          "Volunteer Patrol Yard",
+          "Northwatch Platform",
+          "Flight Warning Markers",
+          "Torris Salvage Camp"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3846385-1461-45c5-828f-4d1cef433274.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Volunteer Patrol Yard": {
+        "description": "An open yard of parked transports, equipment crates and a duty board where Draxen Sol assigns patrols to people who show up. The ground is hard standing swept clear of drift, the crates are stacked to break the wind, and a single shade frame covers the board and the water. There is no roster, no pay and no rank; people arrive, put their names up and are given something to do or sent home. Shifts are worked around other jobs, and several of the regulars bring children who sit in the shade with lesson work. Who turns out in a given week is one of the more accurate measures of what Dustfall currently believes about its own danger.",
+        "paths": [
+          "Northwatch Platform",
+          "Perimeter Beacon Line",
+          "Emergency Barrier Controls",
+          "Road Condition Board",
+          "Captured Equipment Rack",
+          "Last Line Barracks",
+          "Refugee Approach Lane"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/405baf24-291c-4d5f-9c03-071e48507ab6.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Emergency Barrier Controls": {
+        "description": "A hardened console operating the movable barriers and lane blocks that can close the settlement's ground approaches. It sits in a squat plated housing with a lid that has to be unlatched by hand, positioned so that whoever uses it is standing in plain view of the yard. Using it is a settlement-level decision that nobody has the authority to make alone, which has never fully been resolved; in a genuine townwide emergency, affected households, businesses and crews can authorise temporary delegates whose mandate expires with the incident. The panel is tested monthly and the test is the loudest scheduled event in Dustfall.",
+        "paths": [
+          "Volunteer Patrol Yard",
+          "Refugee Approach Lane"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0d80b22b-99a6-47f3-88a7-007ce0cb62da.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Flight Warning Markers": {
+        "description": "Worn aerial markers and strobes indicating where approach under flight is expected, and where it will be treated as hostile. They are mounted high on braced poles and on the tops of structures, their paint scoured back by wind-driven dust and repainted in whatever was available. Starian flight is ordinary here, so the markers are about intention rather than capability: they tell an arriving flier where to be seen coming in and where not to be. Crews teach the pattern to newer members before a first approach, and parents teach it to children along with landing distances. Fresh scoring on several of them records arguments that were settled before anyone reached the ground.",
+        "paths": [
+          "Northwatch Platform",
+          "Perimeter Beacon Line",
+          "Road Condition Board"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/68273f64-983d-48e3-a51b-42667261b626.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Refugee Approach Lane": {
+        "description": "A marked ground lane for people arriving on foot, exhausted, carrying children or unable to fly the last distance. It is a cleared run of hard ground edged with painted stone and low markers, wide enough for a group, with shade frames set along it at intervals. Water and shade are kept at the head of it, and a first container is not charged for. Arrivals are not automatically trusted and are not automatically returned; an outside classification proves nothing and neither does a warrant, so what happens next is worked out by the people present. Volunteers meet arrivals here rather than at the barrier, because the difference between the two has consequences people remember for years.",
+        "paths": [
+          "Volunteer Patrol Yard",
+          "Emergency Barrier Controls",
+          "Road Condition Board"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f6afb95d-c514-4a46-80b7-508b6017361f.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Captured Equipment Rack": {
+        "description": "Racked gear taken from raiders, abandoned patrols and stripped checkpoints: restraints, optics, inspection hardware, the occasional Dravon housing. The rack stands in the open at the edge of the yard under a shade sheet, each item tagged with where it came from in whatever hand did the tagging. Some of it is usable, some is evidence, and nobody has agreed which is which. Technicians come out from Refit Row to look at anything with control architecture in it, and more than one item has been identified as ordinary infrastructure with a current mark that proves nothing about its builder. Draxen keeps it visible on purpose.",
+        "paths": [
+          "Volunteer Patrol Yard",
+          "Last Line Barracks"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/369afc03-8df8-4df5-a4a7-791e7d732fd6.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Road Condition Board": {
+        "description": "A weather-sealed display of current route warnings: dust conditions, sightings, closures, which crews came back and which have not. It is mounted where the yard and the lane both see it, glazed in reinforced panel against the grit, with a stylus on a cord that has been replaced more often than the board. Entries are attributed and dated, because an old sighting passed off as current gets people killed. The shared route is not regularly patrolled, so what the board holds is intermittent and contradictory by nature, and readers are expected to weigh it rather than trust it. Departing crews read it without being asked to.",
+        "paths": [
+          "Volunteer Patrol Yard",
+          "Flight Warning Markers",
+          "Refugee Approach Lane",
+          "Torris Salvage Camp"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/080076eb-f70c-4ff4-884f-65861f0a00fe.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Torris Salvage Camp": {
+        "description": "Iven Torris's temporary camp beside a stripped checkpoint shell: a shelter, a sorting tarp and whatever he has dragged out of the ground this month. The shell beside it is a hollow of plating and collapsed footings with its markings still legible, which tells nobody anything reliable about who built it. The camp has been temporary for a long time and shows it, with a cooking rig, a water container and a sleeping space walled off by stacked finds. He can sense powered components through debris and has poor judgement about whether they should be removed. He owes Kaedra Vossan first choice of everything he finds.",
+        "paths": [
+          "Perimeter Beacon Line",
+          "Road Condition Board"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ad7d9c0-5077-4e21-9b85-e46bcdfb376c.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Last Line Barracks": {
+        "description": "The Last Line Company's fortified compound: part contract base, part home, built into the perimeter's strongest existing structure. Old stone footings and heavy plating carry newer cargo modules and a sealed roof, and the whole thing is maintained to a standard the rest of the perimeter finds slightly pointed. Tavra Korrin's crew is respected, costly and known to walk away from indefensible work, which makes the compound both trusted and resented depending on who was refused. Inside, the noise is domestic as often as operational: meals, arguments about maintenance shifts, somebody's child underfoot in a corridor. Families visit, children are fed here, and the contract table sits three rooms from the kitchen.",
+        "paths": [
+          "Volunteer Patrol Yard",
+          "Captured Equipment Rack",
+          "Contract Table",
+          "Equipment Wall"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/990fca68-0a58-4ec3-91cf-a15422c7c0fd.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Contract Table": {
+        "description": "The company's negotiating table, where terms, refusals and conditions are set out in front of the client rather than behind them. It is a plain heavy surface in a room with good light and no comfortable chairs, with the route deck through one door and the equipment wall through another so that a client can see what they are hiring. Tavra states what the crew will not do before discussing price, and a Dravon-backed contract is not automatically recognised at this table. Terms are settled in credits, sponsorship or practical obligation, and the refusals are written down alongside the acceptances. Clients who object to the conditions are welcome to hire the Claimants, and are told so.",
+        "paths": [
+          "Last Line Barracks",
+          "Tavra's Office",
+          "Equipment Wall",
+          "Joric's Route Deck"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fb26a37-0b68-4a0f-ae69-279e0516744c.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Equipment Wall": {
+        "description": "A racked wall of company kit maintained to a standard the rest of Dustfall finds slightly excessive: weapons, armour, breaching gear, field medical packs. The rack is purpose-built rather than salvaged, lit properly, with each position labelled and a working surface below it for strip-downs. Everything is signed out and signed back, and a member who returns something dirty hears about it from whoever inherits it next. Patched plates and repaired housings sit beside newer stock, since the company's advantage is maintenance rather than supply. Maintenance shifts are shared, including by the people who complain hardest about them.",
+        "paths": [
+          "Last Line Barracks",
+          "Contract Table",
+          "Brask's Heavy Bay"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9153503b-382b-4be8-97ad-51b32b770e2e.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Shared Kitchen": {
+        "description": "The barracks kitchen, where Brask Hollan cooks for the company and anybody a member has brought home. It is a wide room of well-used equipment and long tables, the warmest space in the compound, with a preservation store off one side and the coffee-and-brew end permanently occupied. Meals run at fixed hours and are kept back for anyone still working. It is the compound's actual social centre and the reason recruits stay: people eat together, argue about repairs, teach each other things and let visiting families take the good seats. Arguments about a contract tend to reach their honest version here rather than at the table.",
+        "paths": [
+          "Brask's Heavy Bay",
+          "Sleeping Quarters",
+          "Family Visitor Bunks",
+          "Maela's Treatment Room"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb4206da-d517-47c3-b527-ee0d58fff324.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Maela's Treatment Room": {
+        "description": "Maela Drin's clinical room inside the barracks: examination support, clean storage and a recovery corner, maintained better than most of the compound. The lighting is good, the surfaces are properly sealed against dust, and the equipment is current work kept in order rather than improvised. She treats company wounds and, quietly, civilians the Care House cannot reach in time, with stabilisation coming first and referral discussed afterwards according to what is actually available. Consent is asked for and explained, and a person who brought a patient in does not thereby speak for them. Her supplies run through the same shortage as everyone else's.",
+        "paths": [
+          "Shared Kitchen",
+          "Sleeping Quarters"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/59510c49-eb5f-46d5-bfc9-fcb5970fddad.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Joric's Route Deck": {
+        "description": "Joric Pell's planning deck of route overlays, timing notes and accumulated sightings, all of it dated and sourced. The overlays are projected and annotated over a wide working surface, with the older paper-and-plate material he refuses to discard racked along the wall behind. He builds escort plans around what is actually known rather than what would be convenient, and marks the gaps as gaps: the shared route is not regularly patrolled, so a quiet week proves nothing. Crews are walked through the plan before departure and are expected to argue with it. Draxen consults him before any coordinated perimeter response.",
+        "paths": [
+          "Contract Table",
+          "Tavra's Office"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8db088d2-1a4a-42fc-8b2f-5e57d1798554.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Brask's Heavy Bay": {
+        "description": "A high bay for the company's heavy transport, support weapons and lifting gear, with Brask Hollan usually underneath something. The roller door opens onto the perimeter side, the floor is stained dark with years of spilled coolant, and the lifting frames overhead are rated, inspected and argued about. He handles transport and heavy support for the Frontier Care House when they need a patient moved, which he treats as part of the job rather than as a favour. Vehicles come back damaged and go out repaired, and he narrates the repair to anyone who lingers. The bay smells of coolant and, on good days, of whatever he has left cooking next door.",
+        "paths": [
+          "Equipment Wall",
+          "Shared Kitchen"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1aa2e25-9b60-499a-b94c-2d22ed27ab42.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Tavra's Office": {
+        "description": "A small hard room where Tavra Korrin keeps contracts, refusals and the company's record of who it has disappointed. There is a desk, a secure terminal, two chairs and nothing on the walls, and the door shuts properly, which is rarer in the compound than it sounds. She reviews every job against the line she will not cross, and writes down why when she breaks one. The record is available to clients who ask, which is the point of keeping it. She holds no authority in Dustfall beyond her own company and says so whenever anyone tries to give her some. That written record is the reason clients trust her and the reason some of them hate her.",
+        "paths": [
+          "Contract Table",
+          "Joric's Route Deck"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed4ee1b9-d5ec-4989-ba7d-3709a9381cdc.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Sleeping Quarters": {
+        "description": "Partitioned crew quarters with personal strips, repaired lockers and blackout curtains for people who work rotating hours. The partitions are salvaged panel, each bay personalised with paint, fabric, family objects and whatever house fragment the occupant still keeps, and the air handling is maintained properly because the alternative is dust in the bedding. Quiet periods are enforced by the crew rather than by rule, which works until it does not. Between contracts the room is ordinary: letters written, equipment cleaned on a bunk, somebody reading aloud to nobody in particular, an argument about whose turn it is to reseal the door. Somebody is always asleep at an inconvenient time, and somebody is always resenting it.",
+        "paths": [
+          "Shared Kitchen",
+          "Maela's Treatment Room",
+          "Family Visitor Bunks"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbd9247a-d0d8-4a10-8725-e204558469ee.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Family Visitor Bunks": {
+        "description": "A separate bunk room for partners, children and relatives staying while a member is on contract or recovering. It is plainer than the crew quarters and better sealed, with bunks, storage, a table under a good lamp and a strip of wall where visiting children's drawings accumulate and are not taken down. It is deliberately outside the working areas, so nobody staying here has to walk past the equipment wall to reach a meal. Visits run long when a contract does, and lesson work gets done at the table while somebody's parent is away. The company treats the room as proof that mercenary work here is a job rather than a life sentence, and the argument mostly holds.",
+        "paths": [
+          "Shared Kitchen",
+          "Sleeping Quarters"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f07ed92e-9001-417a-8543-5828aa8f35cb.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": -115,
+    "y": 130,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4b269702-8df5-4f22-8f33-81a325eb4af0.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

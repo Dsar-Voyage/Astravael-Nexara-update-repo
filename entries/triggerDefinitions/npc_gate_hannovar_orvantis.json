@@ -1,0 +1,47 @@
+{
+  "npc_gate_hannovar_orvantis": {
+    "name": "npc_gate_hannovar_orvantis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Orvantis Quarter"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_hannovar_orvantis",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Orvantis Quarter where they could plausibly encounter Hannovar Orvantis — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Hannovar Orvantis",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Hannovar Orvantis of House Orvantis. Introduce them properly: appearance, manner, what makes them distinctive. Hannovar Orvantis treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_hannovar_orvantis",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

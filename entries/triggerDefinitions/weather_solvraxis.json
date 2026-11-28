@@ -1,0 +1,15 @@
+{
+  "weather_solvraxis": {
+    "name": "weather_solvraxis",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "script": "const R=[\"Castro Heights\",\"The Academy Sprawl\",\"The Archive Quarter\",\"The Forest Gate\",\"Glowroot Deep\",\"The Low Shelf\",\"The Worked Clearing\"];const rg=String(check({type:'party-region'})||'');if(R.indexOf(rg)<0){skip=true;}else{const s=check({type:'read-number',key:'calendar.season_index'})||0;const band=[0, 1, 1, 2, 2, 3, 3, 0];const B=['Solvraxis, white stone and dark star-glass on a hillside with forest and ridge beyond: silver-blue light on the avenues, reflective pools at the turns catching the sky, mist in the forest at the Forest Gate in the mornings. Green seasons bring soft rain through leaves, wet white stone, and the Glowroot Deep\\'s own dim green light under the canopy.','Solvraxis in the heat: bright white stone that hurts to look at by midday, cool under the academy arcades, the pools warm by evening, cicada-loud forest edges and dry needle scent on the ridge. Afternoon storms build over the forest and give the hillside an hour of hard rain and running steps.','Solvraxis cooling: leaves down on the terraces, mist that stays in the forest all day, the pools still and grey, students in layers on the Academy Sprawl. Clear cold evenings with the Castro Citadel\\'s terrace lit above the city. Rain soaks the Worked Clearing and the Low Shelf mud remembers it.','Solvraxis cold seasons: frost on white stone that makes the avenues glow, snow on the ridge and in the forest, the pools skinned with ice the children test, breath in the archive reading rooms until the heating catches up. Quiet, restrained, a city that treats winter as a study season.'];const L=['Brightrise: the year\\'s renewal, light at its fullest, mornings fresh and afternoons warm.','Highfire: early summer at peak activity, long bright days, heat building through the afternoon.','Longburn: late summer, the hardest heat, short tempers, dust and glare, storms when they come.','Ashfall: cooling, the first cold mornings, clear sharp light, the year\\'s efforts being weighed.','Dimcycle: early winter, the light dimming, shorter days, interiors and lamps mattering more.','Deephold: midwinter, coldest and darkest, wind with teeth, cities turned inward.','Ironbreak: late winter, the thaw beginning, wet ground, cold nights and hopeful days.','Greenward: the turn before spring, routes reopening, green returning where anything grows.'];var _ws=(storage.weatherSeason&&typeof storage.weatherSeason==='object')?storage.weatherSeason:{};if(_ws['solvraxis']===s){skip=true;}else{_ws['solvraxis']=s;storage.weatherSeason=_ws;effects.push({type:'story',instruction:'Weather note (solvraxis). '+L[s]+' '+B[band[s]]+' Carry this forward as texture; do not announce it.'});}}",
+    "effects": []
+  }
+}

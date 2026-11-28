@@ -1,0 +1,47 @@
+{
+  "event_start_solvraxis_archive_breach": {
+    "name": "event_start_solvraxis_archive_breach",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "solvraxis_archive_breach",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Ravello Archive House"
+      },
+      {
+        "type": "story",
+        "query": "A security breach or unauthorized access has been discovered at the Ravello Archive House and the player is present or visiting"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "solvraxis_archive_breach"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.solvraxis_archive_breach",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

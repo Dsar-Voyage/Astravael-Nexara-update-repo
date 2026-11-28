@@ -1,0 +1,121 @@
+{
+  "Volen Firebreak Garrison": {
+    "name": "Volen Firebreak Garrison",
+    "region": "The Wall Routes",
+    "complexityType": "wilderness",
+    "detailType": "basic",
+    "radius": 8,
+    "x": 13,
+    "y": -13,
+    "basicInfo": "A House Volen garrison post along the basalt firebreak walls south of Ignivex, where wall routes run in long straight lengths between the city's thermal core and the volcanic waste beyond. Caldris-built fortification anchors the post. Patrols monitor the thermal ground for vent activity, unauthorized salvage operations, and movement along the desert approaches from the south.",
+    "hiddenInfo": "House Volen maintains this garrison partly for civic protection and partly to control access to the geothermal fields. The Caldris stoneworks that built the walls also built concealed monitoring points that Volen uses to watch the Corsair gate traffic without Corsair knowing. The garrison commander reports to both Volen and the city's civil protection office, and the two chains of command do not always agree.",
+    "areas": {
+      "Wall Gate Checkpoint": {
+        "description": "A fortified gate cut through the basalt firebreak wall, wide enough for a cargo hauler and reinforced with copper-bronze banding. Volen guards question travellers and inspect cargo. A heat-shielded booth sits on each side of the gate. Beyond the wall, the ground drops away toward the thermal plates and the desert.",
+        "paths": [
+          "Wall-Top Walkway",
+          "Thermal Observation Post"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a505ffd-c9e1-4329-9989-32997188d32c.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Wall-Top Walkway": {
+        "description": "The top of the firebreak wall, wide enough for two abreast, running east and west in a straight black line. Patrol officers walk this route scanning the waste with hand optics. Fire vents glow along the southern horizon at night. The walkway is exposed to wind and to anything airborne, but the wall's height gives a commanding view of approach routes from the desert.",
+        "paths": [
+          "Wall Gate Checkpoint",
+          "Garrison Barracks Block"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/431676ea-2531-4fb0-83f1-9a2a86c83f6e.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Thermal Observation Post": {
+        "description": "A shielded platform beyond the wall, built on basalt pilings above thermal ground that radiates visible heat shimmer. Monitoring equipment tracks vent pressure, ground temperature, and crawler gallery activity. The platform shakes when a vent coughs below. Ventcrawler galleries are marked with red stakes in a semicircle around the post.",
+        "paths": [
+          "Wall Gate Checkpoint",
+          "Ash Slope Descent"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3a395da2-6564-4531-9389-d9732711ce78.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Garrison Barracks Block": {
+        "description": "A low block of black stone behind the wall, heat-channelled from the geothermal tap below. Bunks, an armoury, a mess, and a comms station occupy a single level. Off-duty guards play cards at a stone table. The walls are thick enough to muffle the vent-rumble but not a Ventcrawler surfacing through the foundation — it has happened twice.",
+        "paths": [
+          "Wall-Top Walkway"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69e34d6d-6091-4927-8a90-f0254dde68ce.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Ash Slope Descent": {
+        "description": "A steep path of loose grey ash descending from the observation post toward the open volcanic waste. Red stakes mark Ventcrawler galleries on both sides. The ash is deep enough to swallow a boot to the ankle, and the ground beneath it is warm. Vent steam rises in thin columns ahead. This is where Volen patrols turn back and the wild ground begins.",
+        "paths": [
+          "Thermal Observation Post"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/604abefe-bdd9-40a3-89c4-a9c4ec61c167.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fed3f3b9-5fde-497d-8c2c-e6d1b86f8688.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "discover_region_the_black_star_rise": {
+    "name": "discover_region_the_black_star_rise",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "The Black Star Rise"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_the_black_star_rise",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Black Star Rise",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered The Black Star Rise for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Quilrath."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_the_black_star_rise",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

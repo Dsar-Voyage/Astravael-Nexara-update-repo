@@ -1,0 +1,53 @@
+{
+  "quest_unlock_trade_star_glass_for_the_hundred_house_market": {
+    "name": "quest_unlock_trade_star_glass_for_the_hundred_house_market",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Bellovari Market District"
+      },
+      {
+        "type": "read-number",
+        "key": "city.solvraxis",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "quest-status",
+        "questId": "Trade — Star-Glass for the Hundred-House Market",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "House Bellovari",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Darian Bellovari has, in play and to the player's face, shown a specific star-glass consignment meant for the Solvraxis Cultural Gallery in Relstaris and asked the player to make the arrangement with Serrin Bellovari's office."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Cargo-Check Station in Bellovari Market District, Darian Bellovari can offer this work during a direct conversation: Settle the terms for the Star-Glass Workshop consignment with Darian Bellovari, see it shipped through the Corsair Housefront, and have it received and contracted with Serrin Bellovari at the Public Contract Hall of the Relstaris Grand Market. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Trade — Star-Glass for the Hundred-House Market"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.trade_star_glass_for_the_hundred_house_market",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.trade_star_glass_for_the_hundred_house_market'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.trade_star_glass_for_the_hundred_house_market'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.trade_star_glass_for_the_hundred_house_market',operator:'set',value:_d});}}}"
+  }
+}

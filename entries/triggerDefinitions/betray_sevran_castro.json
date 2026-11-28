@@ -1,0 +1,26 @@
+{
+  "betray_sevran_castro": {
+    "name": "betray_sevran_castro",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Sevran Castro",
+        "operator": "lessThanOrEqual",
+        "value": -31
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.house_castro",
+        "operator": "subtract",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "instruction": "Word of the player's treatment of Sevran Castro is spreading through House Castro. Doors are closing."
+      }
+    ]
+  }
+}

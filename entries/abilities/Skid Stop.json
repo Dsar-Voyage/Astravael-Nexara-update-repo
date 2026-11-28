@@ -1,0 +1,24 @@
+{
+  "Skid Stop": {
+    "name": "Skid Stop",
+    "description": "Arrest the user's own slide, skid or slip on a surface, halting a fall down a slope, a slide across ice or a stumble on a slick deck.\n\nArrest Touch worked on a chosen movement under contact; this applies the lock to the user's own body against the ground beneath it. It stops sliding, not falling through air, and needs a surface to lock against. The stop is sudden and can wrench a joint at speed. It does not help a companion sliding beside the user, does not fix the user in place afterward and cannot hold against a pull from something else once the slide is stopped.\n\n[innate biological action]",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Vector locking",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Affinity Control",
+        "amount": 5
+      },
+      {
+        "type": "characterLevel",
+        "amount": 2
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 4
+  }
+}

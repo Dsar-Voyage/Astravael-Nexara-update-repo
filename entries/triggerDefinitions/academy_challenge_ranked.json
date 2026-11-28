@@ -1,0 +1,47 @@
+{
+  "academy_challenge_ranked": {
+    "name": "academy_challenge_ranked",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Academy Affinity and Combat Campus"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "[Title] Academy Challenge Ring Ranked"
+      },
+      {
+        "type": "story",
+        "query": "The player, a registered student, has won an approved student challenge in the Public Challenge Ring and has been entered in the campus rankings"
+      }
+    ],
+    "script": "const _t=check({type:'player-traits'})||{};const _all=[].concat.apply([],Object.keys(_t).map(function(k){return _t[k]||[];}));if(!_all.some(function(x){return new RegExp('Student|Apprentice|In training|Teenager','i').test(String(x));})){skip=true;}",
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "[Title] Academy Challenge Ring Ranked",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "write-number",
+        "key": "rep.relstaris_academy",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "An approved challenge, won and entered in the rankings. Instructors treat it as information about what to teach next; Aurex Genesis notices technique, not glory. Rankings are internal to the campus; sponsors may not publicly claim participants, and any betting around student matches is illegal and draws the Combat Ethics Chamber. This is not Korrvane."
+      }
+    ],
+    "scope": "player"
+  }
+}

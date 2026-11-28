@@ -1,0 +1,29 @@
+{
+  "Walking Hold": {
+    "name": "Walking Hold",
+    "description": "Hold a lock on a single movement vector without maintaining contact, keeping a beam from falling or a rolling load from moving while the user walks out from under it or around it.\n\nEvery earlier lock ended when contact broke; this one survives it, within the practised range, for as long as the user can keep attention on the held vector while moving. One vector on one subject; a second demand drops the first. The held object is not supported, only stopped along that line, and it can still move on any line the lock does not cover. Distance and distraction both wear the hold down, and it fails outright if the user is struck or falls.\n\n[innate biological action]",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Vector locking",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Affinity Control",
+        "amount": 25
+      },
+      {
+        "type": "characterLevel",
+        "amount": 10
+      },
+      {
+        "type": "trait",
+        "variable": "Affinity Refinement",
+        "amount": 1
+      }
+    ],
+    "bonus": 30,
+    "cooldown": 8
+  }
+}

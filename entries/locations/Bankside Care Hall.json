@@ -1,0 +1,167 @@
+{
+  "Bankside Care Hall": {
+    "name": "Bankside Care Hall",
+    "region": "Waypoint Sprawl",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "Helvyra's independent care institution, wide and plain and chronically busy, with intake doors sized for a crane-injured rigger on a powered stretcher. It stands on the First Terrace, deliberately close to the working levels, with an emergency lift running straight down to the Barge Quays, so a serious accident at the waterline arrives here before the news of it does. It takes crush injuries off the quays, blade wounds from both sword schools and whatever travellers arrive carrying. There are no house colours anywhere in the building, and that is deliberate. The palette inside is neutral to the point of being a statement: pale composite, even working light, and plain signage rather than the bright route colour-codes that label everything else in the city. It is not Corsair, not house-run and not for sale, and its neutrality is treated as a civic asset by people who agree on very little else. Anyone who cannot pay is treated anyway. Dock crews, riggers, barge families, students from both banks and travellers wait in the same court and behave, because the custom is older than any current grievance and the staff enforce it without raising their voices. It is never quiet, and it has never finished being busy.",
+    "hiddenInfo": "Meya Orlin is chief physician and has been logging an injury pattern that matches no known blade style, which puts her in quiet correspondence with Daxor Veltrax's forensic question on the other bank. Neither of them has said so publicly. The hall's neutrality is fierce and defended: students from Rux's school and the Redcourt wait in the same court and behave, Bank Wardens deliver river casualties without jurisdictional argument, and staff will refuse to confirm that a patient is here at all, to anyone, including a house. That refusal is currently being tested. Anyone who cannot pay is treated anyway, which means the hall sees the city's failures before any ledger does: the injuries that come in during a bad season tell you which trades are being pushed. The Morvane family supplies its botanicals, and the emergency lift runs straight down to the Barge Quays, so a serious quay accident arrives before the news of it does.",
+    "areas": {
+      "Intake Hall": {
+        "description": "Doors wide enough for a powered stretcher with a rigger still strapped to a load frame. Triage happens standing up in the doorway, with the injury logged before the name. Floor markings route arrivals by severity rather than by who brought them, which is the first thing the hall makes clear to anyone wearing a house crest. The hall is wide, low and stripped of anything that cannot be washed down, lit evenly so that nothing depends on where a person happens to be standing. Wardens bring river casualties in from one side and the emergency lift from the quays opens on the other. Staff call across the space in a shorthand of grades and bay numbers that visitors find alarming and that never rises in pitch.",
+        "paths": [
+          "Dispensary",
+          "Trauma Bays",
+          "Waiting Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c0259233-885a-4eba-bde2-3de4ba2b67cc.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Trauma Bays": {
+        "description": "Curtained bays with articulated tables and overhead systems that come down to the patient rather than the other way round. Crush and cable injuries, drops, blade wounds. Staff work fast and talk quietly, and the only raised voice is usually somebody's escort being walked back out to the waiting court. The bays run off a single corridor so equipment and staff can be pulled from one to the next without anyone leaving the working side, and the curtains are for dignity rather than secrecy: everything is audible and nobody comments. The systems overhead are entirely modern and entirely unglamorous. Dock injuries and training wounds are handled in adjacent bays as a matter of routine.",
+        "paths": [
+          "Intake Hall",
+          "Physician's Office",
+          "Recovery Ward"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a155dcae-a0c7-411c-b6a0-786392cd17a5.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Recovery Ward": {
+        "description": "Rows of beds for people who cannot yet go back down the terraces, flight balconies shuttered, and a strict rule about visitors bringing work in with them. Barge crew recover beside Redcourt students. Conversations across the aisle are how a surprising amount of the city's cross-bank gossip actually travels. The shutters stay closed because a patient who can see a balcony begins calculating how soon they could use it, and there are no route-boards on these walls at all. Crews visit in numbers and are asked to come in fewer; families bring food up from the market halls. A factor arriving with a contract for a patient to sign is walked straight back out.",
+        "paths": [
+          "Dispensary",
+          "Quiet Room",
+          "Trauma Bays"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e33b82f0-8c86-4eb3-8672-efbe077d920b.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Physician's Office": {
+        "description": "Meya Orlin's room: a desk buried in case records, wall charts of injury patterns sorted by trade, and two chairs for the arguments she has with instructors from both sword schools. She wins those by outlasting them. One chart on the wall has no trade heading, and she offers no explanation for it. The room is small for its function and has never been reorganised, records stacked in an order only she can navigate, a single window onto the working side rather than the view. The charts are the office's real furniture: injuries by trade, by season, by school, each one an argument she has assembled rather than an opinion she holds. She keeps the door open by default, which makes the arguments semi-public.",
+        "paths": [
+          "Dispensary",
+          "Quiet Room",
+          "Trauma Bays"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e3beda4b-2349-4179-9f70-c144dcc1f79a.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Dispensary": {
+        "description": "A counter and a wall of locked cabinets stocked from Morvane botanicals and manufactured preparations, with a keeper who checks a grading seal before dispensing anything. Preparation happens behind a glass screen in full view. The ledger tracks what went where, not who paid, because frequently nobody did. Stock arrives from the market stall on the river's schedule and from manufactured suppliers on contract, and the keeper reconciles the two daily against what the wards have used. The seal check is not a formality: a grading mark that cannot be verified means the preparation does not leave the counter, whoever is waiting for it. Cabinets are locked, logged, and opened one at a time.",
+        "paths": [
+          "Intake Hall",
+          "Physician's Office",
+          "Recovery Ward"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7f9a3486-ac30-43da-8cad-29f375155097.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Quiet Room": {
+        "description": "A small plain room off the corridor for conversations that should not happen in a ward: a death, a diagnosis, a refusal to name a patient to someone who badly wants the name. Soft light, no window onto the hall, and a door that closes properly. Staff book it more often than they would like to. The furnishing is deliberately unmemorable, a few chairs and a water point and nothing to read, because the room is meant to be the least interesting place in the building. It is the only space in the hall where the working noise cannot be heard, and the silence lands harder than people expect. House representatives asking after a patient are received here, sitting down, and refused politely.",
+        "paths": [
+          "Physician's Office",
+          "Recovery Ward",
+          "Waiting Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f5aac33-53d2-44d3-ba65-e8386b94b0d5.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Waiting Court": {
+        "description": "An open courtyard where families, crews and escorts wait, with benches, a water point and a route-board nobody is really reading. Students from Rux's school and the Redcourt sit here at the same time and behave, because the custom is older than either school's grudge and the staff enforce it without raising their voices. The court is open to the sky and planted along one edge, which makes it the only part of the hall pleasant to sit in, and the benches are worn smooth where they face the intake doors. Crews come up from a shift still in working gear and wait through the evening, with food carried over from the market halls. Nobody is asked to leave at any hour.",
+        "paths": [
+          "Intake Hall",
+          "Quiet Room"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7824a3ee-b1b8-4315-a788-91507552f3ed.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": -82,
+    "y": 118,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e3084c0-431c-478a-b0cb-d470cb11aef3.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

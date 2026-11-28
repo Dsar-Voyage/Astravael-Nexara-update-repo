@@ -1,0 +1,47 @@
+{
+  "event_start_vexorath_design_claim": {
+    "name": "event_start_vexorath_design_claim",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "vexorath_design_claim",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Vexorath Exchange"
+      },
+      {
+        "type": "story",
+        "query": "The player is at the Vexorath Exchange and an independent inventor's design is challenged by a Contair fabrication supervisor who claims the design matches a shelved Contair project"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "vexorath_design_claim"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.vexorath_design_claim",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "quest_unlock_study_a_mark_the_hall_never_issued": {
+    "name": "quest_unlock_study_a_mark_the_hall_never_issued",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Open Circle"
+      },
+      {
+        "type": "read-number",
+        "key": "city.helvyra",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "quest-status",
+        "questId": "Study — The Hand Behind the Mark",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "The Open Circle",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Quenna Sil has, in play and to the player's face, shown a working charm carrying a certification mark the Certification Hall has no record of and asked the player to trace it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Lecture Rings in The Open Circle, Quenna Sil can offer this work during a direct conversation: Trace the uncertified mark from the charm on the Charm Piecework Edge to the hand that wrote it and the hand that marked it, and bring Quenna Sil a finding the Certification Hall can act on. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Study — The Hand Behind the Mark"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.study_a_mark_the_hall_never_issued",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.study_a_mark_the_hall_never_issued'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.study_a_mark_the_hall_never_issued'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.study_a_mark_the_hall_never_issued',operator:'set',value:_d});}}}"
+  }
+}

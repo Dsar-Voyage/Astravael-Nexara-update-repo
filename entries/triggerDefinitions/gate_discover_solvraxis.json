@@ -1,0 +1,43 @@
+{
+  "gate_discover_solvraxis": {
+    "name": "gate_discover_solvraxis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Lunar Gate District"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.gate_discover_solvraxis",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Lunar Gate District",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-number",
+        "key": "gate.solvraxis",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player has discovered Lunar Gate District in Solvraxis. Solvraxis's Lunar Gate District — three platforms under white stone and dark star-glass, serving Relstaris, Korrvane, and Helvyra. A calm orientation hall and peace line where weapons are screened. The academic city's connection to the wider world. This gate is now available as a fast travel point."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.gate_discover_solvraxis",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

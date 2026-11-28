@@ -1,0 +1,47 @@
+{
+  "npc_gate_draxen_sol": {
+    "name": "npc_gate_draxen_sol",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Dustfall Perimeter"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_draxen_sol",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.dustfall",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Dustfall Perimeter where they could plausibly encounter Draxen Sol — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Draxen Sol",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Draxen Sol. Introduce them properly: appearance, manner, what makes them distinctive. Draxen Sol treats the player as a stranger who has earned enough standing in Dustfall to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_draxen_sol",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

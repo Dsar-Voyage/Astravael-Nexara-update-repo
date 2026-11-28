@@ -1,0 +1,30 @@
+{
+  "chain_dustfall_to_ignivex": {
+    "name": "chain_dustfall_to_ignivex",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Dustfall — Patch It Before Dark"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Ignivex — Keep the Fires Lit",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Ignivex — Keep the Fires Lit"
+      },
+      {
+        "type": "story",
+        "instruction": "Repair work in Dustfall proved the player has hands for tools. The Ignivex forges can always use a capable civilian on the shift rotation."
+      }
+    ]
+  }
+}

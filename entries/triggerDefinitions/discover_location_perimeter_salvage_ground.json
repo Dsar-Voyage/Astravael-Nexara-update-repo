@@ -1,0 +1,37 @@
+{
+  "discover_location_perimeter_salvage_ground": {
+    "name": "discover_location_perimeter_salvage_ground",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Perimeter Salvage Ground"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_perimeter_salvage_ground",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Perimeter Salvage Ground",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found Perimeter Salvage Ground for the first time. The scattered salvage ground beyond Dustfall's maintained perimeter, where decommissioned cargo modules and stripped machinery slowly surrender to wind and sun. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_perimeter_salvage_ground",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

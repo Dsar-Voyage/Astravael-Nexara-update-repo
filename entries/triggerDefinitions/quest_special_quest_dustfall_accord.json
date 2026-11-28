@@ -1,0 +1,31 @@
+{
+  "quest_special_quest_dustfall_accord": {
+    "name": "quest_special_quest_dustfall_accord",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Dustfall — Patch It Before Dark"
+      },
+      {
+        "type": "read-number",
+        "key": "rep.unbroken_accord",
+        "operator": "lessThan",
+        "value": 15
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.unbroken_accord",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "The Unbroken Accord monitors frontier settlements closely. Work that keeps Dustfall running is work that maintains the stability they protect."
+      }
+    ]
+  }
+}

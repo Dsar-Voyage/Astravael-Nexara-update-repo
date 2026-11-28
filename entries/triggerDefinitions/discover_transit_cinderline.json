@@ -1,0 +1,37 @@
+{
+  "discover_transit_cinderline": {
+    "name": "discover_transit_cinderline",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Cinderline Transit"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_transit_cinderline",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Cinderline Transit",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has discovered Cinderline Transit in Ignivex. The Cinderline — Ignivex's internal movement system: heat-resistant lanes, thermal-shielded platforms, and cargo lifts connecting the forges, terraces, and residential quarters. Fast travel within the city, built to handle the volcanic environment."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_transit_cinderline",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

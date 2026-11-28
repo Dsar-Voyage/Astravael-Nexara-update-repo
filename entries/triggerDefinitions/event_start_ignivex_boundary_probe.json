@@ -1,0 +1,47 @@
+{
+  "event_start_ignivex_boundary_probe": {
+    "name": "event_start_ignivex_boundary_probe",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "ignivex_boundary_probe",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Caldris Wallworks"
+      },
+      {
+        "type": "story",
+        "query": "The player is at Caldris Wallworks in Ignivex and a confirmed boundary probe is detected on the eastern approach, with defense crews taking positions"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "ignivex_boundary_probe"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.ignivex_boundary_probe",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

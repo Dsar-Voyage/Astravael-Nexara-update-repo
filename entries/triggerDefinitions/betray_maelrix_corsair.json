@@ -1,0 +1,26 @@
+{
+  "betray_maelrix_corsair": {
+    "name": "betray_maelrix_corsair",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Maelrix Corsair",
+        "operator": "lessThanOrEqual",
+        "value": -31
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.house_corsair",
+        "operator": "subtract",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "instruction": "Word of the player's treatment of Maelrix Corsair is spreading through House Corsair. Doors are closing."
+      }
+    ]
+  }
+}

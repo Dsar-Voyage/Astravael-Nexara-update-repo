@@ -1,0 +1,48 @@
+{
+  "quest_done_corridor_the_name_on_the_wrong_list": {
+    "name": "quest_done_corridor_the_name_on_the_wrong_list",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Corridor — The Name on the Wrong List"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 300
+      },
+      {
+        "type": "write-number",
+        "key": "city.dustfall",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "write-number",
+        "key": "rep.unbroken_accord",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "write-number",
+        "key": "rep.claimants",
+        "operator": "subtract",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The household lives here under the name Dustfall received, which may not be the one Ovar wrote or the one Miren holds; all three records persist. If the Claimants took anyone, Dustfall remembers who let it happen and who did not. Ovar's list has one more line or one more question, and the Archive's will too once the word reaches it. Who the Erased are remains unanswered."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

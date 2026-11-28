@@ -1,0 +1,33 @@
+{
+  "arena_ladder_recorded": {
+    "name": "arena_ladder_recorded",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "genesis_ladder_attempt",
+        "operator": "equals",
+        "value": "completed"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "[Title] Genesis Ladder Challenger"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "[Title] Genesis Ladder Challenger",
+        "target": "satisfyingPlayers"
+      }
+    ],
+    "scope": "player"
+  }
+}

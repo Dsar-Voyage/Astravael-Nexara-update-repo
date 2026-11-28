@@ -1,0 +1,41 @@
+{
+  "rhythm_korrvane_arena_day_r1": {
+    "name": "rhythm_korrvane_arena_day_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.day_of_tenday",
+        "operator": "equals",
+        "value": 9
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player is in Korrvane on the day of the weekly final — crowd energy, bracket announcements, fighters preparing, or the final being discussed"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "korrvane"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Ninth day, market day: the weekly final, a citywide event. Work stops early; the Arena Street Food Ring and Luxaryn's vendors are at full strength, the Gate Plazas take the overflow, the Betting Stands close their lines before the bout, and the residential levels throb. The final is fought before the judges under declared conditions; afterwards the champion appears before the judges, takes medical review, stands for the record and answers publicly whether they accept or decline the Genesis Ladder. If they accept, the bowl goes silent for the attempt against Alcandrus Genesis. The after-match commons at Luxaryn run late. Any player not competing experiences this as the city's rhythm, not as an obligation."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
+  }
+}

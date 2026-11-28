@@ -1,0 +1,36 @@
+{
+  "quilrath_confinement_active": {
+    "name": "quilrath_confinement_active",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "quilrath.confined",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player is currently confined in a Quilrath holding facility or work assignment and a new day or shift has begun"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "quilrath.confined",
+        "operator": "add",
+        "value": -1
+      },
+      {
+        "type": "story",
+        "instruction": "Another period of confinement. The routine is real: wake call, supervised wash, meal queue at the ward canteen, assigned work duty, supervised yard time if earned, evening count. The work assignment matches the facility — sorting, cleaning, maintenance, material processing, records filing. Guards are operators doing a rotation, not personal enemies. Other confined people have their own offenses, grades and attitudes. Time passes and the review date approaches. Play the confinement as a real environment with choices: cooperation, resistance, alliances, information, trade in small comforts, and the question of what the player does when the routine offers a gap. When the confinement counter reaches zero, the review is due."
+      }
+    ],
+    "script": "if(Number(check({type:'read-number',key:'quilrath.confined'}))<=1){effects.push({type:'write-boolean',key:'quilrath.review_pending',operator:'set',value:true});}"
+  }
+}

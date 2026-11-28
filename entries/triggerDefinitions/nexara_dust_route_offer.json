@@ -1,0 +1,35 @@
+{
+  "nexara_dust_route_offer": {
+    "name": "nexara_dust_route_offer",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Grit and Supply"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Dust On The Route",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThan",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "query": "Veyra Corsair is actually present or in a confirmed conversation with the player and has described the missing Corsair shipment intended for Grit and Supply. The player has expressed interest in investigating rather than declined; a rumor or mere shop arrival is insufficient."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Dust On The Route"
+      }
+    ]
+  }
+}

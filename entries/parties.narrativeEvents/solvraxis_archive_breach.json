@@ -1,0 +1,19 @@
+{
+  "solvraxis_archive_breach": {
+    "title": "The Copied Page",
+    "beats": "Veylan Ravello discovers that restricted records at the Ravello Archive House have been accessed and copied — not stolen, which is worse, because it means the intruder knew exactly what to take without leaving a visible gap. The copied documents relate to old Castro-Dravon correspondence from before the Republic. Stage it: Veylan identifying the breach during a restoration pass, the archive's physical security intact so the access was authorized by someone with legitimate credentials, Maereth Ravello checking the access log and finding a name that should not have been there that early, Lucan Castro at the Castro Compound wanting the matter handled quietly because the correspondence touches on concessions Castro made that the Republic record does not reflect, Neressa Valcoro at the civic peace line asked to investigate a break-in that technically was not one. The player can investigate the access, read the copied documents, confront the accessor, or decide whether quiet handling serves the city or just the house. The event is complete when the source of the breach is identified and the archive's access protocol is resolved.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.solvraxis",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The archive breach is closed. What was copied is still out there, and the quiet handling — or its absence — will be remembered by whoever was watching."
+      }
+    ]
+  }
+}

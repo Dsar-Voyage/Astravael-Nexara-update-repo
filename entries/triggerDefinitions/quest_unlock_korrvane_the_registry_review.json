@@ -1,0 +1,53 @@
+{
+  "quest_unlock_korrvane_the_registry_review": {
+    "name": "quest_unlock_korrvane_the_registry_review",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Recovery Yards"
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "quest-status",
+        "questId": "Korrvane — Wounds That Don't Match",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Bostarix Orvantis",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Bostarix Orvantis has told the player in person of the mismatch between Hasdrovex's injury record and his public bout and asked for help carrying the protest through the review."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At The Recovery Yards, Bostarix Orvantis can offer this work during a direct conversation: See the Injury Registry review of Hasdrovex Orvantis's injuries through to a recorded finding and a ruling on Bostarix Orvantis's protest at the Judges' Dais. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Korrvane — Wounds That Don't Match"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.korrvane_the_registry_review",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.korrvane_the_registry_review'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.korrvane_the_registry_review'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.korrvane_the_registry_review',operator:'set',value:_d});}}}"
+  }
+}

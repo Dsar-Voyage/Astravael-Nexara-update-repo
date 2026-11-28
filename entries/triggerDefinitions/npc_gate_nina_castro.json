@@ -1,0 +1,47 @@
+{
+  "npc_gate_nina_castro": {
+    "name": "npc_gate_nina_castro",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Arena"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_nina_castro",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at The Arena where they could plausibly encounter Nina Castro — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Nina Castro",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Nina Castro of House Castro. Introduce them properly: appearance, manner, what makes them distinctive. Nina Castro treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_nina_castro",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

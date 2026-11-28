@@ -1,0 +1,35 @@
+{
+  "flight_lesson_traffic": {
+    "name": "flight_lesson_traffic",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Ff]light|[Ff]lying|[Ll]earning lanes|[Ss]ky etiquette"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.day_of_tenday",
+        "operator": "lessThanOrEqual",
+        "value": 8
+      },
+      {
+        "type": "story",
+        "query": "The player is near a flight school, flight yard, sky etiquette school or learning lanes while a flight lesson is in progress"
+      }
+    ],
+    "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp(\"Sky Etiquette School|Children's Flight Yard|Flight|Aerial|Civic Learning Terraces|Civic Route-School|Training Spirals\").test(_a))){skip=true;}",
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Flight instruction is in session on the learning lanes: children practising controlled hovering and balance, older students drilling altitude control, lane rules, emergency descent, carrying another person and safe landing under an instructor with a wind-marker baton. The lesson lane is closed to through traffic and lane etiquette applies to everyone nearby — slower traffic to the outer bands, no cutting a student's line, no wake disruption. An instructor will stop a lesson for weather. Proficiency varies; a shaky student is learning, not failing."
+      }
+    ]
+  }
+}

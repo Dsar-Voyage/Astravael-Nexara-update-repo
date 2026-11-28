@@ -1,0 +1,35 @@
+{
+  "npc_regard_nina_castro_harm": {
+    "name": "npc_regard_nina_castro_harm",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\bNina\\b"
+      },
+      {
+        "type": "story",
+        "query": "The player has just wronged Nina Castro — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Nina Castro knows it happened"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Arena"
+      }
+    ],
+    "effects": [
+      {
+        "type": "npc-relationship",
+        "npc": "Nina Castro",
+        "operator": "subtract",
+        "value": 3
+      }
+    ]
+  }
+}

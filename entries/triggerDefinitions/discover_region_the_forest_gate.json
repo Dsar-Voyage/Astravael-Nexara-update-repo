@@ -1,0 +1,37 @@
+{
+  "discover_region_the_forest_gate": {
+    "name": "discover_region_the_forest_gate",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "The Forest Gate"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_the_forest_gate",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Forest Gate",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered The Forest Gate for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Solvraxis."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_the_forest_gate",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

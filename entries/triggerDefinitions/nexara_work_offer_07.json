@@ -1,0 +1,40 @@
+{
+  "nexara_work_offer_07": {
+    "name": "nexara_work_offer_07",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\b(offer|hire|hiring|contract|vacanc|opening|wage|paid|job)"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Gray Rings"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Quilrath — A Day at the Permit Counter",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThan",
+        "value": 0
+      },
+      {
+        "type": "story",
+        "query": "At The Gray Rings, the player has sought or discussed authorized provision, maintenance or administrative work and an actual willing counterpart has presented a concrete compatible offer. Mere arrival, background employment or somebody needing help does not satisfy this; the player has not already refused this offer."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Quilrath — A Day at the Permit Counter"
+      }
+    ]
+  }
+}

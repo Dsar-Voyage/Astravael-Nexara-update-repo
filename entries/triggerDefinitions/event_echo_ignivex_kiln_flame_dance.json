@@ -1,0 +1,38 @@
+{
+  "event_echo_ignivex_kiln_flame_dance": {
+    "name": "event_echo_ignivex_kiln_flame_dance",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "ignivex_kiln_flame_dance",
+        "operator": "regex",
+        "value": "completed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.ignivex_kiln_flame_dance",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.ignivex_kiln_flame_dance",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "The Festival Kiln has emptied and the Flame Dance Ring is cooling. Burns were treated, a young fighter's name is known one terrace further than it was, and the outsiders who underestimated the heat carry the lesson. Ordinary shifts resume in the morning."
+      }
+    ]
+  }
+}

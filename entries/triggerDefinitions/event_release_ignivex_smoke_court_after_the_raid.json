@@ -1,0 +1,34 @@
+{
+  "event_release_ignivex_smoke_court_after_the_raid": {
+    "name": "event_release_ignivex_smoke_court_after_the_raid",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "ignivex_smoke_court_after_the_raid",
+        "operator": "regex",
+        "value": "stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.ignivex_smoke_court_after_the_raid",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.ignivex_smoke_court_after_the_raid",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "bounty_board_solvraxis": {
+    "name": "bounty_board_solvraxis",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Solvraxis"
+      },
+      {
+        "type": "action",
+        "query": "The player reads, browses or asks about the bounty board or posted contracts at the Civic Peace Stations"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The Civic Peace Stations maintain a public bounty board. Generate a creature bounty appropriate to the Solvraxis region, naming one of Nexara's ten authored fauna within its established range (Ridgewing, Dustrunner, Ventcrawler, Longreach Lurker, Glassmidge Swarm, Fieldmoth Swarm, Slowhide Grazer, Trailhound, Eavesdart or Tideclaw; never an invented creature) — something from the western wilderness encroaching on the city's gravitically maintained perimeter, or threatening travellers on approach routes. Solvraxis postings are formal and precise: creature type, behavioral pattern observed, risk assessment, recommended approach, a reward in Nexaran Credits the poster sets from the local price anchors for the danger and work, not from the player's level, and the civic officer to report to. The board reflects Solvraxis's orderly culture."
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "rep_ripple_house_corsair_to_house_genesis_50": {
+    "name": "rep_ripple_house_corsair_to_house_genesis_50",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.house_corsair",
+        "operator": "greaterThanOrEqual",
+        "value": 50
+      },
+      {
+        "type": "read-number",
+        "key": "ripple.house_corsair_to_house_genesis_50",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "ripple.house_corsair_to_house_genesis_50",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_genesis",
+        "operator": "subtract",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "Corsair's independent streak challenges Genesis' competitive dominance. The player's significant standing with House Corsair is costing them ground with House Genesis. This should color interactions with House Genesis members — not dramatically, but perceptibly."
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "rep_stage_relstaris_academy_cold": {
+    "name": "rep_stage_relstaris_academy_cold",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.relstaris_academy",
+        "operator": "lessThanOrEqual",
+        "value": -30
+      },
+      {
+        "type": "read-number",
+        "key": "rep_stage.relstaris_academy_cold",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep_stage.relstaris_academy_cold",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player's reputation with Relstaris Academy has dropped into hostile territory. Relstaris Academy members are now guarded, withhold information, refuse favors, and may actively work against the player's interests."
+      }
+    ]
+  }
+}

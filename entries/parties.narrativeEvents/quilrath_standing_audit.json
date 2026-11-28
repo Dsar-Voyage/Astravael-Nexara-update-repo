@@ -1,0 +1,19 @@
+{
+  "quilrath_standing_audit": {
+    "title": "The Review Sweeps Through",
+    "beats": "An unannounced standing review begins in the Gray Rings. Workers are pulled off the fabrication floor for credential verification. The review is routine — until it finds something that is not.\n\nBEAT 1 — ANNOUNCEMENT: Command-lights shift to review mode across the Gray Rings administrative blocks. A Civic Standing officer reads the notification: all workers in the current rotation present documentation for verification. It is supposed to take an hour.\nBEAT 2 — DISRUPTION: The fabrication floor stops. Workers queue with their papers. Most are annoyed but compliant. One coworker is very calm — too calm — and excuses themselves to check something first.\nBEAT 3 — DISCOVERY: The review finds a discrepancy in one worker's documentation — a grade assignment that does not match the current duty log. The worker says the assignment was transferred months ago and the paperwork never caught up. The officer says that is not how transfers work.\nBEAT 4 — PRESSURE: The discrepancy pulls in a second investigation. The worker's supervisor is called. The supervisor's records match the worker's story, not the official grade registry. Someone's records were changed, and nobody in the room knows when.\nBEAT 5 — IMPLICATIONS: The review officer asks whether anyone else transferred in the same period. Three more names surface. The hour-long review is now a day-long audit. Fabrication quotas are missed. The floor supervisor blames the review; the review officer blames the records.\nBEAT 6 — OUTCOME: The audit concludes with findings that go upward to the Administrative Blocks. The affected workers return to their posts, some cleared, some pending further review. The fabrication floor resumes, quieter than before.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "event.count.quilrath_standing_audit",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The narrative event \"The Review Sweeps Through\" has concluded. Briefly acknowledge the outcome in the next scene transition without replaying beats."
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "calendar_day_advance": {
+    "name": "calendar_day_advance",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Mm]orning|[Dd]awn|[Ss]unrise|[Dd]aybreak|[Ww]akes?\\b|[Ww]oke|[Ss]lept|[Nn]ext day"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "A new day has begun for the party: they wake, dawn breaks, or the story moves to the next morning"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "calendar.day",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "day.offers",
+        "operator": "set",
+        "value": 0
+      }
+    ],
+    "script": "const _t=Number(check({type:'game-tick'}))||0;const _B=Number(check({type:'read-number',key:'calendar.day'}))||0;storage.dayAdvanceTick=_t;storage.dayBase=_B;storage.dayBaseTick=_t;const _d=_B+1+12;const _N=['Brightrise','Highfire','Longburn','Ashfall','Dimcycle','Deephold','Ironbreak','Greenward'];const _s=Math.floor((_d-1)/50)%8;effects.push({type:'write-number',key:'calendar.day_of_tenday',operator:'set',value:((_d-1)%10)+1});effects.push({type:'write-number',key:'calendar.tenday',operator:'set',value:Math.floor(((_d-1)%50)/10)+1});effects.push({type:'write-number',key:'calendar.season_index',operator:'set',value:_s});effects.push({type:'write-string',key:'calendar.season',operator:'set',value:_N[_s]});effects.push({type:'write-number',key:'calendar.year',operator:'set',value:Math.floor((_d-1)/400)+1});"
+  }
+}

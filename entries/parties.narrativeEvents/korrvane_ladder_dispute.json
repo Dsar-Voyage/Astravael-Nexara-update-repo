@@ -1,0 +1,19 @@
+{
+  "korrvane_ladder_dispute": {
+    "title": "The Disputed Rung",
+    "beats": "A certified weekly champion disputes their loss on the Arena ladder, claiming the opponent used an unlicensed technique that should have drawn a foul. Alcandrus Genesis is the gatekeeper who saw every exchange and must make the official ruling. Stage it: Alcandrus reviewing the challenge record at the Arena's certification desk, the losing champion refusing to leave the floor, Adherix Caelthorn arriving with the rulebook and a case that the technique is permitted under a provision nobody has tested, Sophavel Caelthorn standing with the loser because the win felt wrong to her too, spectators on the Commerce Layer balconies weighing in, and Didobara Luxaryn watching because this ruling will affect her bracket next week. The technique was legal, but only because the rules were written before anyone fought like this. Alcandrus knows both things. The player can testify to what they saw, advocate for either side, investigate the technique's origin, or let the Arena's own process work. The event is complete when Alcandrus delivers his ruling and the Arena records it.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.korrvane",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The ruling stands and the Arena ladder updates. The losing champion accepts or does not, and the conversation about what the rules should say will outlast the conversation about what happened. Alcandrus has opinions about both and will share them loudly with anyone nearby."
+      }
+    ]
+  }
+}

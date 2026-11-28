@@ -1,0 +1,47 @@
+{
+  "event_start_vexorath_exchange_dispute": {
+    "name": "event_start_vexorath_exchange_dispute",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "vexorath_exchange_dispute",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Vexorath Exchange"
+      },
+      {
+        "type": "story",
+        "query": "A trade dispute or certification challenge is happening at the Vexorath Exchange and the player is present or involved"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "vexorath_exchange_dispute"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.vexorath_exchange_dispute",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

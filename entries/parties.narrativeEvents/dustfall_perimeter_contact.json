@@ -1,0 +1,19 @@
+{
+  "dustfall_perimeter_contact": {
+    "title": "Lights Beyond the Beacons",
+    "beats": "Multiple beacon posts along the Dustfall Perimeter register contacts beyond the established line. The readings are intermittent — could be wildlife, could be travelers, could be something that does not want to be identified.\n\nBEAT 1 — ALERT: Two perimeter beacon posts tick in rapid succession. The operator on watch reads the pattern and calls it in — intermittent contacts, bearing east, moving parallel to the line rather than toward it. Not wildlife behavior.\nBEAT 2 — DEBATE: The patrol team argues. Report through channels and wait, or check it themselves? Waiting means a response crew from the settlement, hours away. Checking means leaving the beacon line undermanned.\nBEAT 3 — OBSERVATION: Someone with good eyes or a scope identifies shapes in the dust haze — figures on foot, carrying cargo, moving along a route that avoids the beacon line by exactly the margin needed to stay intermittent on sensors.\nBEAT 4 — CONTACT: The figures notice they have been spotted. They stop. One raises an empty hand. They are Starians, carrying sealed crates on a route that has no official waystation.\nBEAT 5 — EXCHANGE: The group claims they are independent haulers using an old route that predates the current beacon line. Their cargo seals are real but their route documentation is thin. They want to pass. The patrol has to decide what matters more — the rules or the plausible explanation.\nBEAT 6 — OUTCOME: The haulers pass, are turned back, or are escorted to the settlement for verification. The beacon readings are logged either way. Someone notes that the old route they named does exist on pre-settlement maps.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "event.count.dustfall_perimeter_contact",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The narrative event \"Lights Beyond the Beacons\" has concluded. Briefly acknowledge the outcome in the next scene transition without replaying beats."
+      }
+    ]
+  }
+}

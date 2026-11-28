@@ -1,0 +1,36 @@
+{
+  "city_gate_korrvane_50_r1": {
+    "name": "city_gate_korrvane_50_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "lessThan",
+        "value": 50
+      },
+      {
+        "type": "story",
+        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Korrvane that would require Upper bracket-level standing"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "korrvane"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Your lower-bracket record gets nods of recognition, but the upper brackets are a different world. The houses sponsor those fights, and they choose their fighters carefully."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
+  }
+}

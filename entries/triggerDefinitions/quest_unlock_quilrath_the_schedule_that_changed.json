@@ -1,0 +1,53 @@
+{
+  "quest_unlock_quilrath_the_schedule_that_changed": {
+    "name": "quest_unlock_quilrath_the_schedule_that_changed",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Southreach"
+      },
+      {
+        "type": "read-number",
+        "key": "city.quilrath",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "quest-status",
+        "questId": "Quilrath — The Schedule That Changed",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Cadi Selm",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Cadi Selm has told the player in person that the Quiet Mile's schedule changed with a family already on the move and asked for help getting them through or back."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At The Quiet Mile in The Southreach, Cadi Selm can offer this work during a direct conversation: Get Cadi Selm's family through the Quiet Mile or turned safely back, and establish what the changed schedule actually was. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Quilrath — The Schedule That Changed"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.quilrath_the_schedule_that_changed",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.quilrath_the_schedule_that_changed'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.quilrath_the_schedule_that_changed'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.quilrath_the_schedule_that_changed',operator:'set',value:_d});}}}"
+  }
+}

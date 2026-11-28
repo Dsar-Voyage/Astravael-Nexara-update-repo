@@ -1,0 +1,32 @@
+{
+  "rep_stage_house_volen_cold": {
+    "name": "rep_stage_house_volen_cold",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.house_volen",
+        "operator": "lessThanOrEqual",
+        "value": -30
+      },
+      {
+        "type": "read-number",
+        "key": "rep_stage.house_volen_cold",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep_stage.house_volen_cold",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player's reputation with House Volen has dropped into hostile territory. House Volen members are now guarded, withhold information, refuse favors, and may actively work against the player's interests."
+      }
+    ]
+  }
+}

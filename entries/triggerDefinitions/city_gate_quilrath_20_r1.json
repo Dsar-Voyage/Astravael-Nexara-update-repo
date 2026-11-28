@@ -1,0 +1,36 @@
+{
+  "city_gate_quilrath_20_r1": {
+    "name": "city_gate_quilrath_20_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "city.quilrath",
+        "operator": "lessThan",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Quilrath that would require Registered worker-level standing"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "quilrath"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "House Dravon's watchers track your movements with open suspicion. Without registered work status, you're tolerated but not trusted — and definitely not welcome past the outer compounds."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}"
+  }
+}

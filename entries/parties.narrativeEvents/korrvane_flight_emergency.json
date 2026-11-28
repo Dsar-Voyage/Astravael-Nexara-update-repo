@@ -1,0 +1,19 @@
+{
+  "korrvane_flight_emergency": {
+    "title": "The Lane That Closed",
+    "beats": "A collision avoidance alert shuts down a primary flight lane above the Commerce Layer. Traffic backs up across three tiers. Someone landed where they should not have, and they will not move until a mechanic confirms their gear is safe.\n\nBEAT 1 — ALERT: The flight lane warning lights shift red across a full tier. Flyers already in the lane bank hard to the designated holding pattern. A Genesis-marked traffic coordinator calls out the closure: Lane Seven, Commerce to Arena, indefinite.\nBEAT 2 — GROUNDING: The grounded flyer is sitting on an emergency platform with gear that is not responding. They claim a sudden loss of lift control. Surrounding flyers have to reroute through lanes already at capacity. The queue extends to the Arena district.\nBEAT 3 — INVESTIGATION: A flight mechanic arrives and begins diagnostics. The gear is not damaged — it is locked in a safety mode that activates when internal sensors detect a fault that may not exist. The mechanic has seen this before in recently serviced equipment.\nBEAT 4 — PATTERN: Two more flyers report the same safety-mode lockout on the adjacent lane. All three were serviced at the same workshop in the last week. The mechanic says the calibration is wrong — not dangerously, but enough to trigger the safety lockout under specific wind conditions.\nBEAT 5 — PRESSURE: The Commerce Layer merchants whose deliveries are grounded want the lanes reopened. The flight authority wants every recently serviced unit checked. The workshop in question is closed for the day. Someone suggests forcing an override; the mechanic explains why that kills people.\nBEAT 6 — RESOLUTION: The lanes reopen partially after cleared flyers are rerouted. The three affected units are grounded until recalibration. The workshop owner has a conversation coming that they do not yet know about.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "event.count.korrvane_flight_emergency",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The narrative event \"The Lane That Closed\" has concluded. Briefly acknowledge the outcome in the next scene transition without replaying beats."
+      }
+    ]
+  }
+}

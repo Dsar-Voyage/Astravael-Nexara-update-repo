@@ -1,0 +1,42 @@
+{
+  "arena_phase_main_rounds": {
+    "name": "arena_phase_main_rounds",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.day_of_tenday",
+        "operator": "greaterThanOrEqual",
+        "value": 7
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.day_of_tenday",
+        "operator": "lessThanOrEqual",
+        "value": 8
+      },
+      {
+        "type": "story",
+        "query": "The player is at the Arena, the Local Bracket Displays or the Bracket Supply Market, or is following or discussing this tenday's Korrvane bracket"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "korrvane"
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_r)){skip=true;}",
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Main bracket days. The seventh day runs the round of thirty-two and the round of sixteen, district-heavy and loud; the eighth runs the quarterfinals and semifinals with the wider city arriving, the House Seating Tiers filling by house colour, the Betting Stands busy and the Public Commentary Perches live. Contenders fight one per house; Caelthorn argues seeding language, Vorreth results break the odds, Aevon wins in the Aerial Ring. Matches end by surrender, incapacitation, ring or airspace conditions, technical stoppage or judge ruling; medics can stop anything. The Recovery Yards fill. Nobody dies."
+      }
+    ]
+  }
+}

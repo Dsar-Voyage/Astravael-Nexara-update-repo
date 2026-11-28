@@ -1,0 +1,35 @@
+{
+  "rep_shift_house_volen_help": {
+    "name": "rep_shift_house_volen_help",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "Volen"
+      },
+      {
+        "type": "story",
+        "query": "The player has just taken an action that meaningfully supports House Volen — contributing to forge work, defending Ignivex's caldera operations, supporting their martial industry, or demonstrating communal loyalty"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.house_volen",
+        "operator": "add",
+        "value": 8
+      },
+      {
+        "type": "story",
+        "instruction": "House Volen takes note of the player's support. Members of House Volen should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
+      }
+    ],
+    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_house_volen_help\"]!==undefined&&_tk-_cd[\"rep_shift_house_volen_help\"]<3){skip=true;}else{_cd[\"rep_shift_house_volen_help\"]=_tk;storage.cooldown=_cd;}}"
+  }
+}

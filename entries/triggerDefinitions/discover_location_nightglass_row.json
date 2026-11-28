@@ -1,0 +1,37 @@
+{
+  "discover_location_nightglass_row": {
+    "name": "discover_location_nightglass_row",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Nightglass Row"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_nightglass_row",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Nightglass Row",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found Nightglass Row for the first time. Nightglass Row is the capital's high-end private nightlife district, an elevated promenade of invitation-only clubs, diplomatic lounges and dining rooms with negotiated guest lists. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_nightglass_row",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

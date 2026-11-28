@@ -1,0 +1,29 @@
+{
+  "waypoint_trade_route_korrvane": {
+    "name": "waypoint_trade_route_korrvane",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Grand Waypoint and Cargo Exchange"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Grand Waypoint and Cargo Exchange",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "The player is inquiring about cargo shipments, trade routes, or commercial logistics at the Cargo Exchange"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The Grand Waypoint and Cargo Exchange handles Korrvane's massive logistics demand — arena equipment, food supplies, betting materials, and everything the entertainment economy requires. Corsair operators can route cargo to Helvyra's main Waypoint or arrange distribution to other cities through the network. The Exchange also handles dispute resolution for damaged or delayed shipments."
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "school_graduation": {
+    "name": "school_graduation",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.season_index",
+        "operator": "equals",
+        "value": 7
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.tenday",
+        "operator": "equals",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "query": "The player is at a school, academy or student district"
+      }
+    ],
+    "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}",
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Last tenday of Greenward — graduation. Ceremonies on the Graduation Terrace and in every school's forum, families arriving through the Arrival Hall, House societies in their colours, alumni returning with agendas, the Honors Chamber naming its awards. Apprentices who finished their terms are signed off at their benches. Graduates keep what they actually earned: a credential, a placement already agreed, relationships. Brightrise intake follows in a tenday; the campus turns over. Graduates who completed a full programme earn the [Title] Academy Graduate trait, which records their credential and opens appropriate professional doors."
+      }
+    ]
+  }
+}

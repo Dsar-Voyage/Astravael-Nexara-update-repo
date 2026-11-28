@@ -1,0 +1,102 @@
+{
+  "Longreach Lurker Bend": {
+    "name": "Longreach Lurker Bend",
+    "region": "Barge Country",
+    "complexityType": "wilderness",
+    "detailType": "detailed",
+    "radius": 6,
+    "x": 0,
+    "y": 0,
+    "basicInfo": "A wide bend in the Longreach where the river slows and deepens against an undercut bank. Longreach Lurkers favour the still water beneath the overhang, and the opposite bank's gravel shallows attract drinking fauna from the surrounding forest. Barge traffic gives this bend a wide berth.",
+    "hiddenInfo": "Longreach Lurkers are ambush predators that strike from beneath the undercut bank. The deep pool holds multiple adults. The gravel shallows on the far bank are a natural chokepoint — animals drinking there are vulnerable to both Lurkers from the water and Trailhound packs from the forest edge. Barge crews report sightings here regularly.",
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d6bee58-9f59-421c-919f-b2b9d2c56c1b.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "areas": {
+      "Undercut Bank": {
+        "description": "The deep undercut bank where the river has carved beneath old root systems and exposed dark soil. The water is deep and still here, its surface deceptively calm. Longreach Lurker territory — disturbance of the water draws attention from below.",
+        "paths": [
+          "Gravel Shallows",
+          "Elevated Bank Trail"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/50543fb7-2c5c-422e-b00b-a105a44938ad.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Gravel Shallows": {
+        "description": "A broad gravel bar on the inside of the river bend where the water runs shallow and clear over rounded stones. Animal tracks converge from the treeline — this is a primary drinking point. Exposed position with the deep pool uncomfortably close.",
+        "paths": [
+          "Undercut Bank",
+          "Forest Edge Blind"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/40d2d7c2-699d-48e2-958d-668c27be68a1.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Elevated Bank Trail": {
+        "description": "A worn trail along the elevated outer bank, high enough above the waterline to observe the deep pool and the shallows opposite. Root-braced soil provides stable footing. A good observation position but any descent to the water is steep and slow.",
+        "paths": [
+          "Undercut Bank"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/859e38fe-6894-4d27-bc17-0bf7f29ebfb0.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Forest Edge Blind": {
+        "description": "The treeline where forest meets the river bank, dense enough to screen observation but thin enough to see the gravel shallows beyond. Natural cover for watching animal activity at the waterline. Trailhound prints mark the soft ground between the trunks.",
+        "paths": [
+          "Gravel Shallows"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbea1c08-b878-4157-bab2-9a0a28da131a.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "initialKnown": false
+  }
+}

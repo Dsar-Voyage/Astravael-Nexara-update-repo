@@ -1,0 +1,37 @@
+{
+  "discover_region_gateward_compound": {
+    "name": "discover_region_gateward_compound",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "Gateward Compound"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_gateward_compound",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Gateward Compound",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered Gateward Compound for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Quilrath."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_gateward_compound",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

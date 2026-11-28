@@ -1,0 +1,52 @@
+{
+  "event_start_quilrath_standing_audit": {
+    "name": "event_start_quilrath_standing_audit",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Aa]udit|[Rr]eview|[Vv]erif|[Cc]redential"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "quilrath_standing_audit",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Gray Rings"
+      },
+      {
+        "type": "story",
+        "query": "The player is in the Gray Rings of Quilrath and an unannounced Civic Standing audit begins, pulling workers off the fabrication floor for credential verification"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "quilrath_standing_audit"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.quilrath_standing_audit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

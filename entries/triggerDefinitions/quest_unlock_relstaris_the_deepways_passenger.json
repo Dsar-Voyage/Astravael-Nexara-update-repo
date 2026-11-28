@@ -1,0 +1,53 @@
+{
+  "quest_unlock_relstaris_the_deepways_passenger": {
+    "name": "quest_unlock_relstaris_the_deepways_passenger",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Vein Market"
+      },
+      {
+        "type": "read-number",
+        "key": "city.relstaris",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "quest-status",
+        "questId": "Relstaris — The Deepways Passenger",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Kessa Ruun",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Kessa Ruun has proposed the run to the player in person at the Hidden Cargo Exchange and named Talik Nox's route through the Deepways."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Hidden Cargo Exchange in The Vein Market, Kessa Ruun can offer this work during a direct conversation: Get the passenger through the Deepways to the agreed handoff or refuse the run, and settle with Kessa Ruun and Talik Nox what the route actually cost. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Relstaris — The Deepways Passenger"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.relstaris_the_deepways_passenger",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.relstaris_the_deepways_passenger'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.relstaris_the_deepways_passenger'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.relstaris_the_deepways_passenger',operator:'set',value:_d});}}}"
+  }
+}

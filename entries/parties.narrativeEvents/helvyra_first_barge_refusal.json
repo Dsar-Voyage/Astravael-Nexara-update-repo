@@ -1,0 +1,19 @@
+{
+  "helvyra_first_barge_refusal": {
+    "title": "First Barge",
+    "beats": "First Barge morning on the Barge Quays: the fleet blessed, the route-boards refreshed, and a client Imma Dray refused, who wanted unmarked crates hauled, returning with leverage. Stage it: berth priority withdrawn at the Main Berth Line, an insurance flag, a rigging fault that is not a fault; Petch Immar at the Skyhook Docks refusing to certify a hook he would not stand under; Juna Dray's first solo skyhook certification on the same tide with the river watching and Imma refusing to; Tolvir Nash at the Bank Warden Station deciding whether this is Warden business; Tavren Corsair and the route board that records the consequence. Barge-family independence is the stake; nobody rules the river. Juna's affinity is hers alone and not a family inheritance, and no ranges or limits are quantified. The player can crew, mediate, expose the client, take the load, or watch. The event is complete when the disputed load's carriage is settled, hauled, refused or reassigned, and Juna's certification attempt has a recorded outcome.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.helvyra",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The tide has turned and the route-boards carry the day's results. Whatever the client lost or won, the Dray family's refusal stands as a fact the river knows, and Juna's attempt is part of the family's story now."
+      }
+    ]
+  }
+}

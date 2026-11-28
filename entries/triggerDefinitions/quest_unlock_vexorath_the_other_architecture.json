@@ -1,0 +1,53 @@
+{
+  "quest_unlock_vexorath_the_other_architecture": {
+    "name": "quest_unlock_vexorath_the_other_architecture",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Residential District"
+      },
+      {
+        "type": "read-number",
+        "key": "city.vexorath",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "quest-status",
+        "questId": "Vexorath — The Other Architecture",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Seris Contair",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Seris Contair, Lumina Minor or Paul Thovex has told the player in person about the workshop change made outside Rezulith's preferred architecture and asked for help bringing it to review."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At Seris's Residence in Residential District, Seris Contair can offer this work during a direct conversation: Document what Lumina Minor changed and bring Seris and Rezulith Contair to an actual review of it, face to face, with the change kept, reverted or bounded. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Vexorath — The Other Architecture"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.vexorath_the_other_architecture",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.vexorath_the_other_architecture'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.vexorath_the_other_architecture'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.vexorath_the_other_architecture',operator:'set',value:_d});}}}"
+  }
+}

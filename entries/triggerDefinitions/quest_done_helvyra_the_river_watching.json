@@ -1,0 +1,36 @@
+{
+  "quest_done_helvyra_the_river_watching": {
+    "name": "quest_done_helvyra_the_river_watching",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Helvyra — The River Watching"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 85
+      },
+      {
+        "type": "write-number",
+        "key": "city.helvyra",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "The Certification Office holds Petch Immar's record of Juna's attempt as it actually went. Juna and Imma Dray remember what was said at the moorings and the river remembers who was watching. The Dray barge and its inheritance are exactly as unsettled as before, with one more thing the family knows about itself."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

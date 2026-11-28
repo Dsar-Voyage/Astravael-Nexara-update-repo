@@ -1,0 +1,34 @@
+{
+  "event_release_helvyra_first_barge_refusal": {
+    "name": "event_release_helvyra_first_barge_refusal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "helvyra_first_barge_refusal",
+        "operator": "regex",
+        "value": "stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.helvyra_first_barge_refusal",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.helvyra_first_barge_refusal",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

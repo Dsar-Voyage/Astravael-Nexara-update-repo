@@ -1,0 +1,53 @@
+{
+  "event_start_relstaris_friendly_challenge": {
+    "name": "event_start_relstaris_friendly_challenge",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "relstaris_friendly_challenge",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Citadel"
+      },
+      {
+        "type": "story",
+        "query": "Ark Genesis has arrived at the Citadel to file or press a friendly Core challenge against Darkstar Castro, and the player is present in the Citadel as it begins to move"
+      },
+      {
+        "type": "read-number",
+        "key": "calendar.season_index",
+        "operator": "equals",
+        "value": 4
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "relstaris_friendly_challenge"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.relstaris_friendly_challenge",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

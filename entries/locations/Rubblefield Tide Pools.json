@@ -1,0 +1,83 @@
+{
+  "Rubblefield Tide Pools": {
+    "name": "Rubblefield Tide Pools",
+    "region": "Rubblefield Shore",
+    "complexityType": "wilderness",
+    "detailType": "basic",
+    "radius": 8,
+    "x": 20,
+    "y": -15,
+    "basicInfo": "A stretch of broken volcanic coast south of Ignivex where black rubble fragments trap tidal pools in which Tideclaws breed in enormous numbers. Coastal salvage crews avoid this shore at night. The rubble field extends from the high-tide line inland, creating a maze of wet channels, trapped pools, and unstable footing where the claws have the advantage.",
+    "hiddenInfo": "An old salvage platform sits at the shore edge, abandoned after a tide-season infestation drove the crew out. The platform still has functional equipment — a winch, a cargo crane, salvage racks — but the Tideclaws have colonized the substructure. A big old specimen the size of a small cargo crate lives under the platform and has broken the ankle of the last person who tried to reclaim the site.",
+    "areas": {
+      "Rubble Maze": {
+        "description": "Black volcanic rubble fragments lying loose over solid shore rock, creating a maze of gaps, channels, and trapped pools at every tide. The footing is treacherous — fragments shift underfoot and the wet rock between them is slick. Tideclaw shells and claw fragments litter the rubble. At low tide the maze is navigable. At high tide the channels fill and the claws come up.",
+        "paths": [
+          "Tide Pool Cluster",
+          "Abandoned Salvage Platform"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/867d74ac-5abe-4824-9a46-14f3e08c2d63.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Tide Pool Cluster": {
+        "description": "A group of deep pools trapped in hollows between the largest rubble fragments, each pool home to a colony of Tideclaws of various sizes. The water is clear enough to see them — armoured shapes stacked on the bottom, great claws folded, stalked eyes watching. Reach into a pool and learn what the claw is for. The pools connect via submerged channels the claws use to move between colonies.",
+        "paths": [
+          "Rubble Maze"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/073c54c3-02cb-4a70-b2b0-f9ba78051801.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Abandoned Salvage Platform": {
+        "description": "A metal platform on pilings above the high-tide line, its deck still holding a cargo winch, a crane arm, and racks of corroded salvage tools. The platform is sound but the substructure has been colonized — the pilings are encrusted with growth and the spaces between them are Tideclaw territory. The big old crate-sized specimen lives directly under the winch housing. Equipment left on the deck overnight is dragged to the edge by morning.",
+        "paths": [
+          "Rubble Maze"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66293db7-e57f-49f5-9f96-d8b313ffa128.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b70be16-3f41-4881-b490-be17a0df15bd.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

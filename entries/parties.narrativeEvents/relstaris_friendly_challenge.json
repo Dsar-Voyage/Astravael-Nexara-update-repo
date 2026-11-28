@@ -1,0 +1,19 @@
+{
+  "relstaris_friendly_challenge": {
+    "title": "The Friendly Challenge",
+    "beats": "Ark Genesis declares a friendly Core challenge in the open at the worst possible political moment, laughing, and the Citadel reacts as though the city might change hands by evening. Stage it: Kaelis Morven at the Core Challenge Court processing a challenge his office does not want, verifying declarations, witnesses, terms and medical readiness; Oris Taland and the Council trying to hold a session that no longer matters; Vega Castro managing the visitors; the Witness Gallery filling; markets and the Academy pricing the outcome through people who come and go. Darkstar Castro meets it as he always has, and the contest runs on the Protected Contest Floor by its declared terms, physical, honest and nonlethal, with the two of them ending it as rivals and not enemies. Ark loses, as he has every time, and treats the loss as a fair and useful fact; the Core Holder is unchanged and nobody pretends otherwise. The player is a witness, an official's hands, a bettor or a bystander with a stake, never the designated successor or the person who decides it. The event is complete when the challenge is formally recorded as resolved and the Witness Gallery has begun to disperse.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.relstaris",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "The challenge is recorded and the city exhales. Let the Republic's people talk about it for a tenday through the player's actual conversations, not bulletins; the Core Holder is the same and the rivalry is the same. Nothing about the Republic's structure changed."
+      }
+    ]
+  }
+}

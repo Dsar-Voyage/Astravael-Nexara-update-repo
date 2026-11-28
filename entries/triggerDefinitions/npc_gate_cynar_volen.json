@@ -1,0 +1,47 @@
+{
+  "npc_gate_cynar_volen": {
+    "name": "npc_gate_cynar_volen",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Emberward"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_cynar_volen",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.ignivex",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at The Emberward where they could plausibly encounter Cynar Volen — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Cynar Volen",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Cynar Volen of House Volen. Introduce them properly: appearance, manner, what makes them distinctive. Cynar Volen treats the player as a stranger who has earned enough standing in Ignivex to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_cynar_volen",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

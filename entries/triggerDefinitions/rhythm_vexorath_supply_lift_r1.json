@@ -1,0 +1,35 @@
+{
+  "rhythm_vexorath_supply_lift_r1": {
+    "name": "rhythm_vexorath_supply_lift_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player notices large-scale supply movement, cargo lifts operating at capacity, or logistics activity at Vexorath"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "vexorath"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Supply lift day. The great cargo elevators run at full capacity, hauling provisions and materiel from the Gate Approach to the upper citadel levels. The organized chaos of military logistics plays out on every platform — manifests checked, crates sorted, damaged goods flagged for return. The citadel feeds itself in cycles, and this is the day."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Eastward\\ Face|The\\ Gate\\ Approach|The\\ Residential\\ Tier|Civic\\ Systems\\ Level|The\\ Outer\\ Shell|Armada\\ Shelf|The\\ Pinnacle|Vexorath\\ High\\ Air|Cold\\ Summit\\ Sky|Snow\\ Saddle|The\\ Grey\\ Cleft|Outerridge\\ Air|Cloud\\-Bank\\ Air)$').test(_rg)){skip=true;}"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "event_start_korrvane_flight_emergency": {
+    "name": "event_start_korrvane_flight_emergency",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "korrvane_flight_emergency",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Korrvane City"
+      },
+      {
+        "type": "story",
+        "query": "The player is in Korrvane and a flight lane above the city is shut down due to a collision avoidance alert after equipment malfunctions ground multiple flyers"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "korrvane_flight_emergency"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.korrvane_flight_emergency",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

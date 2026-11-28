@@ -1,0 +1,41 @@
+{
+  "festival_solvraxis_archive_gala_r1": {
+    "name": "festival_solvraxis_archive_gala_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player notices preparations for a formal academic event — an archive opening celebration, a rare text display, or a gala honoring scholarly achievement in Solvraxis"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "city.solvraxis",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "read-number",
+        "key": "rep.relstaris_academy",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Archive Gala at Solvraxis. A rare formal celebration — the Academy opens previously restricted collections for a single evening of curated display, scholarly recognition, and institutional self-congratulation. The archivists, normally the quietest people in the city, become the evening's hosts. Rare texts are displayed under protective glass. Senior researchers receive honors. And beneath the ceremony, careful observers notice which collections were chosen for display — and which remain locked."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Castro\\ Heights|The\\ Academy\\ Sprawl|The\\ Archive\\ Quarter|The\\ Forest\\ Gate|Glowroot\\ Deep|The\\ Low\\ Shelf|The\\ Worked\\ Clearing)$').test(_rg)){skip=true;}"
+  }
+}

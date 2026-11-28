@@ -1,0 +1,48 @@
+{
+  "quest_done_quilrath_the_schedule_that_changed": {
+    "name": "quest_done_quilrath_the_schedule_that_changed",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Quilrath — The Schedule That Changed"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 350
+      },
+      {
+        "type": "write-number",
+        "key": "city.quilrath",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "write-number",
+        "key": "rep.unbroken_accord",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_dravon",
+        "operator": "subtract",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "Cadi Selm and whichever Archive cell sent the family remember what the player did when the schedule was wrong. The family is where the run left them and that stands. Avrenna Volsk's sweep has a face in its notes if it saw one. The Quiet Mile's purchased schedule is still an arrangement and still uncertain; whether that night was a trap is known only if it was shown."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

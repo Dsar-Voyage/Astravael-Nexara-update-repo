@@ -1,0 +1,47 @@
+{
+  "event_start_ignivex_kiln_flame_dance": {
+    "name": "event_start_ignivex_kiln_flame_dance",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "ignivex_kiln_flame_dance",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Festival Kiln"
+      },
+      {
+        "type": "story",
+        "query": "A First Flame demonstration, the Great Heat Table or an Emberwake lighting is under way at the Festival Kiln with the player present on the Kiln Floor or the Spectator Terraces"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "ignivex_kiln_flame_dance"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.ignivex_kiln_flame_dance",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

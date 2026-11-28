@@ -1,0 +1,47 @@
+{
+  "npc_gate_varessa_volen": {
+    "name": "npc_gate_varessa_volen",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Caldris Wallworks"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_varessa_volen",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.ignivex",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Caldris Wallworks where they could plausibly encounter Varessa Volen — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Varessa Volen",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Varessa Volen of House Volen. Introduce them properly: appearance, manner, what makes them distinctive. Varessa Volen treats the player as a stranger who has earned enough standing in Ignivex to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_varessa_volen",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

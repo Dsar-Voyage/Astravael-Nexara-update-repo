@@ -1,0 +1,35 @@
+{
+  "rhythm_ignivex_shift_change_r1": {
+    "name": "rhythm_ignivex_shift_change_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player notices a major transition of workers in Ignivex — one shift leaving the forges while another arrives, or the transition between work and rest periods"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "ignivex"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Shift change at the forges. The departing workers file out soot-streaked and exhausted, trading nods with the fresh shift coming in. The transition window is the social hour — the terraced eating halls fill, the bath-houses open their steam vents, and for a brief window the forge quarter belongs to conversation instead of hammers."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Emberward|The\\ Forgelight|Caldris\\ Stoneworks|The\\ Pale\\ Yards|The\\ Wellhead\\ Fields|The\\ Cooling\\ Terrace|Ashglass\\ Row|Cinderline\\ Junction|The\\ Hearth\\ Rows|Kiln\\ Slope|The\\ Stepped\\ Benches|Ash\\ Gully\\ Country|The\\ Basalt\\ Curtain|The\\ Cooling\\ Terraces|The\\ Wall\\ Routes|The\\ Firebreak\\ Wall|The\\ Close\\ Stacks|The\\ Copper\\ Fringe|The\\ Dustward\\ Works)$').test(_rg)){skip=true;}"
+  }
+}

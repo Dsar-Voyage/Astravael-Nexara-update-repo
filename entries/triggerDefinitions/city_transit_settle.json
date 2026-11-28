@@ -1,0 +1,15 @@
+{
+  "city_transit_settle": {
+    "name": "city_transit_settle",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 0
+      }
+    ],
+    "script": "if(!skip){const loc=String(check({type:'party-location'})||''),area=String(check({type:'party-area'})||'');\nconst tick=Number(check({type:'game-tick'}))||0;let fl=loc;\nconst hd=String(check({type:'read-string',key:'transit.hold'})||'');\nif(hd&&hd!=='-'){effects.push({type:'write-string',key:'transit.hold',operator:'set',value:'-'});const d=String(check({type:'read-string',key:'transit.dest'})||''),da=String(check({type:'read-string',key:'transit.darea'})||'');\nif(Number(hd)===tick&&d&&loc!==d){if(!loc||loc==='Wilderness'){effects.push({type:'party-location',operator:'set',value:d});if(da){effects.push({type:'party-area',operator:'set',value:da});}\neffects.push({type:'story',instruction:'The party is at '+(da?da+' in ':'')+d+', where the short crossing of the city ended; continue from there.'});fl=d;\nlog('[CITY TRANSIT] settle: party was at '+(loc||'nowhere')+(area?' ('+area+')':'')+', set to '+d+(da?' ('+da+')':''));}\nelse{log('[CITY TRANSIT] settle: the engine stopped the party at '+loc+(area?' ('+area+')':'')+' on the way to '+d+'; left there with the narration');}}}\nif(fl&&fl!=='Wilderness'&&String(check({type:'read-string',key:'transit.from'})||'')!==fl){effects.push({type:'write-string',key:'transit.from',operator:'set',value:fl});}\nif(!effects.length){skip=true;}}",
+    "effects": []
+  }
+}

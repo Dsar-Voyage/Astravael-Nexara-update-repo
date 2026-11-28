@@ -1,0 +1,29 @@
+{
+  "ambient_solvraxis": {
+    "name": "ambient_solvraxis",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Solvraxis"
+      },
+      {
+        "type": "story",
+        "query": "The player is arriving in, entering, or first exploring Solvraxis and the scene has not yet established the city's atmosphere"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Set the atmosphere of Solvraxis: House Castro's city, white stone and dark star-glass, silver-blue and violet light reflected from every surface. The Civic Peace Stations are staffed by calm, unarmed people — not police, hosts. No weapons are carried openly. Castro Heights rises above the residential wards, and the Castro Citadel is visible from most of the city. The feeling is orderly, protected, and civil — people here trust the system because the system was built to earn it. The Valcoro Academy's students, the Bellovari Market's trade, and the Orvessa Welfare District's care are all visible parts of the same civic design. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
+      }
+    ]
+  }
+}

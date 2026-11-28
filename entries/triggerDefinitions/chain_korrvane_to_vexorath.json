@@ -1,0 +1,30 @@
+{
+  "chain_korrvane_to_vexorath": {
+    "name": "chain_korrvane_to_vexorath",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Korrvane — Arena Night Crew"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Vexorath — The Drone That Won't Land",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Vexorath — The Drone That Won't Land"
+      },
+      {
+        "type": "story",
+        "instruction": "Arena work in Korrvane caught Vexorath's attention. The citadel values people who follow orders under pressure — the arena is pressure enough to qualify."
+      }
+    ]
+  }
+}

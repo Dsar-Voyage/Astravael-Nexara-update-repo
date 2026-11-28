@@ -1,0 +1,30 @@
+{
+  "companion_stabilized_after_care": {
+    "name": "companion_stabilized_after_care",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "npc-health-percent",
+        "npc": "anyPartyNPC",
+        "operator": "lessThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "query": "A downed or critically injured companion in the party has just received real medical treatment or first aid from someone able to give it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "npc-health",
+        "npc": "satisfyingNPCs",
+        "operator": "add",
+        "value": 150
+      },
+      {
+        "type": "story",
+        "instruction": "The treated companion is stabilized: conscious and able to move with help, still badly hurt. Full recovery needs rest and further care."
+      }
+    ]
+  }
+}

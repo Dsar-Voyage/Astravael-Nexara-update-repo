@@ -1,0 +1,19 @@
+{
+  "helvyra_forged_seal": {
+    "title": "The Forged Seal",
+    "beats": "On the Public Grading Floor, in the open where anyone may watch, a premium cargo grades wrong against a seal that looks genuine, and the reference in the Sealed References is what is off. Stage it: Verel Ondin in the Arbiters' Chambers, an arbiter whose independence is load-bearing for the whole city, feeling pressure from a direction he can name; the Seal Issue Office checking its own records; a Varriko interest from the Ledger District, Sereth Varriko or Oren Varriko's bond, with money on the grade; merchants on the floor who will be ruined or made by the ruling. The Common Scale is not Corsair-run and Helvyra has no throne, so nobody can simply order the result. The player can protect the arbiter, trace the forger through the Calibration Rooms and the Records Vault, profit from advance knowledge, or testify. Whether this forger is the same as the one behind the fake perfect bond stays open; do not resolve it. The event is complete when the seal has been ruled genuine or forged on the public floor and the cargo's grade is recorded.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.helvyra",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "The ruling is public and the floor remembers who stood where. The forger may remain unidentified; the graded cargo, the ruined or relieved merchant and the arbiter's position are all real consequences that persist."
+      }
+    ]
+  }
+}

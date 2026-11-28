@@ -1,0 +1,38 @@
+{
+  "rep_ripple_house_genesis_to_house_corsair_30": {
+    "name": "rep_ripple_house_genesis_to_house_corsair_30",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.house_genesis",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "ripple.house_genesis_to_house_corsair_30",
+        "operator": "lessThan",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "ripple.house_genesis_to_house_corsair_30",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_corsair",
+        "operator": "subtract",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "Genesis' martial ascendancy rankles Corsair's frontier pride. The player's growing influence with House Genesis is costing them ground with House Corsair. This should color interactions with House Corsair members — not dramatically, but perceptibly."
+      }
+    ]
+  }
+}

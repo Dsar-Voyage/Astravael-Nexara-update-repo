@@ -1,0 +1,53 @@
+{
+  "event_start_corridor_chorus_warning": {
+    "name": "event_start_corridor_chorus_warning",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "corridor_chorus_warning",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Handoff"
+      },
+      {
+        "type": "story",
+        "query": "At the Handoff a route crew's overdue member has walked back in, or a report has arrived of someone returning changed from the eastern-Ignivex frontier, and the people present suspect the Chorus"
+      },
+      {
+        "type": "read-number",
+        "key": "city.dustfall",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "corridor_chorus_warning"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.corridor_chorus_warning",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

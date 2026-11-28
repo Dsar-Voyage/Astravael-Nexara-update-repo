@@ -1,0 +1,37 @@
+{
+  "npc_to_rep_quenna_sil": {
+    "name": "npc_to_rep_quenna_sil",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Quenna Sil",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "rep.open_circle",
+        "operator": "lessThan",
+        "value": 20
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.open_circle",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "Quenna Sil's positive regard for the player is becoming known within The Open Circle. Their endorsement carries weight."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "quilrath_dravon_standing_sync": {
+    "name": "quilrath_dravon_standing_sync",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "rep.house_dravon",
+        "operator": "greaterThanOrEqual",
+        "value": 30
+      },
+      {
+        "type": "read-number",
+        "key": "city.quilrath",
+        "operator": "lessThan",
+        "value": 40
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "city.quilrath",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The player's reputation with House Dravon precedes them in Quilrath. Officials check their records and nod — Dravon-approved visitors receive expedited processing."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Black\\ Star\\ Rise|Gateward\\ Compound|Bastion\\ Hard|The\\ Outer\\ Blockworks|The\\ Bridged\\ Blocks|The\\ Gray\\ Rings|Terrace\\ Row|Dustward\\ Edge|The\\ Curfew\\ Corridors|The\\ Glass\\ Rise|The\\ Glass\\ Threshold|The\\ Numbered\\ Streets|The\\ Scrub\\ Margin|The\\ Ashring\\ Stacks|The\\ Darkened\\ Rows|The\\ Outer\\ Yards|The\\ Patrol\\ Runs|The\\ Camp\\ Line|The\\ Faded\\ Blocks|Southreach\\ Edge|The\\ Boundary\\ Line)$').test(_rg)){skip=true;}"
+  }
+}

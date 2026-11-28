@@ -1,0 +1,26 @@
+{
+  "betray_cassian_genesis": {
+    "name": "betray_cassian_genesis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "npc-relationship",
+        "npc": "Cassian Genesis",
+        "operator": "lessThanOrEqual",
+        "value": -31
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.house_genesis",
+        "operator": "subtract",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "instruction": "Word of the player's treatment of Cassian Genesis is spreading through House Genesis. Doors are closing."
+      }
+    ]
+  }
+}

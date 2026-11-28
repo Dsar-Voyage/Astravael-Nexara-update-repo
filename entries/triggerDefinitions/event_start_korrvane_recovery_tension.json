@@ -1,0 +1,52 @@
+{
+  "event_start_korrvane_recovery_tension": {
+    "name": "event_start_korrvane_recovery_tension",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Ii]njur|[Ss]toppage|[Mm]edic|Recovery"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "korrvane_recovery_tension",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Arena"
+      },
+      {
+        "type": "story",
+        "query": "The player is at or near the Korrvane Arena and a match ends with injuries exceeding what the format permits, leading to allegations the final strike landed after the stoppage call"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "korrvane_recovery_tension"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.korrvane_recovery_tension",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

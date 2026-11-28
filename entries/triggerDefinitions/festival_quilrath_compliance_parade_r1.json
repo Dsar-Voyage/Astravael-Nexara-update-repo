@@ -1,0 +1,41 @@
+{
+  "festival_quilrath_compliance_parade_r1": {
+    "name": "festival_quilrath_compliance_parade_r1",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player notices a formal parade or public demonstration in Quilrath — military formations, administrative displays of order, or a Dravon-organized civic event emphasizing authority and compliance"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "city.quilrath",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "quilrath"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Compliance Day in Quilrath. House Dravon's annual demonstration of administrative precision and military readiness. Formations march through the Black Star Rise, administrative achievements are publicly recognized, and the city's order is displayed for all to see. It is part celebration, part reminder. The message: the system works because everyone plays their part. Residents attend because attendance is expected. The Glass Rise hosts public ceremonies where outstanding compliance is rewarded."
+      }
+    ],
+    "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}"
+  }
+}

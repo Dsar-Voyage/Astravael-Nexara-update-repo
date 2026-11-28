@@ -1,0 +1,19 @@
+{
+  "ignivex_kiln_flame_dance": {
+    "title": "The Flame Dance Ring",
+    "beats": "The Festival Kiln is full: the Spectator Terraces packed, the Flame Dance Ring prepared, the Great Heat Table Grounds running alongside and outsiders underestimating the heat. Stage a young fire-trained fighter's controlled demonstration in the Ring, the point being control and not raw power; Maeryn Volen and Kaivor Volen present from the Crucible Yard, one teaching restraint and one still learning it; someone overreaching and the restraint standard applied publicly; the Oath Platform receiving the consequence, an oath or a restitution spoken aloud; Oryn Volen and Iskara Volen among the elders who remember earlier conflicts; the Memorial Burn Hollow lit at evening for the dead of the same season. Ignivex fire skill is training and environment, never a shared biological fire affinity, and the Cinder Run has no fixed route and is not coursed here. The player may compete only if trained and invited, may cook, judge, tend or watch. The event is complete when the demonstration has been judged, any oath or restitution has been spoken on the Oath Platform, and the evening has moved to the Heat Table or the Burn Hollow.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "city.ignivex",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "The Kiln's evening turns to food and remembrance. What was sworn on the Oath Platform binds; what was judged in the Ring is remembered as control, or as its absence."
+      }
+    ]
+  }
+}

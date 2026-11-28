@@ -1,0 +1,43 @@
+{
+  "gate_discover_korrvane": {
+    "name": "gate_discover_korrvane",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Gate Plazas"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.gate_discover_korrvane",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "The Gate Plazas",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-number",
+        "key": "gate.korrvane",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The player has discovered The Gate Plazas in Korrvane. Korrvane's distributed Gate Plazas — too large for a single hub, the city's Lunar Gates span upper, middle, and lower elevations. Each plaza sorts different traffic, from invited Genesis arrivals at the top to newcomers at the bottom. The arena city's gates pulse with the energy of arriving fighters and departing champions. This gate is now available as a fast travel point."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.gate_discover_korrvane",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

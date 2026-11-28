@@ -1,0 +1,37 @@
+{
+  "discover_region_castro_heights": {
+    "name": "discover_region_castro_heights",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "Castro Heights"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_region_castro_heights",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Castro Heights",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has entered Castro Heights for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Solvraxis."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_region_castro_heights",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

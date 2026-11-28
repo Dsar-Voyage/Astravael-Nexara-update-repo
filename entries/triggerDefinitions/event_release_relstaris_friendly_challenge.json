@@ -1,0 +1,34 @@
+{
+  "event_release_relstaris_friendly_challenge": {
+    "name": "event_release_relstaris_friendly_challenge",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "relstaris_friendly_challenge",
+        "operator": "regex",
+        "value": "stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.running.relstaris_friendly_challenge",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.relstaris_friendly_challenge",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "arena_ladder_decline": {
+    "name": "arena_ladder_decline",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "arena.stage",
+        "operator": "equals",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "query": "The player, as the certified weekly champion, has publicly declined the Genesis Ladder before the judges"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "arena.stage",
+        "operator": "set",
+        "value": 7
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_genesis",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "story",
+        "instruction": "Declining the ladder is valid participation and Korrvane treats it that way: the champion keeps the result, the Victory Wall records the cycle, and the decision is read by the crowd and the houses according to how it was made. Some respect the honesty; some wanted the silence. The cycle closes with the champion's medical review and the after-match commons."
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "The Patrol Runs": {
+    "name": "The Patrol Runs",
+    "region": "The Patrol Runs",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 1,
+    "x": 18,
+    "y": -7,
+    "basicInfo": "Quilrath's outermost security belt — patrol roads running in long surfaced lines, linked by turning loops, with low composite sheds and chain-linked holding yards between them. This is where Dravon processes what the outer perimeter catches: unauthorized movement, curfew violations, smuggling attempts, and the occasional Dustrunner pack that gets too close to the built edge. The patrol runs are functional, bleak, and staffed by officers who consider the posting a punishment.",
+    "hiddenInfo": "The holding yards process more curfew violations than actual security threats, and the patrol officers know it. A quiet understanding exists between the run commanders and the Boundary Line residents: minor violations are processed with a warning and a standing-grade note rather than detention, because the detention facility is at capacity with smuggling cases and there is nowhere to put a curfew violator. Two officers have been reassigned for excessive leniency; the replacement officers adopted the same practice within a week.",
+    "areas": {
+      "Patrol Road South": {
+        "description": "A long surfaced road running south from the yards toward the waste, kerbed on both sides and marked with reflective lane paint. Patrol vehicles drive the road in loops; foot patrols walk the stretches between vehicle gates. The road surface is cracked from thermal cycling and patched with darker composite. Marker posts at intervals carry direction plates, distance readings, and patrol-shift identifiers. At night, the road's red reflectors are the only light.",
+        "paths": [
+          "Turning Loop Station",
+          "Holding Yard 3"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/face3000-6e9b-4305-95aa-028107e31c41.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Turning Loop Station": {
+        "description": "A turning loop where patrol vehicles reverse direction, built around a small composite station housing a comms relay, a rest shelter, and a charging point for drone handsets. The station is unattended most of the time — officers stop here to log position, refill water, and sit in a chair that is not a vehicle seat. A logbook on the shelf records patrol observations in increasingly terse shorthand. The most recent entry reads 'clear' in handwriting that suggests the writer did not get out of the vehicle.",
+        "paths": [
+          "Patrol Road South",
+          "Holding Yard 3"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/877fe9da-12eb-49ae-bd71-048e3bb6c1b9.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Holding Yard 3": {
+        "description": "A chain-linked yard between patrol roads where detained individuals and confiscated materials are held for processing. The yard contains a covered waiting area, a processing desk under a corrugated roof, and a secured storage container for confiscated goods. The processing desk has a terminal, a scanner, and a stack of standing-grade forms that never seems to decrease. Detainees wait on a bench that holds six people; the average wait is four hours.",
+        "paths": [
+          "Patrol Road South",
+          "Turning Loop Station",
+          "Watch Shed"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/027b2f88-4f38-4ffc-80f5-ecc0c6120925.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Watch Shed": {
+        "description": "A low composite shed at the junction of two patrol roads, serving as the local command post for the eastern patrol runs. Inside: a duty desk, a comms board, a drone monitoring screen showing four feeds from the perimeter, and a cot for the night-shift officer. The shed is warm in Deephold and stifling in Highfire. Maps of the patrol routes cover one wall, annotated in three different handwriting styles from three different commanders who each reorganized the routes and none of whom improved them.",
+        "paths": [
+          "Holding Yard 3"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/751712f8-5d6f-4a1d-aa51-576f4bc9feed.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45dd656b-ac2a-4e4d-bbf2-e734b303a88e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

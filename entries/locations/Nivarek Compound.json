@@ -1,0 +1,144 @@
+{
+  "Nivarek Compound": {
+    "name": "Nivarek Compound",
+    "region": "Gateward Compound",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "House Nivarek makes conquest permanent by recording it, and its compound is the legal-memory engine of Dravon rule: black archive towers, red data columns, glass-floor record chambers and sound-dampened corridors. The towers are narrow and windowless above their lower floors, and inside them the data columns stand floor to ceiling in ranks, shedding a red working light that never changes with the hour. Loyalty standing, family classification and citizenship status are all decided here. What arrives as a person's difficult year leaves as a classification, a grade and a file reference. Clerks move in exact routes and nobody raises their voice. Hearings run to timetable in chambers built for it, testimony is taken in sealed rooms, and gold-lined legal panels mark the doorways where a decision becomes binding. Citizens summoned here wait in corridors with benches along one wall and nothing else, and are called by reference rather than by name. The air is cool and dry throughout, kept that way for the records rather than the people. Nothing in the building hurries, and the effect of that on anyone waiting is well understood by the staff who designed the waiting.",
+    "hiddenInfo": "Nivarek is terrifying because it is precise. People are broken through procedure rather than violence: a loyalty audit can reduce a family's standing, a sealed testimony session can produce a confession nobody struck anyone for, and the Conquered-Family Registry Wing quietly assigns inherited suspicion marks to children who have done nothing. Red Ledger Prime holds the files that matter — elite family records, erased identities, military assignments, hidden political risk — and records are disappearing out of it. The Erased are the same mystery seen from the other end: people Dravon now claims never existed. The Unbroken Accord's Archive believes it has a friend inside this record system and does not know who; Myrra Nivarek quietly helps people in the intake queues and has never been confirmed as anything more. The Correction Archive stores altered records and revised histories before release, which makes it the one room in Quilrath where the official past and the real one are held side by side.",
+    "areas": {
+      "Nivarek Record Court": {
+        "description": "The central administrative hall of House Nivarek, a glass-floored chamber of red data columns where legal status, family classification and loyalty standing are processed. The columns rise in ranks from a floor that shows the working levels below, so the whole machinery of the place is visible and entirely inaudible. Disputes are heard without raised voices and settled in writing. A representative states a case from a fixed position, an adjudicating clerk answers from another, and the result is issued as a document rather than announced. Clerks cross the floor along fixed routes and do not look up as they pass. Family representatives wait at the margin for their reference to be called. The glass is cleaned nightly and still shows the faint tracks of the routes most used.",
+        "paths": [
+          "Red Ledger Prime",
+          "Loyalty Audit Courts",
+          "Conquered-Family Registry Wing",
+          "Sealed Testimony Rooms"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbc2e0b2-45f1-4274-9d46-1cbd0df57545.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Red Ledger Prime": {
+        "description": "The restricted high-security branch of the Red Ledger, behind biometric archive gates. The gates open onto a short sealed passage and then a chamber of shelved data cores standing in their own field, with handling stations set at intervals and nothing on any wall that names what is held where. Elite family files, erased identities, military assignments and state secrets are held here. The air is cold, the light is red, and the number of people cleared to stand in the room is small enough to list by name. Retrieval is logged at the gate, at the station and on the core itself. Nobody works here alone, and nobody working here discusses the work outside. A single chair sits at the reading station and there is no second one.",
+        "paths": [
+          "Nivarek Record Court",
+          "Conquered-Family Registry Wing",
+          "The Correction Archive"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/685bcc98-0f3e-4e75-92da-a8535718a436.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Loyalty Audit Courts": {
+        "description": "Formal hearing chambers where citizens, officers, elite families and conquered-house members are reviewed. Each chamber is a plain room with a raised examiner's desk, a single seat facing it and recording positions along the side wall. No violence is used and none is required: an audit can lower a grade, strip an access level, or open a review of everyone the subject is related to. Proceedings run to a posted list, subjects are called in one at a time, and the finding is issued afterwards rather than delivered in the room. Families wait outside on benches designed to be uncomfortable. The corridor outside the chambers is the quietest part of the compound, and people who have waited there before bring nothing to read.",
+        "paths": [
+          "Nivarek Record Court",
+          "Sealed Testimony Rooms"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/558dfd72-4774-430e-905d-19ba49fb2652.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Conquered-Family Registry Wing": {
+        "description": "Record halls for absorbed minor families, relocated populations, work assignments and inherited suspicion marks, displayed as holographic family trees branching into classifications. The trees hang in the aisles at working height, pale red against the dark, and a clerk can rotate a whole lineage with one hand to find the branch that matters. Children appear on them already carrying a standing they were born into. Requests to view a line are taken at a desk at the head of the wing and answered in the order they were logged. Missing entries are commoner than the staff will admit. A gap in a branch is shown as a gap, unlabelled, and the display offers no explanation for it because the display has not been given one.",
+        "paths": [
+          "Nivarek Record Court",
+          "Red Ledger Prime"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/35e01825-4af8-47be-be24-a1cc482a8f1d.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Sealed Testimony Rooms": {
+        "description": "Private deposition, interrogation and confession rooms where silence is part of the pressure. Sound-dampened walls, one table, a recording field and an examiner with unlimited time. The rooms are small and evenly lit, with no clock, no window and a door that closes without any sound at all. A session begins when the examiner begins it and continues through long stretches in which nothing is said. People walk out of these rooms having agreed to things they came in fully intending to deny, and cannot always say when that turned. Nothing is written by the subject; the record is made by the field and read back at the end. Water is provided on request, which is the only thing in the room that can be asked for.",
+        "paths": [
+          "Nivarek Record Court",
+          "Loyalty Audit Courts"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8e23635c-eb1b-4401-8d33-c416bdc714c7.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "The Correction Archive": {
+        "description": "A restricted archive holding altered records, revised histories and corrected public narratives before release. The shelving is ordinary and the handling is not: each item is stored in a pair, the version in circulation and the version replacing it, with the working copy issued only against a countersigned request. It is the one place in Quilrath where the official past and the real one sit on adjacent shelves. Staff work in silence at low tables under directed light, comparing, amending and closing files that will be public in a month. Access is severely limited, and the wing does not appear in the compound's public directories. Nothing here is destroyed, which is a working principle and not a mercy.",
+        "paths": [
+          "Red Ledger Prime"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ea12c508-c748-4af9-93f7-9bbd65e553e6.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": 0,
+    "y": 40,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ec5accd-72cf-44c7-a99d-909818499cf1.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

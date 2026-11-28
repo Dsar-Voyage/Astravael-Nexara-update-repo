@@ -1,0 +1,47 @@
+{
+  "event_start_korrvane_commerce_theft": {
+    "name": "event_start_korrvane_commerce_theft",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "korrvane_commerce_theft",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Commerce Layer"
+      },
+      {
+        "type": "story",
+        "query": "A theft or break-in has occurred at a smithy or shop on the Commerce Layer and the player is present or hears about it"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "korrvane_commerce_theft"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.korrvane_commerce_theft",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

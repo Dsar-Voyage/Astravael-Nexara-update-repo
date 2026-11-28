@@ -1,0 +1,53 @@
+{
+  "aerial_contest_won": {
+    "name": "aerial_contest_won",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Aa]erial|[Cc]hallenge [Ll]ane|[Rr]ace"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "[Title] Aerial Ring Victor"
+      },
+      {
+        "type": "story",
+        "query": "The player has won a declared aerial contest in Korrvane — an Aerial Ring bout, a race or a movement challenge inside a marked Challenge Lane — judged by an official with the result ruled"
+      },
+      {
+        "type": "read-string",
+        "key": "loc.city",
+        "operator": "equals",
+        "value": "korrvane"
+      }
+    ],
+    "script": "const _r=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_r)){skip=true;}",
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "[Title] Aerial Ring Victor",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "write-number",
+        "key": "city.korrvane",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "story",
+        "instruction": "A declared aerial result, judged and ruled. House Aevon's fliers notice; the flight-lane instructors know the name; the Local Bracket Displays may carry it as a side result. A race in a Transit Lane or a fight in gate approach airspace would have been hostile conduct, not a contest."
+      }
+    ],
+    "scope": "player"
+  }
+}

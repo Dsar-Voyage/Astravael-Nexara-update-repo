@@ -1,0 +1,53 @@
+{
+  "quest_unlock_korrvane_under_whose_mark": {
+    "name": "quest_unlock_korrvane_under_whose_mark",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Lower Grounds"
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "quest-status",
+        "questId": "Korrvane — Under Whose Mark",
+        "operator": "regex",
+        "value": "^(hidden|expired|rejected|abandoned)$"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Nira Drathen",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "Nira Drathen or Kael Drathen has asked the player in person for help finishing a commission that Kael's hands can no longer complete."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "At The Lower Grounds, Nira Drathen can offer this work during a direct conversation: Finish the due commission with Nira Drathen and settle between Kael and Nira whose mark it leaves the shop under. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Korrvane — Under Whose Mark"
+      },
+      {
+        "type": "write-number",
+        "key": "quest.offers.korrvane_under_whose_mark",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.korrvane_under_whose_mark'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.korrvane_under_whose_mark'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.korrvane_under_whose_mark',operator:'set',value:_d});}}}"
+  }
+}

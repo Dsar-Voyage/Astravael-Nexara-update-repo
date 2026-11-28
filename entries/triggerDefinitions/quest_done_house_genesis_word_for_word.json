@@ -1,0 +1,42 @@
+{
+  "quest_done_house_genesis_word_for_word": {
+    "name": "quest_done_house_genesis_word_for_word",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "House Genesis — Word for Word"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 300
+      },
+      {
+        "type": "write-number",
+        "key": "city.korrvane",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_genesis",
+        "operator": "add",
+        "value": 4
+      },
+      {
+        "type": "story",
+        "instruction": "Genesis remembers who carried a hard answer straight and brought a harder one back unedited; Caelthorn remembers the face that delivered it. The ruling stands as Tacitus gave it and Giscara's reply is on Zephyra's record for anyone in the compound to read. Nothing about the seating has changed except that it is settled, and the player is known to Tacitus as someone who can be sent where a Genesis cousin would start a fight."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

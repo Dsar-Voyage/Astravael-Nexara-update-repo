@@ -1,0 +1,42 @@
+{
+  "quest_done_trade_star_glass_for_the_hundred_house_market": {
+    "name": "quest_done_trade_star_glass_for_the_hundred_house_market",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Trade — Star-Glass for the Hundred-House Market"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 300
+      },
+      {
+        "type": "write-number",
+        "key": "city.solvraxis",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_corsair",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The glass is on a Relstaris gallery shelf or back in Solvraxis, and both Bellovari branches know which. Serrin Bellovari's office has a Solvraxis contact it did not have and Darian has a carrier the Corsairs behaved for. What Viaro and Arissa say about each other has not changed by a word. The player is known at the Cargo-Check Station as someone who can carry a Bellovari matter without taking a branch."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

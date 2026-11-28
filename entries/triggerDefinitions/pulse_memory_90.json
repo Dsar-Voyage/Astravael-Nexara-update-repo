@@ -1,0 +1,19 @@
+{
+  "pulse_memory_90": {
+    "name": "pulse_memory_90",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "equals",
+        "value": 90
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "A memory beat: a face from an earlier scene reappears with their own business, not the player's, and treats the player exactly as their last exchange earned. Only if the place and timing make it plausible; otherwise let the beat pass."
+      }
+    ]
+  }
+}

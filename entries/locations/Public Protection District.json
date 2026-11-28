@@ -1,0 +1,327 @@
+{
+  "Public Protection District": {
+    "name": "Public Protection District",
+    "region": "Forum Heights",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "The Public Protection District is the capital's centre for safety, investigation, mediation and emergency response, operating under the Republic rather than under any single house. Its personnel are drawn from multiple houses, independent professionals and specialist responders, with civilian review built into the structure. Its stated purpose is to protect shared civic ground without imposing one house's culture on the city, and it is tested on that constantly. The District is built to be approached rather than defended: pale grey-blue star-glass, wide unscreened frontages, public counters set close to the street and no house symbol on any of it, all of it fitted into older civic structure whose star-metal framing is left visible where the refit ran out of reasons to hide it. Shifts turn with the Corelight, the heavier briefings falling at the change into evening routing and the maintenance windows staffed for the incidents that come with them. Services at the counters are free to residents and the District's costs are argued over in the Republic every cycle. Protectors, mediators, reviewers and clerks share the same corridors, and the queue in the complaint hall is visible from most of them.",
+    "hiddenInfo": "The District's independence is contested from several directions at once. Protectors are pressured by their own houses to interpret incidents favourably, Dravon publicly accuses the force of political bias, and the House Security Liaison Floor has to coordinate with private compound forces without handing them public authority. Evidence here disappears through legal influence rather than theft, which is precisely why the Evidence Integrity Vault was built and why its logs are watched. The Underworld Investigation Wing is currently working the supply chains that connect the Vein Market to legitimate businesses, and it knows some civic offices are relying on illegal supply during shortages. Missing Persons carries the District's heaviest and least funded caseload: newcomers, students and workers who vanish into the city, some into the Hollow Ring under new names and some into the Deepways. Community responders in Low Relstaris keep arriving before formal deployment, which the Civilian Review Chamber treats as a finding rather than an anecdote.",
+    "areas": {
+      "Civic Protector Hall": {
+        "description": "The District's administrative centre, handling deployment, duty rosters and public-facing service at a long open counter. Protectors from several houses share the same briefing floor. The hall is deliberately unfortified, which is a policy statement the force has had to defend more than once. The room is high, plainly finished and lit evenly from above, with the counter running most of its length and the briefing floor behind it in full view of anyone waiting. Rosters are posted publicly. Residents come in to report, to ask and to complain, and are dealt with in the order they arrived. The counter has been rebuilt once after an incident and rebuilt to the same open specification, which the commander at the time explained in a public session and has not been asked about since.",
+        "paths": [
+          "Community Response School",
+          "Disaster Coordination Center",
+          "Emergency Flight Deck",
+          "House Security Liaison Floor",
+          "Missing Persons Office",
+          "Public Complaint Hall",
+          "Public Mediation Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/67f82abe-8747-4297-856d-76769947aafe.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Emergency Flight Deck": {
+        "description": "Launch platforms for rapid response across the vertical city, with crews on rotation and equipment staged for immediate departure. Flight lanes clear on alert priority. Response times across Relstaris are measured from this deck and published quarterly. The deck is open, hard-surfaced and marked out in launch positions, with equipment racked where a crew can reach it at a run and a controller's position overlooking the whole platform. Crews rotate through rest, ready and standing states. Lane clearance is coordinated with civic flight control and is the part of the system most likely to fail under load. The published figures are read closely by the wards with the worst coverage, who bring them to their own debate halls.",
+        "paths": [
+          "Civic Protector Hall",
+          "Disaster Coordination Center",
+          "Gate Incident Response"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e7b3f284-e1c1-44d6-8c13-aa75797ef57b.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Gate Incident Response": {
+        "description": "A specialist unit for the Grand Lunar Gate, trained in arrivals, crowd containment, contraband and transit failure. Its officers rotate through the Gate itself. Most of what they handle is confusion rather than crime, and they treat the distinction seriously. The unit's rooms hold briefing space, equipment for crowd work and a wall of current arrival patterns that is updated every shift. Officers are chosen partly for languages, customs and patience. A great deal of the work is explaining a procedure to someone who has never used a Gate before and has just been separated from their belongings. The unit's own training material opens with the reminder that a frightened arrival is not a suspect.",
+        "paths": [
+          "Emergency Flight Deck",
+          "Missing Persons Office"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/07471b39-1da3-4fa9-9e9c-78da6638a217.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Public Mediation Court": {
+        "description": "Rooms for de-escalation and conflict resolution before a dispute becomes a criminal matter, open to any resident. Mediators are trained across house customs. A substantial share of the capital's potential violence ends in these rooms instead. The rooms are small, neutral and furnished without a raised position for anyone, with separate approaches so that parties need not meet in a corridor before they are ready. Sessions are free and booked. Mediators work to no fixed script because the customs in the room may contradict each other about who speaks first, what an apology is and whether a third party may be present. Agreements are written down, read back and signed, and the copies go home with the parties rather than into a case file.",
+        "paths": [
+          "Academy Incident Unit",
+          "Civic Protector Hall",
+          "Cross-House Security Room"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ef2b05d4-251b-461d-bc6a-abf053818e00.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Cross-House Security Room": {
+        "description": "Coordination space used during disputes involving compounds or representatives, with representatives of each involved party present. Protocols are strict and rehearsed. Getting rival house security to accept the same operational picture is the room's entire purpose. The room is built around a shared display table with fixed positions, and the positions are assigned by protocol rather than chosen. Nothing in it belongs to any house. Access is logged and the logs are available to the civilian review. The protocols cover who speaks, in what order and with what standing, and they are rehearsed often enough that the rehearsals themselves have become a recognised part of the District's relationship with the compounds.",
+        "paths": [
+          "House Security Liaison Floor",
+          "Public Mediation Court"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d48ccb67-57fd-48b5-b3c9-d8fc53712dfc.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Detainment Review Office": {
+        "description": "Independent review of every custody decision and use of force, with access to complete incident records. Reviewers are outside the chain of command. Its findings have ended careers and its existence is the main answer the District gives to accusations of policing excess. The office sits apart from the operational floors with its own entrance and its own records access, and its staff do not share a briefing with the protectors whose work they examine. Review is automatic rather than triggered by complaint. Findings are written, published in summary and delivered to the officer concerned before anyone else reads them. The working relationship between the office and the duty commanders is professional, cold and entirely deliberate.",
+        "paths": [
+          "Civilian Review Chamber",
+          "Evidence Integrity Vault",
+          "House Security Liaison Floor"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51788b84-5894-4c3c-9d02-be4b59eccf27.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Disaster Coordination Center": {
+        "description": "The operations floor for Core outages, fires, structural failure, crowd emergencies and evacuation, running live feeds from across the city. Seats are assigned by agency. During a citywide incident this is where Contair engineering, Myralis medicine and civic response sit at one table. The floor is tiered toward a wall of feeds, kept dim so the displays read, and loud in a controlled way that visitors find unsettling. Positions are staffed continuously at a low level and filled out on alert. Agencies bring their own people and their own authority, and the centre coordinates rather than commands. The standing rehearsal schedule is resented by everyone required to attend it and has never been allowed to lapse.",
+        "paths": [
+          "Civic Protector Hall",
+          "Community Response School",
+          "Emergency Flight Deck"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/857900fd-01c1-4c41-99c8-f12ae61c7adf.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Academy Incident Unit": {
+        "description": "Handles student safety, serious misconduct and coordination with Academy administration, staffed by officers who understand campus politics. Cases are sensitive by definition. The unit's difficulty is that the Academy prefers to resolve things internally and the law does not always allow it. The unit works from a modest floor with interview rooms furnished for young people and families rather than for suspects. Officers are experienced and selected for their tolerance of institutional pressure. Cases arrive through the Academy, through families and sometimes through a student walking into the complaint hall. The unit's standing practice is to record every request from the Academy to handle a matter internally, and that record has become one of the most sensitive documents in the District.",
+        "paths": [
+          "Public Mediation Court",
+          "Underworld Investigation Wing"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c4149c0-2ed5-451b-8a2c-21b4b19be84a.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Underworld Investigation Wing": {
+        "description": "Long-term investigation into organised crime, trafficking, market manipulation and hidden supply chains, working from case walls rather than fast response. Officers here are rotated for their own safety. Their files reach further into legitimate business than the District states publicly. The wing occupies a closed floor with restricted access, its rooms lined with case boards that are worked over months and cleared only when a matter ends. Officers work in small teams and do not discuss cases across them. Rotations are mandatory and unpopular. The wing's difficulty is not finding the connections but proving them in a form that survives the influence brought to bear once a name from a legitimate business enters a file.",
+        "paths": [
+          "Academy Incident Unit",
+          "Evidence Integrity Vault",
+          "Missing Persons Office"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/04f2ca2e-5de1-4afa-9e31-14df4adec190.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Public Complaint Hall": {
+        "description": "Where citizens report incidents and file misconduct complaints against protectors, with clerks who record everything regardless of how it will look. The queue is public and visible. Making complaint intake impossible to hide was a deliberate design decision. The hall opens directly off the street with seating, a numbered queue and a row of clerks at an open counter, and the whole room is visible from the frontage. Filing costs nothing. Clerks take a statement in the complainant's own words and read it back before it is entered. Complaints against named officers are logged identically to every other kind, and the running count of open matters is displayed on the wall where the queue can read it.",
+        "paths": [
+          "Civic Protector Hall",
+          "Civilian Review Chamber",
+          "Community Response School"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e624daee-e591-4cb6-accd-a9365fd82290.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Civilian Review Chamber": {
+        "description": "A hearing room for independent oversight, holding public sessions on conduct, policy and contested incidents. Panel members are civilians. Protectors give evidence under the same conditions as anyone else, which is the point and remains unpopular internally. The chamber is arranged with the panel at one end, a table for evidence and public seating that is genuinely open, and sessions are held at hours ordinary residents can attend. Panel members are appointed from the wards and serve fixed terms. Sessions are recorded and the record is public. The chamber has begun treating repeated findings as patterns rather than incidents, which has changed how seriously its recommendations are taken and how much they are resisted.",
+        "paths": [
+          "Detainment Review Office",
+          "Public Complaint Hall"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2c949c3-7815-44fe-8eda-ca707979bb4c.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Missing Persons Office": {
+        "description": "Casework on newcomers, students, workers and residents who disappear into the largest city on the planet. The wall of open cases is long and old. Investigators here work closely with arrival wards and lower-city contacts and are permanently short of staff. The office is cramped, overfull and organised around the wall, which is maintained by hand because no display has ever suited the way the work is actually done. Reports are taken without a waiting period. Investigators carry more cases than they can work and say so in every funding session. Families come in to ask after cases that have been open for years, and the practice is that somebody sits down with them properly rather than answering across a desk.",
+        "paths": [
+          "Civic Protector Hall",
+          "Gate Incident Response",
+          "Underworld Investigation Wing"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d83ebecd-cc97-4d28-9c60-f172909ddebd.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "House Security Liaison Floor": {
+        "description": "Coordination with private compound forces, conducted on public ground and on public terms. Liaison officers negotiate access constantly. The floor exists to cooperate without surrendering civic authority, and the line moves under pressure every season. The floor is deliberately modest, with meeting rooms sized for small delegations and no space that could host a house force. Liaison officers are senior, rotated and briefed to record every request. Access to shared ground, movement of armed personnel and response to incidents crossing a compound boundary are the recurring subjects. Each agreement is written, dated and filed, and the accumulated file is what the District produces whenever a house claims a precedent that does not exist.",
+        "paths": [
+          "Civic Protector Hall",
+          "Cross-House Security Room",
+          "Detainment Review Office"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e179bfe9-95d3-4ae4-806e-a79ca4e252d1.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Community Response School": {
+        "description": "Public training in emergency response, first care, evacuation and crowd safety, open to any resident. Classes fill quickly in districts with poor coverage. Its graduates are often the first competent people on the scene anywhere in the lower city. The school runs from practical rooms with equipment that is used hard and replaced on a cycle, and its instructors are working responders taking teaching shifts. Courses are free and the places are allocated by application. Classes mix students, shift workers, shopkeepers and retired residents. The instructors' standing observation is that the districts sending the most applicants are the ones the District reaches slowest, and they have stopped presenting that as a coincidence.",
+        "paths": [
+          "Civic Protector Hall",
+          "Disaster Coordination Center",
+          "Public Complaint Hall"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/27570694-98d5-4ef0-82d8-d609e3a3b438.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Evidence Integrity Vault": {
+        "description": "Secured storage protecting physical and recorded evidence from house influence, tampering and quiet loss. Access is logged and independently audited. It was built because evidence used to vanish legally, and the vault's audit record is itself evidence of that history. The vault is a controlled floor of sealed storage with a single entry, an examination room and a handling procedure that slows every investigation using it. Items are logged in, logged out and photographed at each transfer. The audit is run by people who report outside the District. The procedure is widely complained about by investigators under time pressure, and no commander has ever proposed relaxing it in a session that was being recorded.",
+        "paths": [
+          "Detainment Review Office",
+          "Underworld Investigation Wing"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3bf6e398-6930-4dc0-bb31-66d095949c45.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": -150,
+    "y": 10,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/159e805e-bc83-4f6c-b7ff-693259f4435c.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "quest_done_relstaris_the_deepways_passenger": {
+    "name": "quest_done_relstaris_the_deepways_passenger",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Relstaris — The Deepways Passenger"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 800
+      },
+      {
+        "type": "write-number",
+        "key": "city.relstaris",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "Kessa Ruun and Talik Nox remember how the player behaved when the passenger turned. Any route that was seen is burned for them and stays burned. Kira Dorr remembers a face if she saw one. Injuries and lost gear persist; nobody in Low Relstaris speaks of it as a rescue or a crime until someone chooses to."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

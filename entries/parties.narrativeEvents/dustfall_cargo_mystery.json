@@ -1,0 +1,19 @@
+{
+  "dustfall_cargo_mystery": {
+    "title": "The Weight That Changed",
+    "beats": "A cargo load delivered to the settlement weighs wrong — heavier than the manifest by an amount that cannot be rounding. The shipper insists it left correct. The handler who received it says the seals were intact. Someone added something between stations, or the manifest was written to hide what was always there.\n\nBEAT 1 — DISCOVERY: The weight discrepancy is found during handoff. The handler calls the shipper back. Both insist the other is wrong. The cargo sits between them, still sealed. A frontier worker suggests opening it and counting.\nBEAT 2 — ESCALATION: Opening reveals the declared goods plus additional unmarked components wedged between layers. Neither party claims them. A third person recognizes the component type — they are gate-repair parts, valuable and controlled.\nBEAT 3 — ACCUSATION: The shipper accuses the handler of planting the parts to seize the whole load. The handler accuses the shipper of smuggling under legitimate cargo. Both demand the player's account of what they saw.\nBEAT 4 — EVIDENCE: Someone finds a routing tag on the extra components that points to a waystation the shipment never officially passed through. The route paperwork and the physical evidence do not agree.\nBEAT 5 — RESOLUTION PRESSURE: The customer for the legitimate cargo arrives and wants their goods. The question of the extra components is unresolved. Holding everything delays payment. Releasing the cargo means the evidence leaves with it.\nBEAT 6 — OUTCOME: The player's involvement resolves or defers the dispute. The components go somewhere — confiscated, returned, claimed, or quietly absorbed into frontier inventory. The answer about who added them may arrive later.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "event.count.dustfall_cargo_mystery",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The narrative event \"The Weight That Changed\" has concluded. Briefly acknowledge the outcome in the next scene transition without replaying beats."
+      }
+    ]
+  }
+}

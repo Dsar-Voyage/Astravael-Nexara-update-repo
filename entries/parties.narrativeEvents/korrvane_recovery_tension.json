@@ -1,0 +1,19 @@
+{
+  "korrvane_recovery_tension": {
+    "title": "The Bout Nobody Wanted",
+    "beats": "A match at the Arena ends with injuries that exceed what the format allows. The care workers in the Recovery Yards say the losing competitor was hit after the stoppage call. The winner says they did not hear it. The footage is being reviewed.\n\nBEAT 1 — AFTERMATH: The Recovery Yards receive a competitor whose injuries are worse than the match format should produce. Care workers stabilize them and note the discrepancy on the medical record. The winning competitor is waiting outside, asking how their opponent is.\nBEAT 2 — ALLEGATION: A spectator who was close to the ring says the final strike landed after the official called the stoppage. The winner insists they did not hear the call. The official's report has not been filed yet.\nBEAT 3 — REVIEW: Arena officials review the match recording. The footage is inconclusive — the call and the strike happen within the same second. The official who called the stoppage says it was clear. The winning competitor's trainer says it was not.\nBEAT 4 — COMMUNITY: Word reaches the Bracket community. Competitors who were scheduled for the next round ask whether the conditions are being reviewed. Some threaten to withdraw if safety protocols are not confirmed. Others say this is what competition means.\nBEAT 5 — INTERVENTION: Alcandrus Genesis is asked to review the incident under Arena governance. His ruling will determine whether the result stands, whether the winner faces sanctions, and whether the scheduled rounds continue.\nBEAT 6 — OUTCOME: Alcandrus issues a preliminary ruling. The injured competitor's condition and the official's report form the basis. The Arena community processes the decision, and the next round's competitors decide whether to step forward.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "event.count.korrvane_recovery_tension",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The narrative event \"The Bout Nobody Wanted\" has concluded. Briefly acknowledge the outcome in the next scene transition without replaying beats."
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "npc_gate_tavra_korrin": {
+    "name": "npc_gate_tavra_korrin",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Dustfall Perimeter"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_tavra_korrin",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.dustfall",
+        "operator": "greaterThanOrEqual",
+        "value": 15
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Dustfall Perimeter where they could plausibly encounter Tavra Korrin — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Tavra Korrin",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Tavra Korrin of The Last Line Company. Introduce them properly: appearance, manner, what makes them distinctive. Tavra Korrin treats the player as a stranger who has earned enough standing in Dustfall to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_tavra_korrin",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "discover_location_longreach_farmland_edge": {
+    "name": "discover_location_longreach_farmland_edge",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Longreach Farmland Edge"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.discover_location_longreach_farmland_edge",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Longreach Farmland Edge",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "The player has found Longreach Farmland Edge for the first time. The boundary between maintained Longreach farmland and open wild ground, where cultivated fields give way to scrub and the problems of agriculture meet the problems of wilderness. Describe the first impression as they arrive."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.discover_location_longreach_farmland_edge",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

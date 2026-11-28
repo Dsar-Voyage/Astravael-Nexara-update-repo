@@ -1,0 +1,35 @@
+{
+  "rep_shift_relstaris_academy_harm": {
+    "name": "rep_shift_relstaris_academy_harm",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "Academy"
+      },
+      {
+        "type": "story",
+        "query": "The player has just taken an action that meaningfully harms the Relstaris Academy — stealing research, endangering students, destroying archives, or corrupting academic processes"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "rep.relstaris_academy",
+        "operator": "subtract",
+        "value": 8
+      },
+      {
+        "type": "story",
+        "instruction": "Relstaris Academy has noticed the player's actions against them. Members of Relstaris Academy should react with appropriate coolness — not sudden hostility, but the recognition that this person is not on their side."
+      }
+    ],
+    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_relstaris_academy_harm\"]!==undefined&&_tk-_cd[\"rep_shift_relstaris_academy_harm\"]<3){skip=true;}else{_cd[\"rep_shift_relstaris_academy_harm\"]=_tk;storage.cooldown=_cd;}}"
+  }
+}

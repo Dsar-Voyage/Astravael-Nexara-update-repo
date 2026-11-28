@@ -1,0 +1,19 @@
+{
+  "ignivex_boundary_probe": {
+    "title": "The Alert That Held",
+    "beats": "Confirmed probe activity on the eastern approach to Caldris Wallworks. Defense crews take positions. The alert is real but limited — boundary testing, not an assault. What matters is how the crew responds before they know which one it is.\n\nBEAT 1 — ALERT: The second-pitch alert tone sounds across Caldris Wallworks. Defense crews move to staged positions. The coordinator reads the confirmation: probe activity, eastern cut, confirmed by two sensor posts. Not a drill. Positions first, questions after.\nBEAT 2 — POSITIONING: Crews take the eastern baffle positions. The wind carries dust from beyond the wall. A junior crew member asks whether this is a drill anyway. The coordinator says drills are announced and this was not.\nBEAT 3 — CONFIRMATION: Forward observers confirm movement along the boundary — small group, testing the sensor response, not approaching the wall. They are measuring the crew's reaction time and deployment pattern. This is intelligence gathering, not an attack.\nBEAT 4 — DILEMMA: The crew can hold position and let the probe complete its observation, or send a visible patrol to demonstrate awareness. Holding looks passive. Patrolling shows the deployment the probe is trying to map. The coordinator asks for input.\nBEAT 5 — RESPONSE: The crew executes its chosen response. The probe group withdraws when they have what they came for, or when the wall's response makes further observation unprofitable. Either way, they were here, and they learned something.\nBEAT 6 — DEBRIEF: Orvak Caldris arrives for the debrief. Timing, positions, and decisions are reviewed. What the probe learned is a problem for tomorrow. What the crew learned about itself is useful today.",
+    "targetTurns": 6,
+    "onCompleteEffects": [
+      {
+        "type": "write-number",
+        "key": "event.count.ignivex_boundary_probe",
+        "operator": "add",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "The narrative event \"The Alert That Held\" has concluded. Briefly acknowledge the outcome in the next scene transition without replaying beats."
+      }
+    ]
+  }
+}

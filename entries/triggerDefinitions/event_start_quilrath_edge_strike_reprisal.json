@@ -1,0 +1,52 @@
+{
+  "event_start_quilrath_edge_strike_reprisal": {
+    "name": "event_start_quilrath_edge_strike_reprisal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\bEdge\\b|[Ss]trike|[Rr]eprisal|Ashring"
+      },
+      {
+        "type": "read-boolean",
+        "key": "event.active",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "quilrath_edge_strike_reprisal",
+        "operator": "regex",
+        "value": "inactive|stopped"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "The Gray Rings"
+      },
+      {
+        "type": "story",
+        "query": "An Edge strike on a Standing Office in the Gray Rings has just happened or is about to, or reprisal audits are landing on Ashring families, with the player caught up in it"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "quilrath_edge_strike_reprisal"
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.active",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "event.running.quilrath_edge_strike_reprisal",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

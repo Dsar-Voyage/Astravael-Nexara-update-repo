@@ -1,0 +1,42 @@
+{
+  "quest_done_helvyra_the_escort_proof": {
+    "name": "quest_done_helvyra_the_escort_proof",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Helvyra — The Escort Proof"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 800
+      },
+      {
+        "type": "write-number",
+        "key": "city.helvyra",
+        "operator": "add",
+        "value": 5
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_corsair",
+        "operator": "add",
+        "value": 3
+      },
+      {
+        "type": "story",
+        "instruction": "Sava Veltrax and Korriven Corsair each remember what the other's escort actually did on the road and tell it their own way; neither school's standing has changed. Injuries and armor damage persist and Fenra Yalven reads them if asked. The agreed fee is settled as agreed, no more. The cargo is where the handoff or the interruption left it."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

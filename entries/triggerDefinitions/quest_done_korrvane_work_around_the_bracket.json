@@ -1,0 +1,42 @@
+{
+  "quest_done_korrvane_work_around_the_bracket": {
+    "name": "quest_done_korrvane_work_around_the_bracket",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Korrvane — Arena Night Crew"
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-add",
+        "item": "Nexaran Credit",
+        "quantity": 85
+      },
+      {
+        "type": "write-number",
+        "key": "city.korrvane",
+        "operator": "add",
+        "value": 10
+      },
+      {
+        "type": "write-number",
+        "key": "rep.house_corsair",
+        "operator": "add",
+        "value": 8
+      },
+      {
+        "type": "story",
+        "instruction": "The bracket work earned respect in Korrvane. The registrars, the Corsair-run Cache and the vendors of the Arena Street Food Ring remember capable workers — this opens doors in the arena world."
+      },
+      {
+        "type": "write-number",
+        "key": "jobs.completed",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

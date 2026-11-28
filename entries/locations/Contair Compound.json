@@ -1,0 +1,264 @@
+{
+  "Contair Compound": {
+    "name": "Contair Compound",
+    "region": "The House Precincts",
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "radius": 2,
+    "basicInfo": "The Contair Compound exists because Relstaris cannot responsibly run its most important technical systems without Contair expertise, and everyone involved finds the arrangement slightly annoying. It is functional and precise, with fewer ceremonial spaces than any other major-house presence: consultation desks, audit halls, a drone bay and a direct connection to gate coordination. Contair participates without accepting that house politics is thereby legitimate, and says so freely. The compound is the plainest frontage on the shared ground, working metal and unpolished composite where its neighbours built in stone and glass, and the only decoration anywhere on it is the labelling. It stands on old ground like everything here, ancient star-metal footings carrying newer structure, and the house has left the reused energy conduits and superseded fittings openly visible on the assumption that hiding a system is how a system gets forgotten. Corelight reaches the yards through the civic markings and shifts with routing, and the compound treats those shifts as data rather than atmosphere, logging them against the load figures it watches. Contair charges for consultation, audit and technical work at posted rates, refuses to discount them for political reasons, and spends a considerable part of its time explaining that its expertise is a service purchased rather than an allegiance owed.",
+    "hiddenInfo": "The compound's technical authority is a standing political problem. The Systems Audit Hall can order unsafe infrastructure shut down, and Republic offices have repeatedly postponed repairs for political reasons, producing a growing file in the Independent Failure Archive recording every ignored warning and its eventual cost. The Core Infrastructure Observation Room monitors interfaces between city systems and the Core grid without granting Contair any ownership of the Core, a boundary that is restated constantly because it keeps being tested from above. Dravon continues attempting to obtain indirect technical access through third parties and contractors, which is why the Dravon Exclusion Barrier is enforced as an absolute rather than a preference. The Restricted Maintenance Shaft reaches critical systems beneath North and Central Relstaris, making it one of the most security-sensitive doors in the district. Rezulith's office is used only when an error has been large enough to demand her personal attention, and its occupancy is treated as an alarm signal.",
+    "areas": {
+      "Independent Technical Office": {
+        "description": "The public-facing front of the compound: consultation intake, dispute filing and blunt technical advice offered to anyone who asks properly. Staff explain things once, clearly, without flattery. Officials who arrive expecting deference leave with a written assessment and a poor opinion of themselves. The office is a plain counter room, its walls carrying the bracket lines of equipment replaced twice and never made good. Its lighting is bright, flat and on the compound's own supply, so nothing about the room changes as the city's glow moves. Rates are posted, intake is taken in order of arrival, and a matter outside the compound's competence is refused and named as such. A shelf of superseded standards sits behind the desk for the arguments where someone insists an old one still applies.",
+        "paths": [
+          "Gate Coordination Office",
+          "Systems Audit Hall",
+          "Technical Dispute Chamber",
+          "Unauthorized Modification Desk"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f0998390-0ac5-49bf-acca-02065039174a.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Systems Audit Hall": {
+        "description": "Independent review of infrastructure modifications, conducted across long benches of test rigs and comparative data drawn from city systems. Findings are issued regardless of who commissioned the work. An audit finding from this hall can halt a project that a Republic office has already announced. The hall is a wide workspace inside older structure, the original roof trusses exposed and the rigs bolted to a floor cut and patched for cabling many times over. Its light is even and unchanging, on the compound's supply, because comparative work cannot tolerate a shifting room. Audits are paid for by whoever commissions them and published regardless of who that is. A rack of rejected modification samples along one wall is labelled with the system each would have failed.",
+        "paths": [
+          "Core Infrastructure Observation Room",
+          "Independent Failure Archive",
+          "Independent Technical Office",
+          "Technical Dispute Chamber"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b84b173-f12d-41a7-bb03-c4410354223e.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Gate Coordination Office": {
+        "description": "The technical connection to the Grand Lunar Gate Hub, tracking alignment windows, load cycles and fault reports in continuous shifts. The work is exacting and unglamorous. A misjudgement here would be felt across the city's entire arrival and cargo schedule within hours. The office is a compact room of consoles fitted into an older wing, its cable runs threaded through conduit channels cut long before the current systems existed. Its displays are the brightest thing in the room and its fixed lighting is kept low so they stay readable at any hour. Staff hold to the technical schedule, refuse requests to advance a window for a delegation's convenience, and record each refusal with the name attached. A handover sheet at the end of the console row is filled in by hand as well as logged.",
+        "paths": [
+          "Drone Service Bay",
+          "Independent Technical Office",
+          "Vexorath Communications Point"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/02be4728-dcab-474a-8495-2fc839b3a625.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Core Infrastructure Observation Room": {
+        "description": "A monitoring room watching the interfaces between city systems and the Core grid, deliberately configured so that it can observe without controlling anything. The distinction is posted on the wall in plain language. Contair repeats it because the Republic keeps hoping it will quietly erode. The room is fitted into old machinery space, the ancient housings behind the console bank still carrying live conduit inside newer casing. The interface readings rise and fall with demand and maintenance routing, so the boards move through the day as the streets do. Observers log anomalies, report them in writing, and refuse to act on them, which is a standing source of friction with civic offices. A blanked-off control panel beside the boards has had its connections physically removed and left in view.",
+        "paths": [
+          "Independent Failure Archive",
+          "Restricted Maintenance Shaft",
+          "Systems Audit Hall"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8cb4ae39-44ed-47c5-99b3-6bedce46a4a4.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Restricted Maintenance Shaft": {
+        "description": "Direct access to critical systems beneath North and Central Relstaris, a secured vertical route with staged authorisation and equipment stores at each level. Only certified crews descend. The shaft is one of the few doors in the district that compound security and city protection guard jointly. The shaft is ancient, cut long before the compound stood over it, its staged gates modern fittings seated in mountings made for something else. Light comes partly from the fittings and partly from the systems below, so the deeper stages brighten and dim with the city's routing. Descent requires current certification, is refused for a lapsed qualification regardless of seniority, and is logged at every stage. A store cage at the second level holds tools checked against a list after every descent.",
+        "paths": [
+          "Core Infrastructure Observation Room",
+          "Drone Service Bay"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/55b9cfe1-241f-4b72-8e5d-71d319d9fadd.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Technical Dispute Chamber": {
+        "description": "Where engineers argue with administrators who approved something they did not understand, across a table with live system data projected between them. Sessions are recorded for later citation. The chamber is famous for producing correct outcomes and permanently damaged working relationships. The room is plain and hard-surfaced, built into older fabric with the acoustic treatment added late and imperfectly, so voices carry more than anyone intends. Its lighting is flat and constant and the data projection is the only thing in the room that moves. Sessions are scheduled by filing order, run to a posted time, and are closed by the chair rather than by agreement. A jug of water sits at the centre of the table and is almost never touched by either side.",
+        "paths": [
+          "Independent Technical Office",
+          "Systems Audit Hall",
+          "Unauthorized Modification Desk"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed4c6b4f-4d23-47d5-81a0-2c9dcaae5ee2.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Vexorath Communications Point": {
+        "description": "A secure contact station linking the compound to Contair facilities in Vexorath, hardened against interception and physically isolated from city networks. Traffic is technical and heavily compressed. Access is limited to a short list, and that list is not shared with the Republic. The station is a small hardened room in the oldest part of the compound, its shielding built into wall fabric that needed little help. Its power and lighting are independent of the civic grid, and the hour cannot be read off the light here at all. Entry requires two named staff, sessions are timed, and messages are logged by reference rather than content. A physical isolation switch beside the door is thrown at the end of every session and checked by the second person present.",
+        "paths": [
+          "Gate Coordination Office",
+          "Rezulith's Unused Meeting Office"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d0299f5f-521b-4882-ba34-9f1204be85fd.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Drone Service Bay": {
+        "description": "Maintenance and storage for authorised technical drones, a bright open bay of racks, diagnostic cradles and calibration frames. Units cycle out to inspection tasks across the capital constantly. The bay smells of hot polymer and coolant, and its technicians talk to the drones without noticing. The bay is a later hall on the compound's older core, its roof frame bolted into ancient wall that carries more than it was built for. Its lighting is strong, white and constant, unlike the shifting glow outside, because calibration tolerates no change in the room. Flight clearance is requested through civic lane control, refusals are accepted, and unauthorised launches are grounded before anyone complains. A cradle at the end of the row is labelled for a unit that has not come back.",
+        "paths": [
+          "Gate Coordination Office",
+          "Restricted Maintenance Shaft"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6a18ffbc-8a50-4863-975b-d0b93be8fdc3.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Unauthorized Modification Desk": {
+        "description": "The intake point for dangerous alterations and for the people insisting they improved them, with a display case of confiscated work that is genuinely educational. Staff are patient exactly twice. Most of the city's near-disasters begin as something proudly described at this desk. The desk sits in a corner of the public range, plain fittings against an older wall, with the display case built into a recess that clearly held something else. The lighting is bright and unsympathetic and does not soften at any hour. Staff refuse to return a confiscated modification, charge for the inspection that condemned it, and explain the charge in the same flat tone as the fault. A handwritten notice taped to the case lists the three modifications the desk sees most often and asks people to stop.",
+        "paths": [
+          "Independent Failure Archive",
+          "Independent Technical Office",
+          "Technical Dispute Chamber"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ddedef2e-93fc-4b7c-9f40-1afa47514342.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Rezulith's Unused Meeting Office": {
+        "description": "A formal office maintained for protocol and opened only when a problem has become severe enough to require her presence in person. Staff keep it ready and hope not to use it. Its lights coming on has become an informal citywide indicator that something serious has gone wrong. The room is the only finished space in the compound, a restored older chamber with proper seating, sitting awkwardly among working rooms that were never given the same treatment. Its lighting is on the compound supply and is normally left off entirely, which is what makes its use so visible from the Concourse. Staff clean it, keep its files current, and refuse to book it for anything else however short the compound is of meeting space. A single chair behind the desk shows no wear at all.",
+        "paths": [
+          "Vexorath Communications Point"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9cd4fb06-0c3e-4e5e-9137-79cdee1412a5.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Independent Failure Archive": {
+        "description": "A record of every warning Contair issued and every consequence of ignoring it, indexed by system, date and the office responsible. Entries are never removed. The archive is consulted during disputes and is the single most effective argument the compound owns. The archive is a long narrow room of plain racking inside older fabric, expanded twice by taking down partitions whose scars run across the ceiling. Its lighting is low and steady and independent of the civic supply, because the room is worked in at every hour a dispute demands. Consultation is charged for, open to any party in a dispute, and refused to nobody, including the offices named in the entries. A board at the entrance lists the systems most frequently represented, and it has not changed in a long time.",
+        "paths": [
+          "Core Infrastructure Observation Room",
+          "Dravon Exclusion Barrier",
+          "Systems Audit Hall",
+          "Unauthorized Modification Desk"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c280cc6-01b4-4227-a5e3-fdc7992e5456.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      },
+      "Dravon Exclusion Barrier": {
+        "description": "A hard technical access boundary enforcing Contair's permanent refusal to support Dravon systems, implemented in hardware rather than policy so it cannot be quietly waived. Attempts to route around it are logged and reported. The barrier is the most political object in an aggressively apolitical compound. The installation is physically obvious, a bank of disconnected couplings in an older service bay, the severed runs capped and labelled rather than removed. Nothing about it draws civic power, so it is unaffected by routing and unaffected by anything the city does. Requests to restore a connection are refused in writing without reasons, and the refusals are filed with the same reference every time. A cut cable end mounted above the bank has been there long enough to have collected dust.",
+        "paths": [
+          "Independent Failure Archive"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3ca528d-041b-4e9d-aa32-b9ee2a1e1500.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        }
+      }
+    },
+    "x": -202,
+    "y": 78,
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/abb76e09-16ab-499e-be27-bc969e45ab50.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
+    "initialKnown": false
+  }
+}

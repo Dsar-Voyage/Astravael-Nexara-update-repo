@@ -1,0 +1,41 @@
+{
+  "npc_regard_rhex_vaereth_help": {
+    "name": "npc_regard_rhex_vaereth_help",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\bRhex\\b"
+      },
+      {
+        "type": "story",
+        "query": "The player has just done something personally meaningful for Rhex Vaereth — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Rhex Vaereth set — and Rhex Vaereth knows it happened"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Dustfall Residential Rows"
+      },
+      {
+        "type": "npc-relationship",
+        "npc": "Rhex Vaereth",
+        "operator": "lessThanOrEqual",
+        "value": 78
+      }
+    ],
+    "effects": [
+      {
+        "type": "npc-relationship",
+        "npc": "Rhex Vaereth",
+        "operator": "add",
+        "value": 2
+      }
+    ]
+  }
+}

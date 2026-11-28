@@ -1,0 +1,47 @@
+{
+  "npc_gate_decimus_genesis": {
+    "name": "npc_gate_decimus_genesis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Genesis Embassy"
+      },
+      {
+        "type": "read-boolean",
+        "key": "seen.npc_gate_decimus_genesis",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "city.korrvane",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      },
+      {
+        "type": "story",
+        "query": "The player is in a social situation at Genesis Embassy where they could plausibly encounter Decimus Genesis — in their workplace, territory, or a public area they frequent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "known-entity",
+        "entity": "Decimus Genesis",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "This is the player's first meeting with Decimus Genesis of House Genesis. Introduce them properly: appearance, manner, what makes them distinctive. Decimus Genesis treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
+      },
+      {
+        "type": "write-boolean",
+        "key": "seen.npc_gate_decimus_genesis",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

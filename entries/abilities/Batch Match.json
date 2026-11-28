@@ -1,0 +1,24 @@
+{
+  "Batch Match": {
+    "name": "Batch Match",
+    "description": "Tell by handling a pair of samples whether they come from the same source, batch or piece, matching a shard to a vessel, a cut length to its coil or a fragment of cloth to a garment.\n\nMaterial Impression sensed one authenticity-related property; this tier compares, and gives a confident same-or-different for a pair. It says whether they match, not where either came from, who made them or which one is genuine. Materials that are naturally uniform across many batches can read as matching when they are not, and heavy contamination on either sample spoils the comparison. Contact with both samples is required, and the reading covers one pair at a time.\n\n[innate biological action]",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Material authenticity and trace",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Affinity Control",
+        "amount": 5
+      },
+      {
+        "type": "characterLevel",
+        "amount": 2
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 4
+  }
+}
