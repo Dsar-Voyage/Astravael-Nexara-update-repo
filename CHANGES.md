@@ -9,6 +9,69 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.03 — The December Update (published 2026-12-03, publish 23)
+
+A redrawn world map, NPCs who talk like people instead of catchphrases, steadier spars, and the whole world made ready for Voyage's new engine (v38). An existing save picks up the new NPC text and narrator rules through Auto-update; a new game also gets the v38 script fixes (see "Keeping an old save" at the end).
+
+### 🗺️ 1. A redrawn world map
+
+The old region tiles were generated a while ago, and up close the buildings were smudges. This update redraws the whole map.
+
+- **All 400 region tiles were redrawn.** Buildings now read as real architecture: rooftops, towers, docks, terraces, walls and streets you can follow. Cities look like cities, and outer districts look lived in instead of blurred.
+- **Every district keeps its identity.** Each area kept its own colors and materials, layout, coastlines and roads; only the detail was redrawn.
+- **Open land stays open land.** Forests, fields, desert and mountains were redrawn with landscape detail only, so no stray villages appear in the wild. Open sea and the cloud edges of the map were kept from the original.
+- **Seamless edges.** The map was redrawn from one 20,000-pixel master in 1,038 overlapping pieces and then cut into the 400 regions at 2,048 px each, so neighboring regions meet cleanly. Border feathering stays off so the map reads as one piece.
+
+### 🪪 World page
+
+- The card description is new (Voyage now caps it at 260 characters), and the advanced description now includes the House-by-House city guide, the map note and the v38 note.
+
+### 💬 2. NPC conversation
+
+NPCs now get their personality from their own record and the scene, not from a list of social "intents". In testing, conversation read better without them.
+
+- **Intents are for combat only.** NPC intents now cover fights and immediate danger. Everything social (talk, work, romance, friction, family, daily life) is handled by the story itself and by each game mode's story rules. Nothing you could do socially before has been removed.
+- **No more catchphrase loops.** If a character's record named a pet name, a term of address or a catchphrase, the narrator repeated it on nearly every line. 165 characters' speaking styles no longer name one to repeat. In testing, the worst cases dropped to zero: no "dear" on every line, no "In my day" every other turn, no "friend" in every sentence.
+- **Habits say when, not "always".** 102 habit lines that were written as "always" or "more often than not" now say how and when the habit shows, so a habit appears when it fits instead of on every turn.
+- **Speaking styles stay varied.** The narrator is told that repeating an NPC's last line, opener or gesture is an error, and Orvanus Genesis no longer frames every piece of advice through his youth.
+- **A no stays a no.** Turn down an offer, errand or job pitch and it stays closed unless you bring it back up, and a limit an NPC already set (a refusal, "one secret a day") holds when you simply ask again. On quiet or declining turns the narrator gets a one-turn reminder of exactly that. NPCs are also steered away from repeating or rephrasing an offer, warning or question they already made; someone still waiting on your answer may still remind you.
+- **Your character is yours.** The narrator can voice what you describe, but adds no backstory, promises, agreements, payments or decisions you didn't give, and never writes your reply for you.
+- **Quiet turns stay quiet.** A quiet action (sitting, listening, eating, watching) keeps you where you are: NPCs react or go on with their own business, but they don't walk you into a place, task or dispute you didn't choose.
+- **After a fight, NPCs stand down.** Once a fight is over, nobody keeps an attack intent on calm turns.
+
+### ⚙️ 3. Voyage engine v38
+
+Voyage moved every world to its new engine on December 2. v38 gives a record an ID instead of its name when another record type uses the same name (108 Nexara records). Nexara's links and scripts were checked record by record and updated so nothing quietly stops working:
+
+- **Species health growth works again.** Kharai, Olyth and Elyri characters gain their species' extra health as they level up (from level 2 on; Starians and Humans as before).
+- **Places with a shared name still work.** The eleven map regions that share their name with a location (The Emberward, The Hearth Rows, The Gray Rings and others) keep their weather, transit, intercity arrivals, school calendar, festivals, and Quilrath's checkpoint, curfew, permits and grading.
+- **The Open Circle (Helvyra) works on v38.** Arriving is recognized, walking between its halls no longer plays as a trip across the city, and scripted moves there land in the right place.
+- **Drones in combat** (Aegis, Mote, Echo and Ward class) are still recognized by the combat scripts.
+- **Premade characters** start clean: the first-turn trait cleanup no longer tries to "restore" raw IDs.
+
+### ⚔️ 4. Combat and spars
+
+- **Spar talk is not a spar.** Asking for a spar, setting terms or naming a referee no longer starts the bout by itself: nobody throws a blow or calls "begin" until your own action starts it.
+- **A spar ends when both sides agree to stop.** If your partner asks to stop and you agree (or the referee does), the bout closes properly instead of staying open.
+- **Spar stops are never lost.** A referee's call counts even when it is written into their dialogue line or uses a title or short name ("Warden Hask", "Sela"), and a stop still sticks if the spar started without a clean opening. Starting again needs fresh consent.
+
+### 💾 Sections changed (for save and remix updaters)
+
+- `regions`: all 400 region map images.
+- `aiInstructions`: generateStory, generateDialogue and generateNPCIntents (combat-only intents, voice, repetition and agency rules).
+- `gameModes`: all 14 modes; NPC intent instructions trimmed to combat, social guidance moved into the story instructions.
+- `npcs`: 191 characters (Speaking Style, Under Pressure and Romance Style lines): `basicInfo` on 190, `hiddenInfo` on 9.
+- `triggerDefinitions`: 198 changed, all script text: v38 ID handling in 197 (55 map re-ID'd names, 153 read or write The Open Circle's ID, 11 do both), plus the spar receipt resolver, the spar and quiet-turn notes and the creator trait cleanup.
+- Nothing added or removed. The repo uses the v38 layout (records as entities, keyed by ID): see the README and UPDATE_GUIDE.
+
+### 🧳 Keeping an old save
+
+Turn on **Game → Advanced → "Auto-update world settings"** to pick up the new NPC text and narrator rules. Triggers don't update that way: for the v38 script fixes and the spar fixes, start a new game or follow the UPDATE_GUIDE.
+
+Send **/feedback** in game on the turn where something went wrong, or leave a comment on the world.
+
+---
+
 ## 11.30 — The November Update (published 2026-11-30, publish 22)
 
 **Repository layout change:** Voyage moved every world to engine v38 on 2026-12-02, and the published world now reads

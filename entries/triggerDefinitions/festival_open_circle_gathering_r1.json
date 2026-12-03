@@ -39,7 +39,7 @@
             "instruction": "The Open Circle's open assembly on Circle Isle: Nexara's home of learned magic opens its Lecture Rings to anyone willing to come across the bridges or the ferry. Certifications are conferred, students demonstrate workings paid for in their own Vitality, cargo-seal and route-charm piecework is shown beside serious inscription, the Corsair Magic Branch attends, and the Academy's people come to compare. It is a school's public day, not a diplomatic body: the Circle mediates nothing and rules nothing, and most Helvyrans watch with curiosity rather than reverence."
           }
         ],
-        "script": "const _rg=String(check({type:'party-location'})||'');if(_rg!=='The Open Circle'){skip=true;}"
+        "script": "/*nx-v38-ids*/function __nxN(v){var M={\"FoNp1OTU\":\"The Open Circle\"},o,k;if(typeof v=='string')return M[v]||v;if(Array.isArray(v))return v.map(__nxN);if(v&&typeof v=='object'){o={};for(k in v)o[M[k]||k]=__nxN(v[k]);return o}return v}\nconst _rg=String(__nxN(check({type:'party-location'}))||'');if(_rg!=='The Open Circle'){skip=true;}"
       },
       "Template": {},
       "Order": {
