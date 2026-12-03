@@ -1,25 +1,34 @@
 {
   "Measured Blade Exchange": {
-    "name": "Measured Blade Exchange",
-    "description": "Attempt one controlled blade action with your actually held familiar weapon, keeping distance, timing and an exit in mind. No automatic hit, armor bypass or named House mastery. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Common blade fundamentals",
-        "amount": 1
+    "id": "Measured Blade Exchange",
+    "components": {
+      "Ability": {
+        "name": "Measured Blade Exchange",
+        "description": "Attempt one controlled blade action with your actually held familiar weapon, keeping distance, timing and an exit in mind. No automatic hit, armor bypass or named House mastery. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Common blade fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 35
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "Wide Channel": {
-    "x": 10,
-    "y": -7,
-    "name": "Wide Channel",
-    "basicInfo": "[Transit · Moderate] Wind funnels down the channel and holds one direction for most of the day, so traffic runs with it going one way and fights it coming back. The water underneath is bright and lively, its surface scaled with small whitecaps. Neither shore is far, but the middle of the crossing is where a tired flier feels the span, and the air over it gives nothing back. Green ground holds the western rim where the Verdant Coast runs, and black rock the eastern where the Ashen Coast begins, and the two are in sight at once from anywhere over the middle. The whitecaps stand and collapse without travelling, which makes the surface look busier than the swell beneath it is.\n\nOpen water with no landing under Wide Channel: a flier who loses a heading here has only the sun to correct it. Nothing here needs story evidence except the weather.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Wide Channel",
+    "components": {
+      "Region": {
+        "x": 10,
+        "y": -7,
+        "name": "Wide Channel",
+        "basicInfo": "[Transit · Moderate] Wind funnels down the channel and holds one direction for most of the day, so traffic runs with it going one way and fights it coming back. The water underneath is bright and lively, its surface scaled with small whitecaps. Neither shore is far, but the middle of the crossing is where a tired flier feels the span, and the air over it gives nothing back. Green ground holds the western rim where the Verdant Coast runs, and black rock the eastern where the Ashen Coast begins, and the two are in sight at once from anywhere over the middle. The whitecaps stand and collapse without travelling, which makes the surface look busier than the swell beneath it is.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5245294b-93f9-49ca-8dd3-8ffce16eacfa.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ae90cc3c-910f-4d55-a8c9-e1640f8568d0.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Open water with no landing under Wide Channel: a flier who loses a heading here has only the sun to correct it. Nothing here needs story evidence except the weather.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 106
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

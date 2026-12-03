@@ -1,41 +1,50 @@
 {
   "npc_regard_vaelor_corsair_help": {
-    "name": "npc_regard_vaelor_corsair_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bVaelor\\b"
+    "id": "npc_regard_vaelor_corsair_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_vaelor_corsair_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bVaelor\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just done something personally meaningful for Vaelor Corsair — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Vaelor Corsair set — and Vaelor Corsair knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Rux Corsair's Sword School"
+          },
+          {
+            "type": "npc-relationship",
+            "npc": "Vaelor Corsair",
+            "operator": "lessThanOrEqual",
+            "value": 78
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Vaelor Corsair",
+            "operator": "add",
+            "value": 2
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just done something personally meaningful for Vaelor Corsair — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Vaelor Corsair set — and Vaelor Corsair knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Rux Corsair's Sword School"
-      },
-      {
-        "type": "npc-relationship",
-        "npc": "Vaelor Corsair",
-        "operator": "lessThanOrEqual",
-        "value": 78
+      "Template": {},
+      "Order": {
+        "order": 721
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Vaelor Corsair",
-        "operator": "add",
-        "value": 2
-      }
-    ]
+    }
   }
 }

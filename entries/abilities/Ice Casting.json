@@ -1,24 +1,33 @@
 {
   "Ice Casting": {
-    "name": "Ice Casting",
-    "description": "Freeze standing or flowing water that is actually present into a chosen solid form: a step, a plug, a splint, a short span across a channel.\n\nOnly the water there can be used; shape and thickness depend on how much of it there is, and a cast holds only as long as ambient cold allows. A span will bear a careful person, not a vehicle; a plug will hold pressure for a while, not permanently. Rapid casting of a large volume is hard on you, with numb hands and a deep chill that lingers.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Ice Casting",
+    "components": {
+      "Ability": {
+        "name": "Ice Casting",
+        "description": "Freeze standing or flowing water that is actually present into a chosen solid form: a step, a plug, a splint, a short span across a channel.\n\nOnly the water there can be used; shape and thickness depend on how much of it there is, and a cast holds only as long as ambient cold allows. A span will bear a careful person, not a vehicle; a plug will hold pressure for a while, not permanently. Rapid casting of a large volume is hard on you, with numb hands and a deep chill that lingers.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Cryothermal expression",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Cryothermal expression",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 314
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

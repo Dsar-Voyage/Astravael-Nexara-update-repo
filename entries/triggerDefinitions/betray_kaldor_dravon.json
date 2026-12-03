@@ -1,26 +1,35 @@
 {
   "betray_kaldor_dravon": {
-    "name": "betray_kaldor_dravon",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Kaldor Dravon",
-        "operator": "lessThanOrEqual",
-        "value": -31
-      }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_dravon",
-        "operator": "subtract",
-        "value": 15
+    "id": "betray_kaldor_dravon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "betray_kaldor_dravon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Kaldor Dravon",
+            "operator": "lessThanOrEqual",
+            "value": -31
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_dravon",
+            "operator": "subtract",
+            "value": 15
+          },
+          {
+            "type": "story",
+            "instruction": "Word of the player's treatment of Kaldor Dravon is spreading through House Dravon. Doors are closing."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "instruction": "Word of the player's treatment of Kaldor Dravon is spreading through House Dravon. Doors are closing."
+      "Template": {},
+      "Order": {
+        "order": 307
       }
-    ]
+    }
   }
 }

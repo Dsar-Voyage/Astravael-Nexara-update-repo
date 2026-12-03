@@ -1,0 +1,46 @@
+{
+  "music_fallen_release_nina_castro": {
+    "id": "music_fallen_release_nina_castro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "music_fallen_release_nina_castro",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "music.fallen",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "music.fallen_by",
+            "operator": "equals",
+            "value": "nina_castro"
+          },
+          {
+            "type": "npc-health-percent",
+            "npc": "Nina Castro",
+            "operator": "greaterThan",
+            "value": 25
+          }
+        ],
+        "effects": [
+          {
+            "type": "music-track-clear"
+          },
+          {
+            "type": "write-boolean",
+            "key": "music.fallen",
+            "operator": "set",
+            "value": false
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 766
+      }
+    }
+  }
+}

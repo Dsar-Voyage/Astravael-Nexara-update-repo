@@ -1,28 +1,36 @@
 {
   "Weather Shelf Water": {
-    "x": 20,
-    "y": -3,
-    "name": "Weather Shelf Water",
-    "basicInfo": "[Transit · Moderate] Weather sits in the upper frame as a grey shelf of cloud with brighter sky behind it, and beneath it the sea runs pale and worked, foam scattered across crests that follow no single direction. The shelf has a hard lower edge and a bright rim where the light gets round it. The colour is more green than blue. Wind shifts. Light beneath it is grey and thin, and the water returns almost none of it. A crossing is flown with the expectation that the air will not be the same at the far side as at the near.\n\nNothing marks Weather Shelf Water but swell; the crossing is made on held height and remembered bearing. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Weather Shelf Water",
+    "components": {
+      "Region": {
+        "x": 20,
+        "y": -3,
+        "name": "Weather Shelf Water",
+        "basicInfo": "[Transit · Moderate] Weather sits in the upper frame as a grey shelf of cloud with brighter sky behind it, and beneath it the sea runs pale and worked, foam scattered across crests that follow no single direction. The shelf has a hard lower edge and a bright rim where the light gets round it. The colour is more green than blue. Wind shifts. Light beneath it is grey and thin, and the water returns almost none of it. A crossing is flown with the expectation that the air will not be the same at the far side as at the near.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1e5c6dd3-a936-46af-859a-664d1d2c6a1d.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4432acbf-836a-433b-a4ea-4d772708e8a1.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing marks Weather Shelf Water but swell; the crossing is made on held height and remembered bearing. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 55
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

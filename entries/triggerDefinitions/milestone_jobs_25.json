@@ -1,20 +1,29 @@
 {
   "milestone_jobs_25": {
-    "name": "milestone_jobs_25",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "jobs.completed",
-        "operator": "equals",
-        "value": 25
+    "id": "milestone_jobs_25",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_jobs_25",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "jobs.completed",
+            "operator": "equals",
+            "value": 25
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Twenty-five completed jobs: the player is a fixture in the places they work, with the debts and expectations that come with it. Let an institution, not a person, treat them as known, a desk that stops checking, a queue that lets them through, a bill that assumes they will pay."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 637
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Twenty-five completed jobs: the player is a fixture in the places they work, with the debts and expectations that come with it. Let an institution, not a person, treat them as known, a desk that stops checking, a queue that lets them through, a bill that assumes they will pay."
-      }
-    ]
+    }
   }
 }

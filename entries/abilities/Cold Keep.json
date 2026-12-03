@@ -1,24 +1,33 @@
 {
   "Cold Keep": {
-    "name": "Cold Keep",
-    "description": "Hold the existing chill in a contacted compatible nonliving object so it warms no faster than steady effort allows.\n\nRetention now works in both directions: a cold sample, sealed ration, coolant line or chilled pack stays near its starting temperature while held or worked. It adds no cooling, freezes nothing, does not keep living tissue cold and does not judge whether a thing is safe to eat or use. Once contact ends the object warms at its natural rate.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Cold Keep",
+    "components": {
+      "Ability": {
+        "name": "Cold Keep",
+        "description": "Hold the existing chill in a contacted compatible nonliving object so it warms no faster than steady effort allows.\n\nRetention now works in both directions: a cold sample, sealed ration, coolant line or chilled pack stays near its starting temperature while held or worked. It adds no cooling, freezes nothing, does not keep living tissue cold and does not judge whether a thing is safe to eat or use. Once contact ends the object warms at its natural rate.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Thermal mapping and retention",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Thermal mapping and retention",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 389
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

@@ -1,31 +1,40 @@
 {
   "Radiant Lance": {
-    "name": "Radiant Lance",
-    "description": "You concentrate your embodied energy into a single devastating projection — a directed beam of Elyri power, greater than any learned spell, paid for in core stability rather than vitality.\n\nPracticed technique: *Coherent Lance* — project a directed, substantial emission of embodied energy against a chosen target.\n\nAn Elyri offensive practice: high output, real consequences. Sustained or divided emission taxes your core.",
-    "traitNarrativeEffects": "Radiant Lance embodiment. The Elyri projects directed, substantial coherent energy against a chosen exposed target. Greater output than traditional learned-magic attack workings, but not unlimited penetration or range. Divided or sustained output taxes core stability with real collateral danger. Practice grants Coherent Lance and Embodiment +10. Nexara sustains Elyri naturally, but exertion, recovery, and core-stability limits are real. This is the named starting foundation; advanced techniques are separate.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Embodiment",
-        "modifier": 1
+    "id": "Radiant Lance",
+    "components": {
+      "Trait": {
+        "name": "Radiant Lance",
+        "description": "You concentrate your embodied energy into a single devastating projection — a directed beam of Elyri power, greater than any learned spell, paid for in core stability rather than vitality.\n\nPracticed technique: *Coherent Lance* — project a directed, substantial emission of embodied energy against a chosen target.\n\nAn Elyri offensive practice: high output, real consequences. Sustained or divided emission taxes your core.",
+        "traitNarrativeEffects": "Radiant Lance embodiment. The Elyri projects directed, substantial coherent energy against a chosen exposed target. Greater output than traditional learned-magic attack workings, but not unlimited penetration or range. Divided or sustained output taxes core stability with real collateral danger. Practice grants Coherent Lance and Embodiment +10. Nexara sustains Elyri naturally, but exertion, recovery, and core-stability limits are real. This is the named starting foundation; advanced techniques are separate.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Embodiment",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Coherent Lance"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "qZBV7Nph"
+        ],
+        "excludedBy": [
+          "Starian",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1524
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Coherent Lance"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Elyri"
-    ],
-    "excludedBy": [
-      "Starian",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian"
-    ],
-    "requirements": []
+    }
   }
 }

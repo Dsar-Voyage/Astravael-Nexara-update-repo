@@ -1,29 +1,38 @@
 {
   "Studied: Firecraft": {
-    "name": "Studied: Firecraft",
-    "description": "Prior study of starting, maintaining, and safely managing fires using available fuel and ignition methods.\n\nUseful for warmth, cooking, signaling, light, and establishing camps in environments without power. Grants Firecraft +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Firecraft before the story begins — prior training in starting, maintaining, and safely managing fires using available fuel and ignition methods. The +15 Firecraft bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Firecraft",
-        "modifier": 15
+    "id": "Studied: Firecraft",
+    "components": {
+      "Trait": {
+        "name": "Studied: Firecraft",
+        "description": "Prior study of starting, maintaining, and safely managing fires using available fuel and ignition methods.\n\nUseful for warmth, cooking, signaling, light, and establishing camps in environments without power. Grants Firecraft +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Firecraft before the story begins — prior training in starting, maintaining, and safely managing fires using available fuel and ignition methods. The +15 Firecraft bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Firecraft",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Starian — Nexara",
+          "Starian",
+          "Kharai — Terra, Terran lineage",
+          "Rivani — Terra, Terran lineage",
+          "Olyth — Terra"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1215
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Starian — Nexara",
-      "Starian",
-      "Kharai — Terra, Terran lineage",
-      "Rivani — Terra, Terran lineage",
-      "Olyth — Terra"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

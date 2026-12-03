@@ -1,23 +1,20 @@
 {
   "The Underbank": {
-    "name": "The Underbank",
-    "region": "The Cold Steps",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Water-level cheap rooms cut back into the bank directly below Riverrow, damp in the high season and honest about it. This is where new arrivals land broke and work their way up a terrace at a time, alongside seasonal labour between contracts. Everyone above has either lived here or is one bad season away from it. It sits at the waterline immediately beside the Barge Quays, which is how most residents get work: a walk of minutes from a rented room to a berth where hands are needed. The rooms are low and cheap by the night or by the season, with stone that sweats when the river is high and lamps that stay lit because the daylight down here is borrowed from somewhere else. This is the city's first rung. Arrivals with nothing, seasonal labour between contracts, people between jobs and the ones who have been here longer than they meant to be all live along the same corridors. Room keepers run their own houses, the Bank Wardens hold the water edge and no house claims the district at all. A keeper's ledger records who made it up the terraces and who simply stopped appearing, which is the only continuous account anyone keeps of the city's arrivals.",
-    "hiddenInfo": "Tam Vessic keeps a ledger of who made it up the terraces and who simply stopped appearing, and three recent tenants are in the second column: gone within a month, rent paid in advance, rooms untouched. Paid-forward rent means whoever arranged it expected them not to need the rooms, which is a very different thing from tenants who ran. Vessic rents to arrivals other keepers turn away, so his rooms are also where people come when they need not to be looked for, and the Shared Wash House circulates that kind of news long before any ledger records it. The Day-Work Board feeds casual labour straight to the Barge Quays and out to the Hauler Yards, which makes it the fastest way in the city to disappear into legitimate work under no particular name. Pell Odran lodges here when the belt is out of season. No house claims the Underbank and the Bank Wardens only hold the water edge, so what happens in the rooms is nobody's jurisdiction at all.",
-    "areas": {
-      "Rented Rooms": {
-        "description": "Low rooms cut back into the bank, cheap by the night or by the season, with stone that sweats when the river is high. A bed, a lamp, a hook for wings. Nobody pretends they are better than that, and the honesty is part of why people come back here rather than somewhere that lies to them. Doors open off a common corridor lit end to end, and the rooms behind them are dry enough in low water and frankly not in high. Rent is taken with no ceremony and no lease. Neighbours hear each other through the stone and mostly pretend otherwise, and a room that goes quiet for a week is noticed on the corridor before it is noticed at the desk.",
-        "paths": [
-          "Shared Wash House",
-          "The Keeper's Desk",
-          "Waterline Walk"
-        ],
+    "id": "The Underbank",
+    "components": {
+      "Location": {
+        "name": "The Underbank",
+        "region": "The Cold Steps",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Water-level cheap rooms are cut back into the bank directly below Riverrow, damp in the high season and honest about it. This is the city's first rung, sitting at the waterline immediately beside the Barge Quays. That proximity is how most residents find work: a walk of minutes takes a tenant from a rented room to a berth where hands are needed. The rooms are low and cheap by the night or by the season, with stone that sweats when the river runs high and lamps that stay lit because the daylight down here is borrowed from somewhere else. New arrivals with nothing land here broke and work their way up one terrace at a time, living along the same corridors as seasonal labor between contracts, people between jobs, and the ones who have stayed here longer than they ever meant to. Everyone on the terraces above has either lived here once or sits just one bad season away from landing here. Room keepers run their own houses while the Bank Wardens hold the water edge, and no house claims the district at all. A keeper's ledger records who made it up the terraces and who simply stopped appearing, serving as the only continuous account anyone keeps of the city's arrivals.",
+        "hiddenInfo": "Tam Vessic keeps a ledger tracking who made it up the terraces and who simply stopped appearing, and three recent tenants sit in the second column: gone within a month, their rent paid in advance and their rooms left untouched. Paid-forward rent means whoever arranged it expected them not to need the rooms at all, which is a very different matter from tenants who simply ran. Because Vessic rents to arrivals whom other keepers turn away, his rooms are also where people come when they need not to be looked for, and the Shared Wash House circulates that kind of news long before any ledger records it. Nearby, the Day-Work Board feeds casual labor straight to the Barge Quays and out to the Hauler Yards, making it the fastest way in the city to disappear into legitimate work under no particular name. Pell Odran also lodges here when the belt is out of season. No house claims the Underbank, and the Bank Wardens only hold the water edge, meaning what happens inside the rooms falls under nobody's jurisdiction at all.",
+        "x": 25,
+        "y": -100,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/75554f54-05e0-4bbe-ac64-e0c17b024ad0.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/62b2d889-f076-4818-950e-28dc058e67f3.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -26,102 +23,19 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Rented Rooms": true,
+          "The Keeper's Desk": true,
+          "Waterline Walk": true,
+          "Day-Work Board": true,
+          "Shared Wash House": true
         }
       },
-      "The Keeper's Desk": {
-        "description": "Tam Vessic's desk at the entrance: the rent ledger, the room keys, and the record of who arrived with nothing and who eventually left going upward. He rents to people other keepers turn away. Three recent entries are paid forward, and those rooms have not been touched since the rent was taken. The desk sits inside the entrance where everyone passing has to go by it, with the key wall behind, a lamp that is never off and a bench for people waiting to be decided about. He takes rent, takes names and asks very little, and people who have made it up a terrace still come back to tell him so. The ledger stays open on the desk, and anybody may read their own line in it.",
-        "paths": [
-          "Day-Work Board",
-          "Rented Rooms",
-          "Waterline Walk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0179695c-42c1-4c6f-902a-fc12754b5dc1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Waterline Walk": {
-        "description": "The walkway along the river face, wet underfoot in high season and lit by whatever the rooms behind it spill out. Bank Wardens pass along it on the night round. It is the fastest route to the Barge Quays, which is why most residents can be at a berth minutes after hearing there is work. The walk is narrow and unfenced along the water, with the river close enough to be heard from every doorway, and in the high season it is wet the whole length and people take it anyway. It is the district's street, its shortcut and its meeting place, and standing on it at the right hour is how a person hears that a berth is short-handed.",
-        "paths": [
-          "Day-Work Board",
-          "Rented Rooms",
-          "The Keeper's Desk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/07d4dd89-5e52-450a-9f6b-69664a30498a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Day-Work Board": {
-        "description": "A posting board of the day's casual labour: quay hands, hauler transfers, warehouse shifts, read before dawn by people who need it filled today. Terms are short and enforceable. Someone reading this board every morning and never taking anything is doing something else, and the regulars notice. The board is plain, weatherproofed and lit well before first light, posted by whoever needs hands and read by people who need the work today rather than this season. Contract literacy is taught in the civic schools, so everybody standing here can parse a posting, and a bad one stays up all morning. A posting that goes unclaimed by mid-morning tells the district something about whoever wrote it.",
-        "paths": [
-          "Shared Wash House",
-          "The Keeper's Desk",
-          "Waterline Walk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1f223008-d238-49f9-838b-7decf5d47511.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Shared Wash House": {
-        "description": "A communal wash house with hot water on a schedule, and the one reliably warm place in the Underbank through the cold months. It functions as the district's meeting room entirely by accident. News about who has gone, who has moved up and who should be avoided circulates here before any ledger records it. It is a plain room of stone benches, taps and drying lines, and it fills for an hour and empties again on a schedule everybody in the district knows. People talk because they are waiting and because it is warm. It is where a new arrival learns which keeper is fair and which berth pays late. It is also where somebody learns which terrace can realistically be reached from here, and how long it took the last person who managed it.",
-        "paths": [
-          "Day-Work Board",
-          "Rented Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a22d0014-3700-4b5b-bb0e-a17b6cdd1907.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 119
       }
-    },
-    "x": 25,
-    "y": -100,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/885e6c20-89ab-44e5-a6d7-c393eca4fcf3.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

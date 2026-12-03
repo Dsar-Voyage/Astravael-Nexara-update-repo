@@ -1,28 +1,36 @@
 {
   "The Bright Passage": {
-    "x": 11,
-    "y": -12,
-    "name": "The Bright Passage",
-    "basicInfo": "[Transit · Moderate] Hard light and bright water, the channel at its most open, with the dark inland ground of the Ashen Wastes closing off what can be seen to the east. Swells run long and low across it. The air holds steady through the morning and roughens later as the land warms, which sets the working hours for anyone who flies this part of the crossing. Between the water and that dark ground the shore is low and black and gives nothing back to the light. Swells crossing the cell carry no foam at all, and the surface reads as one unbroken sheet of brightness from any height.\n\nThe Bright Passage offers no rock, no bar and no rest, and the light off it is the main hazard by midday. A downed traveller is a rescue only if someone saw them go down.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Bright Passage",
+    "components": {
+      "Region": {
+        "x": 11,
+        "y": -12,
+        "name": "The Bright Passage",
+        "basicInfo": "[Transit · Moderate] Hard light and bright water, the channel at its most open, with the dark inland ground of the Ashen Wastes closing off what can be seen to the east. Swells run long and low across it. The air holds steady through the morning and roughens later as the land warms, which sets the working hours for anyone who flies this part of the crossing. Between the water and that dark ground the shore is low and black and gives nothing back to the light. Swells crossing the cell carry no foam at all, and the surface reads as one unbroken sheet of brightness from any height.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/985852ae-21c8-419e-954b-14a62b5ae549.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/abc2ff73-9bde-4f6a-8279-703457d0c0dc.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The Bright Passage offers no rock, no bar and no rest, and the light off it is the main hazard by midday. A downed traveller is a rescue only if someone saw them go down.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 186
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

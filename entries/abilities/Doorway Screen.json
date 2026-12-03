@@ -1,24 +1,33 @@
 {
   "Doorway Screen": {
-    "name": "Doorway Screen",
-    "description": "Leave a barrier standing across a doorway, a gap or a corridor mouth while the user steps back a few paces from it, holding it in place by attention rather than by standing behind it.\n\nThe barrier is no longer fixed to the user's body: it can cover others passing through, or hold an opening the user has left. It stays only within the practised range and only while the user keeps attention on it; a turn to fight or a hard shove of pain lets it drop. It holds one opening at a time, cannot be walked through by allies without the user lowering it, and takes the full force of whatever hits it into the user's stamina as if they were standing there.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic barriers",
-        "amount": 1
+    "id": "Doorway Screen",
+    "components": {
+      "Ability": {
+        "name": "Doorway Screen",
+        "description": "Leave a barrier standing across a doorway, a gap or a corridor mouth while the user steps back a few paces from it, holding it in place by attention rather than by standing behind it.\n\nThe barrier is no longer fixed to the user's body: it can cover others passing through, or hold an opening the user has left. It stays only within the practised range and only while the user keeps attention on it; a turn to fight or a hard shove of pain lets it drop. It holds one opening at a time, cannot be walked through by allies without the user lowering it, and takes the full force of whatever hits it into the user's stamina as if they were standing there.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic barriers",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "characterLevel",
+            "amount": 8
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "characterLevel",
-        "amount": 8
+      "Template": {},
+      "Order": {
+        "order": 354
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

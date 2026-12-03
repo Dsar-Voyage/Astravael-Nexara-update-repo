@@ -1,24 +1,33 @@
 {
   "Called Terms": {
-    "name": "Called Terms",
-    "description": "Call a halt and offer terms mid-fight, loudly and clearly enough that the other side has to answer. It creates a pause; it cannot force acceptance.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Called Terms",
+    "components": {
+      "Ability": {
+        "name": "Called Terms",
+        "description": "Call a halt and offer terms mid-fight, loudly and clearly enough that the other side has to answer. It creates a pause; it cannot force acceptance.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Meridian formation drill",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Meridian formation drill",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 788
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

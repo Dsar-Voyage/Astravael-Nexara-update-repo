@@ -1,20 +1,29 @@
 {
   "Rivani precision gloves": {
-    "name": "Rivani precision gloves",
-    "description": "🟢 Uncommon · Hand coverings scaled and fitted for Rivani proportions with fingertip sensitivity preserved. The sizing accounts for actual Rivani fine motor control rather than compressing it. [ Basic | Uncommon | Yalven Settled Fit ]",
-    "category": "Armor",
-    "slot": "hands",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 15
+    "id": "Rivani precision gloves",
+    "components": {
+      "ItemDefinition": {
+        "name": "Rivani precision gloves",
+        "description": "🟢 Uncommon · Hand coverings scaled and fitted for Rivani proportions with fingertip sensitivity preserved. The sizing accounts for actual Rivani fine motor control rather than compressing it. [ Basic | Uncommon | Yalven Settled Fit ]",
+        "category": "Armor",
+        "slot": "hands",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Fine Handling",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Fine Handling",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 232
       }
-    ]
+    }
   }
 }

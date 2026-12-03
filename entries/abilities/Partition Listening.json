@@ -1,24 +1,33 @@
 {
   "Partition Listening": {
-    "name": "Partition Listening",
-    "description": "Listen through a wall, floor, door or hull plate and pick out voices, footsteps or machinery on the far side within what Kharai hearing actually carries through the material.\n\nPracticed scope is one partition and a still listener: the sounds must reach the ear through the structure, so thick, dense or noisy partitions defeat it, and a sealed hull may pass nothing. Words come through where the material and distance allow; tone and count of speakers come through more easily. Sudden loud noise against the partition overloads an ear pressed to it, and the listener hears nothing else while focused.\n\n[species baseline refined by training]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Partition Listening",
+    "components": {
+      "Ability": {
+        "name": "Partition Listening",
+        "description": "Listen through a wall, floor, door or hull plate and pick out voices, footsteps or machinery on the far side within what Kharai hearing actually carries through the material.\n\nPracticed scope is one partition and a still listener: the sounds must reach the ear through the structure, so thick, dense or noisy partitions defeat it, and a sealed hull may pass nothing. Words come through where the material and distance allow; tone and count of speakers come through more easily. Sudden loud noise against the partition overloads an ear pressed to it, and the listener hears nothing else while focused.\n\n[species baseline refined by training]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Listening",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "l56vUxjw",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Listening",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Kharai",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 471
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

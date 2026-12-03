@@ -1,25 +1,20 @@
 {
   "Quilrath": {
-    "name": "Quilrath",
-    "region": "The Black Star Rise",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The polished inner city of the Dravon empire: black star-glass towers, red command-light grids and gold status inlays along elevated avenues. The avenues run above sealed transit corridors and open into angular civic plazas, and every surface is kept clean enough to show a fingerprint. Surveillance pylons, automated checkpoint bridges and silent patrol drones sort everyone who moves here by rank, family and loyalty standing. The sorting is quiet. A gate reads a citizen and opens, or reads a citizen and does not, and the queue behind has learned not to comment either way. Projection banners of approved Dravon history hang over the main routes, and the ordinary sound of the place is engineered: dampened corridors, measured footsteps, announcements that arrive at one fixed volume and stop when they are finished. Officers, couriers, clerks and approved households cross it on errands with a recorded start and a recorded end. Comfort is real in the Inner Circle, and it is issued rather than owned. Rank-gated residences, reserved tables, unhurried service and warm interiors all exist here, and every one of them rests on a standing that can be reviewed. Visitors are processed before they see any of it and escorted if they cannot move alone. Damage is repaired fast: a scuffed inlay is replaced before most residents notice it was scuffed.",
-    "hiddenInfo": "The Inner Circle is beautiful because the suffering has been pushed outward. Movement runs on Access Levels 0 through 9, and access is a social weapon as much as a technical one: it can be quietly lowered after a relative's bad audit, temporarily raised to bait someone into a room, or revoked mid-errand so a citizen discovers their new standing at a rank gate in front of witnesses. The Red Ledger Intake Office is where that machinery first shows a seam. Citizens arrive with travel-status problems, summons and record corrections, and a few of them are actually holding the edge of the disappearing-records scandal that runs to Red Ledger Prime in the Nivarek Compound. Names are going missing from the system entirely, and nobody in the intake queue is told that. The Victory Walk's edited conquest reliefs contradict the chronicle Maelra Dravon is supposed to be curating, and the vandalism that occasionally appears there is not random. Helvyra is absent from every route board: the Dravon Disconnection is absolute, and the city's one gate reaches Relstaris only.",
-    "areas": {
-      "The Command Spine": {
-        "description": "The elevated avenue running through inner Quilrath toward the Ascendant Keep - part parade route, part command artery, part surveillance corridor. It runs broad and hard underfoot, black star-glass panels set with gold lines marking where formation traffic takes priority, a red command-light grid burning overhead. Officers, couriers and approved citizens move along it beneath projection banners of approved Dravon history, and the patrol drones overhead never quite leave the edge of hearing. Most days it carries errands rather than parades: escorts collecting visitors, clerks crossing between compounds, a supply crew keeping to the outer lane. At the joins, the inlay is worn pale where couriers have cut the same corner for years.",
-        "paths": [
-          "The Inner Compliance Gate",
-          "The Rank Gates",
-          "The High Civic Rings",
-          "The Victory Walk",
-          "The Civic Watch Plazas"
-        ],
+    "id": "Quilrath",
+    "components": {
+      "Location": {
+        "name": "Quilrath",
+        "region": "The Black Star Rise",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The polished inner city of the Dravon empire: black star-glass towers, red command-light grids and gold status inlays along elevated avenues. The avenues run above sealed transit corridors and open into angular civic plazas, and every surface is kept clean enough to show a fingerprint. Surveillance pylons, automated checkpoint bridges and silent patrol drones sort everyone who moves here by rank, family and loyalty standing. The sorting is quiet. A gate reads a citizen and opens, or reads a citizen and does not, and the queue behind has learned not to comment either way. Projection banners of approved Dravon history hang over the main routes, and the ordinary sound of the place is engineered: dampened corridors, measured footsteps, announcements that arrive at one fixed volume and stop when they are finished. Officers, couriers, clerks and approved households cross it on errands with a recorded start and a recorded end. Comfort is real in the Inner Circle, and it is issued rather than owned. Rank-gated residences, reserved tables, unhurried service and warm interiors all exist here, and every one of them rests on a standing that can be reviewed. Visitors are processed before they see any of it and escorted if they cannot move alone. Damage is repaired fast: a scuffed inlay is replaced before most residents notice it was scuffed.",
+        "hiddenInfo": "The Inner Circle is beautiful because the suffering has been pushed outward. Movement runs on Access Levels 0 through 9, and access functions as a social weapon as much as a technical one: it can be quietly lowered after a relative's bad audit, temporarily raised to bait someone into a room, or revoked mid-errand so a citizen discovers their new standing at a rank gate in front of witnesses. The Red Ledger Intake Office is where that machinery first shows a seam. Citizens arrive with travel-status problems, summons, and record corrections, and a few of them are actually holding the edge of the disappearing-records scandal that runs to Red Ledger Prime in the Nivarek Compound. Names are going missing from the system entirely, and nobody waiting in the intake queue is told that. The Victory Walk's edited conquest reliefs contradict the historical chronicle Maelra Dravon is supposed to be curating, and the vandalism that occasionally appears there is not random. Helvyra is absent from every route board: the Dravon Disconnection is absolute, and the city's one gate reaches Relstaris only.",
+        "x": -110,
+        "y": -60,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/baad7a33-aacf-4008-8f80-24eca82f7896.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb61e521-0f4d-4fb0-b2d8-00590f79735a.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,161 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Command Spine": true,
+          "The Inner Compliance Gate": true,
+          "The Rank Gates": true,
+          "The High Civic Rings": true,
+          "The Victory Walk": true,
+          "The Civic Watch Plazas": true,
+          "Red Ledger Intake Office": true,
+          "The Gilt Setting": true
         }
       },
-      "The Inner Compliance Gate": {
-        "description": "The controlled entrance from the wider city into inner Quilrath. Every arrival is scanned, logged, ranked and assigned movement permissions before the checkpoint bridge releases them, and escorts are issued to anyone who cannot move alone. The approach is a long channel of black composite under white processing light, lined by a rail that keeps arrivals in single file, and the bridge extends only once a permission has cleared. The queue is orderly because everyone in it has watched a denial happen. Gate staff work from scripts and do not improvise; a question about a delay gets the same sentence each time. Past the barrier there is a waiting bay of fixed benches where the escorted sit until the officer assigned to them arrives.",
-        "paths": [
-          "The Command Spine",
-          "The Rank Gates",
-          "Red Ledger Intake Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e9f43050-8afd-45c1-8f39-4adfc6620f46.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Rank Gates": {
-        "description": "Smaller inner checkpoints dividing movement by clearance, rank mark, escort authorization and loyalty standing. Each one reads a citizen silently and opens, or does not. They are set into ordinary walls at the ends of ordinary corridors, narrow enough for one person, a red reader plate at shoulder height and a light above it that changes without any sound. This is where people learn their status has changed: no announcement, no explanation, just a gate that used to work and a crowd pretending not to look. Anyone refused steps aside and waits, because arguing with a gate is a worse record than being refused by one. The plates are wiped down on a schedule, and the fingermarks accumulate again within the hour.",
-        "paths": [
-          "The Command Spine",
-          "The Inner Compliance Gate",
-          "The High Civic Rings",
-          "The Civic Watch Plazas"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3cf6a0a4-2233-4204-a923-42d965f6ff4c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The High Civic Rings": {
-        "description": "Elite residential rings for command families, ranking administrators and officer households, terraced in black star-glass with gold status inlay. The terraces step back from the avenue behind their own rank gates, with private landings, quiet interior courts and windows that show a warm interior light rather than anything happening inside. Children are raised here to impossible standards, and reformist conversations happen at ordinary volume behind private doors. The comfort is genuine and entirely conditional. Household staff, tutors and couriers come and go on standing permissions of their own. The inlay along each frontage is renewed when a household's standing changes, which is how a street learns of a promotion before the family announces one.",
-        "paths": [
-          "The Command Spine",
-          "The Rank Gates",
-          "The Gilt Setting"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f4df68d1-9e12-40fd-a0fa-29a84266400e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Victory Walk": {
-        "description": "A public avenue lined with red-lit star-glass reliefs, holographic conquest records and official history projections. The reliefs are cut deep into black glass and lit from within so the carved conquests read from the far side of the walk, and the projections between them cycle campaign records on a fixed loop. School tours pass through weekly and citizens can recite the approved account on request. What the displays leave out of the Dravon conflicts is more interesting than what they show. Guides move groups along at a measured pace, pausing at the same panels every time. Maintenance crews polish the lower panels often, because the lower panels are the ones people touch.",
-        "paths": [
-          "The Command Spine",
-          "The Civic Watch Plazas"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbd8ddca-9c8d-4971-84dd-a97fd5fd04d8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Civic Watch Plazas": {
-        "description": "Open angular plazas fitted with surveillance pylons, rank scanners, public address systems and automated crowd-routing barriers. The paving is hard black composite, the barriers sit flush until they rise, and the pylons stand at the corners with their sensor heads turning slowly and continuously. Loyalty announcements and public corrections happen here, before crowds the barriers have already arranged. People choose their words carefully and praise promptly. Between announcements the plazas are simply the fastest way to cross between avenues, and they are used that way constantly. The address speakers carry a short tone before every message, and conversation drops on that tone before anyone decides to stop talking.",
-        "paths": [
-          "The Command Spine",
-          "The Rank Gates",
-          "The Victory Walk",
-          "Red Ledger Intake Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aeb9c6fc-676b-4e9c-8a8b-105a169f43ef.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Red Ledger Intake Office": {
-        "description": "The public-facing branch of the Red Ledger. Travel-status problems, missing paperwork, summons and record corrections are handled at its counters by quiet Nivarek clerks who never hurry anyone. The hall is low-ceilinged and evenly lit, with a numbered waiting bank facing a run of counters and red data readouts recessed into the desk surfaces. It feels like ordinary bureaucracy, which is the point; the files that decide anything are not kept in this building. Citizens bring documents in folders, rehearse their question while they wait, and are answered in the same unhurried register whatever they ask. Nobody at the counters can say when a referral will come back, and they have been trained not to guess aloud.",
-        "paths": [
-          "The Inner Compliance Gate",
-          "The Civic Watch Plazas"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f0310156-c246-4a94-be0c-1301b68118d7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Gilt Setting": {
-        "description": "A formal restaurant in the High Civic Rings: an arrival-and-reservation room, the dining floor, small booked rooms, a serving passage and the preservation kitchen behind. Dark polished finishes, understated gold, seating and service order arranged by rank. Arrivals give a name at the front room and wait while it is confirmed; the dining floor beyond is quiet enough that cutlery is the loudest thing in it. Successive preparations come out on a timed service, and a booked room reduces interruption without promising privacy from anything else. A reservation buys a beautiful evening and no access whatsoever. Diners here do sincerely enjoy the food, and some of them are marking a family occasion.",
-        "paths": [
-          "The High Civic Rings"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/977bdd02-ffa1-42a8-98bc-3bc438933835.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 39
       }
-    },
-    "x": -110,
-    "y": -60,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bfa9b4c6-b742-4dc2-b85a-7dba8cb9ce9b.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

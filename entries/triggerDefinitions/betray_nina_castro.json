@@ -1,26 +1,35 @@
 {
   "betray_nina_castro": {
-    "name": "betray_nina_castro",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Nina Castro",
-        "operator": "lessThanOrEqual",
-        "value": -31
-      }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_castro",
-        "operator": "subtract",
-        "value": 10
+    "id": "betray_nina_castro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "betray_nina_castro",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Nina Castro",
+            "operator": "lessThanOrEqual",
+            "value": -31
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_castro",
+            "operator": "subtract",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "instruction": "Word of the player's treatment of Nina Castro is spreading through House Castro. Doors are closing."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "instruction": "Word of the player's treatment of Nina Castro is spreading through House Castro. Doors are closing."
+      "Template": {},
+      "Order": {
+        "order": 319
       }
-    ]
+    }
   }
 }

@@ -1,9 +1,18 @@
 {
   "Weaving": {
-    "name": "Weaving",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: constructing textile structures with a practiced material and weaving method, from cloth to cord. Not: colouring the finished material, which is Dyeing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Weaving",
+    "components": {
+      "Skill": {
+        "name": "Weaving",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: constructing textile structures with a practiced material and weaving method, from cloth to cord. Not: colouring the finished material, which is Dyeing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 49
+      }
+    }
   }
 }

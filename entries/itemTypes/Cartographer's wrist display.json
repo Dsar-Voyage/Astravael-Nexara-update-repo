@@ -1,20 +1,29 @@
 {
   "Cartographer's wrist display": {
-    "name": "Cartographer's wrist display",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "description": "🟢 Uncommon · A wrist-mounted terrain-mapping display that overlays stored cartographic data on the wearer's current position. Supports waypoint marking and distance estimation. Useful for surveyors, scouts, and anyone navigating unfamiliar terrain. Data quality depends on the maps loaded; unmapped territory stays unmapped. [ Standard | Uncommon | Contair manufacturing ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Surveying",
-        "value": 1
+    "id": "Cartographer's wrist display",
+    "components": {
+      "ItemDefinition": {
+        "name": "Cartographer's wrist display",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "🟢 Uncommon · A wrist-mounted terrain-mapping display that overlays stored cartographic data on the wearer's current position. Supports waypoint marking and distance estimation. Useful for surveyors, scouts, and anyone navigating unfamiliar terrain. Data quality depends on the maps loaded; unmapped territory stays unmapped. [ Standard | Uncommon | Contair manufacturing ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Surveying",
+            "value": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "awareness",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "awareness",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 321
       }
-    ]
+    }
   }
 }

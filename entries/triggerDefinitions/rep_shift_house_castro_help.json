@@ -1,35 +1,44 @@
 {
   "rep_shift_house_castro_help": {
-    "name": "rep_shift_house_castro_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "Castro"
+    "id": "rep_shift_house_castro_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_shift_house_castro_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "Castro"
+          },
+          {
+            "type": "story",
+            "query": "The player has just taken an action that meaningfully supports House Castro's civic authority, Republic governance, or political standing in Relstaris — not merely being present or hearing about them"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_castro",
+            "operator": "add",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "instruction": "House Castro takes note of the player's support. Members of House Castro should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
+          }
+        ],
+        "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_house_castro_help\"]!==undefined&&_tk-_cd[\"rep_shift_house_castro_help\"]<3){skip=true;}else{_cd[\"rep_shift_house_castro_help\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "story",
-        "query": "The player has just taken an action that meaningfully supports House Castro's civic authority, Republic governance, or political standing in Relstaris — not merely being present or hearing about them"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 71
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_castro",
-        "operator": "add",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "House Castro takes note of the player's support. Members of House Castro should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
-      }
-    ],
-    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_house_castro_help\"]!==undefined&&_tk-_cd[\"rep_shift_house_castro_help\"]<3){skip=true;}else{_cd[\"rep_shift_house_castro_help\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

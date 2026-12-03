@@ -1,24 +1,33 @@
 {
   "Inertia Drain": {
-    "name": "Inertia Drain",
-    "description": "Bleed momentum from a fast-moving object or person over a wider contact area, decelerating projectiles and charges. Cannot stop anything instantaneously; the faster it moves, the more it costs.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Momentum softening",
-        "amount": 1
+    "id": "Inertia Drain",
+    "components": {
+      "Ability": {
+        "name": "Inertia Drain",
+        "description": "Bleed momentum from a fast-moving object or person over a wider contact area, decelerating projectiles and charges. Cannot stop anything instantaneously; the faster it moves, the more it costs.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Momentum softening",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 73
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

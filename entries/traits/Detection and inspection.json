@@ -1,41 +1,50 @@
 {
   "Detection and inspection": {
-    "name": "Detection and inspection",
-    "description": "you have prior instruction in using magic to detect, analyse and inspect objects, fields and workings. You can perform a basic working read and perceive magical fields with enhanced clarity.\n\nOne starting discipline; advanced techniques are earned through play. ⚔️ Starting technique: Working Read. 🎯 Skills: Arcane Detection +10, Field Perception +10.",
-    "traitNarrativeEffects": "Prior supported instruction in detection and inspection. The character can read the basic state of a magical working or enchanted object — is it active, stable, damaged or failing. All workings require field dependence and prior instruction. Advanced techniques — deeper analysis, remote detection, working identification — are earned through practice and teaching.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Arcane Detection",
-        "modifier": 10
+    "id": "Detection and inspection",
+    "components": {
+      "Trait": {
+        "name": "Detection and inspection",
+        "description": "you have prior instruction in using magic to detect, analyse and inspect objects, fields and workings. You can perform a basic working read and perceive magical fields with enhanced clarity.\n\nOne starting discipline; advanced techniques are earned through play. ⚔️ Starting technique: Working Read. 🎯 Skills: Arcane Detection +10, Field Perception +10.",
+        "traitNarrativeEffects": "Prior supported instruction in detection and inspection. The character can read the basic state of a magical working or enchanted object — is it active, stable, damaged or failing. All workings require field dependence and prior instruction. Advanced techniques — deeper analysis, remote detection, working identification — are earned through practice and teaching.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Arcane Detection",
+            "modifier": 10
+          },
+          {
+            "skill": "Field Perception",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Working Read"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Corsair",
+          "Sol",
+          "Varriko",
+          "Veltrax",
+          "Unexpressed",
+          "Weak expression",
+          "Hidden expression",
+          "Undecided expression"
+        ],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Field Perception",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 830
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Working Read"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Corsair",
-      "Sol",
-      "Varriko",
-      "Veltrax",
-      "Unexpressed",
-      "Weak expression",
-      "Hidden expression",
-      "Undecided expression"
-    ],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

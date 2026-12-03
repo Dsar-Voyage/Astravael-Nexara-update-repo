@@ -1,9 +1,18 @@
 {
   "Route Marking": {
-    "name": "Route Marking",
-    "attribute": "intellect",
-    "type": "magic",
-    "description": "Covers: applying a learned magical route mark or movement aid without creating transport access or unknown geography. Not: finding the route, which is Navigation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Route Marking",
+    "components": {
+      "Skill": {
+        "name": "Route Marking",
+        "attribute": "intellect",
+        "type": "magic",
+        "description": "Covers: applying a learned magical route mark or movement aid without creating transport access or unknown geography. Not: finding the route, which is Navigation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 178
+      }
+    }
   }
 }

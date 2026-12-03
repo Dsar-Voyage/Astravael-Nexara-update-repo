@@ -1,24 +1,33 @@
 {
   "Ground Reach": {
-    "name": "Ground Reach",
-    "description": "Extend vibration sensing through the ground itself, feeling approaching vehicles, digging, foot traffic or the onset of collapse across a street, a yard or a field.\n\nReach grows from a single structure to the ground it stands on and what that ground connects to. The signal is coarser at distance: a vehicle is recognisable long before it is identifiable, and what is felt is movement and direction, not detail. Soft earth, running water or a deliberately isolated foundation cut the reach short. The user must be in solid contact with the ground and still enough to read it; walking spoils the picture.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Vibration and structural sensing",
-        "amount": 1
+    "id": "Ground Reach",
+    "components": {
+      "Ability": {
+        "name": "Ground Reach",
+        "description": "Extend vibration sensing through the ground itself, feeling approaching vehicles, digging, foot traffic or the onset of collapse across a street, a yard or a field.\n\nReach grows from a single structure to the ground it stands on and what that ground connects to. The signal is coarser at distance: a vehicle is recognisable long before it is identifiable, and what is felt is movement and direction, not detail. Soft earth, running water or a deliberately isolated foundation cut the reach short. The user must be in solid contact with the ground and still enough to read it; walking spoils the picture.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Vibration and structural sensing",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "characterLevel",
+            "amount": 8
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "characterLevel",
-        "amount": 8
+      "Template": {},
+      "Order": {
+        "order": 366
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

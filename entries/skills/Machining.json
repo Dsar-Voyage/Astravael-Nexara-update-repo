@@ -1,9 +1,18 @@
 {
   "Machining": {
-    "name": "Machining",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: producing precise parts through the controlled operation of a known machine process, including setup, tolerances and finishing passes. Not: fitting the parts together, which is Assembly. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Machining",
+    "components": {
+      "Skill": {
+        "name": "Machining",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: producing precise parts through the controlled operation of a known machine process, including setup, tolerances and finishing passes. Not: fitting the parts together, which is Assembly. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 56
+      }
+    }
   }
 }

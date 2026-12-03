@@ -1,25 +1,20 @@
 {
   "Ignivex Lunar Gate": {
-    "name": "Ignivex Lunar Gate",
-    "region": "The Cooling Terrace",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 1,
-    "basicInfo": "The Ignivex Lunar Gate is the city's gate, with direct destinations to Relstaris and Dustfall only. Heat-armored security, a Volen civic presence and emergency lockdown systems make it heavily monitored and politically sensitive. The gate complex is built heavy and watched: a heat-armored platform, a layered security line with controlled chokepoints, a Volen civic post carrying the city's formal face, staging approaches for each of the two destinations, and a lockdown control able to seal the platform and the approach at short notice. The materials are basalt-black and copper-bronze under muted red lighting, and the armoring on the fittings is not decorative. Traffic is steady rather than heavy, travellers, delegations, cargo and returning residents, and every one of them is checked, noted and, if anyone is waiting to meet them, noted again. The limit on destinations is deliberate and reinforces what Ignivex already is: connected, but not widely open, and dependent on controlled movement. Gate staff ask more than travellers expect and explain considerably less than travellers would like. Arrivals and departures happen under watch, and Cinderline Transit provides the protected access that carries traffic inward.",
-    "hiddenInfo": "A gate with two destinations shapes a city's politics. Ignivex is connected but not widely open, and that limitation reinforces its isolation, its military readiness and its dependence on controlled movement — while giving Relstaris and Dustfall an outsized importance in Ignivex logistics and political calculation that neither city necessarily earned. Meravil Ash Hall connects here, which means the surrender-leaning house has standing business at the one monitored point where people and information leave, and everyone including House Volen is aware of that. The watch rooms are not decorative: under standing Dravon pressure, who arrives, who departs and who meets them is treated as intelligence. What the gate is not is the only physical way into or out of Ignivex — no such exclusivity is established, and people who assume it make poor assumptions about how goods and travellers actually reach the city.",
-    "areas": {
-      "The Gate Platform": {
-        "description": "The gate's working platform, heat-armored and open to the transit approach, where travellers assemble for departure and arrivals first set down. Movement is orderly and watched. The platform is broad, armored and open toward the transit approach, with marked standing areas, equipment stations at the edges and overhead fittings shielded against heat and impact alike. Staff work it in visible numbers rather than discreetly. Departures assemble by destination and arrivals are moved along instead of being allowed to gather, so the space rarely feels as full as its traffic suggests it should. The platform is quieter than its traffic would suggest, because nobody here conducts business they would rather not have overheard.",
-        "paths": [
-          "Emergency Lockdown Control",
-          "The Dustfall Approach",
-          "The Heat-Armored Security Line",
-          "The Relstaris Approach",
-          "The Volen Civic Post"
-        ],
+    "id": "Ignivex Lunar Gate",
+    "components": {
+      "Location": {
+        "name": "Ignivex Lunar Gate",
+        "region": "The Cooling Terrace",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 1,
+        "basicInfo": "The Ignivex Lunar Gate is the city's gate, with direct destinations to Relstaris and Dustfall only. Heat-armored security, a Volen civic presence and emergency lockdown systems make it heavily monitored and politically sensitive. The gate complex is built heavy and watched: a heat-armored platform, a layered security line with controlled chokepoints, a Volen civic post carrying the city's formal face, staging approaches for each of the two destinations, and a lockdown control able to seal the platform and the approach at short notice. The materials are basalt-black and copper-bronze under muted red lighting, and the armoring on the fittings is not decorative. Traffic is steady rather than heavy, travellers, delegations, cargo and returning residents, and every one of them is checked, noted and, if anyone is waiting to meet them, noted again. The limit on destinations is deliberate and reinforces what Ignivex already is: connected, but not widely open, and dependent on controlled movement. Gate staff ask more than travellers expect and explain considerably less than travellers would like. Arrivals and departures happen under watch, and Cinderline Transit provides the protected access that carries traffic inward.",
+        "hiddenInfo": "A gate with two destinations shapes a city's politics. Ignivex is connected but not widely open, and that limitation reinforces its isolation, its military readiness, and its dependence on controlled movement — while giving Relstaris and Dustfall an outsized importance in Ignivex logistics and political calculation that neither city necessarily earned. Meravil Ash Hall connects here, which means the surrender-leaning house has standing business at the one monitored point where people and information leave, and everyone, including House Volen, is aware of that. The watch rooms are not decorative: under standing Dravon pressure, who arrives, who departs, and who meets them is treated as intelligence. What the gate is not is the only physical way into or out of Ignivex. No such exclusivity is established, and people who assume it make poor assumptions about how goods and travelers actually reach the city.",
+        "x": 118,
+        "y": 162,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a47ecd5-9121-4c39-aa8a-d0f4469a42b9.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/897ff4fe-061f-4f4e-87c9-67865318bcc4.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,155 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Gate Platform": true,
+          "The Heat-Armored Security Line": true,
+          "The Volen Civic Post": true,
+          "Emergency Lockdown Control": true,
+          "The Relstaris Approach": true,
+          "The Dustfall Approach": true,
+          "The Arrival Hall": true,
+          "The Watch Rooms": true
         }
       },
-      "The Heat-Armored Security Line": {
-        "description": "The screening line, built in layered heat armor with controlled chokepoints, where every arrival and departure is checked. Security here is thorough rather than theatrical. The line runs through layered armor in a sequence of chokepoints, each narrowing traffic to a pace the staff set, with inspection positions, holding alcoves and a supervisor's post overlooking the whole run. Baggage and cargo are opened. Questions are repeated at different points by different people, and the repetition is the method rather than an accident of staffing. Travellers who have passed through other Nexara gates notice immediately that this one asks more and explains less.",
-        "paths": [
-          "The Arrival Hall",
-          "The Gate Platform",
-          "The Watch Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/28e51eda-6a20-4b06-9072-19737caba800.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Volen Civic Post": {
-        "description": "The Volen civic presence maintained at the gate, handling official reception, civic authority and the formal face Ignivex shows to anyone arriving. Banners hang inside the post. It is a formal room off the platform, banners hanging inside it and the triple flame in its broken heat ring worked into the fittings, furnished well enough to be the city's first impression and no more than that. Delegations are received here before they go anywhere else. The courtesy is genuine and the attention is total, and the officers see no contradiction between the two. The officers on duty are courteous and entirely unembarrassed about how closely they are paying attention.",
-        "paths": [
-          "The Arrival Hall",
-          "The Gate Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8bb889f2-8174-4c1b-8268-99e90627398c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Lockdown Control": {
-        "description": "The control position for the gate's emergency lockdown systems, able to seal the approach and the platform at short notice. Drills are run without warning. The control position sits behind armored glass with sightlines over the platform and the approach, its releases duplicated at a second station and tested on a schedule nobody outside the room is told. Operators run rehearsals without warning and without apologising for the disruption. Travellers caught in one are held where they stand, told nothing, and released with an explanation amounting to the word drill. The operators treat every lockdown rehearsal as live, on the reasonable assumption that one of them eventually will be.",
-        "paths": [
-          "The Gate Platform",
-          "The Watch Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b1760b34-7412-429c-9677-f678791f8277.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Relstaris Approach": {
-        "description": "The staging approach for Relstaris traffic, one of the gate's two direct destinations. Scholars, officials and traders move through it in both directions. It is a staging run with seating, water and a clerk's position, kept clear of the other destination's traffic so that the two never mix on the platform. The business being travelled on is frequently not stated and not asked after here. Relstaris matters to Ignivex politically, and this is where that relationship gets handled in person rather than at a distance. The political weight of the Relstaris connection is felt here first, in who is waiting to meet whom off an arrival.",
-        "paths": [
-          "The Gate Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71e75af7-775d-4ffd-8f93-2ff7007d1bf8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Dustfall Approach": {
-        "description": "The staging approach for Dustfall traffic, the gate's other direct destination. Cargo and hard-worn travellers pass through it constantly. The approach is plainer than its counterpart, laid out for cargo as much as for people, with load staging, hard benching and room to set a pack down without being in anyone's way. Travellers arrive worn and in working gear more often than not, and the flow runs heavier outward at some hours and inward at others. Gate staff treat this end of the job as the more honest one. The Dustfall line has a rougher reputation among gate staff, who describe it with something between complaint and affection.",
-        "paths": [
-          "The Gate Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/99d55be3-ee40-44c0-b3a8-77dd6e46b151.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Arrival Hall": {
-        "description": "The hall where cleared arrivals wait, are met and begin moving inward toward the protected transit access. Heat hits newcomers here first. The hall is the first indoor space past the line, wide, high and deliberately unhurried, with benches, water points and staff who let people sit down before asking anything further of them. Locals wait along one side for the people they have come to collect. The city's heat arrives here before the city does, and how an arrival handles their first few minutes tells the staff most of what they need to know. Locals meeting visitors stand ready with water and the same warning about pacing themselves, delivered with varying degrees of patience.",
-        "paths": [
-          "The Heat-Armored Security Line",
-          "The Volen Civic Post"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbe21523-54db-44ef-a0e5-f3adda455746.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Watch Rooms": {
-        "description": "Monitoring rooms overlooking the platform, approaches and security line, where movement through the gate is observed and logged. The work is quiet and continuous. The rooms sit above the platform behind narrow shielded openings, dim, cool by local standards, lined with logs and live feeds covering the approaches and the security line. Watchers work quietly and write down more than they say. Nothing recorded here is discussed on the platform, and the staff below are not told what the rooms have noticed about the people they have just cleared. Under standing Dravon pressure, who came, who left and who met them is treated as information worth keeping.",
-        "paths": [
-          "Emergency Lockdown Control",
-          "The Heat-Armored Security Line"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/81917dbb-016d-44ca-9526-96cbf3080197.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 24
       }
-    },
-    "x": 118,
-    "y": 162,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05a9bf96-5079-4ca0-8a64-5e19a1961e29.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

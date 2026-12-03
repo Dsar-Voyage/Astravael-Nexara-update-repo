@@ -1,9 +1,18 @@
 {
   "Boating": {
-    "name": "Boating",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: controlling a learned class of watercraft using actual conditions and equipment, including handling, mooring, currents and load. Not: moving the body through water, which is Swimming. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Boating",
+    "components": {
+      "Skill": {
+        "name": "Boating",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: controlling a learned class of watercraft using actual conditions and equipment, including handling, mooring, currents and load. Not: moving the body through water, which is Swimming. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 135
+      }
+    }
   }
 }

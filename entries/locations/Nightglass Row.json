@@ -1,28 +1,20 @@
 {
   "Nightglass Row": {
-    "name": "Nightglass Row",
-    "region": "Starfall Quarter",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Nightglass Row is the capital's high-end private nightlife district, an elevated promenade of invitation-only clubs, diplomatic lounges and dining rooms with negotiated guest lists. Public figures come here to be seen by the right people and unseen by everyone else. It is elegant, expensive and considerably more dangerous socially than Starfall is physically. The Row is built quiet. Its frontages are smoked star-glass in greys and near-blacks with almost no signage, set into an older star-metal colonnade that was clearly raised for some other purpose and has been refitted rather than replaced, and the lighting is kept low and warm so that a face at a distance stays a shape. Corelight barely enters at street level, which is the point; the venues run their own light and take their hours from the district rather than from the city's routing, opening as the Corelight drops and closing well before it turns. Everything on the Row is charged and most of it is charged twice, once for the service and once for the discretion. Admission is by invitation, membership or the word of somebody already inside, and refusal is delivered courteously at the door by staff who never explain it. Arrivals are received. Noise is a sign that something has gone wrong.",
-    "hiddenInfo": "Privacy on the Row is a product: promised, priced, negotiated and regularly breached. More Republic business is settled in the Diplomatic Lounge and the Confidential Contract Suites than in any Forum committee room, and representatives who will not enter one another's compounds meet in the Major-House Bars instead. Reputation brokers sit one table away from outright information brokerage, and the difference is a matter of paperwork rather than conduct. The Closed Window's absolute ban on recording made its reputation, and the persistent suspicion is that the club has preserved far more private evidence than it destroyed. Blackmail here rarely arrives as a threat; it arrives as a favour. At least one major-house member is running underworld business through the Row's private suites, using legitimate venue security to keep out exactly the people who would notice.",
-    "areas": {
-      "Nightglass Promenade": {
-        "description": "A refined elevated street of dark glass frontages, most of them unmarked, lit low enough that faces are difficult to resolve from a distance. Arrivals are received rather than admitted. The promenade is quiet by design; noise on Nightglass Row is a sign someone has made a mistake. Underfoot the surface is dark, even and kept immaculate by crews who work the hours the Row is closed. Door staff stand back from the entrances rather than in front of them, and a guest who does not know which frontage to approach is already the wrong guest. Public protection may lawfully walk it, and does, unhurriedly and without being welcomed. The only conspicuous thing on the whole street is the occasional stretch of older colonnade where the refit stopped short and the original star-metal is left plain.",
-        "paths": [
-          "Diplomatic Lounge",
-          "Invitation Dining Rooms",
-          "Major-House Bars",
-          "Morning Denial Office",
-          "Private Gaming Hall",
-          "Private Security Court",
-          "Restricted Performance Club",
-          "The Closed Window"
-        ],
+    "id": "Nightglass Row",
+    "components": {
+      "Location": {
+        "name": "Nightglass Row",
+        "region": "Starfall Quarter",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Nightglass Row is the capital's high-end private nightlife district, an elevated promenade of invitation-only clubs, diplomatic lounges, and dining rooms with negotiated guest lists. Public figures come here to be seen by the right people and remain unseen by everyone else. It is elegant, expensive, and considerably more dangerous socially than Starfall is physically. The Row is built for quiet. Its frontages are smoked star-glass in grays and near-blacks with almost no signage, set into an older star-metal colonnade that was clearly raised for some other purpose and refitted rather than replaced. The lighting is kept low and warm so that a face at a distance remains only a shape. Corelight barely enters at street level, which is the point; the venues run their own lighting and take their hours from the district rather than the city's routing, opening as the Corelight drops and closing well before it turns. Everything on the Row carries a price, and most of it is charged twice: once for the service and once for the discretion. Admission is strictly by invitation, membership, or the word of somebody already inside, while refusal is delivered courteously at the door by staff who never explain it. Arrivals are received rather than merely let in, and noise is a sign that something has gone wrong.",
+        "hiddenInfo": "Privacy on the Row is a product: promised, priced, negotiated, and regularly breached. More Republic business is settled in the Diplomatic Lounge and the Confidential Contract Suites than in any Forum committee room, while representatives who refuse to enter one another's compounds meet in the Major-House Bars instead. Reputation brokers sit one table away from outright information brokerage, where the difference is a matter of paperwork rather than conduct. The Closed Window's absolute ban on recording made its reputation, though the persistent suspicion is that the club has preserved far more private evidence than it ever destroyed. Blackmail here rarely arrives as a threat; it arrives as a favor. Meanwhile, at least one major-house member is running underworld business through the Row's private suites, using legitimate venue security to keep out the very people who would notice.",
+        "x": 28,
+        "y": -13,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/90c43a15-5148-405c-a1c2-53d02ebb9d17.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/043df295-d569-41e4-9e79-651ba6c50559.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -31,259 +23,27 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Nightglass Promenade": true,
+          "Diplomatic Lounge": true,
+          "Private Gaming Hall": true,
+          "Restricted Performance Club": true,
+          "Major-House Bars": true,
+          "Invitation Dining Rooms": true,
+          "Rooftop Flight Lounge": true,
+          "Private Security Court": true,
+          "Quiet Exit Passage": true,
+          "Reputation Broker's Table": true,
+          "Confidential Contract Suites": true,
+          "The Closed Window": true,
+          "Morning Denial Office": true
         }
       },
-      "Diplomatic Lounge": {
-        "description": "Where representatives and senior staff meet outside formal government, in deep seating arranged so no group overhears another. Service is discreet and constant. Conversations begun here have altered Republic positions before the relevant committee was ever convened. The room is broad and low-ceilinged, divided by screens and planting into clusters that each keep their own sightline to the door, and the light is warm enough to flatter and dim enough to obscure. Attendants circulate without being summoned and withdraw without being dismissed. Staff hold a standing rule against seating two delegations within earshot, which occasionally means a senior figure waits, and waits visibly, until a cluster clears.",
-        "paths": [
-          "Confidential Contract Suites",
-          "Major-House Bars",
-          "Nightglass Promenade",
-          "Rooftop Flight Lounge"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/04254664-ca84-4ac5-8845-3b04e3a31855.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Private Gaming Hall": {
-        "description": "Legal high-stakes games, social wagers and reputation risks, played at tables with house-neutral oversight. Stakes are often favours rather than credits. Losing well is admired; losing badly in front of the wrong audience has ended more than one political career. The hall is smaller than its reputation, a single room of dark wood and dulled metal with the tables set far enough apart that each carries its own quiet. Oversight staff stand at the wall and are drawn from no single house, which is the arrangement the Row sells. Buy-in is real money and the favours are recorded nowhere. The custom is that a player may leave a table at any point between hands, and the people who cannot bring themselves to use it are precisely the ones everyone else is watching.",
-        "paths": [
-          "Nightglass Promenade",
-          "Reputation Broker's Table"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a28fa99-4fd2-446e-a509-d6cd39bc48da.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Restricted Performance Club": {
-        "description": "Invitation-only entertainment, small rooms, short runs and performers who are paid well for discretion. Programmes are never published. Getting in requires someone already inside to vouch for the newcomer, which makes the guest list itself the interesting document. The rooms are intimate to the point of discomfort, with the performance close enough that an audience cannot pretend not to be part of it. Performers are engaged by short contract and paid at a rate that reflects the silence expected afterwards. Runs end without notice. Staff destroy the guest list at the close of each night as a matter of house policy, and the standing question on the Row is whether that policy survives contact with anyone willing to pay for the sheet.",
-        "paths": [
-          "Nightglass Promenade",
-          "Rooftop Flight Lounge"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c227e835-fa9a-44cf-b7bd-16d2797ad9a4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Major-House Bars": {
-        "description": "Neutral venues catering to representatives who refuse to set foot inside one another's compounds. Seating is arranged to give every party a clear exit. The staff are chosen for their ability to serve a Dravon and a Castro delegation on the same evening without incident. The rooms are deliberately plain for the Row, with no house symbol anywhere in them, and the neutrality is maintained by the venue rather than by any agreement between the guests. Security is the venue's own and works to the Row's limits rather than to any house's instructions. Bar staff learn early that the correct response to an overheard sentence is to keep pouring, and the ones who manage it are paid well enough to stay for years.",
-        "paths": [
-          "Diplomatic Lounge",
-          "Nightglass Promenade",
-          "Private Security Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/416fe562-35dc-4135-9efc-fbfa9e921aaf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Invitation Dining Rooms": {
-        "description": "Private meals with negotiated guest lists, where the composition of the table is itself the message. Menus are agreed in advance. An unexpected fourth chair at a three-person dinner has been read across the capital as a political announcement. The rooms are sealed, warm and furnished for a fixed number, and the setting of that number is handled between staff days before anyone arrives. Service enters on a call and not otherwise. Cancellation is charged in full, which is why an empty room with a laid table is occasionally left to run its booking. The lists themselves are held by the venue, and the venue's willingness to confirm or deny a name is the reason anyone books here at all.",
-        "paths": [
-          "Confidential Contract Suites",
-          "Nightglass Promenade"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11393a25-7f1c-40f5-a844-2e90362bda4a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Rooftop Flight Lounge": {
-        "description": "A high-altitude terrace with controlled access, reached by approved flight lanes and a single lift for ground guests. The view runs from the Corelight to the Southeast rim. Conversations happen at the rail, where the wind makes eavesdropping technically difficult. The terrace is open, pale and much brighter than anything below it, which surprises first-time guests who have come up through the dark of the promenade. Lane clearance is arranged by the venue and can be refused. The single lift is a genuine constraint and a deliberate one, since it means every ground guest is seen arriving by whoever is already at the rail. Attendants keep to the inner edge and leave the rail to the guests.",
-        "paths": [
-          "Diplomatic Lounge",
-          "Restricted Performance Club"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/254efddd-5017-4802-bd8d-0a7eaa460f4c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Private Security Court": {
-        "description": "Venue security coordinates here, handling guest disputes, refusals and discreet removals without involving public protection. It runs its own incident record. The court's standing arrangement with the Row's owners is more valuable to them than any individual client. The room is functional rather than elegant, set behind the frontages with its own access, and it is the only space on the Row that looks like work. Directors from several venues meet in it to agree who is barred and for how long. The record is kept meticulously and shared selectively. Removals are handled through back routes and staff describe them, without irony, as escorting a guest to their transport.",
-        "paths": [
-          "Major-House Bars",
-          "Nightglass Promenade",
-          "Quiet Exit Passage"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a301994-a9e7-47a7-bb49-90ba6a701da5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quiet Exit Passage": {
-        "description": "A protected departure route threading behind the venues for guests who cannot be seen leaving by the promenade. Access is granted, not bought. Its existence is common knowledge; who used it on a given night is not. The passage is narrow, lit at ankle height and finished plainly, running between service walls where the older structure of the Row is entirely undisguised. Venue staff open it from the inside and it cannot be entered from the far end. Use is logged by the venue that grants it, and those logs are the single most frequently requested document on the Row. A worn place on one wall marks where a great many shoulders have turned the same corner in a hurry.",
-        "paths": [
-          "Confidential Contract Suites",
-          "Private Security Court",
-          "The Closed Window"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e8dd0f12-1907-4468-b42c-bb62f1c48578.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Reputation Broker's Table": {
-        "description": "A permanently reserved table where legal public-relations consultation sits uncomfortably close to information brokerage. Clients arrive with a problem and leave with a version of events. Which version reaches the public first is usually decided over the second drink. The table sits where it can be seen, which is part of the service, and the reservation is paid for continuously whether or not anyone is sitting at it. Consultations are billed by engagement and the fees are not discussed at the table. The work is lawful as written and the paperwork is impeccable. What arrives at the table is a client and what leaves it is a statement, a schedule and a list of people who will be told first.",
-        "paths": [
-          "Morning Denial Office",
-          "Private Gaming Hall",
-          "The Closed Window"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8c6a04a-605d-4116-90fb-4f0c84d65948.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Confidential Contract Suites": {
-        "description": "Sealed rooms for private business and political agreement, with verification systems and no external record. Witnesses are supplied by the venue. A contract signed here is enforceable and, so far as the rest of the city is concerned, did not happen. The suites are small, windowless and screened, each with its own approach so that the parties need not meet in a corridor. Booking is expensive, timed and refused to anyone the venue does not already know. Verification runs on equipment maintained under contract and tested before every use. The venue's witnesses are salaried, permanent and famously incurious, and their signatures appear on a great many documents that nobody will ever see together.",
-        "paths": [
-          "Diplomatic Lounge",
-          "Invitation Dining Rooms",
-          "Quiet Exit Passage"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/825dee99-447e-4f30-ac0f-5010215d1ab9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Closed Window": {
-        "description": "A club famous for refusing all public recording, its interior known only to those admitted. The refusal is absolute and has been tested in civic court. The persistent rumour is that the ban protects the club's own archive rather than its guests. Its frontage is the darkest on the Row and carries no name at all, only a shuttered panel that gives the place the name everyone uses. Admission is by membership and membership is not advertised. Devices are surrendered at the door without exception, including those belonging to senior figures who have tried the argument and lost it. Members describe the interior in terms that do not agree with one another, which the club has never troubled itself to correct.",
-        "paths": [
-          "Nightglass Promenade",
-          "Quiet Exit Passage",
-          "Reputation Broker's Table"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2826b969-d1dd-4bc9-9a96-d44632454eb9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Morning Denial Office": {
-        "description": "A daytime service for clients who require the previous night not to have occurred, staffed by people fluent in statements, retractions and plausible schedules. The waiting room is deliberately unmemorable. Most clients are back within the season. The office opens as the Corelight climbs toward work intensity, which is several hours after the Row has emptied and exactly when the consequences begin arriving. Fees are charged by engagement and rise with urgency. Staff take a full account first and correct nothing the client says while they are giving it. The waiting room has one bench, one blank wall and a reception desk positioned so that two clients need never look at each other.",
-        "paths": [
-          "Nightglass Promenade",
-          "Reputation Broker's Table"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6fdf4bc-262c-4802-aea4-bf002f72a5a1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 77
       }
-    },
-    "x": 28,
-    "y": -13,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b0bfcc74-51a9-4e52-a8f5-65d6661b4446.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Drone coordination relay": {
-    "name": "Drone coordination relay",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "🟢 Uncommon · A portable signal relay that extends command range and improves response latency for small civilian drone swarms. Supports up to four units in standard atmospheric conditions. Requires compatible drone hardware. Range and reliability degrade in dense urban environments and during storm activity. [ Standard | Uncommon | Contair manufacturing ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Drone Coordination",
-        "value": 1
+    "id": "Drone coordination relay",
+    "components": {
+      "ItemDefinition": {
+        "name": "Drone coordination relay",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "🟢 Uncommon · A portable signal relay that extends command range and improves response latency for small civilian drone swarms. Supports up to four units in standard atmospheric conditions. Requires compatible drone hardware. Range and reliability degrade in dense urban environments and during storm activity. [ Standard | Uncommon | Contair manufacturing ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Drone Coordination",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 269
       }
-    ]
+    }
   }
 }

@@ -1,32 +1,40 @@
 {
   "The Routehead Flats": {
-    "x": 16,
-    "y": -17,
-    "name": "The Routehead Flats",
-    "basicInfo": "[Lv 4-48 · High] Desert runs unbroken across most of this cell, dry and hard-crusted, the sort of surface that holds vehicle tracks for weeks. The North Routehead marks the last built thing before it — a beacon line, a graded apron, a couple of modules for whoever is waiting — and traffic gathers there rather than anywhere further out. Flight markers stand at intervals past the apron and then stop. The apron is graded sand rolled flat and edged with set stone, and the modules beside it throw the only shade standing on this ground. Wind runs across the crust without lifting much of it, so the air stays clear to the horizon. Part of Dustfall.\n\nBrannoc Kest and Neyra Vey are already picking their next departure window.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Routehead Flats",
+    "components": {
+      "Region": {
+        "x": 16,
+        "y": -17,
+        "name": "The Routehead Flats",
+        "basicInfo": "[Lv 4-48 · High] Desert runs unbroken across most of this cell, dry and hard-crusted, the sort of surface that holds vehicle tracks for weeks. The North Routehead marks the last built thing before it — a beacon line, a graded apron, a couple of modules for whoever is waiting — and traffic gathers there rather than anywhere further out. Flight markers stand at intervals past the apron and then stop. The apron is graded sand rolled flat and edged with set stone, and the modules beside it throw the only shade standing on this ground. Wind runs across the crust without lifting much of it, so the air stays clear to the horizon. Part of Dustfall.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/73e93b3f-9f6b-441d-808a-9f35bab6c5e0.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/becc3680-0c87-47e5-adf0-4422bfc75362.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 4,
+          "max": 48
+        },
+        "factions": [
+          "The Last Line Company",
+          "The Bent Halo",
+          "The Claimants"
+        ],
+        "hiddenInfo": "Beyond the North Routehead the route is shared encounter space that neither Dravon nor Ignivex controls, and no patrol schedule can be relied on. The Claimants camp here with outside warrants: Ravik Rusk holds one Sennra Sol has refused, and the client the Last Line Company walked away from has hired his crew, with Cyrra Hale and Dask Ren ready to move. Miren Tal may be selling route records to Dravon intermediaries, which would explain how an interception knew the Corsair shipment's timing. Beneath the routehead the Crooked Landing moves refugees, medicine and restricted cargo behind false manifests; damage to it would end Bent Halo extraction and force Dustfall to decide whether scarce gate components repair an illegal landing. Brannoc Kest and Neyra Vey are already picking their next departure window.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 262
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 4,
-      "max": 48
-    },
-    "factions": [
-      "The Last Line Company",
-      "The Bent Halo",
-      "The Claimants"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

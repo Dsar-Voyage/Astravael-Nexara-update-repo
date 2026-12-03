@@ -1,24 +1,33 @@
 {
   "Orbital Sweep": {
-    "name": "Orbital Sweep",
-    "description": "Sustain and steer an orbital trajectory through multiple objects or targets in sequence, bending the arc in real time to bypass obstacles. Control degrades with distance and competing fields.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Orbital momentum",
-        "amount": 1
+    "id": "Orbital Sweep",
+    "components": {
+      "Ability": {
+        "name": "Orbital Sweep",
+        "description": "Sustain and steer an orbital trajectory through multiple objects or targets in sequence, bending the arc in real time to bypass obstacles. Control degrades with distance and competing fields.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Orbital momentum",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 70
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

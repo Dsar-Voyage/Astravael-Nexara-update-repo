@@ -1,29 +1,38 @@
 {
   "Threat Model": {
-    "name": "Threat Model",
-    "description": "Fight to a threat model built from what you know of this opponent and place. It is planning, not foresight; what you did not model surprises you.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Threat Model",
+    "components": {
+      "Ability": {
+        "name": "Threat Model",
+        "description": "Fight to a threat model built from what you know of this opponent and place. It is planning, not foresight; what you did not model surprises you.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Zencadian hull combat",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Zencadian hull combat",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 832
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

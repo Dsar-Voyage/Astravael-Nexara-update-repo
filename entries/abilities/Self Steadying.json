@@ -1,24 +1,33 @@
 {
   "Self Steadying": {
-    "name": "Self Steadying",
-    "description": "Turn the regulation expression on your own state, reading a rising panic, rage or grief in yourself accurately and damping the spike enough to keep working.\n\nSelf as target is the new application: the user can tell how close they are to breaking and buy a margin of composure in a moment that would otherwise take them out of a task. It is a dampener, not an eraser — the feeling remains and returns when the effort stops, fatigue narrows the margin, and repeated use in one crisis wears thin. It gives no diagnosis, no immunity to shock and no ability to feel nothing.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Self Steadying",
+    "components": {
+      "Ability": {
+        "name": "Self Steadying",
+        "description": "Turn the regulation expression on your own state, reading a rising panic, rage or grief in yourself accurately and damping the spike enough to keep working.\n\nSelf as target is the new application: the user can tell how close they are to breaking and buy a margin of composure in a moment that would otherwise take them out of a task. It is a dampener, not an eraser — the feeling remains and returns when the effort stops, fatigue narrows the margin, and repeated use in one crisis wears thin. It gives no diagnosis, no immunity to shock and no ability to feel nothing.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Emotional perception and regulation",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Emotional perception and regulation",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 405
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

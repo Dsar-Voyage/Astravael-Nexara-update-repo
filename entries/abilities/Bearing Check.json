@@ -1,24 +1,33 @@
 {
   "Bearing Check": {
-    "name": "Bearing Check",
-    "description": "Tell by contact whether a specific support, a beam, a ledge, a rung or a patch of floor, will bear a stated load before the user or anyone else commits weight to it.\n\nStress Touch perceived stress present; this tier answers a single question about stress to come. It judges the one support touched, against the load named, and nothing beyond that: it does not say what else the support is holding, whether the load will shift, or how long the support lasts under it. Hidden damage inside material the expression cannot read gives a wrong answer. Contact is required and a support already at its limit can still fail during the check.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Material stress and integrity",
-        "amount": 1
+    "id": "Bearing Check",
+    "components": {
+      "Ability": {
+        "name": "Bearing Check",
+        "description": "Tell by contact whether a specific support, a beam, a ledge, a rung or a patch of floor, will bear a stated load before the user or anyone else commits weight to it.\n\nStress Touch perceived stress present; this tier answers a single question about stress to come. It judges the one support touched, against the load named, and nothing beyond that: it does not say what else the support is holding, whether the load will shift, or how long the support lasts under it. Hidden damage inside material the expression cannot read gives a wrong answer. Contact is required and a support already at its limit can still fail during the check.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Material stress and integrity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 381
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

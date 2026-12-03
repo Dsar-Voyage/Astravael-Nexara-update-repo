@@ -1,28 +1,36 @@
 {
   "Featureless Navy": {
-    "x": 7,
-    "y": -19,
-    "name": "Featureless Navy",
-    "basicInfo": "[Transit · Moderate] Featureless navy water under an open sky, the swell long and heavy and marked with white only where two lines cross each other. The crossing points are few and far apart, and the white they raise is gone before the next pair meets. Colour is uniform from one edge of the frame to the other. Wind is moderate and does not shift. The two lines of swell run at a narrow angle to one another and neither of them takes the surface. Crews working this far out fly it as a single committed leg, because there is nothing below that would make stopping possible.\n\nFeatureless Navy offers no rock, no bar and no rest, and the light off it is the main hazard by midday. A downed traveller is a rescue only if someone saw them go down.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Featureless Navy",
+    "components": {
+      "Region": {
+        "x": 7,
+        "y": -19,
+        "name": "Featureless Navy",
+        "basicInfo": "[Transit · Moderate] Featureless navy water under an open sky, the swell long and heavy and marked with white only where two lines cross each other. The crossing points are few and far apart, and the white they raise is gone before the next pair meets. Colour is uniform from one edge of the frame to the other. Wind is moderate and does not shift. The two lines of swell run at a narrow angle to one another and neither of them takes the surface. Crews working this far out fly it as a single committed leg, because there is nothing below that would make stopping possible.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cfb1774f-d43c-4b12-9532-d96091d46f13.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/68605fd5-4987-4933-ae2b-2ba06c6f5c54.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Featureless Navy offers no rock, no bar and no rest, and the light off it is the main hazard by midday. A downed traveller is a rescue only if someone saw them go down.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 290
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

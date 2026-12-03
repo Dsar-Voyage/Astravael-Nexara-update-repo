@@ -1,4 +1,4 @@
-# traits: 1829 entries (10.23)
+# traits: 1829 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -30,7 +30,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Acrobatic Build | `Acrobatic Build` | [Acrobatic Build.json](<Acrobatic Build.json>) |
 | Adaptive Engagement | `Adaptive Engagement` | [Adaptive Engagement.json](<Adaptive Engagement.json>) |
 | Adult | `Adult` | [Adult.json](<Adult.json>) |
-| Adventure | `Adventure` | [Adventure.json](<Adventure.json>) |
+| Adventure | `q2QKKbG8` | [q2QKKbG8.json](<q2QKKbG8.json>) |
 | Aether Mantle | `Aether Mantle` | [Aether Mantle.json](<Aether Mantle.json>) |
 | Aether Mantle · practiced | `Aether Mantle · practiced` | [Aether Mantle · practiced.json](<Aether Mantle · practiced.json>) |
 | Aether Mantle · unpracticed | `Aether Mantle · unpracticed` | [Aether Mantle · unpracticed.json](<Aether Mantle · unpracticed.json>) |
@@ -57,7 +57,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Aqua Hair | `Aqua Hair` | [Aqua Hair.json](<Aqua Hair.json>) |
 | Aqua Skin | `Aqua Skin` | [Aqua Skin.json](<Aqua Skin.json>) |
 | Archival Competence | `Archival Competence` | [Archival Competence.json](<Archival Competence.json>) |
-| Archivist | `Archivist` | [Archivist.json](<Archivist.json>) |
+| Archivist | `AqLoi99s` | [AqLoi99s.json](<AqLoi99s.json>) |
 | Archivist — In training | `Archivist — In training` | [Archivist — In training.json](<Archivist — In training.json>) |
 | Arena trainee | `Arena trainee` | [Arena trainee.json](<Arena trainee.json>) |
 | Arena trainee — In training | `Arena trainee — In training` | [Arena trainee — In training.json](<Arena trainee — In training.json>) |
@@ -186,9 +186,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Care assistant | `Care assistant` | [Care assistant.json](<Care assistant.json>) |
 | Care assistant — In training | `Care assistant — In training` | [Care assistant — In training.json](<Care assistant — In training.json>) |
 | Care for someone | `Care for someone` | [Care for someone.json](<Care for someone.json>) |
-| Care set | `Care set` | [Care set.json](<Care set.json>) |
+| Care set | `1hY58tt3` | [1hY58tt3.json](<1hY58tt3.json>) |
 | Caregiving household | `Caregiving household` | [Caregiving household.json](<Caregiving household.json>) |
-| Cargo set | `Cargo set` | [Cargo set.json](<Cargo set.json>) |
+| Cargo set | `Cub9wuwh` | [Cub9wuwh.json](<Cub9wuwh.json>) |
 | Castro | `Castro` | [Castro.json](<Castro.json>) |
 | Castro / Valcoro restraint practice | `Castro / Valcoro restraint practice` | [Castro _ Valcoro restraint practice.json](<Castro _ Valcoro restraint practice.json>) |
 | Cerulean Eyes | `Cerulean Eyes` | [Cerulean Eyes.json](<Cerulean Eyes.json>) |
@@ -230,7 +230,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Common blade fundamentals | `Common blade fundamentals` | [Common blade fundamentals.json](<Common blade fundamentals.json>) |
 | Compact Build | `Compact Build` | [Compact Build.json](<Compact Build.json>) |
 | Competitive household | `Competitive household` | [Competitive household.json](<Competitive household.json>) |
-| Computing set | `Computing set` | [Computing set.json](<Computing set.json>) |
+| Computing set | `H-dQGLRM` | [H-dQGLRM.json](<H-dQGLRM.json>) |
 | Concordant Surge | `Concordant Surge` | [Concordant Surge.json](<Concordant Surge.json>) |
 | Concordant Surge · practiced | `Concordant Surge · practiced` | [Concordant Surge · practiced.json](<Concordant Surge · practiced.json>) |
 | Concordant Surge · unpracticed | `Concordant Surge · unpracticed` | [Concordant Surge · unpracticed.json](<Concordant Surge · unpracticed.json>) |
@@ -260,7 +260,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Corsair | `Corsair` | [Corsair.json](<Corsair.json>) |
 | Corsair adaptive blade practice | `Corsair adaptive blade practice` | [Corsair adaptive blade practice.json](<Corsair adaptive blade practice.json>) |
 | Corvenna's Record Kit | `Corvenna's Record Kit` | [Corvenna's Record Kit.json](<Corvenna's Record Kit.json>) |
-| Courier | `Courier` | [Courier.json](<Courier.json>) |
+| Courier | `tlzw6V9R` | [tlzw6V9R.json](<tlzw6V9R.json>) |
 | Courier — In training | `Courier — In training` | [Courier — In training.json](<Courier — In training.json>) |
 | Cream Blonde Hair | `Cream Blonde Hair` | [Cream Blonde Hair.json](<Cream Blonde Hair.json>) |
 | Crimson energy and force | `Crimson energy and force` | [Crimson energy and force.json](<Crimson energy and force.json>) |
@@ -319,12 +319,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Density anchoring · unpracticed | `Density anchoring · unpracticed` | [Density anchoring · unpracticed.json](<Density anchoring · unpracticed.json>) |
 | Detection and inspection | `Detection and inspection` | [Detection and inspection.json](<Detection and inspection.json>) |
 | Devressa's Bench Kit | `Devressa's Bench Kit` | [Devressa's Bench Kit.json](<Devressa's Bench Kit.json>) |
-| Diagnostic set | `Diagnostic set` | [Diagnostic set.json](<Diagnostic set.json>) |
+| Diagnostic set | `DkMa8PXv` | [DkMa8PXv.json](<DkMa8PXv.json>) |
 | Diplomatic Bearing | `Diplomatic Bearing` | [Diplomatic Bearing.json](<Diplomatic Bearing.json>) |
 | Directed force | `Directed force` | [Directed force.json](<Directed force.json>) |
 | Dirty Blonde Hair | `Dirty Blonde Hair` | [Dirty Blonde Hair.json](<Dirty Blonde Hair.json>) |
 | Discovery | `Discovery` | [Discovery.json](<Discovery.json>) |
-| Dispatcher | `Dispatcher` | [Dispatcher.json](<Dispatcher.json>) |
+| Dispatcher | `xKMmVgYs` | [xKMmVgYs.json](<xKMmVgYs.json>) |
 | Dispatcher — In training | `Dispatcher — In training` | [Dispatcher — In training.json](<Dispatcher — In training.json>) |
 | Displaced household | `Displaced household` | [Displaced household.json](<Displaced household.json>) |
 | Dorren's Wall Kit | `Dorren's Wall Kit` | [Dorren's Wall Kit.json](<Dorren's Wall Kit.json>) |
@@ -345,7 +345,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Electromagnetic perception and redirection · unpracticed | `Electromagnetic perception and redirection · unpracticed` | [Electromagnetic perception and redirection · unpracticed.json](<Electromagnetic perception and redirection · unpracticed.json>) |
 | Elegant Build | `Elegant Build` | [Elegant Build.json](<Elegant Build.json>) |
 | Elemental workings — selected thermal track | `Elemental workings — selected thermal track` | [Elemental workings — selected thermal track.json](<Elemental workings — selected thermal track.json>) |
-| Elyri | `Elyri` | [Elyri.json](<Elyri.json>) |
+| Elyri | `qZBV7Nph` | [qZBV7Nph.json](<qZBV7Nph.json>) |
 | Elyri responsive flow | `Elyri responsive flow` | [Elyri responsive flow.json](<Elyri responsive flow.json>) |
 | Elyri — Aethrys | `Elyri — Aethrys` | [Elyri — Aethrys.json](<Elyri — Aethrys.json>) |
 | Emerald Eyes | `Emerald Eyes` | [Emerald Eyes.json](<Emerald Eyes.json>) |
@@ -355,7 +355,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Emotional perception and regulation | `Emotional perception and regulation` | [Emotional perception and regulation.json](<Emotional perception and regulation.json>) |
 | Emotional perception and regulation · practiced | `Emotional perception and regulation · practiced` | [Emotional perception and regulation · practiced.json](<Emotional perception and regulation · practiced.json>) |
 | Emotional perception and regulation · unpracticed | `Emotional perception and regulation · unpracticed` | [Emotional perception and regulation · unpracticed.json](<Emotional perception and regulation · unpracticed.json>) |
-| Endurance Conditioning | `Endurance Conditioning` | [Endurance Conditioning.json](<Endurance Conditioning.json>) |
+| Endurance Conditioning | `bW5-Y0bP` | [bW5-Y0bP.json](<bW5-Y0bP.json>) |
 | Energy-Touched Pallor | `Energy-Touched Pallor` | [Energy-Touched Pallor.json](<Energy-Touched Pallor.json>) |
 | Espresso Brown Hair | `Espresso Brown Hair` | [Espresso Brown Hair.json](<Espresso Brown Hair.json>) |
 | Espresso Skin | `Espresso Skin` | [Espresso Skin.json](<Espresso Skin.json>) |
@@ -438,7 +438,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Fieldborne Flight | `Fieldborne Flight` | [Fieldborne Flight.json](<Fieldborne Flight.json>) |
 | Fieldborne Flight · practiced | `Fieldborne Flight · practiced` | [Fieldborne Flight · practiced.json](<Fieldborne Flight · practiced.json>) |
 | Fieldborne Flight · unpracticed | `Fieldborne Flight · unpracticed` | [Fieldborne Flight · unpracticed.json](<Fieldborne Flight · unpracticed.json>) |
-| Fieldwork set | `Fieldwork set` | [Fieldwork set.json](<Fieldwork set.json>) |
+| Fieldwork set | `38yuf_Sd` | [38yuf_Sd.json](<38yuf_Sd.json>) |
 | Finger Waves | `Finger Waves` | [Finger Waves.json](<Finger Waves.json>) |
 | Firearm fundamentals | `Firearm fundamentals` | [Firearm fundamentals.json](<Firearm fundamentals.json>) |
 | Fisher | `Fisher` | [Fisher.json](<Fisher.json>) |
@@ -622,7 +622,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Focus: Weaving | `Focus: Weaving` | [Focus_ Weaving.json](<Focus_ Weaving.json>) |
 | Focus: Welding | `Focus: Welding` | [Focus_ Welding.json](<Focus_ Welding.json>) |
 | Focus: Writing | `Focus: Writing` | [Focus_ Writing.json](<Focus_ Writing.json>) |
-| Food craft set | `Food craft set` | [Food craft set.json](<Food craft set.json>) |
+| Food craft set | `VOj0rr3g` | [VOj0rr3g.json](<VOj0rr3g.json>) |
 | Forceful | `Forceful` | [Forceful.json](<Forceful.json>) |
 | Forceful · characterization | `Forceful · characterization` | [Forceful · characterization.json](<Forceful · characterization.json>) |
 | Forest Green Dark Hair | `Forest Green Dark Hair` | [Forest Green Dark Hair.json](<Forest Green Dark Hair.json>) |
@@ -798,7 +798,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Joining and structural stabilization · unpracticed | `Joining and structural stabilization · unpracticed` | [Joining and structural stabilization · unpracticed.json](<Joining and structural stabilization · unpracticed.json>) |
 | Kathvar | `Kathvar` | [Kathvar.json](<Kathvar.json>) |
 | Kellvar's Route Kit | `Kellvar's Route Kit` | [Kellvar's Route Kit.json](<Kellvar's Route Kit.json>) |
-| Kharai | `Kharai` | [Kharai.json](<Kharai.json>) |
+| Kharai | `l56vUxjw` | [l56vUxjw.json](<l56vUxjw.json>) |
 | Kharai — Terra, Terran lineage | `Kharai — Terra, Terran lineage` | [Kharai — Terra, Terran lineage.json](<Kharai — Terra, Terran lineage.json>) |
 | Kharai — Xeon, Xeon lineage | `Kharai — Xeon, Xeon lineage` | [Kharai — Xeon, Xeon lineage.json](<Kharai — Xeon, Xeon lineage.json>) |
 | Kinetic barriers | `Kinetic barriers` | [Kinetic barriers.json](<Kinetic barriers.json>) |
@@ -851,7 +851,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Magenta Eyes | `Magenta Eyes` | [Magenta Eyes.json](<Magenta Eyes.json>) |
 | Magenta Hair | `Magenta Hair` | [Magenta Hair.json](<Magenta Hair.json>) |
 | Magenta Skin | `Magenta Skin` | [Magenta Skin.json](<Magenta Skin.json>) |
-| Magic craft set | `Magic craft set` | [Magic craft set.json](<Magic craft set.json>) |
+| Magic craft set | `Hx7dJifB` | [Hx7dJifB.json](<Hx7dJifB.json>) |
 | Magical craft apprentice | `Magical craft apprentice` | [Magical craft apprentice.json](<Magical craft apprentice.json>) |
 | Magical craft apprentice — In training | `Magical craft apprentice — In training` | [Magical craft apprentice — In training.json](<Magical craft apprentice — In training.json>) |
 | Mahogany Brown Hair | `Mahogany Brown Hair` | [Mahogany Brown Hair.json](<Mahogany Brown Hair.json>) |
@@ -954,7 +954,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Olive Green Hair | `Olive Green Hair` | [Olive Green Hair.json](<Olive Green Hair.json>) |
 | Olive Green Skin | `Olive Green Skin` | [Olive Green Skin.json](<Olive Green Skin.json>) |
 | Olive Skin | `Olive Skin` | [Olive Skin.json](<Olive Skin.json>) |
-| Olyth | `Olyth` | [Olyth.json](<Olyth.json>) |
+| Olyth | `zwlIrWWV` | [zwlIrWWV.json](<zwlIrWWV.json>) |
 | Olyth — Terra | `Olyth — Terra` | [Olyth — Terra.json](<Olyth — Terra.json>) |
 | Olyth — Xeon | `Olyth — Xeon` | [Olyth — Xeon.json](<Olyth — Xeon.json>) |
 | Onyx Skin | `Onyx Skin` | [Onyx Skin.json](<Onyx Skin.json>) |
@@ -1028,8 +1028,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Pencil Mustache | `Pencil Mustache` | [Pencil Mustache.json](<Pencil Mustache.json>) |
 | Perceptually Dulled | `Perceptually Dulled` | [Perceptually Dulled.json](<Perceptually Dulled.json>) |
 | Performance household | `Performance household` | [Performance household.json](<Performance household.json>) |
-| Performance set | `Performance set` | [Performance set.json](<Performance set.json>) |
-| Performer | `Performer` | [Performer.json](<Performer.json>) |
+| Performance set | `gAMsejLw` | [gAMsejLw.json](<gAMsejLw.json>) |
+| Performer | `pEneZcLi` | [pEneZcLi.json](<pEneZcLi.json>) |
 | Performer — In training | `Performer — In training` | [Performer — In training.json](<Performer — In training.json>) |
 | Periwinkle Eyes | `Periwinkle Eyes` | [Periwinkle Eyes.json](<Periwinkle Eyes.json>) |
 | Periwinkle Hair | `Periwinkle Hair` | [Periwinkle Hair.json](<Periwinkle Hair.json>) |
@@ -1061,7 +1061,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Pompadour | `Pompadour` | [Pompadour.json](<Pompadour.json>) |
 | Ponytail | `Ponytail` | [Ponytail.json](<Ponytail.json>) |
 | Porcelain Skin | `Porcelain Skin` | [Porcelain Skin.json](<Porcelain Skin.json>) |
-| Portable repair set | `Portable repair set` | [Portable repair set.json](<Portable repair set.json>) |
+| Portable repair set | `ehzbTBqD` | [ehzbTBqD.json](<ehzbTBqD.json>) |
 | Portrait Frame - Chest-Up | `Portrait Frame - Chest-Up` | [Portrait Frame - Chest-Up.json](<Portrait Frame - Chest-Up.json>) |
 | Portrait Frame - Environmental Portrait | `Portrait Frame - Environmental Portrait` | [Portrait Frame - Environmental Portrait.json](<Portrait Frame - Environmental Portrait.json>) |
 | Portrait Frame - Full Body | `Portrait Frame - Full Body` | [Portrait Frame - Full Body.json](<Portrait Frame - Full Body.json>) |
@@ -1158,7 +1158,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Programmer | `Programmer` | [Programmer.json](<Programmer.json>) |
 | Programmer — In training | `Programmer — In training` | [Programmer — In training.json](<Programmer — In training.json>) |
 | Prosperity | `Prosperity` | [Prosperity.json](<Prosperity.json>) |
-| Protection set | `Protection set` | [Protection set.json](<Protection set.json>) |
+| Protection set | `fdlLg5d0` | [fdlLg5d0.json](<fdlLg5d0.json>) |
 | Protective escort | `Protective escort` | [Protective escort.json](<Protective escort.json>) |
 | Protective escort fundamentals | `Protective escort fundamentals` | [Protective escort fundamentals.json](<Protective escort fundamentals.json>) |
 | Protective escort — In training | `Protective escort — In training` | [Protective escort — In training.json](<Protective escort — In training.json>) |
@@ -1181,7 +1181,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Razored Layers | `Razored Layers` | [Razored Layers.json](<Razored Layers.json>) |
 | Rebuilt Metal Plating | `Rebuilt Metal Plating` | [Rebuilt Metal Plating.json](<Rebuilt Metal Plating.json>) |
 | Recognition | `Recognition` | [Recognition.json](<Recognition.json>) |
-| Records set | `Records set` | [Records set.json](<Records set.json>) |
+| Records set | `3blNFnXN` | [3blNFnXN.json](<3blNFnXN.json>) |
 | Red Eyes | `Red Eyes` | [Red Eyes.json](<Red Eyes.json>) |
 | Red Hair | `Red Hair` | [Red Hair.json](<Red Hair.json>) |
 | Red Skin | `Red Skin` | [Red Skin.json](<Red Skin.json>) |
@@ -1194,12 +1194,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Repair technician — In training | `Repair technician — In training` | [Repair technician — In training.json](<Repair technician — In training.json>) |
 | Research assistant | `Research assistant` | [Research assistant.json](<Research assistant.json>) |
 | Research assistant — In training | `Research assistant — In training` | [Research assistant — In training.json](<Research assistant — In training.json>) |
-| Research set | `Research set` | [Research set.json](<Research set.json>) |
+| Research set | `o2jY0e7t` | [o2jY0e7t.json](<o2jY0e7t.json>) |
 | Reservoir service worker | `Reservoir service worker` | [Reservoir service worker.json](<Reservoir service worker.json>) |
 | Reservoir service worker — In training | `Reservoir service worker — In training` | [Reservoir service worker — In training.json](<Reservoir service worker — In training.json>) |
 | Resonance craft worker | `Resonance craft worker` | [Resonance craft worker.json](<Resonance craft worker.json>) |
 | Resonance craft worker — In training | `Resonance craft worker — In training` | [Resonance craft worker — In training.json](<Resonance craft worker — In training.json>) |
-| Resonance service set | `Resonance service set` | [Resonance service set.json](<Resonance service set.json>) |
+| Resonance service set | `d698hGh2` | [d698hGh2.json](<d698hGh2.json>) |
 | Resonance Severance | `Resonance Severance` | [Resonance Severance.json](<Resonance Severance.json>) |
 | Resonance Severance · practiced | `Resonance Severance · practiced` | [Resonance Severance · practiced.json](<Resonance Severance · practiced.json>) |
 | Resonance Severance · unpracticed | `Resonance Severance · unpracticed` | [Resonance Severance · unpracticed.json](<Resonance Severance · unpracticed.json>) |
@@ -1209,7 +1209,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Resource Efficiency | `Resource Efficiency` | [Resource Efficiency.json](<Resource Efficiency.json>) |
 | Restraint Under Provocation | `Restraint Under Provocation` | [Restraint Under Provocation.json](<Restraint Under Provocation.json>) |
 | Rich Brown Skin | `Rich Brown Skin` | [Rich Brown Skin.json](<Rich Brown Skin.json>) |
-| Rivani | `Rivani` | [Rivani.json](<Rivani.json>) |
+| Rivani | `OZ1CqgAI` | [OZ1CqgAI.json](<OZ1CqgAI.json>) |
 | Rivani blade dance | `Rivani blade dance` | [Rivani blade dance.json](<Rivani blade dance.json>) |
 | Rivani — Terra, Terran lineage | `Rivani — Terra, Terran lineage` | [Rivani — Terra, Terran lineage.json](<Rivani — Terra, Terran lineage.json>) |
 | Rivani — Xeon, Xeon lineage | `Rivani — Xeon, Xeon lineage` | [Rivani — Xeon, Xeon lineage.json](<Rivani — Xeon, Xeon lineage.json>) |
@@ -1254,7 +1254,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Senegalese Twists | `Senegalese Twists` | [Senegalese Twists.json](<Senegalese Twists.json>) |
 | Service | `Service` | [Service.json](<Service.json>) |
 | Service household | `Service household` | [Service household.json](<Service household.json>) |
-| Service set | `Service set` | [Service set.json](<Service set.json>) |
+| Service set | `Hr5iHyiT` | [Hr5iHyiT.json](<Hr5iHyiT.json>) |
 | Shag Cut | `Shag Cut` | [Shag Cut.json](<Shag Cut.json>) |
 | Shape | `Shape` | [Shape.json](<Shape.json>) |
 | Shaved Head | `Shaved Head` | [Shaved Head.json](<Shaved Head.json>) |
@@ -1501,7 +1501,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Studied: Weaving | `Studied: Weaving` | [Studied_ Weaving.json](<Studied_ Weaving.json>) |
 | Studied: Welding | `Studied: Welding` | [Studied_ Welding.json](<Studied_ Welding.json>) |
 | Studied: Writing | `Studied: Writing` | [Studied_ Writing.json](<Studied_ Writing.json>) |
-| Study set | `Study set` | [Study set.json](<Study set.json>) |
+| Study set | `hxslaV-S` | [hxslaV-S.json](<hxslaV-S.json>) |
 | Sunburnt Skin | `Sunburnt Skin` | [Sunburnt Skin.json](<Sunburnt Skin.json>) |
 | Sunlit Blonde Hair | `Sunlit Blonde Hair` | [Sunlit Blonde Hair.json](<Sunlit Blonde Hair.json>) |
 | Support: Accounting | `Support: Accounting` | [Support_ Accounting.json](<Support_ Accounting.json>) |
@@ -1717,7 +1717,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Technical habitat household | `Technical habitat household` | [Technical habitat household.json](<Technical habitat household.json>) |
 | Teenager | `Teenager` | [Teenager.json](<Teenager.json>) |
 | Terracotta Skin | `Terracotta Skin` | [Terracotta Skin.json](<Terracotta Skin.json>) |
-| Textile set | `Textile set` | [Textile set.json](<Textile set.json>) |
+| Textile set | `bZZ_4FTf` | [bZZ_4FTf.json](<bZZ_4FTf.json>) |
 | The Archive | `The Archive` | [The Archive.json](<The Archive.json>) |
 | The Cradle | `The Cradle` | [The Cradle.json](<The Cradle.json>) |
 | The Gardens | `The Gardens` | [The Gardens.json](<The Gardens.json>) |
@@ -1736,11 +1736,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Topaz Eyes | `Topaz Eyes` | [Topaz Eyes.json](<Topaz Eyes.json>) |
 | Tovid's Continuity Kit | `Tovid's Continuity Kit` | [Tovid's Continuity Kit.json](<Tovid's Continuity Kit.json>) |
 | Trade and port household | `Trade and port household` | [Trade and port household.json](<Trade and port household.json>) |
-| Trade set | `Trade set` | [Trade set.json](<Trade set.json>) |
-| Training set | `Training set` | [Training set.json](<Training set.json>) |
+| Trade set | `KW9y7qyP` | [KW9y7qyP.json](<KW9y7qyP.json>) |
+| Training set | `AWOSjoFo` | [AWOSjoFo.json](<AWOSjoFo.json>) |
 | Translucent Skin | `Translucent Skin` | [Translucent Skin.json](<Translucent Skin.json>) |
 | Transparent Energy Hair | `Transparent Energy Hair` | [Transparent Energy Hair.json](<Transparent Energy Hair.json>) |
-| Travel basics | `Travel basics` | [Travel basics.json](<Travel basics.json>) |
+| Travel basics | `1q3npGDP` | [1q3npGDP.json](<1q3npGDP.json>) |
 | Trimmed Beard | `Trimmed Beard` | [Trimmed Beard.json](<Trimmed Beard.json>) |
 | Turquoise Eyes | `Turquoise Eyes` | [Turquoise Eyes.json](<Turquoise Eyes.json>) |
 | Turquoise Hair | `Turquoise Hair` | [Turquoise Hair.json](<Turquoise Hair.json>) |
@@ -1778,7 +1778,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Violet Eyes | `Violet Eyes` | [Violet Eyes.json](<Violet Eyes.json>) |
 | Violet Hair | `Violet Hair` | [Violet Hair.json](<Violet Hair.json>) |
 | Violet Skin | `Violet Skin` | [Violet Skin.json](<Violet Skin.json>) |
-| Visual art set | `Visual art set` | [Visual art set.json](<Visual art set.json>) |
+| Visual art set | `vNlX1vDe` | [vNlX1vDe.json](<vNlX1vDe.json>) |
 | Visual artist | `Visual artist` | [Visual artist.json](<Visual artist.json>) |
 | Visual artist — In training | `Visual artist — In training` | [Visual artist — In training.json](<Visual artist — In training.json>) |
 | Vocal resonance | `Vocal resonance` | [Vocal resonance.json](<Vocal resonance.json>) |

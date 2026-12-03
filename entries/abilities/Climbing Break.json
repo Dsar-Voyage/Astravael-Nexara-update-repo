@@ -1,29 +1,38 @@
 {
   "Climbing Break": {
-    "name": "Climbing Break",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Aevon open-sky practice",
-        "amount": 1
+    "id": "Climbing Break",
+    "components": {
+      "Ability": {
+        "name": "Climbing Break",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Aevon open-sky practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Break off a losing exchange by climbing harder than one opponent can follow, and turn back into the fight from above with your height restored.\n\nWhat grew is the reset: altitude becomes a way out as well as a way in. It needs open sky above you and the flight endurance to climb; a ceiling, a storm, a crowded lane or a fresher flier who keeps pace takes it away, and the climb itself spends what you had left.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 851
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Break off a losing exchange by climbing harder than one opponent can follow, and turn back into the fight from above with your height restored.\n\nWhat grew is the reset: altitude becomes a way out as well as a way in. It needs open sky above you and the flight endurance to climb; a ceiling, a storm, a crowded lane or a fresher flier who keeps pace takes it away, and the climb itself spends what you had left.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

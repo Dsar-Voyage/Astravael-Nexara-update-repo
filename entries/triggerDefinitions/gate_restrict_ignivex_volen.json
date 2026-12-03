@@ -1,29 +1,38 @@
 {
   "gate_restrict_ignivex_volen": {
-    "name": "gate_restrict_ignivex_volen",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Ignivex Lunar Gate"
+    "id": "gate_restrict_ignivex_volen",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gate_restrict_ignivex_volen",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ignivex Lunar Gate"
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_volen",
+            "operator": "lessThan",
+            "value": 5
+          },
+          {
+            "type": "story",
+            "query": "The player is attempting to use the Lunar Gate at Ignivex Lunar Gate but may face restriction from House Volen"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The Volen civic presence at Ignivex's gate watches the departure logs carefully. Travelers who have drawn Volen attention — for better or worse — find their passage smoother or harder accordingly."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "rep.house_volen",
-        "operator": "lessThan",
-        "value": 5
-      },
-      {
-        "type": "story",
-        "query": "The player is attempting to use the Lunar Gate at Ignivex Lunar Gate but may face restriction from House Volen"
+      "Template": {},
+      "Order": {
+        "order": 407
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The Volen civic presence at Ignivex's gate watches the departure logs carefully. Travelers who have drawn Volen attention — for better or worse — find their passage smoother or harder accordingly."
-      }
-    ]
+    }
   }
 }

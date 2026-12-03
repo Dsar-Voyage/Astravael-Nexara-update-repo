@@ -1,43 +1,51 @@
 {
   "Jovian Orvessa": {
-    "name": "Jovian Orvessa",
-    "type": "Dispatcher",
-    "currentLocation": "Orvessa Welfare District",
-    "currentArea": "Emergency Shelter Supply Room",
-    "properName": "Jovian Orvessa",
-    "level": 8,
-    "detailType": "detailed",
-    "portraitUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a66a30da-bb9a-4f79-8378-d707b08be64a.png",
-    "hpMax": 380,
-    "hpCurrent": 380,
-    "tier": "strong",
-    "basicInfo": "Supply coordinator of House Orvessa, permanently carrying too many supplies at once. A sturdy Starian man usually visible only from the knees down behind a tower of crates, boxes, and donation sacks. He runs donations, stores, and the district's emergency reserves, moving stock between shelters and clinics on a schedule only he fully understands — and he refuses help on a principle nobody has ever successfully identified.\n\nA sturdy Starian man with a broad cheerful face usually hidden behind a tower of crates, dark hair with a white streak, flattened by a carrying strap, and warm blue eyes when they can be seen.\n\nSpeaking Style: Cheerful, muffled, and usually delivered from behind a stack of crates. 'No, no, I have it, honestly, mind the door, thank you!' He narrates his route aloud as he walks, apologising to doorframes and greeting people by their shelter or ward rather than their name. Asked about a shortage he goes suddenly precise and serious. 'Salt's low. Two sacks by the east shelf, not three. I'll bring more tomorrow.'\nCombat Role: He has never fought anyone and is usually too laden to try: crates down in the doorway, people behind the crates, and he stands with them until help arrives. He is far stronger than the city remembers to notice.\nUnder Pressure: He carries too much, always, on an unidentified principle, refuses help so cheerfully that refusal feels like courtesy, notices absent children and unopened doors along his routes, and files welfare observations as supply notes.",
-    "hiddenInfo": "Jovian's refusal of help is the district's favorite mystery, and every theory has failed: it is not pride, not distrust, not penance — colleagues have tested all three and been cheerfully rebuffed. What is verifiable is the result: because Jovian personally carries, shelves, and counts everything, he holds the entire physical reality of the district's reserves in his body's memory — every crate's weight, every shelf's depth, every shortage before it becomes one — and his hand-carried system has never once failed during an emergency drill, a fact Renzo finds professionally infuriating and privately reassuring. His route through the district doubles as a welfare patrol nobody assigned: the overloaded man who passes every shelter, clinic, and schoolroom daily notices the child who was not at the schoolroom window, the elder whose door was not opened, the guest family whose ration requests quietly stopped, and his observations arrive at the right desks disguised as supply notes. Renzo silently re-checks and backstops his runs; Jovian has noticed, says nothing, and slightly overloads himself on the days he knows Renzo is watching, which is the closest thing to a joke anyone has caught him making.\n\nThread: His refusal of help is the district's favourite mystery, and every theory has failed. Leverage: The district's reserves held in his body's memory; welfare notes filed as supply notes.\n\nJovian is coordinating schedules across a system that relies on information arriving faster than it currently does, and patching the delay with personal judgment calls. Jovian brings the house's diplomatic habits to private life, reading a room before speaking and calibrating honesty to timing.\n\nRomance Style: He is straight and openly polyamorous. Cheerful and muffled behind a stack of crates, openly polyamorous and happy to say so. He carries too much for everyone he loves and refuses help so kindly it feels like courtesy.",
-    "personality": [
-      "Carries too much, always, on an unidentified principle",
-      "Refuses help so cheerfully that refusal feels like courtesy",
-      "Counts stock by weight, memory, and something like affection",
-      "Notices absent children and unopened doors along his routes",
-      "Files welfare observations disguised as supply notes",
-      "Overloads himself slightly when he knows Renzo is watching",
-      "Hums while he carries and falls silent only when counting"
-    ],
-    "abilities": [
-      "(Adaptation) Starian Physiology: A supply coordinator's baseline, formidable in one narrow way — two hearts, heavy carrying strength and balance built by years of refusing help. He has absorbed collisions from carts and students without dropping a ration tin, and has never fought anyone.",
-      "(Affinity) Puddle Sweep: Pushes a shallow puddle slowly away from his touched doorstep over already sloped ground. No flood control, uphill lift, or effect on bodily liquids.",
-      "(Shared) Cargo Assessment [Shortages surface in his supply notes before they exist anywhere else]; Cargo Rigging [Years of refusing help have built genuine strength and an uncanny sense of balance under absurd loads]; Patrol Mapping [Absences, changes, and quiet troubles register against his mental baseline]; Clinic Triage [Donors find their gifts thanked for precisely and deployed invisibly]",
-      "(Shared) Crisis Logistics [During drills, exactly what is needed appears exactly where needed, carried by exactly one man]"
-    ],
-    "gender": "male",
-    "voiceTag": "male deep drywitted",
-    "faction": "House Orvessa",
-    "visualDescription": "",
-    "resistances": [
-      "piercing",
-      "slashing",
-      "bludgeoning"
-    ],
-    "initialRelationship": 0,
-    "initialKnown": false
+    "id": "Jovian Orvessa",
+    "components": {
+      "NPC": {
+        "name": "Jovian Orvessa",
+        "type": "Dispatcher",
+        "currentLocation": "Orvessa Welfare District",
+        "currentArea": "Emergency Shelter Supply Room",
+        "properName": "Jovian Orvessa",
+        "level": 8,
+        "detailType": "detailed",
+        "portraitUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/13af9276-ed9f-4e51-abc3-63f634b720aa.png",
+        "hpMax": 380,
+        "hpCurrent": 380,
+        "tier": "strong",
+        "basicInfo": "Supply coordinator of House Orvessa, permanently carrying too many supplies at once. Usually visible only from the knees down behind a towering load of crates, boxes, and donation sacks, he manages donations, stores, and the district's emergency reserves. He moves stock between shelters and clinics on a schedule only he fully understands, refusing offers of help on a principle nobody has ever successfully identified.\n\nA sturdy Starian man, his broad, cheerful face usually disappears behind his stacked cargo. When visible, he shows warm blue eyes and dark hair marked with a white streak, pressed flat by the weight of a carrying strap.\n\nSpeaking Style: Cheerful, muffled, and usually delivered from behind a stack of crates. 'No, no, I have it, honestly, mind the door, thank you!' He narrates his route aloud as he walks, apologizing to doorframes and greeting people by their shelter or ward rather than by name. Whenever he is asked about a shortage, his manner shifts into sudden precision and seriousness. 'Salt's low. Two sacks by the east shelf, not three. I'll bring more tomorrow.'\nCombat Role: He has never fought anyone and is usually far too laden to try. In danger, he sets his crates down to block the doorway, ushers people behind the barrier, and stands squarely with them until help arrives. He is far stronger than the city remembers to notice.\nUnder Pressure: He carries too much at all times on an unidentified principle and turns down assistance so cheerfully that the refusal feels like courtesy. Along his daily routes, he quietly notices absent children and unopened doors, filing his welfare observations as routine supply notes.",
+        "hiddenInfo": "Jovian's refusal of help is the district's favorite mystery, and every theory has failed: it is not pride, not distrust, not penance — colleagues have tested all three and been cheerfully rebuffed. What is verifiable is the result: because Jovian personally carries, shelves, and counts everything, he holds the entire physical reality of the district's reserves in his body's memory — every crate's weight, every shelf's depth, every shortage before it becomes one — and his hand-carried system has never once failed during an emergency drill, a fact Renzo finds professionally infuriating and privately reassuring. His route through the district doubles as a welfare patrol nobody assigned: the overloaded man who passes every shelter, clinic, and schoolroom daily notices the child who was not at the schoolroom window, the elder whose door was not opened, the guest family whose ration requests quietly stopped, and his observations arrive at the right desks disguised as supply notes. Renzo silently re-checks and backstops his runs; Jovian has noticed, says nothing, and slightly overloads himself on the days he knows Renzo is watching, which is the closest thing to a joke anyone has caught him making.\n\nThread: His refusal of help is the district's favourite mystery, and every theory has failed. Leverage: The district's reserves held in his body's memory; welfare notes filed as supply notes.\n\nJovian is coordinating schedules across a system that relies on information arriving faster than it currently does, and patching the delay with personal judgment calls. Jovian brings the house's diplomatic habits to private life, reading a room before speaking and calibrating honesty to timing.\n\nRomance Style: He is straight and openly polyamorous. Cheerful and muffled behind a stack of crates, openly polyamorous and happy to say so. He carries too much for everyone he loves and refuses help so kindly it feels like courtesy.",
+        "personality": [
+          "Carries too much at all times, holding to an unidentified personal principle",
+          "Refuses offers of help so cheerfully that the refusal feels like courtesy",
+          "Counts stock by physical weight, memory, and something close to affection",
+          "Notices absent children and unopened doors along his daily delivery routes",
+          "Files quiet welfare observations disguised as routine district supply notes",
+          "Overloads himself slightly on the days he knows Renzo is watching his route",
+          "Hums steadily while carrying his loads and falls silent only when counting"
+        ],
+        "abilities": [
+          "(Adaptation) Starian Physiology: A supply coordinator's baseline, formidable in one narrow way — two hearts, heavy carrying strength and balance built by years of refusing help. He has absorbed collisions from carts and students without dropping a ration tin, and has never fought anyone.",
+          "(Affinity) Puddle Sweep: Pushes a shallow puddle slowly away from his touched doorstep over already sloped ground. No flood control, uphill lift, or effect on bodily liquids.",
+          "(Shared) Cargo Assessment [Shortages surface in his supply notes before they exist anywhere else]; Cargo Rigging [Years of refusing help have built genuine strength and an uncanny sense of balance under absurd loads]; Patrol Mapping [Absences, changes, and quiet troubles register against his mental baseline]; Clinic Triage [Donors find their gifts thanked for precisely and deployed invisibly]",
+          "(Shared) Crisis Logistics [During drills, exactly what is needed appears exactly where needed, carried by exactly one man]"
+        ],
+        "gender": "male",
+        "voiceTag": "male deep drywitted",
+        "faction": "House Orvessa",
+        "visualDescription": "",
+        "resistances": [
+          "piercing",
+          "slashing",
+          "bludgeoning"
+        ],
+        "initialRelationship": 0,
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 277
+      }
+    }
   }
 }

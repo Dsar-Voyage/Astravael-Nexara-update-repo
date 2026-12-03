@@ -1,24 +1,33 @@
 {
   "Structural Conjuration": {
-    "name": "Structural Conjuration",
-    "description": "Create larger resonant structures on demand — bridges, barriers, platforms — sustaining them under load without continuous concentration. Structure integrity is tied to the user's reserves.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Resonant Architecture",
-        "amount": 1
+    "id": "Structural Conjuration",
+    "components": {
+      "Ability": {
+        "name": "Structural Conjuration",
+        "description": "Create larger resonant structures on demand — bridges, barriers, platforms — sustaining them under load without continuous concentration. Structure integrity is tied to the user's reserves.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Resonant Architecture",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 108
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

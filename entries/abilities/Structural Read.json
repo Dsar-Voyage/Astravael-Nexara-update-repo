@@ -1,15 +1,24 @@
 {
   "Structural Read": {
-    "name": "Structural Read",
-    "description": "Judge a building, hull, span, frame or scaffold by eye, touch and sound: where the load runs, what is bearing more than it should, where a crack will go next. Gives a sound-or-not verdict and the likely failure point, not a schedule; hidden work behind finished surfaces stays hidden without opening it.",
-    "bonus": 25,
-    "cooldown": 6,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Structural Design",
-        "amount": 20
+    "id": "Structural Read",
+    "components": {
+      "Ability": {
+        "name": "Structural Read",
+        "description": "Judge a building, hull, span, frame or scaffold by eye, touch and sound: where the load runs, what is bearing more than it should, where a crack will go next. Gives a sound-or-not verdict and the likely failure point, not a schedule; hidden work behind finished surfaces stays hidden without opening it.",
+        "bonus": 25,
+        "cooldown": 6,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Structural Design",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 649
       }
-    ]
+    }
   }
 }

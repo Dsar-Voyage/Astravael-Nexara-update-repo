@@ -1,15 +1,24 @@
 {
   "Weapon maintenance kit": {
-    "name": "Weapon maintenance kit",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · Cleaning, sharpening, and basic repair supplies for personal weapons. Includes edge-honing tools, lubricants, barrel cleaning rods, grip wrapping material, and a condition assessment guide. Maintains existing weapons; does not upgrade or modify them. A weapon kept clean and properly maintained lasts longer and performs more reliably. [ Standard | Common | Yalven Forgeworks ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Weapon Fitting",
-        "value": 1
+    "id": "Weapon maintenance kit",
+    "components": {
+      "ItemDefinition": {
+        "name": "Weapon maintenance kit",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · Cleaning, sharpening, and basic repair supplies for personal weapons. Includes edge-honing tools, lubricants, barrel cleaning rods, grip wrapping material, and a condition assessment guide. Maintains existing weapons; does not upgrade or modify them. A weapon kept clean and properly maintained lasts longer and performs more reliably. [ Standard | Common | Yalven Forgeworks ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Weapon Fitting",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 131
       }
-    ]
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Rapid Adaptation": {
-    "name": "Rapid Adaptation",
-    "description": "Process changing conditions and revise approach mid-situation with practised speed. The adaptation is conscious and trained, not automatic—it requires attention and costs focus.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Human",
-        "amount": 1
+    "id": "Rapid Adaptation",
+    "components": {
+      "Ability": {
+        "name": "Rapid Adaptation",
+        "description": "Process changing conditions and revise approach mid-situation with practised speed. The adaptation is conscious and trained, not automatic—it requires attention and costs focus.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Human",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Perception",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Concentration",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Perception",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Concentration",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 178
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

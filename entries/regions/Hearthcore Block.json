@@ -1,28 +1,36 @@
 {
   "Hearthcore Block": {
-    "x": 16,
-    "y": -15,
-    "name": "Hearthcore Block",
-    "basicInfo": "[Transit · Moderate] Blocks of dark stone stand close on this ground around shared heat cores, the stacks braced against the walls and the courts between them paved and warm. Canals do not reach here; cooling is by shade frames and by grilles that can be shut. Ember-line paint marks the court edges and the stair mouths. Court paving is laid tight and holds its warmth well past the fall of the light, and the shade frames are pitched low enough to cut the glare coming off the stone. Stairs run up inside the block walls rather than outside them. Roofs are flat and used, railed at the edges, with pads marked out on the larger of them. Dust Barrens lie south.\n\nHearthcore Block is Ignivex ground by every rule that matters and by no landmark anyone would name. Heat grilles, firebreak gates and alert horns reach this far.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Hearthcore Block",
+    "components": {
+      "Region": {
+        "x": 16,
+        "y": -15,
+        "name": "Hearthcore Block",
+        "basicInfo": "[Transit · Moderate] Blocks of dark stone stand close on this ground around shared heat cores, the stacks braced against the walls and the courts between them paved and warm. Canals do not reach here; cooling is by shade frames and by grilles that can be shut. Ember-line paint marks the court edges and the stair mouths. Court paving is laid tight and holds its warmth well past the fall of the light, and the shade frames are pitched low enough to cut the glare coming off the stone. Stairs run up inside the block walls rather than outside them. Roofs are flat and used, railed at the edges, with pads marked out on the larger of them. Dust Barrens lie south.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/21e354c0-8388-446a-9839-b3471985fb44.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2cb7759b-7266-4a28-bcf5-cd7cb6bc480f.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 4,
+          "max": 54
+        },
+        "factions": [],
+        "hiddenInfo": "Hearthcore Block is Ignivex ground by every rule that matters and by no landmark anyone would name. Heat grilles, firebreak gates and alert horns reach this far.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 236
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 4,
-      "max": 54
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

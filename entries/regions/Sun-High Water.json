@@ -1,28 +1,36 @@
 {
   "Sun-High Water": {
-    "x": 6,
-    "y": -3,
-    "name": "Sun-High Water",
-    "basicInfo": "[Transit · Moderate] Sun stands high over open blue water with only a little cloud to soften it. The swell is well ordered, arriving in long parallel lines whose pattern shows most clearly from height. Seen from lower down the same ranks lose their order and read as unrelated humps of water. Wind is moderate and steady. The light stands almost overhead and falls straight in, so shadow on the swell faces is short and the colour is even. Air rising off the warmed surface gives intermittent lift, and crews flying here ride it rather than fight the small changes in altitude it causes.\n\nNothing marks Sun-High Water but swell; the crossing is made on held height and remembered bearing. Wildlife under the surface is possible and rarely seen; bandits do not work water this open.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Sun-High Water",
+    "components": {
+      "Region": {
+        "x": 6,
+        "y": -3,
+        "name": "Sun-High Water",
+        "basicInfo": "[Transit · Moderate] Sun stands high over open blue water with only a little cloud to soften it. The swell is well ordered, arriving in long parallel lines whose pattern shows most clearly from height. Seen from lower down the same ranks lose their order and read as unrelated humps of water. Wind is moderate and steady. The light stands almost overhead and falls straight in, so shadow on the swell faces is short and the colour is even. Air rising off the warmed surface gives intermittent lift, and crews flying here ride it rather than fight the small changes in altitude it causes.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/52521ac4-3023-40b8-ac72-0f10d0650521.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b9781b8-2ad6-494f-9fcd-427998389bb9.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing marks Sun-High Water but swell; the crossing is made on held height and remembered bearing. Wildlife under the surface is possible and rarely seen; bandits do not work water this open.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 43
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

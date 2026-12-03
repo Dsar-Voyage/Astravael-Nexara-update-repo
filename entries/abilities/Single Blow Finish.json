@@ -1,24 +1,33 @@
 {
   "Single Blow Finish": {
-    "name": "Single Blow Finish",
-    "description": "End an exchange with one committed strike at the exact moment an opponent's opening appears.\n\nThe new outcome is an ending, in an arena by stoppage or incapacitation. It needs an actual opening in one opponent; a failed strike leaves you fully extended. Not a killing technique and not repeatable in the same exchange.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Single Blow Finish",
+    "components": {
+      "Ability": {
+        "name": "Single Blow Finish",
+        "description": "End an exchange with one committed strike at the exact moment an opponent's opening appears.\n\nThe new outcome is an ending, in an arena by stoppage or incapacitation. It needs an actual opening in one opponent; a failed strike leaves you fully extended. Not a killing technique and not repeatable in the same exchange.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Strike Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Strike Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 628
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

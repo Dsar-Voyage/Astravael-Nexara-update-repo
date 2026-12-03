@@ -1,23 +1,20 @@
 {
   "Vorreth Quarter": {
-    "name": "Vorreth Quarter",
-    "region": "The Bronze Tiers",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Vorreth Quarter challenges Korrvane's obsession with measurement. The district is real, functional and inhabited, sitting on the eastern slope away from the legible civic spine, but its records, routes, occupancy and public behavior never settle into a stable pattern. The tone is quiet and occupied rather than sinister, and it is genuinely difficult to map. The building stock is muted plum and gray over bronze-black trim, well kept and deliberately unremarkable, with fewer banners than any other district and none that announce anything. Wind moves through the terraces the way it moves through the rest of the city, and the quarter is no darker, no colder and no emptier than its neighbors. People live here ordinarily: food is delivered, children are raised, repairs are made, residents work occupations across the city and come home. The house has competed in Korrvane for years and its representatives appear in the bracket like anyone else, yet its tactics, records and public roster resist confident interpretation, and its results are the reliable weak point in every prediction the city makes. Statements from the house are clear enough to be useful and vague enough to resolve nothing. Nothing here is concealed so much as unlabeled, and no visit produces quite the same account as the last one.",
-    "hiddenInfo": "Nobody can say for certain whether the quarter's inconsistency is deliberate method, accumulated accident or a bit of both, and the house has never clarified. Vorreth results regularly damage the Arena's prediction models and the betting stands price them at a permanent discount, which is either a disadvantage or a very old advantage. Bomivex's record wall holds house history in a form that contradicts the civic archives on several points, and each side maintains its own version is correct. Magovar's platform stands empty often enough that its emptiness has become a subject in itself. Azrubara receives visitors in a hall where conversations are pleasant, unhurried and afterward surprisingly hard to summarize. Residence rows shift occupancy between visits, guest rooms appear where there was no door the previous day, and the misdirection walk sends the unfamiliar in circles without anyone obstructing them. The quarter is on the map, pays its civic obligations and fields its bracket competitor every week. It simply demonstrates that Korrvane cannot measure everything, which the city finds harder to forgive than deception.",
-    "areas": {
-      "Unmarked Entry Court": {
-        "description": "The quarter's main entrance, a plain court with no house marker, no directory and no obvious onward route. Residents pass through it without hesitation and visitors stop dead. The paving is well maintained, the walls are clean, there is nothing broken and nothing hidden, and the exits lead in several directions without any of them being signed. Sufeta meets arrivals here when the house expects them, answers questions courteously and at some length, and leaves the visitor holding no more than they came with. Deliveries arrive and are accepted without anyone asking where they are going next. Nothing here is hidden; it is simply not labeled, which turns out to be sufficient.",
-        "paths": [
-          "Misdirection Walk",
-          "Shifting Residence Rows",
-          "Azrubara’s Quiet Hall"
-        ],
+    "id": "Vorreth Quarter",
+    "components": {
+      "Location": {
+        "name": "Vorreth Quarter",
+        "region": "The Bronze Tiers",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Vorreth Quarter challenges Korrvane's obsession with measurement. The district is real, functional and inhabited, sitting on the eastern slope away from the legible civic spine, but its records, routes, occupancy and public behavior never settle into a stable pattern. The tone is quiet and occupied rather than sinister, and it is genuinely difficult to map. The building stock is muted plum and gray over bronze-black trim, well kept and deliberately unremarkable, with fewer banners than any other district and none that announce anything. Wind moves through the terraces the way it moves through the rest of the city, and the quarter is no darker, no colder and no emptier than its neighbors. People live here ordinarily: food is delivered, children are raised, repairs are made, residents work occupations across the city and come home. The house has competed in Korrvane for years and its representatives appear in the bracket like anyone else, yet its tactics, records and public roster resist confident interpretation, and its results are the reliable weak point in every prediction the city makes. Statements from the house are clear enough to be useful and vague enough to resolve nothing. Nothing here is concealed so much as unlabeled, and no visit produces quite the same account as the last one.",
+        "hiddenInfo": "Nobody can say for certain whether the quarter's inconsistency is deliberate method, accumulated accident or a bit of both, and the house has never clarified. Vorreth results regularly damage the Arena's prediction models and the betting stands price them at a permanent discount, which is either a disadvantage or a very old advantage. Bomivex's record wall holds house history in a form that contradicts the civic archives on several points, and each side maintains its own version is correct. Magovar's platform stands empty often enough that its emptiness has become a subject in itself. Azrubara receives visitors in a hall where conversations are pleasant, unhurried and afterward surprisingly hard to summarize. Residence rows shift occupancy between visits, guest rooms appear where there was no door the previous day, and the misdirection walk sends the unfamiliar in circles without anyone obstructing them. The quarter is on the map, pays its civic obligations and fields its bracket competitor every week. It simply demonstrates that Korrvane cannot measure everything, which the city finds harder to forgive than deception.",
+        "x": 164,
+        "y": -248,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/939b937c-6d03-43d3-8c00-202c70aee8b6.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9567370b-6270-4eb9-9e87-0362d7641fc7.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -26,165 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Unmarked Entry Court": true,
+          "Shifting Residence Rows": true,
+          "Azrubara’s Quiet Hall": true,
+          "Bomivex’s Record Wall": true,
+          "Magovar’s Empty Platform": true,
+          "Misdirection Walk": true,
+          "Guest Room That Was Not There Yesterday": true,
+          "Silent Viewing Deck": true
         }
       },
-      "Shifting Residence Rows": {
-        "description": "Terraced housing rows whose occupancy, door arrangements and connecting stairs do not match anyone's previous visit. Families genuinely live here and can say which home is theirs today. Washing hangs on the balconies, food smells carry between the levels, and children play on the stairs exactly as they do in every other residential quarter in the city. Bomqara is associated with these rows, and other houses disagree about whether she has already competed under another identity, a disagreement Vorreth has never troubled to correct. Civic surveyors have produced four incompatible plans of this area and stopped producing more.",
-        "paths": [
-          "Unmarked Entry Court",
-          "Misdirection Walk",
-          "Guest Room That Was Not There Yesterday",
-          "Silent Viewing Deck"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/44996e5f-a25e-47e3-ae4f-2aca46e7fa27.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Azrubara’s Quiet Hall": {
-        "description": "A low, comfortable receiving hall where Azrubara meets guests without ceremony or evident agenda. The conversation is unhurried and genuinely pleasant, and visitors have trouble reconstructing it afterward. The room is warm, plainly furnished and quieter than the wind outside should permit, with seating arranged so that nobody is at the head of anything. Azrubara has been part of Korrvane tournament history longer than most active contenders, wins impossible fights, occasionally loses straightforward ones, and appears quietly amused by other houses' attempts to understand her. Sufeta is often present and says a great deal. Nothing in the room suggests it is the seat of anything.",
-        "paths": [
-          "Unmarked Entry Court",
-          "Bomivex’s Record Wall",
-          "Misdirection Walk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf7efd9c-d2ee-438d-86f2-b5f6c3f4cfe0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Bomivex’s Record Wall": {
-        "description": "A long inscribed wall holding Vorreth match histories, house events and dates, several of which contradict the civic archive outright. Bomivex maintains it personally and declines to reconcile the differences. The inscriptions are cut cleanly, kept legible and arranged in an order that does not correspond to any sequence an outsider can name, and Hamilqa keeps the fuller records behind it in a system nobody outside the house fully understands. Bomivex himself is friendly, easy to talk to and perfectly willing to discuss a result he cannot explain, which makes his record more frustrating rather than less. Both versions are consistently defended, and neither side has produced anything decisive.",
-        "paths": [
-          "Azrubara’s Quiet Hall",
-          "Misdirection Walk",
-          "Magovar’s Empty Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ecb2f65-baa5-4988-9f5b-d8db8d7d4d78.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Magovar’s Empty Platform": {
-        "description": "A maintained training platform that is almost never in use, swept clean and evidently ready. Magovar is associated with it and is rarely on it. The surface is bare stone with the rigs stowed at the edge, the anchor points show wear that nobody has seen being made, and the wind crosses it without anything to catch. Magovar has competed publicly only twice, winning once in a way nobody could explain and losing once in a way that made less sense, and she has clarified neither result. Bomqara is sometimes seen here and sometimes not. The city has generated several theories about the emptiness, none of which the house has bothered to address.",
-        "paths": [
-          "Bomivex’s Record Wall",
-          "Misdirection Walk",
-          "Silent Viewing Deck"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a52dcd93-b960-4fa0-acce-54798edf0740.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Misdirection Walk": {
-        "description": "The quarter's connecting route, whose turns, sightlines and step counts make an unfamiliar walker arrive somewhere other than intended. No barrier, sign or guard is involved. The walk is ordinary underfoot, well lit and perfectly maintained, with the same muted facings on both sides and views that close off just before they would orient anyone. Residents carry deliveries through it at speed, children run it without looking, and a visitor who asks for directions is given them clearly and still ends up elsewhere. Residents navigate it without thought and are politely unhelpful about explaining how.",
-        "paths": [
-          "Unmarked Entry Court",
-          "Shifting Residence Rows",
-          "Azrubara’s Quiet Hall",
-          "Bomivex’s Record Wall",
-          "Magovar’s Empty Platform",
-          "Guest Room That Was Not There Yesterday"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb5e4a42-0fdc-46f0-af9a-7ef2b9800116.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Guest Room That Was Not There Yesterday": {
-        "description": "Visitor accommodation that reliably exists whenever a guest requires it and reliably cannot be located when they return. The room is comfortable, prepared and entirely ordinary while occupied. There is bedding, water, a window with a view of the slope and a door that locks from the inside, and the hospitality is unforced enough that most guests sleep well. Staff arrive when expected and not otherwise. Nobody who has stayed reports anything unusual about the night, only about the morning after, and accounts of where the room actually was differ in every particular. Guests who ask about it are answered courteously and learn nothing.",
-        "paths": [
-          "Shifting Residence Rows",
-          "Misdirection Walk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf703efb-852d-4356-be8a-aa8930cf6f6a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Silent Viewing Deck": {
-        "description": "An overlook facing the slope out of the city, where residents watch the eastern approach and the traffic below without comment. Conversation on the deck is minimal by custom rather than rule. The deck is bare stone with a low parapet, exposed to the wind, furnished with nothing that would encourage anyone to settle, and it faces away from the Arena, the compound and every other thing the city considers worth looking at. People arrive, stand for a while and leave, and nobody records who was present or when. Visitors are welcome on it and find the silence harder to keep than residents do. Whatever the quarter observes from here does not appear in any public record.",
-        "paths": [
-          "Shifting Residence Rows",
-          "Magovar’s Empty Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c3ad3f90-5838-494f-a48c-5106a22c3fe3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 38
       }
-    },
-    "x": 164,
-    "y": -248,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/61761865-eaaf-4b4f-add2-df2ea1b9413d.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

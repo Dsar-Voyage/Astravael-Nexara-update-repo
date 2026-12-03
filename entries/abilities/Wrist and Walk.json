@@ -1,24 +1,33 @@
 {
   "Wrist and Walk": {
-    "name": "Wrist and Walk",
-    "description": "Take one person's arm in a walking escort hold that guides them out of a space without pain or injury, whether they are drunk, distressed or merely unwelcome.\n\nThis is guiding, not dragging: it works on a person who resists passively and breaks the moment they fight seriously, which is when the lane's other holds apply. One person, on their feet, on ground they can walk. It does not calm them and gives you no authority they must obey.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Wrist and Walk",
+    "components": {
+      "Ability": {
+        "name": "Wrist and Walk",
+        "description": "Take one person's arm in a walking escort hold that guides them out of a space without pain or injury, whether they are drunk, distressed or merely unwelcome.\n\nThis is guiding, not dragging: it works on a person who resists passively and breaks the moment they fight seriously, which is when the lane's other holds apply. One person, on their feet, on ground they can walk. It does not calm them and gives you no authority they must obey.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Castro / Valcoro restraint practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Castro / Valcoro restraint practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 580
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

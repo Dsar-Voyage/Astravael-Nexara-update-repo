@@ -1,28 +1,36 @@
 {
   "Roadcut Forest": {
-    "x": 7,
-    "y": -14,
-    "name": "Roadcut Forest",
-    "basicInfo": "[Transit · Low] Full canopy covers this cell except where roads have been cut through it, and those run wide toward Windbreak Edgeeast and The Loose Floor with cleared margins either side. Beneath the trees the ground is broken and damp, with streams in the low lines. Traffic keeps to the made routes. The glowing growth is strong in the interior and cut back along the roads, so from above at night the cleared lines show as dark channels through lit forest. The road margins are cleared to a consistent width and kept that way, which makes them legible from above as straight lines in ground that has none.\n\nNothing is built at Roadcut Forest; the forest here is a thing cities lean on rather than a place they own. Foraging is possible for those who know the growth; most do not.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Roadcut Forest",
+    "components": {
+      "Region": {
+        "x": 7,
+        "y": -14,
+        "name": "Roadcut Forest",
+        "basicInfo": "[Transit · Low] Full canopy covers this cell except where roads have been cut through it, and those run wide toward Windbreak Edgeeast and The Loose Floor with cleared margins either side. Beneath the trees the ground is broken and damp, with streams in the low lines. Traffic keeps to the made routes. The glowing growth is strong in the interior and cut back along the roads, so from above at night the cleared lines show as dark channels through lit forest. The road margins are cleared to a consistent width and kept that way, which makes them legible from above as straight lines in ground that has none.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/97f13d3e-e1ec-41c8-96e6-aa3d9e6ff622.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b732d648-c037-4559-ac61-110b59a4a19c.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing is built at Roadcut Forest; the forest here is a thing cities lean on rather than a place they own. Foraging is possible for those who know the growth; most do not.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 383
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

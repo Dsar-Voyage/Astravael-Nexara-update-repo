@@ -1,34 +1,43 @@
 {
   "Genesis Breaker": {
-    "name": "Genesis Breaker",
-    "description": "Condense crimson energy into a single focused point and drive it through an opponent's guard, shield or armor, breaking the defense rather than the body behind it.\n\nArk Genesis developed it outside the House Genesis standard; it is learned only near the top of both the crimson affinity and Genesis combat ladders. Gathering the point takes a committed strike, a read opponent can slip it, and each strike breaks one defense.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Crimson energy and force",
-        "amount": 1
+    "id": "Genesis Breaker",
+    "components": {
+      "Ability": {
+        "name": "Genesis Breaker",
+        "description": "Condense crimson energy into a single focused point and drive it through an opponent's guard, shield or armor, breaking the defense rather than the body behind it.\n\nArk Genesis developed it outside the House Genesis standard; it is learned only near the top of both the crimson affinity and Genesis combat ladders. Gathering the point takes a committed strike, a read opponent can slip it, and each strike breaks one defense.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Crimson energy and force",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Genesis / Orvantis / Zelvaris pressure practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 30
+          },
+          {
+            "type": "characterLevel",
+            "amount": 12
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "trait",
-        "variable": "Genesis / Orvantis / Zelvaris pressure practice",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 30
-      },
-      {
-        "type": "characterLevel",
-        "amount": 12
+      "Template": {},
+      "Order": {
+        "order": 718
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

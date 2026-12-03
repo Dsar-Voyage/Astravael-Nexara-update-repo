@@ -1,15 +1,24 @@
 {
   "Training staff": {
-    "name": "Training staff",
-    "description": "⚪ Common · A weighted practice staff padded at both ends for supervised training. Impact is dulled, weight is educational, and the design ensures nobody gets seriously hurt while learning the basics. [ Training | Common | Academy issue ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 2
+    "id": "Training staff",
+    "components": {
+      "ItemDefinition": {
+        "name": "Training staff",
+        "description": "⚪ Common · A weighted practice staff padded at both ends for supervised training. Impact is dulled, weight is educational, and the design ensures nobody gets seriously hurt while learning the basics. [ Training | Common | Academy issue ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 162
       }
-    ]
+    }
   }
 }

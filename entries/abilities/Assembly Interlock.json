@@ -1,34 +1,43 @@
 {
   "Assembly Interlock": {
-    "name": "Assembly Interlock",
-    "description": "Hold a planned interlocked defense with several consenting allies, each covering another. This is the interlock defense at its height and may be named as such. It never merges, and it does not improvise well.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Assembly Interlock",
+    "components": {
+      "Ability": {
+        "name": "Assembly Interlock",
+        "description": "Hold a planned interlocked defense with several consenting allies, each covering another. This is the interlock defense at its height and may be named as such. It never merges, and it does not improvise well.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Pattern interlock defense",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Group Combat Awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Reshaping",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Pattern interlock defense",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Group Combat Awareness",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Reshaping",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 827
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

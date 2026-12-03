@@ -1,28 +1,36 @@
 {
   "The Ribbed Lanes": {
-    "x": 18,
-    "y": -11,
-    "name": "The Ribbed Lanes",
-    "basicInfo": "[Transit · High] Ribs of rock run north and south through this ground with ash-floored lanes between them, so movement along the grain is easy and movement across it is not. The lanes hold still air and heat. Lane floors are level ash, deep down the middles and thinning to bare rock against the ribs. Grit blown off the tops settles into them constantly and deadens every sound. Rib backs are narrow, hard and continuous, and a walker on one sees the lanes either side and little beyond the next rib. Landing ground is the lane floors, level and soft and rarely wide.\n\nThe fissures and tubes of The Ribbed Lanes give real shade and real drops, and cut across any line of travel. Water is whatever a traveller carried in.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Ribbed Lanes",
+    "components": {
+      "Region": {
+        "x": 18,
+        "y": -11,
+        "name": "The Ribbed Lanes",
+        "basicInfo": "[Transit · High] Ribs of rock run north and south through this ground with ash-floored lanes between them, so movement along the grain is easy and movement across it is not. The lanes hold still air and heat. Lane floors are level ash, deep down the middles and thinning to bare rock against the ribs. Grit blown off the tops settles into them constantly and deadens every sound. Rib backs are narrow, hard and continuous, and a walker on one sees the lanes either side and little beyond the next rib. Landing ground is the lane floors, level and soft and rarely wide.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cd1adf54-3a9b-400d-8ed7-be8d6989baf4.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/52082f6f-f89b-43a5-988d-944fce8e0f66.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The fissures and tubes of The Ribbed Lanes give real shade and real drops, and cut across any line of travel. Water is whatever a traveller carried in.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 176
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

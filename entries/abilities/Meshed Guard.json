@@ -1,24 +1,33 @@
 {
   "Meshed Guard": {
-    "name": "Meshed Guard",
-    "description": "Mesh your guard with one consenting ally so that each of you covers the other's open side through an exchange.\n\nThe scope grew from a single guard to two, and it depends on the ally's actual cooperation and a word or signal between you; it is not a formation and does not make the ally competent. Two people, one shared front. A third person nearby is not included, and if the ally breaks away the guard is yours alone again.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Meshed Guard",
+    "components": {
+      "Ability": {
+        "name": "Meshed Guard",
+        "description": "Mesh your guard with one consenting ally so that each of you covers the other's open side through an exchange.\n\nThe scope grew from a single guard to two, and it depends on the ally's actual cooperation and a word or signal between you; it is not a formation and does not make the ally competent. Two people, one shared front. A third person nearby is not included, and if the ally breaks away the guard is yours alone again.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Dravon disciplined defense",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Dravon disciplined defense",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 637
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

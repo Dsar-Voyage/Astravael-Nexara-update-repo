@@ -1,29 +1,38 @@
 {
   "Called Path": {
-    "name": "Called Path",
-    "description": "Convey a perceived route to others accurately enough for a group to follow it in real time, calling turns, gaps and footing as the user moves ahead or watches from a vantage.\n\nThe perception is Route Mastery's; what grows is the ability to hand it on. The user holds a moving picture of several companions' positions within the mapped space and gives each the next step before they need it, on foot or in flight. It works only with people who can hear or see the user and follow the call; it moves no one, and a companion who cannot make the step still cannot. The map is limited to what the expression senses, so sealed areas stay blank.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Spatial line and route perception",
-        "amount": 1
+    "id": "Called Path",
+    "components": {
+      "Ability": {
+        "name": "Called Path",
+        "description": "Convey a perceived route to others accurately enough for a group to follow it in real time, calling turns, gaps and footing as the user moves ahead or watches from a vantage.\n\nThe perception is Route Mastery's; what grows is the ability to hand it on. The user holds a moving picture of several companions' positions within the mapped space and gives each the next step before they need it, on foot or in flight. It works only with people who can hear or see the user and follow the call; it moves no one, and a companion who cannot make the step still cannot. The map is limited to what the expression senses, so sealed areas stay blank.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Spatial line and route perception",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 363
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

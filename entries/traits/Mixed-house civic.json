@@ -1,51 +1,60 @@
 {
   "Mixed-house civic": {
-    "name": "Mixed-house civic",
-    "description": "a Starian background that preserves heritage from multiple House influences without belonging exclusively to any one. Common in Relstaris and other cities where Houses overlap and intermix. This is not a seventh major House.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Charisma, +1 Awareness, +5 Mediation.",
-    "traitNarrativeEffects": "Mixed-house civic background means growing up at the intersection of multiple House cultures. The character navigates between traditions, understands different Houses' values and customs, and mediates naturally between groups. Present situations where understanding multiple perspectives is an advantage, and where belonging to no single House is both freedom and rootlessness. Explicit alternatives: awareness; Administration => [Creator culture] Mixed-house civic / awareness / K131; awareness; Hospitality => [Creator culture] Mixed-house civic / awareness / K043; intellect; Mediation => [Creator culture] Mixed-house civic / intellect / K039; intellect; Administration => [Creator culture] Mixed-house civic / intellect / K131; intellect; Hospitality => [Creator culture] Mixed-house civic / intellect / K043. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "charisma",
-        "modifier": 1
+    "id": "Mixed-house civic",
+    "components": {
+      "Trait": {
+        "name": "Mixed-house civic",
+        "description": "a Starian background that preserves heritage from multiple House influences without belonging exclusively to any one. Common in Relstaris and other cities where Houses overlap and intermix. This is not a seventh major House.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Charisma, +1 Awareness, +5 Mediation.",
+        "traitNarrativeEffects": "Mixed-house civic background means growing up at the intersection of multiple House cultures. The character navigates between traditions, understands different Houses' values and customs, and mediates naturally between groups. Present situations where understanding multiple perspectives is an advantage, and where belonging to no single House is both freedom and rootlessness. Explicit alternatives: awareness; Administration => [Creator culture] Mixed-house civic / awareness / K131; awareness; Hospitality => [Creator culture] Mixed-house civic / awareness / K043; intellect; Mediation => [Creator culture] Mixed-house civic / intellect / K039; intellect; Administration => [Creator culture] Mixed-house civic / intellect / K131; intellect; Hospitality => [Creator culture] Mixed-house civic / intellect / K043. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          },
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Mediation",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "awareness",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 700
       }
-    ],
-    "skills": [
-      {
-        "skill": "Mediation",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

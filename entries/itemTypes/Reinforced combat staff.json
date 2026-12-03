@@ -1,20 +1,29 @@
 {
   "Reinforced combat staff": {
-    "name": "Reinforced combat staff",
-    "description": "⚪ Common · A hardened alloy staff built for actual combat — weighted for striking, balanced for blocking, and strong enough to take the kind of abuse a wooden staff would not survive. [ Standard | Common | Yalven Forgeworks ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 5
+    "id": "Reinforced combat staff",
+    "components": {
+      "ItemDefinition": {
+        "name": "Reinforced combat staff",
+        "description": "⚪ Common · A hardened alloy staff built for actual combat — weighted for striking, balanced for blocking, and strong enough to take the kind of abuse a wooden staff would not survive. [ Standard | Common | Yalven Forgeworks ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Staff Fighting",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Staff Fighting",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 163
       }
-    ]
+    }
   }
 }

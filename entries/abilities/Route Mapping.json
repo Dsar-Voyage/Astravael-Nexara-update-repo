@@ -1,24 +1,33 @@
 {
   "Route Mapping": {
-    "name": "Route Mapping",
-    "description": "Perceive and hold a complete spatial map of connected routes through a complex structure, updating in real time as paths change. The map is only as accurate as what can be sensed; sealed areas remain blank.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Spatial line and route perception",
-        "amount": 1
+    "id": "Route Mapping",
+    "components": {
+      "Ability": {
+        "name": "Route Mapping",
+        "description": "Perceive and hold a complete spatial map of connected routes through a complex structure, updating in real time as paths change. The map is only as accurate as what can be sensed; sealed areas remain blank.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Spatial line and route perception",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 92
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Account Reconciliation": {
-    "name": "Account Reconciliation",
-    "description": "Reconcile contradictory witness accounts of the same event, separating honest error from deliberate falsehood by where and how the accounts fail to fit the physical evidence.\n\nThe method finds inconsistency, not thoughts: it shows which account cannot be true as told and why, and leaves motive to be established. It needs the accounts and the evidence in hand, and a liar who has seen the evidence can fit their story to it. No reading of faces, no compulsion, no certainty where the evidence is thin.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Account Reconciliation",
+    "components": {
+      "Ability": {
+        "name": "Account Reconciliation",
+        "description": "Reconcile contradictory witness accounts of the same event, separating honest error from deliberate falsehood by where and how the accounts fail to fit the physical evidence.\n\nThe method finds inconsistency, not thoughts: it shows which account cannot be true as told and why, and leaves motive to be established. It needs the accounts and the evidence in hand, and a liar who has seen the evidence can fit their story to it. No reading of faces, no compulsion, no certainty where the evidence is thin.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "JMB_hQHl",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Investigative Method",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Investigation",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Investigative Method",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 554
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

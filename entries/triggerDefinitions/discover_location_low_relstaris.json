@@ -1,37 +1,46 @@
 {
   "discover_location_low_relstaris": {
-    "name": "discover_location_low_relstaris",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Low Relstaris"
+    "id": "discover_location_low_relstaris",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_low_relstaris",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "Low Relstaris",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found Low Relstaris for the first time. Low Relstaris is the lower-city residential hub that exists beneath and between the celebrated districts: older foundations, dense affordable housing, utility corridors and neighbourhoods the capital rarely films. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_low_relstaris",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "Low Relstaris",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_low_relstaris",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_low_relstaris",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 734
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Low Relstaris",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found Low Relstaris for the first time. Low Relstaris is the lower-city residential hub that exists beneath and between the celebrated districts: older foundations, dense affordable housing, utility corridors and neighbourhoods the capital rarely films. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_low_relstaris",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

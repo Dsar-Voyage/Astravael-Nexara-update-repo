@@ -1,0 +1,21 @@
+{
+  "Reservoir Charge": {
+    "id": "Reservoir Charge",
+    "components": {
+      "Resource": {
+        "name": "Reservoir Charge",
+        "initialValue": 0,
+        "maxValue": 0,
+        "rechargeRate": 0,
+        "restRechargeMultiplier": 0,
+        "color": "#f59e0b",
+        "gainPerLevel": 0,
+        "usageInstructions": "### Reservoir Charge\nElyri only; other species have none (their bar stays at 0). Percentage of the equipped external support device's capacity; 100 is that device full, not a universal quantity. Without a real reservoir the bar is irrelevant.\n### Drain when\n- Actual support use and elapsed time under that device's specification; devices differ at the same percentage\n### Do not deduct when\n- A turn passes (no per-turn tax or one-day capacity)\n- Portrait or trait text changes (no refill either)\n- A trip is merely booked; custody decides pack use\n### Recovery\nOnly a recharge, sharing or replacement restores it, recorded once. Nexara, Aethrys and Xeon sustain Elyri; Terra and Chorus planets need external support.\n### Thresholds\nZero is not automatically dormancy or death. At true critical depletion an Elyri goes immobile and emits a distress signal; unrecharged, it dies one year after dormancy (never converted to turns). Recharge repairs no core."
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
+  }
+}

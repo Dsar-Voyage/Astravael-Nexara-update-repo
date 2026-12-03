@@ -1,29 +1,38 @@
 {
   "Field Awareness": {
-    "name": "Field Awareness",
-    "description": "✨ Perceiving active workings nearby. +5 Field Perception, +5 Arcane Detection.",
-    "traitNarrativeEffects": "Trained sensitivity to active workings, residual inscriptions, and latent fields in the immediate environment.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Field Perception",
-        "modifier": 5
+    "id": "Field Awareness",
+    "components": {
+      "Trait": {
+        "name": "Field Awareness",
+        "description": "✨ Perceiving active workings nearby. +5 Field Perception, +5 Arcane Detection.",
+        "traitNarrativeEffects": "Trained sensitivity to active workings, residual inscriptions, and latent fields in the immediate environment.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Field Perception",
+            "modifier": 5
+          },
+          {
+            "skill": "Arcane Detection",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "skill": "Arcane Detection",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1728
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 30
-      }
-    ]
+    }
   }
 }

@@ -1,41 +1,50 @@
 {
   "npc_regard_varessa_volen_help": {
-    "name": "npc_regard_varessa_volen_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bVaressa\\b"
+    "id": "npc_regard_varessa_volen_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_varessa_volen_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bVaressa\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just done something personally meaningful for Varessa Volen — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Varessa Volen set — and Varessa Volen knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Volen Firebreak Garrison"
+          },
+          {
+            "type": "npc-relationship",
+            "npc": "Varessa Volen",
+            "operator": "lessThanOrEqual",
+            "value": 78
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Varessa Volen",
+            "operator": "add",
+            "value": 2
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just done something personally meaningful for Varessa Volen — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Varessa Volen set — and Varessa Volen knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Volen Firebreak Garrison"
-      },
-      {
-        "type": "npc-relationship",
-        "npc": "Varessa Volen",
-        "operator": "lessThanOrEqual",
-        "value": 78
+      "Template": {},
+      "Order": {
+        "order": 725
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Varessa Volen",
-        "operator": "add",
-        "value": 2
-      }
-    ]
+    }
   }
 }

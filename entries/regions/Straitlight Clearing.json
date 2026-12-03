@@ -1,28 +1,36 @@
 {
   "Straitlight Clearing": {
-    "x": 8,
-    "y": -14,
-    "name": "Straitlight Clearing",
-    "basicInfo": "[Transit · Low] Between the standing forest and the water east, the ground opens into stony clearings the canopy has not closed over. Radiant Strait throws a hard brightness into the eastern part of the frame through the day. Foot tracks run south toward Verdant Coast over easy gradients. Pale growth rings the clearings where the shade begins and stops short of the open stone, so the lit edges hold their shape after dark. The clearings are floored with loose stone over firm ground and take a landing cleanly, which is unusual anywhere in this forest. Between them the canopy closes and the light drops at once.\n\nCover at Straitlight Clearing is total below the canopy and useless above it. The forest hides a camp well and a fire badly.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Straitlight Clearing",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -14,
+        "name": "Straitlight Clearing",
+        "basicInfo": "[Transit · Low] Between the standing forest and the water east, the ground opens into stony clearings the canopy has not closed over. Radiant Strait throws a hard brightness into the eastern part of the frame through the day. Foot tracks run south toward Verdant Coast over easy gradients. Pale growth rings the clearings where the shade begins and stops short of the open stone, so the lit edges hold their shape after dark. The clearings are floored with loose stone over firm ground and take a landing cleanly, which is unusual anywhere in this forest. Between them the canopy closes and the light drops at once.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ea47345-caf6-4ad8-92cc-9aeaae011b2e.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/46cf1687-babb-4c07-aeea-777d1f1581b1.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Cover at Straitlight Clearing is total below the canopy and useless above it. The forest hides a camp well and a fire badly.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 214
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

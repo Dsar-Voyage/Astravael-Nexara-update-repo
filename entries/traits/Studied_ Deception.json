@@ -1,22 +1,31 @@
 {
   "Studied: Deception": {
-    "name": "Studied: Deception",
-    "description": "Prior study of misleading others through false statements, misdirection, or concealed intentions while appearing credible.\n\nUseful for undercover work, bluffing, protecting secrets, and navigating situations where honesty is dangerous. Grants Deception +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Deception before the story begins — prior training in misleading others through false statements, misdirection, or concealed intentions while appearing credible. The +15 Deception bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Deception",
-        "modifier": 15
+    "id": "Studied: Deception",
+    "components": {
+      "Trait": {
+        "name": "Studied: Deception",
+        "description": "Prior study of misleading others through false statements, misdirection, or concealed intentions while appearing credible.\n\nUseful for undercover work, bluffing, protecting secrets, and navigating situations where honesty is dangerous. Grants Deception +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Deception before the story begins — prior training in misleading others through false statements, misdirection, or concealed intentions while appearing credible. The +15 Deception bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Deception",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1226
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Blur Step": {
-    "name": "Blur Step",
-    "description": "Combine practised dexterity with evasive movement to reposition and act in the same motion, making it difficult for opponents to track or predict Rivani movement. Speed is biological, not supernatural.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Rivani",
-        "amount": 1
+    "id": "Blur Step",
+    "components": {
+      "Ability": {
+        "name": "Blur Step",
+        "description": "Combine practised dexterity with evasive movement to reposition and act in the same motion, making it difficult for opponents to track or predict Rivani movement. Speed is biological, not supernatural.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "OZ1CqgAI",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Fine Handling",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Fine Handling",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 188
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

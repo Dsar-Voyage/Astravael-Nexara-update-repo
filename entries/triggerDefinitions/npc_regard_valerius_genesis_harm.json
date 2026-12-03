@@ -1,35 +1,44 @@
 {
   "npc_regard_valerius_genesis_harm": {
-    "name": "npc_regard_valerius_genesis_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bValerius\\b"
+    "id": "npc_regard_valerius_genesis_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_valerius_genesis_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bValerius\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just wronged Valerius Genesis — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Valerius Genesis knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Public Protection District"
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Valerius Genesis",
+            "operator": "subtract",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just wronged Valerius Genesis — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Valerius Genesis knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Public Protection District"
+      "Template": {},
+      "Order": {
+        "order": 724
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Valerius Genesis",
-        "operator": "subtract",
-        "value": 3
-      }
-    ]
+    }
   }
 }

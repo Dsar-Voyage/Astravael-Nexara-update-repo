@@ -1,29 +1,38 @@
 {
   "Regenerative Working": {
-    "name": "Regenerative Working",
-    "description": "Sustain a healing working that actively repairs tissue rather than merely stabilizing, accelerating natural recovery under controlled conditions. Cannot replace surgery or restore what is fully destroyed.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Healing and stabilization",
-        "amount": 1
+    "id": "Regenerative Working",
+    "components": {
+      "Ability": {
+        "name": "Regenerative Working",
+        "description": "Sustain a healing working that actively repairs tissue rather than merely stabilizing, accelerating natural recovery under controlled conditions. Cannot replace surgery or restore what is fully destroyed.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Healing and stabilization",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Healing",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Healing",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 133
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

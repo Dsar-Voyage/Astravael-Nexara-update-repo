@@ -1,29 +1,38 @@
 {
   "Civic neighborhood": {
-    "name": "Civic neighborhood",
-    "description": "you grew up in a community-oriented setting: shared errands, familiar neighbours and everyday social routines. You learned to read people, mediate small disputes and keep a household running smoothly.\n\nThis is your raised background, separate from your faction or current life. The skills you picked up are social and practical, not professional.\n\n📊 Default bonuses: +1 Charisma; +5 Hospitality, +5 Mediation.",
-    "traitNarrativeEffects": "The character grew up surrounded by neighbours and community routines. They know how to navigate casual social situations, introduce themselves comfortably and read the mood of a room. Small-scale mediation and hospitality come naturally — they have hosted guests, settled minor disagreements and organised shared events. Their social instincts are practical, not political. They default to neighbourly trust but recognise when someone does not fit the local pattern.",
-    "attributes": [
-      {
-        "attribute": "charisma",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Hospitality",
-        "modifier": 5
+    "id": "Civic neighborhood",
+    "components": {
+      "Trait": {
+        "name": "Civic neighborhood",
+        "description": "you grew up in a community-oriented setting: shared errands, familiar neighbours and everyday social routines. You learned to read people, mediate small disputes and keep a household running smoothly.\n\nThis is your raised background, separate from your faction or current life. The skills you picked up are social and practical, not professional.\n\n📊 Default bonuses: +1 Charisma; +5 Hospitality, +5 Mediation.",
+        "traitNarrativeEffects": "The character grew up surrounded by neighbours and community routines. They know how to navigate casual social situations, introduce themselves comfortably and read the mood of a room. Small-scale mediation and hospitality come naturally — they have hosted guests, settled minor disagreements and organised shared events. Their social instincts are practical, not political. They default to neighbourly trust but recognise when someone does not fit the local pattern.",
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Hospitality",
+            "modifier": 5
+          },
+          {
+            "skill": "Mediation",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Mediation",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1393
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

@@ -1,32 +1,41 @@
 {
   "gate_route_dustfall_to_relstaris": {
-    "name": "gate_route_dustfall_to_relstaris",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "gate.dustfall",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "gate_route_dustfall_to_relstaris",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gate_route_dustfall_to_relstaris",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "gate.dustfall",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "gate.relstaris",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "route.dustfall_relstaris",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "A new Lunar Gate route is now available: Dustfall ↔ Relstaris. The player has visited both gates and can now fast travel between these cities when at either gate location."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "gate.relstaris",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 397
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "route.dustfall_relstaris",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "A new Lunar Gate route is now available: Dustfall ↔ Relstaris. The player has visited both gates and can now fast travel between these cities when at either gate location."
-      }
-    ]
+    }
   }
 }

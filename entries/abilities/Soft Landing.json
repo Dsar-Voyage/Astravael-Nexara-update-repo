@@ -1,24 +1,33 @@
 {
   "Soft Landing": {
-    "name": "Soft Landing",
-    "description": "Bleed momentum from the user's own body at the moment of landing, so a drop, a hard flight arrival or a stumble ends with far less force through the legs and spine.\n\nGentle Catch worked on a caught object; this applies the same softening to the user's own mass. It shortens a fall's consequence, not its height: a long drop still hurts, and one taken without warning still lands badly. It softens nothing else in the scene, does not slow a fall in the air and cannot be spent on someone else. Timing matters; the working must be set before contact, and a landing on a surface that gives way still gives way.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Momentum softening",
-        "amount": 1
+    "id": "Soft Landing",
+    "components": {
+      "Ability": {
+        "name": "Soft Landing",
+        "description": "Bleed momentum from the user's own body at the moment of landing, so a drop, a hard flight arrival or a stumble ends with far less force through the legs and spine.\n\nGentle Catch worked on a caught object; this applies the same softening to the user's own mass. It shortens a fall's consequence, not its height: a long drop still hurts, and one taken without warning still lands badly. It softens nothing else in the scene, does not slow a fall in the air and cannot be spent on someone else. Timing matters; the working must be set before contact, and a landing on a surface that gives way still gives way.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Momentum softening",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 341
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Layer Separation": {
-    "name": "Layer Separation",
-    "description": "Separate stacked or overlapping workings in a dense place, such as a warded, sealed and route-marked doorway, and read each one in turn without disturbing the others.\n\nExpert channelling holds the survey steady long enough to peel the layers apart, where earlier survey saw only a blur. Each layer read is paid for separately, so a many-layered site pushes the practitioner from fatigue into strain, and a layer that is dormant or made to hide stays hidden until it acts. The practitioner still needs to be present and undisturbed; nothing is seen at distance or into the past.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Layer Separation",
+    "components": {
+      "Ability": {
+        "name": "Layer Separation",
+        "description": "Separate stacked or overlapping workings in a dense place, such as a warded, sealed and route-marked doorway, and read each one in turn without disturbing the others.\n\nExpert channelling holds the survey steady long enough to peel the layers apart, where earlier survey saw only a blur. Each layer read is paid for separately, so a many-layered site pushes the practitioner from fatigue into strain, and a layer that is dormant or made to hide stays hidden until it acts. The practitioner still needs to be present and undisturbed; nothing is seen at distance or into the past.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Detection",
+            "amount": 20
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 20
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Detection",
-        "amount": 20
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 507
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

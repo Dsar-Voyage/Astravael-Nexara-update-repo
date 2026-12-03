@@ -1,15 +1,24 @@
 {
   "Courier Running": {
-    "name": "Courier Running",
-    "description": "Run a district or a route fast and arrive able to speak: pacing, knowing the cut-throughs, the hour when the market thins. Speed is bounded by legs and load; it is not pursuit-proof, and a runner carrying more than a satchel is a walker.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Running",
-        "amount": 20
+    "id": "Courier Running",
+    "components": {
+      "Ability": {
+        "name": "Courier Running",
+        "description": "Run a district or a route fast and arrive able to speak: pacing, knowing the cut-throughs, the hour when the market thins. Speed is bounded by legs and load; it is not pursuit-proof, and a runner carrying more than a satchel is a walker.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Running",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 706
       }
-    ]
+    }
   }
 }

@@ -1,28 +1,37 @@
 {
   "Studied: Augmentation": {
-    "name": "Studied: Augmentation",
-    "description": "Prior study of installing, calibrating, and maintaining body augmentations — cybernetic implants, prosthetic interfaces, and bio-mechanical systems.\n\nUseful for enhancing physical capability, replacing lost function, and maintaining augmented individuals. Grants Augmentation +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Augmentation before the story begins — prior training in installing, calibrating, and maintaining body augmentations — cybernetic implants, prosthetic interfaces, and bio-mechanical systems. The +15 Augmentation bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Augmentation",
-        "modifier": 15
+    "id": "Studied: Augmentation",
+    "components": {
+      "Trait": {
+        "name": "Studied: Augmentation",
+        "description": "Prior study of installing, calibrating, and maintaining body augmentations — cybernetic implants, prosthetic interfaces, and bio-mechanical systems.\n\nUseful for enhancing physical capability, replacing lost function, and maintaining augmented individuals. Grants Augmentation +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Augmentation before the story begins — prior training in installing, calibrating, and maintaining body augmentations — cybernetic implants, prosthetic interfaces, and bio-mechanical systems. The +15 Augmentation bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Augmentation",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian",
+          "Zencadian — Vigil",
+          "Human — Xeon",
+          "Human — orbital/station"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1289
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian",
-      "Zencadian — Vigil",
-      "Human — Xeon",
-      "Human — orbital/station"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

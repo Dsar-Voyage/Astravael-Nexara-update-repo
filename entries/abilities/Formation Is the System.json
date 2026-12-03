@@ -1,34 +1,43 @@
 {
   "Formation Is the System": {
-    "name": "Formation Is the System",
-    "description": "Run your owned drones and trained allies as one defensive formation, each covering another, so the whole holds where any single part would fail. This is Contair doctrine and may be named as such. It needs the actual drones and people; without them there is only your own guard.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Formation Is the System",
+    "components": {
+      "Ability": {
+        "name": "Formation Is the System",
+        "description": "Run your owned drones and trained allies as one defensive formation, each covering another, so the whole holds where any single part would fail. This is Contair doctrine and may be named as such. It needs the actual drones and people; without them there is only your own guard.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Contair technical guard",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Group Combat Awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Drone Coordination",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Contair technical guard",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Group Combat Awareness",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Drone Coordination",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 749
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

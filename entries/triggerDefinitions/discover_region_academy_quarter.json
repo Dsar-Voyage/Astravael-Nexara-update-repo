@@ -1,37 +1,46 @@
 {
   "discover_region_academy_quarter": {
-    "name": "discover_region_academy_quarter",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-region",
-        "operator": "equals",
-        "value": "Academy Quarter"
+    "id": "discover_region_academy_quarter",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_region_academy_quarter",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-region",
+            "operator": "equals",
+            "value": "Academy Quarter"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.discover_region_academy_quarter",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Academy Quarter",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "The player has entered Academy Quarter for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Relstaris."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.discover_region_academy_quarter",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_region_academy_quarter",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 195
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Academy Quarter",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has entered Academy Quarter for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Relstaris."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_region_academy_quarter",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

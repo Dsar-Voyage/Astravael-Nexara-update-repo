@@ -1,9 +1,18 @@
 {
   "Channeling": {
-    "name": "Channeling",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: shaping an already learned external working while paying its real Vitality cost, including its shape, duration, intensity and safe release. Not: preparing a working in a medium, which is Inscription. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Channeling",
+    "components": {
+      "Skill": {
+        "name": "Channeling",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: shaping an already learned external working while paying its real Vitality cost, including its shape, duration, intensity and safe release. Not: preparing a working in a medium, which is Inscription. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 165
+      }
+    }
   }
 }

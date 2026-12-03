@@ -1,22 +1,31 @@
 {
   "Studied: Dyeing": {
-    "name": "Studied: Dyeing",
-    "description": "Prior study of coloring textiles, leather, and other materials using pigments, mordants, and controlled application techniques.\n\nUseful for fabric finishing, artistic work, camouflage preparation, and cultural craft production. Grants Dyeing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Dyeing before the story begins — prior training in coloring textiles, leather, and other materials using pigments, mordants, and controlled application techniques. The +15 Dyeing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Dyeing",
-        "modifier": 15
+    "id": "Studied: Dyeing",
+    "components": {
+      "Trait": {
+        "name": "Studied: Dyeing",
+        "description": "Prior study of coloring textiles, leather, and other materials using pigments, mordants, and controlled application techniques.\n\nUseful for fabric finishing, artistic work, camouflage preparation, and cultural craft production. Grants Dyeing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Dyeing before the story begins — prior training in coloring textiles, leather, and other materials using pigments, mordants, and controlled application techniques. The +15 Dyeing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Dyeing",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1251
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

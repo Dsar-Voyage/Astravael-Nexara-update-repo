@@ -1,24 +1,33 @@
 {
   "Emergency Weld": {
-    "name": "Emergency Weld",
-    "description": "Bond or repair a structural failure under active stress — holding a failing joint, sealing a breach, stabilizing a fracture in real time. The repair holds under the conditions it was made; it is not permanent.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Joining and structural stabilization",
-        "amount": 1
+    "id": "Emergency Weld",
+    "components": {
+      "Ability": {
+        "name": "Emergency Weld",
+        "description": "Bond or repair a structural failure under active stress — holding a failing joint, sealing a breach, stabilizing a fracture in real time. The repair holds under the conditions it was made; it is not permanent.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Joining and structural stabilization",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 100
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

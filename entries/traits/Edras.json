@@ -1,51 +1,60 @@
 {
   "Edras": {
-    "name": "Edras",
-    "description": "a conquered textile and fibre-working family associated with Dustfall. Surviving work includes clothing, straps, flexible armour seams and household textiles. The conquest belongs to Dravon's absorption of smaller lineages.\n\nNo fabricated institution. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Awareness, +5 Inspection.",
-    "traitNarrativeEffects": "House Edras formative background means growing up in a displaced, conquered family that maintains its craft. The character knows textile work, understands material quality by touch and carries the resilience of a family that survived absorption. Present situations involving craft skill, material inspection and the quiet dignity of maintaining identity under pressure. Explicit alternatives: awareness; Housekeeping => [Creator culture] Edras / awareness / K042; awareness; Bargaining => [Creator culture] Edras / awareness / K029; charisma; Inspection => [Creator culture] Edras / charisma / K077; charisma; Housekeeping => [Creator culture] Edras / charisma / K042; charisma; Bargaining => [Creator culture] Edras / charisma / K029. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "resolve",
-        "modifier": 1
+    "id": "Edras",
+    "components": {
+      "Trait": {
+        "name": "Edras",
+        "description": "a conquered textile and fibre-working family associated with Dustfall. Surviving work includes clothing, straps, flexible armour seams and household textiles. The conquest belongs to Dravon's absorption of smaller lineages.\n\nNo fabricated institution. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Awareness, +5 Inspection.",
+        "traitNarrativeEffects": "House Edras formative background means growing up in a displaced, conquered family that maintains its craft. The character knows textile work, understands material quality by touch and carries the resilience of a family that survived absorption. Present situations involving craft skill, material inspection and the quiet dignity of maintaining identity under pressure. Explicit alternatives: awareness; Housekeeping => [Creator culture] Edras / awareness / K042; awareness; Bargaining => [Creator culture] Edras / awareness / K029; charisma; Inspection => [Creator culture] Edras / charisma / K077; charisma; Housekeeping => [Creator culture] Edras / charisma / K042; charisma; Bargaining => [Creator culture] Edras / charisma / K029. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "resolve",
+            "modifier": 1
+          },
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Inspection",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "awareness",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 699
       }
-    ],
-    "skills": [
-      {
-        "skill": "Inspection",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

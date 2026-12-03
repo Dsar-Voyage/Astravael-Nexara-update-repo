@@ -1,25 +1,20 @@
 {
   "Maker's Reach": {
-    "name": "Maker's Reach",
-    "region": "Hundred Houses",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The production, repair, design and small-industry district where Relstaris builds and fixes much of what it consumes, from civic infrastructure to clothing to kitchen systems. Less prestigious than Academy research and far less controlled than Vexorath engineering, its strength is practical work done to real deadlines by independent specialists and minor-house crafts. Busy, noisy, inventive and physically grounded. The district is built low and heavy in soot-darkened stone and plate over an older star-metal frame, its workshop rows running under gantries that were hung for a different trade entirely, with reused conduit carrying power to benches that were never in any original plan. Colour comes from the shutters: every unit is painted by whoever holds it, and the rows change palette from one frontage to the next. Corelight reaches the yards in a broad wash and sets the working day, the foundry and repair crews starting before it reaches full daytime intensity and the quieter benches working on through the evening shift, with heavy draws scheduled into the maintenance window. Materials, bench rent, certification and tool hire all cost money, and the district's oldest argument is over who pays for the parts when a repair goes wrong.",
-    "hiddenInfo": "The district solves problems the prestigious institutions have failed at, and resents having to say so politely. A civic repair crew here has just fixed something the research campus modelled incorrectly for two cycles, and neither side is handling the credit well. Counterfeit certification is the district's live scandal: forged Contair-standard marks have appeared on locally made components, and the Standards Office is working out whether the source is a workshop or an inspector. A prototype abandoned in the salvage yard has turned out to be valuable to people who do not shop in the Prototype Market, and its inventor has started being approached in the street. Redevelopment pressure is rising on the older workshop rows, with construction contracts already drafted for housing that would displace whole families of makers. An apprentice and a master are in open dispute over whose design a successful piece actually was, and the Under-the-Table Repair Door has relocated again, one step ahead of an inspection it knows the schedule of.",
-    "areas": {
-      "Independent Workshop Rows": {
-        "description": "Rows of open-fronted workshops making tools, furniture, equipment, clothing and custom fabrication to order, each with its own bench, its own smell and its own regulars. Commissions are agreed by handshake and drawing. Most makers here have worked the same unit for decades. The rows are narrow and continuous, shutters folded back through the working day so that the whole street is one long workshop, floors laid in plate where the heavy trades sit and worn stone where they do not. Units are leased from the district and the leases pass between makers more often than through the office. Prices are quoted against materials and hours. The drawing boards propped at the front of each unit carry the current commissions in pencil, and customers read their neighbours' as a matter of course.",
-        "paths": [
-          "Civic Repair Yards",
-          "Textile and Garment Court",
-          "Prototype Market",
-          "Apprentice Work Court",
-          "Quiet Inventor Rooms"
-        ],
+    "id": "Maker's Reach",
+    "components": {
+      "Location": {
+        "name": "Maker's Reach",
+        "region": "Hundred Houses",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Maker's Reach is the production, repair, design, and small-industry district where Relstaris builds and fixes much of what it consumes, from civic infrastructure and kitchen systems to clothing. Less prestigious than Academy research and far less controlled than Vexorath engineering, its strength lies in practical work done to real deadlines by independent specialists and minor-house crafts. The district is busy, noisy, inventive, and physically grounded, built low and heavy in soot-darkened stone and plate over an older star-metal frame. Its workshop rows run beneath gantries that were hung for a different trade entirely, with reused conduit carrying power to benches that never appeared in any original plan. Color comes from the shutters: every unit is painted by whoever holds it, and the rows change palette from one frontage to the next. Corelight reaches the yards in a broad wash and sets the working day. The foundry and repair crews start before it reaches full daytime intensity, while the quieter benches work on through the evening shift. Heavy power draws are scheduled into the maintenance window. Materials, bench rent, certification, and tool hire all cost money, and the district's oldest argument is over who pays for the parts when a repair goes wrong.",
+        "hiddenInfo": "Maker's Reach solves problems that prestigious institutions have failed at, and its makers resent having to say so politely. A civic repair crew here has just fixed something that the research campus modeled incorrectly for two cycles, and neither side is handling the question of credit well. Meanwhile, counterfeit certification is the district's live scandal: forged Contair-standard marks have appeared on locally made components, and the Standards Office is trying to determine whether the source is a workshop or an inspector. A prototype abandoned in the salvage yard has turned out to be valuable to people who do not shop in the Prototype Market, and its inventor has started being approached in the street. At the same time, redevelopment pressure is rising along the older workshop rows, with construction contracts already drafted for housing that would displace whole families of makers. An apprentice and a master are in open dispute over whose design a successful piece actually was, and the Under-the-Table Repair Door has relocated yet again, staying one step ahead of an inspection whose schedule it already knows.",
+        "x": -125,
+        "y": 40,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8ebd33e-2c07-4f74-816a-5fa4cd7f1cc9.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/53557f4f-195a-4adc-976b-0f486d2036ff.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,293 +23,28 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Independent Workshop Rows": true,
+          "Civic Repair Yards": true,
+          "Star-Metal Foundry Hall": true,
+          "Textile and Garment Court": true,
+          "Food Systems Workshop": true,
+          "Flight Equipment Bay": true,
+          "Contair Standards Office": true,
+          "Prototype Market": true,
+          "Apprentice Work Court": true,
+          "Failed Design Salvage Yard": true,
+          "Construction Contract Office": true,
+          "Emergency Fabrication Floor": true,
+          "Quiet Inventor Rooms": true,
+          "Under-the-Table Repair Door": true
         }
       },
-      "Civic Repair Yards": {
-        "description": "Public infrastructure and emergency repair staged from open yards stacked with conduit, panel and transit components. Crews roll out at any hour to failures across the city. The yard foreperson's judgement about what can wait is effectively municipal policy. The yards are open plate aprons behind heavy gates, racked with salvaged and new stock in equal measure, lit hard at every hour because the work does not observe the Corelight. Crews are civic staff on rotating shifts and are dispatched from a board in the yard office. Materials are drawn against a job number and accounted for afterward. The chalk board by the gate lists the open faults across the city, and the order in which the foreperson rewrites it in the morning is watched closely by anyone who has been waiting.",
-        "paths": [
-          "Independent Workshop Rows",
-          "Star-Metal Foundry Hall",
-          "Emergency Fabrication Floor",
-          "Construction Contract Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8abc0ac8-94fe-4e0d-9a29-5346b4f15102.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Star-Metal Foundry Hall": {
-        "description": "Controlled shaping and structural work in star-metal, done behind heat shielding in a hall that glows through its roof vents at night. Output goes into buildings, bridges and civic frames. The foundry crews are among the best-paid and most closely regulated workers in the district. The hall is a single tall volume with shielded bays along one side and a moving gantry overhead, its floor plate replaced in sections and its walls dark with decades of work. Draws are scheduled and licensed, and the heavy ones are taken in the maintenance window when the supply is steadiest. Nobody enters the bay floor without clearance and gear. The shift bell at the end of the hall is old enough that it was inherited with the building, and the crews still work to it rather than to any posted clock.",
-        "paths": [
-          "Civic Repair Yards",
-          "Flight Equipment Bay",
-          "Contair Standards Office",
-          "Emergency Fabrication Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5fea327f-8684-43f8-84d8-4cb9b491c6a9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Textile and Garment Court": {
-        "description": "House fashion, professional clothing, performance costume and straightforward repair, made in a bright court of cutting tables and pattern displays. Commissions arrive from compounds and conservatories alike. A torn formal coat can be saved here in an afternoon, at a price. The court is glazed along its upper wall so the light falls evenly on the cutting tables, the floor swept constantly and the air full of the particular quiet of people concentrating. Work is priced by the piece and rush work is priced higher, openly. Fittings are held behind curtains at the back and the schedule for them is the court's most contested document. The rail of finished commissions by the door is covered against dust, and each piece carries a ticket with a name and a collection date.",
-        "paths": [
-          "Independent Workshop Rows",
-          "Prototype Market",
-          "Apprentice Work Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/afcd9779-2577-4fa4-b4dc-0871e3b0eda4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Food Systems Workshop": {
-        "description": "Kitchens, preservation systems, market equipment and restaurant design, built and tested by people who consult working chefs before drawing anything. Installations go into venues across the capital. The workshop keeps a functioning kitchen purely to break its own products in. The building is part fabrication floor and part test kitchen, tiled where it needs to be and plated where it does not, with extraction running through ducting that has been extended by three different owners. Designs are quoted, built and installed under contract, with maintenance sold separately and taken up by most buyers. Chefs come in to argue with the drawings. The test kitchen's equipment is visibly abused, and the workshop shows it to clients on purpose rather than tidying it away before a visit.",
-        "paths": [
-          "Prototype Market",
-          "Emergency Fabrication Floor",
-          "Construction Contract Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c985e85b-95da-44ca-9272-1a5efa85f034.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Flight Equipment Bay": {
-        "description": "Civilian movement gear built, fitted and maintained in a bay with a test lane running out over the terraces. Safety checks are mandatory and logged. Couriers and daily commuters queue here on the same mornings and complain about each other cheerfully. The bay is open-fronted onto the lane, racked with gear along both walls and fitted with a bench where every item is checked before it leaves. Fitting is charged, checks are charged, and the log entry is free and compulsory. The test lane is netted and marked with the same symbols used on the city's public corridors. The board above the bench lists the items currently withdrawn from service by type, and the couriers read it before they read anything else in the room.",
-        "paths": [
-          "Star-Metal Foundry Hall",
-          "Contair Standards Office",
-          "Failed Design Salvage Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e13376d2-ace1-4935-a103-d676ff9ca3a6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Contair Standards Office": {
-        "description": "Verification for any system claiming technical compatibility, issuing or refusing the marks that let a component be sold legally. Inspectors visit workshops unannounced. Their refusals are quietly the reason most of what this district builds can be trusted. The office is a plain civic-standard suite with a counter, a test bay and a records room, finished in grey and deliberately unlike every workshop around it. Submissions are logged, charged and examined in the order they arrive. Inspectors are rotated between rows so that no maker deals with the same one repeatedly. The mark itself is struck rather than printed, and the office keeps the retired dies locked in the records room where the inspectors can point at them during an argument about forgery.",
-        "paths": [
-          "Star-Metal Foundry Hall",
-          "Flight Equipment Bay",
-          "Prototype Market",
-          "Under-the-Table Repair Door"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0c88632c-ff39-4bdf-be29-6b7e25f0ddcd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Prototype Market": {
-        "description": "Small creators sell early designs directly to the public from portable stalls, with the maker standing behind every piece explaining what it does not yet do. Buyers accept the risk knowingly. Several now-standard civic tools were first sold from this pavement. The market runs along a widened stretch of pavement under a run of gantries, stalls set out at posted hours and packed away at the close, with pitch fees charged by the day. Sellers must state what is untested and most of them enjoy doing it. Buyers get a written note of what the maker will and will not stand behind. The pitch nearest the corner is the most valuable and is allocated by a rota that the market's sellers administer themselves, with predictable results.",
-        "paths": [
-          "Independent Workshop Rows",
-          "Textile and Garment Court",
-          "Food Systems Workshop",
-          "Contair Standards Office",
-          "Failed Design Salvage Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5abfc181-fae4-4757-a471-dcb765a2aa71.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Apprentice Work Court": {
-        "description": "Practical education outside the Academy, where apprentices learn on real commissions with real consequences and a master watching the first hundred mistakes. Places are contested. Graduates of this court often out-earn Academy-trained peers within a few years. The court is a shared floor of benches under a high roof, with each master's group working its own corner and the whole of it visible from a walkway above. Placements are registered through the Open Contract Hall and the terms are recorded. Apprentices are paid a little and charged for materials they ruin, which is an education in itself. The offcut bin at the centre of the floor is picked over daily, and the rule that anything in it belongs to whoever reaches it first is enforced with some vigour.",
-        "paths": [
-          "Independent Workshop Rows",
-          "Textile and Garment Court",
-          "Quiet Inventor Rooms",
-          "Failed Design Salvage Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f9bc3254-c042-4267-9602-5ef800fc3359.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Failed Design Salvage Yard": {
-        "description": "Useful parts and harder lessons pulled from unsuccessful work, sorted into bins anyone may search for a small fee. Students, makers and scavengers pick through it daily. Occasionally something in here turns out to have been abandoned too early. The yard is an open plate lot behind a mesh fence, its bins ranked by material rather than by origin and its aisles muddy with metal dust. The fee is paid at a hut by the gate and buys a full day of searching. Anything taken is weighed and recorded, which is how the yard keeps track of what leaves. The bin at the back that nobody has sorted in years is the one experienced searchers go through first, and they do not advertise the fact.",
-        "paths": [
-          "Flight Equipment Bay",
-          "Prototype Market",
-          "Apprentice Work Court",
-          "Under-the-Table Repair Door"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c412ad9-8ec4-4008-b7ed-5fa829b666d6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Construction Contract Office": {
-        "description": "District growth, housing and public works contracted from an office whose noticeboard decides which streets change next. Residents attend the postings in numbers. Redevelopment disputes start here long before anything is built or demolished. The office is a plain frontage with a public room at the front and drawing offices behind, its noticeboard glazed and lockable and mounted where a crowd can gather without blocking the lane. Contracts are advertised, tendered and awarded in public sessions. Objections are received in writing and have a stated period in which they must be made. The board's glazing was fitted after the notices were repeatedly removed, and the office has never said by whom.",
-        "paths": [
-          "Civic Repair Yards",
-          "Food Systems Workshop",
-          "Emergency Fabrication Floor",
-          "Quiet Inventor Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1df8282-766a-44cb-8acf-18cd16600f69.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Fabrication Floor": {
-        "description": "A standing capacity activated during shortages and city crises, idle and fully equipped the rest of the time. When it runs, the district works in shifts around the clock. Its output during the last supply collapse is still cited in Republic briefings. The floor is a large clear hall with machinery held under covers, its power fed through heavy conduit tapped from the district's oldest supply and tested monthly whether or not anything is running. Activation is authorized by the district and paid for afterward, which is an argument deferred rather than avoided. Crews are drawn from the workshop rows on a standing list. The covers are removed and replaced as part of the test, and the crews who do it treat the ritual with more respect than they admit.",
-        "paths": [
-          "Civic Repair Yards",
-          "Star-Metal Foundry Hall",
-          "Food Systems Workshop",
-          "Construction Contract Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9da7b8f5-a461-4972-878c-ca6ca2b21c18.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quiet Inventor Rooms": {
-        "description": "Affordable rented workspaces, small and private, let by the month to people working on something they are not ready to show. Some rooms stay occupied for years. The corridor rule is that nobody asks what is behind a closed door. The rooms run off a plain internal corridor with a shared power point at each end and no windows onto the lane, which is exactly why they let so quickly. Rent is modest, paid monthly, and includes nothing beyond the space and the supply. Tenants sign for their own waste and their own insurance. The corridor noticeboard carries only practical notices about the power and the water, and any attempt to use it for anything else is quietly removed overnight.",
-        "paths": [
-          "Independent Workshop Rows",
-          "Apprentice Work Court",
-          "Construction Contract Office",
-          "Under-the-Table Repair Door"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d99c65ed-b4b0-4a5b-925c-3abbf0880c98.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Under-the-Table Repair Door": {
-        "description": "An unlicensed modification business that relocates the moment it is inspected, currently trading behind a different frontage two streets from the last one. The work is fast, cheap and uncertified. Its customers include people who cannot explain what they need repaired. The current premises are a single deep unit with the shutter half down through the working day and a bench visible from the lane only if somebody is looking for it. Payment is taken on completion and no record is kept beyond what the customer takes away. The tools are good and the operator is genuinely skilled. The previous frontages are still identifiable along the row by the bolt holes where a sign used to hang, and the district's makers can point out every one of them.",
-        "paths": [
-          "Contair Standards Office",
-          "Failed Design Salvage Yard",
-          "Quiet Inventor Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9801f0f2-64f2-476e-ab5b-a619f3fcbce8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 73
       }
-    },
-    "x": -125,
-    "y": 40,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1dac9052-5da4-4993-a7a2-2156f840aedb.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

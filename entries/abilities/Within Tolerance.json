@@ -1,24 +1,33 @@
 {
   "Within Tolerance": {
-    "name": "Within Tolerance",
-    "description": "Push your augments to their tested limit and no further, keeping them working through a fight. It avoids burnout; it adds no strength the augment lacks.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Within Tolerance",
+    "components": {
+      "Ability": {
+        "name": "Within Tolerance",
+        "description": "Push your augments to their tested limit and no further, keeping them working through a fight. It avoids burnout; it adds no strength the augment lacks.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Vanguard breach practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Vanguard breach practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 794
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

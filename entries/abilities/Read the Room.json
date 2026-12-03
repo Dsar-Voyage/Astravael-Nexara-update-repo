@@ -1,29 +1,38 @@
 {
   "Read the Room": {
-    "name": "Read the Room",
-    "description": "Spot who in a fight is armed, who is watching and who will join in before they do. It reads what can be seen; a hidden watcher stays hidden.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Read the Room",
+    "components": {
+      "Ability": {
+        "name": "Read the Room",
+        "description": "Spot who in a fight is armed, who is watching and who will join in before they do. It reads what can be seen; a hidden watcher stays hidden.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Xeon dockside brawling",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Group Combat Awareness",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Xeon dockside brawling",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Group Combat Awareness",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 808
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

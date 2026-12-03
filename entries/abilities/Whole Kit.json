@@ -1,34 +1,43 @@
 {
   "Whole Kit": {
-    "name": "Whole Kit",
-    "description": "Fight with everything you carry as one system: firearm, blade, cover and armor chosen for the fight in front of you, switching without hesitation. This is the Sol frontier practice at its height and may be named as such. It is only as good as the kit actually on you.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Whole Kit",
+    "components": {
+      "Ability": {
+        "name": "Whole Kit",
+        "description": "Fight with everything you carry as one system: firearm, blade, cover and armor chosen for the fight in front of you, switching without hesitation. This is the Sol frontier practice at its height and may be named as such. It is only as good as the kit actually on you.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Firearms",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Sol frontier kit practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Firearms",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Sol frontier kit practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 743
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

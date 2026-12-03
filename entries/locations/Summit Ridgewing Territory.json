@@ -1,102 +1,40 @@
 {
   "Summit Ridgewing Territory": {
-    "name": "Summit Ridgewing Territory",
-    "region": "The Snowline",
-    "complexityType": "wilderness",
-    "detailType": "detailed",
-    "radius": 5,
-    "x": 152,
-    "y": 163,
-    "basicInfo": "High mountain terrain above the treeline where bare rock ridges and alpine scrub provide hunting territory for Ridgewing pairs. The air is thin and cold, the wind constant, and the views extend across the mountain spine to distant lowlands. Terrain is exposed and physically demanding.",
-    "hiddenInfo": "Ridgewing pairs are fiercely territorial at altitude and attack perceived threats with coordinated diving strikes. The thin air and steep terrain limit ground mobility for non-flying species. Weather changes rapidly — clear mornings can become whiteout conditions within an hour. A few sheltered rock hollows offer emergency cover.",
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f54d9f00-b879-421a-aad3-c3a2dbb371e7.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Summit Ridgewing Territory",
+    "components": {
+      "Location": {
+        "name": "Summit Ridgewing Territory",
+        "region": "The Snowline",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "radius": 5,
+        "x": 152,
+        "y": 163,
+        "basicInfo": "Above the treeline, high mountain terrain of bare rock ridges and alpine scrub provides hunting territory for Ridgewing pairs. The air is thin and cold, the wind constant, and the views extend across the mountain spine to distant lowlands. The terrain is exposed and physically demanding.",
+        "hiddenInfo": "Ridgewing pairs are fiercely territorial at altitude and attack perceived threats with coordinated diving strikes. The thin air and steep terrain limit ground mobility for non-flying species. Weather changes rapidly — clear mornings can become whiteout conditions within an hour. A few sheltered rock hollows offer emergency cover.",
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a82c94ac-c262-497b-8425-7a373efa7cfc.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Exposed Ridge Crest": true,
+          "Alpine Scrub Bowl": true,
+          "Rock Hollow Shelter": true,
+          "Scree Slope": true
         }
+      },
+      "Order": {
+        "order": 133
       }
-    },
-    "areas": {
-      "Exposed Ridge Crest": {
-        "description": "A bare rock ridge crest exposed to constant wind, with views in all directions across the mountain country. Ridgewing pairs patrol this airspace and react to anything that breaks the skyline. No cover, no shelter, nowhere to hide from aerial attack.",
-        "paths": [
-          "Alpine Scrub Bowl",
-          "Rock Hollow Shelter"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb04607b-2a5b-4ca5-99cc-1d76cf3d719a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Alpine Scrub Bowl": {
-        "description": "A sheltered bowl below the ridge crest where hardy alpine scrub has taken hold between rock outcrops. Small fauna shelter here and Ridgewings hunt the bowl from above. Partial cover from the scrub but limited escape routes — the bowl funnels toward a single exit gully.",
-        "paths": [
-          "Exposed Ridge Crest",
-          "Scree Slope"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbe36446-c0cf-483b-8c17-1bc6153fdd4e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Rock Hollow Shelter": {
-        "description": "A natural hollow in the rock formation below the ridge, deep enough to shelter from wind and aerial observation. Previous visitors have stacked loose stone into a windbreak. A defensible rest position with a single narrow approach.",
-        "paths": [
-          "Exposed Ridge Crest"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2530a9f2-e439-4857-a100-641efd49278a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Scree Slope": {
-        "description": "A steep slope of loose broken rock descending from the alpine bowl toward the treeline below. The footing shifts constantly and noise carries. Ridgewings use the thermal updrafts along this slope face for hunting runs. Descent is fast but uncontrolled.",
-        "paths": [
-          "Alpine Scrub Bowl"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd435ace-bf3b-40ec-b8b1-4477cdb21e23.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

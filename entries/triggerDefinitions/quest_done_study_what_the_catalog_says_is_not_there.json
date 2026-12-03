@@ -1,36 +1,40 @@
 {
   "quest_done_study_what_the_catalog_says_is_not_there": {
-    "name": "quest_done_study_what_the_catalog_says_is_not_there",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Study — The Agreement Nobody Can Find"
+    "id": "quest_done_study_what_the_catalog_says_is_not_there",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_study_what_the_catalog_says_is_not_there",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Study — The Agreement Nobody Can Find"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.solvraxis",
+            "value": 1,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The finding is in the archive under Nessa Ravello's name, or sealed under Maereth's, or refused with reasons; the catalog is corrected or the gap is now a recorded gap. Sovian's registry stands as exact or has one amended line. Whatever old agreement the reference pointed at is exactly as unopened as Maereth decided. Nessa's reputation for finding what is not there is a little larger, and Maereth pretends not to notice."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 622
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 160
-      },
-      {
-        "type": "write-number",
-        "key": "city.solvraxis",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The finding is in the archive under Nessa Ravello's name, or sealed under Maereth's, or refused with reasons; the catalog is corrected or the gap is now a recorded gap. Sovian's registry stands as exact or has one amended line. Whatever old agreement the reference pointed at is exactly as unopened as Maereth decided. Nessa's reputation for finding what is not there is a little larger, and Maereth pretends not to notice."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

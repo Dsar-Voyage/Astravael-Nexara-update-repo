@@ -1,20 +1,29 @@
 {
   "milestone_jobs_3": {
-    "name": "milestone_jobs_3",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "jobs.completed",
-        "operator": "equals",
-        "value": 3
+    "id": "milestone_jobs_3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_jobs_3",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "jobs.completed",
+            "operator": "equals",
+            "value": 3
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The player has now seen three pieces of agreed work through to their actual end. Let one person who was there for one of them say so, in their own terms, without a reward attached; competence gets noticed on Nexara before it gets paid."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 635
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The player has now seen three pieces of agreed work through to their actual end. Let one person who was there for one of them say so, in their own terms, without a reward attached; competence gets noticed on Nexara before it gets paid."
-      }
-    ]
+    }
   }
 }

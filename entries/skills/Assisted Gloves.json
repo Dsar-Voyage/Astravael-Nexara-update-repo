@@ -1,9 +1,18 @@
 {
   "Assisted Gloves": {
-    "name": "Assisted Gloves",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: timing and controlling the actual assistance of equipped gloves within their response and energy limits, including activation timing, force scaling and charge management. Not: unaided blows, which is Striking. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Assisted Gloves",
+    "components": {
+      "Skill": {
+        "name": "Assisted Gloves",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: timing and controlling the actual assistance of equipped gloves within their response and energy limits, including activation timing, force scaling and charge management. Not: unaided blows, which is Striking. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 152
+      }
+    }
   }
 }

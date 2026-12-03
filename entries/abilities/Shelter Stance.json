@@ -1,39 +1,48 @@
 {
   "Shelter Stance": {
-    "name": "Shelter Stance",
-    "description": "Become the absorbing element for a huddled group or a small hull, taking a structural-grade impact on behalf of everyone in contact with the user and bleeding it into the ground beneath.\n\nScale grows from one body to everyone the user can touch, and the working holds through the user's own injury. The user must be between the group and the force, in contact with them, and standing on something that can take what is drained into it. It absorbs impact only, not heat, cutting force or suffocation, and cannot hold up a structure already coming down. What cannot be dissipated stays in the user's body; a full blast taken for others can drop them.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Impact absorption",
-        "amount": 1
+    "id": "Shelter Stance",
+    "components": {
+      "Ability": {
+        "name": "Shelter Stance",
+        "description": "Become the absorbing element for a huddled group or a small hull, taking a structural-grade impact on behalf of everyone in contact with the user and bleeding it into the ground beneath.\n\nScale grows from one body to everyone the user can touch, and the working holds through the user's own injury. The user must be between the group and the force, in contact with them, and standing on something that can take what is drained into it. It absorbs impact only, not heat, cutting force or suffocation, and cannot hold up a structure already coming down. What cannot be dissipated stays in the user's body; a full blast taken for others can drop them.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Impact absorption",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Pain Tolerance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "characterLevel",
-        "amount": 12
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Pain Tolerance",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 348
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

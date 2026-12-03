@@ -1,28 +1,36 @@
 {
   "Violet Troughs": {
-    "x": 9,
-    "y": -1,
-    "name": "Violet Troughs",
-    "basicInfo": "[Transit · Moderate] Long ranks of swell run beneath, blue-black in their troughs and bright along their faces, close enough in spacing that the pattern reads as a moving grain rather than as separate waves. Between the ranks the water shows almost violet where the shadow of the wave ahead falls on the face behind it. Air is clear and the visibility good. Cloud is absent and the horizon keeps its line, though it gives no more information than the water does. Wind sits off to one side of the flying line, so a crossing here holds a small constant correction the whole way across.\n\nViolet Troughs offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Weather arrives from the open quarter with little warning and no shelter.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Violet Troughs",
+    "components": {
+      "Region": {
+        "x": 9,
+        "y": -1,
+        "name": "Violet Troughs",
+        "basicInfo": "[Transit · Moderate] Long ranks of swell run beneath, blue-black in their troughs and bright along their faces, close enough in spacing that the pattern reads as a moving grain rather than as separate waves. Between the ranks the water shows almost violet where the shadow of the wave ahead falls on the face behind it. Air is clear and the visibility good. Cloud is absent and the horizon keeps its line, though it gives no more information than the water does. Wind sits off to one side of the flying line, so a crossing here holds a small constant correction the whole way across.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c52610fb-cffa-455e-91b3-f6ece5f01c62.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/efdefb23-104f-4428-a15a-2a4e202d92f0.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Violet Troughs offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Weather arrives from the open quarter with little warning and no shelter.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 8
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

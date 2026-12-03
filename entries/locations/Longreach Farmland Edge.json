@@ -1,102 +1,40 @@
 {
   "Longreach Farmland Edge": {
-    "name": "Longreach Farmland Edge",
-    "region": "Longreach Farmlands",
-    "complexityType": "wilderness",
-    "detailType": "detailed",
-    "radius": 7,
-    "x": 0,
-    "y": 0,
-    "basicInfo": "The boundary between maintained Longreach farmland and open wild ground, where cultivated fields give way to scrub and the problems of agriculture meet the problems of wilderness. Slowhide Grazers break through fencelines to eat crops, Fieldmoth swarms descend on ripening fields, and Field Hands work the boundary in ongoing conflict with nature.",
-    "hiddenInfo": "The farmland edge is a constant low-level battleground between agricultural interests and wildlife pressure. Field Hands are armed with practical tools, not military weapons, and deal with crop pests through established methods. Slowhide Grazers that learn to breach fencelines become persistent problems requiring organised drives. Fieldmoth swarms during Highfire can strip a field in hours.",
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/04d0946e-6d4d-47cd-85ee-ddb676d4cf4a.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Longreach Farmland Edge",
+    "components": {
+      "Location": {
+        "name": "Longreach Farmland Edge",
+        "region": "Longreach Farmlands",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "radius": 7,
+        "x": 0,
+        "y": 0,
+        "basicInfo": "This forms the boundary between maintained Longreach farmland and open wild ground, where cultivated fields give way to scrub and the problems of agriculture meet those of wilderness. Slowhide Grazers break through fencelines to eat crops, Fieldmoth swarms descend on ripening fields, and Field Hands work the boundary in ongoing conflict with nature.",
+        "hiddenInfo": "The farmland edge serves as a constant, low-level battleground between agricultural interests and steady wildlife pressure. Field Hands are armed with practical tools rather than military weapons, relying on established pest-control methods to deal with crop pests. Slowhide Grazers that learn how to breach the fencelines become persistent problems that require organized drives, while Fieldmoth swarms during Highfire can strip an entire field bare in a matter of hours.",
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/56caf5b5-054a-44f6-a6bb-8de95227853a.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Fenceline Break": true,
+          "Crop Field Edge": true,
+          "Wild Scrub Margin": true,
+          "Field Hand Rest Shelter": true
         }
+      },
+      "Order": {
+        "order": 137
       }
-    },
-    "areas": {
-      "Fenceline Break": {
-        "description": "A section of agricultural fenceline where Slowhide Grazers have repeatedly broken through to reach cultivated crops beyond. The fence is patched and reinforced but the ground is trampled and the posts lean. Fresh grazer tracks lead in both directions.",
-        "paths": [
-          "Crop Field Edge",
-          "Wild Scrub Margin"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3f64c8bd-1b92-476d-86ac-1a897b32b791.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Crop Field Edge": {
-        "description": "The last maintained crop rows before the farmland gives way to wild ground. The crops show signs of wildlife damage — trampled rows, stripped plants, Fieldmoth cocoon remnants on stems. Field Hand equipment and irrigation lines run along the boundary.",
-        "paths": [
-          "Fenceline Break",
-          "Field Hand Rest Shelter"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f41ee805-ee58-4e31-b8b5-b1e9cfd66430.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Wild Scrub Margin": {
-        "description": "The strip of wild scrub beyond the fenceline where wildlife shelters before and after raids on the cultivated fields. Grazer browsing keeps the scrub low, and predator tracks suggest Dustrunners use the margin for hunting grazers distracted by crop feeding.",
-        "paths": [
-          "Fenceline Break"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05ddfdff-fad9-491b-94de-c1da48dc7812.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Field Hand Rest Shelter": {
-        "description": "A simple composite-panel shelter at the field edge where Field Hands rest during boundary patrols, store pest-control supplies and coordinate response to wildlife incursions. Practical and functional — tools, water, a shaded bench and a clear view of the fenceline.",
-        "paths": [
-          "Crop Field Edge"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/38f875bb-a0b0-4e61-9c05-a1a2347c25e1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

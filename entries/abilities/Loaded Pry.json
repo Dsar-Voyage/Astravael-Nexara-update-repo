@@ -1,24 +1,33 @@
 {
   "Loaded Pry": {
-    "name": "Loaded Pry",
-    "description": "Reinforce a shove, a lift or a pry and release the stored effort through a tool or directly into a stuck object, freeing a jammed hatch, shifting a fallen beam or breaking a seized fitting loose.\n\nReinforced Contact released through a strike; this tier releases through a tool or a braced push, for work rather than combat. The release is a single surge at the moment of effort, not a sustained increase in strength, and what the user could not begin to move with ordinary effort still does not move. A tool that cannot take the load breaks. Recovery is real: a hard release leaves the arms shaking and the next one is weaker.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic reinforcement and release",
-        "amount": 1
+    "id": "Loaded Pry",
+    "components": {
+      "Ability": {
+        "name": "Loaded Pry",
+        "description": "Reinforce a shove, a lift or a pry and release the stored effort through a tool or directly into a stuck object, freeing a jammed hatch, shifting a fallen beam or breaking a seized fitting loose.\n\nReinforced Contact released through a strike; this tier releases through a tool or a braced push, for work rather than combat. The release is a single surge at the moment of effort, not a sustained increase in strength, and what the user could not begin to move with ordinary effort still does not move. A tool that cannot take the load breaks. Recovery is real: a hard release leaves the arms shaking and the next one is weaker.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic reinforcement and release",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 349
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

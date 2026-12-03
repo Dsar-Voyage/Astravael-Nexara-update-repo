@@ -1,15 +1,24 @@
 {
   "Crew Leadership": {
-    "name": "Crew Leadership",
-    "description": "Lead a crew, staff, line, class or gang so that it does the work when the leader is not looking: assign, correct, protect, take the blame upward and pass the credit down. Loyalty is earned by conduct and spent by it; it commands the people who have agreed to be led, and no more.",
-    "bonus": 25,
-    "cooldown": 6,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Leadership",
-        "amount": 20
+    "id": "Crew Leadership",
+    "components": {
+      "Ability": {
+        "name": "Crew Leadership",
+        "description": "Lead a crew, staff, line, class or gang so that it does the work when the leader is not looking: assign, correct, protect, take the blame upward and pass the credit down. Loyalty is earned by conduct and spent by it; it commands the people who have agreed to be led, and no more.",
+        "bonus": 25,
+        "cooldown": 6,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Leadership",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 648
       }
-    ]
+    }
   }
 }

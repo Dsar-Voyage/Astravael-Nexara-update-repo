@@ -1,20 +1,29 @@
 {
   "Pattern Notice": {
-    "name": "Pattern Notice",
-    "description": "Recognize a supported recurring relationship in information the character actually observes.\n\nThis track selects pattern recognition. It grants no foresight, perfect memory, knowledge of hidden facts or ability to identify which conflicting account is true. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Pattern recognition and recall",
-        "amount": 1
+    "id": "Pattern Notice",
+    "components": {
+      "Ability": {
+        "name": "Pattern Notice",
+        "description": "Recognize a supported recurring relationship in information the character actually observes.\n\nThis track selects pattern recognition. It grants no foresight, perfect memory, knowledge of hidden facts or ability to identify which conflicting account is true. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pattern recognition and recall",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 38
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

@@ -1,24 +1,20 @@
 {
   "Genesis Ridge": {
-    "name": "Genesis Ridge",
-    "region": "Genesis Cliffs",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Genesis Ridge is the mountainside above the compound, wind-exposed and severe, where House Genesis finds the altitude and privacy the city below cannot offer. Training routes worn across generations climb toward a summit sparring platform, and stone markers record old fights and family moments along the way. The city is visible from almost everywhere here, and the quiet is the point. Access runs through the restricted approach airspace, so the ridge holds nobody who was not invited or escorted, and the absence of an audience changes what happens on it. There is almost no built structure: bare rock, cut steps where the routes needed them, anchor points hammered into stone by people who are no longer alive to explain them, and a few stabilized sections where damage was repaired without being hidden. The wind is constant and shifts without pattern at the switchbacks, which is half of the training value and all of the risk. Matches here are private and serious, conversations here are the ones nobody wants overheard, and the old history the house carries is easier to speak about at this altitude than in any hall below it. The noise of Korrvane arrives thin, late and far away, and the ridge gives that noise back nothing at all.",
-    "hiddenInfo": "The ridge is restricted training and memory ground, reached through Genesis Approach Airspace where visitors need permission or escort. What happens here is deliberately unwitnessed in a city built on witnessing. Ark and Tacitus hold conversations on these paths that neither would have inside the compound. Sorvina uses the summit and the scar path to carry grief through training rather than around it, and her matches up here are private and serious in a way Arena bouts never are. Orvanus knows what most of the old training markers mean and decides case by case whether to explain them; several record injuries and losses the family has never made public. The Dravon Scar Path is the sharpest edge: its repairs deliberately preserve marks from the old conflict, giving the war memory a physical place to live so that the rest of Korrvane does not have to carry it. Anyone brought up here by a Genesis member has been trusted with something, and usually has not been told so directly.",
-    "areas": {
-      "Ridge Paths": {
-        "description": "Training routes worn into the mountainside across generations, branching by purpose: endurance, altitude control, aerial combat, raw movement under pressure. The footing changes with the weather and the wind shifts without warning at the switchbacks. Sections have been cut into steps where the rock refused to hold a line, and the anchor points along the steeper runs were set by hands nobody in the house can name any more. The routes are used on foot as often as in the air, because the house treats the climb as conditioning rather than as transport, and a session is judged by the state of the person at the top. Climbing them is itself the lesson before any sparring begins.",
-        "paths": [
-          "Summit Platform",
-          "Old Training Markers",
-          "Windscar Overlook",
-          "Dravon Scar Path"
-        ],
+    "id": "Genesis Ridge",
+    "components": {
+      "Location": {
+        "name": "Genesis Ridge",
+        "region": "Genesis Cliffs",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Genesis Ridge is the mountainside above the compound, wind-exposed and severe, where House Genesis finds the altitude and privacy the city below cannot offer. Training routes worn across generations climb toward a summit sparring platform, and stone markers record old fights and family moments along the way. The city is visible from almost everywhere here, and the quiet is the point. Access runs through the restricted approach airspace, so the ridge holds nobody who was not invited or escorted, and the absence of an audience changes what happens on it. There is almost no built structure: bare rock, cut steps where the routes needed them, anchor points hammered into stone by people who are no longer alive to explain them, and a few stabilized sections where damage was repaired without being hidden. The wind is constant and shifts without pattern at the switchbacks, which is half of the training value and all of the risk. Matches here are private and serious, conversations here are the ones nobody wants overheard, and the old history the house carries is easier to speak about at this altitude than in any hall below it. The noise of Korrvane arrives thin, late and far away, and the ridge gives that noise back nothing at all.",
+        "hiddenInfo": "The ridge is restricted training and memory ground, reached through Genesis Approach Airspace where visitors need permission or escort. What happens here is deliberately unwitnessed in a city built on witnessing. Ark and Tacitus hold conversations on these paths that neither would have inside the compound. Sorvina uses the summit and the scar path to carry grief through training rather than around it, and her matches up here are private and serious in a way Arena bouts never are. Orvanus knows what most of the old training markers mean and decides case by case whether to explain them; several record injuries and losses the family has never made public. The Dravon Scar Path is the sharpest edge: its repairs deliberately preserve marks from the old conflict, giving the war memory a physical place to live so that the rest of Korrvane does not have to carry it. Anyone brought up here by a Genesis member has been trusted with something, and usually has not been told so directly.",
+        "x": 10,
+        "y": -143,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d0ace042-a02a-4a03-abce-888a223b0fa7.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb04d4ca-0a94-4018-bb55-6fc777aa917c.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,101 +23,19 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Ridge Paths": true,
+          "Summit Platform": true,
+          "Old Training Markers": true,
+          "Windscar Overlook": true,
+          "Dravon Scar Path": true
         }
       },
-      "Summit Platform": {
-        "description": "The highest accessible sparring platform on the ridge, anchored into bare rock with the whole island spread below. Ark and Sorvina use it more than anyone else, and matches here are private and serious. The platform is unadorned storm-metal over stone, scarred in the center and scoured clean at the edges by the wind, with no seating and nothing resembling a spectator position. Terms are set between the two people involved and nobody else records the result, which makes this one of the few places in Korrvane where a fight is not also a public statement. Sound carries strangely at this altitude; the city noise arrives thin and delayed.",
-        "paths": [
-          "Ridge Paths",
-          "Old Training Markers"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6760a69d-0189-4996-92c6-d90e4b50e1e5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Old Training Markers": {
-        "description": "Stone markers set along the routes recording breakthroughs, old fights, injuries and family moments. They are not formal monuments and carry no inscriptions a stranger could read. Some are cut blocks, some are simply stones moved a short distance and left where they were meant to be, and the weather has taken the edges off most of them. A few stand where the wind makes it hard to linger, which is understood to be part of the record. Younger members walk past markers whose meaning they have not been told yet, and that is treated as a matter of timing rather than secrecy. Orvanus knows what most of them mean, and chooses when that knowledge is worth passing on.",
-        "paths": [
-          "Ridge Paths",
-          "Summit Platform",
-          "Dravon Scar Path"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a9d02436-9802-4e37-9fdb-31e3cb37912b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Windscar Overlook": {
-        "description": "A quieter ledge facing Korrvane, used for reflection, hard conversations and watching the city without being watched by it. The wind cuts across it constantly, which is where the name comes from and why nothing is built here. The rock is scoured smooth in bands, and there is room for two people to sit with the whole vertical city laid out beneath them, the flight lanes reading as slow lines of light from this far up. People come here after a loss, before a decision, or when something has to be said that would be repeated anywhere else in Genesis territory. It is the one place in Genesis territory with no audience at all.",
-        "paths": [
-          "Ridge Paths",
-          "Dravon Scar Path"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f11d8e6d-af7b-4100-96e6-c257883a3d34.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Dravon Scar Path": {
-        "description": "A damaged route whose repairs deliberately preserve marks left by the old conflict, stabilized but never smoothed over. It gives Sorvina and Orvanus a physical place to carry war memory without turning all of Korrvane grim. The stabilizing work is visible as newer stone set beside older damage, and the crews who maintain it are instructed to keep the difference legible rather than to finish the surface. Nobody trains for speed on this route. Orvanus explains what happened here when he judges the moment right, and Sorvina uses it without needing anything explained. Walking it is slower than the other paths, which is also intentional.",
-        "paths": [
-          "Ridge Paths",
-          "Old Training Markers",
-          "Windscar Overlook"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa9955fc-3da9-4ed2-b3d5-9c245874b1ee.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 27
       }
-    },
-    "x": 10,
-    "y": -143,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e086a56b-53d2-4e09-a3d8-ddafad55315e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

@@ -1,9 +1,18 @@
 {
   "Aquaculture": {
-    "name": "Aquaculture",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: maintaining an established aquatic cultivation system for organisms whose care is known, including water quality and feeding. Not: catching wild organisms, which is Fishing. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Aquaculture",
+    "components": {
+      "Skill": {
+        "name": "Aquaculture",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: maintaining an established aquatic cultivation system for organisms whose care is known, including water quality and feeding. Not: catching wild organisms, which is Fishing. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      }
+    }
   }
 }

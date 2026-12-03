@@ -1,15 +1,24 @@
 {
   "Trade medallion": {
-    "name": "Trade medallion",
-    "description": "🟢 Uncommon · A merchant’s credential recognised across Nexaran markets and trade exchanges. Signals established commercial standing and opens access to wholesale channels and professional rates. [ Reinforced | Restricted | Common Scale, Helvyra ]",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Bargaining",
-        "value": 2
+    "id": "Trade medallion",
+    "components": {
+      "ItemDefinition": {
+        "name": "Trade medallion",
+        "description": "🟢 Uncommon · A merchant’s credential recognised across Nexaran markets and trade exchanges. Signals established commercial standing and opens access to wholesale channels and professional rates. [ Reinforced | Restricted | Common Scale, Helvyra ]",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Bargaining",
+            "value": 2
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 247
       }
-    ]
+    }
   }
 }

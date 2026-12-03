@@ -1,24 +1,33 @@
 {
   "Stretch the Stores": {
-    "name": "Stretch the Stores",
-    "description": "Ration a stated stock of supplies, food, water, cells, medical consumables, so that it lasts noticeably longer than its nominal count without harm to those depending on it.\n\nThe narrator honours the stretch as a real extension, not a doubling; it is care and sequencing, and it only works on stock you control and can account. It does not create supply, and when the stock is gone it is gone.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Stretch the Stores",
+    "components": {
+      "Ability": {
+        "name": "Stretch the Stores",
+        "description": "Ration a stated stock of supplies, food, water, cells, medical consumables, so that it lasts noticeably longer than its nominal count without harm to those depending on it.\n\nThe narrator honours the stretch as a real extension, not a doubling; it is care and sequencing, and it only works on stock you control and can account. It does not create supply, and when the stock is gone it is gone.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Provisioning",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Resource Efficiency",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Provisioning",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Resource Efficiency",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 621
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

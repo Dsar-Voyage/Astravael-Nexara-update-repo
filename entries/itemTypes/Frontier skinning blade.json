@@ -1,20 +1,29 @@
 {
   "Frontier skinning blade": {
-    "name": "Frontier skinning blade",
-    "description": "🟢 Uncommon · A wide-bellied knife designed for field work — skinning, dressing, and material processing. Effective in a fight at close range, but the edge profile favours slicing over thrusting. [ Frontier | Common | Grit and Supply ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 4
+    "id": "Frontier skinning blade",
+    "components": {
+      "ItemDefinition": {
+        "name": "Frontier skinning blade",
+        "description": "🟢 Uncommon · A wide-bellied knife designed for field work — skinning, dressing, and material processing. Effective in a fight at close range, but the edge profile favours slicing over thrusting. [ Frontier | Common | Grit and Supply ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "Field Dressing",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Field Dressing",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 170
       }
-    ]
+    }
   }
 }

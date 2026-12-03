@@ -1,24 +1,33 @@
 {
   "Vessel Clamp": {
-    "name": "Vessel Clamp",
-    "description": "Hold a single bleeding vessel, torn airway or leaking organ margin closed through core-mediated contact until conventional care can take over.\n\nPracticed scope is one site, held: the contact stabilises what is under the hand and nothing else, and it lasts only while the hand stays there. It buys time; it does not repair, does not replace fluid the patient has already lost, and does not diagnose. A site the user cannot reach with contact is out of scope, and holding a patient of an unfamiliar species without medical knowledge of that body is guesswork that can do harm.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Vessel Clamp",
+    "components": {
+      "Ability": {
+        "name": "Vessel Clamp",
+        "description": "Hold a single bleeding vessel, torn airway or leaking organ margin closed through core-mediated contact until conventional care can take over.\n\nPracticed scope is one site, held: the contact stabilises what is under the hand and nothing else, and it lasts only while the hand stays there. It buys time; it does not repair, does not replace fluid the patient has already lost, and does not diagnose. A site the user cannot reach with contact is out of scope, and holding a patient of an unfamiliar species without medical knowledge of that body is guesswork that can do harm.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Living Restoration",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Living Restoration",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 449
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

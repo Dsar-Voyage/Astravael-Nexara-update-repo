@@ -1,29 +1,38 @@
 {
   "Counter Stance": {
-    "name": "Counter Stance",
-    "description": "Convert a successful defensive read into an immediate counter, exploiting the gap an attacker's committed strike creates. Requires the read to be accurate; misreading leads to worse position.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Basic unarmed defense",
-        "amount": 1
+    "id": "Counter Stance",
+    "components": {
+      "Ability": {
+        "name": "Counter Stance",
+        "description": "Convert a successful defensive read into an immediate counter, exploiting the gap an attacker's committed strike creates. Requires the read to be accurate; misreading leads to worse position.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Basic unarmed defense",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 113
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

@@ -1,43 +1,52 @@
 {
   "Stillness": {
-    "name": "Stillness",
-    "description": "an Elyri Attunement of Aethrys focused on harmony, rest and healing. The keepers of balance, core-stabilisation medicine and the art of doing nothing beautifully. The Attunement other species meet first and understand last.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Charisma, +5 Concentration.",
-    "traitNarrativeEffects": "Stillness formative background means growing up within the Elyri Attunement of balance and healing. The character values equilibrium, understands core-stabilisation and carries the patience of a tradition built around rest as an active practice. Present situations involving healing, meditation and the distinction between stillness and inaction. Explicit alternatives: charisma; First Aid => [Creator culture] Stillness / charisma / K096; charisma; Counseling => [Creator culture] Stillness / charisma / K035; awareness; Concentration => [Creator culture] Stillness / awareness / K011; awareness; First Aid => [Creator culture] Stillness / awareness / K096; awareness; Counseling => [Creator culture] Stillness / awareness / K035. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "resolve",
-        "modifier": 1
+    "id": "Stillness",
+    "components": {
+      "Trait": {
+        "name": "Stillness",
+        "description": "an Elyri Attunement of Aethrys focused on harmony, rest and healing. The keepers of balance, core-stabilisation medicine and the art of doing nothing beautifully. The Attunement other species meet first and understand last.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Charisma, +5 Concentration.",
+        "traitNarrativeEffects": "Stillness formative background means growing up within the Elyri Attunement of balance and healing. The character values equilibrium, understands core-stabilisation and carries the patience of a tradition built around rest as an active practice. Present situations involving healing, meditation and the distinction between stillness and inaction. Explicit alternatives: charisma; First Aid => [Creator culture] Stillness / charisma / K096; charisma; Counseling => [Creator culture] Stillness / charisma / K035; awareness; Concentration => [Creator culture] Stillness / awareness / K011; awareness; First Aid => [Creator culture] Stillness / awareness / K096; awareness; Counseling => [Creator culture] Stillness / awareness / K035. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "resolve",
+            "modifier": 1
+          },
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Concentration",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Elyri — Aethrys"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "charisma",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 720
       }
-    ],
-    "skills": [
-      {
-        "skill": "Concentration",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Elyri — Aethrys"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil"
-    ],
-    "requirements": []
+    }
   }
 }

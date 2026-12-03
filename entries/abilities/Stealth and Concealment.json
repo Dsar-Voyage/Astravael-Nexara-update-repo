@@ -1,15 +1,24 @@
 {
   "Stealth and Concealment": {
-    "name": "Stealth and Concealment",
-    "description": "Go unnoticed: dress and move as someone who belongs, slip a tail, cross a district without a record, use cover and timing instead of speed. Concealment is relative to the watcher; trained eyes, good light and checkpoints that count heads defeat it, and it ends the moment attention is drawn by anyone else.",
-    "bonus": 25,
-    "cooldown": 6,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Stealth",
-        "amount": 20
+    "id": "Stealth and Concealment",
+    "components": {
+      "Ability": {
+        "name": "Stealth and Concealment",
+        "description": "Go unnoticed: dress and move as someone who belongs, slip a tail, cross a district without a record, use cover and timing instead of speed. Concealment is relative to the watcher; trained eyes, good light and checkpoints that count heads defeat it, and it ends the moment attention is drawn by anyone else.",
+        "bonus": 25,
+        "cooldown": 6,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Stealth",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 702
       }
-    ]
+    }
   }
 }

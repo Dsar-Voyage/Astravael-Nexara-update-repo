@@ -1,29 +1,38 @@
 {
   "Unbreakable Guard": {
-    "name": "Unbreakable Guard",
-    "description": "Sustain a defensive position that no single opponent can penetrate, absorbing and redirecting attacks with trained precision. Multiple coordinated attackers eventually find the seam; one never does.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Dravon disciplined defense",
-        "amount": 1
+    "id": "Unbreakable Guard",
+    "components": {
+      "Ability": {
+        "name": "Unbreakable Guard",
+        "description": "Sustain a defensive position that no single opponent can penetrate, absorbing and redirecting attacks with trained precision. Multiple coordinated attackers eventually find the seam; one never does.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Dravon disciplined defense",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 146
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

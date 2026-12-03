@@ -1,33 +1,42 @@
 {
   "Studied: Arcane Upkeep": {
-    "name": "Studied: Arcane Upkeep",
-    "description": "Prior study of maintaining magical items and systems over time — recharging, cleaning, recalibrating, and preventing degradation.\n\nUseful for keeping enchanted equipment functional, extending magical item lifespan, and preventing arcane failures. Grants Arcane Upkeep +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Arcane Upkeep before the story begins — prior training in maintaining magical items and systems over time — recharging, cleaning, recalibrating, and preventing degradation. The +15 Arcane Upkeep bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Arcane Upkeep",
-        "modifier": 15
+    "id": "Studied: Arcane Upkeep",
+    "components": {
+      "Trait": {
+        "name": "Studied: Arcane Upkeep",
+        "description": "Prior study of maintaining magical items and systems over time — recharging, cleaning, recalibrating, and preventing degradation.\n\nUseful for keeping enchanted equipment functional, extending magical item lifespan, and preventing arcane failures. Grants Arcane Upkeep +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Arcane Upkeep before the story begins — prior training in maintaining magical items and systems over time — recharging, cleaning, recalibrating, and preventing degradation. The +15 Arcane Upkeep bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Arcane Upkeep",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Illumination and signals",
+          "Elemental workings — selected thermal track",
+          "Directed force",
+          "Wards and protection",
+          "Binding and containment",
+          "Detection and inspection",
+          "Preservation and conditioning",
+          "Healing and stabilization",
+          "Route marks and movement assistance",
+          "Authentication and working upkeep"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1370
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Illumination and signals",
-      "Elemental workings — selected thermal track",
-      "Directed force",
-      "Wards and protection",
-      "Binding and containment",
-      "Detection and inspection",
-      "Preservation and conditioning",
-      "Healing and stabilization",
-      "Route marks and movement assistance",
-      "Authentication and working upkeep"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

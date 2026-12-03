@@ -1,34 +1,43 @@
 {
   "Foreign Weapon Read": {
-    "name": "Foreign Weapon Read",
-    "description": "Pick up any firearm actually present, read its controls, feed, safety and state by inspection within a moment, and use it at your full competence.\n\nThe foundation demands a familiar weapon; this tier removes that limit for any hand-held firearm, including exotic or House-pattern designs. A weapon locked to another user, empty, or damaged stays so; reading it tells you that rather than fixing it. It grants no knowledge of who owns it and no authorisation to use it, and heavy or mounted weapons need more than a moment.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Foreign Weapon Read",
+    "components": {
+      "Ability": {
+        "name": "Foreign Weapon Read",
+        "description": "Pick up any firearm actually present, read its controls, feed, safety and state by inspection within a moment, and use it at your full competence.\n\nThe foundation demands a familiar weapon; this tier removes that limit for any hand-held firearm, including exotic or House-pattern designs. A weapon locked to another user, empty, or damaged stays so; reading it tells you that rather than fixing it. It grants no knowledge of who owns it and no authorisation to use it, and heavy or mounted weapons need more than a moment.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Firearms",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Firearm fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Targeted Precision",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Inspection",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Firearms",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Firearm fundamentals",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Targeted Precision",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Inspection",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 575
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

@@ -1,37 +1,46 @@
 {
   "discover_location_forgotten_house_ward": {
-    "name": "discover_location_forgotten_house_ward",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Forgotten House Ward"
+    "id": "discover_location_forgotten_house_ward",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_forgotten_house_ward",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "Forgotten House Ward",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found Forgotten House Ward for the first time. The Forgotten House Ward is a quiet, worn district of compounds built by houses that declined, vanished, merged, lost recognition or moved away. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_forgotten_house_ward",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "Forgotten House Ward",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_forgotten_house_ward",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_forgotten_house_ward",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 743
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Forgotten House Ward",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found Forgotten House Ward for the first time. The Forgotten House Ward is a quiet, worn district of compounds built by houses that declined, vanished, merged, lost recognition or moved away. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_forgotten_house_ward",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

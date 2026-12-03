@@ -1,29 +1,38 @@
 {
   "bounty_board_dustfall": {
-    "name": "bounty_board_dustfall",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "event.active",
-        "operator": "equals",
-        "value": false
+    "id": "bounty_board_dustfall",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bounty_board_dustfall",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "event.active",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Dustfall"
+          },
+          {
+            "type": "action",
+            "query": "The player reads, browses or asks about the jobs, bounties and contracts posted on the Informal Job Rail"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Dustfall's Informal Job Rail is the bounty board — nails, tape, handwritten cards, some printed. Everything goes up here. Generate a bounty from any category: a creature (one of the ten authored fauna within its range: Ridgewing, Dustrunner, Ventcrawler, Longreach Lurker, Glassmidge Swarm, Fieldmoth Swarm, Slowhide Grazer, Trailhound, Eavesdart or Tideclaw; never invented) threatening the perimeter or the longburn routes, a wanted person who fled another city's justice, a salvage job in dangerous terrain, a cargo escort through hostile wildlife territory, a missing person search, or a straight fight contract. Dustfall does not filter. The posting quality varies — some are formal contracts with clear terms, others are desperate handwritten notes. Rewards come from the poster and the local price anchors, not the player's level; some offer trade goods or favors instead. The contact is whoever posted it — no civic office, just a name and a location in the settlement."
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Dustfall"
-      },
-      {
-        "type": "action",
-        "query": "The player reads, browses or asks about the jobs, bounties and contracts posted on the Informal Job Rail"
+      "Template": {},
+      "Order": {
+        "order": 648
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Dustfall's Informal Job Rail is the bounty board — nails, tape, handwritten cards, some printed. Everything goes up here. Generate a bounty from any category: a creature (one of the ten authored fauna within its range: Ridgewing, Dustrunner, Ventcrawler, Longreach Lurker, Glassmidge Swarm, Fieldmoth Swarm, Slowhide Grazer, Trailhound, Eavesdart or Tideclaw; never invented) threatening the perimeter or the longburn routes, a wanted person who fled another city's justice, a salvage job in dangerous terrain, a cargo escort through hostile wildlife territory, a missing person search, or a straight fight contract. Dustfall does not filter. The posting quality varies — some are formal contracts with clear terms, others are desperate handwritten notes. Rewards come from the poster and the local price anchors, not the player's level; some offer trade goods or favors instead. The contact is whoever posted it — no civic office, just a name and a location in the settlement."
-      }
-    ]
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Corridor — The Manifest That Lies": {
+    "id": "__generated_quest_progress__/Corridor — The Manifest That Lies",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Corridor — The Manifest That Lies",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Saevik Ruun's load is sealed, counted and hidden at the Hidden Compartment Bench or Cargo Sling Bay, ready for the run north, or the player has refused it to Saevik's face. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Corridor — The Manifest That Lies"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
+      }
+    }
+  }
+}

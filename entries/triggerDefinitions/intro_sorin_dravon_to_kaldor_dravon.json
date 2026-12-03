@@ -1,47 +1,56 @@
 {
   "intro_sorin_dravon_to_kaldor_dravon": {
-    "name": "intro_sorin_dravon_to_kaldor_dravon",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Sorin Dravon",
-        "operator": "greaterThanOrEqual",
-        "value": 41
+    "id": "intro_sorin_dravon_to_kaldor_dravon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "intro_sorin_dravon_to_kaldor_dravon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Sorin Dravon",
+            "operator": "greaterThanOrEqual",
+            "value": 41
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.intro_sorin_dravon_to_kaldor_dravon",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Ascendant Keep"
+          },
+          {
+            "type": "story",
+            "query": "The player is currently interacting with or near Sorin Dravon in a conversational context"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Kaldor Dravon",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Sorin Dravon mentions Kaldor Dravon — someone the player should know. This is a genuine introduction, not a plot device."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.intro_sorin_dravon_to_kaldor_dravon",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.intro_sorin_dravon_to_kaldor_dravon",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Ascendant Keep"
-      },
-      {
-        "type": "story",
-        "query": "The player is currently interacting with or near Sorin Dravon in a conversational context"
+      "Template": {},
+      "Order": {
+        "order": 346
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Kaldor Dravon",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "Sorin Dravon mentions Kaldor Dravon — someone the player should know. This is a genuine introduction, not a plot device."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.intro_sorin_dravon_to_kaldor_dravon",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

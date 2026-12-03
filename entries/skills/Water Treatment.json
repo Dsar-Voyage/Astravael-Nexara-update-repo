@@ -1,9 +1,18 @@
 {
   "Water Treatment": {
-    "name": "Water Treatment",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: operating a known treatment process and judging its supported output tests, including cartridges, dosing and contamination checks. Not: the pipework that carries it, which is Plumbing. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Water Treatment",
+    "components": {
+      "Skill": {
+        "name": "Water Treatment",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: operating a known treatment process and judging its supported output tests, including cartridges, dosing and contamination checks. Not: the pipework that carries it, which is Plumbing. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 66
+      }
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Shock Stamp": {
-    "name": "Shock Stamp",
-    "description": "Drive crimson force through your feet into the ground so that a single sharp wave rolls outward in a ring, staggering or toppling those close around you and scattering loose objects.\n\nThe wave is short-lived and short-ranged, strongest at arm's reach and spent within a few strides; braced, heavy or airborne opponents shrug it off, and solid floor gives it more bite than soft ground. It does not injure at range, break structures or single anyone out: friends inside the ring are knocked down like everyone else.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Shock Stamp",
+    "components": {
+      "Ability": {
+        "name": "Shock Stamp",
+        "description": "Drive crimson force through your feet into the ground so that a single sharp wave rolls outward in a ring, staggering or toppling those close around you and scattering loose objects.\n\nThe wave is short-lived and short-ranged, strongest at arm's reach and spent within a few strides; braced, heavy or airborne opponents shrug it off, and solid floor gives it more bite than soft ground. It does not injure at range, break structures or single anyone out: friends inside the ring are knocked down like everyone else.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Crimson energy and force",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Crimson energy and force",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 306
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

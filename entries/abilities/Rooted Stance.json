@@ -1,20 +1,29 @@
 {
   "Rooted Stance": {
-    "name": "Rooted Stance",
-    "description": "Set the user’s body into a dense, resistant stance against being moved.\n\nNot Hadavar’s legendary immovability, an automatic armor aura or an unmovable object under any force. Supporting ground still carries the load. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Density anchoring",
-        "amount": 1
+    "id": "Rooted Stance",
+    "components": {
+      "Ability": {
+        "name": "Rooted Stance",
+        "description": "Set the user’s body into a dense, resistant stance against being moved.\n\nNot Hadavar’s legendary immovability, an automatic armor aura or an unmovable object under any force. Supporting ground still carries the load. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Density anchoring",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 49
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

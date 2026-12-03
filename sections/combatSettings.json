@@ -1,6 +1,13 @@
 {
-  "minCombatXP": 1,
-  "baseCombatXP": 100,
+  "tierXPRewards": {
+    "trivial": 10,
+    "weak": 50,
+    "average": 100,
+    "strong": 150,
+    "elite": 200,
+    "boss": 400,
+    "mythic": 1000
+  },
   "abilityCooldown": 20,
   "abilityBonus": 10,
   "npcDailyHealingAmount": 999,
@@ -71,5 +78,27 @@
     "heavy-ballistic": {
       "emoji": "💥"
     }
-  }
+  },
+  "abilityTiers": [
+    {
+      "id": "technique",
+      "name": "Practiced Technique",
+      "cooldown": 2,
+      "bonus": 5
+    },
+    {
+      "id": "signature",
+      "name": "Signature Technique",
+      "cooldown": 5,
+      "bonus": 10
+    },
+    {
+      "id": "decisive",
+      "name": "Decisive Technique",
+      "cooldown": 10,
+      "bonus": 15
+    }
+  ],
+  "defaultTierId": "technique",
+  "abilityLearningInterval": 20
 }

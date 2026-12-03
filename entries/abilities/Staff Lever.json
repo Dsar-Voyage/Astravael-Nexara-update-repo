@@ -1,29 +1,38 @@
 {
   "Staff Lever": {
-    "name": "Staff Lever",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Staff fundamentals",
-        "amount": 1
+    "id": "Staff Lever",
+    "components": {
+      "Ability": {
+        "name": "Staff Lever",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Staff fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Staff Fighting",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Use the staff as a lever against one opponent who has closed inside its reach or taken hold of it, turning their grip and weight into a stumble or a fall while you keep the staff.\n\nWhat grew is the close range the staff used to lose. Both your hands must be on an actual staff, and the opponent must be roughly your own mass; a much heavier body, machinery or a staff that bends or breaks under the load defeats it. It takes them off balance, not out of the fight.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Staff Fighting",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 842
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Use the staff as a lever against one opponent who has closed inside its reach or taken hold of it, turning their grip and weight into a stumble or a fall while you keep the staff.\n\nWhat grew is the close range the staff used to lose. Both your hands must be on an actual staff, and the opponent must be roughly your own mass; a much heavier body, machinery or a staff that bends or breaks under the load defeats it. It takes them off balance, not out of the fight.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

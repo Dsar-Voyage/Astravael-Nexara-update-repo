@@ -1,28 +1,36 @@
 {
   "Crosspoint Water": {
-    "x": 4,
-    "y": -4,
-    "name": "Crosspoint Water",
-    "basicInfo": "[Transit · Moderate] Strong blue water with the swell running in long low ranks, breaking white only where two lines meet. The meeting points travel along the ranks rather than staying put, so the white appears and dies in a different place each time. Sky is almost clear and the light hard. The green line of the Verdant Coast lies south at the edge of what can be seen. Light comes off the water in a steady sheet on the sun side and leaves the rest of the frame a deep flat colour. Fliers inbound begin losing height here, because the air near the coast is rougher and the descent is better made out over water.\n\nCrosspoint Water is transit air over deep water, crossed rather than visited. Distance is the danger; the sea itself is indifferent.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Crosspoint Water",
+    "components": {
+      "Region": {
+        "x": 4,
+        "y": -4,
+        "name": "Crosspoint Water",
+        "basicInfo": "[Transit · Moderate] Strong blue water with the swell running in long low ranks, breaking white only where two lines meet. The meeting points travel along the ranks rather than staying put, so the white appears and dies in a different place each time. Sky is almost clear and the light hard. The green line of the Verdant Coast lies south at the edge of what can be seen. Light comes off the water in a steady sheet on the sun side and leaves the rest of the frame a deep flat colour. Fliers inbound begin losing height here, because the air near the coast is rougher and the descent is better made out over water.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/433471cd-52f5-40c1-960c-ddc9b3c893e8.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bbaa6d72-0a03-4b09-81ae-dce05be42725.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Crosspoint Water is transit air over deep water, crossed rather than visited. Distance is the danger; the sea itself is indifferent.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 59
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

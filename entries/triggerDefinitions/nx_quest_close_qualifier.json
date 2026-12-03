@@ -1,0 +1,30 @@
+{
+  "nx_quest_close_qualifier": {
+    "id": "nx_quest_close_qualifier",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_quest_close_qualifier",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "quest-status",
+            "operator": "equals",
+            "value": "accepted",
+            "questId": "Korrvane — The Qualifier"
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\n\nconst q=JSON.parse(storage.nxBracket||'{}');\nconst civil=d+(c.offset||12);\nconst cycle=Math.floor((civil-1)/10), day=(civil-1)%10+1;\nconst stage=Number(check({type:'read-number',key:'arena.stage'}))||0;\nconst round=Number(check({type:'read-number',key:'arena.round'}))||0;\nconst story=String(check({type:'story-text'})||'').replace(/<[^>]*>/g,'');\nif(q.cycle!==cycle||!(q.lastStep===0)||!q.lastOutcome||t-q.tick>3){skip=true;return;}\neffects.push({type:'quest-complete',questId:\"Korrvane — The Qualifier\"});\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 850
+      }
+    }
+  }
+}

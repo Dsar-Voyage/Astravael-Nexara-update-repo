@@ -1,27 +1,20 @@
 {
   "Convergence Festival Grounds": {
-    "name": "Convergence Festival Grounds",
-    "region": "Starfall Quarter",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The Convergence Festival Grounds are the open district Relstaris built so the whole of Nexara can be celebrated without forcing every large event into the civic centre. Fields, pavilion rings, competition courts and a food mile fill and empty with the festival calendar. On a major convergence the crowd runs into the hundreds of thousands; between festivals it is a large, pleasant public park. The ground itself is deliberately plain: pale hard-wearing surfacing, low star-glass service housings, anchor points and power taps set flush and left uncovered, and long runs of old conduit reused to feed the temporary grids. Colour arrives with the delegations and leaves with them, so the same field is red and gold one season and something else entirely the next, and nothing here is finished in a palette the grounds own. Corelight falls across the open ground unobstructed, and the festival programme is built around its routing, with the heavy work of raising and striking staging done in the maintenance windows. Pitches, pavilion slots and market frames are let and paid for. Between events the fields are used by families, by flyers practising, and by cleanup crews still working through the last convergence.",
-    "hiddenInfo": "Regional rivalry is the engine here. Pavilion placement in the ring is negotiated months ahead and read as a statement about standing, and a minor house granted a prominent slot can find itself unexpectedly known across the planet. Sabotage of rival programming happens most seasons and is almost never traced, because the Temporary Market Grid and Festival Worker Camp turn over thousands of unregistered short-term staff. Crowd Response keeps a standing file on politicians attempting to attach themselves to civic celebrations they did not organise. The genuine danger is scale: a lost child or a missing performer inside a crowd this size is a serious emergency, and the Response Hall's coordination with the Public Protection District is tested at every convergence. After the crowds go, the cleanup crews routinely turn up property, evidence and occasionally people who never left.",
-    "areas": {
-      "Grand Festival Field": {
-        "description": "The central open field, large enough to hold a citywide celebration with room to move, surfaced to survive both crowds and controlled flight. Staging is raised and struck by the season. Standing at its centre when full is the closest most residents come to seeing the whole city at once. The surface is pale, slightly textured and laid over anchor channels that show as faint lines when the field is empty, and the whole expanse is open to the Corelight with nothing built high enough to shadow it. Access is free and unticketed for civic events and charged for private ones. Crowd lanes are marked on the ground and enforced by stewards rather than barriers. When the field is empty it is disconcertingly quiet, and the marks of the last staging are still legible underfoot.",
-        "paths": [
-          "After-Festival Grounds",
-          "Emergency Crowd Response Hall",
-          "Festival Food Mile",
-          "Open Flight Showcase",
-          "Public Competition Court",
-          "Public Rest Terraces",
-          "Regional Pavilion Ring"
-        ],
+    "id": "Convergence Festival Grounds",
+    "components": {
+      "Location": {
+        "name": "Convergence Festival Grounds",
+        "region": "Starfall Quarter",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The Convergence Festival Grounds are the open district Relstaris built so the whole of Nexara can be celebrated without forcing every large event into the civic center. Fields, pavilion rings, competition courts, and a food mile fill and empty with the festival calendar. On a major convergence, the crowd runs into the hundreds of thousands; between festivals, it is a large, pleasant public park. The ground itself is deliberately plain, with pale, hard-wearing surfacing, low star-glass service housings, anchor points and power taps set flush and left uncovered, and long runs of old conduit reused to feed the temporary grids. Color arrives with the delegations and leaves with them, so the same field is red and gold one season and something else entirely the next, and nothing here is finished in a palette the grounds own. Corelight falls across the open ground unobstructed, and the festival program is built around its routing, with the heavy work of raising and striking staging done in the maintenance windows. Pitches, pavilion slots, and market frames are leased and paid for. Between events, the fields are used by families, by flyers practicing, and by cleanup crews still working through the last convergence.",
+        "hiddenInfo": "Regional rivalry is the true engine driving the grounds. Pavilion placement within the ring is negotiated months in advance and read closely as a statement about standing, and a minor house granted a prominent slot can find itself unexpectedly recognized across the planet. Sabotage of rival programming happens during most seasons and is almost never traced because the Temporary Market Grid and the Festival Worker Camp turn over thousands of unregistered, short-term staff. Crowd Response keeps a standing file on politicians attempting to attach themselves to civic celebrations they did not organize. Even so, the genuine danger here is sheer scale. A lost child or a missing performer inside a crowd of this size is a serious emergency, and every convergence tests the Response Hall's coordination with the Public Protection District. After the crowds depart, cleanup crews routinely turn up property, evidence, and occasionally people who never left.",
+        "x": -160,
+        "y": 143,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c54c8f1d-a158-42e9-b718-999d40767db0.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8963ba33-3019-4a47-88b6-24adfb00da18.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -30,243 +23,26 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Grand Festival Field": true,
+          "Regional Pavilion Ring": true,
+          "Public Competition Court": true,
+          "Festival Food Mile": true,
+          "Family Recreation Gardens": true,
+          "Open Flight Showcase": true,
+          "Minor-House Celebration Court": true,
+          "Temporary Market Grid": true,
+          "Public Rest Terraces": true,
+          "Emergency Crowd Response Hall": true,
+          "Festival Worker Camp": true,
+          "After-Festival Grounds": true
         }
       },
-      "Regional Pavilion Ring": {
-        "description": "A ring of temporary structures assigned to Solvraxis, Korrvane, Quilrath, Vexorath, Helvyra, Ignivex, Dustfall and minor-house delegations. Each is built and dressed by its own people. Position in the ring is negotiated hard and read closely by everyone who understands the order. The frames are standard and everything hung on them is not, so the ring runs through eight incompatible ideas of how a building should look within a short walk. Delegations bring their own staff, their own food and their own rules about entry, within the grounds' limits. Slots are allotted well in advance and cost money. The service road behind the ring is where the delegations actually talk to one another, out of sight of the frontages they have just spent a season arguing over.",
-        "paths": [
-          "Festival Food Mile",
-          "Grand Festival Field",
-          "Minor-House Celebration Court",
-          "Temporary Market Grid"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/72822cfe-1165-46c3-a060-cc4d6418b994.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Competition Court": {
-        "description": "Courts and stages for noncombat competition: culinary contests, art, flight skill, technical demonstration and games. Scoring is public and disputes are settled on the spot. It is the one arena in Relstaris where reputation is won without anyone being struck. The courts are hard-surfaced and ringed with standing room, with the scoring boards raised where the whole crowd can argue with them. Entry fees are modest and the prizes are mostly recognition. Judges are drawn from several houses and independents, which is the only reason the on-the-spot rulings hold. A competitor who disputes a result is heard once, publicly, and the crowd's reaction is generally a better predictor of the outcome than the argument is.",
-        "paths": [
-          "Grand Festival Field",
-          "Minor-House Celebration Court",
-          "Open Flight Showcase"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/af0d73ab-b967-4412-95fc-8a255cf17b5c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Festival Food Mile": {
-        "description": "A long run of temporary vendors mixed with recurring stalls that have been returning for decades. Smoke, steam and competing music fill the length of it. Queue length is the only ranking that matters, and everyone pretends not to be watching it. The run is lined on both sides and roofed only in patches, so the smoke drifts across the walkway and the noise of one stall's music is never entirely free of the next. Pitches are let by the day and the returning stalls pay for the same ground every season, which is why they hold the best of it. Prices rise toward the centre of the mile. Somewhere along it a queue has formed for a stall nobody in the queue can yet see.",
-        "paths": [
-          "Family Recreation Gardens",
-          "Grand Festival Field",
-          "Regional Pavilion Ring",
-          "Temporary Market Grid"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b01042d4-dc96-41ca-8e34-06e94ce01abc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Family Recreation Gardens": {
-        "description": "Planted grounds with play structures, shaded seating and youth activity spaces, kept open between festivals as ordinary public parkland. Families use it as a meeting point. It is deliberately placed where the noise of the main field arrives as a distant sound. The planting is mature and maintained by civic crews, and the paths are wide enough for the traffic a convergence pushes into them. Entry costs nothing. Between festivals the gardens belong entirely to the neighbourhood that walks to them, and the play structures carry the wear of constant ordinary use rather than the wear of events. A meeting point post near the main path has accumulated a layer of handwritten notes that nobody removes until the season turns.",
-        "paths": [
-          "Festival Food Mile",
-          "Public Rest Terraces"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/83161602-e5f9-41d2-9a8e-cfe47a997bed.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Open Flight Showcase": {
-        "description": "A marked aerial volume for controlled performance flight and movement display, with ground viewing along its boundary. Routines are cleared in advance by flight control. Academy students and independent flyers compete here for attention rather than prize credits. The volume is bounded by marker beacons rather than structure, so from the ground it is simply the piece of air where everyone is looking. Clearance is free to apply for and routinely refused for anything the controllers consider unsafe over a crowd. Viewing is unticketed and the boundary is held by stewards. Agents, venue bookers and training programmes watch from the boundary, which is the actual reason most of the flyers are here.",
-        "paths": [
-          "Grand Festival Field",
-          "Public Competition Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fab17563-5b64-48f7-a915-6149ced0ac6b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Minor-House Celebration Court": {
-        "description": "A mid-sized venue for events too large for a housefront but too particular for the whole city, booked far in advance. Recognitions, namings and anniversaries fill the calendar. A packed court here has changed how a minor house is regarded in the capital. The court is a walled open space with a raised end, plain enough to be dressed into whatever the booking family wants and durable enough to be dressed again a few days later. Bookings are charged and the good dates cost more. Families cater it themselves or bring a kitchen from the district. Because the calendar is public, the capital can read at a glance which minor names are spending and which have not booked in several seasons.",
-        "paths": [
-          "After-Festival Grounds",
-          "Public Competition Court",
-          "Regional Pavilion Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bee662f4-4f37-4ea9-9246-84ea3ab00317.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Temporary Market Grid": {
-        "description": "A serviced grid of powered pitches let by the day for seasonal goods and festival commerce. Stalls appear and vanish inside a single cycle. Because turnover is total, it is the easiest place in Relstaris to sell something once and never be found again. The grid is laid out in numbered lanes with power taps and water points at the corners, fed through conduit that predates the surfacing above it. Pitches are paid for in advance and the paperwork asks for little. Stewards walk the lanes and intervene in disputes rather than in trading. At the end of a convergence the whole grid is bare within a day, and the only trace of a given stall is a mark on the paving where its frame stood.",
-        "paths": [
-          "Festival Food Mile",
-          "Festival Worker Camp",
-          "Regional Pavilion Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e3f7dbd5-ea55-4c2e-b42a-1752337be1e4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Rest Terraces": {
-        "description": "Quiet stepped terraces set into the ground's edge, screened from the main field, for people who need to sit down inside an enormous crowd. Water and shade are provided. Parents, older residents and the overwhelmed find each other here without conversation. The steps are broad and low, finished in pale stone that stays cool, and the screening is planted rather than built so the sound arrives as a wash rather than as music. Nothing here is charged for and nothing is sold. Response staff pass through on a loop and stop for anyone who looks unwell. The unspoken custom of the terraces is that nobody is asked what is wrong, and somebody always sits within reach anyway.",
-        "paths": [
-          "Emergency Crowd Response Hall",
-          "Family Recreation Gardens",
-          "Grand Festival Field"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a215aa1-6808-4638-b46d-d330e0ebf62d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Crowd Response Hall": {
-        "description": "The coordination centre for medical response, protection, lost persons and evacuation across the entire grounds, staffed heavily during events. Screens track density across every sector. Its standing assumption is that something will go wrong and the only question is how early it is seen. The hall is functional, hard-lit and loud with overlapping traffic, set where crews can reach the field from it without crossing a crowd. Medical, protection and steward leads work the same room by design. Coordination with the Public Protection District runs continuously during a convergence. The lost persons desk is the busiest position in the building and the one that is never left unstaffed, including through the quietest part of the night.",
-        "paths": [
-          "Festival Worker Camp",
-          "Grand Festival Field",
-          "Public Rest Terraces"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ec2e18f-3dea-4e23-926e-b61d41edfbfb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Festival Worker Camp": {
-        "description": "Temporary accommodation for staff, performers, vendors and logistics crews who arrive with a festival and leave with it. Shifts run around the clock. The camp has its own economy, its own rules and very little interest in explaining either to visitors. It is a dense block of stacked temporary units, shared washing points, a canteen that never closes and a great deal of equipment stored wherever it fits. Beds are allocated against a work assignment and charged against pay. Because shifts run continuously, a proportion of the camp is always asleep and the noise discipline is enforced by the workers themselves. Newcomers learn the camp's rules quickly, mostly by getting one of them wrong.",
-        "paths": [
-          "After-Festival Grounds",
-          "Emergency Crowd Response Hall",
-          "Temporary Market Grid"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7c9e2585-7f02-485c-a3aa-dee46fb17691.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "After-Festival Grounds": {
-        "description": "The fields as they stand once the crowds have gone: cleanup crews, lost property, dismantled staging and whatever was abandoned. Work continues for days. Crews here find things at a rate that keeps a protection liaison permanently assigned to them. The ground is stripped back to its pale surfacing in uneven stages, with sections still under staging while others are already swept, and the whole district is quiet enough that a dropped frame carries across it. Crews are paid by the shift and the work is unglamorous. Lost property is logged and held. The liaison's desk is set up in whatever structure has not yet been taken down, and it moves several times before the clearance is finished.",
-        "paths": [
-          "Festival Worker Camp",
-          "Grand Festival Field",
-          "Minor-House Celebration Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8cdf095-f6f3-4078-b47e-68da5785b1ad.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 79
       }
-    },
-    "x": -160,
-    "y": 143,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/21468fb4-2d12-47aa-8be5-50a6dfa64aea.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

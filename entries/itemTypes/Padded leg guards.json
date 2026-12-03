@@ -1,15 +1,24 @@
 {
   "Padded leg guards": {
-    "name": "Padded leg guards",
-    "category": "Armor",
-    "slot": "legs",
-    "description": "⚪ Common · Knee-to-shin protective guards with flexible backing and reinforced strike plates. Common in training facilities, industrial work, and fieldwork where leg injuries are a regular hazard. Compatible with most clothing and footwear. The padding absorbs moderate impact but is not rated for heavy weapon strikes. [ Standard | Common | Academy issue ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 25
+    "id": "Padded leg guards",
+    "components": {
+      "ItemDefinition": {
+        "name": "Padded leg guards",
+        "category": "Armor",
+        "slot": "legs",
+        "description": "⚪ Common · Knee-to-shin protective guards with flexible backing and reinforced strike plates. Common in training facilities, industrial work, and fieldwork where leg injuries are a regular hazard. Compatible with most clothing and footwear. The padding absorbs moderate impact but is not rated for heavy weapon strikes. [ Standard | Common | Academy issue ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 25
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 118
       }
-    ]
+    }
   }
 }

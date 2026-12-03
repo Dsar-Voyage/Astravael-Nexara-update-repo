@@ -1,25 +1,20 @@
 {
   "Zelvaris Quarter": {
-    "name": "Zelvaris Quarter",
-    "region": "Zelvaris Fringe",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Zelvaris Quarter feels like a district converted into a training engine, set into Korrvane's lower-middle civic layers where ordinary flight traffic and the nearby Lower Descent Routes keep training and recovery infrastructure close at hand. Walls, platforms, schedules, food routines and sleep spaces are all organized around closing the Genesis gap. The tone is focused, dense and exhausting, and the house is respected for it. The building stock is dark, reinforced and instrumented, stone frames filled with storm-metal and fitted with measuring equipment wherever a load can be recorded, and the district reads as a single working facility rather than a set of separate buildings. Losses are treated as information, which produces admirable discipline and a culture where rest can feel like failure. The Recovery Grind Benches connect directly through to the Zelvaris Recovery Annex in the Recovery Yards, so rehabilitation is part of the daily geography rather than an afterthought. Ordinary life continues around the training: families cook and eat on the posted schedule, children do homework beside a metrics display, and residents with unrelated occupations walk past a session they have watched a hundred times. The house has come closer to pressuring the Genesis ladder than any other, and the quarter is built around the belief that the distance is measurable.",
-    "hiddenInfo": "Zelvaris measures everything, and the measuring is both the house's strength and its danger. The Combat Data Archive holds match analysis on competitors across every district, which other houses find useful, unnerving and occasionally worth acquiring by less than honest means. Recovery is built into the quarter's geography rather than treated as an afterthought: the Recovery Grind Benches connect directly to the Zelvaris Recovery Annex in the Recovery Yards, and Eshmunar moves between the two. That integration is what keeps the house's brutal training loads survivable, and the arguments about where the line sits are constant. Magara's platform pushes contenders past what trainers elsewhere would allow, and Barcavon's method court is where that approach is defended in front of anyone who questions it. Hamilvar observes and records more than he says. The house's ambition is genuine and its evidence is real, but nobody in the quarter has yet produced a result that proves the method works at the top, and everyone here knows exactly how many weeks it has been.",
-    "areas": {
-      "Barcavon’s Method Court": {
-        "description": "The quarter's central training floor, where Barcavon's system is taught, defended and revised in front of whoever is watching. Sessions are structured to the minute and posted in advance. The court is enclosed on three sides by instrumented walls, its floor divided into marked working zones, and the schedule board at the entrance carries the day in order with names against each block. Barcavon runs sessions personally, rebuilds his methodology when the results say to, and treats a defeat as the start of the next revision rather than as an ending. Abdesara trains here under him while studying someone else's patience more closely. Visitors expecting brutality find something closer to a laboratory with impact damage.",
-        "paths": [
-          "Impact Metrics Hall",
-          "Magara’s Burn Platform",
-          "Hamilvar’s Observation Room",
-          "Challenger Sleep Barracks",
-          "The Rebuild Table"
-        ],
+    "id": "Zelvaris Quarter",
+    "components": {
+      "Location": {
+        "name": "Zelvaris Quarter",
+        "region": "Zelvaris Fringe",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Zelvaris Quarter feels like a district converted into a training engine, set into Korrvane's lower-middle civic layers where ordinary flight traffic and the nearby Lower Descent Routes keep training and recovery infrastructure close at hand. Walls, platforms, schedules, food routines and sleep spaces are all organized around closing the Genesis gap. The tone is focused, dense and exhausting, and the house is respected for it. The building stock is dark, reinforced and instrumented, stone frames filled with storm-metal and fitted with measuring equipment wherever a load can be recorded, and the district reads as a single working facility rather than a set of separate buildings. Losses are treated as information, which produces admirable discipline and a culture where rest can feel like failure. The Recovery Grind Benches connect directly through to the Zelvaris Recovery Annex in the Recovery Yards, so rehabilitation is part of the daily geography rather than an afterthought. Ordinary life continues around the training: families cook and eat on the posted schedule, children do homework beside a metrics display, and residents with unrelated occupations walk past a session they have watched a hundred times. The house has come closer to pressuring the Genesis ladder than any other, and the quarter is built around the belief that the distance is measurable.",
+        "hiddenInfo": "Zelvaris measures everything, and the measuring is both the house's strength and its danger. The Combat Data Archive holds match analysis on competitors across every district, which other houses find useful, unnerving and occasionally worth acquiring by less than honest means. Recovery is built into the quarter's geography rather than treated as an afterthought: the Recovery Grind Benches connect directly to the Zelvaris Recovery Annex in the Recovery Yards, and Eshmunar moves between the two. That integration is what keeps the house's brutal training loads survivable, and the arguments about where the line sits are constant. Magara's platform pushes contenders past what trainers elsewhere would allow, and Barcavon's method court is where that approach is defended in front of anyone who questions it. Hamilvar observes and records more than he says. The house's ambition is genuine and its evidence is real, but nobody in the quarter has yet produced a result that proves the method works at the top, and everyone here knows exactly how many weeks it has been.",
+        "x": -250,
+        "y": 48,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0905a1a0-26f0-4ad6-8811-203d164d60ee.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42f087df-f2cb-4f4f-a963-ce3d4f98d321.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,163 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Barcavon’s Method Court": true,
+          "Impact Metrics Hall": true,
+          "Magara’s Burn Platform": true,
+          "Hamilvar’s Observation Room": true,
+          "Recovery Grind Benches": true,
+          "Combat Data Archive": true,
+          "Challenger Sleep Barracks": true,
+          "The Rebuild Table": true
         }
       },
-      "Impact Metrics Hall": {
-        "description": "An instrumented hall where strikes, landings and flight loads are measured against recorded baselines. Displays render a fighter's week as curves that do not flatter anyone. The equipment is mounted into structural stone so the readings stay honest, the hall is lit evenly and coldly, and the noise is a repeating sequence of impact and recorded tone that residents outside have long stopped hearing. Trainees book slots, run their sets and take the output to whoever is going to argue with them about it. Civilians from the quarter use the hall too, for conditioning that has nothing to do with a bracket. Trainees argue with the numbers and then, almost always, adjust to them.",
-        "paths": [
-          "Barcavon’s Method Court",
-          "Combat Data Archive",
-          "Hamilvar’s Observation Room",
-          "Magara’s Burn Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a61e3cd3-14d9-4fcf-93ba-4b2d945bf915.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Magara’s Burn Platform": {
-        "description": "An exposed conditioning deck built for loads that other houses' trainers would refuse to supervise. Magara runs it personally and her sessions end when the measurements say so, not when anyone asks. The platform stands out from the quarter's face on heavy bracing, fully open to the wind, with the loads racked along the sheltered side and nothing else on the deck at all. Magara treats almost every contender in the city as a personal rival and would attempt the ladder far more often than anyone thinks wise. Eshmunar has removed people from this deck, and she resents him most when he turns out to be right. The platform's edge railing is one of the few in Korrvane that people actually use.",
-        "paths": [
-          "Barcavon’s Method Court",
-          "Impact Metrics Hall",
-          "Recovery Grind Benches"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b2acd30a-23b7-464a-b0fe-ddca526d9b8a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Hamilvar’s Observation Room": {
-        "description": "A glassed room overlooking the method court and metrics hall, fitted with recording equipment and a wall of running analysis. Hamilvar watches from here and says considerably less than he writes down. The glass is the heavy reinforced kind used on the outer balconies, the room is deliberately dim so the displays read clearly, and the notes covering the wall are organized by opponent rather than by date. Hamilvar studies a rival for weeks before entering a bout and prefers being underestimated, since reputation only gives an opponent usable data. Tannivar works beside him often, and the two of them agree that preparation beats spectacle. Being asked up to this room is either a promotion or a problem.",
-        "paths": [
-          "Barcavon’s Method Court",
-          "Impact Metrics Hall",
-          "Combat Data Archive"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a63a8775-2170-4129-aea0-a2d5d995f478.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Recovery Grind Benches": {
-        "description": "Rehabilitation benches worked into the quarter's daily schedule rather than kept apart from it, connecting directly to the Zelvaris Recovery Annex in the Recovery Yards. Recovery here is treated as training, with its own loads and its own measurements. The benches sit in a half-sheltered bay with the loads racked overhead and the schedule posted alongside the training board, so a rest block appears in the day exactly the way a session does. Eshmunar oversees the floor, blunt about what he did to his own body trying to close the gap too quickly, and willing to end someone's week outright. Nobody is allowed to skip it, including the people who want to.",
-        "paths": [
-          "Magara’s Burn Platform",
-          "Challenger Sleep Barracks",
-          "The Rebuild Table"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/efd4f432-5d4a-4ee3-bcb9-feb01ec22daf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Combat Data Archive": {
-        "description": "A dense records chamber of match analysis, opponent profiles and historical bracket data covering every district in the city. Access is controlled and the controls are the subject of ongoing suspicion elsewhere. The chamber is cut back out of the wind, cool and quiet, its shelving and slate racks running deeper than the room first appears, with a reading table at the center that is never entirely clear. Tannivar works here, tracking footage, timing, flight paths and recovery rates, and may understand Alcandrus's public habits better than Alcandrus does. What the archive holds on Genesis ladder attempts is the collection's real centerpiece.",
-        "paths": [
-          "Impact Metrics Hall",
-          "Hamilvar’s Observation Room",
-          "The Rebuild Table"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/67294768-a114-4786-966c-f7504c8aae9d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Challenger Sleep Barracks": {
-        "description": "Shared sleeping quarters built to a schedule, with rest treated as a measurable input like any other. Lighting and noise are controlled and the rotations are posted alongside the training board. The room is plain, warm, screened against the wind and fitted with bunks set far enough apart that one person's schedule does not wreck another's. Abdesara keeps to the rotation with a discipline the older contenders admire and do not always match, and the argument about whether the system produces recovery or merely records it never entirely stops. Outsiders find the arrangement bleak; the residents find the alternative slower.",
-        "paths": [
-          "Barcavon’s Method Court",
-          "Recovery Grind Benches"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e6ee4500-ab5e-4e5d-9758-4c6a038bed9a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Rebuild Table": {
-        "description": "A long working table where a fighter's approach is taken apart and reassembled after a defeat, with the archive and the metrics both open. The conversation is unsparing and nobody leaves it without a revised plan. The table is heavy stone with a scarred working surface, set where the archive and the method court both open onto it, and the seating puts the fighter where everyone can see the record as clearly as they can. Sessions run long and arguments get loud, and the house admits openly that progress is incremental and costly rather than sudden. Food arrives partway through because nobody is leaving. It is the most feared and most valued fixture in the quarter.",
-        "paths": [
-          "Barcavon’s Method Court",
-          "Recovery Grind Benches",
-          "Combat Data Archive"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbe88cdf-abcb-408a-8fcd-d5b5130bb501.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 34
       }
-    },
-    "x": -250,
-    "y": 48,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/339ea046-58e8-4716-8d78-b6dded3bd2fc.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

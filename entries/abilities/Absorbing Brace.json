@@ -1,20 +1,29 @@
 {
   "Absorbing Brace": {
-    "name": "Absorbing Brace",
-    "description": "Take a selected impact into the user’s actual absorption expression while maintaining a deliberate stance.\n\nAbsorption does not imply stored energy, later discharge, healing or immunity. Injury and fatigue can affect current readiness without erasing learning. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Impact absorption",
-        "amount": 1
+    "id": "Absorbing Brace",
+    "components": {
+      "Ability": {
+        "name": "Absorbing Brace",
+        "description": "Take a selected impact into the user’s actual absorption expression while maintaining a deliberate stance.\n\nAbsorption does not imply stored energy, later discharge, healing or immunity. Injury and fatigue can affect current readiness without erasing learning. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Impact absorption",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 0
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

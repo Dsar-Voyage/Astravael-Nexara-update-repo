@@ -1,9 +1,18 @@
 {
   "Drawing": {
-    "name": "Drawing",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: representing an observed or imagined subject through controlled drawn marks, including line, proportion, shading and quick studies. Not: pigment and surface work, which is Painting. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Drawing",
+    "components": {
+      "Skill": {
+        "name": "Drawing",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: representing an observed or imagined subject through controlled drawn marks, including line, proportion, shading and quick studies. Not: pigment and surface work, which is Painting. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 105
+      }
+    }
   }
 }

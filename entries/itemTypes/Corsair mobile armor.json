@@ -1,20 +1,29 @@
 {
   "Corsair mobile armor": {
-    "name": "Corsair mobile armor",
-    "description": "🔵 Rare · Torso armor designed for the Corsair emphasis on movement — segmented construction, reduced weight, and articulation points that preserve the full range of motion combat footwork demands. [ Reinforced | Named-maker | Corsair Cache, Korrvane ]",
-    "category": "Armor",
-    "slot": "body",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 50
+    "id": "Corsair mobile armor",
+    "components": {
+      "ItemDefinition": {
+        "name": "Corsair mobile armor",
+        "description": "🔵 Rare · Torso armor designed for the Corsair emphasis on movement — segmented construction, reduced weight, and articulation points that preserve the full range of motion combat footwork demands. [ Reinforced | Named-maker | Corsair Cache, Korrvane ]",
+        "category": "Armor",
+        "slot": "body",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 50
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 205
       }
-    ]
+    }
   }
 }

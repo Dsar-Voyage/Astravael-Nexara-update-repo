@@ -1,24 +1,33 @@
 {
   "Arrested Fall": {
-    "name": "Arrested Fall",
-    "description": "Break a fall with a sharp burst of organized current — your own, or that of a person within arm's reach — and bring it to a controlled stop or a survivable landing.\n\nPracticed scope is the single catch: a short height, one body, and a stop that costs a jolt to the core rather than sustained flight. Catching another person needs a grip and enough clearance to slow them; a falling load too heavy for the body to hold pulls the user down with it. This is not a hover, not a rescue at range and not a substitute for practised flight when the fall began high.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Arrested Fall",
+    "components": {
+      "Ability": {
+        "name": "Arrested Fall",
+        "description": "Break a fall with a sharp burst of organized current — your own, or that of a person within arm's reach — and bring it to a controlled stop or a survivable landing.\n\nPracticed scope is the single catch: a short height, one body, and a stop that costs a jolt to the core rather than sustained flight. Catching another person needs a grip and enough clearance to slow them; a falling load too heavy for the body to hold pulls the user down with it. This is not a hover, not a rescue at range and not a substitute for practised flight when the fall began high.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Fieldborne Flight",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Fieldborne Flight",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 441
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

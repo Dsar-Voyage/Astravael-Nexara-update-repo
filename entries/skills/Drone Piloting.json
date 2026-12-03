@@ -1,9 +1,18 @@
 {
   "Drone Piloting": {
-    "name": "Drone Piloting",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: directing a compatible drone's movement and immediate controls through the available link. Not: assigning tasks across several units, which is Drone Coordination. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Drone Piloting",
+    "components": {
+      "Skill": {
+        "name": "Drone Piloting",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: directing a compatible drone's movement and immediate controls through the available link. Not: assigning tasks across several units, which is Drone Coordination. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 84
+      }
+    }
   }
 }

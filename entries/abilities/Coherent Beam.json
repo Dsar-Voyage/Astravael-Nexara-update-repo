@@ -1,24 +1,33 @@
 {
   "Coherent Beam": {
-    "name": "Coherent Beam",
-    "description": "Narrow radiant output to a single sustained beam of maximum precision—surgical cutting, targeted destruction, or focused illumination at extreme range. Power trades for width.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Radiant Lance",
-        "amount": 1
+    "id": "Coherent Beam",
+    "components": {
+      "Ability": {
+        "name": "Coherent Beam",
+        "description": "Narrow radiant output to a single sustained beam of maximum precision—surgical cutting, targeted destruction, or focused illumination at extreme range. Power trades for width.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Radiant Lance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 255
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

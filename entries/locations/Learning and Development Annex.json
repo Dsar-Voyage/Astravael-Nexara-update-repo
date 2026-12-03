@@ -1,23 +1,20 @@
 {
   "Learning and Development Annex": {
-    "name": "Learning and Development Annex",
-    "region": "The Residential Tier",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Annex teaches children and adults, and retrains specialists whose work has narrowed too far for civilian use. Its curriculum is Vexorath's own: systems literacy, maintenance responsibility, civic participation, ethical use of automation, historical attack records, how to report a fault without hiding it, how to explain a technical idea to a non-specialist, and when not to automate something. The rooms are built to be worked in rather than sat in, public worktables under white structural framing, charcoal recesses, cobalt guidance lines through the floors, restrained internal illumination and repair channels left open so that a lesson can be held against the thing it is about. Underneath all of it sits the belief the city is built on: understanding failure matters more than memorising success, and nothing fails the same way twice. Engineering talent is encouraged and is not treated as the only form of intelligence, so a student who finds a social flaw, an ethical risk or a usability failure is told outright that they have contributed to the design. The tone is curious, practical and collaborative. The building is loud in the middle of the day and littered with half-finished work that nobody has tidied away, because tidying it away would defeat the point.",
-    "hiddenInfo": "The teaching philosophy here is genuinely unusual: understanding failure matters more than memorising success, and the city's own line — nothing fails the same way twice — stands behind the Failure Demonstration Lab. The Systems Ethics Classroom is where the hardest material lives and stays unresolved on purpose. A system built to remove fear can still shape every decision, and Vexorath's best internal stories come from the line between safety and control. The drone personhood boundary is teachable here too, along with the city's unresolved monitoring tension, and nothing in that room gets settled. Two areas share display names with spaces elsewhere in the city — Youth Learning Rooms with the Residential District, Apprentice Work Bays with the Fabrication Yards — and canon insists these are distinct physical instances with no progression, pipeline, supervisory relationship or required movement between them. Neither pair was renamed.",
-    "areas": {
-      "Annex Learning Rooms": {
-        "description": "The Annex's youth-facing rooms, teaching systems literacy, civic participation, historical attack records and how to explain a technical idea to someone who does not share the vocabulary. The rooms are modest, evenly lit and full of worktables rather than rows, with parts and tools left out as ordinary furniture. They do not define the Annex's whole function, which reaches adults and retrained specialists too. The Residential District holds rooms of the same name, a distinct instance, deliberately not renamed, and nothing about one implies anything about the other. Ages, class sizes, staffing and whether attendance here is universal are all unestablished. The one thing consistently audible from the corridor is a child being asked to explain something again, more simply.",
-        "paths": [
-          "Apprentice Work Bays",
-          "Public Explanation Stage",
-          "Systems Ethics Classroom"
-        ],
+    "id": "Learning and Development Annex",
+    "components": {
+      "Location": {
+        "name": "Learning and Development Annex",
+        "region": "The Residential Tier",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Annex teaches children and adults, and retrains specialists whose work has narrowed too far for civilian use. Its curriculum is Vexorath's own: systems literacy, maintenance responsibility, civic participation, ethical use of automation, historical attack records, how to report a fault without hiding it, how to explain a technical idea to a non-specialist, and when not to automate something. The rooms are built to be worked in rather than sat in, with public worktables under white structural framing, charcoal recesses, cobalt guidance lines through the floors, restrained internal illumination and repair channels left open so that a lesson can be held against the thing it is about. Underneath all of it sits the belief the city is built on: understanding failure matters more than memorizing success, and nothing fails the same way twice. Engineering talent is encouraged and is not treated as the only form of intelligence, so a student who finds a social flaw, an ethical risk or a usability failure is told outright that they have contributed to the design. The tone is curious, practical and collaborative. The building is loud in the middle of the day and littered with half-finished work that nobody has tidied away, because tidying it away would defeat the point.",
+        "hiddenInfo": "The teaching philosophy here is genuinely unusual: understanding failure matters more than memorizing success, and the city's own guiding line — nothing fails the same way twice — stands directly behind the Failure Demonstration Lab. Meanwhile, the Systems Ethics Classroom is where the hardest material lives and stays unresolved on purpose. A system built to remove fear can still end up shaping every decision, and Vexorath's best internal stories come straight from the tense line between safety and control. The drone personhood boundary is teachable here as well, alongside the city's unresolved monitoring tension, and nothing in that room gets settled. Notably, two areas share their display names with spaces elsewhere in Vexorath — Youth Learning Rooms with the Residential District, and Apprentice Work Bays with the Fabrication Yards — and canon insists that these are distinct physical instances with no progression, pipeline, supervisory relationship, or required movement between them. Neither pair was ever renamed.",
+        "x": 28,
+        "y": 145,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6a071c24-eb1d-43e5-a503-f68f7ed8419c.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b90cb6c-d355-4cfb-b88c-9a5d4e8996e1.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -26,167 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Annex Learning Rooms": true,
+          "Failure Demonstration Lab": true,
+          "Apprentice Work Bays": true,
+          "Systems Ethics Classroom": true,
+          "Public Explanation Stage": true,
+          "Materials Practice Floor": true,
+          "Drone Conduct Workshop": true,
+          "Historical Design Library": true
         }
       },
-      "Failure Demonstration Lab": {
-        "description": "A lab for demonstrating failure, inside an institution that holds understanding failure to matter more than memorising success. The space is built to be legible: visible mechanical purpose, open repair channels, working light, and surfaces that can carry something that has come apart. The city's own line stands behind it: nothing fails the same way twice. What is demonstrated, by whom, whether anything is deliberately broken and whether students take part are all unstated, and the name establishes the lab and nothing inside it. No relationship to the Yards' failure court or to Chronicle Hall's archive is claimed, and no exclusivity for any of the three. In a culture where failure is evidence rather than shame, a room named for it is not a warning.",
-        "paths": [
-          "Apprentice Work Bays",
-          "Historical Design Library",
-          "Materials Practice Floor",
-          "Public Explanation Stage"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bcc5effb-85c5-4cf0-90aa-3f04a988bde0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Apprentice Work Bays": {
-        "description": "Apprentice work bays inside the education location, where technical training happens at a workbench rather than in a lecture. The bays are open-fronted and worked-in, each with its own light and its own accumulation of unfinished jobs, arranged so a supervisor can see across all of them at once. Apprenticeship in Vexorath is a citywide practice rather than one institution's programme. The Fabrication Yards hold bays of the identical name; no pipeline, progression or required movement between them exists, and neither was renamed. Bay count, equipment, apprenticeship length and who supervises are all unestablished. What is established is the register: an apprentice here is expected to explain the thing as well as build it.",
-        "paths": [
-          "Drone Conduct Workshop",
-          "Failure Demonstration Lab",
-          "Materials Practice Floor",
-          "Annex Learning Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e76a556c-2ab3-427e-ba09-16bd775dd54a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Systems Ethics Classroom": {
-        "description": "A classroom for systems ethics, teaching ethical use of automation and, harder, when not to automate something. It is a plain modular room with adjusting seating and no equipment to hide behind, which is deliberate in a building where every other space has a workbench in it. The danger is named openly inside Contair thinking: a system built to remove fear can still shape every decision. The drone personhood boundary and the city's unresolved monitoring tension both get argued here, and nothing in the room is resolved. Curriculum, who teaches it, whether it is compulsory and whether House Myralis contributes are all unstated. Students leave holding a position they are not certain of, which the Annex treats as the correct result.",
-        "paths": [
-          "Drone Conduct Workshop",
-          "Historical Design Library",
-          "Public Explanation Stage",
-          "Annex Learning Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c8629551-5d9e-4493-bdde-2f01e6a0beb4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Explanation Stage": {
-        "description": "A stage for explaining things out loud to people who are not specialists, in a city where a resident may be respected specifically for making systems understandable. It is a low platform in an open modular space rather than a theatre, with restrained light, room for an audience to stand and worktables close enough that the thing being explained can be carried up and pointed at. Vexorath teaches the skill deliberately, because explaining a technical idea to someone without the vocabulary is named in the curriculum alongside systems literacy. Whether anything is assessed here, how often it runs, who speaks and who listens are unestablished, and no named figure is assigned a role on it.",
-        "paths": [
-          "Drone Conduct Workshop",
-          "Failure Demonstration Lab",
-          "Historical Design Library",
-          "Systems Ethics Classroom",
-          "Annex Learning Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/39bb897f-39ad-471f-8259-fa587ccb1dbd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Materials Practice Floor": {
-        "description": "A practice floor for hands-on work with materials, inside a location whose purpose names technical training directly. It is an open worked floor with restrained overhead light, benches set apart from one another, and repair channels running visible along the edges the way they do everywhere in the city. Which materials, at what scale and who teaches are not stated, and neither is its relationship to the Yards' alloy floor; no shared supply or equipment is asserted. Vexorath values Ignivex materials science at the city level; nothing is routed through here. What the floor teaches is not a material but a habit, which is to find out how a thing behaves before deciding what it is for.",
-        "paths": [
-          "Apprentice Work Bays",
-          "Failure Demonstration Lab"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee84dd28-8885-4f39-a4ef-a2556fb1f215.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Drone Conduct Workshop": {
-        "description": "Where residents learn how to behave around drones and how drones are meant to behave around them. The room is plain and open, sized for people to move around a demonstration rather than watch one from seats. The syllabus is the city's own friction: visitors assuming every sophisticated machine is alive, residents assuming none is until one objects. Mote limits and the Ward force priority, warn, redirect, create distance, shield, restrain, disable, escalate, are all teachable here, as is the fact that a Mote cannot accept restricted cargo or conceal a recorded fault. No personhood question is settled in this workshop. Whether it teaches operation, etiquette or both, and whether visitors may attend, are unestablished.",
-        "paths": [
-          "Apprentice Work Bays",
-          "Public Explanation Stage",
-          "Systems Ethics Classroom"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c19a90fc-4684-449e-83dd-9ad60e97e51f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Historical Design Library": {
-        "description": "Design history as working reference: what was tried, what failed, and why. The library is quiet by the Annex's standards, shelved and terminalled in the same white-and-charcoal register as the rest of the building, with worktables where a record can be opened beside the thing it describes. Contair preserved those lessons rather than hiding them, and failed designs became records. This is a teaching library inside an education location, distinct from Chronicle Hall's Failed Design Archive, with no shared collection or transfer between them. Its holdings and access are unrecorded, and whether it is public at all is not established. Students are sent here to find out that their idea has been had before, and has already failed.",
-        "paths": [
-          "Failure Demonstration Lab",
-          "Public Explanation Stage",
-          "Systems Ethics Classroom"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9c5a19d9-bfe6-4026-b520-fdd4107cbcc5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 101
       }
-    },
-    "x": 28,
-    "y": 145,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c0d0c7d-444a-4604-b027-7a6d2ecd0361.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

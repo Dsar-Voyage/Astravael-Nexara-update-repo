@@ -1,28 +1,36 @@
 {
   "Fissure Shore": {
-    "x": 20,
-    "y": -13,
-    "name": "Fissure Shore",
-    "basicInfo": "[Transit · Low] Broad black rock, level in the main and cut by narrow fissures that run inland from the waterline, with the sea showing only along one margin. Nothing holds in the fissures but grit and standing water. The surf is out of sight from the inland part and audible from all of it, and crossing the fissures is the slow part of any route along here. The North Route runs west of the rock, and the ground between is unbroken except by the fissures themselves. They widen as they run inland, so the crossing that is a step at the waterline becomes a climb down and up further back, and a route along this coast is better taken near the sea.\n\nThe shore at Fissure Shore is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. Starian bandits are not unknown on lonely coast, and cover here shelters them as readily as a traveller.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Fissure Shore",
+    "components": {
+      "Region": {
+        "x": 20,
+        "y": -13,
+        "name": "Fissure Shore",
+        "basicInfo": "[Transit · Low] Broad black rock, level in the main and cut by narrow fissures that run inland from the waterline, with the sea showing only along one margin. Nothing holds in the fissures but grit and standing water. The surf is out of sight from the inland part and audible from all of it, and crossing the fissures is the slow part of any route along here. The North Route runs west of the rock, and the ground between is unbroken except by the fissures themselves. They widen as they run inland, so the crossing that is a step at the waterline becomes a climb down and up further back, and a route along this coast is better taken near the sea.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ccb0a189-b476-474d-a501-7ec392fe656f.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d4da4642-81bc-4d45-990d-3fe03372020b.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The shore at Fissure Shore is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. Starian bandits are not unknown on lonely coast, and cover here shelters them as readily as a traveller.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 209
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

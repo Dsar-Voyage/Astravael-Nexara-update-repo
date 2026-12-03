@@ -1,28 +1,36 @@
 {
   "Saltwind Fringe": {
-    "x": 3,
-    "y": -7,
-    "name": "Saltwind Fringe",
-    "basicInfo": "[Transit · Low] Salt air reaches well inland across this ground, with dark navy water filling a wide part of the view and the tree cover broken into stands rather than continuous canopy. Surfaced tracks run between them on flat, sandy footing. What glowing growth there is clings to the damper hollows and shows weakly after dusk. Walking the cell means choosing between the shoreward tracks and the rougher ground under the trees. Verdant Coast holds the shore north and west, and the water in view belongs to it. The sandy footing between the stands takes a print and drains fast, so the tracks stay firm while the hollows either side stay damp.\n\nUnder the canopy at Saltwind Fringe the going is tracks and roots, and the glow-growth on wet stone does the lighting after dusk. A lost traveller here is found by the streams, which all run somewhere.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Saltwind Fringe",
+    "components": {
+      "Region": {
+        "x": 3,
+        "y": -7,
+        "name": "Saltwind Fringe",
+        "basicInfo": "[Transit · Low] Salt air reaches well inland across this ground, with dark navy water filling a wide part of the view and the tree cover broken into stands rather than continuous canopy. Surfaced tracks run between them on flat, sandy footing. What glowing growth there is clings to the damper hollows and shows weakly after dusk. Walking the cell means choosing between the shoreward tracks and the rougher ground under the trees. Verdant Coast holds the shore north and west, and the water in view belongs to it. The sandy footing between the stands takes a print and drains fast, so the tracks stay firm while the hollows either side stay damp.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/772409a1-20bf-40ca-b847-8dbe30315515.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed34e5d2-42be-4d73-8476-736a033e19bb.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Under the canopy at Saltwind Fringe the going is tracks and roots, and the glow-growth on wet stone does the lighting after dusk. A lost traveller here is found by the streams, which all run somewhere.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 99
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

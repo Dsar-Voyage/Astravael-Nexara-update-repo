@@ -1,38 +1,47 @@
 {
   "rep_ripple_unbroken_accord_to_house_dravon_50": {
-    "name": "rep_ripple_unbroken_accord_to_house_dravon_50",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.unbroken_accord",
-        "operator": "greaterThanOrEqual",
-        "value": 50
+    "id": "rep_ripple_unbroken_accord_to_house_dravon_50",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_ripple_unbroken_accord_to_house_dravon_50",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.unbroken_accord",
+            "operator": "greaterThanOrEqual",
+            "value": 50
+          },
+          {
+            "type": "read-number",
+            "key": "ripple.unbroken_accord_to_house_dravon_50",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "ripple.unbroken_accord_to_house_dravon_50",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_dravon",
+            "operator": "subtract",
+            "value": 5
+          },
+          {
+            "type": "story",
+            "instruction": "The Accord's growing influence alarms Dravon's state apparatus. The player's significant standing with The Unbroken Accord is costing them ground with House Dravon. This should color interactions with House Dravon members — not dramatically, but perceptibly."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "ripple.unbroken_accord_to_house_dravon_50",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 139
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "ripple.unbroken_accord_to_house_dravon_50",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_dravon",
-        "operator": "subtract",
-        "value": 5
-      },
-      {
-        "type": "story",
-        "instruction": "The Accord's growing influence alarms Dravon's state apparatus. The player's significant standing with The Unbroken Accord is costing them ground with House Dravon. This should color interactions with House Dravon members — not dramatically, but perceptibly."
-      }
-    ]
+    }
   }
 }

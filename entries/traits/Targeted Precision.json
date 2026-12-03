@@ -1,29 +1,38 @@
 {
   "Targeted Precision": {
-    "name": "Targeted Precision",
-    "description": "🎯 Aiming for structural weak points. +5 Striking, +5 Inspection.",
-    "traitNarrativeEffects": "Trained eye for identifying and exploiting structural vulnerabilities in armor, equipment, or stance.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Striking",
-        "modifier": 5
+    "id": "Targeted Precision",
+    "components": {
+      "Trait": {
+        "name": "Targeted Precision",
+        "description": "🎯 Aiming for structural weak points. +5 Striking, +5 Inspection.",
+        "traitNarrativeEffects": "Trained eye for identifying and exploiting structural vulnerabilities in armor, equipment, or stance.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Striking",
+            "modifier": 5
+          },
+          {
+            "skill": "Inspection",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 50
+          }
+        ]
       },
-      {
-        "skill": "Inspection",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1711
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 50
-      }
-    ]
+    }
   }
 }

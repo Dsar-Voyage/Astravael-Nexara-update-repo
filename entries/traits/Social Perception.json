@@ -1,29 +1,38 @@
 {
   "Social Perception": {
-    "name": "Social Perception",
-    "description": "💬 Reading a room's dynamics. +5 Perception, +5 Diplomacy.",
-    "traitNarrativeEffects": "Ability to perceive unspoken alliances, tensions, and agendas in a social gathering.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Perception",
-        "modifier": 5
+    "id": "Social Perception",
+    "components": {
+      "Trait": {
+        "name": "Social Perception",
+        "description": "💬 Reading a room's dynamics. +5 Perception, +5 Diplomacy.",
+        "traitNarrativeEffects": "Ability to perceive unspoken alliances, tensions, and agendas in a social gathering.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Perception",
+            "modifier": 5
+          },
+          {
+            "skill": "Diplomacy",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 50
+          }
+        ]
       },
-      {
-        "skill": "Diplomacy",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1717
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 50
-      }
-    ]
+    }
   }
 }

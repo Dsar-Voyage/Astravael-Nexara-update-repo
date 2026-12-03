@@ -1,24 +1,20 @@
 {
   "Civic Commons": {
-    "name": "Civic Commons",
-    "region": "Forum Heights",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Civic Commons is the district that keeps Central Relstaris from belonging only to officials: gardens lit by the city grid, festival plazas, family services, school courts and affordable food terraces under the shadow of government towers. Residents eat lunch here, children visit public institutions, and mixed-house families gather without anyone checking whose house they belong to. It is open and lively, and considerably less formal than anything uphill. The district was built and rebuilt in pieces, so its halls and terraces sit on older foundations that once served other purposes, with star-metal bracing showing through at the stair heads and old conduit runs reused to carry the garden lighting. Nothing here holds to one palette: the food terraces are warm stone, the service halls plain pale composite, the gardens dark planting over glowing paving, and the change from one to the next is abrupt. Corelight is the district's clock as much as its light, brightening as the work period opens, holding through the evening crowds and dropping back through the maintenance window, which is when the terraces begin to pack up. Everything here costs something, from a meal to a childcare place to a festival pitch, and the district's reputation rests on being the part of Central Relstaris where those costs are still manageable for an ordinary household.",
-    "hiddenInfo": "The Commons absorbs the human cost of the politics practised above it. The Petitioners' Rest Hall exists because ordinary people spend days navigating government, and its staff see who has been ground down by a process long before the Republic hears about it. Community Mediation Rooms handle mixed-house disputes that would become house incidents if they reached the Concourse, and mediators work hard to keep them local. Family Services caseworkers track patterns in household records that map neatly onto whichever district has recently lost services, which makes their aggregate reports politically awkward. Festival scheduling in the Shared Festival Plaza is negotiated between cultural groups under pressure from house sponsors who would prefer prominence, and the coordinator's rota is defended fiercely. The Open Debate Steps are watched informally by Forum staff, because an argument that catches on here reliably reaches the Speaking Floor within the month.",
-    "areas": {
-      "Shared Festival Plaza": {
-        "description": "An open plaza built for citywide celebration and rotating cultural festivals, with fitted service points for stages, kitchens and light arrays. Between festivals it is simply a very large bright square. During one, it is the only place in Relstaris where eight cities' music plays within fifty metres of each other. The paving is laid over much older civic surface, the service points sunk into sockets cut through both layers and worn smooth by traffic. Pitches are allocated by permit and charged by position, and traders contest the corners that take the most custom. Light arrays run off the civic grid and dim with the maintenance window, which organisers plan around rather than argue with. A ring of scorch-marked plates near the kitchen points is replaced more often than anything else here.",
-        "paths": [
-          "Corelight Gardens",
-          "Open Debate Steps",
-          "Public Food Terraces",
-          "Public Performance Walk"
-        ],
+    "id": "Civic Commons",
+    "components": {
+      "Location": {
+        "name": "Civic Commons",
+        "region": "Forum Heights",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Civic Commons is the district that keeps Central Relstaris from belonging only to officials. Under the shadow of government towers, it gathers gardens lit by the city grid, festival plazas, family services, school courts, and affordable food terraces. Residents eat lunch here, children visit public institutions, and mixed-house families gather without anyone checking whose house they belong to. The district is open and lively, and considerably less formal than anything uphill. Because the district was built and rebuilt in pieces, its halls and terraces rest on older foundations that once served other purposes. Star-metal bracing shows through at the stair heads, and old conduit runs have been reused to carry the garden lighting. Nothing holds to a single palette. The food terraces are built of warm stone, the service halls of plain pale composite, and the gardens of dark planting laid over glowing paving, with an abrupt change from one to the next. Corelight acts as the district's clock as much as its illumination, brightening as the work period opens, holding steady through the evening crowds, and dropping back during the maintenance window when the terraces begin to pack up. Everything here costs something, from a meal to a childcare place or a festival pitch, and the district's reputation rests on being the part of Central Relstaris where those costs remain manageable for an ordinary household.",
+        "hiddenInfo": "The Commons quietly absorbs the human cost of the politics practiced above it. The Petitioners' Rest Hall exists because ordinary people spend days navigating government bureaucracy, and its staff see who has been ground down by a process long before the Republic hears about it. In the Community Mediation Rooms, staff handle mixed-house disputes that would escalate into house incidents if they ever reached the Concourse, and mediators work hard to keep those disputes local. Meanwhile, Family Services caseworkers track patterns across household records that map neatly onto whichever district has recently lost services, making their aggregate reports politically awkward. In the Shared Festival Plaza, festival scheduling is negotiated between cultural groups under pressure from house sponsors who would prefer prominence, and the coordinator's rota is defended fiercely. The Open Debate Steps are watched informally by Forum staff, because an argument that catches on here reliably reaches the Speaking Floor within the month.",
+        "x": -172,
+        "y": 152,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8e960d8-c734-4c29-95ef-74c2ac8996cb.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a0deeb1-1c44-476a-b6f0-17de3f107116.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,244 +23,26 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Shared Festival Plaza": true,
+          "Corelight Gardens": true,
+          "Open Debate Steps": true,
+          "Family Services Hall": true,
+          "Civic School Court": true,
+          "Public Performance Walk": true,
+          "Youth Flight Park": true,
+          "Community Mediation Rooms": true,
+          "Public Food Terraces": true,
+          "Central Recreation Court": true,
+          "Petitioners' Rest Hall": true,
+          "Night Garden Walk": true
         }
       },
-      "Corelight Gardens": {
-        "description": "Public gardens illuminated from below by the visible city grid, planted with species that tolerate constant soft light and arranged for sitting rather than display. Office workers claim the benches at midday. The blue underglow makes the foliage read slightly unreal, which residents stopped noticing years ago. The glowing paths run along reused conduit channels, and the beds are built over an older surface that shows at the margins. The underglow rises and falls with city routing, so the gardens are brightest at the turn of the work period and noticeably dimmer during maintenance. Caretakers replant constantly and post notices asking people not to sit on the light strips. One bench has been repaired in a wood that does not match the others and is the most used in the garden.",
-        "paths": [
-          "Civic School Court",
-          "Night Garden Walk",
-          "Shared Festival Plaza",
-          "Youth Flight Park"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/961c4db0-119a-4df9-993e-d522da6e348c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Open Debate Steps": {
-        "description": "Shallow public steps where anyone may speak, argue or heckle without a permit, facing a paved area that fills and empties through the day. Regulars hold their usual positions. Forum staff pass through often enough that a good argument here has a genuine chance of reaching a hearing. The steps are old stone patched in newer composite where the traffic has worn them through, and the patches have themselves been patched. Light comes up through the paving in front of them and strengthens through the evening, which is when the crowd is largest. Nobody schedules or moderates, and the only enforcement is a warden who arrives when the paving stops being passable. A worn flat stone near the centre is understood to be where a speaker stands, and people step around it when nobody is using it.",
-        "paths": [
-          "Petitioners' Rest Hall",
-          "Public Performance Walk",
-          "Shared Festival Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c23cca4-4999-4a22-b945-6d998617146b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Family Services Hall": {
-        "description": "Childcare assistance, household records, mediation intake and public support, handled at open desks with private rooms available on request. Caseworkers carry heavy loads and know their neighbourhoods. The hall is designed to be walked into by someone who has not yet decided to ask for help. The building is plain newer construction around an older civic core, the original stair and its heavy balustrade left standing in an otherwise modern room. Light is warm and steady and does not dim with the city's routing, because the hall keeps longer hours than the offices uphill. Caseworkers are direct about what is subsidised and what must be paid, since childcare, housing and records all carry costs. A basket of spare hair ties and clips by the desks exists because parents keep needing them.",
-        "paths": [
-          "Civic School Court",
-          "Community Mediation Rooms",
-          "Petitioners' Rest Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/77df5652-896c-4867-ba34-88cb9061fb56.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Civic School Court": {
-        "description": "A court built for field trips, public history lessons and youth events, with demonstration spaces and seating scaled for children. Classes from every district cycle through weekly. Teachers use the Citadel visible above as a teaching aid and spend a lot of time correcting what the children already believe about it. The court is set into a gap between two older buildings, its walls carrying the cut lines of a structure that was removed to make room for it. Its paving is soft composite over older stone in blocks of different colours, replaced in sections rather than all at once. Visits are booked by school and free, though travel costs fall on the schools furthest away. A painted line marking where classes assemble has been repainted slightly off the original at least twice.",
-        "paths": [
-          "Central Recreation Court",
-          "Corelight Gardens",
-          "Family Services Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d029e8c-c5eb-4518-8f52-0d1852ddf42e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Performance Walk": {
-        "description": "A pedestrian walk given over to street performers, student groups and cultural demonstrations, with marked pitches allocated by a public rota. Standards vary wildly and the crowd is honest about it. On good evenings, three traditions from three cities are being performed within earshot of each other. The walk runs beneath an older arcade whose columns carry newer lighting brackets bolted into fixings cut for something else. The light strengthens as the evening crowd builds and thins again through the maintenance window, which performers treat as closing time. Pitches are free but rationed, the rota is posted and policed by the performers themselves, and a pitch held beyond its slot is a genuine argument. A chalked score of pitch numbers on one column is redrawn every few days.",
-        "paths": [
-          "Night Garden Walk",
-          "Open Debate Steps",
-          "Public Food Terraces",
-          "Shared Festival Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5dc39c6c-e82b-4d45-a102-73c5b33f43d5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Youth Flight Park": {
-        "description": "A controlled movement and flight play space with soft field boundaries, graded height limits and supervisors who intervene rarely but decisively. Children learn to fly properly here rather than off a residential roof. The park is loud, chaotic and the most genuinely equal space in Central Relstaris. The field emitters sit on a frame built over an older open court, the original paving still visible beneath the soft surfacing at the edges. Boundary lights hold their level through the day because the park runs on a protected supply, unlike the terraces around it. Use is free, equipment loan is not, and supervisors ground a child for the session without consulting the parent first. A dented panel on the lowest boundary frame has been repaired until its colour matches nothing around it.",
-        "paths": [
-          "Central Recreation Court",
-          "Corelight Gardens"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eabf343f-f3f9-402b-aceb-4b58927ee73f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Community Mediation Rooms": {
-        "description": "Small neutral rooms for neighbourhood and mixed-house dispute resolution, booked freely and staffed by mediators with no house affiliation on duty. Sessions are confidential and unrecorded. Most disputes settled here would have become formal house matters if they had travelled another kilometre uphill. The rooms are partitions inside a single older hall, and the original ceiling runs above them unbroken, carrying conduit that serves the whole block. Their lighting is flat, warm and identical in every room, chosen so that no room reads as the better one to be given. Booking is free and open to anyone resident in the city, and mediators refuse sessions where one party has been brought under pressure. A jug of water and two plain cups sit in every room, and the cups never match.",
-        "paths": [
-          "Family Services Hall",
-          "Petitioners' Rest Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/751c3875-7cfd-4132-adac-0e4e11c52e2f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Food Terraces": {
-        "description": "Stepped terraces of affordable food stalls drawing on traditions from across the city, with shared seating and no reserved tables. Prices are posted and modest. Protesters, clerks and off-duty protectors regularly end up at the same table because there is nowhere else to sit. The terraces are cut into an older slope, the stall bays fitted into arches that served some other purpose before the kitchens arrived. Stallholders pay for their pitches and for their power draw, which is why the boards list what is cheap today rather than a fixed menu. Light here is warm and local rather than the blue of the roadbeds, and it comes on early because the terraces open before the offices do. The long shared tables carry initials cut into them going back further than any current stallholder.",
-        "paths": [
-          "Central Recreation Court",
-          "Night Garden Walk",
-          "Public Performance Walk",
-          "Shared Festival Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e2dba486-54b8-4ce4-aa0d-795dfc3787a8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Central Recreation Court": {
-        "description": "Open court space for public games, exercise and noncompetitive training, marked for several sports and used for all of them at once. Equipment is available on loan. Academy students occasionally come down to train here and are reliably beaten by local pensioners at something. The court is laid over an older civic surface, and the markings of at least three games overlap in different colours, none of them removed when the next was added. Light comes from posts around the perimeter and dims with the city's maintenance window, which ends play more reliably than any rule. Loan equipment is free against a deposit, and the deposit is why the better gear is always out. A goal frame at one end has been straightened so often that it no longer quite matches its partner.",
-        "paths": [
-          "Civic School Court",
-          "Public Food Terraces",
-          "Youth Flight Park"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/36877234-3bc7-4af0-b073-3bc24bafda73.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Petitioners' Rest Hall": {
-        "description": "Practical shelter for citizens spending days navigating government: seating, charging points, water, lockers and advice on which office actually handles what. Staff keep it calm and warm. The hall's informal knowledge of the bureaucracy is better than the bureaucracy's own, and it is offered free. The hall is an older civic room refitted plainly, heavy original beams above and cheap comfortable seating below. Its light is warm and constant rather than following the routing shifts outside, because people sleep here between hearings. Lockers are free for the day, water is free, and the food counter charges the lowest prices in the district. A wall board of handwritten office directions has been corrected by so many hands that the original is barely visible.",
-        "paths": [
-          "Community Mediation Rooms",
-          "Family Services Hall",
-          "Open Debate Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/19938ef0-8ef5-4758-8843-58415af69f80.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Night Garden Walk": {
-        "description": "A quiet path through planted terraces used after dark for dates, recovery and the conversations that follow difficult political sessions. Lighting is kept low enough to see the sky. It is the one route in Central Relstaris where people slow down without being asked to. The path runs along an older retaining structure, its stonework left rough where later work was removed rather than faced over. The low lighting is on a separate supply and holds its level rather than moving with the grid, which the people who use it appreciate. Caretakers work the path before it opens and after it empties, and vendors are not permitted along it at all. A bench set slightly off the path in a gap between plantings is the most sought-after seat in the district and is never advertised.",
-        "paths": [
-          "Corelight Gardens",
-          "Public Food Terraces",
-          "Public Performance Walk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8026d00-b94d-40da-bfc2-54f834a847ee.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 53
       }
-    },
-    "x": -172,
-    "y": 152,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bd34207e-0620-4711-9ec7-00ab14f0d2b6.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

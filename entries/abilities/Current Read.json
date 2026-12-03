@@ -1,20 +1,29 @@
 {
   "Current Read": {
-    "name": "Current Read",
-    "description": "Sense a change in an engaged electromagnetic field or exposed current path.\n\nThis proposed expression contains sensing and redirection, not data access, hacking, unlimited power generation or immunity to electrical hazards. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Electromagnetic perception and redirection",
-        "amount": 1
+    "id": "Current Read",
+    "components": {
+      "Ability": {
+        "name": "Current Read",
+        "description": "Sense a change in an engaged electromagnetic field or exposed current path.\n\nThis proposed expression contains sensing and redirection, not data access, hacking, unlimited power generation or immunity to electrical hazards. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Electromagnetic perception and redirection",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 15
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

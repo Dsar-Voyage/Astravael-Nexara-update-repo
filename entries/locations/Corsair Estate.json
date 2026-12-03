@@ -1,25 +1,20 @@
 {
   "Corsair Estate": {
-    "name": "Corsair Estate",
-    "region": "The Ledger Terraces",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "House Corsair's family compound on the high west terrace, looking down over the whole interchange the family made. It is a compound rather than a single mansion: a main house, a row of guest houses, gardens, and a private landing terrace for family flight. Residence, leadership seat, and the family's private face. It stands above the Ledger District and the Forgeworks, reached by the terrace routes up from the working quarters or directly by air, and it is not a fortress and has never needed to be. The buildings are pale composite and weathered copper, comfortable rather than grand, arranged for a family that works and receives in the same rooms. Days run to family life, house business, guests, branch-family visits and the constant low pressure of leading a city by being difficult to replace rather than by title: there is no throne here, no council of lords and no civic crown, and the estate's authority rests entirely on everyone else needing the routes to keep working. The family, branch families, invited guests, staff and house security move through it continuously. From the outer walls the whole interchange is visible at once, quays and terraces and skyhooks, which is the reason the compound stands where it does.\n\nWork on offer here: House Corsair — Three Branches, One Answer (ask Xyren Corsair).",
-    "hiddenInfo": "Xyren leads House Corsair by being difficult to replace rather than by title, carrying Commerce he never trained for on top of Magic Branch responsibilities he did, and the Legacy Chamber kept for his father Torvex is the unresolved centre of that. What becomes of the room is an inheritance question the family has not been willing to open. Branch tension runs through the guest houses: which branches are thin, which are stationed elsewhere, and who has not been invited back. Maelrix is based at the Open Circle and Seryn crosses to the Redcourt, so the Estate's own members are embedded in the two institutions most likely to embarrass it. The Family Vault holds the Corsair end of agreements whose other ends sit in the Varriko bond vaults down the bank, which matters a great deal while a forged bond is circulating. The Security Wing logs everything that enters a compound that is deliberately not a fortress, and the Private Landing Terrace records who arrived without walking up past the working quarters.",
-    "areas": {
-      "Main Corsair House": {
-        "description": "The family's principal residence, a long building of pale composite and weathered copper, more comfortable than grand, with route-boards in the entrance hall because even here people check departures. Family meals happen at one table. Staff move through it constantly and are treated as part of the household rather than around it. The building runs long rather than tall, with wide doors, worn floors and rooms that open into one another, and it is warm in the way a house is warm when somebody is always in it. Guests are received in the rooms the family actually uses, and nothing is displayed for effect except the maps.",
-        "paths": [
-          "Estate Gardens",
-          "Family Council Room",
-          "Old Route-Map Gallery",
-          "Staff and Service Quarters",
-          "Xyren’s Office"
-        ],
+    "id": "Corsair Estate",
+    "components": {
+      "Location": {
+        "name": "Corsair Estate",
+        "region": "The Ledger Terraces",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "House Corsair's family compound on the high west terrace, looking down over the whole interchange the family made. It is a compound rather than a single mansion: a main house, a row of guest houses, gardens, and a private landing terrace for family flight. Residence, leadership seat, and the family's private face. It stands above the Ledger District and the Forgeworks, reached by the terrace routes up from the working quarters or directly by air, and it is not a fortress and has never needed to be. The buildings are pale composite and weathered copper, comfortable rather than grand, arranged for a family that works and receives in the same rooms. Days run to family life, house business, guests, branch-family visits and the constant low pressure of leading a city by being difficult to replace rather than by title: there is no throne here, no council of lords and no civic crown, and the estate's authority rests entirely on everyone else needing the routes to keep working. The family, branch families, invited guests, staff and house security move through it continuously. From the outer walls the whole interchange is visible at once, quays and terraces and skyhooks, which is the reason the compound stands where it does.\n\nWork on offer here: House Corsair — Three Branches, One Answer (ask Xyren Corsair).",
+        "hiddenInfo": "Xyren leads House Corsair by being difficult to replace rather than by title, carrying Commerce responsibilities he never trained for on top of the Magic Branch duties he did train for, and the Legacy Chamber kept for his father Torvex remains the unresolved center of that strain. What eventually becomes of the room is an inheritance question the family has not been willing to open. Quiet branch tension runs through the guest houses over which branches are thin, which are stationed elsewhere, and who has not been invited back. Because Maelrix is based at the Open Circle and Seryn crosses to the Redcourt, the Estate's own members are embedded in the two institutions most likely to embarrass it. Inside the compound, the Family Vault holds the Corsair end of agreements whose other ends sit in the Varriko bond vaults down the bank—a tie that matters a great deal while a forged bond is circulating. Meanwhile, the Security Wing logs everything that enters a compound that is deliberately not a fortress, and the Private Landing Terrace records who arrived without walking up past the working quarters.",
+        "x": -168,
+        "y": -5,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c4bc3e1-151e-4a27-b06d-0d7ccd63114d.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bdf99f40-d008-4ecd-ac36-5aca18635020.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,239 +23,26 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Main Corsair House": true,
+          "Xyren’s Office": true,
+          "Family Council Room": true,
+          "Old Route-Map Gallery": true,
+          "Legacy Chamber for Xyren’s father": true,
+          "Family Vault": true,
+          "Estate Gardens": true,
+          "Corsair Estate Guest Row": true,
+          "Branch Family Guest Houses": true,
+          "Staff and Service Quarters": true,
+          "Security Wing": true,
+          "Private Landing Terrace": true
         }
       },
-      "Xyren’s Office": {
-        "description": "The head of house's working room, holding both branches at once: magic references along one wall, route and cargo ledgers along the other, neither shelf tidy. Xyren works here late by preference. The newest sign from the Waypoint wall usually ends up leaning in a corner, unremarked and never thrown away. The room is smaller than its occupant's position suggests, lit by a working lamp long after the rest of the house is dark, and it opens onto a corridor rather than onto anything ceremonial. Anyone with something genuinely urgent is let in, which is why the door stands propped rather than shut.",
-        "paths": [
-          "Family Council Room",
-          "Main Corsair House",
-          "Old Route-Map Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82939461-01f2-4d70-af35-24b0b5b7fdea.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Family Council Room": {
-        "description": "Where house decisions are argued out among the branches, around a table old enough to have heard the same arguments before. Magic, Commerce and Swordsmanship sit at it as equals in theory. In practice whoever can show that the route works wins, which is how Corsair has always settled things. It is a plain room with one long table, seating on every side and a display wall at the end for the only kind of argument that ever settles anything. Sessions run long and are not recorded. The household can tell how a meeting went by how quickly people leave the room afterwards. Branch representatives travel in for a full session, and the guest houses fill the night before one whether or not anybody has said what it is about.",
-        "paths": [
-          "Legacy Chamber for Xyren’s father",
-          "Main Corsair House",
-          "Xyren’s Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e07200c2-e332-41dd-a772-93883bf69c9a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Old Route-Map Gallery": {
-        "description": "A long gallery of historical route maps, from hand-drawn early charts to current live displays, tracing how the family made itself indispensable. Guests are walked through it deliberately and slowly. Several maps show routes that no longer exist, and one shows a Quilrath link that nobody stops to discuss. The gallery is lit low and hung along both walls, the earliest charts under glass and the live displays running at the far end. Guests are walked from oldest to newest, and the walk is the argument. It is the only part of the estate that makes a claim out loud, and it makes it entirely in routes.",
-        "paths": [
-          "Corsair Estate Guest Row",
-          "Main Corsair House",
-          "Xyren’s Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/16e7041e-dde2-47d9-b6e4-a9b2e2e64318.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Legacy Chamber for Xyren’s father": {
-        "description": "A quiet room kept for Torvex Corsair, who died in the Second Dravon Conflict: his effects, his ledgers, and the branch responsibilities that fell to a son already carrying another. Nobody in the family uses it casually. What eventually happens to this room is an inheritance question the house has not resolved. The room is kept as it was, plainly furnished and clean, ledgers shelved in his order rather than anyone else's and the shutters opened during the day. Nothing has been catalogued or removed. Members of the family go in alone and do not mention afterwards that they have. Staff clean it on the same round as the rest of the house, which is the only routine the room has.",
-        "paths": [
-          "Family Council Room",
-          "Family Vault"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5696e0c8-25a8-4cf7-bd97-ce4f14dc6991.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Family Vault": {
-        "description": "Secured storage for house instruments, seals, contracts, and the objects a family keeps for what they mean rather than what they are worth. Access is limited and recorded. The vault holds the Corsair end of agreements whose other ends sit in the Varriko bond vaults down the bank, which is not currently comfortable. It is a controlled room rather than a spectacle, set behind the security wing, held at steady conditions and opened by arrangement. What is inside is indexed and mostly unremarkable to look at, and the record of an opening is kept whether or not anything was actually moved. Access is by arrangement rather than on request, and an arrangement made at short notice is itself a thing the household remembers.",
-        "paths": [
-          "Legacy Chamber for Xyren’s father",
-          "Security Wing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c8d379e9-e42d-41c3-afc7-c23bb3c83506.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Estate Gardens": {
-        "description": "Terraced planting along the compound's river side, maintained but not manicured, with benches placed for the view down over the working quarters. Business gets done walking here that would be impossible sitting down. From the outer wall the whole interchange, quays and terraces and skyhooks, reads as one machine. The planting steps down in rope-tan stone beds, kept alive rather than shaped, with gravel paths and benches at the turns, warm in the afternoon and windy at the wall. The household treats a long circuit of the gardens as a sign that something is being decided. Guests are walked out here when a conversation needs to happen without a table in the middle of it.",
-        "paths": [
-          "Branch Family Guest Houses",
-          "Corsair Estate Guest Row",
-          "Main Corsair House",
-          "Private Landing Terrace"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/75b0081f-a564-425b-a478-107a17f9368b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Corsair Estate Guest Row": {
-        "description": "A row of separate guest houses for visitors the Estate hosts directly, each with its own entrance and its own route-board. Being placed near the main house rather than at the far end of the row is a message, and every regular visitor knows how to read it. Overflow goes down to Merchant Row. The houses are modest and well kept, each with its own frontage, and the boards are in the halls because a guest here checks departures before breakfast. Staff service them between visits. Placement in the row is the estate's quietest instrument, and nobody has ever written the rule down. A guest who has been moved along the row between visits works out why before anyone tells them.",
-        "paths": [
-          "Branch Family Guest Houses",
-          "Estate Gardens",
-          "Old Route-Map Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d4ddbf03-5023-4c78-ba86-824528268bd4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Branch Family Guest Houses": {
-        "description": "Quarters kept for Corsair branch families visiting from elsewhere, some of them occupied for months at a time. Furnishings are family rather than formal. This row carries the compound's real politics: which branches are thin, which are stationed away, and who has not been invited back recently. The houses are larger and plainer than the guest row's, furnished for stays measured in seasons rather than nights, with children's things left in them between visits. The row is quiet for months and then entirely full, and the household knows which it is going to be long before anything is announced. Branch families come for council sessions, for schooling, for work in the city, or because there is nowhere else to be.",
-        "paths": [
-          "Estate Gardens",
-          "Corsair Estate Guest Row"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8fe48d20-5929-4952-80c7-225ee0fe216c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Staff and Service Quarters": {
-        "description": "Living and working space for the household staff who keep a compound this size functioning: kitchens, stores, laundry, and the supply entrance. Long-serving staff know more about the family's rhythms than most of the family does. They are also the people guests forget are standing in the room. This is the working half of the compound, with the kitchens running from before dawn and deliveries coming up from the working quarters, and the pace here is steadier than anywhere else on the estate. The kitchens know who is in the house well before the council room does. Work here is organised around the family's schedule and reorganised around it again without comment whenever the schedule changes.",
-        "paths": [
-          "Main Corsair House",
-          "Security Wing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7e349e37-24d5-4f62-b6c7-4599eb5fc70f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Security Wing": {
-        "description": "House security's base: watch rotations, access records, the gate and landing logs, and Korriven Corsair's standing arrangements. Unshowy and permanently staffed. The compound is not a fortress and is not meant to become one, but everything that enters it is written down somewhere in this wing. It is a plain set of rooms near the vault and the landing terrace, with watch displays and a duty desk that is never empty. The wing is deliberately undersized for a compound this large, because the estate is protected by being needed rather than by being defended, and the staff are courteous to guests and precise about names.",
-        "paths": [
-          "Family Vault",
-          "Private Landing Terrace",
-          "Staff and Service Quarters"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbf96449-4e92-4f60-a2c8-45d393c67419.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Private Landing Terrace": {
-        "description": "An open terrace on the high west edge where family and invited fliers arrive directly, bypassing the approach up from the working quarters. Wind screens, marker lights, and a clean drop to the terraces below. Who lands here rather than walking up is itself a statement, and the household notices every time. The surfacing is open composite with the screens along the inner edge and the lights set low, and the wind comes across it unbroken off the river. The landing log is kept in the security wing, so the fastest approach to the estate is also the most thoroughly recorded one. Family and invited fliers set down directly onto it; everyone else walks up through the working quarters and arrives having seen them.",
-        "paths": [
-          "Estate Gardens",
-          "Security Wing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb28b25f-33f3-4b3f-8cd5-70013bdfb5a9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 16
       }
-    },
-    "x": -168,
-    "y": -5,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/df167c4c-f2a6-4761-8050-5b0b18e20c3f.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

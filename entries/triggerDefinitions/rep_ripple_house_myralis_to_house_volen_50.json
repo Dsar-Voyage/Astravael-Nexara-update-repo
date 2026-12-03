@@ -1,38 +1,47 @@
 {
   "rep_ripple_house_myralis_to_house_volen_50": {
-    "name": "rep_ripple_house_myralis_to_house_volen_50",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.house_myralis",
-        "operator": "greaterThanOrEqual",
-        "value": 50
+    "id": "rep_ripple_house_myralis_to_house_volen_50",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_ripple_house_myralis_to_house_volen_50",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.house_myralis",
+            "operator": "greaterThanOrEqual",
+            "value": 50
+          },
+          {
+            "type": "read-number",
+            "key": "ripple.house_myralis_to_house_volen_50",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "ripple.house_myralis_to_house_volen_50",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_volen",
+            "operator": "subtract",
+            "value": 5
+          },
+          {
+            "type": "story",
+            "instruction": "Myralis' caution frustrates Volen's industrial ambitions. The player's significant standing with House Myralis is costing them ground with House Volen. This should color interactions with House Volen members — not dramatically, but perceptibly."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "ripple.house_myralis_to_house_volen_50",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 169
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "ripple.house_myralis_to_house_volen_50",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_volen",
-        "operator": "subtract",
-        "value": 5
-      },
-      {
-        "type": "story",
-        "instruction": "Myralis' caution frustrates Volen's industrial ambitions. The player's significant standing with House Myralis is costing them ground with House Volen. This should color interactions with House Volen members — not dramatically, but perceptibly."
-      }
-    ]
+    }
   }
 }

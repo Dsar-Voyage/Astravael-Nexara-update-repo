@@ -1,32 +1,40 @@
 {
   "The Dust Turn": {
-    "x": 18,
-    "y": -8,
-    "name": "The Dust Turn",
-    "basicInfo": "[Transit · High] Bends in the worked ground take the route around a shoulder of grey rock here, the surface wide enough for freight and rutted where heavy loads have worked it over. Pale stone stands close on the inside of the turn. Dust hangs in the air a long while after anything passes. The ruts run deep and hold fine grey powder that lifts at a touch, while the outer shoulder is loose stone tipped over the edge of the bend. The Outer Yards lies beyond the northern rise, and the open waste west and south is where crews go to be off the line.\n\nThe Dust Turn is where a checkpoint might stand tomorrow and did not yesterday. Approaching Quilrath the danger turns to paperwork; leaving it the danger turns to thirst.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Dust Turn",
+    "components": {
+      "Region": {
+        "x": 18,
+        "y": -8,
+        "name": "The Dust Turn",
+        "basicInfo": "[Transit · High] Bends in the worked ground take the route around a shoulder of grey rock here, the surface wide enough for freight and rutted where heavy loads have worked it over. Pale stone stands close on the inside of the turn. Dust hangs in the air a long while after anything passes. The ruts run deep and hold fine grey powder that lifts at a touch, while the outer shoulder is loose stone tipped over the edge of the bend. The Outer Yards lies beyond the northern rise, and the open waste west and south is where crews go to be off the line.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d9925809-12fc-4782-8a32-bbf59f7f54b6.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/68c018ad-53ab-411c-a59c-cc9bcf612430.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 10,
+          "max": 35
+        },
+        "factions": [
+          "House Dravon",
+          "The Unbroken Accord",
+          "The Claimants"
+        ],
+        "hiddenInfo": "The Dust Turn is where a checkpoint might stand tomorrow and did not yesterday. Approaching Quilrath the danger turns to paperwork; leaving it the danger turns to thirst.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 378
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 10,
-      "max": 35
-    },
-    "factions": [
-      "House Dravon",
-      "The Unbroken Accord",
-      "The Claimants"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

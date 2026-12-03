@@ -1,0 +1,39 @@
+{
+  "nx_arena_roster": {
+    "id": "nx_arena_roster",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_arena_roster",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "operator": "equals",
+            "value": 2,
+            "key": "arena.stage"
+          },
+          {
+            "type": "story-text",
+            "operator": "contains",
+            "value": "NX-BRACKET-ROSTER "
+          },
+          {
+            "type": "story",
+            "query": "The judges have just declared an actual player pairing for this bracket. The names identify real current pairings with no predictions or recaps."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\n\nconst q=JSON.parse(storage.nxBracket||'{}');\nconst civil=d+(c.offset||12);\nconst cycle=Math.floor((civil-1)/10), day=(civil-1)%10+1;\nconst stage=Number(check({type:'read-number',key:'arena.stage'}))||0;\nconst round=Number(check({type:'read-number',key:'arena.round'}))||0;\nconst story=String(check({type:'story-text'})||'').replace(/<[^>]*>/g,'');\nif(stage!==2||q.cycle!==undefined&&q.cycle!==cycle){skip=true;return;}\nconst line=story.match(/^(?:Narrator:\\s*)?NX-BRACKET-ROSTER (.{1,440})$/im);\nconst names=line?.[1].split('|').map(name=>name.trim())||[];\nconst known=names.filter(name=>name!=='-');\nif(names.length!==5||!known.length||new Set(known).size!==known.length||\n  names.some((name,i)=>!name||name.length>80||name!=='-'&&q.opponents?.[i]&&q.opponents[i]!==name)){\n  skip=true;return;\n}\nconst old=q.opponents||[];\nconst next=names.map((name,i)=>name==='-'?old[i]??null:name);\nif(JSON.stringify(old)===JSON.stringify(next)){skip=true;return;}\nconst resolved=next.filter(Boolean);\nif(new Set(resolved).size!==resolved.length){skip=true;return;}\nq.cycle=cycle;q.opponents=next;\nstorage.nxBracket=JSON.stringify(q);\neffects.push({type:'story',instruction:\"Use actual declared pairings, one player bout per step (days 7, 7, 8, 8, 9), and freeze the roster. Print receipts as bare lines:\\nNX-BRACKET-ROSTER Actual Name 1 | - | - | - | -\\nNX-BRACKET-RESULT 2 win | Exact Opponent Name\\nNX-QUALIFIER DAY 3\\nPut - in unknown slots. Result: Q or 1–5, win or loss, exact name. Qualifier: accepted day 1–6. Never predict a winner, pre-play a bout or replay a ruling.\"});\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
+  }
+}

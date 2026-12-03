@@ -1,38 +1,23 @@
 {
   "event_echo_relstaris_friendly_challenge": {
-    "name": "event_echo_relstaris_friendly_challenge",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "relstaris_friendly_challenge",
-        "operator": "regex",
-        "value": "completed"
+    "id": "event_echo_relstaris_friendly_challenge",
+    "components": {
+      "TriggerDefinition": {
+        "name": "event_echo_relstaris_friendly_challenge",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
       },
-      {
-        "type": "read-boolean",
-        "key": "event.running.relstaris_friendly_challenge",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 806
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "event.active",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.running.relstaris_friendly_challenge",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "story",
-        "instruction": "The Citadel returns to its business. Whatever Ark Genesis did with the friendly challenge is a public fact now, repeated with different emphasis by every House compound; Darkstar Castro's position is unchanged unless the Core Challenge Court ruled otherwise. Let people bring it up for their own reasons, not as news."
-      }
-    ]
+    }
   }
 }

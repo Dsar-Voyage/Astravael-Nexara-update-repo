@@ -1,15 +1,24 @@
 {
   "Archive Search": {
-    "name": "Archive Search",
-    "description": "Find the thing in the stacks: cross-reference catalogues, reconcile versions, restore a damaged page, and say which source supports which claim. Limited to archives the searcher can reach and read; sealed, missing or deliberately mis-shelved material stays lost, and the method reports gaps rather than filling them.",
-    "bonus": 25,
-    "cooldown": 6,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Research",
-        "amount": 20
+    "id": "Archive Search",
+    "components": {
+      "Ability": {
+        "name": "Archive Search",
+        "description": "Find the thing in the stacks: cross-reference catalogues, reconcile versions, restore a damaged page, and say which source supports which claim. Limited to archives the searcher can reach and read; sealed, missing or deliberately mis-shelved material stays lost, and the method reports gaps rather than filling them.",
+        "bonus": 25,
+        "cooldown": 6,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Research",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 681
       }
-    ]
+    }
   }
 }

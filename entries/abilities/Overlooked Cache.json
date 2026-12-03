@@ -1,29 +1,38 @@
 {
   "Overlooked Cache": {
-    "name": "Overlooked Cache",
-    "description": "Conceal a stationary object, doorway or cache rather than a person, making it fall out of notice in a room that is looked at but not searched.\n\nA new target class: a bundle in a corner, a hatch in a floor, a body under a tarp, softened into the room's arrangement so a glance slides past it. Refinement lets the effect be set and left for a stretch of time while the user is elsewhere. It holds against passive observation only — a deliberate search, a hand laid on the spot, a light shone directly on it, a scanner or a dog finds it — and objects that make noise, heat or scent are not hidden in those senses. Large or moving things exceed it.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Overlooked Cache",
+    "components": {
+      "Ability": {
+        "name": "Overlooked Cache",
+        "description": "Conceal a stationary object, doorway or cache rather than a person, making it fall out of notice in a room that is looked at but not searched.\n\nA new target class: a bundle in a corner, a hatch in a floor, a body under a tarp, softened into the room's arrangement so a glance slides past it. Refinement lets the effect be set and left for a stretch of time while the user is elsewhere. It holds against passive observation only — a deliberate search, a hand laid on the spot, a light shone directly on it, a scanner or a dog finds it — and objects that make noise, heat or scent are not hidden in those senses. Large or moving things exceed it.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Spatial concealment and shadowed presentation",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Spatial concealment and shadowed presentation",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 431
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

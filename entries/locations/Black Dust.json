@@ -1,26 +1,20 @@
 {
   "Black Dust": {
-    "name": "Black Dust",
-    "region": "Black Dust Quarter",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 1,
-    "basicInfo": "Black Dust is Tessik Luxaryn's low-lit establishment on the settlement's less legible edge, where criminal, mercenary and covert business gets done over a table rather than at gunpoint. The building is old stone and cargo plating with deadened walls and few windows, and the light inside is shaded down to lamp pools at the tables while the hard desert glare stops at the door. Gang negotiations, refugee movement, informants and stolen technology all pass through the same room. It is quietly dangerous because people make dangerous decisions here, not because violence is constant; the room is generally orderly, drinks arrive without commentary, and a dispute that starts inside is expected to finish somewhere else. No crew owns the place and no crew is allowed to behave as though it does, which is the condition on which everyone is served. Ordinary business happens here too, since a smuggler may be the only person able to move medicine and a known killer may run a transport service that completes every contract it takes. Tessik sells introductions rather than loyalty, prices both, and is candid about the difference to anyone who mistakes one for the other.",
-    "hiddenInfo": "Tessik's value is that he sells introductions rather than loyalty, and he keeps the room functional by making sure no single faction can treat it as theirs. A Dravon contact has a seat here, which the Accord-sympathetic patrons tolerate because knowing where the contact sits is worth more than driving him out. Nyra Sorel's claimed history does not match Ovar Kethrin's missing-person records or Miren Tal's identity files, and at least one of those three accounts is a deliberate construction. False safe-passage offers are sold in this building alongside real ones and are not distinguishable by price. Selka Vaereth negotiates here for the Black Pennant and distrusts Nyra on instinct she has not justified. With the Corsair shipment missing, Tessik or Nyra can supply a route toward the cargo network, and either will attach conditions that only become clear afterwards. Refugees in the quiet corner are not automatically innocent of unrelated conduct, and the staff do not ask.",
-    "areas": {
-      "Main Floor": {
-        "description": "A low room of mismatched tables under shaded lamps, the walls deadened enough that conversations do not carry. The floor is plate laid over plate, the ceiling low enough to keep sound down, and the only bright thing in the room is the serving hatch. Drinks are served without commentary and nobody is greeted by name in earshot of strangers. People come in alone, sit where they can see the door, and wait to be noticed by whoever they came for; others eat a plain meal and leave without speaking to anyone. The staff clear tables, refill water and remember faces without appearing to. The floor is busiest in the hours when the strip has gone quiet, which is deliberate.",
-        "paths": [
-          "Tessik's Booth",
-          "Gang Table",
-          "Privacy Booths",
-          "Quiet Refugee Corner",
-          "Dravon Contact Seat",
-          "Rear Deal Room"
-        ],
+    "id": "Black Dust",
+    "components": {
+      "Location": {
+        "name": "Black Dust",
+        "region": "Black Dust Quarter",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 1,
+        "basicInfo": "Black Dust is Tessik Luxaryn's low-lit establishment on the less legible edge of the settlement, a place where criminal, mercenary, and covert business gets settled over a table rather than at gunpoint. Built from old stone and cargo plating, the structure keeps the hard desert glare outside its door. Within, the walls are deadened, windows are scarce, and the light is shaded down to pools of lamplight over the tables. Gang negotiations, refugee movement, informants, and stolen technology all pass through the same space. The quiet danger here lies in the dangerous decisions people make across the tables rather than in constant violence. The room is generally orderly, drinks arrive without commentary, and any dispute that starts inside is expected to finish elsewhere. No crew owns the place and none is permitted to act as though it does—the condition on which everyone is served. Ordinary needs are met alongside covert ones, in a settlement where a smuggler may be the only person able to move medicine and a known killer may run a transport service that fulfills every contract it takes. Tessik sells introductions rather than loyalty, sets a price on both, and is candid about the difference with anyone who mistakes one for the other.",
+        "hiddenInfo": "Tessik's value lies in selling introductions rather than loyalty, and he keeps the room functional by ensuring no single faction can treat the establishment as its own territory. A Dravon contact holds a known seat here, an arrangement that Accord-sympathetic patrons tolerate because knowing exactly where the contact sits is worth more than driving him out. Nyra Sorel's claimed history conflicts with Ovar Kethrin's missing-person records and Miren Tal's identity files, and at least one of those three accounts is a deliberate fabrication. False safe-passage offers are sold under this roof alongside genuine ones, and the two cannot be told apart by price. Selka Vaereth negotiates here on behalf of the Black Pennant and distrusts Nyra on an instinct she has not justified. With the Corsair shipment missing, either Tessik or Nyra can supply a route toward the cargo network, and whoever supplies it will attach conditions that only become clear after the fact. In the quiet corner, the refugees are not automatically innocent of unrelated conduct, and the staff do not ask.",
+        "x": 0,
+        "y": -3,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/719d3077-9488-43ab-8252-990b66667ad1.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fdf40189-c242-4a9c-9e2d-ed5f8d0940ca.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -29,181 +23,23 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Main Floor": true,
+          "Tessik's Booth": true,
+          "Rear Deal Room": true,
+          "Unmarked Storage": true,
+          "Smuggler Exit": true,
+          "Gang Table": true,
+          "Quiet Refugee Corner": true,
+          "Dravon Contact Seat": true,
+          "Privacy Booths": true
         }
       },
-      "Tessik's Booth": {
-        "description": "Tessik Luxaryn's fixed corner, angled so he sees the entrance and the rear passage at once. The booth is built up from salvaged panel with a table that has been resurfaced rather than replaced, and the lamp above it is shaded so that his face is the least well-lit thing in the conversation. He takes meetings in order of usefulness and tells people plainly when their business is not worth his. What he actually sells is introductions, covert routes and information, none of it accompanied by loyalty, and the distinction is stated rather than implied. Regulars know that being invited to sit is a service being priced, not a friendship being offered.",
-        "paths": [
-          "Main Floor",
-          "Rear Deal Room",
-          "Privacy Booths"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9fb8c083-2f69-4b53-94a9-22cc1dfc4c62.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Rear Deal Room": {
-        "description": "A sealed back room with a heavy door and no windows, used when a transaction needs to be finished rather than discussed. It holds one table, hard chairs, a single overhead lamp and a power feed for testing whatever is being sold. Goods are inspected on the table before credits move, and either party can call the deal off up to the moment the transfer completes, which is one of the few house rules Tessik enforces personally. Stolen components, restricted cargo and salvage of uncertain origin all cross the same surface. The room is cleaned thoroughly and often, which regulars have decided not to think about too carefully.",
-        "paths": [
-          "Main Floor",
-          "Tessik's Booth",
-          "Unmarked Storage",
-          "Smuggler Exit"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5e5e03f5-6147-4ee5-baea-cd28ad276308.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Unmarked Storage": {
-        "description": "Racked crates and cases with no labels, no manifest and no stated owner, held for a fee and a deadline. The racking is welded salvage bolted to the floor, the air is dry and still, and a single strip light runs the length of the ceiling above rows of containers that have been stacked, shifted and restacked for years. Tessik does not open what he stores and does not extend the deadline; the terms are given once, in full, and he repeats them to anyone who tries to talk them down. What sits here ranges from a household's records and salvaged family objects to components nobody wants found in their own building. Unclaimed goods become his, which is stated up front and has never once been renegotiated.",
-        "paths": [
-          "Rear Deal Room",
-          "Smuggler Exit"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e68a7c09-80ad-460e-85bd-cc450ca6258f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Smuggler Exit": {
-        "description": "A narrow service cut through the rear wall onto a lane the strip lighting does not reach. The cut is just wide enough for a person and a case, with the plating around it reinforced, the floor worn smooth in a single track and the hinges kept quiet by somebody's regular attention. It is used for departing cargo, departing people and departures that need to look like they never happened. Nobody guards it and nobody logs it, which is the arrangement: Tessik keeps the room functional by not being the person who knows who left, and by being able to say so honestly. The lane outside is unlit and open at both ends. The door has been replaced three times and reinforced each time.",
-        "paths": [
-          "Rear Deal Room",
-          "Unmarked Storage",
-          "Quiet Refugee Corner"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/27241d0f-bba3-4fe9-a991-f03a62699a98.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Gang Table": {
-        "description": "A long table by the wall where crew business is conducted semi-openly: Jackals, Pennant, Halo and unaffiliated operators, rarely all at once. It is the largest piece of furniture in the building, built from a single salvaged panel on welded legs, and it is never given to ordinary drinkers even when it stands empty. The seating order is its own argument. What crosses it is mostly practical: territory, hauling, protection terms, which crew is flying what and whether a route is worth the fuel. Disputes that start here are expected to finish outside, and the expectation is enforced by the room rather than by staff.",
-        "paths": [
-          "Main Floor",
-          "Privacy Booths"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb929f5b-1707-4a34-879c-6d8fc8f12d4b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quiet Refugee Corner": {
-        "description": "A shadowed nook near the rear cut where people who have just left Quilrath sit while somebody negotiates on their behalf. There are benches, a low table and a screen that can be pulled across, and the corner is deliberately positioned so that nobody sitting in it has their back to the room. Water arrives without being ordered. Some occupants are exhausted civilians with children asleep against them, some are fighters, and the staff do not ask which. An outside classification proves nothing here, and neither does an outside warrant. What happens next depends entirely on who agrees to move them and whether that person is telling the truth about where.",
-        "paths": [
-          "Main Floor",
-          "Smuggler Exit"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/696980a6-6a41-457e-9aa6-b7c0bb013434.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Dravon Contact Seat": {
-        "description": "One specific seat, known to the room, where a Dravon-aligned intermediary conducts business without pretending otherwise. It is a single chair at a small table against the wall, unremarkable in itself and left conspicuously empty when its occupant is absent. Nobody acknowledges him and everybody tracks him. Dravon pressure reaches Dustfall through intermediaries, informants and route arrangements rather than through open authority, and this seat is the visible end of that. Tessik permits the arrangement because a visible contact is a manageable one, and has said so to people who objected loudly.",
-        "paths": [
-          "Main Floor",
-          "Privacy Booths"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed055b22-2507-4099-8a67-2ed1fe1bd928.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Privacy Booths": {
-        "description": "Screened booths with signal-deadened panelling, rented by the hour for conversations that cannot be overheard. The panelling is genuine current equipment rather than improvised shielding, fitted into frames of salvaged plate, and each booth holds a table and facing benches with a curtain that closes the last gap. The deadening is genuine but bounded, and Tessik makes no promise beyond the equipment's actual capability; the rate and the limits are posted together. Crews, brokers and ordinary households settling something delicate all use them. People still assume more secrecy than the panels provide, which has cost at least two of them badly.",
-        "paths": [
-          "Main Floor",
-          "Tessik's Booth",
-          "Gang Table",
-          "Dravon Contact Seat"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2dac9637-eb41-46f3-a768-4ddcba1d3699.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 3
       }
-    },
-    "x": 0,
-    "y": -3,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3066342c-d7f0-4627-a009-a68616788fc1.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,34 +1,43 @@
 {
   "Crimson Ascension": {
-    "name": "Crimson Ascension",
-    "description": "Release the full might of your crimson energy and become living crimson energy, nearly tripling speed and combat capability while it lasts. It drains energy and affinity rapidly; when it ends, by choice or by running dry, the body reverts to flesh with its crimson reserves spent, and anything further is Starian strength and will alone.\n\nArk Genesis's signature, learned only at the very top of both the crimson affinity and Genesis combat ladders.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Crimson energy and force",
-        "amount": 1
+    "id": "Crimson Ascension",
+    "components": {
+      "Ability": {
+        "name": "Crimson Ascension",
+        "description": "Release the full might of your crimson energy and become living crimson energy, nearly tripling speed and combat capability while it lasts. It drains energy and affinity rapidly; when it ends, by choice or by running dry, the body reverts to flesh with its crimson reserves spent, and anything further is Starian strength and will alone.\n\nArk Genesis's signature, learned only at the very top of both the crimson affinity and Genesis combat ladders.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Crimson energy and force",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Genesis / Orvantis / Zelvaris pressure practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 30
+          },
+          {
+            "type": "characterLevel",
+            "amount": 12
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "trait",
-        "variable": "Genesis / Orvantis / Zelvaris pressure practice",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 30
-      },
-      {
-        "type": "characterLevel",
-        "amount": 12
+      "Template": {},
+      "Order": {
+        "order": 719
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

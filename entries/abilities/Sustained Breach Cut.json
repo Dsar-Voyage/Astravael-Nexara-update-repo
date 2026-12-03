@@ -1,29 +1,38 @@
 {
   "Sustained Breach Cut": {
-    "name": "Sustained Breach Cut",
-    "description": "Hold a continuous cutting emission for long enough to breach heavy structure — a hull plate, a bulkhead, a rockfall, a sealed blast door — while walking the cut along its line.\n\nMaster scope is uninterrupted duration: the cut stays coherent while the user moves along it, and it continues through material that would defeat a single lance. Every span of the cut costs fatigue and the overuse ladder, and the user cannot fight, fly or protect anyone while cutting. Thick, layered or actively cooled material slows the line and may stop it. Molten edges, pressure release and what lies behind the breach are hazards the cut does not manage.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Sustained Breach Cut",
+    "components": {
+      "Ability": {
+        "name": "Sustained Breach Cut",
+        "description": "Hold a continuous cutting emission for long enough to breach heavy structure — a hull plate, a bulkhead, a rockfall, a sealed blast door — while walking the cut along its line.\n\nMaster scope is uninterrupted duration: the cut stays coherent while the user moves along it, and it continues through material that would defeat a single lance. Every span of the cut costs fatigue and the overuse ladder, and the user cannot fight, fly or protect anyone while cutting. Thick, layered or actively cooled material slows the line and may stop it. Molten edges, pressure release and what lies behind the breach are hazards the cut does not manage.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Radiant Lance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Radiant Lance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 439
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

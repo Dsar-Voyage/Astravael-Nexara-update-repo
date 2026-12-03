@@ -1,24 +1,33 @@
 {
   "Core Steadying": {
-    "name": "Core Steadying",
-    "description": "Apply restorative contact to another Elyri's destabilised core, settling the early rungs of the overuse ladder — dimmed eyes, flicker, incipient weakness — so the patient stops sliding further.\n\nExpert scope is the Elyri core itself as a treatable structure: the user reads the rung by contact and steadies it, which ordinary healing cannot. It works on the early ladder only; transparency, leakage and fracture are beyond it, and it never restores output already spent. The steadying draws on the user's own core, so the user's ladder moves while the patient's holds. Not a cure for repeated overuse and no permission to resume the work that dimmed them.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Core Steadying",
+    "components": {
+      "Ability": {
+        "name": "Core Steadying",
+        "description": "Apply restorative contact to another Elyri's destabilised core, settling the early rungs of the overuse ladder — dimmed eyes, flicker, incipient weakness — so the patient stops sliding further.\n\nExpert scope is the Elyri core itself as a treatable structure: the user reads the rung by contact and steadies it, which ordinary healing cannot. It works on the early ladder only; transparency, leakage and fracture are beyond it, and it never restores output already spent. The steadying draws on the user's own core, so the user's ladder moves while the patient's holds. Not a cure for repeated overuse and no permission to resume the work that dimmed them.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Living Restoration",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Living Restoration",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 450
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

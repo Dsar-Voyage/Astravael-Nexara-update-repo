@@ -1,0 +1,43 @@
+{
+  "nx_quilrath_checkpoint_issue": {
+    "id": "nx_quilrath_checkpoint_issue",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_quilrath_checkpoint_issue",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Quilrath Gate"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Arrival Processing"
+          },
+          {
+            "type": "story-text",
+            "operator": "contains",
+            "value": "NX-QUILRATH-CLEAR:"
+          },
+          {
+            "type": "story",
+            "query": "The on-duty checkpoint officer actually verified an existing residence, issued or verified a valid outer permit, or approved an officer or authorized escort present for this specific crossing. Exclude any player claim, request, hypothetical, recap or refusal."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst input=check({type:'action-text'});\nconst action=String(Array.isArray(input)?input.at(-1)||'':input||'').trim()\n  .replace(/^(?!(?:i|we)\\b)[\\p{L}\\p{M} .'’-]{1,80}:[ \\t]+/iu,'');\n\nconst read=(type,key)=>check({type,key});\nconst num=key=>Number(read('read-number','quilrath.'+key))||0;\nconst flag=key=>read('read-boolean','quilrath.'+key)===true;\nconst day=Number(read('read-number','calendar.day'))||0;\n\nconst movement=num('night_permit')===1&&day<=num('permit_day')+10;\nconst owners=JSON.parse(storage.nxHomes||'{}').owners||{};\nconst players=Object.keys(read('player-level')||{});\nconst home=players.length===1&&owners[':'+players[0]]?.quilrath;\nconst residence=flag('outer_resident')||home?.price===null;\nconst escort=flag('outer_escort');\nconst cleared=movement||residence||flag('outer_permit')||escort;\n\nconst loc=read('party-location'),area=read('party-area');\nconst tick=Number(read('game-tick'))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst saved=storage.nxQuilrathPosition;\nconst prior=saved?.[0]===tick-1?saved.slice(1):c.tick===tick-1&&c.pos?.[0]?c.pos:[loc,area];\nconst gate=\"The Quilrath Gate\",arrival=\"The Arrival Processing\";\nconst cities=JSON.parse(storage.nxTravelCity||'{}'),q=5;\nconst inside=name=>cities[name]===q;\nconst wasInside=prior[0]===gate?read('read-string','quilrath.outer_side')!=='outside':inside(prior[0]);\nconst move=(/^(?:(?:i |we )?(?:decline|leave|thank)\\b[^.!?]*\\.\\s+)?(?:(?:i |we )?thank [^,.!?]+,\\s*then\\s+)?(?:once [^,]+, )?(?:i |we |please )?(?:label (?:my|our|the) (?:bags?|luggage|baggage), (?:take [^,.!?]+, )?and (?=board\\b))?(?:go|head|depart|cross|step|take|ride|fly|travel|return|pay|board|use|(?:keep|continue|resume|retry) (?:flying|walking|on foot|(?:the same|the|my|our) (?:flight|walk))|back away[^.!?]*?and take|(?:(?:decline|leave|thank)\\b[^.!?]*? (?:and|then) |keep (?:my|our) wings folded and )?(?:continue )?(?:walk(?:ing)?|hike|drive|sail))\\b/i.test(action)||/^(?:i |we )?(?:leave|exit)\\s+quilrath\\b/i.test(action))&&!/[?\\\"“]|\\b(?:don't|do not|might|would|tomorrow|how to)\\b/i.test(action);\nconst sneak=/^(?:i |we )?(?:try to |attempt to )?(?:sneak|slip|infiltrate)\\b/i.test(action)&&!/[?\\\"“]|\\b(?:don't|do not|might|would|tomorrow|how to)\\b/i.test(action);\nconst address=action.toLowerCase().split(/\\b(?:to|into|out of|for)\\s+/).at(-1).trim().replace(/\\s+on foot[.!]?$/,'');\nconst target=(move||sneak)&&Object.keys(cities).find(name=>address===name.toLowerCase()||\n  address.startsWith(name.toLowerCase()+',')||address.startsWith(name.toLowerCase()+'.')||\n  address.startsWith(name.toLowerCase()+' by '));\nconst namesQuilrath=inside(target)||/\\bquilrath\\b/i.test(address);\nconst border=(move||sneak)&&(wasInside?(target&&!inside(target)||/\\b(?:leave|exit|out of)\\s+quilrath\\b/i.test(action)):\n  namesQuilrath);\nconst exiting=wasInside&&move&&border;\n\nif(loc!==gate||area!==arrival||prior[0]!==gate||sneak||move){skip=true;return;}\nconst match=String(read('story-text')||'').match(/^NX-QUILRATH-CLEAR: (permit|resident|escort)\\s*$/im);\nif(!match){skip=true;return;}\nconst kind=match[1].toLowerCase();\neffects.push({type:'write-boolean',operator:'set',key:'quilrath.outer_'+kind,value:true});\nlog('[QUILRATH CHECKPOINT] officer verified '+kind);\n\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 59
+      }
+    }
+  }
+}

@@ -1,20 +1,29 @@
 {
   "Restorative Contact": {
-    "name": "Restorative Contact",
-    "description": "Use trained core-mediated shaping to support substantial repair of a compatible, understood damaged living structure under actual clinical conditions.\n\nGreater restoration than ordinary learned healing, but the actual injury/species and the practitioner’s medical knowledge must be specified. No blanket regeneration of any organ, confirmed-death reversal, guaranteed core-fracture cure or replacement of a person.\n\nElyri embodied action: actual core stability, effort and support apply. Nexara naturally sustains Elyri; no compulsory recharge pack here. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Living Restoration",
-        "amount": 1
+    "id": "Restorative Contact",
+    "components": {
+      "Ability": {
+        "name": "Restorative Contact",
+        "description": "Use trained core-mediated shaping to support substantial repair of a compatible, understood damaged living structure under actual clinical conditions.\n\nGreater restoration than ordinary learned healing, but the actual injury/species and the practitioner’s medical knowledge must be specified. No blanket regeneration of any organ, confirmed-death reversal, guaranteed core-fracture cure or replacement of a person.\n\nElyri embodied action: actual core stability, effort and support apply. Nexara naturally sustains Elyri; no compulsory recharge pack here. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Living Restoration",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 47
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

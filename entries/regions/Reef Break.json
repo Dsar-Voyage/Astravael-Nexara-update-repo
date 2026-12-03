@@ -1,28 +1,36 @@
 {
   "Reef Break": {
-    "x": 8,
-    "y": -16,
-    "name": "Reef Break",
-    "basicInfo": "[Transit · Low] Cliffs take the shoreward side here, dark stone standing over navy water that does not brighten even at midday, with very little green holding on the tops. Half the cell is sea. Surf enters the fissures under the face and comes back out white, and the dry level above the face is the practical approach for anyone arriving from the air. Open Ocean opens south of the face and Radiant Strait runs bright to the east, so the dark water below is bracketed by brighter water on two sides. The cliff is not sheer but stepped back in overhangs, each one shading the rock beneath it, which keeps the lower stone wet and the upper dry through the middle of the day.\n\nFliers use Reef Break as a coast mark; walkers find the going slow and the shelter poor. Nothing crosses here on any schedule.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Reef Break",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -16,
+        "name": "Reef Break",
+        "basicInfo": "[Transit · Low] Cliffs take the shoreward side here, dark stone standing over navy water that does not brighten even at midday, with very little green holding on the tops. Half the cell is sea. Surf enters the fissures under the face and comes back out white, and the dry level above the face is the practical approach for anyone arriving from the air. Open Ocean opens south of the face and Radiant Strait runs bright to the east, so the dark water below is bracketed by brighter water on two sides. The cliff is not sheer but stepped back in overhangs, each one shading the rock beneath it, which keeps the lower stone wet and the upper dry through the middle of the day.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ea6ad4cf-9008-4423-a207-954da5b1d176.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf7c384f-8e8c-45f1-940b-99a50dbe2d28.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Fliers use Reef Break as a coast mark; walkers find the going slow and the shelter poor. Nothing crosses here on any schedule.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 243
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

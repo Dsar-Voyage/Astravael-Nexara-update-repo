@@ -1,43 +1,52 @@
 {
   "Vanguard Union": {
-    "name": "Vanguard Union",
-    "description": "a Terran great accord of augmentation-forward nations where improving the self is culture, medicine, art and right. The Vanguard Union embraces chosen physical and cognitive enhancement. Their answer: *live as what you choose to become*.\n\nNo forced implant. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Agility, +5 Augmentation.",
-    "traitNarrativeEffects": "Vanguard Union formative background means growing up in a society where augmentation is normalised and celebrated. The character is comfortable with the idea of chosen self-modification, understands augmentation technology and treats enhancement as personal expression. Present situations involving body autonomy, technology integration and the line between improvement and dependency. Explicit alternatives: agility; Prosthetics => [Creator culture] Vanguard Union / agility / K104; agility; Diagnostics => [Creator culture] Vanguard Union / agility / K076; resolve; Augmentation => [Creator culture] Vanguard Union / resolve / K093; resolve; Prosthetics => [Creator culture] Vanguard Union / resolve / K104; resolve; Diagnostics => [Creator culture] Vanguard Union / resolve / K076. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "intellect",
-        "modifier": 1
+    "id": "Vanguard Union",
+    "components": {
+      "Trait": {
+        "name": "Vanguard Union",
+        "description": "a Terran great accord of augmentation-forward nations where improving the self is culture, medicine, art and right. The Vanguard Union embraces chosen physical and cognitive enhancement. Their answer: *live as what you choose to become*.\n\nNo forced implant. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Agility, +5 Augmentation.",
+        "traitNarrativeEffects": "Vanguard Union formative background means growing up in a society where augmentation is normalised and celebrated. The character is comfortable with the idea of chosen self-modification, understands augmentation technology and treats enhancement as personal expression. Present situations involving body autonomy, technology integration and the line between improvement and dependency. Explicit alternatives: agility; Prosthetics => [Creator culture] Vanguard Union / agility / K104; agility; Diagnostics => [Creator culture] Vanguard Union / agility / K076; resolve; Augmentation => [Creator culture] Vanguard Union / resolve / K093; resolve; Prosthetics => [Creator culture] Vanguard Union / resolve / K104; resolve; Diagnostics => [Creator culture] Vanguard Union / resolve / K076. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          },
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Augmentation",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Rivani — Terra, Terran lineage",
+          "Olyth — Terra"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "agility",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 703
       }
-    ],
-    "skills": [
-      {
-        "skill": "Augmentation",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Rivani — Terra, Terran lineage",
-      "Olyth — Terra"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys"
-    ],
-    "requirements": []
+    }
   }
 }

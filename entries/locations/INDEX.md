@@ -1,4 +1,4 @@
-# locations: 164 entries (10.23)
+# locations: 164 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -143,7 +143,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Nexaran Table | `The Nexaran Table` | [The Nexaran Table.json](<The Nexaran Table.json>) |
 | The North Routehead | `The North Routehead` | [The North Routehead.json](<The North Routehead.json>) |
 | The Numbered Streets | `The Numbered Streets` | [The Numbered Streets.json](<The Numbered Streets.json>) |
-| The Open Circle | `The Open Circle` | [The Open Circle.json](<The Open Circle.json>) |
+| The Open Circle | `FoNp1OTU` | [FoNp1OTU.json](<FoNp1OTU.json>) |
 | The Open Circuit | `The Open Circuit` | [The Open Circuit.json](<The Open Circuit.json>) |
 | The Outer Yards | `The Outer Yards` | [The Outer Yards.json](<The Outer Yards.json>) |
 | The Patrol Runs | `The Patrol Runs` | [The Patrol Runs.json](<The Patrol Runs.json>) |

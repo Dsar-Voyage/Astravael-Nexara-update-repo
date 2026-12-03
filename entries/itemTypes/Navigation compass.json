@@ -1,15 +1,24 @@
 {
   "Navigation compass": {
-    "name": "Navigation compass",
-    "description": "🟢 Uncommon · A reliable compass calibrated for Nexara’s magnetic and positioning environment. Provides consistent orientation data where electronic navigation is unavailable or untrustworthy. [ Reinforced | Common | Helvyra supplier ]",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Navigation",
-        "value": 2
+    "id": "Navigation compass",
+    "components": {
+      "ItemDefinition": {
+        "name": "Navigation compass",
+        "description": "🟢 Uncommon · A reliable compass calibrated for Nexara’s magnetic and positioning environment. Provides consistent orientation data where electronic navigation is unavailable or untrustworthy. [ Reinforced | Common | Helvyra supplier ]",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Navigation",
+            "value": 2
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 249
       }
-    ]
+    }
   }
 }

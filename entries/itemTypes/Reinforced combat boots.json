@@ -1,20 +1,29 @@
 {
   "Reinforced combat boots": {
-    "name": "Reinforced combat boots",
-    "description": "🟢 Uncommon · Combat-rated footwear with armoured toe and heel, ankle stabilisation, and a sole designed for rapid movement on hard surfaces. [ Reinforced | Common | Quilrath Equipment Row ]",
-    "category": "Armor",
-    "slot": "feet",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 30
+    "id": "Reinforced combat boots",
+    "components": {
+      "ItemDefinition": {
+        "name": "Reinforced combat boots",
+        "description": "🟢 Uncommon · Combat-rated footwear with armoured toe and heel, ankle stabilisation, and a sole designed for rapid movement on hard surfaces. [ Reinforced | Common | Quilrath Equipment Row ]",
+        "category": "Armor",
+        "slot": "feet",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Running",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Running",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 223
       }
-    ]
+    }
   }
 }

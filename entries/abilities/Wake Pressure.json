@@ -1,24 +1,33 @@
 {
   "Wake Pressure": {
-    "name": "Wake Pressure",
-    "description": "Pass close enough that your wake unsettles one flier's line and forces them to correct. It moves them, not harms them; a heavy or grounded opponent barely feels it.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Wake Pressure",
+    "components": {
+      "Ability": {
+        "name": "Wake Pressure",
+        "description": "Pass close enough that your wake unsettles one flier's line and forces them to correct. It moves them, not harms them; a heavy or grounded opponent barely feels it.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Aevon open-sky practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Aevon open-sky practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 722
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

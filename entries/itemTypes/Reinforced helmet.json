@@ -1,15 +1,24 @@
 {
   "Reinforced helmet": {
-    "name": "Reinforced helmet",
-    "category": "Armor",
-    "slot": "head",
-    "description": "🟢 Uncommon · A fitted head protector with impact-absorbing liner and adjustable retention. Standard protective equipment for security work, industrial environments, and light combat. Peripheral vision is slightly reduced. Check fit and liner condition regularly; an ill-fitting helmet is worse than none. [ Reinforced | Common | Quilrath Equipment Row ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 40
+    "id": "Reinforced helmet",
+    "components": {
+      "ItemDefinition": {
+        "name": "Reinforced helmet",
+        "category": "Armor",
+        "slot": "head",
+        "description": "🟢 Uncommon · A fitted head protector with impact-absorbing liner and adjustable retention. Standard protective equipment for security work, industrial environments, and light combat. Peripheral vision is slightly reduced. Check fit and liner condition regularly; an ill-fitting helmet is worse than none. [ Reinforced | Common | Quilrath Equipment Row ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 40
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 117
       }
-    ]
+    }
   }
 }

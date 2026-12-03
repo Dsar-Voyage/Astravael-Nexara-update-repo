@@ -1,29 +1,38 @@
 {
   "Castro Family Pin": {
-    "name": "Castro Family Pin",
-    "description": "Apply the Castro family's protected ground restraint, which immobilises a stronger resisting adult through position rather than strength while keeping airway, neck and every joint safe, for as long as it needs to be held.\n\nThis is the protected tradition, not the public style, and it may be named as such. It holds one person on flat ground and is intended for protection and release, never for punishment; the person comes out of it unharmed unless they injure themselves fighting it. A second attacker breaks it, a trained observer recognises it, and it does not work on a body whose anatomy the pin was not built for.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Castro Family Pin",
+    "components": {
+      "Ability": {
+        "name": "Castro Family Pin",
+        "description": "Apply the Castro family's protected ground restraint, which immobilises a stronger resisting adult through position rather than strength while keeping airway, neck and every joint safe, for as long as it needs to be held.\n\nThis is the protected tradition, not the public style, and it may be named as such. It holds one person on flat ground and is intended for protection and release, never for punishment; the person comes out of it unharmed unless they injure themselves fighting it. A second attacker breaks it, a trained observer recognises it, and it does not work on a body whose anatomy the pin was not built for.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Castro / Valcoro restraint practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Nonlethal Control",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Castro / Valcoro restraint practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Nonlethal Control",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 582
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

@@ -1,9 +1,18 @@
 {
   "Acrobatics": {
-    "name": "Acrobatics",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: balance, tumbling, vaults, rolls, controlled falls and changes of body position on narrow or moving surfaces. Not: evading a specific observed attack, which is Dodging. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Acrobatics",
+    "components": {
+      "Skill": {
+        "name": "Acrobatics",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: balance, tumbling, vaults, rolls, controlled falls and changes of body position on narrow or moving surfaces. Not: evading a specific observed attack, which is Dodging. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
   }
 }

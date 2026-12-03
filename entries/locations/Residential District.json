@@ -1,22 +1,20 @@
 {
   "Residential District": {
-    "name": "Residential District",
-    "region": "The Residential Tier",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Residential District is the proof that Vexorath is a community and not a facility: modular family housing, shared meals, gardens, and neighbours who recognise one another by face or family. The building language is the city's own, white structural frames and charcoal recesses and cobalt guidance lines, but softened here by quiet residential gardens, restrained internal light and the sort of curved functional surfaces people put their hands on every day without noticing. Doors open before anyone touches them, public furniture adjusts to the user, and structural components repair themselves during normal business, generally in the middle of the afternoon and generally without comment from anyone walking past. Most residents do not know one another personally and still know one another on sight, which is the specific texture of a city that is deliberately small. Not everyone here is an engineer, and the district makes a point of it: educators, caregivers, cooks, artists, historians, mediators and gardeners live in the same rows as technicians and system testers. The tone is quiet, comfortable and personal beneath all the precision. The most common complaint on the walk is not surveillance or noise but that some ordinary manual task still cannot be automated, and that somebody ought to do something about it.\n\nWork on offer here: Vexorath — The Other Architecture (ask Seris Contair).",
-    "hiddenInfo": "Seris Contair lives here rather than inside her mother's Workshop, and the choice is a statement of independence and a practical boundary — not estrangement, and not political conflict. She is an independent inventor, the creator of Lumina Minor, and the strongest internal source of change in Vexorath; her childhood friendship with Nina Castro of Solvraxis and Zephyra Genesis of Korrvane stays personal rather than an alliance between Houses. Where she works, how often, and what her day-to-day relationship with Rezulith looks like are all unestablished. The district's other running tension is the city's worst habit: Vexorath must never become a place where every resident is an engineer, and the Non-Engineer Community Hall is where the educators, cooks, artists, historians, carers and mediators organise against exactly that. Among the drones there is a quieter question — residents know which units follow instructions too literally, and a nickname is not personhood.",
-    "areas": {
-      "Seris's Residence": {
-        "description": "Seris Contair's home, and a statement she made by choosing it: she lives in the district rather than inside Rezulith's Workshop, marking a practical boundary between her own life and her mother's systems. A boundary is not estrangement, and none is implied; she remains part of Vexorath and part of the family, and where she works, how often and what the relationship looks like day to day are all left unestablished. Whether the residence is distinguishable from its neighbours is deliberately unsaid, along with its size and who else lives in it. An independent inventor's house looks, from the walk, like every other house. Residents who pass it do not point, which is either respect or the ordinary indifference of a neighbourhood to its own famous address.",
-        "paths": [
-          "Modular Family Rows",
-          "Quiet Garden Loop"
-        ],
+    "id": "Residential District",
+    "components": {
+      "Location": {
+        "name": "Residential District",
+        "region": "The Residential Tier",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Residential District is clear proof that Vexorath is a community and not a facility: modular family housing, shared meals, gardens, and neighbors who recognize one another by face or family. The building language is the city's own—white structural frames, charcoal recesses, and cobalt guidance lines—but softened here by quiet residential gardens, restrained internal light, and the sort of curved functional surfaces people put their hands on every day without noticing. Doors open before anyone touches them, public furniture adjusts to the user, and structural components repair themselves during normal business, generally in the middle of the afternoon and generally without comment from anyone walking past. Most residents do not know one another personally and still know one another on sight, which is the specific texture of a city that is deliberately small. Not everyone here is an engineer, and the district makes a point of it: educators, caregivers, cooks, artists, historians, mediators, and gardeners live in the same rows as technicians and system testers. The tone is quiet, comfortable, and personal beneath all the precision. The most common complaint on the walk is not surveillance or noise, but that some ordinary manual task still cannot be automated, and that somebody ought to do something about it.\n\nWork on offer here: Vexorath — The Other Architecture (ask Seris Contair).",
+        "hiddenInfo": "Seris Contair lives here rather than inside her mother's Workshop, and the choice is a statement of independence and a practical boundary — not estrangement, and not political conflict. She is an independent inventor, the creator of Lumina Minor, and the strongest internal source of change in Vexorath; her childhood friendship with Nina Castro of Solvraxis and Zephyra Genesis of Korrvane stays personal rather than an alliance between Houses. Where she works, how often, and what her day-to-day relationship with Rezulith looks like are all unestablished. The district's other running tension is the city's worst habit: Vexorath must never become a place where every resident is an engineer, and the Non-Engineer Community Hall is where the educators, cooks, artists, historians, caregivers, and mediators organize against exactly that. Among the drones there is a quieter question — residents know which units follow instructions too literally, and a nickname is not personhood.",
+        "x": 105,
+        "y": -100,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/14c23b3b-ac32-45ec-8c4f-8052de6213c3.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6a45c40a-3f8c-43a4-8f8c-4068f6debca2.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -25,189 +23,24 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Seris's Residence": true,
+          "Modular Family Rows": true,
+          "Shared Meal Court": true,
+          "Residential Fabrication Nooks": true,
+          "Quiet Garden Loop": true,
+          "Civilian Drone Service Hub": true,
+          "Youth Learning Rooms": true,
+          "Non-Engineer Community Hall": true,
+          "Private Repair Alcoves": true,
+          "Player Home — Vexorath": true
         }
       },
-      "Modular Family Rows": {
-        "description": "Modular family housing, rank on rank of it, carrying the district's ordinary texture: doors opening before anyone reaches them, furniture that adjusts, structural components repairing themselves mid-afternoon without comment. The frames are white and the recesses charcoal, guidance lines run low along the walkways between rows, and the illumination inside stays restrained rather than bright. Children cross between doorways that are not theirs and are not stopped. How many rows exist, how homes are allocated and whether reconfiguration is requested or approved is not established anywhere, and no share of the city's families is claimed for them. What the rows demonstrate is only that Vexorath decided its housing should be a system residents live inside rather than a problem they solve alone.",
-        "paths": [
-          "Civilian Drone Service Hub",
-          "Private Repair Alcoves",
-          "Quiet Garden Loop",
-          "Residential Fabrication Nooks",
-          "Seris's Residence",
-          "Shared Meal Court",
-          "Youth Learning Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/79721aa2-2456-4d65-8fad-ad89a9dd56bc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Shared Meal Court": {
-        "description": "Communal eating as a deliberate cultural position: food is prepared by residents with automated support rather than synthesised into cultural emptiness. A resident cooking line faces the shared table floor, with a calmer small-family corner, a serving and return counter, and a planning shelf of voluntary notices that fills up and is never quite cleared. The light is warm and internal, the surfaces curve where hands go, and the sound is the sound of a room that has not been designed to be quiet. Efficiency is not allowed to replace communal time, and meal programs go through resident review like anything else, so who cooks and when is a civic argument as well as a domestic one. Whether outsiders may eat here is not established, and nobody at the counter seems certain either.",
-        "paths": [
-          "Modular Family Rows",
-          "Non-Engineer Community Hall",
-          "Quiet Garden Loop",
-          "Youth Learning Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4ff584d7-b450-4252-a40f-de44965393d7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Residential Fabrication Nooks": {
-        "description": "Small fabrication spaces folded into residential life, for the things a household needs and does not want to requisition. They are nooks rather than workshops, set into the structure with visible mechanical purpose and lit from within, close enough to ordinary rooms that someone can start a job and go back to a meal. Their capabilities, materials, restrictions, supply and licensing are all unestablished, as is any relationship to the Fabrication Yards. They say nothing about whether Vexorath has shops, a question canon simply leaves open. What they do establish is the habit: in a House that treats revision and maintenance as values, making a small part by hand is the ordinary first move rather than the last resort.",
-        "paths": [
-          "Modular Family Rows",
-          "Private Repair Alcoves"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8bceb38e-f2c2-43f4-a0f4-62d0cf0aedc5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quiet Garden Loop": {
-        "description": "A residential garden walk carrying the tone the district asks for: quiet, comfortable, personal beneath the precision. Planting sits against pale framing, the light is kept low and warm, and the path underfoot is a curved functional surface rather than a designed vista. Residents walk it for exercise, for calm conversation, or to be somewhere that is not a system, and the same faces recur at the same hours without anyone having arranged it. Mote-Class drones handle the planting, working around people rather than through them. Loop is a name rather than a route, and no privacy or seclusion is promised by it, which residents know: a quiet conversation here is quiet because nobody is listening, not because the walk prevents it.",
-        "paths": [
-          "Modular Family Rows",
-          "Non-Engineer Community Hall",
-          "Seris's Residence",
-          "Shared Meal Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66a72e3c-9228-4cbf-aa05-9f731cd4ac88.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Civilian Drone Service Hub": {
-        "description": "The district's civilian drone service hub, and the Mote-Class Utility Drone's canonical setting: one visible unit, no swarm. The space is functional and unhurried, a counter, working light, and the repair channels left open the way they are everywhere else in Vexorath. Residents bring the ordinary complaints here: a Mote repeating a harmless preference, a repair unit that keeps avoiding one particular building, a child insisting a drone is frightened of something. Residents know which drones follow instructions too literally, and some of that knowledge arrives as a grievance. A nickname is still not personhood. What service actually consists of, who performs it, and what happens to a unit that fails review are all unestablished.",
-        "paths": [
-          "Modular Family Rows",
-          "Non-Engineer Community Hall",
-          "Private Repair Alcoves"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/33a86417-e2f7-4e8a-89c3-ff56d38e2901.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Youth Learning Rooms": {
-        "description": "Youth learning rooms set close to ordinary family life, where children learn maintenance responsibility alongside history and language. The rooms are modest and evenly lit, worktables out in the open, tools and parts treated as ordinary furniture rather than as equipment brought out for a lesson. The Learning and Development Annex holds rooms of the identical name; these are a canonically distinct physical instance and neither was renamed, and nothing about one implies anything about the other. Ages, curriculum, staffing and room count are all left unstated, as is how any child gets here. What is established is the principle the rooms exist to carry: a fault reported honestly is worth more than a fault quietly worked around.",
-        "paths": [
-          "Modular Family Rows",
-          "Non-Engineer Community Hall",
-          "Shared Meal Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4856176d-6b57-4d55-943e-cd86dd5c990e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Non-Engineer Community Hall": {
-        "description": "The district's answer to the city's worst habit. Vexorath must never become a place where every resident is an engineer, and this is where the educators, caregivers, cooks, artists, historians, mediators and gardeners organise themselves. The hall is plain, flexible and unimpressive on purpose, modular civic space in a residential register, with worktables that get moved for whatever is happening. Standing here comes from noticing what engineers overlook, or from calming a frightened visitor nobody else could reach, or from preserving community memory that no system was built to hold. Who runs it, who belongs to it, and whether the name is official or affectionate are all unestablished, and the affectionate reading is the one most residents use.",
-        "paths": [
-          "Civilian Drone Service Hub",
-          "Quiet Garden Loop",
-          "Shared Meal Court",
-          "Youth Learning Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f705a7c-33a9-4e16-92b4-2ab7bbb0a70c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Private Repair Alcoves": {
-        "description": "Small private spaces for fixing one's own things, in a culture that teaches maintenance responsibility from childhood and treats revision as a value rather than a chore. Each alcove is a recess with working light, a surface, and the room to leave something half-finished, set apart enough that concentration is possible without being sealed off from the walk. Repairing one's own possessions is ordinary Vexorath competence, not a sign of poverty, and a resident carrying a broken thing through the district attracts advice rather than pity. How many alcoves exist, how they are booked and what tools they hold is unrecorded. The recurring friction is simple and domestic: someone has left a job occupying an alcove far longer than the job needed.",
-        "paths": [
-          "Civilian Drone Service Hub",
-          "Modular Family Rows",
-          "Residential Fabrication Nooks"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d600e5b8-f6e2-468b-ae80-1ac4d1dfa1ae.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 99
       }
-    },
-    "x": 105,
-    "y": -100,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eefc9aca-d6bf-4843-8045-f9fac2216f10.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

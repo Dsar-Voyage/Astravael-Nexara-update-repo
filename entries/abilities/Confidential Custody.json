@@ -1,15 +1,24 @@
 {
   "Confidential Custody": {
-    "name": "Confidential Custody",
-    "description": "Keep what must be kept: sealed records, a client's business, a family's most dangerous knowledge, the name of a source. Refusal is polite, complete and repeatable under flattery, grief, drink and interrogation. It protects what the keeper knows, not what others can find elsewhere, and a keeper can be removed even if not opened.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Concentration",
-        "amount": 20
+    "id": "Confidential Custody",
+    "components": {
+      "Ability": {
+        "name": "Confidential Custody",
+        "description": "Keep what must be kept: sealed records, a client's business, a family's most dangerous knowledge, the name of a source. Refusal is polite, complete and repeatable under flattery, grief, drink and interrogation. It protects what the keeper knows, not what others can find elsewhere, and a keeper can be removed even if not opened.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Concentration",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 641
       }
-    ]
+    }
   }
 }

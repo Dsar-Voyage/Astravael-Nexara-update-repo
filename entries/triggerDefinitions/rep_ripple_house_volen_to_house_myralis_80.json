@@ -1,38 +1,47 @@
 {
   "rep_ripple_house_volen_to_house_myralis_80": {
-    "name": "rep_ripple_house_volen_to_house_myralis_80",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.house_volen",
-        "operator": "greaterThanOrEqual",
-        "value": 80
+    "id": "rep_ripple_house_volen_to_house_myralis_80",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_ripple_house_volen_to_house_myralis_80",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.house_volen",
+            "operator": "greaterThanOrEqual",
+            "value": 80
+          },
+          {
+            "type": "read-number",
+            "key": "ripple.house_volen_to_house_myralis_80",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "ripple.house_volen_to_house_myralis_80",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_myralis",
+            "operator": "subtract",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "instruction": "Volen's martial stance unsettles Myralis' ethical position. The player's dominant position with House Volen is costing them ground with House Myralis. This should color interactions with House Myralis members — not dramatically, but perceptibly."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "ripple.house_volen_to_house_myralis_80",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 167
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "ripple.house_volen_to_house_myralis_80",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_myralis",
-        "operator": "subtract",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "Volen's martial stance unsettles Myralis' ethical position. The player's dominant position with House Volen is costing them ground with House Myralis. This should color interactions with House Myralis members — not dramatically, but perceptibly."
-      }
-    ]
+    }
   }
 }

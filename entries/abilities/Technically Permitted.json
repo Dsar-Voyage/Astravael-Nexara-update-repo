@@ -1,29 +1,38 @@
 {
   "Technically Permitted": {
-    "name": "Technically Permitted",
-    "description": "In an arranged bout, turn the rules themselves into your advantage: ring, time and stoppage conditions used exactly as written. It never breaks a rule, and a judge can still rule against you.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Technically Permitted",
+    "components": {
+      "Ability": {
+        "name": "Technically Permitted",
+        "description": "In an arranged bout, turn the rules themselves into your advantage: ring, time and stoppage conditions used exactly as written. It never breaks a rule, and a judge can still rule against you.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Caelthorn endurance stance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Defensive Reading",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Caelthorn endurance stance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Defensive Reading",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 754
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

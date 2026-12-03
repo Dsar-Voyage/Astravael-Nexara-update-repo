@@ -1,53 +1,62 @@
 {
   "quest_unlock_quilrath_the_corrected_file": {
-    "name": "quest_unlock_quilrath_the_corrected_file",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Gray Rings"
+    "id": "quest_unlock_quilrath_the_corrected_file",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_quilrath_the_corrected_file",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Gray Rings"
+          },
+          {
+            "type": "read-number",
+            "key": "city.quilrath",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "quest-status",
+            "questId": "Quilrath — The Corrected File",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Odrin Kathvar",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "Odrin Kathvar or Dalan Kathvar has told the player in person about the mishandled permit at the Ring Gate and asked for help carrying the correction to Jorek Kathvar."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At The Civics Classrooms in The Gray Rings, Odrin Kathvar can offer this work during a direct conversation: Carry Dalan Kathvar's permit correction through to Jorek Kathvar's counter and see father and son settle it face to face. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Quilrath — The Corrected File"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.quilrath_the_corrected_file",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.quilrath_the_corrected_file'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.quilrath_the_corrected_file'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.quilrath_the_corrected_file',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.quilrath",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "quest-status",
-        "questId": "Quilrath — The Corrected File",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "Odrin Kathvar",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "Odrin Kathvar or Dalan Kathvar has told the player in person about the mishandled permit at the Ring Gate and asked for help carrying the correction to Jorek Kathvar."
+      "Template": {},
+      "Order": {
+        "order": 575
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At The Civics Classrooms in The Gray Rings, Odrin Kathvar can offer this work during a direct conversation: Carry Dalan Kathvar's permit correction through to Jorek Kathvar's counter and see father and son settle it face to face. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Quilrath — The Corrected File"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.quilrath_the_corrected_file",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.quilrath_the_corrected_file'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.quilrath_the_corrected_file'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.quilrath_the_corrected_file',operator:'set',value:_d});}}}"
+    }
   }
 }

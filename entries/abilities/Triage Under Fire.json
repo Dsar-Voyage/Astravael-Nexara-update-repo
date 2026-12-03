@@ -1,34 +1,43 @@
 {
   "Triage Under Fire": {
-    "name": "Triage Under Fire",
-    "description": "Move through a whole fight, triaging and stabilizing the wounded while nobody lands a clean blow on you. This is the Myralis weave at its height and may be named as such. It saves people, not the situation.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Triage Under Fire",
+    "components": {
+      "Ability": {
+        "name": "Triage Under Fire",
+        "description": "Move through a whole fight, triaging and stabilizing the wounded while nobody lands a clean blow on you. This is the Myralis weave at its height and may be named as such. It saves people, not the situation.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Myralis / Meravil evasive weave",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "First Aid",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Myralis / Meravil evasive weave",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "First Aid",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 761
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

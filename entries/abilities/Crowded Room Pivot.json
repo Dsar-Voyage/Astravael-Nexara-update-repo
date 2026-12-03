@@ -1,24 +1,33 @@
 {
   "Crowded Room Pivot": {
-    "name": "Crowded Room Pivot",
-    "description": "Defend against two or three unarmed attackers in a confined space by pivoting and backing so that they obstruct one another and only one can reach you at any moment.\n\nThe scope grew from one attacker to a small group, and it works while you retreat towards a door or wall you have already picked. It cannot be held indefinitely, breaks down on open ground or when a fourth attacker joins, and guarantees no counter; a thrown object or a firearm ignores the geometry entirely.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Crowded Room Pivot",
+    "components": {
+      "Ability": {
+        "name": "Crowded Room Pivot",
+        "description": "Defend against two or three unarmed attackers in a confined space by pivoting and backing so that they obstruct one another and only one can reach you at any moment.\n\nThe scope grew from one attacker to a small group, and it works while you retreat towards a door or wall you have already picked. It cannot be held indefinitely, breaks down on open ground or when a fourth attacker joins, and guarantees no counter; a thrown object or a firearm ignores the geometry entirely.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Basic unarmed defense",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Basic unarmed defense",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 557
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

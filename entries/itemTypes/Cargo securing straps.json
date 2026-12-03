@@ -1,15 +1,24 @@
 {
   "Cargo securing straps": {
-    "name": "Cargo securing straps",
-    "category": "Tool",
-    "description": "⚪ Common · A finite small set of ordinary reusable securing straps. They organize a load but do not cancel mass, confer lifting strength or grant a cargo frame. Fit the actual species, body and chosen specialty. Civilian personal equipment only: no skill, power, permit, privileged access, unlimited supply or premium capability. Preserve actual condition and custody. [ Basic | Common | Helvyra supplier ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Rigging",
-        "value": 1
+    "id": "Cargo securing straps",
+    "components": {
+      "ItemDefinition": {
+        "name": "Cargo securing straps",
+        "category": "Tool",
+        "description": "⚪ Common · A finite small set of ordinary reusable securing straps. They organize a load but do not cancel mass, confer lifting strength or grant a cargo frame. Fit the actual species, body and chosen specialty. Civilian personal equipment only: no skill, power, permit, privileged access, unlimited supply or premium capability. Preserve actual condition and custody. [ Basic | Common | Helvyra supplier ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Rigging",
+            "value": 1
+          }
+        ],
+        "slot": "Carried gear"
+      },
+      "Template": {},
+      "Order": {
+        "order": 57
       }
-    ],
-    "slot": "Carried gear"
+    }
   }
 }

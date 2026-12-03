@@ -1,34 +1,43 @@
 {
   "Triage Invocation": {
-    "name": "Triage Invocation",
-    "description": "Invoke a prepared healing working across a whole casualty group at a disaster site, stabilising everyone within reach at once for the minutes needed to sort and move them.\n\nThe work is paid at making so it fires in a moment even while the practitioner is injured, but the bank spreads across every casualty caught, so many bodies get a hold of breaths where a few get minutes. It stops bleeding, steadies breathing and holds shock at bay; it does not mend, does not treat toxins, and never restarts a stopped heart or returns the dead. One token, one site, no second call without a fresh token.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Triage Invocation",
+    "components": {
+      "Ability": {
+        "name": "Triage Invocation",
+        "description": "Invoke a prepared healing working across a whole casualty group at a disaster site, stabilising everyone within reach at once for the minutes needed to sort and move them.\n\nThe work is paid at making so it fires in a moment even while the practitioner is injured, but the bank spreads across every casualty caught, so many bodies get a hold of breaths where a few get minutes. It stops bleeding, steadies breathing and holds shock at bay; it does not mend, does not treat toxins, and never restarts a stopped heart or returns the dead. One token, one site, no second call without a fresh token.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Healing",
+            "amount": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Invocation",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Working Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Healing",
-        "amount": 30
-      },
-      {
-        "type": "skill",
-        "variable": "Invocation",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Working Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 517
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

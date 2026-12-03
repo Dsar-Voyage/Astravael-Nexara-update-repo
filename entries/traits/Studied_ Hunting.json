@@ -1,29 +1,38 @@
 {
   "Studied: Hunting": {
-    "name": "Studied: Hunting",
-    "description": "Prior study of tracking and taking game animals for food or materials — reading sign, stalking, and clean harvesting.\n\nUseful for wilderness food supply, population management, and understanding animal behavior. Grants Hunting +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Hunting before the story begins — prior training in tracking and taking game animals for food or materials — reading sign, stalking, and clean harvesting. The +15 Hunting bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Hunting",
-        "modifier": 15
+    "id": "Studied: Hunting",
+    "components": {
+      "Trait": {
+        "name": "Studied: Hunting",
+        "description": "Prior study of tracking and taking game animals for food or materials — reading sign, stalking, and clean harvesting.\n\nUseful for wilderness food supply, population management, and understanding animal behavior. Grants Hunting +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Hunting before the story begins — prior training in tracking and taking game animals for food or materials — reading sign, stalking, and clean harvesting. The +15 Hunting bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Hunting",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Starian — Nexara",
+          "Starian",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1210
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Starian — Nexara",
-      "Starian",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

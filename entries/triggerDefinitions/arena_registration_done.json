@@ -1,37 +1,23 @@
 {
   "arena_registration_done": {
-    "name": "arena_registration_done",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Korrvane — Fighting Your Way In"
+    "id": "arena_registration_done",
+    "components": {
+      "TriggerDefinition": {
+        "name": "arena_registration_done",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 793
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "arena.stage",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "arena.round",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Korrvane — The Qualifier"
-      },
-      {
-        "type": "story",
-        "instruction": "Registration stands. The player's name is on the qualifier list at the Registration Hall and, by the next morning, on the Local Bracket Displays. Sponsors, bookmakers and the minor houses now know a new entrant exists; nothing else has been earned yet."
-      }
-    ],
-    "script": "storage.lastReset=(check({type:'read-number',key:'calendar.day'})||0);"
+    }
   }
 }

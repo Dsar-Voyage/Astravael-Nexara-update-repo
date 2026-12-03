@@ -1,39 +1,48 @@
 {
   "Comet Dive": {
-    "name": "Comet Dive",
-    "description": "Commit your entire body's crimson force through a flying charge so that you strike as a single projectile, able to break a barricade, a door, a vehicle panel or an armoured line.\n\nEverything you hit, you hit with; the impact is shared by your own bones, and a poorly judged dive leaves you broken among the wreckage. It is a single straight run, not a sustained assault, cannot be steered once committed, and the strain after use is severe enough that a second attempt in the same fight is a serious risk to life.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Comet Dive",
+    "components": {
+      "Ability": {
+        "name": "Comet Dive",
+        "description": "Commit your entire body's crimson force through a flying charge so that you strike as a single projectile, able to break a barricade, a door, a vehicle panel or an armoured line.\n\nEverything you hit, you hit with; the impact is shared by your own bones, and a poorly judged dive leaves you broken among the wreckage. It is a single straight run, not a sustained assault, cannot be steered once committed, and the strain after use is severe enough that a second attempt in the same fight is a serious risk to life.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Crimson energy and force",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Pain Tolerance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Crimson energy and force",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Pain Tolerance",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 308
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

@@ -1,36 +1,45 @@
 {
   "Human": {
-    "name": "Human",
-    "description": "arrived on Nexara from Terra (Earth) or other settled worlds. Humans have no species-exclusive powers but are widely adaptable and socially versatile.\n\nHumans are a visible minority on Nexara — recognised, sometimes underestimated, and navigating a society that wasn't built for them. Your origin, upbringing and faction shape how you fit in.\n\n💡 Suggested aptitudes: Awareness, Charisma.",
-    "traitNarrativeEffects": "Portrait: Human. Ordinary human adult with completely standard human anatomy, human ears, human skin tones, human hair and eye colours. No alien features, no pointed ears, no unusual skin colours. Clothing is contemporary science-fiction civilian — advanced fabrics and clean construction, never Earth brand logos, denim jeans, baseball caps or recognisable Earth fashion. On Nexara, Humans are visibly foreign: their gear looks imported and practical rather than locally styled.\n\nNo species-exclusive power is created. Your foundational culture, upbringing and present affiliation are separate. Suggested aptitudes: Awareness, Charisma. An explicitly chosen alternative pair replaces these two points; it does not add points. For an explicit alternative use exactly [Creator aptitude] Human / <first>,<second>, in attribute order strength,agility,endurance,intellect,awareness,resolve,presence,charisma. Only a defined trait may be assigned.",
-    "attributes": [
-      {
-        "attribute": "awareness",
-        "modifier": 1
+    "id": "Human",
+    "components": {
+      "Trait": {
+        "name": "Human",
+        "description": "arrived on Nexara from Terra (Earth) or other settled worlds. Humans have no species-exclusive powers but are widely adaptable and socially versatile.\n\nHumans are a visible minority on Nexara — recognised, sometimes underestimated, and navigating a society that wasn't built for them. Your origin, upbringing and faction shape how you fit in.\n\n💡 Suggested aptitudes: Awareness, Charisma.",
+        "traitNarrativeEffects": "Portrait: Human. Ordinary human adult with completely standard human anatomy, human ears, human skin tones, human hair and eye colours. No alien features, no pointed ears, no unusual skin colours. Clothing is contemporary science-fiction civilian — advanced fabrics and clean construction, never Earth brand logos, denim jeans, baseball caps or recognisable Earth fashion. On Nexara, Humans are visibly foreign: their gear looks imported and practical rather than locally styled.\n\nNo species-exclusive power is created. Your foundational culture, upbringing and present affiliation are separate. Suggested aptitudes: Awareness, Charisma. An explicitly chosen alternative pair replaces these two points; it does not add points. For an explicit alternative use exactly [Creator aptitude] Human / <first>,<second>, in attribute order strength,agility,endurance,intellect,awareness,resolve,presence,charisma. Only a defined trait may be assigned.",
+        "attributes": [
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          },
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "skills": [],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Adaptive Learning"
+        ],
+        "startingItems": [
+          {
+            "item": "Terra coalition vest",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "attribute": "charisma",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 665
       }
-    ],
-    "skills": [],
-    "resources": [
-      {
-        "resource": "health",
-        "modifier": 20
-      }
-    ],
-    "abilities": [
-      "Adaptive Learning"
-    ],
-    "startingItems": [
-      {
-        "item": "Terra coalition vest",
-        "quantity": 1
-      }
-    ],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

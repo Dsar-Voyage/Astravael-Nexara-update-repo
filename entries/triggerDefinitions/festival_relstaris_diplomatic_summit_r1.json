@@ -1,41 +1,50 @@
 {
   "festival_relstaris_diplomatic_summit_r1": {
-    "name": "festival_relstaris_diplomatic_summit_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "festival_relstaris_diplomatic_summit_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "festival_relstaris_diplomatic_summit_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player notices heightened diplomatic activity — house delegations arriving, security cordons around Forum Heights, or preparations for a major inter-house negotiation or treaty session"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.relstaris",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "read-number",
+            "key": "rep.starian_republic",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "A Diplomatic Summit is underway. The houses have sent senior representatives to Forum Heights for formal negotiations — trade agreements, territorial disputes, military cooperation, or the perennial question of frontier policy. Security is tightened across the civic quarter. The Unbroken Accord provides neutral observers. The Open Circle mediates. The real negotiations happen in private rooms between sessions, and access to those rooms depends on who knows you and what you can offer."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Forum\\ Heights|Corelight\\ Crown|The\\ House\\ Precincts|Hundred\\ Houses|Academy\\ Quarter|The\\ Grand\\ Approach|Starfall\\ Quarter|Scrub\\-Thinned\\ Rise|The\\ Corelight\\ Approach|The\\ Deep\\ Shade)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "story",
-        "query": "The player notices heightened diplomatic activity — house delegations arriving, security cordons around Forum Heights, or preparations for a major inter-house negotiation or treaty session"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "city.relstaris",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "read-number",
-        "key": "rep.starian_republic",
-        "operator": "greaterThanOrEqual",
-        "value": 15
+      "Template": {},
+      "Order": {
+        "order": 510
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "A Diplomatic Summit is underway. The houses have sent senior representatives to Forum Heights for formal negotiations — trade agreements, territorial disputes, military cooperation, or the perennial question of frontier policy. Security is tightened across the civic quarter. The Unbroken Accord provides neutral observers. The Open Circle mediates. The real negotiations happen in private rooms between sessions, and access to those rooms depends on who knows you and what you can offer."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Forum\\ Heights|Corelight\\ Crown|The\\ House\\ Precincts|Hundred\\ Houses|Academy\\ Quarter|The\\ Grand\\ Approach|Starfall\\ Quarter|Scrub\\-Thinned\\ Rise|The\\ Corelight\\ Approach|The\\ Deep\\ Shade)$').test(_rg)){skip=true;}"
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Ringed Cover": {
-    "name": "Ringed Cover",
-    "description": "Raise a barrier around a small group rather than around the user alone, covering several people huddled or standing together against impact from any side.\n\nBarrier Shell covered one body; this covers a cluster, at the cost of thickness, since the same expression is spread over a larger surface. Everyone covered must stay within arm's reach of one another and near the user, and someone stepping out steps out of the cover. Concentration must be held continuously and gaps open if attention splits, exactly as with the shell. It does not identify friend from foe; anyone inside the ring is covered, anyone outside is not.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic barriers",
-        "amount": 1
+    "id": "Ringed Cover",
+    "components": {
+      "Ability": {
+        "name": "Ringed Cover",
+        "description": "Raise a barrier around a small group rather than around the user alone, covering several people huddled or standing together against impact from any side.\n\nBarrier Shell covered one body; this covers a cluster, at the cost of thickness, since the same expression is spread over a larger surface. Everyone covered must stay within arm's reach of one another and near the user, and someone stepping out steps out of the cover. Concentration must be held continuously and gaps open if attention splits, exactly as with the shell. It does not identify friend from foe; anyone inside the ring is covered, anyone outside is not.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic barriers",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 355
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

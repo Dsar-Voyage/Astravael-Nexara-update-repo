@@ -1,47 +1,56 @@
 {
   "intro_nina_castro_to_alcandrus_genesis": {
-    "name": "intro_nina_castro_to_alcandrus_genesis",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Nina Castro",
-        "operator": "greaterThanOrEqual",
-        "value": 41
+    "id": "intro_nina_castro_to_alcandrus_genesis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "intro_nina_castro_to_alcandrus_genesis",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Nina Castro",
+            "operator": "greaterThanOrEqual",
+            "value": 41
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.intro_nina_castro_to_alcandrus_genesis",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Arena"
+          },
+          {
+            "type": "story",
+            "query": "The player is currently interacting with or near Nina Castro in a conversational context"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Alcandrus Genesis",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Nina Castro mentions Alcandrus Genesis — someone the player should know. This is a genuine introduction, not a plot device."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.intro_nina_castro_to_alcandrus_genesis",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.intro_nina_castro_to_alcandrus_genesis",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Arena"
-      },
-      {
-        "type": "story",
-        "query": "The player is currently interacting with or near Nina Castro in a conversational context"
+      "Template": {},
+      "Order": {
+        "order": 351
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Alcandrus Genesis",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "Nina Castro mentions Alcandrus Genesis — someone the player should know. This is a genuine introduction, not a plot device."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.intro_nina_castro_to_alcandrus_genesis",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

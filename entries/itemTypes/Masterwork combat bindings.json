@@ -1,25 +1,34 @@
 {
   "Masterwork combat bindings": {
-    "name": "Masterwork combat bindings",
-    "description": "🟣 Epic · Exceptional hand, wrist, and forearm bindings constructed from layered advanced textiles. Combine striking protection, grappling grip, and joint support in a single integrated wrap system. [ Masterwork | Named-maker | Fight-Day Market, Korrvane ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 4
+    "id": "Masterwork combat bindings",
+    "components": {
+      "ItemDefinition": {
+        "name": "Masterwork combat bindings",
+        "description": "🟣 Epic · Exceptional hand, wrist, and forearm bindings constructed from layered advanced textiles. Combine striking protection, grappling grip, and joint support in a single integrated wrap system. [ Masterwork | Named-maker | Fight-Day Market, Korrvane ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "value": 2
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 189
       }
-    ]
+    }
   }
 }

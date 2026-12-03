@@ -1,28 +1,37 @@
 {
   "Studied: Trapping": {
-    "name": "Studied: Trapping",
-    "description": "Prior study of setting and managing traps and snares for capturing animals — site selection, construction, and humane handling.\n\nUseful for sustained food gathering, pest control, and securing areas with passive defenses. Grants Trapping +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Trapping before the story begins — prior training in setting and managing traps and snares for capturing animals — site selection, construction, and humane handling. The +15 Trapping bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Trapping",
-        "modifier": 15
+    "id": "Studied: Trapping",
+    "components": {
+      "Trait": {
+        "name": "Studied: Trapping",
+        "description": "Prior study of setting and managing traps and snares for capturing animals — site selection, construction, and humane handling.\n\nUseful for sustained food gathering, pest control, and securing areas with passive defenses. Grants Trapping +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Trapping before the story begins — prior training in setting and managing traps and snares for capturing animals — site selection, construction, and humane handling. The +15 Trapping bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Trapping",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Starian — Nexara",
+          "Starian",
+          "Kharai — Terra, Terran lineage",
+          "Rivani — Terra, Terran lineage"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1213
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Starian — Nexara",
-      "Starian",
-      "Kharai — Terra, Terran lineage",
-      "Rivani — Terra, Terran lineage"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

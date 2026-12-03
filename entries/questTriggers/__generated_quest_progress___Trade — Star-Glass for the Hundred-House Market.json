@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Trade — Star-Glass for the Hundred-House Market": {
+    "id": "__generated_quest_progress__/Trade — Star-Glass for the Hundred-House Market",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Trade — Star-Glass for the Hundred-House Market",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has put Darian Bellovari's star-glass, unbroken, in front of Serrin Bellovari at the Relstaris Grand Market, and has told Darian face to face whether Serrin took it, countered or refused. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Trade — Star-Glass for the Hundred-House Market"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
+      }
+    }
+  }
+}

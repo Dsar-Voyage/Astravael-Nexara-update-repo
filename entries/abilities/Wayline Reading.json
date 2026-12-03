@@ -1,29 +1,38 @@
 {
   "Wayline Reading": {
-    "name": "Wayline Reading",
-    "description": "Use the Wayline of Rux Corsair, the protected House form, to read an opponent's line of intent from their footwork and commit your blade to where they will be before their action completes.\n\nThis is the protected tradition and may be named as such. It reads only what the body shows; it is not prediction of hidden intent, and it fails against an opponent whose feet you cannot see. Another Wayline practitioner can feint the line, and a weapon that strikes from beyond blade reach gives no footwork to read. One opponent, one commitment; the body still has to arrive on time.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Wayline Reading",
+    "components": {
+      "Ability": {
+        "name": "Wayline Reading",
+        "description": "Use the Wayline of Rux Corsair, the protected House form, to read an opponent's line of intent from their footwork and commit your blade to where they will be before their action completes.\n\nThis is the protected tradition and may be named as such. It reads only what the body shows; it is not prediction of hidden intent, and it fails against an opponent whose feet you cannot see. Another Wayline practitioner can feint the line, and a weapon that strikes from beyond blade reach gives no footwork to read. One opponent, one commitment; the body still has to arrive on time.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Corsair adaptive blade practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Adaptive Engagement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Corsair adaptive blade practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Adaptive Engagement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 593
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

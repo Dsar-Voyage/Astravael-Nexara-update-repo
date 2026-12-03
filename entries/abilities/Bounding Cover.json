@@ -1,29 +1,38 @@
 {
   "Bounding Cover": {
-    "name": "Bounding Cover",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Sol frontier kit practice",
-        "amount": 1
+    "id": "Bounding Cover",
+    "components": {
+      "Ability": {
+        "name": "Bounding Cover",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Sol frontier kit practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Firearms",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Move yourself and one person you are protecting from one piece of real cover to the next under fire, covering the gap with whichever carried weapon fits the distance.\n\nWhat grew is moving while protecting, not only holding. It needs actual cover at both ends, real ammunition and a companion who moves when told; the gap is still exposed, and a threat from a direction you did not cover gets through.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Firearms",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 850
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Move yourself and one person you are protecting from one piece of real cover to the next under fire, covering the gap with whichever carried weapon fits the distance.\n\nWhat grew is moving while protecting, not only holding. It needs actual cover at both ends, real ammunition and a companion who moves when told; the gap is still exposed, and a threat from a direction you did not cover gets through.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

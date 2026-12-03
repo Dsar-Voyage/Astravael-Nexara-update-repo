@@ -1,24 +1,33 @@
 {
   "Cascade Cut": {
-    "name": "Cascade Cut",
-    "description": "In a failing operation, identify the single decision that stops one failure from becoming the next and make it before the cascade runs, sealing a hatch, halting a convoy or ordering a retreat.\n\nThe cut depends on information the practitioner actually has; a hidden cause stays hidden and the wrong cut makes things worse. It stops the spread of failure, not the first failure itself, and requires people or systems that will act on the order at once. No prophecy, no reading of what has not yet happened.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Cascade Cut",
+    "components": {
+      "Ability": {
+        "name": "Cascade Cut",
+        "description": "In a failing operation, identify the single decision that stops one failure from becoming the next and make it before the cascade runs, sealing a hatch, halting a convoy or ordering a retreat.\n\nThe cut depends on information the practitioner actually has; a hidden cause stays hidden and the wrong cut makes things worse. It stops the spread of failure, not the first failure itself, and requires people or systems that will act on the order at once. No prophecy, no reading of what has not yet happened.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Leadership",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Crisis Decision",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Leadership",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Crisis Decision",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 539
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

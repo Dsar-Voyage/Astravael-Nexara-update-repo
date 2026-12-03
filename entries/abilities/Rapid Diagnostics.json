@@ -1,20 +1,29 @@
 {
   "Rapid Diagnostics": {
-    "name": "Rapid Diagnostics",
-    "description": "Identify system faults and component states through efficient diagnostic routines developed from Zencadian technical culture. Speed comes from pattern recognition, not omniscience.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Zencadian",
-        "amount": 1
+    "id": "Rapid Diagnostics",
+    "components": {
+      "Ability": {
+        "name": "Rapid Diagnostics",
+        "description": "Identify system faults and component states through efficient diagnostic routines developed from Zencadian technical culture. Speed comes from pattern recognition, not omniscience.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Zencadian",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Diagnostics",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Diagnostics",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 194
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

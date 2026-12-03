@@ -1,24 +1,33 @@
 {
   "Travelling Shield Mark": {
-    "name": "Travelling Shield Mark",
-    "description": "Inscribe a ward into a thing that moves, a vehicle's hull, a stretcher or the lining of a coat, so the protection travels with its bearer instead of staying on a fixed surface.\n\nExpert inscription binds the ward to the object's own material rather than to a place, which is what earlier tiers cannot do. The mark protects against the few threats it was written for, wears with the object, and fails outright if the material is torn through or the field thins along the road. The bearer gains no judgement from it, cannot renew it themselves, and cannot make it cover others walking beside them.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Travelling Shield Mark",
+    "components": {
+      "Ability": {
+        "name": "Travelling Shield Mark",
+        "description": "Inscribe a ward into a thing that moves, a vehicle's hull, a stretcher or the lining of a coat, so the protection travels with its bearer instead of staying on a fixed surface.\n\nExpert inscription binds the ward to the object's own material rather than to a place, which is what earlier tiers cannot do. The mark protects against the few threats it was written for, wears with the object, and fails outright if the material is torn through or the field thins along the road. The bearer gains no judgement from it, cannot renew it themselves, and cannot make it cover others walking beside them.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Warding",
+            "amount": 20
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 20
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Warding",
-        "amount": 20
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 499
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Detection Seal": {
-    "name": "Detection Seal",
-    "description": "Inspect sealed workings and authenticated objects to verify integrity, detect tampering, and identify unauthorised modifications without breaking the seal.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Detection and inspection",
-        "amount": 1
+    "id": "Detection Seal",
+    "components": {
+      "Ability": {
+        "name": "Detection Seal",
+        "description": "Inspect sealed workings and authenticated objects to verify integrity, detect tampering, and identify unauthorised modifications without breaking the seal.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Detection and inspection",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Detection",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Sealcraft",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Detection",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Sealcraft",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 278
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

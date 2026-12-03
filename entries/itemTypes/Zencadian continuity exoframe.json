@@ -1,25 +1,34 @@
 {
   "Zencadian continuity exoframe": {
-    "name": "Zencadian continuity exoframe",
-    "category": "Armor",
-    "slot": "body",
-    "description": "🔵 Rare · A powered augmentation frame manufactured to Vigil continuity engineering standards — resonance-compatible alloy lattice, distributed micro-actuators, and triple-redundant systems throughout. Moves like a second skin; responds faster than the wearer expects. Amplifies strength and absorbs impact well beyond what the frame's low weight suggests. Requires Zencadian-certified power cores and workshop access for maintenance. [ Vigil Engineering | Rare | Zencadian-fitted ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 70
+    "id": "Zencadian continuity exoframe",
+    "components": {
+      "ItemDefinition": {
+        "name": "Zencadian continuity exoframe",
+        "category": "Armor",
+        "slot": "body",
+        "description": "🔵 Rare · A powered augmentation frame manufactured to Vigil continuity engineering standards — resonance-compatible alloy lattice, distributed micro-actuators, and triple-redundant systems throughout. Moves like a second skin; responds faster than the wearer expects. Amplifies strength and absorbs impact well beyond what the frame's low weight suggests. Requires Zencadian-certified power cores and workshop access for maintenance. [ Vigil Engineering | Rare | Zencadian-fitted ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 70
+          },
+          {
+            "type": "attribute",
+            "variable": "strength",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Augmentation",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "strength",
-        "value": 2
-      },
-      {
-        "type": "skill",
-        "variable": "Augmentation",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 326
       }
-    ]
+    }
   }
 }

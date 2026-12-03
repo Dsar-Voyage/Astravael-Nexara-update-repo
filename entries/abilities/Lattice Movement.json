@@ -1,24 +1,33 @@
 {
   "Lattice Movement": {
-    "name": "Lattice Movement",
-    "description": "Fight through dense, cluttered, many-levelled city space, using every ledge and gap. It needs a space built that way.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Lattice Movement",
+    "components": {
+      "Ability": {
+        "name": "Lattice Movement",
+        "description": "Fight through dense, cluttered, many-levelled city space, using every ledge and gap. It needs a space built that way.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Knife Fighting",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Rivani blade dance",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Knife Fighting",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Rivani blade dance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 819
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

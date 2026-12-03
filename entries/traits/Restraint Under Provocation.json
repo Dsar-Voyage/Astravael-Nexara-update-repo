@@ -1,24 +1,33 @@
 {
   "Restraint Under Provocation": {
-    "name": "Restraint Under Provocation",
-    "description": "⚡ Maintaining control when tested. +5 Concentration, +5 Diplomacy.",
-    "traitNarrativeEffects": "Disciplined refusal to be baited into rash action by insult, threat, or deliberate escalation.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Concentration",
-        "modifier": 5
+    "id": "Restraint Under Provocation",
+    "components": {
+      "Trait": {
+        "name": "Restraint Under Provocation",
+        "description": "⚡ Maintaining control when tested. +5 Concentration, +5 Diplomacy.",
+        "traitNarrativeEffects": "Disciplined refusal to be baited into rash action by insult, threat, or deliberate escalation.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Concentration",
+            "modifier": 5
+          },
+          {
+            "skill": "Diplomacy",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Diplomacy",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1734
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

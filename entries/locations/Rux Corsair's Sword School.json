@@ -1,25 +1,20 @@
 {
   "Rux Corsair's Sword School": {
-    "name": "Rux Corsair's Sword School",
-    "region": "Hauler's Row",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The east-bank home of the Corsair swordsmanship tradition: long halls with high windows onto the Longreach, worn training floors, and an archive that matters as much as the training space. It faces the Veltrax Redcourt across the water, and the river between them is the point. Disciplined rather than showy, deliberately. The school stands on the east bank of the Bladebanks within walking distance of Riverrow and Merchant Row, and the Redcourt is a ferry or a flight away, a distance every student can state exactly. Inside, river light crosses the practice floors all morning and the boards are worn pale along the lines the forms actually use, and the contrast with the Redcourt's red angles is deliberate on both banks. Days run to morning forms, graded sparring in the afternoon, archive study, and the steady low-grade awareness of the school directly opposite. Students board in the dormitory wing or rent nearby, instructors correct by moving a wrist rather than by speaking, and families come to watch gradings. Rux Corsair runs the school, and its Blade Courts carry recognised civic authority as one of Helvyra's four dispute channels, so the building is a public institution as much as a training hall. Injuries go up to Bankside Care Hall like everyone else's.",
-    "hiddenInfo": "The Blade Courts carry recognised civic authority as one of Helvyra's four dispute channels, which means an honour matter heard here becomes a public fact the city cannot unhear, and one currently pending would be better for everyone unheard. A challenge was accepted that should not have been accepted, and the Wayline Archive is being consulted to establish whether the acceptance was even procedurally valid: the archive settles disputed points by what it records happened, so whoever reads it first shapes the outcome. Seryn Corsair crosses to the Redcourt openly, and the dormitory wing has opinions about that it does not express to her face; a student defecting to the far bank is the school's oldest fear and its most useful rumour. Student Rentals doubles as an attendance record, and one student's rent is being paid from an unexpected direction. Injuries go to Bankside Care Hall, where they are logged beside the Redcourt's, which is how the unexplained wound pattern became visible at all.",
-    "areas": {
-      "Main Training Hall": {
-        "description": "A long hall floored in boards worn pale along the practice lines, high windows throwing river light across the forms. Mornings are silent group work; afternoons are graded sparring with families watching from the side. Instructors correct by moving a wrist rather than by speaking, which visitors find unnerving. The hall is high and plainly finished, with the windows set above head height so the light comes in without the river becoming a distraction. Sound carries: a hall of students moving together is audible from the terrace outside, and a single mistimed step is audible to everyone in it. Kit is racked along one wall and the floor is swept by whoever trained last.",
-        "paths": [
-          "Blade Courts",
-          "Dormitory Wing",
-          "River Terrace",
-          "Student Rentals",
-          "Wayline Archive"
-        ],
+    "id": "Rux Corsair's Sword School",
+    "components": {
+      "Location": {
+        "name": "Rux Corsair's Sword School",
+        "region": "Hauler's Row",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The east-bank home of the Corsair swordsmanship tradition: long halls with high windows onto the Longreach, worn training floors, and an archive that matters as much as the training space. It faces the Veltrax Redcourt across the water, and the river between them is the point. Disciplined rather than showy, deliberately. The school stands on the east bank of the Bladebanks within walking distance of Riverrow and Merchant Row, and the Redcourt is a ferry or a flight away, a distance every student can state exactly. Inside, river light crosses the practice floors all morning and the boards are worn pale along the lines the forms actually use, and the contrast with the Redcourt's red angles is deliberate on both banks. Days run to morning forms, graded sparring in the afternoon, archive study, and the steady low-grade awareness of the school directly opposite. Students board in the dormitory wing or rent nearby, instructors correct by moving a wrist rather than by speaking, and families come to watch gradings. Rux Corsair runs the school, and its Blade Courts carry recognised civic authority as one of Helvyra's four dispute channels, so the building is a public institution as much as a training hall. Injuries go up to Bankside Care Hall like everyone else's.",
+        "hiddenInfo": "The Blade Courts carry recognized civic authority as one of Helvyra's four dispute channels, which means an honor matter heard here becomes a public fact the city cannot unhear, and one currently pending would be better for everyone unheard. A challenge was accepted that should not have been accepted, and the Wayline Archive is being consulted to establish whether that acceptance was even procedurally valid: the archive settles disputed points by what its records say happened, so whoever reads it first shapes the outcome. Seryn Corsair crosses to the Redcourt openly, and the dormitory wing holds opinions about that which it does not express to her face; a student defecting to the far bank is the school's oldest fear and its most useful rumor. Student Rentals doubles as an attendance record, and one student's rent is being paid from an unexpected direction. Injuries go to Bankside Care Hall, where they are logged beside the Redcourt's, which is how the unexplained wound pattern became visible at all.",
+        "x": -222,
+        "y": 20,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d964254b-363f-4d0b-bd14-64df694e9143.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/84a4404a-10e0-4241-aece-8ac349f14f59.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,121 +23,20 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Main Training Hall": true,
+          "Wayline Archive": true,
+          "Blade Courts": true,
+          "Student Rentals": true,
+          "Dormitory Wing": true,
+          "River Terrace": true
         }
       },
-      "Wayline Archive": {
-        "description": "Racked records of forms, gradings, challenges and outcomes reaching back further than the school's current building. It is consulted seriously, because a disputed point of honour is settled by what the archive says happened. Tavren Corsair works the indexes faster than anyone expects of someone his age. The room is cool, dry and lined to the ceiling, with reading desks under working light and a keeper's station at the door, and it is handled with the seriousness a Waypoint gives a sealed consignment. Records are consulted daily rather than ceremonially, and anyone may ask, though what they are shown depends on what they are asking about.",
-        "paths": [
-          "Blade Courts",
-          "Main Training Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d562973-422c-41bb-b01c-cf7f42486a20.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Blade Courts": {
-        "description": "The formal court where matters of honour are heard, carrying recognised civic authority as one of the city's four dispute channels. Proceedings are public, bounded and painfully exact about procedure. A challenge accepted here cannot quietly be unaccepted, which is why the sitting judges ask the same slow questions twice. The court is a plain floor with fixed seating on three sides, open to whoever wishes to attend, with no house colour anywhere in it and a clerk keeping the record in full view. Hearings are listed in advance and taken in order. What is said here becomes a public fact of the city, permanently.",
-        "paths": [
-          "Main Training Hall",
-          "River Terrace",
-          "Wayline Archive"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5d00fba1-ea1f-4944-8003-240d68f67b33.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Student Rentals": {
-        "description": "Rooms and small lets the school administers for students who do not board, scattered through the streets behind the hall. The rent ledger doubles as an attendance record. A student whose rent arrives from an unexpected direction is exactly the sort of detail an instructor notices and says nothing about yet. The office is a single room with a key wall, a ledger and a board of available lets, run by staff who know which street a student can afford. Rooms are plain and close enough to walk from before morning forms, and a student who moves further out is usually moving for a reason. The board is updated on the morning after a room falls empty, which is usually the morning after somebody left the school.",
-        "paths": [
-          "Dormitory Wing",
-          "Main Training Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ddb73a1-1b2d-4674-b84d-bc0d6c697f4a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Dormitory Wing": {
-        "description": "Plain shared quarters for boarding students, with kit racks, a washing court and a curfew enforced more by peers than by staff. Talk after lights-out is mostly about the school across the water. Somebody always knows who has been seen taking the ferry, and when, and in what mood they came back. The quarters are shared, plainly built and warm, with racks along the corridors and windows that face inward rather than at the river. Students keep their own hours within the curfew and their own hierarchy under it, and the wing is loud at dusk, silent on time, and awake again before the boards refresh.",
-        "paths": [
-          "Main Training Hall",
-          "River Terrace",
-          "Student Rentals"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/76e52a80-d63b-4a82-b706-36396700b777.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "River Terrace": {
-        "description": "A stone terrace on the water side where students cool down, eat, and look at the Redcourt's red angles on the far bank. The view is the school's oldest teaching tool. Seryn Corsair crosses from here openly, and the terrace holds strong opinions about that which it does not express to her face. It is a broad shelf above the water, open to the wind, with benches along the inner wall and nothing along the outer edge. Students sit on it long after they should have gone in. From here the whole Bladebanks arrangement reads at a glance: two schools, one river, and a crossing everyone can see being used.",
-        "paths": [
-          "Blade Courts",
-          "Dormitory Wing",
-          "Main Training Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ec2720d2-ddc3-4ee6-b77b-e2df59248c6e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 115
       }
-    },
-    "x": -222,
-    "y": 20,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/72cc5ebb-8b39-4781-8c00-878eea136201.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

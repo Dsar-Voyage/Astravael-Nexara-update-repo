@@ -1,26 +1,35 @@
 {
   "Grappling fundamentals": {
-    "name": "Grappling fundamentals",
-    "description": "trained holds, escapes and controlled contact. You can attempt a grapple using actual leverage and technique, but controlling a stronger or larger body is never guaranteed.\n\nRequires compatible anatomy and instruction. ⚔️ Starting action: Controlled Grapple. 🎯 Skills: Grappling +15, Blocking +10.",
-    "traitNarrativeEffects": "Actual prior training in grappling fundamentals. The character can attempt trained holds, escapes and takedowns using leverage and body positioning. Success depends on relative size, strength and anatomy — controlling a significantly stronger or larger opponent requires favourable circumstances. The training includes breakfall techniques and awareness of how to protect joints during ground contact.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Grappling",
-        "modifier": 15
+    "id": "Grappling fundamentals",
+    "components": {
+      "Trait": {
+        "name": "Grappling fundamentals",
+        "description": "trained holds, escapes and controlled contact. You can attempt a grapple using actual leverage and technique, but controlling a stronger or larger body is never guaranteed.\n\nRequires compatible anatomy and instruction. ⚔️ Starting action: Controlled Grapple. 🎯 Skills: Grappling +15, Blocking +10.",
+        "traitNarrativeEffects": "Actual prior training in grappling fundamentals. The character can attempt trained holds, escapes and takedowns using leverage and body positioning. Success depends on relative size, strength and anatomy — controlling a significantly stronger or larger opponent requires favourable circumstances. The training includes breakfall techniques and awareness of how to protect joints during ground contact.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Grappling",
+            "modifier": 15
+          },
+          {
+            "skill": "Blocking",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Controlled Grapple"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Blocking",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 837
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Controlled Grapple"
-    ],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

@@ -1,35 +1,44 @@
 {
   "npc_regard_decimus_genesis_harm": {
-    "name": "npc_regard_decimus_genesis_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bDecimus\\b"
+    "id": "npc_regard_decimus_genesis_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_decimus_genesis_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bDecimus\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just wronged Decimus Genesis — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Decimus Genesis knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Genesis Embassy"
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Decimus Genesis",
+            "operator": "subtract",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just wronged Decimus Genesis — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Decimus Genesis knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Genesis Embassy"
+      "Template": {},
+      "Order": {
+        "order": 678
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Decimus Genesis",
-        "operator": "subtract",
-        "value": 3
-      }
-    ]
+    }
   }
 }

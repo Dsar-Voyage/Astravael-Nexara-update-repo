@@ -1,42 +1,46 @@
 {
   "quest_done_relstaris_an_agreed_service_shift": {
-    "name": "quest_done_relstaris_an_agreed_service_shift",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Relstaris — A Shift at the Civic Desk"
+    "id": "quest_done_relstaris_an_agreed_service_shift",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_relstaris_an_agreed_service_shift",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Relstaris — A Shift at the Civic Desk"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.relstaris",
+            "operator": "add",
+            "value": 10
+          },
+          {
+            "type": "write-number",
+            "key": "rep.starian_republic",
+            "value": 8,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "Completing the service shift has proven the player's value to Relstaris. Republic officials note the contribution in their records."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 357
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 85
-      },
-      {
-        "type": "write-number",
-        "key": "city.relstaris",
-        "operator": "add",
-        "value": 10
-      },
-      {
-        "type": "write-number",
-        "key": "rep.starian_republic",
-        "operator": "add",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "Completing the service shift has proven the player's value to Relstaris. Republic officials note the contribution in their records."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

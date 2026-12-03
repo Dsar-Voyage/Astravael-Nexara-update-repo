@@ -1,24 +1,33 @@
 {
   "Parry and Step": {
-    "name": "Parry and Step",
-    "description": "Turn one attack aside and step to the side it leaves open.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Parry and Step",
+    "components": {
+      "Ability": {
+        "name": "Parry and Step",
+        "description": "Turn one attack aside and step to the side it leaves open.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Orvessa / Veyth counterstrike method",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Orvessa / Veyth counterstrike method",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 782
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

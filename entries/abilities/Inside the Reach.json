@@ -1,29 +1,38 @@
 {
   "Inside the Reach": {
-    "name": "Inside the Reach",
-    "description": "Slip inside a larger opponent's reach where their size works against them. Getting in is dangerous; one solid hit still costs a light frame dearly.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Inside the Reach",
+    "components": {
+      "Ability": {
+        "name": "Inside the Reach",
+        "description": "Slip inside a larger opponent's reach where their size works against them. Getting in is dangerous; one solid hit still costs a light frame dearly.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Rivani blade dance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Knife Fighting",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Acrobatics",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Rivani blade dance",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Knife Fighting",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Acrobatics",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 817
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

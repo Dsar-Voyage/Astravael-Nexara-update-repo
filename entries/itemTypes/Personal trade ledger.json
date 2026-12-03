@@ -1,15 +1,24 @@
 {
   "Personal trade ledger": {
-    "name": "Personal trade ledger",
-    "category": "Tool",
-    "description": "⚪ Common · A personal record of legitimate small trade notes. It contains no sale stock, customer funds, unpaid wages or authority to bind another person. Fit the actual species, body and chosen specialty. Civilian personal equipment only: no skill, power, permit, privileged access, unlimited supply or premium capability. Preserve actual condition and custody. [ Basic | Common | Common Scale, Helvyra ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Accounting",
-        "value": 1
+    "id": "Personal trade ledger",
+    "components": {
+      "ItemDefinition": {
+        "name": "Personal trade ledger",
+        "category": "Tool",
+        "description": "⚪ Common · A personal record of legitimate small trade notes. It contains no sale stock, customer funds, unpaid wages or authority to bind another person. Fit the actual species, body and chosen specialty. Civilian personal equipment only: no skill, power, permit, privileged access, unlimited supply or premium capability. Preserve actual condition and custody. [ Basic | Common | Common Scale, Helvyra ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Accounting",
+            "value": 1
+          }
+        ],
+        "slot": "Carried gear"
+      },
+      "Template": {},
+      "Order": {
+        "order": 88
       }
-    ],
-    "slot": "Carried gear"
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Apex Senses": {
-    "name": "Apex Senses",
-    "description": "Peak Kharai sensory processing—sound separation, scent discrimination, and environmental awareness operating at the outer limit of trained biology. Nothing in practical range moves or changes without registering. Sustained use is exhausting.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kharai",
-        "amount": 1
+    "id": "Apex Senses",
+    "components": {
+      "Ability": {
+        "name": "Apex Senses",
+        "description": "Peak Kharai sensory processing—sound separation, scent discrimination, and environmental awareness operating at the outer limit of trained biology. Nothing in practical range moves or changes without registering. Sustained use is exhausting.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "l56vUxjw",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Listening",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Listening",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 184
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Threat Assessment": {
-    "name": "Threat Assessment",
-    "description": "Evaluate threat levels, identify tactical priorities, and assess operational risk in real time based on trained awareness patterns.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Operational Awareness",
-        "amount": 1
+    "id": "Threat Assessment",
+    "components": {
+      "Ability": {
+        "name": "Threat Assessment",
+        "description": "Evaluate threat levels, identify tactical priorities, and assess operational risk in real time based on trained awareness patterns.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Operational Awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Perception",
+            "amount": 5
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Perception",
-        "amount": 5
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 287
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

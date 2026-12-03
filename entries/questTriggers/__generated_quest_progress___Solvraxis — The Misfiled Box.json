@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Solvraxis — The Misfiled Box": {
+    "id": "__generated_quest_progress__/Solvraxis — The Misfiled Box",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Solvraxis — The Misfiled Box",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The misfiled box is sorted, catalogued and reshelved at Ravello Archive House, any odd record is flagged to the archivist, and the archivist has paid the player. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Solvraxis — The Misfiled Box"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
+  }
+}

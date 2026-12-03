@@ -1,24 +1,33 @@
 {
   "Crowd Lane": {
-    "name": "Crowd Lane",
-    "description": "Open a path through a crowd for someone who needs to get through, without harming anyone in it.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Crowd Lane",
+    "components": {
+      "Ability": {
+        "name": "Crowd Lane",
+        "description": "Open a path through a crowd for someone who needs to get through, without harming anyone in it.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Ravello / Bellovari cooperation drill",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Ravello / Bellovari cooperation drill",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 764
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

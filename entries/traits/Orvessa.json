@@ -1,51 +1,60 @@
 {
   "Orvessa": {
-    "name": "Orvessa",
-    "description": "Solvraxis, Castro-derived minor House. Focuses on civilian welfare, shelters, healing support and family protection. Orvessa supports recovery, care work, counselling and the civic trust systems that protect vulnerable people.\n\nNo invented hereditary specialty. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Intellect, +5 Inspection.",
-    "traitNarrativeEffects": "House Orvessa formative training emphasises care, observation and civic welfare. The character notices when someone is in distress, understands support systems and treats protection of the vulnerable as fundamental. Present situations involving civilian welfare, recovery needs and moments where careful inspection prevents harm. Explicit alternatives: intellect; Administration => [Creator culture] Orvessa / intellect / K131; intellect; Mediation => [Creator culture] Orvessa / intellect / K039; charisma; Inspection => [Creator culture] Orvessa / charisma / K077; charisma; Administration => [Creator culture] Orvessa / charisma / K131; charisma; Mediation => [Creator culture] Orvessa / charisma / K039. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "awareness",
-        "modifier": 1
+    "id": "Orvessa",
+    "components": {
+      "Trait": {
+        "name": "Orvessa",
+        "description": "Solvraxis, Castro-derived minor House. Focuses on civilian welfare, shelters, healing support and family protection. Orvessa supports recovery, care work, counselling and the civic trust systems that protect vulnerable people.\n\nNo invented hereditary specialty. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Intellect, +5 Inspection.",
+        "traitNarrativeEffects": "House Orvessa formative training emphasises care, observation and civic welfare. The character notices when someone is in distress, understands support systems and treats protection of the vulnerable as fundamental. Present situations involving civilian welfare, recovery needs and moments where careful inspection prevents harm. Explicit alternatives: intellect; Administration => [Creator culture] Orvessa / intellect / K131; intellect; Mediation => [Creator culture] Orvessa / intellect / K039; charisma; Inspection => [Creator culture] Orvessa / charisma / K077; charisma; Administration => [Creator culture] Orvessa / charisma / K131; charisma; Mediation => [Creator culture] Orvessa / charisma / K039. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          },
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Inspection",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "intellect",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 676
       }
-    ],
-    "skills": [
-      {
-        "skill": "Inspection",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

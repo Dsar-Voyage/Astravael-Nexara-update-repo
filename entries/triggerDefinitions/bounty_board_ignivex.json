@@ -1,29 +1,38 @@
 {
   "bounty_board_ignivex": {
-    "name": "bounty_board_ignivex",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "event.active",
-        "operator": "equals",
-        "value": false
+    "id": "bounty_board_ignivex",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bounty_board_ignivex",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "event.active",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Volen Compound"
+          },
+          {
+            "type": "action",
+            "query": "The player reads, browses or asks about the bounties and wanted notices at the Direct Complaint Desk"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The Direct Complaint Desk at the Volen Compound maintains Ignivex's bounty board. Generate a bounty appropriate to Ignivex's situation: a Dravon operative spotted near the border, a minor Quilrath house agent conducting unauthorized surveys on Ignivex territory, a Redline scout, or someone connected to the encroachment Cynar Volen has been fighting politically. Ignivex bounties are defensive — protecting territory from outside threats. The posting names the target or target type, last known sighting, the threat they pose to Ignivex, a reward in Nexaran Credits the poster sets from the local price anchors for the danger and work, not from the player's level, and the Volen security officer to report to. Some bounties are capture-preferred — Ignivex wants intelligence, not just elimination."
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Volen Compound"
-      },
-      {
-        "type": "action",
-        "query": "The player reads, browses or asks about the bounties and wanted notices at the Direct Complaint Desk"
+      "Template": {},
+      "Order": {
+        "order": 647
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The Direct Complaint Desk at the Volen Compound maintains Ignivex's bounty board. Generate a bounty appropriate to Ignivex's situation: a Dravon operative spotted near the border, a minor Quilrath house agent conducting unauthorized surveys on Ignivex territory, a Redline scout, or someone connected to the encroachment Cynar Volen has been fighting politically. Ignivex bounties are defensive — protecting territory from outside threats. The posting names the target or target type, last known sighting, the threat they pose to Ignivex, a reward in Nexaran Credits the poster sets from the local price anchors for the danger and work, not from the player's level, and the Volen security officer to report to. Some bounties are capture-preferred — Ignivex wants intelligence, not just elimination."
-      }
-    ]
+    }
   }
 }

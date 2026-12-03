@@ -1,39 +1,48 @@
 {
   "Rubble Reach": {
-    "name": "Rubble Reach",
-    "description": "Locate living beings through collapsed structure, rubble or a sealed compartment by their neural stress signatures, telling the living from the dead and the failing from the stable.\n\nThe pinnacle carries the sense through barriers that stop sight and sound, across a search area the size of a fallen building, while the user is climbing, digging or hurt. It gives position, rough count and who is closest to dying — enough to choose where to dig first. It does not communicate, heal, sedate or move anyone, offers no read on thoughts, and depth, dense material and a great many signals at once degrade it to a faint sense of presence.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Rubble Reach",
+    "components": {
+      "Ability": {
+        "name": "Rubble Reach",
+        "description": "Locate living beings through collapsed structure, rubble or a sealed compartment by their neural stress signatures, telling the living from the dead and the failing from the stable.\n\nThe pinnacle carries the sense through barriers that stop sight and sound, across a search area the size of a fallen building, while the user is climbing, digging or hurt. It gives position, rough count and who is closest to dying — enough to choose where to dig first. It does not communicate, heal, sedate or move anyone, offers no read on thoughts, and depth, dense material and a great many signals at once degrade it to a faint sense of presence.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Neural stress sensitivity",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Field Awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Perception",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Neural stress sensitivity",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Field Awareness",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Perception",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 420
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

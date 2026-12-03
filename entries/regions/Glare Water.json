@@ -1,28 +1,36 @@
 {
   "Glare Water": {
-    "x": 11,
-    "y": -1,
-    "name": "Glare Water",
-    "basicInfo": "[Transit · Moderate] Glare is the main difficulty here: a cloudless sky over unbroken blue throws light back up hard enough that the horizon washes out toward the sun side. The swell beneath is low and even. Light goes deep into the blue away from the sun side and comes back as a dense even colour, while toward the sun it returns as sheet-white. The air is dry and holds no haze, which sharpens everything except the one quarter that matters. Fliers turn the crossing so the worst of it sits behind a shoulder where they can, and take their heading from instrument rather than from a horizon they cannot trust.\n\nOver Glare Water the wind is the only fixed thing, and it changes. Distance is the danger; the sea itself is indifferent.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Glare Water",
+    "components": {
+      "Region": {
+        "x": 11,
+        "y": -1,
+        "name": "Glare Water",
+        "basicInfo": "[Transit · Moderate] Glare is the main difficulty here: a cloudless sky over unbroken blue throws light back up hard enough that the horizon washes out toward the sun side. The swell beneath is low and even. Light goes deep into the blue away from the sun side and comes back as a dense even colour, while toward the sun it returns as sheet-white. The air is dry and holds no haze, which sharpens everything except the one quarter that matters. Fliers turn the crossing so the worst of it sits behind a shoulder where they can, and take their heading from instrument rather than from a horizon they cannot trust.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f6f9d776-ae2a-489e-ba08-d5b157a39742.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9f301082-658c-4326-b0ec-b1c3622d5409.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Over Glare Water the wind is the only fixed thing, and it changes. Distance is the danger; the sea itself is indifferent.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 10
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

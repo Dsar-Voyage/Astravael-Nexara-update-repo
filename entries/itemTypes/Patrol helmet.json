@@ -1,20 +1,29 @@
 {
   "Patrol helmet": {
-    "name": "Patrol helmet",
-    "description": "🟢 Uncommon · A security-grade helmet with integrated communication mounts and a wide visor. Standard issue for civic patrol and perimeter security across Nexara. [ Reinforced | Restricted | Relstaris civic issue ]",
-    "category": "Armor",
-    "slot": "head",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 35
+    "id": "Patrol helmet",
+    "components": {
+      "ItemDefinition": {
+        "name": "Patrol helmet",
+        "description": "🟢 Uncommon · A security-grade helmet with integrated communication mounts and a wide visor. Standard issue for civic patrol and perimeter security across Nexara. [ Reinforced | Restricted | Relstaris civic issue ]",
+        "category": "Armor",
+        "slot": "head",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 35
+          },
+          {
+            "type": "skill",
+            "variable": "Perception",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Perception",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 198
       }
-    ]
+    }
   }
 }

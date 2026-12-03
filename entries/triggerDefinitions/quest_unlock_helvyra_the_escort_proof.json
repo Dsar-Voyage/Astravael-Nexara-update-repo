@@ -1,53 +1,62 @@
 {
   "quest_unlock_helvyra_the_escort_proof": {
-    "name": "quest_unlock_helvyra_the_escort_proof",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Veltrax Redcourt District"
+    "id": "quest_unlock_helvyra_the_escort_proof",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_helvyra_the_escort_proof",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Veltrax Redcourt District"
+          },
+          {
+            "type": "read-number",
+            "key": "city.helvyra",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "quest-status",
+            "questId": "Helvyra — The Escort Proof",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "House Corsair",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "Sava Veltrax has proposed the escort contract to the player in person at the House Veltrax Office, and Korriven Corsair's place on the same convoy is known."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At House Veltrax Office in Veltrax Redcourt District, Sava Veltrax can offer this work during a direct conversation: Ride the escort to its handoff and settle, with both houses' escorts present, what the route actually cost and who answered for it. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Helvyra — The Escort Proof"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.helvyra_the_escort_proof",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.helvyra_the_escort_proof'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.helvyra_the_escort_proof'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.helvyra_the_escort_proof',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.helvyra",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "quest-status",
-        "questId": "Helvyra — The Escort Proof",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "House Corsair",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "Sava Veltrax has proposed the escort contract to the player in person at the House Veltrax Office, and Korriven Corsair's place on the same convoy is known."
+      "Template": {},
+      "Order": {
+        "order": 561
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At House Veltrax Office in Veltrax Redcourt District, Sava Veltrax can offer this work during a direct conversation: Ride the escort to its handoff and settle, with both houses' escorts present, what the route actually cost and who answered for it. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Helvyra — The Escort Proof"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.helvyra_the_escort_proof",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.helvyra_the_escort_proof'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.helvyra_the_escort_proof'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.helvyra_the_escort_proof',operator:'set',value:_d});}}}"
+    }
   }
 }

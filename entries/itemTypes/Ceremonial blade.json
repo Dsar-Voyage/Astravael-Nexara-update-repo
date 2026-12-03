@@ -1,20 +1,29 @@
 {
   "Ceremonial blade": {
-    "name": "Ceremonial blade",
-    "description": "🟣 Epic · A presentation-quality sword carried for ceremony, diplomatic occasions, and formal house business. The metalwork and finish are exceptional; the combat utility is secondary to the statement. [ Masterwork | Named-maker | Yalven Forgeworks ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 3
+    "id": "Ceremonial blade",
+    "components": {
+      "ItemDefinition": {
+        "name": "Ceremonial blade",
+        "description": "🟣 Epic · A presentation-quality sword carried for ceremony, diplomatic occasions, and formal house business. The metalwork and finish are exceptional; the combat utility is secondary to the statement. [ Masterwork | Named-maker | Yalven Forgeworks ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "attribute",
+            "variable": "presence",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "presence",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 193
       }
-    ]
+    }
   }
 }

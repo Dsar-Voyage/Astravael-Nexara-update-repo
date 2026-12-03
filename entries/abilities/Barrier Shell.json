@@ -1,24 +1,33 @@
 {
   "Barrier Shell": {
-    "name": "Barrier Shell",
-    "description": "Project and sustain a kinetic-barrier enclosure around the user's full body, absorbing directional impacts under sustained pressure. Maintaining the shell requires continuous concentration; gaps appear if attention splits.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic barriers",
-        "amount": 1
+    "id": "Barrier Shell",
+    "components": {
+      "Ability": {
+        "name": "Barrier Shell",
+        "description": "Project and sustain a kinetic-barrier enclosure around the user's full body, absorbing directional impacts under sustained pressure. Maintaining the shell requires continuous concentration; gaps appear if attention splits.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic barriers",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 76
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

@@ -1,53 +1,62 @@
 {
   "quest_unlock_vexorath_more_than_intended": {
-    "name": "quest_unlock_vexorath_more_than_intended",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Civic Systems Quarter"
+    "id": "quest_unlock_vexorath_more_than_intended",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_vexorath_more_than_intended",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Civic Systems Quarter"
+          },
+          {
+            "type": "read-number",
+            "key": "city.vexorath",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "quest-status",
+            "questId": "Vexorath — More Than Intended",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Paul Thovex",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "Paul Thovex has told the player in person that infrastructure monitoring recorded more of his household than intended and asked for help carrying the challenge through civic review."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At Civic Systems Quarter, Paul Thovex can offer this work during a direct conversation: Carry Paul Thovex's monitoring challenge through the Privacy Challenge Chamber to a recorded decision. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Vexorath — More Than Intended"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.vexorath_more_than_intended",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.vexorath_more_than_intended'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.vexorath_more_than_intended'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.vexorath_more_than_intended',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.vexorath",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "quest-status",
-        "questId": "Vexorath — More Than Intended",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "Paul Thovex",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "Paul Thovex has told the player in person that infrastructure monitoring recorded more of his household than intended and asked for help carrying the challenge through civic review."
+      "Template": {},
+      "Order": {
+        "order": 565
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At Civic Systems Quarter, Paul Thovex can offer this work during a direct conversation: Carry Paul Thovex's monitoring challenge through the Privacy Challenge Chamber to a recorded decision. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Vexorath — More Than Intended"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.vexorath_more_than_intended",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.vexorath_more_than_intended'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.vexorath_more_than_intended'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.vexorath_more_than_intended',operator:'set',value:_d});}}}"
+    }
   }
 }

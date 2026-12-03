@@ -1,24 +1,33 @@
 {
   "Tool Transition": {
-    "name": "Tool Transition",
-    "description": "Turn the tool already in your hand into a guard or a strike without dropping it or losing your place in the work.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Tool Transition",
+    "components": {
+      "Ability": {
+        "name": "Tool Transition",
+        "description": "Turn the tool already in your hand into a guard or a strike without dropping it or losing your place in the work.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Contair technical guard",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Contair technical guard",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 746
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

@@ -1,32 +1,41 @@
 {
   "rep_stage_last_line_company_cold": {
-    "name": "rep_stage_last_line_company_cold",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.last_line_company",
-        "operator": "lessThanOrEqual",
-        "value": -30
+    "id": "rep_stage_last_line_company_cold",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_stage_last_line_company_cold",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.last_line_company",
+            "operator": "lessThanOrEqual",
+            "value": -30
+          },
+          {
+            "type": "read-number",
+            "key": "rep_stage.last_line_company_cold",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep_stage.last_line_company_cold",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "The player's reputation with The Last Line Company has dropped into hostile territory. The Last Line Company members are now guarded, withhold information, refuse favors, and may actively work against the player's interests."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "rep_stage.last_line_company_cold",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 130
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep_stage.last_line_company_cold",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The player's reputation with The Last Line Company has dropped into hostile territory. The Last Line Company members are now guarded, withhold information, refuse favors, and may actively work against the player's interests."
-      }
-    ]
+    }
   }
 }

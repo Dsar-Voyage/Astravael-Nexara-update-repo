@@ -1,9 +1,18 @@
 {
   "Mediation": {
-    "name": "Mediation",
-    "attribute": "charisma",
-    "type": "social",
-    "description": "Covers: helping willing parties resolve a specific dispute while preserving each person's choices and face. Not: negotiating between institutions with authority, which is Diplomacy. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Mediation",
+    "components": {
+      "Skill": {
+        "name": "Mediation",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Covers: helping willing parties resolve a specific dispute while preserving each person's choices and face. Not: negotiating between institutions with authority, which is Diplomacy. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
   }
 }

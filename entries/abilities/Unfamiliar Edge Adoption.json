@@ -1,34 +1,43 @@
 {
   "Unfamiliar Edge Adoption": {
-    "name": "Unfamiliar Edge Adoption",
-    "description": "Take up any bladed weapon actually available, whatever its design, length or energised edge, and fight with it at your full competence from the first exchange.\n\nThe lane's foundation demands a familiar weapon; this tier removes that limit. The weapon's real characteristics still apply: a powered edge needs its controls found and its charge is finite, a long blade needs room, a broken one stays broken. It grants no House technique and does not include weapons that are not blades. Adopting the weapon takes the moment of picking it up, and it must physically be there.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Unfamiliar Edge Adoption",
+    "components": {
+      "Ability": {
+        "name": "Unfamiliar Edge Adoption",
+        "description": "Take up any bladed weapon actually available, whatever its design, length or energised edge, and fight with it at your full competence from the first exchange.\n\nThe lane's foundation demands a familiar weapon; this tier removes that limit. The weapon's real characteristics still apply: a powered edge needs its controls found and its charge is finite, a long blade needs room, a broken one stays broken. It grants no House technique and does not include weapons that are not blades. Adopting the weapon takes the moment of picking it up, and it must physically be there.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Common blade fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Adaptive Engagement",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Common blade fundamentals",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Adaptive Engagement",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 571
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

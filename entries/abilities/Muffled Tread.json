@@ -1,24 +1,33 @@
 {
   "Muffled Tread": {
-    "name": "Muffled Tread",
-    "description": "Absorb the sound of your own footsteps, breathing and gear as you move, carrying a small pocket of absorption with you instead of leaving it in one place.\n\nThe absorption now travels with the user, dampening movement noise at ordinary walking pace over unfamiliar floors. It quiets what the body makes; it does not hide the user from sight, cancel the noise of a door forced or an object dropped, or erase footprints, scent or warmth. Running, climbing or fighting produces more sound than the pocket can take in.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Muffled Tread",
+    "components": {
+      "Ability": {
+        "name": "Muffled Tread",
+        "description": "Absorb the sound of your own footsteps, breathing and gear as you move, carrying a small pocket of absorption with you instead of leaving it in one place.\n\nThe absorption now travels with the user, dampening movement noise at ordinary walking pace over unfamiliar floors. It quiets what the body makes; it does not hide the user from sight, cancel the noise of a door forced or an object dropped, or erase footprints, scent or warmth. Running, climbing or fighting produces more sound than the pocket can take in.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Sound separation and absorption",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Sound separation and absorption",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 397
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

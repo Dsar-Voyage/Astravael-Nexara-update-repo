@@ -1,25 +1,20 @@
 {
   "Aevon Quarter": {
-    "name": "Aevon Quarter",
-    "region": "The Bronze Tiers",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Aevon Quarter barely touches the ground. It occupies the open space between Korrvane's major city layers, a lattice of suspended terraces, drift rings and marker gardens that expresses the city's vertical design more clearly than any other district. The tone is beautiful, exposed and fast, and it is frankly inconvenient for anyone who cannot fly. The structures are pale stone and bronze-trimmed storm-metal shaped to shed wind rather than block it, hung on cables and bracing that read as deliberate rather than temporary, with almost nothing enclosed and very little railed. The house turned the city's three-dimensional design into a complete combat and social identity, and its members read altitude, descent, wake pressure and traffic flow better than anyone else in Korrvane. That mastery is justified in open sky and vulnerable the moment an opponent forces them onto the ground. Ordinary life happens at height too: families live here, deliveries arrive in the air, children are taught to hold position before they are taught anything else, and couriers stage out of the terraces between jobs. The quarter is reachable by lift for visitors, deliveries and residents who need it, which some members treat as basic hospitality and others as a concession they resent. The wind markers are checked before every launch, by everyone.",
-    "hiddenInfo": "The quarter's aerial superiority is real and so is the cost of it. Aevon seating at the Arena sits on high open-air platforms that non-fliers struggle to reach, and the same logic shapes the district itself, which means the house is constantly negotiating its relationship with the two-thirds of Korrvane that stays on decking. The Non-Flier Waiting Lift exists as a concession and is treated by some residents as an apology they never agreed to make. Yadira's courier work gives the house detailed knowledge of routes across the entire city, including cuts that officially do not exist, and that knowledge is worth more than most of the quarter's visible assets. Elissara's speed run and Magonex's drift ring host informal contests whose results circulate faster than any bracket. The Sky Etiquette School teaches lane courtesy to visitors and locals alike, and its instructors privately regard that teaching as the quarter's real civic defense: every serious lane obstruction investigation raises the question of whether Aevon's routes are safe for the people flying beneath them.",
-    "areas": {
-      "Open-Sky Terrace": {
-        "description": "The quarter's main gathering terrace, a broad platform with no walls and very little railing, open to the wind on every side. Residents land and launch from it continuously without breaking conversation. The decking is pale stone over storm-metal bracing, warm underfoot in the afternoon, with landing marks worn into the most-used approaches and seating arranged so nobody's descent path crosses a table. Yadira Aevon stages her courier teams from here, handing out urgent runs and bracket notices and leaving a conversation halfway through when a route calls. First-time visitors tend to stand near the middle and stay there.",
-        "paths": [
-          "Spiral Descent Court",
-          "Bomilvar’s High Platform",
-          "Wind-Marker Gardens",
-          "Sky Etiquette School",
-          "Elissara’s Speed Run"
-        ],
+    "id": "Aevon Quarter",
+    "components": {
+      "Location": {
+        "name": "Aevon Quarter",
+        "region": "The Bronze Tiers",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Aevon Quarter barely touches the ground. It occupies the open space between Korrvane's major city layers, a lattice of suspended terraces, drift rings and marker gardens that expresses the city's vertical design more clearly than any other district. The tone is beautiful, exposed and fast, and it is frankly inconvenient for anyone who cannot fly. The structures are pale stone and bronze-trimmed storm-metal shaped to shed wind rather than block it, hung on cables and bracing that read as deliberate rather than temporary, with almost nothing enclosed and very little railed. The house turned the city's three-dimensional design into a complete combat and social identity, and its members read altitude, descent, wake pressure and traffic flow better than anyone else in Korrvane. That mastery is justified in open sky and vulnerable the moment an opponent forces them onto the ground. Ordinary life happens at height too: families live here, deliveries arrive in the air, children are taught to hold position before they are taught anything else, and couriers stage out of the terraces between jobs. The quarter is reachable by lift for visitors, deliveries and residents who need it, which some members treat as basic hospitality and others as a concession they resent. The wind markers are checked before every launch, by everyone.",
+        "hiddenInfo": "The quarter's aerial superiority is genuine, and so is the cost that comes with it. Aevon seating at the Arena sits on high open-air platforms that non-fliers struggle to reach, and that same logic shapes the home district itself. Because of this, the house is constantly negotiating its relationship with the two-thirds of Korrvane that conducts its life on decking. The Non-Flier Waiting Lift operates as a concession, though some residents treat it as an apology they never agreed to offer. Through Yadira's courier work, the house has detailed knowledge of routes across the entire city, including cuts that officially do not exist, and that knowledge is worth more than most of the quarter's visible assets. Meanwhile, Elissara's speed run and Magonex's drift ring host informal contests whose outcomes circulate faster than any bracket. At the Sky Etiquette School, instructors teach lane courtesy to visitors and locals alike. They privately regard that instruction as the quarter's true civic defense because every serious lane-obstruction investigation raises the question of whether Aevon's routes are safe for the people flying beneath them.",
+        "x": -160,
+        "y": -3,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fdd41bc2-8366-4565-bae0-5a9737229eb2.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d1b6df0-b4f9-4ef4-ab51-66ec3f927de2.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,165 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Open-Sky Terrace": true,
+          "Spiral Descent Court": true,
+          "Bomilvar’s High Platform": true,
+          "Elissara’s Speed Run": true,
+          "Magonex’s Drift Ring": true,
+          "Wind-Marker Gardens": true,
+          "Non-Flier Waiting Lift": true,
+          "Sky Etiquette School": true
         }
       },
-      "Spiral Descent Court": {
-        "description": "A helical arrangement of stepped platforms descending through the open gap between city layers, used for controlled descents and as the quarter's main route downward. The spiral is lit at each turn so fliers can judge the pitch at speed. The platforms are narrow, cantilevered and staggered so that a descent has to be flown rather than simply fallen through, and observation points at the outer turns let instructors watch a student take it in stages. Couriers use it as a working route between the layers, and the emergency descent path alongside is kept clear regardless of what else is happening. Watching a practiced Aevon take it is a local entertainment.",
-        "paths": [
-          "Open-Sky Terrace",
-          "Non-Flier Waiting Lift",
-          "Magonex’s Drift Ring",
-          "Wind-Marker Gardens"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9f3ed6b0-2d97-4eaa-a90a-31565912e926.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Bomilvar’s High Platform": {
-        "description": "The highest fixed platform in the quarter, from which Bomilvar oversees the district's traffic and its reputation. Approaches are steep and deliberately unforgiving. The platform is small, finished in bronze-trimmed pale stone and set where the wind is least predictable, with a single seating group facing outward across the whole vertical district. Bomilvar treats open-sky movement as an art, controls angle, altitude and timing with calm precision, and has declined repeated invitations to ground-based refinement sessions without ever quite saying no. Being received here means having flown the approach correctly, which is the first half of the conversation.",
-        "paths": [
-          "Open-Sky Terrace",
-          "Magonex’s Drift Ring",
-          "Elissara’s Speed Run"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6ed68d2-a035-4a76-a69f-b1fe36e4310f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Elissara’s Speed Run": {
-        "description": "A marked straight-line course threading the quarter's structures, timed by beacon and run constantly by anyone with something to prove. Elissara holds the standing time and shows no interest in surrendering it. The course markers are set through gaps that punish a wide line, the timing beacons are mounted where a runner has to commit before seeing the next one, and attempts are logged on a board at the start that is amended more often than it is cleaned. Elissara wins through velocity rather than elegance, has been corrected on her form many times, and has not changed it because she keeps winning. Challengers announce themselves by simply appearing at the start marker.",
-        "paths": [
-          "Open-Sky Terrace",
-          "Bomilvar’s High Platform",
-          "Magonex’s Drift Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bdd1bccb-69af-4088-9d45-7fed17d3b004.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Magonex’s Drift Ring": {
-        "description": "A circular training volume exploiting the standing updraft between two city layers, used for control work rather than speed. Magonex teaches sustained drift and precise positioning here, skills that win aerial matches slowly. The volume is defined by suspended beacons and by the updraft itself, which residents can feel long before they can see where it begins, and sessions run at a pace that looks like nothing at all from the terraces above. He denies approach angles, controls spacing and lets opponents exhaust themselves chasing him, and he is the member most willing to work with a trainee on grounded patience. The ring is marked by suspended beacons that shift with the wind.",
-        "paths": [
-          "Spiral Descent Court",
-          "Bomilvar’s High Platform",
-          "Elissara’s Speed Run",
-          "Wind-Marker Gardens"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/23688681-cc86-489f-b167-480b2b497ef7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Wind-Marker Gardens": {
-        "description": "Planted terraces set with long streamers and drift indicators that read the shifting air across the quarter. They are functional instruments and genuinely beautiful, which Aevon considers the same achievement. The terraces step down through the open gap in shallow tiers, each set of markers calibrated to a different band, so a glance across them gives the state of the air at several altitudes at once. Children are brought here to learn what the markers mean before they are allowed to launch from anywhere, and older residents sit among them simply because it is the quietest place in the district. Residents check them by reflex before every launch.",
-        "paths": [
-          "Open-Sky Terrace",
-          "Spiral Descent Court",
-          "Magonex’s Drift Ring",
-          "Sky Etiquette School"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d21d9b4f-48ad-4934-83f9-2cf8cd09b91b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Non-Flier Waiting Lift": {
-        "description": "The single reinforced lift serving visitors, deliveries and residents who cannot make the quarter's approaches on their own. It is slow, well maintained and frequently crowded. The housing is heavy storm-metal anchored back into the nearest city layer, the waiting bay is sheltered and benched, and the maintenance record is kept where anyone can read it because the house will not be accused of neglecting the one route in. Hannoq is regularly stationed here and resents the association, being a legitimate aerial prospect whose objection is to ground work rather than to the lift. Some residents treat it as basic hospitality and others as a standing concession they resent, which says a good deal about the house.",
-        "paths": [
-          "Spiral Descent Court",
-          "Sky Etiquette School"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/716d7f2f-45ad-47bd-a89a-5e40efe6794a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Sky Etiquette School": {
-        "description": "A teaching platform where visitors and local children learn lane courtesy, merge discipline and the difference between confidence and a civic incident. Instruction is patient and the examples are drawn from real accidents. Gisqon runs the school, teaching that slower traffic keeps to the outer bands, that emergency descent takes precedence over everything, that a challenge belongs in a challenge lane, and that deliberate wake disruption is hostile conduct rather than a joke. He is patient until a mistake becomes rude, and identifies poor flight posture on sight. Its staff regard this work as the quarter's most important contribution to the city.",
-        "paths": [
-          "Open-Sky Terrace",
-          "Wind-Marker Gardens",
-          "Non-Flier Waiting Lift"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/03a55efd-ca24-41de-b73e-2a8aef70bbd2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 36
       }
-    },
-    "x": -160,
-    "y": -3,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0061e618-3f0f-48a5-b1c8-1f0190fbe63f.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

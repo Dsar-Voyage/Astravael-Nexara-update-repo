@@ -1,4 +1,4 @@
-# worldLore: 630 entries (10.23)
+# worldLore: 630 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -286,64 +286,64 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | History: The Assault Era | `History: The Assault Era` | [History_ The Assault Era.json](<History_ The Assault Era.json>) |
 | History: The Husk and Remembrance | `History: The Husk and Remembrance` | [History_ The Husk and Remembrance.json](<History_ The Husk and Remembrance.json>) |
 | History: The Second Dravon Conflict — Turning Point | `History: The Second Dravon Conflict — Turning Point` | [History_ The Second Dravon Conflict — Turning Point.json](<History_ The Second Dravon Conflict — Turning Point.json>) |
-| House Aevon | `House Aevon` | [House Aevon.json](<House Aevon.json>) |
-| House Balrath | `House Balrath` | [House Balrath.json](<House Balrath.json>) |
-| House Bellovari | `House Bellovari` | [House Bellovari.json](<House Bellovari.json>) |
-| House Caelthorn | `House Caelthorn` | [House Caelthorn.json](<House Caelthorn.json>) |
-| House Caldris | `House Caldris` | [House Caldris.json](<House Caldris.json>) |
-| House Castro | `House Castro` | [House Castro.json](<House Castro.json>) |
+| House Aevon | `A6JldCat` | [A6JldCat.json](<A6JldCat.json>) |
+| House Balrath | `0qCS0TtY` | [0qCS0TtY.json](<0qCS0TtY.json>) |
+| House Bellovari | `BoqBUz8I` | [BoqBUz8I.json](<BoqBUz8I.json>) |
+| House Caelthorn | `KweDNsSO` | [KweDNsSO.json](<KweDNsSO.json>) |
+| House Caldris | `LkusSlwI` | [LkusSlwI.json](<LkusSlwI.json>) |
+| House Castro | `HcPy_tbK` | [HcPy_tbK.json](<HcPy_tbK.json>) |
 | House Castro: Deep Vault | `House Castro: Deep Vault` | [House Castro_ Deep Vault.json](<House Castro_ Deep Vault.json>) |
 | House Castro: Everyday Operations | `House Castro: Everyday Operations` | [House Castro_ Everyday Operations.json](<House Castro_ Everyday Operations.json>) |
 | House Castro: Signs and Membership | `House Castro: Signs and Membership` | [House Castro_ Signs and Membership.json](<House Castro_ Signs and Membership.json>) |
 | House Castro: Ways and Sayings | `House Castro: Ways and Sayings` | [House Castro_ Ways and Sayings.json](<House Castro_ Ways and Sayings.json>) |
-| House Contair | `House Contair` | [House Contair.json](<House Contair.json>) |
+| House Contair | `uAYnKvbN` | [uAYnKvbN.json](<uAYnKvbN.json>) |
 | House Contair: Deep Vault | `House Contair: Deep Vault` | [House Contair_ Deep Vault.json](<House Contair_ Deep Vault.json>) |
 | House Contair: Everyday Operations | `House Contair: Everyday Operations` | [House Contair_ Everyday Operations.json](<House Contair_ Everyday Operations.json>) |
 | House Contair: Signs and Membership | `House Contair: Signs and Membership` | [House Contair_ Signs and Membership.json](<House Contair_ Signs and Membership.json>) |
 | House Contair: Ways and Sayings | `House Contair: Ways and Sayings` | [House Contair_ Ways and Sayings.json](<House Contair_ Ways and Sayings.json>) |
-| House Corsair | `House Corsair` | [House Corsair.json](<House Corsair.json>) |
+| House Corsair | `3JbXEg3i` | [3JbXEg3i.json](<3JbXEg3i.json>) |
 | House Corsair: Deep Vault | `House Corsair: Deep Vault` | [House Corsair_ Deep Vault.json](<House Corsair_ Deep Vault.json>) |
 | House Corsair: Everyday Operations | `House Corsair: Everyday Operations` | [House Corsair_ Everyday Operations.json](<House Corsair_ Everyday Operations.json>) |
 | House Corsair: Signs and Membership | `House Corsair: Signs and Membership` | [House Corsair_ Signs and Membership.json](<House Corsair_ Signs and Membership.json>) |
 | House Corsair: Ways and Sayings | `House Corsair: Ways and Sayings` | [House Corsair_ Ways and Sayings.json](<House Corsair_ Ways and Sayings.json>) |
-| House Dravon | `House Dravon` | [House Dravon.json](<House Dravon.json>) |
+| House Dravon | `bZmhTr-F` | [bZmhTr-F.json](<bZmhTr-F.json>) |
 | House Dravon: Deep Vault | `House Dravon: Deep Vault` | [House Dravon_ Deep Vault.json](<House Dravon_ Deep Vault.json>) |
 | House Dravon: Everyday Operations | `House Dravon: Everyday Operations` | [House Dravon_ Everyday Operations.json](<House Dravon_ Everyday Operations.json>) |
 | House Dravon: Signs and Membership | `House Dravon: Signs and Membership` | [House Dravon_ Signs and Membership.json](<House Dravon_ Signs and Membership.json>) |
 | House Dravon: Ways and Sayings | `House Dravon: Ways and Sayings` | [House Dravon_ Ways and Sayings.json](<House Dravon_ Ways and Sayings.json>) |
-| House Genesis | `House Genesis` | [House Genesis.json](<House Genesis.json>) |
+| House Genesis | `Z-jdWu5U` | [Z-jdWu5U.json](<Z-jdWu5U.json>) |
 | House Genesis: Deep Vault | `House Genesis: Deep Vault` | [House Genesis_ Deep Vault.json](<House Genesis_ Deep Vault.json>) |
 | House Genesis: Everyday Operations | `House Genesis: Everyday Operations` | [House Genesis_ Everyday Operations.json](<House Genesis_ Everyday Operations.json>) |
 | House Genesis: Signs and Membership | `House Genesis: Signs and Membership` | [House Genesis_ Signs and Membership.json](<House Genesis_ Signs and Membership.json>) |
 | House Genesis: Ways and Sayings | `House Genesis: Ways and Sayings` | [House Genesis_ Ways and Sayings.json](<House Genesis_ Ways and Sayings.json>) |
-| House Kathvar | `House Kathvar` | [House Kathvar.json](<House Kathvar.json>) |
-| House Luxaryn | `House Luxaryn` | [House Luxaryn.json](<House Luxaryn.json>) |
-| House Meravil | `House Meravil` | [House Meravil.json](<House Meravil.json>) |
-| House Myralis | `House Myralis` | [House Myralis.json](<House Myralis.json>) |
+| House Kathvar | `WlD_eAQy` | [WlD_eAQy.json](<WlD_eAQy.json>) |
+| House Luxaryn | `hLs_UTLJ` | [hLs_UTLJ.json](<hLs_UTLJ.json>) |
+| House Meravil | `sVMLjvXk` | [sVMLjvXk.json](<sVMLjvXk.json>) |
+| House Myralis | `VokwLThY` | [VokwLThY.json](<VokwLThY.json>) |
 | House Myralis: Deep Vault | `House Myralis: Deep Vault` | [House Myralis_ Deep Vault.json](<House Myralis_ Deep Vault.json>) |
 | House Myralis: Everyday Operations | `House Myralis: Everyday Operations` | [House Myralis_ Everyday Operations.json](<House Myralis_ Everyday Operations.json>) |
 | House Myralis: Signs and Membership | `House Myralis: Signs and Membership` | [House Myralis_ Signs and Membership.json](<House Myralis_ Signs and Membership.json>) |
 | House Myralis: Ways and Sayings | `House Myralis: Ways and Sayings` | [House Myralis_ Ways and Sayings.json](<House Myralis_ Ways and Sayings.json>) |
-| House Nivarek | `House Nivarek` | [House Nivarek.json](<House Nivarek.json>) |
-| House Orvantis | `House Orvantis` | [House Orvantis.json](<House Orvantis.json>) |
-| House Orvessa | `House Orvessa` | [House Orvessa.json](<House Orvessa.json>) |
-| House Ravello | `House Ravello` | [House Ravello.json](<House Ravello.json>) |
-| House Thovex | `House Thovex` | [House Thovex.json](<House Thovex.json>) |
-| House Valcoro | `House Valcoro` | [House Valcoro.json](<House Valcoro.json>) |
-| House Varriko | `House Varriko` | [House Varriko.json](<House Varriko.json>) |
+| House Nivarek | `L7gkTeTr` | [L7gkTeTr.json](<L7gkTeTr.json>) |
+| House Orvantis | `HluKClas` | [HluKClas.json](<HluKClas.json>) |
+| House Orvessa | `2tZxz6ml` | [2tZxz6ml.json](<2tZxz6ml.json>) |
+| House Ravello | `M5auitYw` | [M5auitYw.json](<M5auitYw.json>) |
+| House Thovex | `n_5_CJju` | [n_5_CJju.json](<n_5_CJju.json>) |
+| House Valcoro | `BjPbNg0z` | [BjPbNg0z.json](<BjPbNg0z.json>) |
+| House Varriko | `L2XgvQg3` | [L2XgvQg3.json](<L2XgvQg3.json>) |
 | House Varriko of Helvyra | `House Varriko of Helvyra` | [House Varriko of Helvyra.json](<House Varriko of Helvyra.json>) |
-| House Veltrax | `House Veltrax` | [House Veltrax.json](<House Veltrax.json>) |
+| House Veltrax | `4GTBipEw` | [4GTBipEw.json](<4GTBipEw.json>) |
 | House Veltrax of Helvyra | `House Veltrax of Helvyra` | [House Veltrax of Helvyra.json](<House Veltrax of Helvyra.json>) |
-| House Veyth | `House Veyth` | [House Veyth.json](<House Veyth.json>) |
-| House Volen | `House Volen` | [House Volen.json](<House Volen.json>) |
+| House Veyth | `lMaatUs8` | [lMaatUs8.json](<lMaatUs8.json>) |
+| House Volen | `5bynfmAC` | [5bynfmAC.json](<5bynfmAC.json>) |
 | House Volen: Deep Vault | `House Volen: Deep Vault` | [House Volen_ Deep Vault.json](<House Volen_ Deep Vault.json>) |
 | House Volen: Everyday Operations | `House Volen: Everyday Operations` | [House Volen_ Everyday Operations.json](<House Volen_ Everyday Operations.json>) |
 | House Volen: Signs and Membership | `House Volen: Signs and Membership` | [House Volen_ Signs and Membership.json](<House Volen_ Signs and Membership.json>) |
 | House Volen: Ways and Sayings | `House Volen: Ways and Sayings` | [House Volen_ Ways and Sayings.json](<House Volen_ Ways and Sayings.json>) |
-| House Vorreth | `House Vorreth` | [House Vorreth.json](<House Vorreth.json>) |
-| House Yalven | `House Yalven` | [House Yalven.json](<House Yalven.json>) |
+| House Vorreth | `XXugi-Ny` | [XXugi-Ny.json](<XXugi-Ny.json>) |
+| House Yalven | `frZnhKkg` | [frZnhKkg.json](<frZnhKkg.json>) |
 | House Yalven of Helvyra | `House Yalven of Helvyra` | [House Yalven of Helvyra.json](<House Yalven of Helvyra.json>) |
-| House Zelvaris | `House Zelvaris` | [House Zelvaris.json](<House Zelvaris.json>) |
+| House Zelvaris | `meKHQfyz` | [meKHQfyz.json](<meKHQfyz.json>) |
 | House: Aevon | `House: Aevon` | [House_ Aevon.json](<House_ Aevon.json>) |
 | House: Ardan | `House: Ardan` | [House_ Ardan.json](<House_ Ardan.json>) |
 | House: Auren | `House: Auren` | [House_ Auren.json](<House_ Auren.json>) |
@@ -526,7 +526,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Quilrath: Everyday Operations | `Quilrath: Everyday Operations` | [Quilrath_ Everyday Operations.json](<Quilrath_ Everyday Operations.json>) |
 | Quilrath: Signs and Membership | `Quilrath: Signs and Membership` | [Quilrath_ Signs and Membership.json](<Quilrath_ Signs and Membership.json>) |
 | Quilrath: Ways and Sayings | `Quilrath: Ways and Sayings` | [Quilrath_ Ways and Sayings.json](<Quilrath_ Ways and Sayings.json>) |
-| Relstaris Academy | `Relstaris Academy` | [Relstaris Academy.json](<Relstaris Academy.json>) |
+| Relstaris Academy | `huEojSqM` | [huEojSqM.json](<huEojSqM.json>) |
 | Relstaris: Deep Vault | `Relstaris: Deep Vault` | [Relstaris_ Deep Vault.json](<Relstaris_ Deep Vault.json>) |
 | Relstaris: Everyday Operations | `Relstaris: Everyday Operations` | [Relstaris_ Everyday Operations.json](<Relstaris_ Everyday Operations.json>) |
 | Relstaris: Signs and Membership | `Relstaris: Signs and Membership` | [Relstaris_ Signs and Membership.json](<Relstaris_ Signs and Membership.json>) |
@@ -568,7 +568,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Starfall Entertainment District — Relstaris | `Starfall Entertainment District — Relstaris` | [Starfall Entertainment District — Relstaris.json](<Starfall Entertainment District — Relstaris.json>) |
 | Starian Cultural Freedom | `Starian Cultural Freedom` | [Starian Cultural Freedom.json](<Starian Cultural Freedom.json>) |
 | Starian flight — everyday movement | `Starian flight — everyday movement` | [Starian flight — everyday movement.json](<Starian flight — everyday movement.json>) |
-| Starian Republic | `Starian Republic` | [Starian Republic.json](<Starian Republic.json>) |
+| Starian Republic | `XjpLvrXY` | [XjpLvrXY.json](<XjpLvrXY.json>) |
 | Starian Surname Weight | `Starian Surname Weight` | [Starian Surname Weight.json](<Starian Surname Weight.json>) |
 | Starians of the Xeon Colony — Colonists on Pilgrimage | `Starians of the Xeon Colony — Colonists on Pilgrimage` | [Starians of the Xeon Colony — Colonists on Pilgrimage.json](<Starians of the Xeon Colony — Colonists on Pilgrimage.json>) |
 | System: Chorus System | `System: Chorus System` | [System_ Chorus System.json](<System_ Chorus System.json>) |
@@ -583,10 +583,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Technology: Yalven Support Model Line | `Technology: Yalven Support Model Line` | [Technology_ Yalven Support Model Line.json](<Technology_ Yalven Support Model Line.json>) |
 | Terra the Federated Mosaic | `Terra the Federated Mosaic` | [Terra the Federated Mosaic.json](<Terra the Federated Mosaic.json>) |
 | Terra's Six Great Accords | `Terra's Six Great Accords` | [Terra's Six Great Accords.json](<Terra's Six Great Accords.json>) |
-| The Bent Halo | `The Bent Halo` | [The Bent Halo.json](<The Bent Halo.json>) |
-| The Black Pennant | `The Black Pennant` | [The Black Pennant.json](<The Black Pennant.json>) |
+| The Bent Halo | `wupZnhLe` | [wupZnhLe.json](<wupZnhLe.json>) |
+| The Black Pennant | `y2BZs04w` | [y2BZs04w.json](<y2BZs04w.json>) |
 | The Capitol Accord — Relstaris Governance | `The Capitol Accord — Relstaris Governance` | [The Capitol Accord — Relstaris Governance.json](<The Capitol Accord — Relstaris Governance.json>) |
-| The Claimants | `The Claimants` | [The Claimants.json](<The Claimants.json>) |
+| The Claimants | `ZLRKO0TU` | [ZLRKO0TU.json](<ZLRKO0TU.json>) |
 | The Deepways — Relstaris Deep Infrastructure | `The Deepways — Relstaris Deep Infrastructure` | [The Deepways — Relstaris Deep Infrastructure.json](<The Deepways — Relstaris Deep Infrastructure.json>) |
 | The Echo Question on Aethrys | `The Echo Question on Aethrys` | [The Echo Question on Aethrys.json](<The Echo Question on Aethrys.json>) |
 | The Erased of Quilrath | `The Erased of Quilrath` | [The Erased of Quilrath.json](<The Erased of Quilrath.json>) |
@@ -595,16 +595,16 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Grand Lunar Gate Hub — Relstaris | `The Grand Lunar Gate Hub — Relstaris` | [The Grand Lunar Gate Hub — Relstaris.json](<The Grand Lunar Gate Hub — Relstaris.json>) |
 | The Grand Market of Relstaris | `The Grand Market of Relstaris` | [The Grand Market of Relstaris.json](<The Grand Market of Relstaris.json>) |
 | The Hollow Ring — Relstaris Abandoned District | `The Hollow Ring — Relstaris Abandoned District` | [The Hollow Ring — Relstaris Abandoned District.json](<The Hollow Ring — Relstaris Abandoned District.json>) |
-| The Iron Jackals | `The Iron Jackals` | [The Iron Jackals.json](<The Iron Jackals.json>) |
-| The Last Line Company | `The Last Line Company` | [The Last Line Company.json](<The Last Line Company.json>) |
+| The Iron Jackals | `J90u1wZ-` | [J90u1wZ-.json](<J90u1wZ-.json>) |
+| The Last Line Company | `NhpbF--R` | [NhpbF--R.json](<NhpbF--R.json>) |
 | The Nexaran Table — Relstaris Dining Culture | `The Nexaran Table — Relstaris Dining Culture` | [The Nexaran Table — Relstaris Dining Culture.json](<The Nexaran Table — Relstaris Dining Culture.json>) |
-| The Open Circle | `The Open Circle` | [The Open Circle.json](<The Open Circle.json>) |
+| The Open Circle | `G0zZWrgG` | [G0zZWrgG.json](<G0zZWrgG.json>) |
 | The Open Contract Hall — Relstaris | `The Open Contract Hall — Relstaris` | [The Open Contract Hall — Relstaris.json](<The Open Contract Hall — Relstaris.json>) |
 | The Red Forges — Ignivex Industrial Heart | `The Red Forges — Ignivex Industrial Heart` | [The Red Forges — Ignivex Industrial Heart.json](<The Red Forges — Ignivex Industrial Heart.json>) |
 | The Redline — Dravon's Elite Corps in Quilrath | `The Redline — Dravon's Elite Corps in Quilrath` | [The Redline — Dravon's Elite Corps in Quilrath.json](<The Redline — Dravon's Elite Corps in Quilrath.json>) |
 | The Remembrance | `The Remembrance` | [The Remembrance.json](<The Remembrance.json>) |
 | The Smoke Court — Ignivex Governance | `The Smoke Court — Ignivex Governance` | [The Smoke Court — Ignivex Governance.json](<The Smoke Court — Ignivex Governance.json>) |
-| The Unbroken Accord | `The Unbroken Accord` | [The Unbroken Accord.json](<The Unbroken Accord.json>) |
+| The Unbroken Accord | `UnBvhOQq` | [UnBvhOQq.json](<UnBvhOQq.json>) |
 | The Unbroken Accord — Quilrath Resistance | `The Unbroken Accord — Quilrath Resistance` | [The Unbroken Accord — Quilrath Resistance.json](<The Unbroken Accord — Quilrath Resistance.json>) |
 | The Vein Market — Relstaris Underground Commerce | `The Vein Market — Relstaris Underground Commerce` | [The Vein Market — Relstaris Underground Commerce.json](<The Vein Market — Relstaris Underground Commerce.json>) |
 | Third-Conflict Planning | `Third-Conflict Planning` | [Third-Conflict Planning.json](<Third-Conflict Planning.json>) |

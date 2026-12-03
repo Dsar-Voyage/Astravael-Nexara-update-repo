@@ -1,15 +1,24 @@
 {
   "Portable camera rig": {
-    "name": "Portable camera rig",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · A compact imaging device with interchangeable lens mounts, a stabilization grip, and a light-metering display. Covers still and short-sequence capture in standard lighting conditions. Processing and printing require separate facilities. Protect the lens from impact and atmospheric particulates. [ Standard | Common | Contair manufacturing ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Photography",
-        "value": 1
+    "id": "Portable camera rig",
+    "components": {
+      "ItemDefinition": {
+        "name": "Portable camera rig",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · A compact imaging device with interchangeable lens mounts, a stabilization grip, and a light-metering display. Covers still and short-sequence capture in standard lighting conditions. Processing and printing require separate facilities. Protect the lens from impact and atmospheric particulates. [ Standard | Common | Contair manufacturing ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Photography",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 286
       }
-    ]
+    }
   }
 }

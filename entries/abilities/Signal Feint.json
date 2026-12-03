@@ -1,24 +1,33 @@
 {
   "Signal Feint": {
-    "name": "Signal Feint",
-    "description": "Flash a small inscribed light signal to draw one opponent's eye before the real cut. It costs vitality, and an opponent who knows the trick ignores it.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Signal Feint",
+    "components": {
+      "Ability": {
+        "name": "Signal Feint",
+        "description": "Flash a small inscribed light signal to draw one opponent's eye before the real cut. It costs vitality, and an opponent who knows the trick ignores it.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Lantern signal fencing",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Lantern signal fencing",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 800
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

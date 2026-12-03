@@ -1,42 +1,46 @@
 {
   "quest_done_solvraxis_archive_assistance": {
-    "name": "quest_done_solvraxis_archive_assistance",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Solvraxis — The Misfiled Box"
+    "id": "quest_done_solvraxis_archive_assistance",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_solvraxis_archive_assistance",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Solvraxis — The Misfiled Box"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.solvraxis",
+            "operator": "add",
+            "value": 10
+          },
+          {
+            "type": "write-number",
+            "key": "rep.relstaris_academy",
+            "value": 8,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The archive work is done. The Academy researchers recognize the player's contribution — access to the deeper collections is closer."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 358
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 80
-      },
-      {
-        "type": "write-number",
-        "key": "city.solvraxis",
-        "operator": "add",
-        "value": 10
-      },
-      {
-        "type": "write-number",
-        "key": "rep.relstaris_academy",
-        "operator": "add",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "The archive work is done. The Academy researchers recognize the player's contribution — access to the deeper collections is closer."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

@@ -1,28 +1,20 @@
 {
   "Vexorath Exchange": {
-    "name": "Vexorath Exchange",
-    "region": "Civic Systems Level",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Exchange is Vexorath's public trade and social location: components, tools, prototypes, contracts and information changing hands on a busy, technical, commercially controlled floor. The building keeps the city's register but wears it harder, white structural framing scuffed at hand height, charcoal recesses, cobalt guidance lines rubbed pale where the traffic actually goes, and repair channels open overhead so that a trader can point at a fault rather than describe it. Independent inventors keep tables here alongside material brokers and toolwrights, and the city's drinking and eating life runs through the same building, which is why the place stays social rather than merely transactional. Outsiders are welcome to trade, within Vexorath's existing entry rules, and the permanent Dravon bar is among them. Contair does not sell every invention, classifying technology by risk, reproducibility, political consequence and maintenance burden, so some of what is asked for here is politely not available anywhere. Scale, stall structure, pricing, opening pattern and who is permitted to trade are all unestablished. What the floor sounds like is a hundred people being precise at once, and what it smells like, near the tool end, is oil and cut metal.\n\nWork on offer here: Vexorath — The Drone That Won't Land; Trade — Running the Lot to Helvyra.",
-    "hiddenInfo": "The Exchange supports component hunts, contract disputes, fraudulent Contair goods, independent inventors, Corsair deals, Dustfall buyers, and technology that should not have reached the public floor — that last one is the live worry. Contair does not sell every invention, classifying technology by risk, reproducibility, political consequence and maintenance burden, and a Dravon-derived component turning up inside a public system is a standing hook. Counterfeit Contair marks are a planetary problem, not a local one: Relstaris maintains its own Vexorath Verification Desk for the same reason this floor keeps an authenticity station. The Vexorath Waypoint is the origin point of the planet-wide sign tradition — the Corsair trade post operates under a permit requiring an unflattering sign about Xyren Corsair, written into the permit by Rezulith herself and now repeated at every Waypoint on Nexara. In The Overclock, two long-serving bartender drones display harmless quirks from years of local adaptation, and a quirky drone is not automatically a person.",
-    "areas": {
-      "Main Component Floor": {
-        "description": "The Exchange's main component-trading floor, busy and technical and commercially controlled, where a component hunt either ends or becomes someone's week. It is the widest open span in the building, framed white overhead with the light restrained and the noise not, and the guidance lines underfoot long since worn pale by the traffic that ignores them. Scale, stall structure, pricing and who is permitted to trade are unestablished. Main is the source's own wording for the floor rather than a required first stop; no arrival order exists among the Exchange's spaces. The standing scene is two people holding the same part and disagreeing about what it came out of, with a third waiting to buy whichever answer is cheaper.",
-        "paths": [
-          "A Small Adjustment",
-          "Independent Inventor Tables",
-          "Material Broker Rows",
-          "Prototype Demonstration Court",
-          "Repair Contract Board",
-          "Toolwright Gallery",
-          "Verification and Authenticity Station",
-          "Vexorath Waypoint"
-        ],
+    "id": "Vexorath Exchange",
+    "components": {
+      "Location": {
+        "name": "Vexorath Exchange",
+        "region": "Civic Systems Level",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Exchange serves as Vexorath's public trade and social hub, where components, tools, prototypes, contracts, and information change hands across a busy, technical, and commercially controlled floor. The building keeps the city's architectural register but wears it harder: white structural framing is scuffed at hand height against charcoal recesses, cobalt guidance lines are rubbed pale where foot traffic actually moves, and repair channels stand open overhead so a trader can point directly at a fault rather than describe it. Independent inventors keep tables here alongside material brokers and toolwrights, while the city's eating and drinking life runs through the same building, keeping the space genuinely social rather than merely transactional. Outsiders are welcome to trade within Vexorath's existing entry rules, which include the permanent Dravon bar. Because Contair does not sell every invention—classifying technology by risk, reproducibility, political consequence, and maintenance burden—some of what buyers ask for here is politely unavailable anywhere. The overall scale, stall structure, pricing, opening pattern, and exact rules on who is permitted to trade all remain unestablished. In practice, the floor sounds like a hundred people being precise at once, and near the tool end it smells of oil and cut metal.\n\nWork on offer here: Vexorath — The Drone That Won't Land; Trade — Running the Lot to Helvyra.",
+        "hiddenInfo": "The Exchange supports component hunts, contract disputes, fraudulent Contair goods, independent inventors, Corsair deals, Dustfall buyers, and technology that should not have reached the public floor — with that last risk serving as the live worry. Contair does not sell every invention, instead classifying technology by risk, reproducibility, political consequence, and maintenance burden, while a Dravon-derived component turning up inside a public system remains a standing hook. Counterfeit Contair marks are a planetary problem rather than a merely local one: Relstaris maintains its own Vexorath Verification Desk for the exact same reason this floor keeps an authenticity station. Meanwhile, the Vexorath Waypoint is the origin point of the planet-wide sign tradition: the Corsair trade post operates under a permit requiring an unflattering sign about Xyren Corsair, a condition written into the permit by Rezulith herself and now repeated at every Waypoint on Nexara. Inside The Overclock, two long-serving bartender drones display harmless quirks acquired from years of local adaptation, though a quirky drone is not automatically a person.",
+        "x": 68,
+        "y": -192,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f5562d3-41e2-45d9-9019-b4fa7508d1b8.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f390926a-d231-4d9b-9935-1017fff9689b.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -31,246 +23,26 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Main Component Floor": true,
+          "Prototype Demonstration Court": true,
+          "Material Broker Rows": true,
+          "Restricted Technology Counter": true,
+          "Toolwright Gallery": true,
+          "Repair Contract Board": true,
+          "Independent Inventor Tables": true,
+          "Verification and Authenticity Station": true,
+          "Quiet Negotiation Rooms": true,
+          "Vexorath Waypoint": true,
+          "The Overclock": true,
+          "A Small Adjustment": true
         }
       },
-      "Prototype Demonstration Court": {
-        "description": "A court for demonstrating prototypes on a public trade floor, with independent inventors, contract disputes and the occasional device that should not have reached the public at all providing the pressure around it. The court is a cleared floor with standing room around its edge and restrained light overhead, arranged so that a thing can be run where people can see it fail. No demonstration procedure, review requirement, judgement or approval is established, and demonstrating something implies nothing whatever about selling it. Audience, format and frequency are equally unrecorded. The most reliable social fact about the court is that the crowd it draws contains at least one person hoping to watch the demonstration go wrong.",
-        "paths": [
-          "Independent Inventor Tables",
-          "Main Component Floor",
-          "Restricted Technology Counter",
-          "Verification and Authenticity Station"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2192fc51-ce81-4a12-892e-36698430ea16.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Material Broker Rows": {
-        "description": "Rows of material brokers working the Exchange, set out as a run of counters and stacked stock under working light, close enough together that a buyer can compare two offers without walking away from either. Their number, licensing, dealings and House affiliations are unestablished, and none is named. The city's material relationships with Corsair, Ignivex and Dustfall are Exchange-level facts rather than physical routing to these rows, so a deal done here with any of them is a story that happened, not a supply line. Contair keeps its contracts exact enough to stop improvisation becoming a systems problem, and brokers who have worked the rows a long time quote their terms before they quote a price.",
-        "paths": [
-          "Main Component Floor",
-          "Toolwright Gallery",
-          "Vexorath Waypoint"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b890310-08cf-410a-ba19-7dcecfb2f70f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Restricted Technology Counter": {
-        "description": "Where classified technology is handled under controlled conditions, because Contair does not sell every invention; risk, reproducibility, political consequence and maintenance burden all decide. The counter is narrow, plain and positioned where a conversation at it cannot easily be joined, with none of the display the rest of the floor runs on. The failure mode has a name on this floor: technology that should not have reached the public. The related worry runs the other way too, a Dravon-derived component turning up inside a public system, and Dravon receives nothing in any case. The classification tiers, who may buy, what authorisation is needed and who staffs the counter are all unstated.",
-        "paths": [
-          "Prototype Demonstration Court",
-          "Quiet Negotiation Rooms",
-          "Verification and Authenticity Station"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b2ec371c-437b-4836-bf82-524c01ba42dd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Toolwright Gallery": {
-        "description": "Tools, and the people who make them, a craft space inside a trade location, Vexorath's practical creativity sold across a counter. The gallery runs as a line of worked benches behind the selling counters, so a buyer can watch the making and the maker can be asked about it, under light kept close rather than broad. Whether toolwright is a recognised trade or an affectionate label, how many work here and whether any are Contair is unestablished, and no guild or order exists. The gallery smells of oil and cut metal and quiet competitiveness. A tool bought here is expected to be maintained rather than replaced, and the seller will generally say so without being asked.",
-        "paths": [
-          "Main Component Floor",
-          "Material Broker Rows",
-          "Repair Contract Board"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbf760a0-da09-4790-8bca-b5f80789cee8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Repair Contract Board": {
-        "description": "A board carrying repair contracts, in a city that exports structural repair and consultation for difficult technical failures, and for a frontier that relies on equipment surviving neglect. It is a plain public surface at standing height with space in front of it for people to read without blocking the walk, and the postings turn over unevenly, some within the hour and some not at all. There is always a job nobody will take, a job somebody took twice, and a contract with a name on it that should not be. How contracts are posted, enforced or paid is unstated, as is whether Contair vets them and whether outsiders may post. People read the board out of habit as much as need.",
-        "paths": [
-          "Main Component Floor",
-          "Quiet Negotiation Rooms",
-          "Toolwright Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/81403d9c-957c-4c2e-9681-62dd1c4ceffb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Independent Inventor Tables": {
-        "description": "Tables for inventors working outside Contair's institutional structure, tolerated because practical creativity is a House value and necessary because Vexorath must not exist only to showcase Rezulith. They are ordinary worktables in a public row, each carrying whatever its holder has brought and the accumulated evidence of several previous ideas. Seris Contair is canon's own example of Contair knowledge used without accepting her mother's methods as the only valid ones, though no table here is hers and no presence is asserted. Who holds a table, how one is obtained and what protection an inventor has are all unestablished. The recurring argument at this end of the floor is about who had the idea first.",
-        "paths": [
-          "Main Component Floor",
-          "Prototype Demonstration Court",
-          "The Overclock"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f47a9a68-a97d-4311-add4-547c81f9cacf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Verification and Authenticity Station": {
-        "description": "Where a Contair-marked item is checked against the mark, because fraudulent Contair goods are a named problem and Relstaris runs its own desk for the same reason, which shows the fraud is planetary rather than local. The station is a small hard-lit counter with a working surface and no seating, arranged so that a check happens in the open. This is technical authenticity rather than legal notarisation. The method, its authority, its cost and what a rejection actually compels are all unestablished; the rejection itself still stings. Sellers who are certain of their goods bring them here first, and say so loudly afterwards.",
-        "paths": [
-          "Main Component Floor",
-          "Prototype Demonstration Court",
-          "Restricted Technology Counter"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbcc4474-8435-4b54-b0ab-60539c74e8d4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quiet Negotiation Rooms": {
-        "description": "Quiet rooms for the conversations the main floor is wrong for: contract disputes, Corsair arrangements, restricted-technology talk, the quiet end of an argument. They are small, plainly finished and acoustically ordinary, with adjusting seating and light kept low, set off the traffic rather than hidden from it. Privacy here is not secrecy from the city's systems, and whether these rooms are monitored is not established either way, which residents treat as the honest answer rather than an evasion. How many exist and how they are booked nobody states. What the rooms are genuinely good for is letting two people stop performing for an audience that was never interested anyway.",
-        "paths": [
-          "A Small Adjustment",
-          "Repair Contract Board",
-          "Restricted Technology Counter",
-          "Vexorath Waypoint"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f4e6e752-84e2-44f9-b985-cd9d0cb8cd4b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Vexorath Waypoint": {
-        "description": "The Corsair trade post inside the Exchange, operating under a permit requiring an unflattering sign about Xyren Corsair, a condition Rezulith wrote in, and the origin point of a tradition now repeated at Waypoints across Nexara. The post itself is compact and practical, a counter, stock behind it, and the sign where nobody can miss it. The head of Corsair's own network carries an insult about him at every stop, which is the joke working exactly as intended. The operator is unnamed; the sign's current wording is not recorded, and neither are the permit's other terms or what the post trades. Waypoints and Lunar Gates remain separate systems with related architectural history and nothing more.",
-        "paths": [
-          "Main Component Floor",
-          "Material Broker Rows",
-          "Quiet Negotiation Rooms",
-          "The Overclock"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8825ab1-2899-4c9b-8228-859be2040d4c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Overclock": {
-        "description": "A bar built inside the hollowed chassis of a decommissioned heavy construction drone, run by a Corsair operator who chose a permanent address over active routes. A long service counter, chassis booths, a small performance floor and a quieter recess fill the shell, with domestic lighting and well-used seats making the machine's scale hospitable instead of imposing. What the drone was, and what it worked on, is not recorded. Exchange workers, independent buyers, residents and travellers already entitled to be in Vexorath share the room. Two long-serving bartender drones display harmless quirks, one of them offering the same approved pair of choices every time a regular asks to be surprised, which is not personhood, whatever the regulars say.",
-        "paths": [
-          "A Small Adjustment",
-          "Independent Inventor Tables",
-          "Vexorath Waypoint"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9638d8c-9f9d-4119-9574-d710dea6a319.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "A Small Adjustment": {
-        "description": "A warm compact café on the Exchange floor, where the host asks what a guest liked about their last cup before recommending a change. A brew counter for comparisons, a shared conversation table, quiet seats kept clear of demonstration chatter, and a wash-and-service recess. The furniture adjusts, the work is visible and human-scale rather than a wall of machines, and the room tolerates technical enthusiasm without requiring it. Cyrra straight or concentrated, Selka, Terva bread. Component buyers, cooks on a break and people waiting on negotiations that have run long share the tables. The quiet seats carry no expectation of talking shop, and the standing argument about Selka is allowed to remain an argument.",
-        "paths": [
-          "Main Component Floor",
-          "Quiet Negotiation Rooms",
-          "The Overclock"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1dc64ed5-0ddf-412e-9d7f-dfb32e5c7c5b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 103
       }
-    },
-    "x": 68,
-    "y": -192,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d3ada1c-ce0d-4e06-9fe2-fa7b36e2f2c5.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

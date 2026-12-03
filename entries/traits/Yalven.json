@@ -1,51 +1,60 @@
 {
   "Yalven": {
-    "name": "Yalven",
-    "description": "Helvyra minor House. Specialises in manufacturing, weapon modifications, armour fittings and support-model assembly. Yalven runs the Forge Rows and maintains quality standards for Helvyra's production output. Actual licenses and access are still required.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Agility, +1 Intellect, +5 Assembly.",
-    "traitNarrativeEffects": "House Yalven formative training emphasises manufacturing skill, precision fitting and quality inspection. The character understands production processes, material properties and the difference between functional and excellent work. Present crafting challenges, quality-control situations and moments where what you can build determines what you can do. Explicit alternatives: intellect; Armor Fitting => [Creator culture] Yalven / intellect / K065; intellect; Weapon Fitting => [Creator culture] Yalven / intellect / K066; awareness; Assembly => [Creator culture] Yalven / awareness / K062; awareness; Armor Fitting => [Creator culture] Yalven / awareness / K065; awareness; Weapon Fitting => [Creator culture] Yalven / awareness / K066. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "agility",
-        "modifier": 1
+    "id": "Yalven",
+    "components": {
+      "Trait": {
+        "name": "Yalven",
+        "description": "Helvyra minor House. Specialises in manufacturing, weapon modifications, armour fittings and support-model assembly. Yalven runs the Forge Rows and maintains quality standards for Helvyra's production output. Actual licenses and access are still required.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Agility, +1 Intellect, +5 Assembly.",
+        "traitNarrativeEffects": "House Yalven formative training emphasises manufacturing skill, precision fitting and quality inspection. The character understands production processes, material properties and the difference between functional and excellent work. Present crafting challenges, quality-control situations and moments where what you can build determines what you can do. Explicit alternatives: intellect; Armor Fitting => [Creator culture] Yalven / intellect / K065; intellect; Weapon Fitting => [Creator culture] Yalven / intellect / K066; awareness; Assembly => [Creator culture] Yalven / awareness / K062; awareness; Armor Fitting => [Creator culture] Yalven / awareness / K065; awareness; Weapon Fitting => [Creator culture] Yalven / awareness / K066. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 1
+          },
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Assembly",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "intellect",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 687
       }
-    ],
-    "skills": [
-      {
-        "skill": "Assembly",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,25 +1,20 @@
 {
   "Ravello Archive House": {
-    "name": "Ravello Archive House",
-    "region": "The Archive Quarter",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "House Ravello's archive: public records, lineage research, record integrity and the city's cultural memory, kept openly rather than hoarded. A bright atrium, reading steps used for public history lessons, a genealogy hall and a cafe where a fair share of the day's real conversations happen. The building is white stone and high light, arranged so that the public parts come first and the working parts follow, and a visitor with no appointment can get a long way into it before anyone asks what they want. Request desks take records enquiries all day; comparison benches check documents against alteration; lineage registers are read at lecterns by people finding out who they came from. School groups sit on the steps outside the reading rooms and are taught history in the open, which the House regards as its entire argument rather than as outreach. Staff are precise, unhurried and hard to rush. What is refused is refused courteously and without explanation, and there are sealed vaults beneath the public floors that no catalogue mentions. Still, precise, and more socially powerful than it looks: a city that exports verification and trust keeps its memory here, and everyone knows it.\n\nWork on offer here: Solvraxis — The Misfiled Box; Study — The Agreement Nobody Can Find (ask Nessa Ravello).",
-    "hiddenInfo": "Ravello's position is that peace depends on accurate memory, which makes an archive a civic power rather than a storeroom. That power is contested quietly. Families ask for lines to be removed, records turn up altered, and Maereth Ravello answers every question with a document and every document with a caution, while Eloria argues permanently that access and not preservation is what memory is for. Below the public floors, the Sealed Record Vaults hold old house agreements nobody will itemise; what was altered, who sealed it and who may open it go unanswered. Nessa Ravello keeps finding material the catalogue says does not exist, and Maereth keeps declining to notice how often the difficult requests reach her desk. Veylan's restoration shelf still holds items whose owners never came back. The House handles record integrity and alteration; House Veyth handles notarial work, seals and appraisal from its small premises in the hub. No hierarchy between them is established in either direction, and neither answers to the other.",
-    "areas": {
-      "Public Archive Atrium": {
-        "description": "The archive's bright public face: a tall atrium in white stone, request desks down one side, catalogues reachable from any civic band. The light comes from high above and falls evenly, the floor is pale and quiet underfoot, and the sound of the room is a steady low murmur that never resolves into anything. Scholars and ordinary citizens use it in roughly equal measure, for a records request, a half-remembered name, or a school group being told again not to run. Desk staff take enquiries in the order they arrive and ask the clarifying questions that turn a vague memory into a searchable request. Most archive visits begin here, and a fair number end here too, satisfactorily, within a quarter of an hour.",
-        "paths": [
-          "Lineage Records Alcove",
-          "Public History Lesson Steps",
-          "Archive Cafe",
-          "Genealogy Display Hall",
-          "Chief Archive Steward Chamber"
-        ],
+    "id": "Ravello Archive House",
+    "components": {
+      "Location": {
+        "name": "Ravello Archive House",
+        "region": "The Archive Quarter",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "House Ravello's archive holds public records, lineage research, record integrity, and the city's cultural memory, all kept openly rather than hoarded. The archive has a bright atrium, reading steps used for public history lessons, a genealogy hall, and a cafe where a fair share of the day's real conversations happen. Built of white stone and high light, the archive puts its public spaces first and its working areas behind them, so a visitor arriving without an appointment can get a long way inside before anyone asks what they want. Request desks take record inquiries all day, comparison benches check documents against alteration, and people wanting to find out who they came from read lineage registers at the lecterns. Outside the reading rooms, school groups sit on the steps to learn history in the open, a practice the House treats as its entire argument rather than mere outreach. The staff remain precise, unhurried, and hard to rush. Whatever is refused is turned down courteously and without explanation, and sealed vaults sit beneath the public floors without appearing in any catalog. Still, precise, and more socially powerful than it looks, the archive holds the memory of a city that exports verification and trust—and everyone knows it.\n\nWork on offer here: Solvraxis — The Misfiled Box; Study — The Agreement Nobody Can Find (ask Nessa Ravello).",
+        "hiddenInfo": "House Ravello's position is that peace depends on accurate memory, which makes an archive a civic power rather than a storeroom. That power is contested quietly. Families ask to have lines removed, altered records turn up, and Maereth Ravello answers every question with a document and every document with a caution, while Eloria argues permanently that access, rather than preservation, is what memory is for. Below the public floors, the Sealed Record Vaults hold old house agreements that nobody will itemize. The questions of what was altered, who sealed it, and who may open it all go unanswered. Meanwhile, Nessa Ravello keeps finding material the catalog says does not exist, and Maereth keeps declining to notice how often the difficult requests land on her desk. Veylan's restoration shelf still holds items whose owners never came back. While House Ravello handles record integrity and alteration, House Veyth handles notarial work, seals, and appraisal from its small premises in the hub. No hierarchy is established between the two Houses in either direction, and neither answers to the other.",
+        "x": -98,
+        "y": -181,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/22b3cf6f-e03b-462a-bea1-cbd52f7696f2.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8bed0dd-2b87-4bf7-9506-5038946e3a4f.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,159 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Public Archive Atrium": true,
+          "Chief Archive Steward Chamber": true,
+          "Lineage Records Alcove": true,
+          "Record Integrity Station": true,
+          "Public History Lesson Steps": true,
+          "Archive Cafe": true,
+          "Sealed Record Vaults": true,
+          "Genealogy Display Hall": true
         }
       },
-      "Chief Archive Steward Chamber": {
-        "description": "Maereth Ravello's chamber, where the hard questions land once the public desks have failed to settle them: a disputed record, a request that ought not be granted, a family who want a line removed. The room is small, well lit and arranged for two people to talk across a table, with shelved reference material behind and nothing decorative anywhere. She answers with a document and then qualifies the document. Appointments are made rather than walked into, and they run as long as they need to. Few people leave with exactly what they came for, and most leave better informed than they wanted to be. The chair on the visitor's side is comfortable, which is a deliberate courtesy and does not change the outcome.",
-        "paths": [
-          "Public Archive Atrium",
-          "Record Integrity Station",
-          "Sealed Record Vaults"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/58819979-1eda-4b60-848f-36511954f2c0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lineage Records Alcove": {
-        "description": "A recessed alcove of lineage registers, reading lecterns and Sovian Ravello's meticulous cross-references. It is set back from the main floor, quiet, with the registers shelved within reach of the lecterns and light angled down onto the reading surface. People come to find out who they came from, which is usually unremarkable and occasionally not. Most enquiries resolve into a line of names and dates that confirm what the family already said. The cross-references are what make the alcove useful, and they are the work of one person keeping them current. The alcove is small enough that anyone receiving an unwelcome answer has nowhere discreet to put their face, and the staff have learned to look elsewhere when it happens.",
-        "paths": [
-          "Public Archive Atrium",
-          "Record Integrity Station",
-          "Genealogy Display Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6a758540-bb70-4d42-8c0c-0f735163f4aa.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Record Integrity Station": {
-        "description": "Benches of comparison equipment where documents are checked against alteration: ink, substrate, seal, hand, and the places where a record has been made to agree with itself. The benches are lit from several angles, the equipment sits within reach at each position, and a document under examination stays flat and untouched while the instruments do the work. Ravello's concern is whether the city's memory is intact. Most of what comes through is sound, and saying so is most of the output. A finding of alteration is written up carefully and passed onward rather than announced. House Veyth's notarial work sits beside it without either House answering to the other, and the two questions are kept clearly apart by the people who do both.",
-        "paths": [
-          "Chief Archive Steward Chamber",
-          "Lineage Records Alcove",
-          "Sealed Record Vaults"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4ac63dff-b77b-44a4-8c81-1bf40186c08e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public History Lesson Steps": {
-        "description": "Shallow stone steps outside the reading rooms, used for open history lessons. They are broad and generous, comfortable to sit on for an hour, and placed where anyone passing can hear what is being said without having to commit to staying. School groups sit in rows, civic classes take the upper steps, and passers-by stop for as long as the subject holds them. Questions come from the steps as often as from the class, and the teaching adjusts to take them. Teaching history in the open rather than behind a request form is, for House Ravello, the entire argument. When no lesson is running the steps are simply somewhere to sit, and they are used that way constantly.",
-        "paths": [
-          "Public Archive Atrium",
-          "Genealogy Display Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/384fcf86-386e-40b0-a59d-6ebfc0f02796.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Archive Cafe": {
-        "description": "The archive's cafe: a quiet brewing counter, conversation tables sized for a drink and personal notes, paired window seats and a shelf that keeps bags clear of any spill. The room is warm without being ornamental, with clean-lined furniture and soft light, and it is quiet enough that two people can talk without either of them raising their voice. Cyrra in several preparations, crisp Terva, thin-sliced Korrin. Portions are meant to satisfy real hunger, and a customer who only wants a drink gets the same courtesy as one ordering food. Any research material carried in follows the archive's own handling rules, which the cafe does not relax. Staff notice a cold cup that has been stared at too long and bring fresh water without asking why.",
-        "paths": [
-          "Public Archive Atrium"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5637c635-9b40-4a71-945b-0d0b9c94f025.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Sealed Record Vaults": {
-        "description": "Sealed vaults beneath the public floors, closed under Ravello authority. They are below the working levels, reached by ways that are not signposted, and the seals are solid, plain and obviously maintained. What is held there, which old house agreements it covers and what was altered appear on no public catalogue, and asking produces a courteous non-answer. The non-answer is consistent enough that it is clearly a policy rather than an evasion by any individual. Staff who know the procedure do not discuss it and staff who do not are genuinely unable to help. The mystery here is document-shaped and quiet; this is an archive, not a conspiracy headquarters, and the vaults sit under a building that spends its days teaching children.",
-        "paths": [
-          "Chief Archive Steward Chamber",
-          "Record Integrity Station"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f86e949f-5fb0-43e8-a8f2-977977f65227.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Genealogy Display Hall": {
-        "description": "A long hall where the city's lineages are displayed rather than filed: branching illuminated charts, house lines, names a visitor may recognise as their own. The charts run the length of the walls at a height that can be read while walking, lit from within so the branching carries, with the older lines given no more prominence than the newer ones. Civic pride in its plainest form. Residents bring visiting relatives through it, and children look for their own surname before anything else. It is also occasionally uncomfortable, because a family line shown accurately is not always the version that family tells. Corrections are requested at the desk and handled as a records matter, slowly and on evidence.",
-        "paths": [
-          "Public Archive Atrium",
-          "Lineage Records Alcove",
-          "Public History Lesson Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/038bf159-2605-43ad-9f8d-aeed49fa1f5c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 92
       }
-    },
-    "x": -98,
-    "y": -181,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e741342f-1ac0-489a-82a2-54f4490c265a.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

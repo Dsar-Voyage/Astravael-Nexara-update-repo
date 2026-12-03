@@ -1,24 +1,33 @@
 {
   "Running Exchange": {
-    "name": "Running Exchange",
-    "description": "Trade blade actions with one opponent while both of you are moving at speed through streets or corridors, without stopping to set your feet.\n\nWhat grew is fighting at a run rather than after one. Footing, corners, bystanders and traffic are real hazards in it, and a stumble is an opening. It is one opponent; a flier or a vehicle outpaces it, and it still guarantees no contact. Stamina goes quickly.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Running Exchange",
+    "components": {
+      "Ability": {
+        "name": "Running Exchange",
+        "description": "Trade blade actions with one opponent while both of you are moving at speed through streets or corridors, without stopping to set your feet.\n\nWhat grew is fighting at a run rather than after one. Footing, corners, bystanders and traffic are real hazards in it, and a stumble is an opening. It is one opponent; a flier or a vehicle outpaces it, and it still guarantees no contact. Stamina goes quickly.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Veltrax pursuit blade practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Veltrax pursuit blade practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 596
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

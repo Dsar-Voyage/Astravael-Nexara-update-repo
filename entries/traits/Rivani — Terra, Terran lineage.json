@@ -1,34 +1,43 @@
 {
   "Rivani — Terra, Terran lineage": {
-    "name": "Rivani — Terra, Terran lineage",
-    "description": "Rivani, Terran lineage, raised on Terra. You grew up with a humanoid body featuring rounded rodent ears, a balancing tail and large expressive eyes — smaller in stature but precise and quick with your hands.\n\nTerran Rivani often gravitate toward assembly, repair and craft work. Your fine motor control is a natural advantage in detailed tasks.\n\n📊 Default bonuses: +1 Agility; +5 Assembly.",
-    "traitNarrativeEffects": "Portrait: Rivani, Terran lineage. Humanoid frame with genuine RODENT ears set high on the skull (large, rounded, thin-skinned, mobile — not human ears), functional balancing tail, large dark expressive eyes. Slightly compact stature (shorter than average human). Fine soft facial features, nimble hands with precise dexterity. Terran-raised cultural bearing — confident and well-groomed. NEVER vermin-like, never hunched or furtive.\n\nYour formative origin, not current citizenship or travel permission. Default bonuses: +1 Agility; +5 Assembly. Optional explicit adjustments: Rivani — Terra, Terran lineage · AGI · Inspection => [Creator adjustment] Rivani — Terra, Terran lineage / 2; Rivani — Terra, Terran lineage · INT · Assembly => [Creator adjustment] Rivani — Terra, Terran lineage / 3; Rivani — Terra, Terran lineage · INT · Inspection => [Creator adjustment] Rivani — Terra, Terran lineage / 4. Apply at most one before the opening floor check; never choose one for the player.",
-    "attributes": [
-      {
-        "attribute": "agility",
-        "modifier": 1
+    "id": "Rivani — Terra, Terran lineage",
+    "components": {
+      "Trait": {
+        "name": "Rivani — Terra, Terran lineage",
+        "description": "Rivani, Terran lineage, raised on Terra. You grew up with a humanoid body featuring rounded rodent ears, a balancing tail and large expressive eyes — smaller in stature but precise and quick with your hands.\n\nTerran Rivani often gravitate toward assembly, repair and craft work. Your fine motor control is a natural advantage in detailed tasks.\n\n📊 Default bonuses: +1 Agility; +5 Assembly.",
+        "traitNarrativeEffects": "Portrait: Rivani, Terran lineage. Humanoid frame with genuine RODENT ears set high on the skull (large, rounded, thin-skinned, mobile — not human ears), functional balancing tail, large dark expressive eyes. Slightly compact stature (shorter than average human). Fine soft facial features, nimble hands with precise dexterity. Terran-raised cultural bearing — confident and well-groomed. NEVER vermin-like, never hunched or furtive.\n\nYour formative origin, not current citizenship or travel permission. Default bonuses: +1 Agility; +5 Assembly. Optional explicit adjustments: Rivani — Terra, Terran lineage · AGI · Inspection => [Creator adjustment] Rivani — Terra, Terran lineage / 2; Rivani — Terra, Terran lineage · INT · Assembly => [Creator adjustment] Rivani — Terra, Terran lineage / 3; Rivani — Terra, Terran lineage · INT · Inspection => [Creator adjustment] Rivani — Terra, Terran lineage / 4. Apply at most one before the opening floor check; never choose one for the player.",
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Assembly",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "OZ1CqgAI"
+        ],
+        "excludedBy": [
+          "Starian",
+          "Human",
+          "l56vUxjw",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1387
       }
-    ],
-    "skills": [
-      {
-        "skill": "Assembly",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Rivani"
-    ],
-    "excludedBy": [
-      "Starian",
-      "Human",
-      "Kharai",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

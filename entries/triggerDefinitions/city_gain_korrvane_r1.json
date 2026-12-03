@@ -1,37 +1,46 @@
 {
   "city_gain_korrvane_r1": {
-    "name": "city_gain_korrvane_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "city_gain_korrvane_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "city_gain_korrvane_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player has just won a fight, impressed arena crowds, settled a dispute through strength, aided House Corsair interests, or earned respect through combat prowess in Korrvane"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "korrvane"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.korrvane",
+            "operator": "add",
+            "value": 3
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"city_gain_korrvane_r1\"]!==undefined&&_tk-_cd[\"city_gain_korrvane_r1\"]<3){skip=true;}else{_cd[\"city_gain_korrvane_r1\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "story",
-        "query": "The player has just won a fight, impressed arena crowds, settled a dispute through strength, aided House Corsair interests, or earned respect through combat prowess in Korrvane"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "korrvane"
+      "Template": {},
+      "Order": {
+        "order": 483
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "city.korrvane",
-        "operator": "add",
-        "value": 3
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"city_gain_korrvane_r1\"]!==undefined&&_tk-_cd[\"city_gain_korrvane_r1\"]<3){skip=true;}else{_cd[\"city_gain_korrvane_r1\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

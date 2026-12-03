@@ -1,0 +1,28 @@
+{
+  "nx_event_appointment_note": {
+    "id": "nx_event_appointment_note",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_event_appointment_note",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "action",
+            "query": "The player is responding to, offering, or confirming a currently open local appointment for First Barge, Great Reckoning, Flame Dance, or an agreed lesson with the actual people here. Include a short yes to an explicit local offer. Exclude mere interest, headlines, unrelated plans, refusals, recaps, and a slot already accepted and settled."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\nconst appt=JSON.parse(storage.nxEvents||'{}').appointment;\nconst day=Number(check({type:'read-number',key:'calendar.day'}))||0;\nif(appt?.day>=day){skip=true;return;}\neffects.push({type:'story',instruction:\"When the player and local speakers expressly agree to a date for this appointment, put the receipt on its own narrator line. Explicit local agreement, an allowed ID and positive civic session day. Substitute the session day in digits and one exact ID: helvyra_first_barge_refusal, helvyra_great_reckoning, ignivex_kiln_flame_dance, agreed_lesson. Interest, a timetable, a recap, or a refusal yields no receipt; keep the scene local and let the player choose. No implied acceptance, unasked news or replay. Keep the civic stamp last.\\nNX-APPOINTMENT id | positive civic session day\"});\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 778
+      }
+    }
+  }
+}

@@ -1,15 +1,24 @@
 {
   "Chemistry field testing kit": {
-    "name": "Chemistry field testing kit",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "🟢 Uncommon · Reagent strips, a mixing tray, a portable burner, and a reference booklet for common compound identification and basic reactions. Supports field-level analysis and sample preparation. Full synthesis requires laboratory conditions and appropriate licensing. Handle reagents with care. [ Standard | Uncommon | Contair manufacturing ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Chemistry",
-        "value": 1
+    "id": "Chemistry field testing kit",
+    "components": {
+      "ItemDefinition": {
+        "name": "Chemistry field testing kit",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "🟢 Uncommon · Reagent strips, a mixing tray, a portable burner, and a reference booklet for common compound identification and basic reactions. Supports field-level analysis and sample preparation. Full synthesis requires laboratory conditions and appropriate licensing. Handle reagents with care. [ Standard | Uncommon | Contair manufacturing ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Chemistry",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 266
       }
-    ]
+    }
   }
 }

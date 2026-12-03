@@ -1,26 +1,35 @@
 {
   "betray_soren_dravon": {
-    "name": "betray_soren_dravon",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Soren Dravon",
-        "operator": "lessThanOrEqual",
-        "value": -31
-      }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_dravon",
-        "operator": "subtract",
-        "value": 10
+    "id": "betray_soren_dravon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "betray_soren_dravon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Soren Dravon",
+            "operator": "lessThanOrEqual",
+            "value": -31
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_dravon",
+            "operator": "subtract",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "instruction": "Word of the player's treatment of Soren Dravon is spreading through House Dravon. Doors are closing."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "instruction": "Word of the player's treatment of Soren Dravon is spreading through House Dravon. Doors are closing."
+      "Template": {},
+      "Order": {
+        "order": 330
       }
-    ]
+    }
   }
 }

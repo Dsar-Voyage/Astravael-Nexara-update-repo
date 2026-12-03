@@ -1,24 +1,33 @@
 {
   "Corner Drive": {
-    "name": "Corner Drive",
-    "description": "Drive one opponent to a wall, ring edge or corner by angled pressure, taking away their retreat one step at a time.\n\nWhat grew is the goal: not contact but the removal of the opponent's space, which in an arena means a ring condition the judge can call. It works on one opponent who is on foot; a flier, or one who circles faster than you cut, is not cornered. It costs sustained effort and leaves you exposed if a second opponent comes from the flank.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Corner Drive",
+    "components": {
+      "Ability": {
+        "name": "Corner Drive",
+        "description": "Drive one opponent to a wall, ring edge or corner by angled pressure, taking away their retreat one step at a time.\n\nWhat grew is the goal: not contact but the removal of the opponent's space, which in an arena means a ring condition the judge can call. It works on one opponent who is on foot; a flier, or one who circles faster than you cut, is not cornered. It costs sustained effort and leaves you exposed if a second opponent comes from the flank.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Genesis / Orvantis / Zelvaris pressure practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Genesis / Orvantis / Zelvaris pressure practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 585
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

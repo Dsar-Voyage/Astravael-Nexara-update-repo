@@ -1,24 +1,33 @@
 {
   "Melee Herding": {
-    "name": "Melee Herding",
-    "description": "Steer a group melee's flow by movement and positioning, drawing attackers into each other's way, onto bad footing or across a companion's line, so that numbers count for less.\n\nHerding works on attackers who are moving and reacting, not on a disciplined formation that holds its ground, and the practitioner must have room to move. It shapes where a fight happens, not how it ends; attackers who are herded still attack, and the practitioner's own footing is at risk in the steering. Nothing about it controls anyone.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Melee Herding",
+    "components": {
+      "Ability": {
+        "name": "Melee Herding",
+        "description": "Steer a group melee's flow by movement and positioning, drawing attackers into each other's way, onto bad footing or across a companion's line, so that numbers count for less.\n\nHerding works on attackers who are moving and reacting, not on a disciplined formation that holds its ground, and the practitioner must have room to move. It shapes where a fight happens, not how it ends; attackers who are herded still attack, and the practitioner's own footing is at risk in the steering. Nothing about it controls anyone.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Group Combat Awareness",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Group Combat Awareness",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 551
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

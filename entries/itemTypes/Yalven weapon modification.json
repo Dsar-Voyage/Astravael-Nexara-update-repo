@@ -1,15 +1,24 @@
 {
   "Yalven weapon modification": {
-    "name": "Yalven weapon modification",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "🟣 Epic · A premium weapon modification produced by House Yalven's Forgeworks in Helvyra. Yalven modifications are precision-engineered to improve a specific weapon's performance characteristic — balance, heat dissipation, grip geometry, or firing mechanism. Each modification is fitted to a specific weapon and cannot be transferred casually. Yalven inspection seals appear on the modification's housing. Cost reflects the specialist labor; Yalven does not produce cheap work. [ Masterwork | Named-maker | Yalven Truehand ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Weapon Fitting",
-        "value": 1
+    "id": "Yalven weapon modification",
+    "components": {
+      "ItemDefinition": {
+        "name": "Yalven weapon modification",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "🟣 Epic · A premium weapon modification produced by House Yalven's Forgeworks in Helvyra. Yalven modifications are precision-engineered to improve a specific weapon's performance characteristic — balance, heat dissipation, grip geometry, or firing mechanism. Each modification is fitted to a specific weapon and cannot be transferred casually. Yalven inspection seals appear on the modification's housing. Cost reflects the specialist labor; Yalven does not produce cheap work. [ Masterwork | Named-maker | Yalven Truehand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Weapon Fitting",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 142
       }
-    ]
+    }
   }
 }

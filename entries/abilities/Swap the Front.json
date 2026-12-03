@@ -1,29 +1,38 @@
 {
   "Swap the Front": {
-    "name": "Swap the Front",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Ravello / Bellovari cooperation drill",
-        "amount": 1
+    "id": "Swap the Front",
+    "components": {
+      "Ability": {
+        "name": "Swap the Front",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Ravello / Bellovari cooperation drill",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Escorting",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "On a call, trade places with a willing partner mid-fight so that the fresher of you takes the front and the other recovers behind.\n\nWhat grew is sharing the weight of a fight between two people. It needs a partner who knows the call and space to change places; the swap is a moment of exposure for both of you, and it works for two, not a group.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Escorting",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 864
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "On a call, trade places with a willing partner mid-fight so that the fresher of you takes the front and the other recovers behind.\n\nWhat grew is sharing the weight of a fight between two people. It needs a partner who knows the call and space to change places; the swap is a moment of exposure for both of you, and it works for two, not a group.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

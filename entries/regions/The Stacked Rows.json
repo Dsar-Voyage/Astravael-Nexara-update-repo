@@ -1,31 +1,39 @@
 {
   "The Stacked Rows": {
-    "x": 15,
-    "y": -18,
-    "name": "The Stacked Rows",
-    "basicInfo": "[Lv 4-60 · Moderate] Homes stacked three and four modules deep make up the Dustfall Residential Rows across this ground, each stack patched in a different metal and shaded by whatever came to hand — panel, canvas, salvaged plate. Rooftop walkways run the length of the rows and carry most of the daily traffic, leaving the lanes below to deliveries. Collectors crowd every roof not being walked on. Doorways stay curtained against the dust, and the light between stacks falls sharp and narrow. The walkway decking is salvaged grating and plank laid over the module edges, springy in places and bolted hard in others. Part of Dustfall.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Stacked Rows",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -18,
+        "name": "The Stacked Rows",
+        "basicInfo": "[Lv 4-60 · Moderate] Homes stacked three and four modules deep make up the Dustfall Residential Rows across this ground, each stack patched in a different metal and shaded by whatever came to hand — panel, canvas, salvaged plate. Rooftop walkways run the length of the rows and carry most of the daily traffic, leaving the lanes below to deliveries. Collectors crowd every roof not being walked on. Doorways stay curtained against the dust, and the light between stacks falls sharp and narrow. The walkway decking is salvaged grating and plank laid over the module edges, springy in places and bolted hard in others. Part of Dustfall.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8db256b-3bc9-4325-99ae-f03dea444151.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/550cce24-d63b-42b7-8f6f-588fdbe9cd5c.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 4,
+          "max": 60
+        },
+        "factions": [
+          "The Iron Jackals",
+          "The Black Pennant"
+        ],
+        "hiddenInfo": "The Residential Rows are what the perimeter is defending, and several of the organisations sheltering here are recruiting here. In Old Banner Hall the Black Pennant records commitments that are hard to withdraw from, and a young survivor asking to leave is testing whether Rhex Vaereth sees betrayal faster than Selka Vaereth sees the risk of recreating Dravon control; Torven Vaereth and Kalen Dorr are watching which way it breaks. Messa Taar's informal food and shelter agreement with the Nhalor household keeps the Iron Jackals' protection debts falling due on people who cannot pay. Ovar Kethrin's missing-person records in the Last Names Room contradict identity files held elsewhere in Dustfall. Sev Marrik has a Korrvane tournament invitation that Darven reads as redemption and Mareva reads as danger, and the reply cannot wait past the season.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 363
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 4,
-      "max": 60
-    },
-    "factions": [
-      "The Iron Jackals",
-      "The Black Pennant"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

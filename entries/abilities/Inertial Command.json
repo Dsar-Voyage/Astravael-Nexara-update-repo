@@ -1,24 +1,33 @@
 {
   "Inertial Command": {
-    "name": "Inertial Command",
-    "description": "Strip or transfer inertia from moving objects and people within the practised range with enough precision to stop a vehicle or cushion a structural collapse. Energy has to go somewhere.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Momentum softening",
-        "amount": 1
+    "id": "Inertial Command",
+    "components": {
+      "Ability": {
+        "name": "Inertial Command",
+        "description": "Strip or transfer inertia from moving objects and people within the practised range with enough precision to stop a vehicle or cushion a structural collapse. Energy has to go somewhere.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Momentum softening",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 210
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

@@ -1,35 +1,44 @@
 {
   "rep_shift_iron_jackals_help": {
-    "name": "rep_shift_iron_jackals_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "Jackal"
+    "id": "rep_shift_iron_jackals_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_shift_iron_jackals_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "Jackal"
+          },
+          {
+            "type": "story",
+            "query": "The player has just taken an action that meaningfully supports the Iron Jackals — completing contracts for them, defending their territory in Dustfall, or strengthening their mercenary operations"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.iron_jackals",
+            "operator": "add",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "instruction": "Iron Jackals takes note of the player's support. Members of Iron Jackals should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
+          }
+        ],
+        "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_iron_jackals_help\"]!==undefined&&_tk-_cd[\"rep_shift_iron_jackals_help\"]<3){skip=true;}else{_cd[\"rep_shift_iron_jackals_help\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "story",
-        "query": "The player has just taken an action that meaningfully supports the Iron Jackals — completing contracts for them, defending their territory in Dustfall, or strengthening their mercenary operations"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 91
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.iron_jackals",
-        "operator": "add",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "Iron Jackals takes note of the player's support. Members of Iron Jackals should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
-      }
-    ],
-    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_iron_jackals_help\"]!==undefined&&_tk-_cd[\"rep_shift_iron_jackals_help\"]<3){skip=true;}else{_cd[\"rep_shift_iron_jackals_help\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

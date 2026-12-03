@@ -1,15 +1,24 @@
 {
   "Animal handling lead set": {
-    "name": "Animal handling lead set",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · Adjustable leads, coupling snaps, and a muzzle-guard fitted for common Nexaran working animals. Rated for standard livestock and trained companions; not suitable for wild predators without additional restraint. Inspect hardware for fatigue cracks after heavy use. [ Standard | Common | Corsair trade goods ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Animal Handling",
-        "value": 1
+    "id": "Animal handling lead set",
+    "components": {
+      "ItemDefinition": {
+        "name": "Animal handling lead set",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · Adjustable leads, coupling snaps, and a muzzle-guard fitted for common Nexaran working animals. Rated for standard livestock and trained companions; not suitable for wild predators without additional restraint. Inspect hardware for fatigue cracks after heavy use. [ Standard | Common | Corsair trade goods ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "IRmA2SK_",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 263
       }
-    ]
+    }
   }
 }

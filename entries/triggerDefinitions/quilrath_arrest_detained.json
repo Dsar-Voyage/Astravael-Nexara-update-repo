@@ -1,54 +1,63 @@
 {
   "quilrath_arrest_detained": {
-    "name": "quilrath_arrest_detained",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "quilrath_arrest_detained",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quilrath_arrest_detained",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "quilrath.grade",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "quilrath.detained",
+            "operator": "equals",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "query": "The player has been physically detained, restrained or taken into custody by Quilrath authorities — Accord operators, Redline, or civil enforcement — for a specific witnessed offense, and has not yet been processed"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "quilrath"
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}",
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "quilrath.detained",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "quilrath.marks",
+            "operator": "add",
+            "value": 3
+          },
+          {
+            "type": "story",
+            "instruction": "The player has been detained by Quilrath authorities. Processing follows the city's system: identity confirmation against the Accord ledger, the offense recorded with witnesses named, the detainee's grade checked. Detention is administrative before it is punitive — the operator files the report, a supervisor reviews it, and the outcome depends on the offense and the player's existing record. Possible outcomes in ascending severity: immediate release with a recorded mark; a formal warning that affects the next audit; temporary confinement in a holding block (hours to days); grade reduction; extended confinement with restricted movement and supervised work assignment; or transfer to Bastion Hard for serious offenses. The player's grade, prior marks, family connections on the rows and the specific offense all affect the outcome. Detention is not a death sentence or a disappearance — families can inquire, the process has steps, and the Accord's own regulations constrain it."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "quilrath.grade",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "quilrath.detained",
-        "operator": "equals",
-        "value": 0
-      },
-      {
-        "type": "story",
-        "query": "The player has been physically detained, restrained or taken into custody by Quilrath authorities — Accord operators, Redline, or civil enforcement — for a specific witnessed offense, and has not yet been processed"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "quilrath"
+      "Template": {},
+      "Order": {
+        "order": 638
       }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}",
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "quilrath.detained",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "quilrath.marks",
-        "operator": "add",
-        "value": 3
-      },
-      {
-        "type": "story",
-        "instruction": "The player has been detained by Quilrath authorities. Processing follows the city's system: identity confirmation against the Accord ledger, the offense recorded with witnesses named, the detainee's grade checked. Detention is administrative before it is punitive — the operator files the report, a supervisor reviews it, and the outcome depends on the offense and the player's existing record. Possible outcomes in ascending severity: immediate release with a recorded mark; a formal warning that affects the next audit; temporary confinement in a holding block (hours to days); grade reduction; extended confinement with restricted movement and supervised work assignment; or transfer to Bastion Hard for serious offenses. The player's grade, prior marks, family connections on the rows and the specific offense all affect the outcome. Detention is not a death sentence or a disappearance — families can inquire, the process has steps, and the Accord's own regulations constrain it."
-      }
-    ]
+    }
   }
 }

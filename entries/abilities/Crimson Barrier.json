@@ -1,24 +1,33 @@
 {
   "Crimson Barrier": {
-    "name": "Crimson Barrier",
-    "description": "Shape crimson energy into a defensive wall or shell that absorbs incoming force and returns it as heat. The barrier is visible and drains with each impact.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Crimson energy and force",
-        "amount": 1
+    "id": "Crimson Barrier",
+    "components": {
+      "Ability": {
+        "name": "Crimson Barrier",
+        "description": "Shape crimson energy into a defensive wall or shell that absorbs incoming force and returns it as heat. The barrier is visible and drains with each impact.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Crimson energy and force",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 249
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

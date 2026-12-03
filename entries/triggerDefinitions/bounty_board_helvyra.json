@@ -1,29 +1,38 @@
 {
   "bounty_board_helvyra": {
-    "name": "bounty_board_helvyra",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "event.active",
-        "operator": "equals",
-        "value": false
+    "id": "bounty_board_helvyra",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bounty_board_helvyra",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "event.active",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Helvyra Lunar Gate Hub"
+          },
+          {
+            "type": "action",
+            "query": "The player reads, browses or asks about the bounty board or posted contracts on the Traveller Orientation Deck"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The Traveller Orientation Deck at Helvyra's Lunar Gate Hub maintains a bounty board for travellers passing through. Generate a creature bounty appropriate to the Helvyra region, naming one of Nexara's ten authored fauna within its established range (Ridgewing, Dustrunner, Ventcrawler, Longreach Lurker, Glassmidge Swarm, Fieldmoth Swarm, Slowhide Grazer, Trailhound, Eavesdart or Tideclaw; never an invented creature) — something threatening the gate approaches, the transit corridors, or the surrounding terrain. Helvyra is a transit hub so postings come from multiple sources: local authorities, transit companies, and traveller cooperatives. The posting names the creature, location, threat, a reward in Nexaran Credits the poster sets from the local price anchors for the danger and work, not from the player's level, and who to report to. Some postings are from other cities, routed through the hub."
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Helvyra Lunar Gate Hub"
-      },
-      {
-        "type": "action",
-        "query": "The player reads, browses or asks about the bounty board or posted contracts on the Traveller Orientation Deck"
+      "Template": {},
+      "Order": {
+        "order": 645
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The Traveller Orientation Deck at Helvyra's Lunar Gate Hub maintains a bounty board for travellers passing through. Generate a creature bounty appropriate to the Helvyra region, naming one of Nexara's ten authored fauna within its established range (Ridgewing, Dustrunner, Ventcrawler, Longreach Lurker, Glassmidge Swarm, Fieldmoth Swarm, Slowhide Grazer, Trailhound, Eavesdart or Tideclaw; never an invented creature) — something threatening the gate approaches, the transit corridors, or the surrounding terrain. Helvyra is a transit hub so postings come from multiple sources: local authorities, transit companies, and traveller cooperatives. The posting names the creature, location, threat, a reward in Nexaran Credits the poster sets from the local price anchors for the danger and work, not from the player's level, and who to report to. Some postings are from other cities, routed through the hub."
-      }
-    ]
+    }
   }
 }

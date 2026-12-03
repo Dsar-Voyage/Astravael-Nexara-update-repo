@@ -1,28 +1,36 @@
 {
   "The Bleached Ground": {
-    "x": 19,
-    "y": -19,
-    "name": "The Bleached Ground",
-    "basicInfo": "[Transit · Low] Bleached ground runs to the water here, pale grit and salt crust lying over dark rock so that the coast reads grey rather than black. The sea opens out to the south and the east. Dry country stands inland and feeds the grit steadily, and the crust breaks under weight, which makes the firm dark rock better footing wherever it shows through. The dry country is the Dust Barrens, holding the ground north and west, and the water opening south and east is Open Ocean. Under a high sun the grey runs so even that it gives the eye nothing to judge height against, and a flier coming down works off the dark patches of rock instead.\n\nWhere The Bleached Ground meets the water there is stone to stand on and little else; landings are possible and rarely worth it. The nearest help is the nearest city, and it is not close.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Bleached Ground",
+    "components": {
+      "Region": {
+        "x": 19,
+        "y": -19,
+        "name": "The Bleached Ground",
+        "basicInfo": "[Transit · Low] Bleached ground runs to the water here, pale grit and salt crust lying over dark rock so that the coast reads grey rather than black. The sea opens out to the south and the east. Dry country stands inland and feeds the grit steadily, and the crust breaks under weight, which makes the firm dark rock better footing wherever it shows through. The dry country is the Dust Barrens, holding the ground north and west, and the water opening south and east is Open Ocean. Under a high sun the grey runs so even that it gives the eye nothing to judge height against, and a flier coming down works off the dark patches of rock instead.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5eafddc6-c226-45eb-8b5d-baac30bb6bb3.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/54889d44-cd09-460f-9c7b-fbb571be3e73.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Where The Bleached Ground meets the water there is stone to stand on and little else; landings are possible and rarely worth it. The nearest help is the nearest city, and it is not close.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 297
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

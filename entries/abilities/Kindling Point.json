@@ -1,24 +1,33 @@
 {
   "Kindling Point": {
-    "name": "Kindling Point",
-    "description": "Ignite a combustible you can see, a lamp wick, a fuse, dry brush, spilled fuel, from a distance and without contact by projecting a tight point of heat onto it.\n\nThe material must actually burn on its own once lit; the point heats what it touches and nothing else, and wind, rain, distance or a moving target throw it off. It will not light stone, wet timber or a person, will not sustain a flame, and once the fire is going it spreads by its own rules, not yours.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Kindling Point",
+    "components": {
+      "Ability": {
+        "name": "Kindling Point",
+        "description": "Ignite a combustible you can see, a lamp wick, a fuse, dry brush, spilled fuel, from a distance and without contact by projecting a tight point of heat onto it.\n\nThe material must actually burn on its own once lit; the point heats what it touches and nothing else, and wind, rain, distance or a moving target throw it off. It will not light stone, wet timber or a person, will not sustain a flame, and once the fire is going it spreads by its own rules, not yours.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Pyrothermal force",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Pyrothermal force",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 318
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

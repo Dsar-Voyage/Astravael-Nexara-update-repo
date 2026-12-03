@@ -1,29 +1,38 @@
 {
   "Shield Circle": {
-    "name": "Shield Circle",
-    "description": "Maintain protective coverage for multiple nearby individuals, repositioning between threats and charges as the situation develops. More charges means thinner coverage; three is practical, five is heroic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Volen / Caldris protective practice",
-        "amount": 1
+    "id": "Shield Circle",
+    "components": {
+      "Ability": {
+        "name": "Shield Circle",
+        "description": "Maintain protective coverage for multiple nearby individuals, repositioning between threats and charges as the situation develops. More charges means thinner coverage; three is practical, five is heroic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Volen / Caldris protective practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Escorting",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Escorting",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 124
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

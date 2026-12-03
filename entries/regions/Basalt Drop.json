@@ -1,28 +1,36 @@
 {
   "Basalt Drop": {
-    "x": 11,
-    "y": -9,
-    "name": "Basalt Drop",
-    "basicInfo": "[Transit · High] Basalt takes most of this cell, a dark broken plain running to an edge where it simply stops and drops into the sea. No vegetation interrupts it. The water below is narrow in view but loud, forcing into cracks in the rock and coming back out under pressure, and the level ground well back from the edge is where anyone arriving by air sets down. Radiant Strait holds the water to the west, and the Ashen Wastes carry the ground inland east. The plain is fractured into rough polygons, each one loose in its seat, and a stride across them is a series of small tilts rather than a level walk.\n\nBasalt Drop is Ashen Wastes country, where the horizon repeats itself and a heading is hard to keep. Wildlife is scarce and what survives here is not gentle.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Basalt Drop",
+    "components": {
+      "Region": {
+        "x": 11,
+        "y": -9,
+        "name": "Basalt Drop",
+        "basicInfo": "[Transit · High] Basalt takes most of this cell, a dark broken plain running to an edge where it simply stops and drops into the sea. No vegetation interrupts it. The water below is narrow in view but loud, forcing into cracks in the rock and coming back out under pressure, and the level ground well back from the edge is where anyone arriving by air sets down. Radiant Strait holds the water to the west, and the Ashen Wastes carry the ground inland east. The plain is fractured into rough polygons, each one loose in its seat, and a stride across them is a series of small tilts rather than a level walk.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/daa0d63e-471a-4151-8dbe-d3990096c942.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/86884b1a-94f3-4b9d-951d-7e7327ee4188.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Basalt Drop is Ashen Wastes country, where the horizon repeats itself and a heading is hard to keep. Wildlife is scarce and what survives here is not gentle.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 131
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

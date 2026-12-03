@@ -1,35 +1,44 @@
 {
   "quilrath_permit_revoked": {
-    "name": "quilrath_permit_revoked",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "quilrath_permit_revoked",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quilrath_permit_revoked",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "quilrath.night_permit",
+            "operator": "equals",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player's Quilrath movement permit has been narrowed to exclude curfew hours, refused on renewal, or revoked"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "quilrath.night_permit",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "instruction": "The permit no longer covers the hours. It happens on paper, at a counter, from a clerk who did not decide it; the reason, if one is given, is the record. The gates close on the player like everyone else on their rung now."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "quilrath.night_permit",
-        "operator": "equals",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "query": "The player's Quilrath movement permit has been narrowed to exclude curfew hours, refused on renewal, or revoked"
+      "Template": {},
+      "Order": {
+        "order": 478
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "quilrath.night_permit",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "story",
-        "instruction": "The permit no longer covers the hours. It happens on paper, at a counter, from a clerk who did not decide it; the reason, if one is given, is the record. The gates close on the player like everyone else on their rung now."
-      }
-    ]
+    }
   }
 }

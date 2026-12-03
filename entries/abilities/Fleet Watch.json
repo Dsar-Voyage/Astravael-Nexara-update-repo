@@ -1,39 +1,48 @@
 {
   "Fleet Watch": {
-    "name": "Fleet Watch",
-    "description": "Hold continuous awareness of many machines at once over a working shift, a hangar's craft, a ship's systems or a drone swarm, noticing each change of state as it happens while doing other work.\n\nMachine Authority swept every machine in range once; this keeps the sweep running, so a state change anywhere in the set surfaces to the user as it occurs. Reliability under load is the growth: the watch survives the user's own work, movement and fatigue, though it narrows as the user tires. Range is still the expression's reach, compatibility still limits what is seen, and a shielded system can still hide. It is diagnostic only; nothing is commanded.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Machine-state awareness",
-        "amount": 1
+    "id": "Fleet Watch",
+    "components": {
+      "Ability": {
+        "name": "Fleet Watch",
+        "description": "Hold continuous awareness of many machines at once over a working shift, a hangar's craft, a ship's systems or a drone swarm, noticing each change of state as it happens while doing other work.\n\nMachine Authority swept every machine in range once; this keeps the sweep running, so a state change anywhere in the set surfaces to the user as it occurs. Reliability under load is the growth: the watch survives the user's own work, movement and fatigue, though it narrows as the user tires. Range is still the expression's reach, compatibility still limits what is seen, and a shielded system can still hide. It is diagnostic only; nothing is commanded.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Machine-state awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Professional Standard",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Diagnostics",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "characterLevel",
-        "amount": 12
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Professional Standard",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Diagnostics",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 372
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

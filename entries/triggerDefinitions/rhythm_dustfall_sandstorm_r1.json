@@ -1,35 +1,39 @@
 {
   "rhythm_dustfall_sandstorm_r1": {
-    "name": "rhythm_dustfall_sandstorm_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "rhythm_dustfall_sandstorm_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rhythm_dustfall_sandstorm_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player notices a sandstorm approaching, visibility dropping, or storm preparation activity at Dustfall"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "dustfall"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Sandstorm bearing down on Dustfall. The beacon line operators relay the warning — visibility will drop to nothing within the hour. The community moves with practiced efficiency: tarps secured, filtration systems sealed, livestock brought inside, children accounted for. Anyone caught outside the perimeter when it hits is on their own until it passes."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Dustfall\\ Core|Refit\\ Strip|The\\ Sand\\ Scatter|Black\\ Dust\\ Quarter|The\\ Beacon\\ Line|The\\ Gate\\ Apron|The\\ Stacked\\ Rows|Frontier\\ Edge|The\\ Routehead\\ Flats|The\\ Walkway\\ Warrens|The\\ Last\\ Stacks|The\\ Cluster\\ Gaps|The\\ Salvage\\ Yards|The\\ Outer\\ Scatter)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "story",
-        "query": "The player notices a sandstorm approaching, visibility dropping, or storm preparation activity at Dustfall"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "dustfall"
+      "Template": {},
+      "Order": {
+        "order": 515
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Sandstorm bearing down on Dustfall. The beacon line operators relay the warning — visibility will drop to nothing within the hour. The community moves with practiced efficiency: tarps secured, filtration systems sealed, livestock brought inside, children accounted for. Anyone caught outside the perimeter when it hits is on their own until it passes."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Dustfall\\ Core|Refit\\ Strip|The\\ Sand\\ Scatter|Black\\ Dust\\ Quarter|The\\ Beacon\\ Line|The\\ Gate\\ Apron|The\\ Stacked\\ Rows|Frontier\\ Edge|The\\ Routehead\\ Flats|The\\ Walkway\\ Warrens|The\\ Last\\ Stacks|The\\ Cluster\\ Gaps|The\\ Salvage\\ Yards|The\\ Outer\\ Scatter)$').test(_rg)){skip=true;}"
+    }
   }
 }

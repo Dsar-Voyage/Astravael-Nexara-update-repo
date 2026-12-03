@@ -1,9 +1,18 @@
 {
   "Hiking": {
-    "name": "Hiking",
-    "attribute": "endurance",
-    "type": "utility",
-    "description": "Covers: pacing sustained travel over difficult ground, choosing footing and managing load and rest so the party arrives able to work. Not: finding the route or fixing position, which is Navigation. Primary Attribute: Endurance.",
-    "startingItems": []
+    "id": "Hiking",
+    "components": {
+      "Skill": {
+        "name": "Hiking",
+        "attribute": "endurance",
+        "type": "utility",
+        "description": "Covers: pacing sustained travel over difficult ground, choosing footing and managing load and rest so the party arrives able to work. Not: finding the route or fixing position, which is Navigation. Primary Attribute: Endurance.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
   }
 }

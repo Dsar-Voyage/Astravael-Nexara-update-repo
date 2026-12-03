@@ -1,31 +1,40 @@
 {
   "Impact absorption": {
-    "name": "Impact absorption",
-    "description": "You take hits differently. Your affinity absorbs a selected impact through your body's expression, letting you brace against blows that would flatten someone else. The force enters you and disperses, rather than breaking you.\n\nPracticed technique: *Absorbing Brace* — take a selected impact into your absorption expression while maintaining stance.\n\nGood for: frontline combat, bodyguard work, hazardous environments, crash survival.",
-    "traitNarrativeEffects": "Impact absorption expression. The character takes selected impacts into their absorption expression during a deliberate stance. Absorption does not mean stored energy, later discharge, healing, or total immunity. The force is dispersed, not recycled. Injury and fatigue still accumulate from repeated or overwhelming impacts. Practice grants Absorbing Brace and Affinity Control +10. The character must be braced and aware — surprise impacts bypass the expression.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Affinity Control",
-        "modifier": 1
+    "id": "Impact absorption",
+    "components": {
+      "Trait": {
+        "name": "Impact absorption",
+        "description": "You take hits differently. Your affinity absorbs a selected impact through your body's expression, letting you brace against blows that would flatten someone else. The force enters you and disperses, rather than breaking you.\n\nPracticed technique: *Absorbing Brace* — take a selected impact into your absorption expression while maintaining stance.\n\nGood for: frontline combat, bodyguard work, hazardous environments, crash survival.",
+        "traitNarrativeEffects": "Impact absorption expression. The character takes selected impacts into their absorption expression during a deliberate stance. Absorption does not mean stored energy, later discharge, healing, or total immunity. The force is dispersed, not recycled. Injury and fatigue still accumulate from repeated or overwhelming impacts. Practice grants Absorbing Brace and Affinity Control +10. The character must be braced and aware — surprise impacts bypass the expression.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Affinity Control",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Absorbing Brace"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1501
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Absorbing Brace"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

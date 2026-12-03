@@ -1,24 +1,33 @@
 {
   "Refuse the Push": {
-    "name": "Refuse the Push",
-    "description": "Take one shove, charge or throw attempt and stay where you stood. The force is still felt, and a large enough force still moves you.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Refuse the Push",
+    "components": {
+      "Ability": {
+        "name": "Refuse the Push",
+        "description": "Take one shove, charge or throw attempt and stay where you stood. The force is still felt, and a large enough force still moves you.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Orvantis old forms practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Orvantis old forms practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 728
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

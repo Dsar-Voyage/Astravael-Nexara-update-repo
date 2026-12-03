@@ -1,17 +1,26 @@
 {
   "Derelict Cargo Lifter": {
-    "name": "Derelict Cargo Lifter",
-    "description": "A failed autonomous hauler still running on the frontier — one of the listed environmental hazards of the Quilrath–Dustfall route and the abandoned convoy lanes around it. Cargo lifters are the workhorses of the trade cities, big enough to carry a barge pallet and dumb enough to be trusted with one; when a convoy is hit by raiders, a Dravon patrol or a Longburn storm, the lifters that are not worth recovering are left where they stopped, and a lifter that has not been told to stop keeps going. Its route tables corrupt, its proximity systems fail one by one, its load shifts, and it becomes a thing that walks the dust with a purpose nobody remembers, following a beacon that no longer exists past checkpoint shells and dust-scored towers.\n\nA Derelict is not hostile. It has no doctrine at all any more. It is dangerous the way a runaway freight car is dangerous: it will not stop for a person, it cannot see a camp as anything but terrain, it may still be trying to deliver a load to a station that Dravon burned, and it may drop that load when its clamps finally give. Some carry cargo worth recovering, which is why Dustfall salvage crews follow them and why the Torris Salvage Camp keeps a board of last known headings. Some are followed by a Dravon Tracker on a stripped channel that never received the cancel. A few, rebuilt in the Drone Repair Cage, come back as Refit drones and are a different type entirely.\n\nIn play a Derelict is a moving obstacle and a prize. It can be stopped by anyone who reaches its control mast, redirected by anyone who can spoof its beacon, ridden by anyone reckless enough, and looted by anyone patient enough to walk beside it until its clamps fail. It will crush a person who stands in its lane, flatten a shelter that was built in one, and keep going. Bringing one home to Refit Row is a good day; being in its path in a sandstorm is not.\n\n## Visual Description\nA large, low, boxy hauler on heavy tracks or six thick articulated legs, longer than it is tall and taller than a Starian at the clamp frame — Yalven or Dravon-built, cream or black alloy under a uniform coat of dust. A forward sensor mast with a dead lens and one working lamp; no face, no limbs beyond the cargo clamps and a pair of stabiliser arms. A load frame on its back, often still holding a shifted, weather-ruined pallet lashed with rotting straps. Panels hanging by one fastener, a track shoe missing, a leg that drags, cabling exposed and swinging. Guidance lights dead or stuck on; a faint cobalt or red trace that flickers with the drive cycle. Sand-scoured to bare metal on the windward side, sun-bleached on top, streaked with the run-off of a dozen storms. It moves in a slight, permanent curve.\n\n## Damage profile\nImmune to poisoning and psychic. Resistant to bludgeoning, as a heavy hauling frame built to take road impacts and pallet drops. Vulnerable to lightning, which is what ended most of them, and vulnerable to water: seals long failed, a storm flood or a river crossing shorts the drive and drops it where it stands. No resistance to fire or to a blade at the exposed cabling.\n\n## Locks\nNot hostile, not aware, not stoppable by asking. A moving obstacle with a purpose nobody remembers. Never a fighter; never a fresh machine.",
-    "vulnerabilities": [
-      "lightning",
-      "water"
-    ],
-    "resistances": [
-      "bludgeoning"
-    ],
-    "immunities": [
-      "poisoning",
-      "psychic"
-    ]
+    "id": "Derelict Cargo Lifter",
+    "components": {
+      "NPCType": {
+        "name": "Derelict Cargo Lifter",
+        "description": "A failed autonomous hauler still running on the frontier — one of the listed environmental hazards of the Quilrath–Dustfall route and the abandoned convoy lanes around it. Cargo lifters are the workhorses of the trade cities, big enough to carry a barge pallet and dumb enough to be trusted with one; when a convoy is hit by raiders, a Dravon patrol or a Longburn storm, the lifters that are not worth recovering are left where they stopped, and a lifter that has not been told to stop keeps going. Its route tables corrupt, its proximity systems fail one by one, its load shifts, and it becomes a thing that walks the dust with a purpose nobody remembers, following a beacon that no longer exists past checkpoint shells and dust-scored towers.\n\nA Derelict is not hostile. It has no doctrine at all any more. It is dangerous the way a runaway freight car is dangerous: it will not stop for a person, it cannot see a camp as anything but terrain, it may still be trying to deliver a load to a station that Dravon burned, and it may drop that load when its clamps finally give. Some carry cargo worth recovering, which is why Dustfall salvage crews follow them and why the Torris Salvage Camp keeps a board of last known headings. Some are followed by a Dravon Tracker on a stripped channel that never received the cancel. A few, rebuilt in the Drone Repair Cage, come back as Refit drones and are a different type entirely.\n\nIn play a Derelict is a moving obstacle and a prize. It can be stopped by anyone who reaches its control mast, redirected by anyone who can spoof its beacon, ridden by anyone reckless enough, and looted by anyone patient enough to walk beside it until its clamps fail. It will crush a person who stands in its lane, flatten a shelter that was built in one, and keep going. Bringing one home to Refit Row is a good day; being in its path in a sandstorm is not.\n\n## Visual Description\nA large, low, boxy hauler on heavy tracks or six thick articulated legs, longer than it is tall and taller than a Starian at the clamp frame — Yalven or Dravon-built, cream or black alloy under a uniform coat of dust. A forward sensor mast with a dead lens and one working lamp; no face, no limbs beyond the cargo clamps and a pair of stabiliser arms. A load frame on its back, often still holding a shifted, weather-ruined pallet lashed with rotting straps. Panels hanging by one fastener, a track shoe missing, a leg that drags, cabling exposed and swinging. Guidance lights dead or stuck on; a faint cobalt or red trace that flickers with the drive cycle. Sand-scoured to bare metal on the windward side, sun-bleached on top, streaked with the run-off of a dozen storms. It moves in a slight, permanent curve.\n\n## Damage profile\nImmune to poisoning and psychic. Resistant to bludgeoning, as a heavy hauling frame built to take road impacts and pallet drops. Vulnerable to lightning, which is what ended most of them, and vulnerable to water: seals long failed, a storm flood or a river crossing shorts the drive and drops it where it stands. No resistance to fire or to a blade at the exposed cabling.\n\n## Locks\nNot hostile, not aware, not stoppable by asking. A moving obstacle with a purpose nobody remembers. Never a fighter; never a fresh machine.",
+        "vulnerabilities": [
+          "lightning",
+          "water"
+        ],
+        "resistances": [
+          "bludgeoning"
+        ],
+        "immunities": [
+          "poisoning",
+          "psychic"
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
+      }
+    }
   }
 }

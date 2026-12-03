@@ -1,31 +1,40 @@
 {
   "Colonist on Pilgrimage": {
-    "name": "Colonist on Pilgrimage",
-    "description": "a Starian raised in the five-House colony on Xeon, now on pilgrimage to the homeworld. The colony's shared city and towns are not House enclaves, so you belong to no House.\n\nNo House membership, rank or claim on Nexara. Culture, upbringing and affiliation are separate choices.\n\n📊 Default bonuses: +1 Charisma, +1 Awareness, +5 Mediation.",
-    "traitNarrativeEffects": "Colonist on pilgrimage. Raised in the shared colonial culture of the five-House Starian colony on Xeon and come to Nexara to see the homeworld: its cities, Houses and the places their families speak of. Arrived through the Nexara Orbital Gate Station like anyone travelling from offworld. Holds no House membership, rank, kin claim or House favour; Nexarans may treat them as cousins from abroad, and House politics they only know secondhand can catch them out. Present the homeworld through fresh eyes: being Starian and still a newcomer is a social gap, not a wound. No connection to Dravon, which has no colonial presence on Xeon.",
-    "attributes": [
-      {
-        "attribute": "charisma",
-        "modifier": 1
+    "id": "Colonist on Pilgrimage",
+    "components": {
+      "Trait": {
+        "name": "Colonist on Pilgrimage",
+        "description": "a Starian raised in the five-House colony on Xeon, now on pilgrimage to the homeworld. The colony's shared city and towns are not House enclaves, so you belong to no House.\n\nNo House membership, rank or claim on Nexara. Culture, upbringing and affiliation are separate choices.\n\n📊 Default bonuses: +1 Charisma, +1 Awareness, +5 Mediation.",
+        "traitNarrativeEffects": "Colonist on pilgrimage. Raised in the shared colonial culture of the five-House Starian colony on Xeon and come to Nexara to see the homeworld: its cities, Houses and the places their families speak of. Arrived through the Nexara Orbital Gate Station like anyone travelling from offworld. Holds no House membership, rank, kin claim or House favour; Nexarans may treat them as cousins from abroad, and House politics they only know secondhand can catch them out. Present the homeworld through fresh eyes: being Starian and still a newcomer is a social gap, not a wound. No connection to Dravon, which has no colonial presence on Xeon.",
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          },
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Mediation",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Xeon"
+        ],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "attribute": "awareness",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 1798
       }
-    ],
-    "skills": [
-      {
-        "skill": "Mediation",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Xeon"
-    ],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

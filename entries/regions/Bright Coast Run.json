@@ -1,28 +1,36 @@
 {
   "Bright Coast Run": {
-    "x": 1,
-    "y": -9,
-    "name": "Bright Coast Run",
-    "basicInfo": "[Transit · Moderate] Along this stretch the sea holds an even bright blue, worked into low crests by a wind running down the line of the coast. The crests are small and regular and carry white only on the steepest of them. The Verdant Coast edges the frame to the east, green and continuous. Cloud is negligible and the light hard. Wind holds its direction without varying, which keeps the surface uniform from one edge of the frame to the other. Fliers on this line have ground within reach on one side and nothing at all on the other, which settles most route choices.\n\nBright Coast Run is transit air over deep water, crossed rather than visited. Weather arrives from the open quarter with little warning and no shelter.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Bright Coast Run",
+    "components": {
+      "Region": {
+        "x": 1,
+        "y": -9,
+        "name": "Bright Coast Run",
+        "basicInfo": "[Transit · Moderate] Along this stretch the sea holds an even bright blue, worked into low crests by a wind running down the line of the coast. The crests are small and regular and carry white only on the steepest of them. The Verdant Coast edges the frame to the east, green and continuous. Cloud is negligible and the light hard. Wind holds its direction without varying, which keeps the surface uniform from one edge of the frame to the other. Fliers on this line have ground within reach on one side and nothing at all on the other, which settles most route choices.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c129fe25-3d51-4ff8-83b7-562f8d2384b3.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c6a19d1a-a9ba-4c89-b54b-78f0be829a3e.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Bright Coast Run is transit air over deep water, crossed rather than visited. Weather arrives from the open quarter with little warning and no shelter.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 125
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

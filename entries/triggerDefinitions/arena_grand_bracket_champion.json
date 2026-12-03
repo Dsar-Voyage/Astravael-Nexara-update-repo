@@ -1,55 +1,65 @@
 {
   "arena_grand_bracket_champion": {
-    "name": "arena_grand_bracket_champion",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "arena_grand_bracket_champion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "arena_grand_bracket_champion",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.season_index",
+            "operator": "equals",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.tenday",
+            "operator": "equals",
+            "value": 5
+          },
+          {
+            "type": "read-number",
+            "key": "arena.stage",
+            "operator": "greaterThanOrEqual",
+            "value": 5
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "[Title] Highfire Grand Bracket Champion"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "[Title] Highfire Grand Bracket Champion",
+            "target": "satisfyingPlayers"
+          },
+          {
+            "type": "write-number",
+            "key": "city.korrvane",
+            "operator": "add",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "instruction": "This cycle's champion is the Grand Bracket champion: the Victory Wall records the year, every visiting delegation saw it, and the name will be known outside Korrvane by the next season."
+          }
+        ],
+        "scope": "player",
+        "script": "const q=JSON.parse(storage.nxBracket||'{}');\nconst day=check({type:'read-number',key:'calendar.day_of_tenday'});\nif(q.lastStep!==5||q.lastOutcome!=='win'||day!==9)skip=true;"
       },
-      {
-        "type": "read-number",
-        "key": "calendar.season_index",
-        "operator": "equals",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "calendar.tenday",
-        "operator": "equals",
-        "value": 5
-      },
-      {
-        "type": "read-number",
-        "key": "arena.stage",
-        "operator": "greaterThanOrEqual",
-        "value": 5
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "[Title] Highfire Grand Bracket Champion"
+      "Template": {},
+      "Order": {
+        "order": 459
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "[Title] Highfire Grand Bracket Champion",
-        "target": "satisfyingPlayers"
-      },
-      {
-        "type": "write-number",
-        "key": "city.korrvane",
-        "operator": "add",
-        "value": 10
-      },
-      {
-        "type": "story",
-        "instruction": "This cycle's champion is the Grand Bracket champion: the Victory Wall records the year, every visiting delegation saw it, and the name will be known outside Korrvane by the next season."
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

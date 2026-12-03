@@ -1,29 +1,38 @@
 {
   "Machine Rapport": {
-    "name": "Machine Rapport",
-    "description": "Read complex system behaviour with an intuition built from deep technical experience—anticipating failures, identifying performance patterns, and understanding machine state from minimal indicators.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Zencadian",
-        "amount": 1
+    "id": "Machine Rapport",
+    "components": {
+      "Ability": {
+        "name": "Machine Rapport",
+        "description": "Read complex system behaviour with an intuition built from deep technical experience—anticipating failures, identifying performance patterns, and understanding machine state from minimal indicators.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Zencadian",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Electronics",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Diagnostics",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Electronics",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Diagnostics",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 196
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

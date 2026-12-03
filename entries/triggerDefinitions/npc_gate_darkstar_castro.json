@@ -1,47 +1,56 @@
 {
   "npc_gate_darkstar_castro": {
-    "name": "npc_gate_darkstar_castro",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Citadel"
+    "id": "npc_gate_darkstar_castro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_darkstar_castro",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Citadel"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_darkstar_castro",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.relstaris",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at The Citadel where they could plausibly encounter Darkstar Castro — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Darkstar Castro",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Darkstar Castro of House Castro. Introduce them properly: appearance, manner, what makes them distinctive. Darkstar Castro treats the player as a stranger who has earned enough standing in Relstaris to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_darkstar_castro",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_darkstar_castro",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.relstaris",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at The Citadel where they could plausibly encounter Darkstar Castro — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 233
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Darkstar Castro",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Darkstar Castro of House Castro. Introduce them properly: appearance, manner, what makes them distinctive. Darkstar Castro treats the player as a stranger who has earned enough standing in Relstaris to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_darkstar_castro",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

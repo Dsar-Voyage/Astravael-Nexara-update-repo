@@ -1,43 +1,52 @@
 {
   "Independent port community": {
-    "name": "Independent port community",
-    "description": "you grew up in an independent port settlement on Xeon, not formally aligned with any major faction. Port communities are mixed-species, trade-dependent and shaped by the constant flow of ships, cargo and travellers.\n\nNo named port is added. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Charisma, +5 Freight Handling.",
-    "traitNarrativeEffects": "Independent port community formative background means growing up in a busy, unaligned port settlement. The character is comfortable with diversity, understands freight logistics and reads the mood of transient populations quickly. Present trade situations, docking logistics and the social dynamics of a community defined by constant movement. Explicit alternatives: charisma; Bargaining => [Creator culture] Independent port community / charisma / K029; charisma; Navigation => [Creator culture] Independent port community / charisma / K024; agility; Freight Handling => [Creator culture] Independent port community / agility / K144; agility; Bargaining => [Creator culture] Independent port community / agility / K029; agility; Navigation => [Creator culture] Independent port community / agility / K024. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "awareness",
-        "modifier": 1
+    "id": "Independent port community",
+    "components": {
+      "Trait": {
+        "name": "Independent port community",
+        "description": "you grew up in an independent port settlement on Xeon, not formally aligned with any major faction. Port communities are mixed-species, trade-dependent and shaped by the constant flow of ships, cargo and travellers.\n\nNo named port is added. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Charisma, +5 Freight Handling.",
+        "traitNarrativeEffects": "Independent port community formative background means growing up in a busy, unaligned port settlement. The character is comfortable with diversity, understands freight logistics and reads the mood of transient populations quickly. Present trade situations, docking logistics and the social dynamics of a community defined by constant movement. Explicit alternatives: charisma; Bargaining => [Creator culture] Independent port community / charisma / K029; charisma; Navigation => [Creator culture] Independent port community / charisma / K024; agility; Freight Handling => [Creator culture] Independent port community / agility / K144; agility; Bargaining => [Creator culture] Independent port community / agility / K029; agility; Navigation => [Creator culture] Independent port community / agility / K024. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          },
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Freight Handling",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Xeon"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Human — Terra",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "charisma",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 709
       }
-    ],
-    "skills": [
-      {
-        "skill": "Freight Handling",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Xeon"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Human — Terra",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys"
-    ],
-    "requirements": []
+    }
   }
 }

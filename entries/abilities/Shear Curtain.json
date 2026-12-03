@@ -1,24 +1,33 @@
 {
   "Shear Curtain": {
-    "name": "Shear Curtain",
-    "description": "Sustain a pressure differential across a wider plane, creating a barrier effect that resists passage from one side. Not solid; sufficiently determined or massive force pushes through, but at cost.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Pressure shearing",
-        "amount": 1
+    "id": "Shear Curtain",
+    "components": {
+      "Ability": {
+        "name": "Shear Curtain",
+        "description": "Sustain a pressure differential across a wider plane, creating a barrier effect that resists passage from one side. Not solid; sufficiently determined or massive force pushes through, but at cost.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pressure shearing",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 78
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

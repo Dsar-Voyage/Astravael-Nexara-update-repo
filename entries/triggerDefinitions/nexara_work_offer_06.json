@@ -1,40 +1,49 @@
 {
   "nexara_work_offer_06": {
-    "name": "nexara_work_offer_06",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\b(offer|hire|hiring|contract|vacanc|opening|wage|paid|job)"
+    "id": "nexara_work_offer_06",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nexara_work_offer_06",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\b(offer|hire|hiring|contract|vacanc|opening|wage|paid|job)"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Red Forges"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Ignivex — Keep the Fires Lit",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "query": "At The Red Forges, the player has sought or discussed a supported forge-assistance or garment/tool-upkeep task and an actual willing counterpart has presented a concrete compatible offer. Mere arrival, background employment or somebody needing help does not satisfy this; the player has not already refused this offer."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Ignivex — Keep the Fires Lit"
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Red Forges"
-      },
-      {
-        "type": "quest-status",
-        "questId": "Ignivex — Keep the Fires Lit",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThan",
-        "value": 0
-      },
-      {
-        "type": "story",
-        "query": "At The Red Forges, the player has sought or discussed a supported forge-assistance or garment/tool-upkeep task and an actual willing counterpart has presented a concrete compatible offer. Mere arrival, background employment or somebody needing help does not satisfy this; the player has not already refused this offer."
+      "Template": {},
+      "Order": {
+        "order": 66
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Ignivex — Keep the Fires Lit"
-      }
-    ]
+    }
   }
 }

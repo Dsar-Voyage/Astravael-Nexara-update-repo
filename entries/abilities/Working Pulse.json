@@ -1,24 +1,33 @@
 {
   "Working Pulse": {
-    "name": "Working Pulse",
-    "description": "Release a short, low-output coherent pulse for a working task — cauterise a wound, weld a seam, cut a cable, score a mark, or fire a visible warning across open ground.\n\nPracticed scope is restraint of output: the pulse is brief and narrow, held below the intensity that would breach or kill, and delivered from a still hand at close range. It cannot be sustained, swept or split; it is not a fighting lance. Working precision depends on the user's actual craft or medical knowledge of the job, and a pulse aimed at living tissue without that knowledge burns rather than treats.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Working Pulse",
+    "components": {
+      "Ability": {
+        "name": "Working Pulse",
+        "description": "Release a short, low-output coherent pulse for a working task — cauterise a wound, weld a seam, cut a cable, score a mark, or fire a visible warning across open ground.\n\nPracticed scope is restraint of output: the pulse is brief and narrow, held below the intensity that would breach or kill, and delivered from a still hand at close range. It cannot be sustained, swept or split; it is not a fighting lance. Working precision depends on the user's actual craft or medical knowledge of the job, and a pulse aimed at living tissue without that knowledge burns rather than treats.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Radiant Lance",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Radiant Lance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 437
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

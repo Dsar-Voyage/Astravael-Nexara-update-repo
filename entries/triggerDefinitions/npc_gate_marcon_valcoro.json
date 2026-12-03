@@ -1,47 +1,56 @@
 {
   "npc_gate_marcon_valcoro": {
-    "name": "npc_gate_marcon_valcoro",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Valcoro Academy"
+    "id": "npc_gate_marcon_valcoro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_marcon_valcoro",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Valcoro Academy"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_marcon_valcoro",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.solvraxis",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at Valcoro Academy where they could plausibly encounter Marcon Valcoro — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Marcon Valcoro",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Marcon Valcoro of House Valcoro. Introduce them properly: appearance, manner, what makes them distinctive. Marcon Valcoro treats the player as a stranger who has earned enough standing in Solvraxis to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_marcon_valcoro",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_marcon_valcoro",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.solvraxis",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at Valcoro Academy where they could plausibly encounter Marcon Valcoro — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 248
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Marcon Valcoro",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Marcon Valcoro of House Valcoro. Introduce them properly: appearance, manner, what makes them distinctive. Marcon Valcoro treats the player as a stranger who has earned enough standing in Solvraxis to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_marcon_valcoro",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

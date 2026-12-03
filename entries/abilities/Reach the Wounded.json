@@ -1,29 +1,38 @@
 {
   "Reach the Wounded": {
-    "name": "Reach the Wounded",
-    "description": "Move through an active fight to one injured person, avoiding the blows in between. It gets you there; it does not stop the fight.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Reach the Wounded",
+    "components": {
+      "Ability": {
+        "name": "Reach the Wounded",
+        "description": "Move through an active fight to one injured person, avoiding the blows in between. It gets you there; it does not stop the fight.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Myralis / Meravil evasive weave",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "First Aid",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Myralis / Meravil evasive weave",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "First Aid",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 757
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

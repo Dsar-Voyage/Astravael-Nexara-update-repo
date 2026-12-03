@@ -1,26 +1,20 @@
 {
   "Frontier Care House": {
-    "name": "Frontier Care House",
-    "region": "Frontier Edge",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 1,
-    "basicInfo": "The Frontier Care House is Dustfall's medical and civilian support location, set apart from the bars and the repair district. It is a low building of cargo modules and old stone with reinforced glass along one side, sealed harder than anything else in the settlement because dust and clinical work do not mix, and lit evenly by good lamps rather than by the hard daylight outside. It handles treatment, recovery, trauma care and refugee assistance with no major-house institution behind it, surviving because people keep bringing supplies, labour and patients. The equipment is advanced and maintained by people who have no manufacturer to call, so what runs short is stock and consumables rather than capability. Ordinary work fills most days: a child's fever, a crushed hand out of a salvage yard, a pregnancy followed through, an elderly resident whose systems failed and who came in cold. Emergency work prioritises stabilisation, care follows clinical need rather than standing or payment, and nothing anyone did before they walked in changes what happens next. It is practical, compassionate, exhausted and under-supplied.",
-    "hiddenInfo": "The current supply failure has forced rationing, which means the staff are making explicit decisions about limited medicine in front of the people affected. Eyla Marris works here quietly despite living inside the Black Pennant's compound, and Maela Drin covers what the Last Line Company can spare; neither arrangement is formal and both would collapse under scrutiny. Patients arrive who are being pursued, and staff regularly identify restraint damage on people who have not said where they came from. Emergency work prioritises stabilisation; onward referral follows clinical need and patient choice where feasible, with receiving capacity and safe transport confirmed, and no automatic Vexorath referral or transfer of patient control to a House follows from needing advanced care. The house's hardest recurring conflict is between gang loyalty and patient protection, since treating someone does not oblige the staff to surrender them and refusing to surrender them has consequences the building cannot absorb. Medical supply theft here is among the few acts that reliably ends a person's welcome in Dustfall.",
-    "areas": {
-      "Main Treatment Room": {
-        "description": "The central clinical space: adjustable supports, maintained monitoring equipment and clean storage, all of it visibly repaired and visibly cared for. Surfaces are sealed, the floor is washable, the air handling runs constantly and the whole room is kept to a standard the rest of the settlement could not manage. Stabilisation happens here regardless of who the patient is or who is asking about them, and a person who carried someone in does not thereby speak for them. Volunteers are put to work at the edges, fetching, holding, keeping a frightened family informed. The lighting is the best in the building, which is itself a statement of priorities.",
-        "paths": [
-          "Modification Injury Bench",
-          "Recovery Cots",
-          "Quiet Consultation Room",
-          "Medical Supply Locker",
-          "Volunteer Treatment Station",
-          "Emergency Flight Landing Pad"
-        ],
+    "id": "Frontier Care House",
+    "components": {
+      "Location": {
+        "name": "Frontier Care House",
+        "region": "Frontier Edge",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 1,
+        "basicInfo": "The Frontier Care House is Dustfall's medical and civilian support location, set apart from the bars and the repair district. It is a low building of cargo modules and old stone with reinforced glass along one side, sealed harder than anything else in the settlement because dust and clinical work do not mix, and lit evenly by good lamps rather than by the hard daylight outside. It handles treatment, recovery, trauma care, and refugee assistance with no major-house institution behind it, surviving because people keep bringing supplies, labor, and patients. The equipment is advanced and maintained by people who have no manufacturer to call, so what runs short is stock and consumables rather than capability. Ordinary work fills most days: a child's fever, a crushed hand out of a salvage yard, a pregnancy followed through, an elderly resident whose systems failed and who came in cold. Emergency work prioritizes stabilization, care follows clinical need rather than standing or payment, and nothing anyone did before they walked in changes what happens next. It is practical, compassionate, exhausted, and under-supplied.",
+        "hiddenInfo": "The current supply failure has forced rationing, leaving staff to make explicit, difficult decisions about limited medicine right in front of the people affected. Eyla Marris works here quietly despite living inside the Black Pennant's compound, while Maela Drin covers whatever the Last Line Company can spare. Neither arrangement is formal, and both would collapse under scrutiny. Patients arrive while they are being pursued, and staff regularly identify restraint damage on people who have not said where they came from. Emergency work prioritizes stabilization. Onward referral follows clinical need and patient choice where feasible, with receiving capacity and safe transport confirmed. Needing advanced care does not trigger an automatic Vexorath referral or transfer control of a patient to a House. The house's hardest recurring tension is the collision between gang loyalty and patient protection. Treating someone does not oblige the staff to surrender them, yet refusing to hand someone over carries consequences the building cannot absorb. Stealing medical supplies from this building is among the few acts that reliably end a person's welcome in Dustfall.",
+        "x": 52,
+        "y": 65,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/28d93f47-4d2f-451f-93ef-b9fc3963ccf4.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbaf8b17-fb01-4296-9800-df9659816a50.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -29,181 +23,23 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Main Treatment Room": true,
+          "Modification Injury Bench": true,
+          "Recovery Cots": true,
+          "Quiet Consultation Room": true,
+          "Medical Supply Locker": true,
+          "Refugee Intake Corner": true,
+          "Prosthetic Repair Table": true,
+          "Emergency Flight Landing Pad": true,
+          "Volunteer Treatment Station": true
         }
       },
-      "Modification Injury Bench": {
-        "description": "A specialised bench for injuries caused by equipment modification, unsafe prototypes and the Refit Row interpretation of safety standards. It stands apart from the main room, fitted with extraction, restraint-free supports and tooling for getting damaged equipment off a person before anything else can be done. Halvora Orvantis is called in for the dangerous ones, since removing a failed modification is as much a technical problem as a clinical one. The bench sees burns, embedded fragments, crush injuries and the results of a dampener letting go. Advanced biology does not remove pain, contamination risk or the consequences of a bad weld against skin.",
-        "paths": [
-          "Main Treatment Room",
-          "Prosthetic Repair Table",
-          "Volunteer Treatment Station"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed7a0fdf-7fdf-4996-8e09-ee3405634271.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Recovery Cots": {
-        "description": "A row of cots behind partitions where patients stay through the days after treatment, watched by whoever is on shift. The partitions are fabric on salvaged frames, the cots themselves are good, the bedding is clean, and families bring in food, objects and noise that nobody has the heart to prohibit. Somebody is usually reading aloud. Recovery here is ordinary and slow: people sit up, complain about the food, argue about when they can leave and are told they cannot, and a neighbour drops in because the walk is short. Children are kept where a parent can be with them. The cots are the reason the house counts as care rather than first aid, and they are the first thing occupied during any emergency.",
-        "paths": [
-          "Main Treatment Room",
-          "Quiet Consultation Room",
-          "Refugee Intake Corner"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/85c83c78-3b03-4f81-be43-dd635cd5e0d4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quiet Consultation Room": {
-        "description": "A screened room for conversations about prognosis, choice and what the house cannot do. It holds chairs rather than a treatment surface, a water jug, good sealing against the noise of the rest of the building, and a door that shuts. Patients decide who else hears, and are asked rather than assumed at. Onward referral is discussed here according to clinical need and the patient's own choice where feasible, with receiving capacity and safe transport confirmed before anything is promised. A transport sponsor does not become a patient's spokesperson here, a rule stated plainly to people who assume otherwise and repeated to those who argue.",
-        "paths": [
-          "Main Treatment Room",
-          "Recovery Cots",
-          "Refugee Intake Corner"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b3cc767c-55bf-4240-8708-195ba4a3bf17.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Medical Supply Locker": {
-        "description": "The secured store of medicine, sterile stock and consumables, currently rationed and counted daily. It is a plated room with a good lock and climate control that is maintained ahead of almost everything else in the building, shelved and labelled, with the counts kept where the staff can all see them. Stock arrives from Grit and Supply, from what crews bring in and from what other households can spare, which means the shelves are deep in one thing and empty of another. Withdrawals are logged by name. During shortage the locker is where the house's ethics stop being abstract and become a list of who gets what this week.",
-        "paths": [
-          "Main Treatment Room",
-          "Prosthetic Repair Table"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5fdc5b90-bced-4d6b-83ee-d290104be320.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Refugee Intake Corner": {
-        "description": "A corner near the ground entrance where people arriving from Quilrath are assessed, given water and asked only what treatment requires. There are benches, a screen that can be drawn across, shade from the entrance glare and space for someone to sit down with a child still in their arms. Names and contacts come later, if at all, and no outside classification changes the order of care. Staff do not ask where a person came from, and the ones who volunteer it are listened to without being written down. Restraint injuries, untreated infection and exhaustion are the three findings the staff expect before they see the patient.",
-        "paths": [
-          "Recovery Cots",
-          "Quiet Consultation Room",
-          "Emergency Flight Landing Pad",
-          "Volunteer Treatment Station"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7f891fb2-cb53-4c4f-b7e7-104c0d4dc1a0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Prosthetic Repair Table": {
-        "description": "A bench for fitting, adjusting and repairing prosthetics and mobility equipment, with tooling borrowed permanently from Refit Row. It has a good working height, a power feed, a rack of components sorted by compatibility and a chair positioned so the user can see what is being done. Work is done with the user present and consulted, and an adjustment is tested by walking or flying it rather than by measuring it. Children come in for refitting as they grow, which is the most routine and least remarked work the table does. A comfortable fit matters more here than an elegant one, and the staff will argue the point with any technician who disagrees.",
-        "paths": [
-          "Modification Injury Bench",
-          "Medical Supply Locker"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1e783e60-4061-4ee8-8680-e33babde9e4a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Flight Landing Pad": {
-        "description": "A marked pad at the building's edge for urgent arrivals carried in by flight, with clear ground approach for anyone who cannot fly. The surface is plated and swept, the markings repainted often, and the route from the pad into the treatment room is kept clear of everything including furniture people keep putting there. Brask Hollan brings in the heavy transfers. Arrivals come in carried, supported or under their own power at a stagger, and volunteers meet them at the edge rather than at the door. The pad is lit continuously, which in a settlement this short of power is a deliberate and expensive choice.",
-        "paths": [
-          "Main Treatment Room",
-          "Refugee Intake Corner"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/49afa5c1-b594-4b19-a92b-5722dd29daae.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Volunteer Treatment Station": {
-        "description": "A station where trained volunteers handle minor wounds, dressings and follow-up so the clinical staff can work. It is a counter and two working positions near the entrance, stocked with the ordinary consumables, with a board of instructions that assumes nothing and is followed exactly. Training happens on the job and continuously, taught by whoever is competent and has ten minutes. The people working it are a cook, a hauler, a shopkeeper, somebody's grandmother, and they are trusted with exactly as much as they have been shown. The volunteer roster is the clearest available list of who in Dustfall will show up for other people without being paid.",
-        "paths": [
-          "Main Treatment Room",
-          "Modification Injury Bench",
-          "Refugee Intake Corner"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ca25e36d-1ba9-470a-b3bb-5f81b2d4a1c2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 8
       }
-    },
-    "x": 52,
-    "y": 65,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c8eb30d-304c-442b-b9d5-e1ca1540c2dd.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "The Loose Floor": {
-    "x": 8,
-    "y": -13,
-    "name": "The Loose Floor",
-    "basicInfo": "[Transit · Low] Sand shows through the forest floor across most of this ground, pale and loose under a canopy that stands close but not tall. Undergrowth is low and scrubby, and the footing gives underneath. Almost nothing here is made: the tracks are worn rather than cut, and they run west toward The Loose Floor. The glowing growth spreads across the sand in low mats that light the ground rather than the trees. Verdant Coast lies east beyond the trees, and the wind off it reaches this ground without much to break it. The sand gives under weight and slides on any slope, which makes even a shallow rise slow work.\n\nThe tracks through The Loose Floor are kept open by use and would close within a season without it. Wildlife is the ordinary hazard; Starian bandits the less ordinary one, and both need story evidence.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Loose Floor",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -13,
+        "name": "The Loose Floor",
+        "basicInfo": "[Transit · Low] Sand shows through the forest floor across most of this ground, pale and loose under a canopy that stands close but not tall. Undergrowth is low and scrubby, and the footing gives underneath. Almost nothing here is made: the tracks are worn rather than cut, and they run west toward The Loose Floor. The glowing growth spreads across the sand in low mats that light the ground rather than the trees. Verdant Coast lies east beyond the trees, and the wind off it reaches this ground without much to break it. The sand gives under weight and slides on any slope, which makes even a shallow rise slow work.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d50095d1-2559-4e36-b176-5fc924b52f89.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/53fe7faf-7909-453d-80cc-99851d7dfb8b.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The tracks through The Loose Floor are kept open by use and would close within a season without it. Wildlife is the ordinary hazard; Starian bandits the less ordinary one, and both need story evidence.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 198
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

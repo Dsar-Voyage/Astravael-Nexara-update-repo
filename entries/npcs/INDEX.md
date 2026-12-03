@@ -1,4 +1,4 @@
-# npcs: 379 entries (10.23)
+# npcs: 379 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -6,7 +6,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 |---|---|---|
 | Abdesara Zelvaris | `Abdesara Zelvaris` | [Abdesara Zelvaris.json](<Abdesara Zelvaris.json>) |
 | Adherix Caelthorn | `Adherix Caelthorn` | [Adherix Caelthorn.json](<Adherix Caelthorn.json>) |
-| Aegis-Class Alpha Drone | `Aegis-Class Alpha Drone` | [Aegis-Class Alpha Drone.json](<Aegis-Class Alpha Drone.json>) |
+| Aegis-Class Alpha Drone | `sV_BLiM7` | [sV_BLiM7.json](<sV_BLiM7.json>) |
 | Aela Castro | `Aela Castro` | [Aela Castro.json](<Aela Castro.json>) |
 | Aelis Myralis | `Aelis Myralis` | [Aelis Myralis.json](<Aelis Myralis.json>) |
 | Alcandrus Genesis | `Alcandrus Genesis` | [Alcandrus Genesis.json](<Alcandrus Genesis.json>) |
@@ -79,7 +79,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Dren Varriko | `Dren Varriko` | [Dren Varriko.json](<Dren Varriko.json>) |
 | Drexan Contair | `Drexan Contair` | [Drexan Contair.json](<Drexan Contair.json>) |
 | Durvan Balrath | `Durvan Balrath` | [Durvan Balrath.json](<Durvan Balrath.json>) |
-| Echo-Class Omega Drone | `Echo-Class Omega Drone` | [Echo-Class Omega Drone.json](<Echo-Class Omega Drone.json>) |
+| Echo-Class Omega Drone | `RY1dyiY9` | [RY1dyiY9.json](<RY1dyiY9.json>) |
 | Edda Nhalor | `Edda Nhalor` | [Edda Nhalor.json](<Edda Nhalor.json>) |
 | Edran Veyth | `Edran Veyth` | [Edran Veyth.json](<Edran Veyth.json>) |
 | Elia Orvessa | `Elia Orvessa` | [Elia Orvessa.json](<Elia Orvessa.json>) |
@@ -216,7 +216,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Mireva Sol | `Mireva Sol` | [Mireva Sol.json](<Mireva Sol.json>) |
 | Miri Varriko | `Miri Varriko` | [Miri Varriko.json](<Miri Varriko.json>) |
 | Miro Castro | `Miro Castro` | [Miro Castro.json](<Miro Castro.json>) |
-| Mote-Class Utility Drone | `Mote-Class Utility Drone` | [Mote-Class Utility Drone.json](<Mote-Class Utility Drone.json>) |
+| Mote-Class Utility Drone | `NEpD3as1` | [NEpD3as1.json](<NEpD3as1.json>) |
 | Myris Corsair | `Myris Corsair` | [Myris Corsair.json](<Myris Corsair.json>) |
 | Myrra Nivarek | `Myrra Nivarek` | [Myrra Nivarek.json](<Myrra Nivarek.json>) |
 | Nalia Quorin | `Nalia Quorin` | [Nalia Quorin.json](<Nalia Quorin.json>) |
@@ -374,7 +374,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Veyra Corsair | `Veyra Corsair` | [Veyra Corsair.json](<Veyra Corsair.json>) |
 | Veyra Kathvar | `Veyra Kathvar` | [Veyra Kathvar.json](<Veyra Kathvar.json>) |
 | Viaro Bellovari | `Viaro Bellovari` | [Viaro Bellovari.json](<Viaro Bellovari.json>) |
-| Ward-Class Security Drone | `Ward-Class Security Drone` | [Ward-Class Security Drone.json](<Ward-Class Security Drone.json>) |
+| Ward-Class Security Drone | `Nw1vmq3B` | [Nw1vmq3B.json](<Nw1vmq3B.json>) |
 | Xyren Corsair | `Xyren Corsair` | [Xyren Corsair.json](<Xyren Corsair.json>) |
 | Yadira Aevon | `Yadira Aevon` | [Yadira Aevon.json](<Yadira Aevon.json>) |
 | Yara Aevon | `Yara Aevon` | [Yara Aevon.json](<Yara Aevon.json>) |

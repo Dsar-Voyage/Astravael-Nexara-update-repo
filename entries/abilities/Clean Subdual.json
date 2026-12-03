@@ -1,24 +1,33 @@
 {
   "Clean Subdual": {
-    "name": "Clean Subdual",
-    "description": "Subdue one resisting person, armed at contact range or unarmed, with no injury beyond bruising, in a form a judge, a medic or a superior accepts as proportionate.\n\nThe narrator honours the outcome: the person is held and unhurt, and the method reads as restraint rather than assault. A person fully committed to killing may still defeat the attempt, and a weapon at range is not addressed. One person; it costs heavily in stamina and position, and it is not a hold that keeps itself.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Clean Subdual",
+    "components": {
+      "Ability": {
+        "name": "Clean Subdual",
+        "description": "Subdue one resisting person, armed at contact range or unarmed, with no injury beyond bruising, in a form a judge, a medic or a superior accepts as proportionate.\n\nThe narrator honours the outcome: the person is held and unhurt, and the method reads as restraint rather than assault. A person fully committed to killing may still defeat the attempt, and a weapon at range is not addressed. One person; it costs heavily in stamina and position, and it is not a hold that keeps itself.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Nonlethal Control",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Nonlethal Control",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 612
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

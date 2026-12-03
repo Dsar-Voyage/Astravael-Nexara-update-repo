@@ -1,15 +1,24 @@
 {
   "River Pilotage": {
-    "name": "River Pilotage",
-    "description": "Handle a boat or barge on moving water: read the current, thread a crowded reach, land where the bank allows, recover someone from the river. Bounded by the vessel, the load and the water; a flood, a night crossing or a hull the pilot does not know is a different river.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Boating",
-        "amount": 20
+    "id": "River Pilotage",
+    "components": {
+      "Ability": {
+        "name": "River Pilotage",
+        "description": "Handle a boat or barge on moving water: read the current, thread a crowded reach, land where the bank allows, recover someone from the river. Bounded by the vessel, the load and the water; a flood, a night crossing or a hull the pilot does not know is a different river.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Boating",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 717
       }
-    ]
+    }
   }
 }

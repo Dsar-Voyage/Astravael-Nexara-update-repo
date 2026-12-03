@@ -1,9 +1,18 @@
 {
   "Freight Handling": {
-    "name": "Freight Handling",
-    "attribute": "strength",
-    "type": "utility",
-    "description": "Covers: moving and transferring cargo within actual bodily and equipment capacity, including loading, stacking, transfer and safe lifts. Not: securing and balancing it, which is Rigging. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Freight Handling",
+    "components": {
+      "Skill": {
+        "name": "Freight Handling",
+        "attribute": "strength",
+        "type": "utility",
+        "description": "Covers: moving and transferring cargo within actual bodily and equipment capacity, including loading, stacking, transfer and safe lifts. Not: securing and balancing it, which is Rigging. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 138
+      }
+    }
   }
 }

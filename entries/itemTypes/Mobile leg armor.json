@@ -1,20 +1,29 @@
 {
   "Mobile leg armor": {
-    "name": "Mobile leg armor",
-    "description": "🟢 Uncommon · Lightweight leg protection designed for mobile combat — flexible panels, low-profile knee guards, and a fit that preserves running stride and lateral movement. [ Reinforced | Common | Corsair Cache, Korrvane ]",
-    "category": "Armor",
-    "slot": "legs",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 35
+    "id": "Mobile leg armor",
+    "components": {
+      "ItemDefinition": {
+        "name": "Mobile leg armor",
+        "description": "🟢 Uncommon · Lightweight leg protection designed for mobile combat — flexible panels, low-profile knee guards, and a fit that preserves running stride and lateral movement. [ Reinforced | Common | Corsair Cache, Korrvane ]",
+        "category": "Armor",
+        "slot": "legs",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 35
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 217
       }
-    ]
+    }
   }
 }

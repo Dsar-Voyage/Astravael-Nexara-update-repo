@@ -1,28 +1,36 @@
 {
   "Lava Rock Coast": {
-    "x": 20,
-    "y": -10,
-    "name": "Lava Rock Coast",
-    "basicInfo": "[Transit · Low] Lava rock forms the whole of the landward part, dark and low, meeting deep navy water along a line of broken stone that takes the swell without giving anything back. There is no sand and no growth. A worked road runs somewhere inland of the rock, and the stone between that road and the water crosses on foot easily enough while offering nothing against the wind. That road is The North Route, and northward the water opens into Open Ocean. Patches of the flow have set glassy and throw the light back in hard flat sheets that make the surface difficult to read from above.\n\nThe shore at Lava Rock Coast is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. Nothing crosses here on any schedule.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Lava Rock Coast",
+    "components": {
+      "Region": {
+        "x": 20,
+        "y": -10,
+        "name": "Lava Rock Coast",
+        "basicInfo": "[Transit · Low] Lava rock forms the whole of the landward part, dark and low, meeting deep navy water along a line of broken stone that takes the swell without giving anything back. There is no sand and no growth. A worked road runs somewhere inland of the rock, and the stone between that road and the water crosses on foot easily enough while offering nothing against the wind. That road is The North Route, and northward the water opens into Open Ocean. Patches of the flow have set glassy and throw the light back in hard flat sheets that make the surface difficult to read from above.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/db8038c0-cf68-4eff-938b-0c60dd978ea3.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d55af37e-bab7-44ce-840c-c73a57c74fbd.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The shore at Lava Rock Coast is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. Nothing crosses here on any schedule.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 160
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

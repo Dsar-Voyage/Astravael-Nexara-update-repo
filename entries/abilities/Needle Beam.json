@@ -1,24 +1,33 @@
 {
   "Needle Beam": {
-    "name": "Needle Beam",
-    "description": "Narrow your radiance into a sustained thread of light and heat that scorches, scores or slowly burns through a small point at a distance of clear sight.\n\nThe beam is a working tool as much as a weapon: it will cut thin sheet, sever a cord, char a mark or heat a bolt, given time and steadiness, but it does not bore through thick metal, stone or an armoured body, and anything opaque blocks it. Holding it steady on a moving target or while you move yourself is demanding, and the point of contact is visible to everyone.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Needle Beam",
+    "components": {
+      "Ability": {
+        "name": "Needle Beam",
+        "description": "Narrow your radiance into a sustained thread of light and heat that scorches, scores or slowly burns through a small point at a distance of clear sight.\n\nThe beam is a working tool as much as a weapon: it will cut thin sheet, sever a cord, char a mark or heat a bolt, given time and steadiness, but it does not bore through thick metal, stone or an armoured body, and anything opaque blocks it. Holding it steady on a moving target or while you move yourself is demanding, and the point of contact is visible to everyone.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Stellar light and radiance",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Stellar light and radiance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 302
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

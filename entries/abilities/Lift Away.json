@@ -1,24 +1,33 @@
 {
   "Lift Away": {
-    "name": "Lift Away",
-    "description": "Disengage upward from a ground threat in one motion of ordinary Starian flight, to a height beyond an arm or a blade.\n\nThis needs overhead space and works against one threat on the ground; a firearm still reaches you, and carrying a person or a load may keep you too low or too slow. It is an exit, not a position of advantage, and in an enclosed room it is only a hop.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Lift Away",
+    "components": {
+      "Ability": {
+        "name": "Lift Away",
+        "description": "Disengage upward from a ground threat in one motion of ordinary Starian flight, to a height beyond an arm or a blade.\n\nThis needs overhead space and works against one threat on the ground; a firearm still reaches you, and carrying a person or a load may keep you too low or too slow. It is an exit, not a position of advantage, and in an enclosed room it is only a hop.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Starian aerial engagement",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Starian aerial engagement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 603
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

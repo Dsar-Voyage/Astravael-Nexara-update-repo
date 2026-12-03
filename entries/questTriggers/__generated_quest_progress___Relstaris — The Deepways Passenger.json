@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Relstaris — The Deepways Passenger": {
+    "id": "__generated_quest_progress__/Relstaris — The Deepways Passenger",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Relstaris — The Deepways Passenger",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Kessa Ruun's run is over: the passenger has reached the handoff, been handed over, or been exposed, and the player has come back out of the Deepways with Kessa. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Relstaris — The Deepways Passenger"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
+  }
+}

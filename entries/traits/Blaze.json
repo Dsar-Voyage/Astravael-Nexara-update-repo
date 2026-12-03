@@ -1,43 +1,52 @@
 {
   "Blaze": {
-    "name": "Blaze",
-    "description": "an Elyri Attunement of Aethrys focused on defence and intensity. The Attunement that answers what happens when beings of living energy must fight. Small, disciplined, and treated with the respect given to a necessary capability.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Presence, +5 Escorting.",
-    "traitNarrativeEffects": "Blaze formative background means growing up within the Elyri Attunement of defence and martial intensity. The character understands controlled force, respects the weight of violence in a species that exists as living energy, and carries the discipline of those trained to protect. Present situations involving defence, escorting and the moral weight of fighting as an energy being. Explicit alternatives: presence; Tactics => [Creator culture] Blaze / presence / K161; presence; Concentration => [Creator culture] Blaze / presence / K011; awareness; Escorting => [Creator culture] Blaze / awareness / K160; awareness; Tactics => [Creator culture] Blaze / awareness / K161; awareness; Concentration => [Creator culture] Blaze / awareness / K011. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "resolve",
-        "modifier": 1
+    "id": "Blaze",
+    "components": {
+      "Trait": {
+        "name": "Blaze",
+        "description": "an Elyri Attunement of Aethrys focused on defence and intensity. The Attunement that answers what happens when beings of living energy must fight. Small, disciplined, and treated with the respect given to a necessary capability.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Presence, +5 Escorting.",
+        "traitNarrativeEffects": "Blaze formative background means growing up within the Elyri Attunement of defence and martial intensity. The character understands controlled force, respects the weight of violence in a species that exists as living energy, and carries the discipline of those trained to protect. Present situations involving defence, escorting and the moral weight of fighting as an energy being. Explicit alternatives: presence; Tactics => [Creator culture] Blaze / presence / K161; presence; Concentration => [Creator culture] Blaze / presence / K011; awareness; Escorting => [Creator culture] Blaze / awareness / K160; awareness; Tactics => [Creator culture] Blaze / awareness / K161; awareness; Concentration => [Creator culture] Blaze / awareness / K011. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "resolve",
+            "modifier": 1
+          },
+          {
+            "attribute": "presence",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Escorting",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Elyri — Aethrys"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "presence",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 725
       }
-    ],
-    "skills": [
-      {
-        "skill": "Escorting",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Elyri — Aethrys"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil"
-    ],
-    "requirements": []
+    }
   }
 }

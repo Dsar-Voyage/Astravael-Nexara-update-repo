@@ -1,20 +1,29 @@
 {
   "Reinforced fighting wraps": {
-    "name": "Reinforced fighting wraps",
-    "description": "⚪ Common · Combat-grade hand and wrist wraps with impact padding and reinforced knuckle coverage. Protect the hands during strikes while maintaining the grip flexibility grappling demands. [ Basic | Common | Fight-Day Market, Korrvane ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 3
+    "id": "Reinforced fighting wraps",
+    "components": {
+      "ItemDefinition": {
+        "name": "Reinforced fighting wraps",
+        "description": "⚪ Common · Combat-grade hand and wrist wraps with impact padding and reinforced knuckle coverage. Protect the hands during strikes while maintaining the grip flexibility grappling demands. [ Basic | Common | Fight-Day Market, Korrvane ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 188
       }
-    ]
+    }
   }
 }

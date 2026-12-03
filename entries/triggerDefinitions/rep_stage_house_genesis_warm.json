@@ -1,32 +1,41 @@
 {
   "rep_stage_house_genesis_warm": {
-    "name": "rep_stage_house_genesis_warm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.house_genesis",
-        "operator": "greaterThanOrEqual",
-        "value": 30
+    "id": "rep_stage_house_genesis_warm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_stage_house_genesis_warm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.house_genesis",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          },
+          {
+            "type": "read-number",
+            "key": "rep_stage.house_genesis_warm",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep_stage.house_genesis_warm",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "The player has built enough goodwill with House Genesis to be recognized as a friend. House Genesis members now volunteer information, offer help unprompted, and treat the player as someone worth investing in."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "rep_stage.house_genesis_warm",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 105
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep_stage.house_genesis_warm",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The player has built enough goodwill with House Genesis to be recognized as a friend. House Genesis members now volunteer information, offer help unprompted, and treat the player as someone worth investing in."
-      }
-    ]
+    }
   }
 }

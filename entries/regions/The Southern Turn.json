@@ -1,28 +1,36 @@
 {
   "The Southern Turn": {
-    "x": 8,
-    "y": -20,
-    "name": "The Southern Turn",
-    "basicInfo": "[Transit · Moderate] At the southern corner of the bright channel the water turns dark and the swells lengthen, taking on the character of the Open Ocean lying north and west. Light no longer skips off the surface as it does further up the strait. This is where easy navigation ends, and a crossing from here is something to be planned and provisioned rather than simply begun. Open Ocean holds the whole of the northern and western view from this corner, and the water carries into it without a line on the surface anywhere. Swells arrive long and deep and lift a low flier through a slow rise and fall with nothing sharp in it.\n\nThe Southern Turn offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Nothing here needs story evidence except the weather.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Southern Turn",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -20,
+        "name": "The Southern Turn",
+        "basicInfo": "[Transit · Moderate] At the southern corner of the bright channel the water turns dark and the swells lengthen, taking on the character of the Open Ocean lying north and west. Light no longer skips off the surface as it does further up the strait. This is where easy navigation ends, and a crossing from here is something to be planned and provisioned rather than simply begun. Open Ocean holds the whole of the northern and western view from this corner, and the water carries into it without a line on the surface anywhere. Swells arrive long and deep and lift a low flier through a slow rise and fall with nothing sharp in it.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d52cea63-a11a-4f15-9c85-f8e86f837e67.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a65397c7-992a-4dd5-8448-8cc50d208d05.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The Southern Turn offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Nothing here needs story evidence except the weather.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 306
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

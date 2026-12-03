@@ -1,9 +1,18 @@
 {
   "Butchery": {
-    "name": "Butchery",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: portioning and processing familiar food animals with suitable tools and known anatomy, including breaking down Korrin, Selka or Pelli carcasses. Not: preparing a carcass in the field, which is Field Dressing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Butchery",
+    "components": {
+      "Skill": {
+        "name": "Butchery",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: portioning and processing familiar food animals with suitable tools and known anatomy, including breaking down Korrin, Selka or Pelli carcasses. Not: preparing a carcass in the field, which is Field Dressing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
   }
 }

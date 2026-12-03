@@ -1,29 +1,38 @@
 {
   "Preserved Route": {
-    "name": "Preserved Route",
-    "description": "Route marks inscribed with preservation enchantment that resist weathering, magical interference, and physical damage. The combined working is harder to establish but lasts proportionally longer.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Preservation and conditioning",
-        "amount": 1
+    "id": "Preserved Route",
+    "components": {
+      "Ability": {
+        "name": "Preserved Route",
+        "description": "Route marks inscribed with preservation enchantment that resist weathering, magical interference, and physical damage. The combined working is harder to establish but lasts proportionally longer.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Preservation and conditioning",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Preservation",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Route Marking",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Preservation",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Route Marking",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 276
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

@@ -1,37 +1,46 @@
 {
   "discover_region_dustfall_core": {
-    "name": "discover_region_dustfall_core",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-region",
-        "operator": "equals",
-        "value": "Dustfall Core"
+    "id": "discover_region_dustfall_core",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_region_dustfall_core",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-region",
+            "operator": "equals",
+            "value": "Dustfall Core"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.discover_region_dustfall_core",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Dustfall Core",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "The player has entered Dustfall Core for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Dustfall."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.discover_region_dustfall_core",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_region_dustfall_core",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 203
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Dustfall Core",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has entered Dustfall Core for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Dustfall."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_region_dustfall_core",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

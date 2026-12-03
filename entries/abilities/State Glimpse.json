@@ -1,20 +1,29 @@
 {
   "State Glimpse": {
-    "name": "State Glimpse",
-    "description": "Perceive a supported operational state of an engaged compatible machine.\n\nThis track selects awareness, not remote command. No authorization, secret data, universal compatibility or automatic repair. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Machine-state awareness",
-        "amount": 1
+    "id": "State Glimpse",
+    "components": {
+      "Ability": {
+        "name": "State Glimpse",
+        "description": "Perceive a supported operational state of an engaged compatible machine.\n\nThis track selects awareness, not remote command. No authorization, secret data, universal compatibility or automatic repair. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Machine-state awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 56
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

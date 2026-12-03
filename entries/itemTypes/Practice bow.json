@@ -1,15 +1,24 @@
 {
   "Practice bow": {
-    "name": "Practice bow",
-    "description": "⚪ Common · A low-draw training bow used in recreational and introductory archery. Safe enough for supervised practice, underpowered for hunting or combat. [ Training | Common | Academy issue ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 3
+    "id": "Practice bow",
+    "components": {
+      "ItemDefinition": {
+        "name": "Practice bow",
+        "description": "⚪ Common · A low-draw training bow used in recreational and introductory archery. Safe enough for supervised practice, underpowered for hunting or combat. [ Training | Common | Academy issue ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 179
       }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Moving Gap": {
-    "name": "Moving Gap",
-    "description": "Perceive routes through moving obstacles, crowds, traffic or drifting debris, sensing where a gap is opening and how long it will stay open.\n\nEarlier perception mapped fixed structure; this tier reads the arrangement as it changes and anticipates the next opening from present movement. It is not foresight: an obstacle that changes direction without warning closes a gap the user was counting on, and anything the user cannot sense is not in the picture. It holds a picture for the user's own movement or one companion's, not a formation, and its reach is the practised range. Reading a fast crowd for long is tiring.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Spatial line and route perception",
-        "amount": 1
+    "id": "Moving Gap",
+    "components": {
+      "Ability": {
+        "name": "Moving Gap",
+        "description": "Perceive routes through moving obstacles, crowds, traffic or drifting debris, sensing where a gap is opening and how long it will stay open.\n\nEarlier perception mapped fixed structure; this tier reads the arrangement as it changes and anticipates the next opening from present movement. It is not foresight: an obstacle that changes direction without warning closes a gap the user was counting on, and anything the user cannot sense is not in the picture. It holds a picture for the user's own movement or one companion's, not a formation, and its reach is the practised range. Reading a fast crowd for long is tiring.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Spatial line and route perception",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "characterLevel",
+            "amount": 8
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "characterLevel",
-        "amount": 8
+      "Template": {},
+      "Order": {
+        "order": 362
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

@@ -1,39 +1,48 @@
 {
   "Crisis Vigil": {
-    "name": "Crisis Vigil",
-    "description": "Sustain regulation support for one or two people through a long crisis — hours of shock, withdrawal, grief or breakdown — while reading through any mask they hold up.\n\nThe pinnacle is endurance and depth: the user sits with a person through the whole arc of a crisis, keeps them from the edge again and again, and can tell a genuine easing from a performed one. It continues while the user does other work and while tired or hurt. It remains support: the person keeps every choice, no thought is read, no memory touched, no decision made for them, and there is no diagnosis or cure. Overreach shows as the user carrying the other's state in their own body.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Crisis Vigil",
+    "components": {
+      "Ability": {
+        "name": "Crisis Vigil",
+        "description": "Sustain regulation support for one or two people through a long crisis — hours of shock, withdrawal, grief or breakdown — while reading through any mask they hold up.\n\nThe pinnacle is endurance and depth: the user sits with a person through the whole arc of a crisis, keeps them from the edge again and again, and can tell a genuine easing from a performed one. It continues while the user does other work and while tired or hurt. It remains support: the person keeps every choice, no thought is read, no memory touched, no decision made for them, and there is no diagnosis or cure. Overreach shows as the user carrying the other's state in their own body.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Emotional perception and regulation",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Restraint Under Provocation",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "M5OIqgwG",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Emotional perception and regulation",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Restraint Under Provocation",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Counseling",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 408
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

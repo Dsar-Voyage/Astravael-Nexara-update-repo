@@ -1,29 +1,38 @@
 {
   "Safe Breach": {
-    "name": "Safe Breach",
-    "description": "Direct exactly where and how a structure should be cut, struck or breached so that it gives way only where intended, opening a rescue path or dropping a wall without bringing down the rest.\n\nThe growth is from perceiving weakness to guiding intervention through it. The user reads the load paths under contact and names the cut line, the strike point and the order of work for whoever holds the tools. The breach is still made by real tools and effort; the expression supplies the plan, not the force. A structure with no safe line has none, and the plan is only as good as what can be read. Loads that shift once cutting begins still surprise.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Material stress and integrity",
-        "amount": 1
+    "id": "Safe Breach",
+    "components": {
+      "Ability": {
+        "name": "Safe Breach",
+        "description": "Direct exactly where and how a structure should be cut, struck or breached so that it gives way only where intended, opening a rescue path or dropping a wall without bringing down the rest.\n\nThe growth is from perceiving weakness to guiding intervention through it. The user reads the load paths under contact and names the cut line, the strike point and the order of work for whoever holds the tools. The breach is still made by real tools and effort; the expression supplies the plan, not the force. A structure with no safe line has none, and the plan is only as good as what can be read. Loads that shift once cutting begins still surprise.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Material stress and integrity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 383
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

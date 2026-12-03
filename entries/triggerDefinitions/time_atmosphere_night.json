@@ -1,32 +1,41 @@
 {
   "time_atmosphere_night": {
-    "name": "time_atmosphere_night",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Nn]ight|[Mm]idnight|[Dd]usk|[Ee]vening|[Ss]tars|[Dd]arkness"
+    "id": "time_atmosphere_night",
+    "components": {
+      "TriggerDefinition": {
+        "name": "time_atmosphere_night",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Nn]ight|[Mm]idnight|[Dd]usk|[Ee]vening|[Ss]tars|[Dd]arkness"
+          },
+          {
+            "type": "story",
+            "query": "It is nighttime in the game world — darkness has fallen, stars or artificial lights are the main illumination, and daytime activity has ceased"
+          },
+          {
+            "type": "story",
+            "query": "The game world has transitioned to nighttime — darkness, changed activity patterns, different atmosphere"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Night falls on the current location. The character of the place changes — different people, different sounds, different rules. Night reveals what day hides: the Bent Halo's operations, Korrvane's unsanctioned fights, Quilrath's curfew patrols, Dustfall's bonfire gatherings."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "It is nighttime in the game world — darkness has fallen, stars or artificial lights are the main illumination, and daytime activity has ceased"
-      },
-      {
-        "type": "story",
-        "query": "The game world has transitioned to nighttime — darkness, changed activity patterns, different atmosphere"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 356
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Night falls on the current location. The character of the place changes — different people, different sounds, different rules. Night reveals what day hides: the Bent Halo's operations, Korrvane's unsanctioned fights, Quilrath's curfew patrols, Dustfall's bonfire gatherings."
-      }
-    ]
+    }
   }
 }

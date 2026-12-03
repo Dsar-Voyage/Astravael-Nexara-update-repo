@@ -1,42 +1,46 @@
 {
   "quest_done_helvyra_three_signed_records": {
-    "name": "quest_done_helvyra_three_signed_records",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Helvyra — Three Signed Records"
+    "id": "quest_done_helvyra_three_signed_records",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_helvyra_three_signed_records",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Helvyra — Three Signed Records"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.helvyra",
+            "operator": "add",
+            "value": 6
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_corsair",
+            "value": 2,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The Varriko Ledger Hall holds the finding and Dren Varriko cites it with his usual lack of expression. Sereth remembers whether the player's work supported or spoiled her fraud theory. Tavren Corsair remembers who took his manifest reading seriously. The wider forger question is no nearer an answer than before."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 560
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 350
-      },
-      {
-        "type": "write-number",
-        "key": "city.helvyra",
-        "operator": "add",
-        "value": 6
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_corsair",
-        "operator": "add",
-        "value": 2
-      },
-      {
-        "type": "story",
-        "instruction": "The Varriko Ledger Hall holds the finding and Dren Varriko cites it with his usual lack of expression. Sereth remembers whether the player's work supported or spoiled her fraud theory. Tavren Corsair remembers who took his manifest reading seriously. The wider forger question is no nearer an answer than before."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

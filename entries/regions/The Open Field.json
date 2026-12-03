@@ -1,28 +1,36 @@
 {
   "The Open Field": {
-    "x": 7,
-    "y": -4,
-    "name": "The Open Field",
-    "basicInfo": "[Transit · Moderate] Unbroken open water, bright blue and lightly worked, with no coast in frame although the cliffs of the Verdant Coast lie somewhere south of it. The swell is long and even. The working of the surface is fine enough that it breaks the glare into countless separate points rather than one sheet. There is no cloud to speak of and the glare off the surface is considerable through the middle of the day. Light carries a long way down into the blue and the colour holds strong to the limit of what returns. Fliers use the set of the swell as a wind check and otherwise have nothing to read.\n\nOpen water with no landing under The Open Field: a flier who loses a heading here has only the sun to correct it. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Open Field",
+    "components": {
+      "Region": {
+        "x": 7,
+        "y": -4,
+        "name": "The Open Field",
+        "basicInfo": "[Transit · Moderate] Unbroken open water, bright blue and lightly worked, with no coast in frame although the cliffs of the Verdant Coast lie somewhere south of it. The swell is long and even. The working of the surface is fine enough that it breaks the glare into countless separate points rather than one sheet. There is no cloud to speak of and the glare off the surface is considerable through the middle of the day. Light carries a long way down into the blue and the colour holds strong to the limit of what returns. Fliers use the set of the swell as a wind check and otherwise have nothing to read.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4cfa86b2-0ffa-4e46-a521-1004dd07bbdb.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/995d1c3b-057e-4ec7-b864-0f792002a7f1.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Open water with no landing under The Open Field: a flier who loses a heading here has only the sun to correct it. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 62
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

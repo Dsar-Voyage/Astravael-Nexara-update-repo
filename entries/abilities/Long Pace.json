@@ -1,24 +1,33 @@
 {
   "Long Pace": {
-    "name": "Long Pace",
-    "description": "Set and hold a travelling pace for hours that untrained companions cannot match, over road, stair or broken ground, while still able to speak, navigate and fight at the end of it.\n\nThe pace is the body's, sustained by conditioning and fed by food, water and eventual rest; it does not lift others to it, and a companion who falls behind is behind. Injury, altitude and cold cut it short honestly. It spends reserves that repay in recovery time, not for free.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Long Pace",
+    "components": {
+      "Ability": {
+        "name": "Long Pace",
+        "description": "Set and hold a travelling pace for hours that untrained companions cannot match, over road, stair or broken ground, while still able to speak, navigate and fight at the end of it.\n\nThe pace is the body's, sustained by conditioning and fed by food, water and eventual rest; it does not lift others to it, and a companion who falls behind is behind. Injury, altitude and cold cut it short honestly. It spends reserves that repay in recovery time, not for free.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Running",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Running",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 546
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

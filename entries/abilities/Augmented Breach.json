@@ -1,29 +1,38 @@
 {
   "Augmented Breach": {
-    "name": "Augmented Breach",
-    "description": "Use augments you actually have to force a door, barrier or grip that would stop an unaugmented body. It is only as strong as the real augment, which can fail or overheat.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Augmented Breach",
+    "components": {
+      "Ability": {
+        "name": "Augmented Breach",
+        "description": "Use augments you actually have to force a door, barrier or grip that would stop an unaugmented body. It is only as strong as the real augment, which can fail or overheat.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Vanguard breach practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Augmentation",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Vanguard breach practice",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Augmentation",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 793
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

@@ -1,9 +1,18 @@
 {
   "Provisioning": {
-    "name": "Provisioning",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: planning compatible travel supplies against actual needs, duration and uncertainty, including food, water, fuel, spares and rationing. Not: moving the supplies, which is Logistics. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Provisioning",
+    "components": {
+      "Skill": {
+        "name": "Provisioning",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: planning compatible travel supplies against actual needs, duration and uncertainty, including food, water, fuel, spares and rationing. Not: moving the supplies, which is Logistics. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 139
+      }
+    }
   }
 }

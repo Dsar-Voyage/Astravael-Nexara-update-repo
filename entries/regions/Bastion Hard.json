@@ -1,31 +1,39 @@
 {
   "Bastion Hard": {
-    "x": 16,
-    "y": -7,
-    "name": "Bastion Hard",
-    "basicInfo": "[Lv 4-33 · High] Hard standing dominates: dark composite laid flat over a wide area and ruled with painted lanes and bays. Balrath Bastion Barracks holds the built portion, long low ranges set parallel with vehicle aprons between them. Perimeter lighting is red and fixed at ankle height along the edges of the surfacing. The composite is laid in large squared plates with sealed joints, and the lane paint has been renewed over older marking that still shows through it. Nothing on the open surfacing breaks the wind, which crosses it steadily. Part of Quilrath.\n\nThe next transport roster Lurani is asked to sign will show whether her questions have stopped.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Bastion Hard",
+    "components": {
+      "Region": {
+        "x": 16,
+        "y": -7,
+        "name": "Bastion Hard",
+        "basicInfo": "[Lv 4-33 · High] Hard standing dominates: dark composite laid flat over a wide area and ruled with painted lanes and bays. Balrath Bastion Barracks holds the built portion, long low ranges set parallel with vehicle aprons between them. Perimeter lighting is red and fixed at ankle height along the edges of the surfacing. The composite is laid in large squared plates with sealed joints, and the lane paint has been renewed over older marking that still shows through it. Nothing on the open surfacing breaks the wind, which crosses it steadily. Part of Quilrath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e3ab8382-367b-445f-8b67-07c3edfa9500.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/57f1d5ab-887d-4fbb-874b-e31109ea9b47.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 4,
+          "max": 33
+        },
+        "factions": [
+          "House Dravon",
+          "House Balrath"
+        ],
+        "hiddenInfo": "Everything that makes Quilrath a cage is manufactured in the Balrath Bastion Barracks, which means everything that makes it a cage can be reached here. Gate lockdowns, rank-gate behaviour and surveillance coverage are set from the Inner Wall Control Yards, and one act of sabotage in the Gateworks changes what the Inner Compliance Gate will accept. The Labor Transit Systems Office moves classified conquered-house populations out to the Camp Belt, and the engineers who route those transports know what their work supplies; Lurani Balrath has begun asking about it, which Sennar and Durvan Balrath have noticed. In the Prototype Gate Lab, Namar Balrath's admiration for the Contair technology he is meant to replace shades into illegal study of captured equipment, and it adds no gate. The next transport roster Lurani is asked to sign will show whether her questions have stopped.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 110
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 4,
-      "max": 33
-    },
-    "factions": [
-      "House Dravon",
-      "House Balrath"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

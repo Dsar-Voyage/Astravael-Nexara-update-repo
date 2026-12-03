@@ -1,34 +1,43 @@
 {
   "Redundancy Is Morality": {
-    "name": "Redundancy Is Morality",
-    "description": "Fight with every layer you carry, each covering the failure of another, so no single failure ends you. This is Zencadian hull combat at its height and may be named as such. Strip the equipment and a tall, clever, fragile person remains.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Redundancy Is Morality",
+    "components": {
+      "Ability": {
+        "name": "Redundancy Is Morality",
+        "description": "Fight with every layer you carry, each covering the failure of another, so no single failure ends you. This is Zencadian hull combat at its height and may be named as such. Strip the equipment and a tall, clever, fragile person remains.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Zencadian hull combat",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Group Combat Awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Drone Coordination",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Zencadian hull combat",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Group Combat Awareness",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Drone Coordination",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 833
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

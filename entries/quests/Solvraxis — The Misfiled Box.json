@@ -1,0 +1,26 @@
+{
+  "Solvraxis — The Misfiled Box": {
+    "id": "Solvraxis — The Misfiled Box",
+    "components": {
+      "Quest": {
+        "name": "Solvraxis — The Misfiled Box",
+        "questSource": "Ravello Archive House",
+        "questStatement": "Ravello Archive House has a box of records shelved under the wrong family for who knows how long, and an archivist needs a careful pair of hands to sort, catalogue and reshelve it before the reading room opens.",
+        "mainObjective": "Sort and catalogue the misfiled box at Ravello Archive House and get every record back where it belongs.",
+        "detailType": "detailed",
+        "questLocation": "Ravello Archive House",
+        "questDesignBrief": "A short, repeatable archive job and deliberately desk work: reading old hands, matching entries to the catalogue, finding where each record belongs and noting what is damaged or missing. One record in the box is odd, a page in the wrong family's hand or a note in a margin; the player can flag it, and it stays a curiosity, not a new canon secret. Pays: the archivist pays 80 Credits on completion, paid once in the turn the quest completes.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The misfiled box is sorted, catalogued and reshelved at Ravello Archive House, any odd record is flagged to the archivist, and the archivist has paid the player. An attempt, promise or partial result does not count."
+        },
+        "conclusive": false,
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
+      }
+    }
+  }
+}

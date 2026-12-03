@@ -1,9 +1,18 @@
 {
   "Procurement": {
-    "name": "Procurement",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: arranging suitable purchases or requisitions within an actual budget and mandate, including specifications, quotes, suppliers and delivery terms. Not: haggling the price face to face, which is Bargaining. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Procurement",
+    "components": {
+      "Skill": {
+        "name": "Procurement",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: arranging suitable purchases or requisitions within an actual budget and mandate, including specifications, quotes, suppliers and delivery terms. Not: haggling the price face to face, which is Bargaining. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 128
+      }
+    }
   }
 }

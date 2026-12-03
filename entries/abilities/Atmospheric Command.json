@@ -1,24 +1,33 @@
 {
   "Atmospheric Command": {
-    "name": "Atmospheric Command",
-    "description": "Redirect air currents, build or collapse pressure zones, and sustain wind patterns within the local area. Effective outdoors and in large spaces; walls and structures constrain the expression.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Air currents and pressure",
-        "amount": 1
+    "id": "Atmospheric Command",
+    "components": {
+      "Ability": {
+        "name": "Atmospheric Command",
+        "description": "Redirect air currents, build or collapse pressure zones, and sustain wind patterns within the local area. Effective outdoors and in large spaces; walls and structures constrain the expression.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Air currents and pressure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 216
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

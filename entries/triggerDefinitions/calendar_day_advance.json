@@ -1,37 +1,30 @@
 {
   "calendar_day_advance": {
-    "name": "calendar_day_advance",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Mm]orning|[Dd]awn|[Ss]unrise|[Dd]aybreak|[Ww]akes?\\b|[Ww]oke|[Ss]lept|[Nn]ext day"
+    "id": "calendar_day_advance",
+    "components": {
+      "TriggerDefinition": {
+        "name": "calendar_day_advance",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[\\s\\S]*"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function(){const ƒ=check,Ɠ=storage,Ɣ=Math,ƕ=RegExp,Ɩ=JSON,Ɨ=Number;const t=Ɨ(ƒ({type:'game-tick'}))||0;const Ă=key=>Ɨ(ƒ({type:'read-number',key}))||0;const Ɛ=Ɣ.max(0,Ɣ.trunc(Ă('calendar.day')));const Ƒ=Ɣ.min(9,Ɣ.max(0,Ɣ.trunc(Ă('calendar.band'))));const c=Ɩ.parse(Ɠ.nxClock||'{}');const Ĉ=['07:00','09:00','11:00','12:00','14:00','16:00','18:00','20:00','22:00','00:00'];const ĉ=s=>{const m=s.match(/^(\\d{1,2}):(\\d{2})(?:\\s*([ap])\\.?m\\.?)?$/i);if(!m||+m[2]>59||+m[1]>23||m[3]&&(+m[1]<1||+m[1]>12))return'';const h=m[3]?+m[1]%12+(/^p/i.test(m[3])?12:0):+m[1];return String(h).padStart(2,'0')+':'+m[2];};const ă=['Brightrise','Highfire','Longburn','Ashfall','Dimcycle','Deephold','Ironbreak','Greenward'];const Ą=c.offset||12;const ą=d=>[Ɣ.floor((d+Ą-1)/400)+1,Ɣ.floor((d+Ą-1)/50)%8,Ɣ.floor(((d+Ą-1)%50)/10)+1,((d+Ą-1)%10)+1];const Ŝ={a:1,an:1,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,fourteen:14,fifteen:15,twenty:20,thirty:30,sixty:60};const Ć='(\\\\d{1,3}|'+Object.keys(Ŝ).join('|')+')\\\\s+(days?|nights?|tendays?|weeks?|fortnights?)';const ć=(n,u)=>Ɣ.min(60,(Ŝ[n]||Ɨ(n)||0)*(/fortnight/.test(u)?20:/week|tenday/.test(u)?10:1));const Ċ=(s,Ď)=>{if(/^\\d/.test(s)){const ŝ=ĉ(s);if(!ŝ)return null;const h=+ŝ.slice(0,2);return h<4?9:[8,10,12,13,15,17,19,21,24].findIndex(ƃ=>h<ƃ);}const Ř=['dawn|early morning','mid morning|morning','late morning','midday|noon|lunch','early afternoon|afternoon','late afternoon','early evening|dusk|sunset|evening','late evening','night','late night|midnight'].findIndex(ŉ=>ŉ.split('|').includes(s.toLowerCase()));return Ř<0?Ď:Ř;};const Č=id=>id&&ƒ({type:'narrative-event-status',eventId:id});const ƀ=[],r=Ɩ.parse(Ɠ.nxBracket||'{}');const day=ą(Ɛ)[3],Ŗ=Ɣ.floor((Ɛ+Ą-1)/10);const ř=Ă('arena.stage'),Ś=Ă('arena.round');const Ş='Korrvane — The Qualifier';const ŗ=(Ŧ,Ź='accepted')=>ƒ({type:'quest-status',questId:Ŧ,operator:'equals',value:Ź});const ş=(...Ľ)=>ƀ.push(Ľ);const ś=Ś<2?7:Ś<4?8:9,Ĵ=ś===9;if(ř===2&&(r.cycle??Ŗ)===Ŗ&&ś>=day&&ŗ('Korrvane — The Main Bracket'))ş(Ɛ+ś-day,'main:'+Ŗ+':'+ś,Ĵ?'Weekly Final':'Main Bracket',Ĵ?'weekly_final':'');if(ř===1&&r.cycle===Ŗ&&r.qualifier>=Ɛ&&r.qualifier<=Ɛ+6-day&&!(ƒ({type:'quests-completed'})||[]).includes(Ş)&&(ŗ(Ş)||r.booked!=null&&!['rejected','abandoned','completed'].some(v=>ŗ(Ş,v))))ş(r.qualifier,'qualifier:'+Ŗ,'The Qualifier','');const Ļ=Ɩ.parse(Ɠ.nxEvents||'{}').appointment;if(Ļ&&Ļ.day>=Ɛ&&Ļ.day<=Ɛ+60)ş(Ļ.day,Ļ.key,Ļ.title,Ļ.event);const ċ=['weekly_final','genesis_ladder_attempt',...ƀ.filter(a=>a[0]===Ɛ).map(a=>a[3])].some(id=>Č(id)==='active');const č=(ŧ,Ũ,Ɓ)=>{return ƀ.filter(a=>a[0]>=ŧ&&a[0]<=Ũ&&a[1]!==Ɓ&&!c.released?.includes(a[1])).sort((a,b)=>a[0]-b[0])[0];};const ā=ƒ({type:'action-text'});const Ā=String(Array.isArray(ā)?ā.at(-1)||'':ā||'').trim().replace(/^(?!(?:i|we)\\b)[\\p{L}\\p{M} .'’-]{1,80}:[ \\t]+/iu,'');const Ţ=(m,Ƃ)=>{if(!m)return null;const y=m[1]?+m[1]:ą(Ƃ)[0];const si=ă.findIndex(n=>n.toLowerCase()===String(m[2]).toLowerCase());if(!Ɨ.isSafeInteger(y)||y<1||y>10000||si<0)return null;return(y-1)*400+si*50+(+m[3]-1)*10+(+m[4])-Ą;};const ŕ=/^(?:(?:i|we)\\s+(?:want to\\s+)?|(?:please|let['’]s)\\s+)?(?:skip|wait(?! here\\b)|fast.forward)\\b|^until tomorrow\\b/i.test(Ā);const Ď=č(Ɛ,Ɛ);const ž=c.pending;const ď=!ŕ&&ž?.d>Ɛ&&t-ž.tick<12&&!Ď&&(!ċ||t-c.liveRefused>=12);const œ=!ŕ&&!ď&&!/[?\"“]|^(if|when|maybe)\\b|\\b(nap|don['’]t|do not|not yet)\\b/i.test(Ā);const Đ=œ&&/(?:^|[.;,]\\s+|\\n|\\band\\s+)(?:(?:then|i|we|please)\\s+)*(?:(sleep|fall asleep|go to (?:bed|sleep)|turn in|call it a night)|rest|keep watch|stay awake)\\b.*/i.exec(Ā);const đ=Đ?.[1]&&/for the full night\\b/i.test(Đ[0])||œ&&/^(?:the )?next morning(?:[,.]|$)/i.test(Ā)||!!Đ&&/\\bsleep[.!]?$|\\b(through the night|overnight|until (the next |tomorrow )?(morning|dawn)|for the night)\\b/i.test(Đ[0]);if(!ƒ({type:'read-boolean',key:'nx.clock.ready'})||c.tx?.tick===t||c.cue?.tick===t){skip=true;return;}const Ō=!/[\"“]/.test(Ā)&&/^((i|we) )?(travel|ride|drive|walk|sail|fly|hike)\\b/i.test(Ā);const Ĺ=ŕ&&Ā.match(new ƕ('(?:Year (\\\\d+),? )?('+ă.join('|')+')\\\\s+tenday\\\\s+([1-5])\\\\s+day\\\\s+(10|[1-9])\\\\b','i'));const ł=(ŕ?Ā:Ō?Ā.split(/[.;!?]|\\band\\b/i,1)[0]:'').toLowerCase().match(new ƕ((ŕ?'\\\\b':'\\\\b(?:for|over)\\\\s+')+Ć+'\\\\b'));const Ń=ŕ&&(+Ā.match(/\\bday\\s+(10|[1-9])\\b/i)?.[1]||(/\\bmarket day\\b/i.test(Ā)?9:/\\brest day\\b/i.test(Ā)?10:0));const Ņ=ŕ&&/\\b(weekly (bracket )?final|genesis ladder|great reckoning|first barge|grand bracket)\\b/i.exec(Ā)?.[0].toLowerCase();const Ē=(ď?ž.time:ŕ?Ā.match(/\\b(\\d{1,2}:\\d{2}(\\s*[ap]\\.?m\\.?)?|(early |late |mid )?(morning|afternoon|evening|night)|dusk|sunset|noon|midnight|dawn)\\b/i)?.[0]:đ&&Ā.match(/\\bat ((?:0\\d|1[01]):[0-5]\\d) the next morning\\b/i)?.[1])||'';const ē=ď?ž.b:Ċ(Ē,null);const ń=/\\bafter\\b/i.test(Ā);const yd=(Ɛ+Ą-1)%400+1;const Ĕ=ą(Ɛ)[3];const ĺ=Ņ&&ƀ.find(a=>a[2].toLowerCase().includes(Ņ));const ņ=Ă('nx.civic.reopening')-1;const Ė=!Ņ?null:ĺ?ĺ[0]-Ɛ:Ņ.startsWith('weekly')?(19-Ĕ)%10:Ņ.startsWith('grand')?(499-yd)%400:Ņ==='great reckoning'?(ń?400-yd:Ɣ.max(0,391-yd)):Ņ==='first barge'&&ņ>=Ɛ?ņ-Ɛ:null;let Ę=ď?ž.d:đ?Ɛ+1:Ĺ?Ţ(Ĺ,Ɛ):Ń?Ɛ+(Ń-Ĕ+10)%10:Ė!==null?Ɛ+Ė+(ń?1:0):ŕ&&/\\btomorrow\\b/i.test(Ā)?Ɛ+1:ł?Ɛ+ć(ł[1],ł[2]):null;const ė=Ę!==null||ē!==null;Ę=Ɣ.max(Ɛ,Ɣ.min(Ɛ+60,Ę??Ɛ));const ĕ=c.released||[];c.released=ĕ.filter(id=>ƀ.some(a=>a[1]===id));const ę=Ę>Ɛ||ē!==null&&ē!==Ƒ;let Ŋ=ę?č(Ɛ,Ę):null;let Ě='';const ţ=ċ&&!(t-c.liveRefused>=12);if(ţ&&ę){c.liveRefused??=t;Ŋ=[Ɛ,'live',''];Ě='live';}else if(Ŋ&&Ŋ[0]===Ɛ){if(c.refused?.id!==Ŋ[1])c.refused={id:Ŋ[1],count:0};const Š=ń?0:Č(Ŋ[3])==='stopped'?1:2;if(!đ&&!Ŋ[1].startsWith('qualifier:')&&c.refused.count++>=Š){c.released=[...c.released,Ŋ[1]].slice(-8);Ŋ=č(Ɛ,Ę,Ŋ[1]);}}if(!ċ)delete c.liveRefused;if(Ŋ)Ě=Ě||(Ŋ[0]===Ɛ?'hold':'landing');const d=Ŋ?Ŋ[0]:Ę;const ě=ė||ċ||Ď||c.practice?0:(c.quiet||0)+1;const b=Ŋ?(d===Ɛ?Ƒ:0):(ē??(d!==Ɛ?0:ě>=4&&Ƒ<6?Ƒ+1:Ƒ));const ŉ=(d,hh)=>{const v=ą(d);return'Year '+v[0]+', '+ă[v[1]]+' tenday '+v[2]+' day '+v[3]+' — '+hh;};const Ġ=(d,hh,n)=>{const m=+hh.slice(0,2)*60+ +hh.slice(3)+n;const Ÿ=Ź=>('0'+Ź).slice(-2);return[d+Ɣ.floor(m/1440),Ÿ(Ɣ.floor(m/60)%24)+':'+Ÿ(m%60)];};const ż=c.tick===t-1&&c.pos;const[ĵ,ň]=ż?.[0]?ż:[ƒ({type:'party-location'}),ƒ({type:'party-area'})];const Ķ=Ɩ.parse(Ɠ.nxTravelCity||'{}'),ŭ=Ɠ.nxTravelLabels||{};const Ŷ=ŷ=>new ƕ(ŷ||'(?!)','i');const į=Ā.replace(Ŷ(Ɠ.nxTravelLead),'');const š=!ė&&!Đ&&!Ŷ(Ɠ.nxTravelHold).test(į)&&Ŷ(Ɠ.nxTravelMove).exec(į);const ő=(š?į.slice(š[0].length):į).toLowerCase().replace(/^.*?\\b(?:to|for)\\s+/,'').split(/[.;]/)[0];const Œ=š&&ő===`${ĵ}, ${ň}`.toLowerCase();const ź=ő.split(', to ').at(-1).replace(/^korrvane city, (?=.*,)/,'').replace(/^(?:the )?([^,]+) in ([^,]+)(?:,.*)?$/,'$2, $1');const ĸ=š&&Object.keys(Ķ).find(n=>(n!==ĵ||ź===c.walk?.[0]&&/\\bfrom /i.test(į))&&ź.split(',')[0].includes(n.toLowerCase()));const Ž=Ķ[ĵ]??(ż&&ĸ===c.retry?Ķ[ĸ]:undefined);const ŧ=Ž??ŭ[ĵ?.toLowerCase()],Ũ=Ķ[ĸ]||ŭ[ő.split(',')[0].trim()];const ũ=Ŷ(Ɠ.nxTravelFoot).test(į);const Ū=š&&ŧ&&(Ũ?Ũ!==ŧ:/\\b(hauler|overland|open.country)\\b/i.test(į));const Ŵ=ũ&&ĸ&&(!ŧ||ŧ===Ũ)&&ź===c.walk?.[0]?c.walk[1]:0;const Ų=ũ&&ĸ&&(ŧ===Ũ||Ŵ)&&ź;const Ż='Helvyra Lunar Gate Hub';const ġ=!š?null:Œ||Ŷ(Ɠ.nxTravelGate).test(į)||ĵ===Ż&&Ŷ(Ɠ.nxTravelQueue).test(į)?0:/\\bgate arch\\b.*\\bstep through\\b/i.test(į)?null:ĸ===Ż&&Ū?null:Ū?(ũ?90:60):Ŵ?60-Ŵ:!Ž||ĸ&&Ķ[ĸ]!==ŧ?null:ũ?60:Ŷ(Ɠ.nxTravelPowered).test(į)?15:null;const ť=Ŷ(Ɠ.nxTravelStay).test(Ā);const Ĝ=c.d===Ɛ&&c.hh||Ĉ[Ƒ];const hh=ť?Ĝ:(!Ŋ&&ĉ(Ē))||(d!==Ɛ||b>Ċ(Ĝ,Ƒ)?Ĉ[b]:Ĝ);const ĝ=ġ!==null;const[Ğ,ğ]=Ġ(Ɛ,Ĝ,ġ??0);const Ģ=ŉ(ĝ?Ğ:d,ĝ?ğ:hh);const Ť=d>Ɛ?d-Ɛ+(d-Ɛ===1?' day passes.':' days pass.'):'';const Ŕ=!!Đ?.[1]&&!ė&&!ċ&&!Ď;const ģ=Œ?'Already at the destination. Continue there.':ġ>0?(Ɠ.nxTravelNote||'')+'Stop baseline: '+ŉ(Ɛ,Ĝ)+\"\\nFull arrival:\\n\"+'This leg took N minutes.'.replace('N',ġ):Ŋ?'Appointment stop: '+Ŋ[2]:Ŕ?'If night passes: '+ŉ(Ɛ+1,Ĉ[0]):'';const ŋ='Civic Clock Note: '+(ġ>0?\"Follow native landing.\\n\":\"copy final line exactly. Never invent a time.\\n\")+[Ť,ģ,Ģ].filter(Boolean).join('\\n');log(ŋ);effects.push({type:'story',instruction:String(ŋ).slice(0,900)});const Ĥ={tick:t,d,b:Ċ(hh,b),hh,stamp:Ģ};if(!ť)c.quiet=ě%4;if(ė){c.tx={...Ĥ,base:Ɛ,baseBand:Ƒ,reason:Ě,overnight:đ,locked:ŕ||ď,rollbackReleased:ĕ};c.pending=Ŋ&&Ę>d&&!đ?{d:Ę,b:ē,time:Ē,tick:ď?ž.tick:t}:null;}else c.cue=ĝ?{tick:t,leg:[ġ,Ĝ,ĵ,ň,ĸ,ŧ,Ũ,ũ,Ų]}:{...Ĥ,canWake:Ŕ};Ɠ.nxClock=Ɩ.stringify(c);if(ė)effects.push({type:'write-number',key:'nx.clock.stop_tick',operator:'set',value:Ŋ?t:-1});})();",
+        "phase": "planning"
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "query": "A new day has begun for the party: they wake, dawn breaks, or the story moves to the next morning"
+      "Template": {},
+      "Order": {
+        "order": 0
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "calendar.day",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "day.offers",
-        "operator": "set",
-        "value": 0
-      }
-    ],
-    "script": "const _t=Number(check({type:'game-tick'}))||0;const _B=Number(check({type:'read-number',key:'calendar.day'}))||0;storage.dayAdvanceTick=_t;storage.dayBase=_B;storage.dayBaseTick=_t;const _d=_B+1+12;const _N=['Brightrise','Highfire','Longburn','Ashfall','Dimcycle','Deephold','Ironbreak','Greenward'];const _s=Math.floor((_d-1)/50)%8;effects.push({type:'write-number',key:'calendar.day_of_tenday',operator:'set',value:((_d-1)%10)+1});effects.push({type:'write-number',key:'calendar.tenday',operator:'set',value:Math.floor(((_d-1)%50)/10)+1});effects.push({type:'write-number',key:'calendar.season_index',operator:'set',value:_s});effects.push({type:'write-string',key:'calendar.season',operator:'set',value:_N[_s]});effects.push({type:'write-number',key:'calendar.year',operator:'set',value:Math.floor((_d-1)/400)+1});"
+    }
   }
 }

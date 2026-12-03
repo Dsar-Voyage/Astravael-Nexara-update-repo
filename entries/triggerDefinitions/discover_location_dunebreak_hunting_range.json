@@ -1,37 +1,46 @@
 {
   "discover_location_dunebreak_hunting_range": {
-    "name": "discover_location_dunebreak_hunting_range",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Dunebreak Hunting Range"
+    "id": "discover_location_dunebreak_hunting_range",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_dunebreak_hunting_range",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "Dunebreak Hunting Range",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found Dunebreak Hunting Range for the first time. Open desert country where stabilised dune ridges alternate with hard-packed gravel flats. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_dunebreak_hunting_range",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "Dunebreak Hunting Range",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_dunebreak_hunting_range",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_dunebreak_hunting_range",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 748
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Dunebreak Hunting Range",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found Dunebreak Hunting Range for the first time. Open desert country where stabilised dune ridges alternate with hard-packed gravel flats. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_dunebreak_hunting_range",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

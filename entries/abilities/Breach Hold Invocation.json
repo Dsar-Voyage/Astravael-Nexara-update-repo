@@ -1,34 +1,43 @@
 {
   "Breach Hold Invocation": {
-    "name": "Breach Hold Invocation",
-    "description": "Invoke a prepared preservation working to freeze the deterioration of a failing structure, a cracked beam, a corroding hull plate or a flooding tunnel wall, long enough for a repair crew to reach it.\n\nPaid at making and fired in a moment, the hold stops the crack widening and the corrosion spreading for the hours the token was banked to cover; it does not mend, lift or reinforce, and the load that caused the failure is still there. The practitioner must touch or stand on the structure to invoke it, one token per span. A thin field or a fresh impact can break the hold early, and nothing living is held.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Breach Hold Invocation",
+    "components": {
+      "Ability": {
+        "name": "Breach Hold Invocation",
+        "description": "Invoke a prepared preservation working to freeze the deterioration of a failing structure, a cracked beam, a corroding hull plate or a flooding tunnel wall, long enough for a repair crew to reach it.\n\nPaid at making and fired in a moment, the hold stops the crack widening and the corrosion spreading for the hours the token was banked to cover; it does not mend, lift or reinforce, and the load that caused the failure is still there. The practitioner must touch or stand on the structure to invoke it, one token per span. A thin field or a fresh impact can break the hold early, and nothing living is held.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Preservation",
+            "amount": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Invocation",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Working Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Preservation",
-        "amount": 30
-      },
-      {
-        "type": "skill",
-        "variable": "Invocation",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Working Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 513
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

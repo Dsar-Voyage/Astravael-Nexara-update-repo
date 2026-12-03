@@ -1,0 +1,30 @@
+{
+  "nx_korrvane_gate_inquiry": {
+    "id": "nx_korrvane_gate_inquiry",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_korrvane_gate_inquiry",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Gate Plazas"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "^\\s*(?:(?:[Ii]|[Ww]e)\\s+)?(?:[Aa]sk|[Rr]ead|[Cc]heck|[Ll]ook at)\\b"
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\nconst input=check({type:'action-text'});\nconst action=String(Array.isArray(input)?input.at(-1)||'':input||'').trim()\n  .replace(/^(?!(?:i|we)\\b)[\\p{L}\\p{M} .'’-]{1,80}:[ \\t]+/iu,'');\n\nif(!/\\b(?:relstaris|solvraxis|helvyra|vexorath|board|route|destination|lunar gate)s?\\b/i.test(action)||/(?:\\b(?:and|then)|[.!?])\\s+(?:(?:i|we)\\s+)?(?:board|cross|step|walk|fly|take|ride)\\b/i.test(action)){\n  skip=true;return;\n}\nconst groups=[[],[]];\nfor(const city of [\"Relstaris\",\"Solvraxis\",\"Helvyra\",\"Vexorath\"]){\n  const registered=Number(check({type:'read-number',key:'gate.'+city.toLowerCase()}))>=1;\n  groups[registered?0:1].push(city);\n}\neffects.push({type:'story',instruction:String('Lunar Gate board. Registered: '+(groups[0].join(', ')||'none')+\n  '. Prior destination registration required: '+(groups[1].join(', ')||'none')+'. '+\"Only registered routes can be offered for passage. Inquiry stays here. Passage is free.\").slice(0,900)});\n})();",
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 771
+      }
+    }
+  }
+}

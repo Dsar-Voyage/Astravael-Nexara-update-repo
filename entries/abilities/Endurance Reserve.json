@@ -1,24 +1,33 @@
 {
   "Endurance Reserve": {
-    "name": "Endurance Reserve",
-    "description": "Draw on physical reserves to sustain effort beyond normal limits, maintaining performance when the body signals it should stop. The reserves are real and finite; they repay themselves in recovery time.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
+    "id": "Endurance Reserve",
+    "components": {
+      "Ability": {
+        "name": "Endurance Reserve",
+        "description": "Draw on physical reserves to sustain effort beyond normal limits, maintaining performance when the body signals it should stop. The reserves are real and finite; they repay themselves in recovery time.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Running",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Running",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 170
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

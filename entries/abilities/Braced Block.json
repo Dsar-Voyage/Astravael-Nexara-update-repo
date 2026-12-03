@@ -1,24 +1,33 @@
 {
   "Braced Block": {
-    "name": "Braced Block",
-    "description": "Set your feet and guard to take one heavy blow, a swung object or a charging body, and stay standing where you were.\n\nThis is one blow, seen coming, taken on a guard or on actual equipment you hold; the impact is still felt and can still injure through the guard. A vehicle, a fall or a blast is not blocked, and a blow from behind is not seen. It holds your position; it does not move you forward or answer back.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Braced Block",
+    "components": {
+      "Ability": {
+        "name": "Braced Block",
+        "description": "Set your feet and guard to take one heavy blow, a swung object or a charging body, and stay standing where you were.\n\nThis is one blow, seen coming, taken on a guard or on actual equipment you hold; the impact is still felt and can still injure through the guard. A vehicle, a fall or a blast is not blocked, and a blow from behind is not seen. It holds your position; it does not move you forward or answer back.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Dravon disciplined defense",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Dravon disciplined defense",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 588
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

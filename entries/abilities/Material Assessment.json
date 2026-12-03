@@ -1,15 +1,24 @@
 {
   "Material Assessment": {
-    "name": "Material Assessment",
-    "description": "Tell grade, origin and condition of stock by hand, eye and test: alloy from alloy, sound timber from rot, honest cloth from dressed cloth, the undocumented substitution in a finished part. Reports what the sample supports and states what would need a lab; it does not certify a whole lot from one piece.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Materials Testing",
-        "amount": 20
+    "id": "Material Assessment",
+    "components": {
+      "Ability": {
+        "name": "Material Assessment",
+        "description": "Tell grade, origin and condition of stock by hand, eye and test: alloy from alloy, sound timber from rot, honest cloth from dressed cloth, the undocumented substitution in a finished part. Reports what the sample supports and states what would need a lab; it does not certify a whole lot from one piece.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Materials Testing",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 667
       }
-    ]
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "The Bright Sand": {
-    "x": 17,
-    "y": -17,
-    "name": "The Bright Sand",
-    "basicInfo": "[Transit · Moderate] Bright pale sand covers nearly all of this ground, deep enough in the drifts to make walking laborious and firm enough on the flats to carry weight. Dark rock shows only in isolated low outcrops. Those outcrops are pale-weathered, wind-cut and undercut at their bases. The surface moves with the wind and takes tracks away with it. The drifts lie in long crests with a steep face on one side, so crossing them means going up the shallow side or going round. Heat comes back off the sand from below as well as down from above.\n\nThe Bright Sand is Dust Barrens ground: pale sand or gravel, scattered scrub, no shade worth the name and heat that arrives early. Starian bandits work the barrens between the routehead and the corridor, given story evidence.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Bright Sand",
+    "components": {
+      "Region": {
+        "x": 17,
+        "y": -17,
+        "name": "The Bright Sand",
+        "basicInfo": "[Transit · Moderate] Bright pale sand covers nearly all of this ground, deep enough in the drifts to make walking laborious and firm enough on the flats to carry weight. Dark rock shows only in isolated low outcrops. Those outcrops are pale-weathered, wind-cut and undercut at their bases. The surface moves with the wind and takes tracks away with it. The drifts lie in long crests with a steep face on one side, so crossing them means going up the shallow side or going round. Heat comes back off the sand from below as well as down from above.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b3f2c8c-ab0d-47f3-8982-df5c5dac5794.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fce6cc1-1b70-4b04-bf85-b985ca7f61a7.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The Bright Sand is Dust Barrens ground: pale sand or gravel, scattered scrub, no shade worth the name and heat that arrives early. Starian bandits work the barrens between the routehead and the corridor, given story evidence.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 263
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

@@ -1,51 +1,60 @@
 {
   "Orvantis": {
-    "name": "Orvantis",
-    "description": "Korrvane district House. An old, dignified House past its peak but clinging to honour. Orvantis represents what remains when glory fades but discipline does not. Their competitive preparation is real but no longer enough to challenge Genesis seriously.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Strength, +1 Endurance, +5 Striking.",
-    "traitNarrativeEffects": "House Orvantis formative training emphasises disciplined physical conditioning and stubborn dignity. The character carries themselves with old-house pride and trained competence, even knowing their House no longer commands the respect it once did. Present situations where dignity matters, where experience compensates for fading power, and where pride is both armour and burden. Explicit alternatives: endurance; Running => [Creator culture] Orvantis / endurance / K002; endurance; Blocking => [Creator culture] Orvantis / endurance / K159; presence; Striking => [Creator culture] Orvantis / presence / K149; presence; Running => [Creator culture] Orvantis / presence / K002; presence; Blocking => [Creator culture] Orvantis / presence / K159. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "strength",
-        "modifier": 1
+    "id": "Orvantis",
+    "components": {
+      "Trait": {
+        "name": "Orvantis",
+        "description": "Korrvane district House. An old, dignified House past its peak but clinging to honour. Orvantis represents what remains when glory fades but discipline does not. Their competitive preparation is real but no longer enough to challenge Genesis seriously.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Strength, +1 Endurance, +5 Striking.",
+        "traitNarrativeEffects": "House Orvantis formative training emphasises disciplined physical conditioning and stubborn dignity. The character carries themselves with old-house pride and trained competence, even knowing their House no longer commands the respect it once did. Present situations where dignity matters, where experience compensates for fading power, and where pride is both armour and burden. Explicit alternatives: endurance; Running => [Creator culture] Orvantis / endurance / K002; endurance; Blocking => [Creator culture] Orvantis / endurance / K159; presence; Striking => [Creator culture] Orvantis / presence / K149; presence; Running => [Creator culture] Orvantis / presence / K002; presence; Blocking => [Creator culture] Orvantis / presence / K159. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 1
+          },
+          {
+            "attribute": "endurance",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Striking",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "endurance",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 678
       }
-    ],
-    "skills": [
-      {
-        "skill": "Striking",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

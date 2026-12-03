@@ -1,15 +1,24 @@
 {
   "Crisis Coordination": {
-    "name": "Crisis Coordination",
-    "description": "Run an emergency: seals, evacuation, casualty flow, relay, who goes where and in what order, with or without formal authority. Command lasts as long as people are willing to be commanded and the picture is current; it cannot see through walls, and every minute of confusion at the start is paid for at the end.",
-    "bonus": 25,
-    "cooldown": 7,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Command",
-        "amount": 25
+    "id": "Crisis Coordination",
+    "components": {
+      "Ability": {
+        "name": "Crisis Coordination",
+        "description": "Run an emergency: seals, evacuation, casualty flow, relay, who goes where and in what order, with or without formal authority. Command lasts as long as people are willing to be commanded and the picture is current; it cannot see through walls, and every minute of confusion at the start is paid for at the end.",
+        "bonus": 25,
+        "cooldown": 7,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Command",
+            "amount": 25
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 682
       }
-    ]
+    }
   }
 }

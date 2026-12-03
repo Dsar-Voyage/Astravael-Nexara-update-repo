@@ -1,29 +1,38 @@
 {
   "Fine Point": {
-    "name": "Fine Point",
-    "description": "Place a blade exactly where a strap, grip or joint gives way. Precision, not power; armor still stops it.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Fine Point",
+    "components": {
+      "Ability": {
+        "name": "Fine Point",
+        "description": "Place a blade exactly where a strap, grip or joint gives way. Precision, not power; armor still stops it.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Knife Fighting",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Rivani blade dance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Strike Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Knife Fighting",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Rivani blade dance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Strike Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 820
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

@@ -1,49 +1,62 @@
 {
   "quest_unlock_relstaris_an_agreed_service_shift": {
-    "name": "quest_unlock_relstaris_an_agreed_service_shift",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "known-entity",
-        "entity": "Starian Republic",
-        "operator": "equals",
-        "value": true
+    "id": "quest_unlock_relstaris_an_agreed_service_shift",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_relstaris_an_agreed_service_shift",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "known-entity",
+            "entity": "Starian Republic",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "city.relstaris",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Relstaris — A Shift at the Civic Desk",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Relstaris City"
+          },
+          {
+            "type": "story",
+            "query": "The player explicitly sought paid civic desk work and the willing duty supervisor offered an actual shift in this conversation. Exclude shopping, lodging questions, background work and offers the player declined."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At Relstaris City, someone who actually works at Relstaris City can offer this work during a direct conversation: Complete the agreed service shift and confirm the result with the actual employer. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Relstaris — A Shift at the Civic Desk"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.relstaris_an_agreed_service_shift",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "if(!/\\b(?:[Ww]ork|[Jj]obs?|[Ee]mployment|[Hh]ir(?:e|ing)|[Ss]hifts?|[Cc]ivic [Dd]esk)\\b/.test([].concat(check({type:'action-text'})||[]).join('\\n'))){skip=true;}else{\n/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.relstaris_an_agreed_service_shift'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.relstaris_an_agreed_service_shift'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.relstaris_an_agreed_service_shift',operator:'set',value:_d});}}}\n}"
       },
-      {
-        "type": "read-number",
-        "key": "city.relstaris",
-        "operator": "greaterThanOrEqual",
-        "value": 15
-      },
-      {
-        "type": "quest-status",
-        "questId": "Relstaris — A Shift at the Civic Desk",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Relstaris City"
+      "Template": {},
+      "Order": {
+        "order": 256
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At Relstaris City, someone who actually works at Relstaris City can offer this work during a direct conversation: Complete the agreed service shift and confirm the result with the actual employer. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Relstaris — A Shift at the Civic Desk"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.relstaris_an_agreed_service_shift",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.relstaris_an_agreed_service_shift'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.relstaris_an_agreed_service_shift'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.relstaris_an_agreed_service_shift',operator:'set',value:_d});}}}"
+    }
   }
 }

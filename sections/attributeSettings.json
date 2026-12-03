@@ -23,14 +23,18 @@
   "lowAttributeThreshold": 2,
   "attributeBonusModifier": 2.5,
   "attributeStatModifiers": {
-    "endurance": {
-      "variable": "stamina",
-      "amount": 5
-    },
-    "resolve": {
-      "variable": "Vitality",
-      "amount": 5
-    }
+    "endurance": [
+      {
+        "amount": 5,
+        "variable": "stamina"
+      }
+    ],
+    "resolve": [
+      {
+        "amount": 5,
+        "variable": "Vitality"
+      }
+    ]
   },
   "attributeDamageModifiers": {
     "strength": 1.5,

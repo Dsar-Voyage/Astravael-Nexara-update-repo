@@ -1,48 +1,52 @@
 {
   "quest_done_vexorath_the_layer_that_woke": {
-    "name": "quest_done_vexorath_the_layer_that_woke",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Vexorath — The Layer That Woke"
+    "id": "quest_done_vexorath_the_layer_that_woke",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_vexorath_the_layer_that_woke",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Vexorath — The Layer That Woke"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.vexorath",
+            "operator": "add",
+            "value": 7
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_contair",
+            "operator": "add",
+            "value": 4
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_myralis",
+            "value": 2,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The stand-down is on record and the review afterward names what was done and what nobody could explain. Tavris Contair remembers who worked the crawl network under his doctrine and Torren Myralis remembers who carried the hurt. Damaged shell sections and drone losses stay until repaired by actual work; the threat category the layer answered is still unknown."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 568
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 800
-      },
-      {
-        "type": "write-number",
-        "key": "city.vexorath",
-        "operator": "add",
-        "value": 7
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_contair",
-        "operator": "add",
-        "value": 4
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_myralis",
-        "operator": "add",
-        "value": 2
-      },
-      {
-        "type": "story",
-        "instruction": "The stand-down is on record and the review afterward names what was done and what nobody could explain. Tavris Contair remembers who worked the crawl network under his doctrine and Torren Myralis remembers who carried the hurt. Damaged shell sections and drone losses stay until repaired by actual work; the threat category the layer answered is still unknown."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

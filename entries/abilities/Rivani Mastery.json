@@ -1,24 +1,33 @@
 {
   "Rivani Mastery": {
-    "name": "Rivani Mastery",
-    "description": "Peak Rivani manual precision and body control operating at the biological limit. Hands work with speed and accuracy that standard-scale observation struggles to follow. The body pays for sustained performance.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Rivani",
-        "amount": 1
+    "id": "Rivani Mastery",
+    "components": {
+      "Ability": {
+        "name": "Rivani Mastery",
+        "description": "Peak Rivani manual precision and body control operating at the biological limit. Hands work with speed and accuracy that standard-scale observation struggles to follow. The body pays for sustained performance.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "OZ1CqgAI",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Fine Handling",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Fine Handling",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 189
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

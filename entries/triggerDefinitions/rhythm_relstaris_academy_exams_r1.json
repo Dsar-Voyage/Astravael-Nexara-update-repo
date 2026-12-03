@@ -1,30 +1,39 @@
 {
   "rhythm_relstaris_academy_exams_r1": {
-    "name": "rhythm_relstaris_academy_exams_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "rhythm_relstaris_academy_exams_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rhythm_relstaris_academy_exams_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player notices heightened academic activity near the Academy — students studying, examination halls being prepared, or results being posted"
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.season_index",
+            "operator": "equals",
+            "value": 3
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Ashfall — evaluation season across the Republic's schools. The atmosphere hardens: study groups claim every space, libraries run extended hours, examination halls are locked until the appointed time and the Closed Examination Floor is shielded from spectators and bookmakers. Practical evaluations run on the courts and benches — affinity control, flight, movement, craft — and apprentices are assessed at their bays. Faculty move with the weary patience of a thousand cycles. A character being evaluated is judged on the actual work of the year; results post in the last tenday."
+          }
+        ],
+        "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}"
       },
-      {
-        "type": "story",
-        "query": "The player notices heightened academic activity near the Academy — students studying, examination halls being prepared, or results being posted"
-      },
-      {
-        "type": "read-number",
-        "key": "calendar.season_index",
-        "operator": "equals",
-        "value": 3
+      "Template": {},
+      "Order": {
+        "order": 525
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Ashfall — evaluation season across the Republic's schools. The atmosphere hardens: study groups claim every space, libraries run extended hours, examination halls are locked until the appointed time and the Closed Examination Floor is shielded from spectators and bookmakers. Practical evaluations run on the courts and benches — affinity control, flight, movement, craft — and apprentices are assessed at their bays. Faculty move with the weary patience of a thousand cycles. A character being evaluated is judged on the actual work of the year; results post in the last tenday."
-      }
-    ],
-    "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}"
+    }
   }
 }

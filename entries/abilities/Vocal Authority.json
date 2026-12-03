@@ -1,24 +1,33 @@
 {
   "Vocal Authority": {
-    "name": "Vocal Authority",
-    "description": "Project voice with controlled resonance that carries clearly through noise, distance, and interference, or modulate to frequencies that produce specific physiological responses. The voice is still biological-range.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Vocal resonance",
-        "amount": 1
+    "id": "Vocal Authority",
+    "components": {
+      "Ability": {
+        "name": "Vocal Authority",
+        "description": "Project voice with controlled resonance that carries clearly through noise, distance, and interference, or modulate to frequencies that produce specific physiological responses. The voice is still biological-range.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Vocal resonance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 228
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

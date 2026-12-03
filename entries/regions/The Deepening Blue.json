@@ -1,28 +1,36 @@
 {
   "The Deepening Blue": {
-    "x": 3,
-    "y": -1,
-    "name": "The Deepening Blue",
-    "basicInfo": "[Transit · Moderate] Blue deepens abruptly across this water, the pale inshore colour giving way to a flat strong ocean tone that holds the same shade to every edge of the frame. Swells run long and low and break only at their tops. The water takes light in rather than scattering it, so what returns is colour alone with almost nothing of the sky in it. Above, the air is dry and the horizon stands as a hard ruled edge with no haze softening it. Sun comes off the surface hard with no cloud to cut it, and a flier gains height less for the view than to get above the glare lifting off the water.\n\nThe Deepening Blue offers no rock, no bar and no rest, and the light off it is the main hazard by midday. A downed traveller is a rescue only if someone saw them go down.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Deepening Blue",
+    "components": {
+      "Region": {
+        "x": 3,
+        "y": -1,
+        "name": "The Deepening Blue",
+        "basicInfo": "[Transit · Moderate] Blue deepens abruptly across this water, the pale inshore colour giving way to a flat strong ocean tone that holds the same shade to every edge of the frame. Swells run long and low and break only at their tops. The water takes light in rather than scattering it, so what returns is colour alone with almost nothing of the sky in it. Above, the air is dry and the horizon stands as a hard ruled edge with no haze softening it. Sun comes off the surface hard with no cloud to cut it, and a flier gains height less for the view than to get above the glare lifting off the water.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/403b0018-87be-4f53-a524-a1423d16e458.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/926d9375-fb7b-4f82-a450-fa380f46f283.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The Deepening Blue offers no rock, no bar and no rest, and the light off it is the main hazard by midday. A downed traveller is a rescue only if someone saw them go down.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 2
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

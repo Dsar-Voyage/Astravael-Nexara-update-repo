@@ -1,17 +1,26 @@
 {
   "Dispatcher": {
-    "name": "Dispatcher",
-    "description": "Operations and logistics coordinators who keep Nexara's movement infrastructure synchronised: hub administrators who manage the flow of freight, passengers and emergency services through the grand waypoints and transit stations, flight controllers who direct aerial courier traffic through the city's flight lanes, cargo managers who track consignments from origin to delivery, stage managers who coordinate the logistics of civic events and Arena operations, quartermasters who supply and account for the materiel of security details, defence units and civic shelters, schedulers who maintain the timetables that bind route crews, gate officers and civic services together, and emergency liaisons who connect the first response to the civic authority that authorises it. They are the people behind the board, and the board is the city's pulse.\n\nPlay them as brisk, list-driven and perpetually one crisis behind the current one. They are not unfriendly; they are busy in a way that leaves no room for anything that is not on the board. They want a stranger to give the time, the route and the problem in that order, without preamble and without repetition, and they soften for anyone who solves a delay, brings accurate numbers, waits until the board clears before asking a favour, and does not ask them to repeat what they just said to the last three people. They know every route, every crew and every bottleneck on their shift, and they will share that knowledge with anyone who earns it by being useful.\n\nIn combat a dispatcher does not fight. They clear the lane, call the right crew through the communication system they know by heart, and direct the response with the same brisk efficiency they use for a freight delay. They carry the full Starian biological baseline and will use flight to reach a communication point or a secure position if the one they are at is compromised. A dispatcher in a crisis is the most valuable non-combatant in the room, because they know where everything is and who is coming.\n\nMotivations: the board clearing, the shift ending clean, the next schedule running on time, the professional respect of the crews they coordinate, and the private satisfaction of having held the system together through a day that tried to break it. A Corsair dispatcher at the Grand Waypoint serves the movement economy; a Relstaris dispatcher at the Grand Lunar Gate Hub serves the Republic's transit neutrality; a Dustfall dispatcher serves whoever is moving freight today.\n\nPortrayal: they answer while reading a slate or a board and do not look up until you have said something that changes the schedule. They speak in abbreviated route codes and crew names and assume you know them. Their workspace is controlled chaos that makes sense only to them. Give them a current delay or routing problem and a crew they are worried about.",
-    "vulnerabilities": [],
-    "resistances": [
-      "fire",
-      "water",
-      "lightning",
-      "poisoning",
-      "bludgeoning"
-    ],
-    "immunities": [
-      "ballistic"
-    ]
+    "id": "Dispatcher",
+    "components": {
+      "NPCType": {
+        "name": "Dispatcher",
+        "description": "Operations and logistics coordinators who keep Nexara's movement infrastructure synchronised: hub administrators who manage the flow of freight, passengers and emergency services through the grand waypoints and transit stations, flight controllers who direct aerial courier traffic through the city's flight lanes, cargo managers who track consignments from origin to delivery, stage managers who coordinate the logistics of civic events and Arena operations, quartermasters who supply and account for the materiel of security details, defence units and civic shelters, schedulers who maintain the timetables that bind route crews, gate officers and civic services together, and emergency liaisons who connect the first response to the civic authority that authorises it. They are the people behind the board, and the board is the city's pulse.\n\nPlay them as brisk, list-driven and perpetually one crisis behind the current one. They are not unfriendly; they are busy in a way that leaves no room for anything that is not on the board. They want a stranger to give the time, the route and the problem in that order, without preamble and without repetition, and they soften for anyone who solves a delay, brings accurate numbers, waits until the board clears before asking a favour, and does not ask them to repeat what they just said to the last three people. They know every route, every crew and every bottleneck on their shift, and they will share that knowledge with anyone who earns it by being useful.\n\nIn combat a dispatcher does not fight. They clear the lane, call the right crew through the communication system they know by heart, and direct the response with the same brisk efficiency they use for a freight delay. They carry the full Starian biological baseline and will use flight to reach a communication point or a secure position if the one they are at is compromised. A dispatcher in a crisis is the most valuable non-combatant in the room, because they know where everything is and who is coming.\n\nMotivations: the board clearing, the shift ending clean, the next schedule running on time, the professional respect of the crews they coordinate, and the private satisfaction of having held the system together through a day that tried to break it. A Corsair dispatcher at the Grand Waypoint serves the movement economy; a Relstaris dispatcher at the Grand Lunar Gate Hub serves the Republic's transit neutrality; a Dustfall dispatcher serves whoever is moving freight today.\n\nPortrayal: they answer while reading a slate or a board and do not look up until you have said something that changes the schedule. They speak in abbreviated route codes and crew names and assume you know them. Their workspace is controlled chaos that makes sense only to them. Give them a current delay or routing problem and a crew they are worried about.",
+        "vulnerabilities": [],
+        "resistances": [
+          "fire",
+          "water",
+          "lightning",
+          "poisoning",
+          "bludgeoning"
+        ],
+        "immunities": [
+          "ballistic"
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 55
+      }
+    }
   }
 }

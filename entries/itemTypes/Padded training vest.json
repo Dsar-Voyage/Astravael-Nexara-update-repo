@@ -1,15 +1,24 @@
 {
   "Padded training vest": {
-    "name": "Padded training vest",
-    "category": "Armor",
-    "slot": "body",
-    "description": "⚪ Common · A fitted padded torso protector for supervised drills and controlled contact. Its modest protection does not make live weapons or full-force combat safe. Adjust it for the wearer and inspect worn padding. [ Training | Common | Academy issue ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 30
+    "id": "Padded training vest",
+    "components": {
+      "ItemDefinition": {
+        "name": "Padded training vest",
+        "category": "Armor",
+        "slot": "body",
+        "description": "⚪ Common · A fitted padded torso protector for supervised drills and controlled contact. Its modest protection does not make live weapons or full-force combat safe. Adjust it for the wearer and inspect worn padding. [ Training | Common | Academy issue ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 30
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 52
       }
-    ]
+    }
   }
 }

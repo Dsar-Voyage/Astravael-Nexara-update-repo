@@ -1,24 +1,33 @@
 {
   "Braced Contact": {
-    "name": "Braced Contact",
-    "description": "Commit the mantle into one hardened contact surface — a palm, forearm or shoulder — to catch, hold or shove a single heavy object or incoming blow.\n\nAt this practiced stage the hardening is momentary and local: it covers the point of contact, not the whole body, and it does not answer a second threat arriving from another side. Weight the body cannot brace behind still moves the user; a falling load still needs somewhere safe to go. No area protection, no work on others yet, and no repair of what the contact already damaged.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Braced Contact",
+    "components": {
+      "Ability": {
+        "name": "Braced Contact",
+        "description": "Commit the mantle into one hardened contact surface — a palm, forearm or shoulder — to catch, hold or shove a single heavy object or incoming blow.\n\nAt this practiced stage the hardening is momentary and local: it covers the point of contact, not the whole body, and it does not answer a second threat arriving from another side. Weight the body cannot brace behind still moves the user; a falling load still needs somewhere safe to go. No area protection, no work on others yet, and no repair of what the contact already damaged.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Aether Mantle",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Aether Mantle",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 433
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

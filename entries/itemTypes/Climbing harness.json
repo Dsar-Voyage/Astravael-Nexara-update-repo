@@ -1,15 +1,24 @@
 {
   "Climbing harness": {
-    "name": "Climbing harness",
-    "description": "🟢 Uncommon · A fitted harness with attachment points, load distribution, and controlled descent capability for vertical terrain. Essential for serious climbing; helpful for industrial and rescue applications. [ Reinforced | Common | Grit and Supply ]",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Climbing",
-        "value": 2
+    "id": "Climbing harness",
+    "components": {
+      "ItemDefinition": {
+        "name": "Climbing harness",
+        "description": "🟢 Uncommon · A fitted harness with attachment points, load distribution, and controlled descent capability for vertical terrain. Essential for serious climbing; helpful for industrial and rescue applications. [ Reinforced | Common | Grit and Supply ]",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Climbing",
+            "value": 2
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 251
       }
-    ]
+    }
   }
 }

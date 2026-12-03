@@ -1,29 +1,38 @@
 {
   "Working Discipline": {
-    "name": "Working Discipline",
-    "description": "✨ Preventing magical accidents. +5 Field Perception, +5 Inscription.",
-    "traitNarrativeEffects": "Rigorous safety habits that prevent working failures, contamination, and uncontrolled discharge.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Field Perception",
-        "modifier": 5
+    "id": "Working Discipline",
+    "components": {
+      "Trait": {
+        "name": "Working Discipline",
+        "description": "✨ Preventing magical accidents. +5 Field Perception, +5 Inscription.",
+        "traitNarrativeEffects": "Rigorous safety habits that prevent working failures, contamination, and uncontrolled discharge.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Field Perception",
+            "modifier": 5
+          },
+          {
+            "skill": "Inscription",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 50
+          }
+        ]
       },
-      {
-        "skill": "Inscription",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1727
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 50
-      }
-    ]
+    }
   }
 }

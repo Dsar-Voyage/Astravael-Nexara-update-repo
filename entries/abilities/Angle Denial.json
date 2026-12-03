@@ -1,24 +1,33 @@
 {
   "Angle Denial": {
-    "name": "Angle Denial",
-    "description": "Hold the airspace around one opponent so that every approach they try arrives at a worse angle than the last. It works in open sky against one flier; a second opponent or a ground threat breaks it.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Angle Denial",
+    "components": {
+      "Ability": {
+        "name": "Angle Denial",
+        "description": "Hold the airspace around one opponent so that every approach they try arrives at a worse angle than the last. It works in open sky against one flier; a second opponent or a ground threat breaks it.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Aevon open-sky practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Aevon open-sky practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 723
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Held Thread": {
-    "name": "Held Thread",
-    "description": "Maintain one deliberate secondary line of thought while performing a familiar primary task.\n\nThis track selects partitioning. It creates no new knowledge, infallibility, perfect recall or automatic conceptual-visualization power. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Cognitive partitioning and conceptual links",
-        "amount": 1
+    "id": "Held Thread",
+    "components": {
+      "Ability": {
+        "name": "Held Thread",
+        "description": "Maintain one deliberate secondary line of thought while performing a familiar primary task.\n\nThis track selects partitioning. It creates no new knowledge, infallibility, perfect recall or automatic conceptual-visualization power. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Cognitive partitioning and conceptual links",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 27
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

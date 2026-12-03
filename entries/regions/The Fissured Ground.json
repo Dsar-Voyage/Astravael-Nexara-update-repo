@@ -1,28 +1,36 @@
 {
   "The Fissured Ground": {
-    "x": 14,
-    "y": -11,
-    "name": "The Fissured Ground",
-    "basicInfo": "[Transit · High] Fissured ground makes this stretch slow: cracks run through the rock in long parallel sets, some narrow enough to stride and some not. Ash bridges a few of them convincingly. Crack walls are clean-sided and drop out of the light within a hand's depth, so their floors stay unseen. Nothing grows to mark which ones will hold. The rock between sets is flat and sound, so the walking alternates easy ground and a decision. Dust lifts out of the open cracks whenever the wind gets down into them.\n\nThe Fissured Ground is old flow and ash: sharp underfoot, hot by afternoon and empty of anything living. Wildlife is scarce and what survives here is not gentle.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Fissured Ground",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -11,
+        "name": "The Fissured Ground",
+        "basicInfo": "[Transit · High] Fissured ground makes this stretch slow: cracks run through the rock in long parallel sets, some narrow enough to stride and some not. Ash bridges a few of them convincingly. Crack walls are clean-sided and drop out of the light within a hand's depth, so their floors stay unseen. Nothing grows to mark which ones will hold. The rock between sets is flat and sound, so the walking alternates easy ground and a decision. Dust lifts out of the open cracks whenever the wind gets down into them.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b87b1731-0e07-44fe-bfe0-2079a6873e1e.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/719d9412-fd95-4d48-a54e-4b97d9126edf.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The Fissured Ground is old flow and ash: sharp underfoot, hot by afternoon and empty of anything living. Wildlife is scarce and what survives here is not gentle.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 172
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

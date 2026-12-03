@@ -1,23 +1,20 @@
 {
   "Armada Holds": {
-    "name": "Armada Holds",
-    "region": "Armada Shelf",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Armada Holds is silent, immense and controlled: drone storage, maintenance, classification, doctrine and emergency deployment for the population that vastly outnumbers Vexorath's Starians. The volumes are enormous and almost unlit, white structural framing running away into charcoal recesses, cobalt guidance lines marking the working lanes, illumination restrained to where people actually are, and the whole place quiet because most of what it holds is not doing anything. Worker galleries and civil-defence racks stand alongside Ward, Aegis and restricted Echo facilities. Drones are infrastructure, workforce, emergency support and defence, and they are not all people, which is a distinction the Holds is built to keep making rather than to settle. This is not police infrastructure and Vexorath is not a police state: Ward doctrine puts protection before punishment, and Aegis units cannot be deployed for routine civic enforcement. Tavris Contair governs doctrine here rather than simply commanding machines; his work decides what a unit does when the plan stops being possible. The thing that unsettles first-time visitors is not menace but scale, and the fact that none of it is switched on.",
-    "hiddenInfo": "This is not police infrastructure and Vexorath is not a police state. Ward doctrine puts protection over punishment, forbids criminal punishment and political-loyalty interrogation, and keeps units out of private homes without emergency cause; Aegis units cannot be deployed for routine civic enforcement and draw their strength from formation discipline rather than individual power. Echo-Class work stays restricted and is not public spectacle: an Echo shell models a specific living Starian's appearance, voice, posture and reproducible technique, and copies no memories, identity, consciousness, relationships or true affinity powers. Authorisation requires informed consent from the source, clinical separation from Myralis records, technical review, a defined purpose, a limited deployment period and a reset plan. The Inactive Personality Review Bay holds the hardest open question in the city: a quirky drone is not automatically a person, and a construct is not denied review merely because its individuality emerged unintentionally. No case there is resolved.",
-    "areas": {
-      "Worker Drone Galleries": {
-        "description": "Galleries holding worker drones in the silence the location is known for, rank on rank of infrastructure, workforce and emergency support that is explicitly not all people. The galleries run long under high framing, the light held low along the walking lanes and absent above them, so that the depth of the racking is heard rather than seen. Capacity, which classes are held and how many is unestablished, as is any relationship to the Residential District's service hub. The scale is the part that unsettles first-time visitors, and residents who work here stop noticing it within a season. Nothing in the galleries moves unless it has been asked to, which is precisely what makes the stillness feel deliberate.",
-        "paths": [
-          "Civil Defense Racks",
-          "Classification Control Room",
-          "Drone Maintenance Wells"
-        ],
+    "id": "Armada Holds",
+    "components": {
+      "Location": {
+        "name": "Armada Holds",
+        "region": "Armada Shelf",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Armada Holds is silent, immense, and controlled. Its work encompasses drone storage, maintenance, classification, doctrine, and emergency deployment for the drone population that vastly outnumbers Vexorath's Starians. The volumes are enormous and almost unlit, with white structural framing running away into deep charcoal recesses and cobalt guidance lines marking the working lanes. Illumination stays restrained to where people actually are, and the entire facility rests in quiet because most of what it holds is not currently doing anything. Worker galleries and civil-defense racks stand alongside Ward, Aegis, and restricted Echo facilities. Here, drones serve as infrastructure, workforce, emergency support, and defense, yet they are not all people. The Holds is built to keep making that distinction rather than to settle it. This is not police infrastructure, and Vexorath is not a police state. Ward doctrine puts protection before punishment, and Aegis units cannot be deployed for routine civic enforcement. Tavris Contair governs doctrine here rather than simply commanding machines. His work decides what a unit does when it is no longer possible to carry out the plan. What unsettles first-time visitors is not menace, but sheer scale—and the fact that none of it is switched on.",
+        "hiddenInfo": "This facility is not police infrastructure, and Vexorath is not a police state. Ward doctrine prioritizes protection over punishment, strictly forbids criminal punishment and political-loyalty interrogation, and keeps units out of private homes without emergency cause. Aegis units cannot be deployed for routine civic enforcement and draw their strength from formation discipline rather than individual power. Echo-Class work remains restricted and is not public spectacle. An Echo shell models the appearance, voice, posture, and reproducible technique of a specific living Starian. It copies none of that Starian's memories, identity, consciousness, relationships, or true affinity powers. Authorization requires informed consent from the source Starian, clinical separation from Myralis records, technical review, a defined purpose, a limited deployment period, and a reset plan. Meanwhile, the Inactive Personality Review Bay holds the hardest open question in the city. A quirky drone is not automatically a person, and a construct is not denied review merely because its individuality emerged unintentionally. No case there is resolved.",
+        "x": -188,
+        "y": -55,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5aac3edb-c58e-4af2-af1f-60a9af462095.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/978ed09c-815e-4791-99fd-0bd609861fb2.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -26,205 +23,24 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Worker Drone Galleries": true,
+          "Civil Defense Racks": true,
+          "Ward Deployment Hall": true,
+          "Aegis Formation Vault": true,
+          "Echo Simulation Chamber": true,
+          "Drone Maintenance Wells": true,
+          "Tactical Coordination Room": true,
+          "Classification Control Room": true,
+          "Inactive Personality Review Bay": true,
+          "Emergency Launch Corridor": true
         }
       },
-      "Civil Defense Racks": {
-        "description": "Racks of civil-defence units, standing on the lesson Contair learned the hard way: how long civilians actually required to reach shelter. The racking is close-set and orderly under restrained light, guidance lines running past it toward the launch end, everything positioned for retrieval rather than display. What a rack holds, how many, and whether or how deployment is triggered is not established, and no response time or threshold is invented. They are kept ready by a city that has already imagined most disasters, which is the reason Vexorath feels calm rather than nervous. The racks are checked as routine maintenance and are otherwise left alone, and nobody working past them treats that as strange.",
-        "paths": [
-          "Emergency Launch Corridor",
-          "Ward Deployment Hall",
-          "Worker Drone Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0df4d4ad-a992-4130-a208-12441d745a59.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ward Deployment Hall": {
-        "description": "Where Ward-Class Security Drones deploy from: Starian height, broadly comparable baseline strength, no visible weapons, protective and restraint systems inside the forearms. The hall is tall and plain, the units standing where they were positioned rather than arranged for effect, and the quiet in it is the quiet of a room full of things that are not switched on. Their force priority runs warn, redirect, create distance, shield civilians, restrain, disable an immediate threat, request higher authority. They cannot impose punishment, interrogate for political loyalty, or enter private homes without emergency cause. Residents read them as infrastructure; visitors find them intimidating. A Ward refusing an order over conflicting casualty priorities is doctrine working, not malfunction.",
-        "paths": [
-          "Aegis Formation Vault",
-          "Civil Defense Racks",
-          "Emergency Launch Corridor",
-          "Tactical Coordination Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/60c5c590-0607-450b-990e-9092fc6370aa.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Aegis Formation Vault": {
-        "description": "Where Aegis-Class Alpha Drones are held, and the only class permitted a second figure in canon imagery, because formation is the entire point. The vault is deep and dim, units recessed and partially in shadow, with the light picking out working lanes rather than the machines themselves. One Aegis is dangerous; a coordinated formation is the true system, built on shared targeting, casualty-aware spacing, command transfer, adaptive defence geometry and reassembly after communication loss. Isolated, they are measurably weaker, and formation damage creates gaps that can be exploited. They carry no biological affinity, improvise badly in social situations, and cannot be used for routine civic enforcement. Vault capacity, formation size and readiness states are unstated.",
-        "paths": [
-          "Emergency Launch Corridor",
-          "Tactical Coordination Room",
-          "Ward Deployment Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/616d0c52-ed92-48c4-bdc9-43bb7e7a568f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Echo Simulation Chamber": {
-        "description": "Restricted, because Echo-Class work is not public spectacle. The chamber is closed, plainly finished and gives nothing away from outside, which is consistent with how the city treats the whole subject. An Echo shell is modelled on a specific living Starian and may approximate appearance, voice, posture, movement and reproducible technique, and copies no memories, identity, consciousness, relationships or true affinity powers. It can imitate a person closely enough to cause confusion. It cannot become one. Authorisation stays intact: informed consent from the source, clinical separation from Myralis records, technical review, a defined purpose, a limited period, and a reset and archive plan. How many shells exist, and whether any is active, is unrecorded.",
-        "paths": [
-          "Classification Control Room",
-          "Tactical Coordination Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8ec94b5-1444-483b-98a4-a06b70af04ed.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Drone Maintenance Wells": {
-        "description": "Maintenance wells serving the drone population, in a House that treats maintenance, redundancy and revision as principles. The wells are sunken working bays with good close light and open repair channels, the one part of the Holds where the noise of tools is normal and the silence is not. The citywide malfunction protocol runs here as everywhere: protect people, isolate dangerous functions, preserve records, identify whether the behaviour is damage, adaptation, interference or identity development, then repair, reset, restrict or recognise. Immediate wiping is not the default, and the protocol names no venue, so nothing is settled in these wells. Well count, throughput, who works here and whether residents may watch are all unstated.",
-        "paths": [
-          "Classification Control Room",
-          "Inactive Personality Review Bay",
-          "Worker Drone Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/353a6224-fa51-43c4-8720-3e6869e7ddaf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Tactical Coordination Room": {
-        "description": "Tavris Contair's room, and his canonical setting: a command prism between two fingers, the other hand directing low. The room is compact and dark-surfaced, working light rather than display, built for thinking through a problem that has not happened yet. He designs fallback behaviour, formation logic, casualty priorities and command transfer for when networks fail, which is why the room is quiet even during an incident. Rezulith retains final authority for civilization-level deployment, Solanis commands station formations, and doctrine is written here rather than shouted. Who else staffs it, and what its relationship to the station's command gallery is, are unestablished. Most of what happens in it is argument about a case nobody has met yet.",
-        "paths": [
-          "Aegis Formation Vault",
-          "Classification Control Room",
-          "Echo Simulation Chamber",
-          "Ward Deployment Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3069b0fd-cf70-4cf2-8dd7-d3d51f0519b5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Classification Control Room": {
-        "description": "A control room for drone classification, part of the Holds' standing brief over readiness, classification, doctrine and restricted systems. It is a working room of terminals and worktables under restrained light, unremarkable in a location that is mostly enormous and empty. The ordinary friction is workers arguing with classification systems, which happens often enough to be a joke rather than a grievance. Classification and personhood can intersect when a unit stops matching its class, but no order between them is established, and nothing decided in this room decides personhood; the dedicated review bay exists precisely so that this room does not have to. The classification scheme itself, who may change a classification, and what an appeal would mean are unstated.",
-        "paths": [
-          "Drone Maintenance Wells",
-          "Echo Simulation Chamber",
-          "Inactive Personality Review Bay",
-          "Tactical Coordination Room",
-          "Worker Drone Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5cce5bac-3e90-48e2-8672-00aae40be2e3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Inactive Personality Review Bay": {
-        "description": "The dedicated space for examining possible emergent synthetic individuality without immediately wiping a unit or declaring it independent. It is a small, quiet, unhurried room, closer in feel to a consultation space than to the racking outside it, and a unit under review is not stored here as inventory. The threshold is several markers over time: persistent self-reference, stable preferences unexplained by task optimisation, independent refusal, memory treated as personal, relationships pursued without assignment, distress at forced reset. Both errors are forbidden. A suspected personality is not declared a person to avoid difficult maintenance, and not erased to avoid difficult ethics. No unit is declared a person here, and no case in the bay is resolved.",
-        "paths": [
-          "Classification Control Room",
-          "Drone Maintenance Wells"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c226a6d7-aa45-4384-ac3c-98b53a7fef72.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Launch Corridor": {
-        "description": "Where units leave fast. It is a cleared lane running out from the racks and the deployment spaces, guidance lines bright against a dark floor and nothing stored along its length, because everything about it is arranged for the moment when it is needed. During a breach, system collapse, mass casualty event or gate failure, authority passes to the most relevant qualified person and to automated safety protocols, and that emergency control is temporary, with its decisions reviewed afterward. Corridor is a name rather than a route; no destination or geometry is stated, and neither is capacity, mechanism or response time. On an ordinary day it is the emptiest space in a location full of empty space.",
-        "paths": [
-          "Aegis Formation Vault",
-          "Civil Defense Racks",
-          "Ward Deployment Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4add4e07-b9c8-40b2-bada-15f0829fbfa2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 105
       }
-    },
-    "x": -188,
-    "y": -55,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7841ac3d-280b-4ac3-8d62-476a66a3bf2c.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,26 +1,35 @@
 {
   "betray_vaelen_dravon": {
-    "name": "betray_vaelen_dravon",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Vaelen Dravon",
-        "operator": "lessThanOrEqual",
-        "value": -31
-      }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_dravon",
-        "operator": "subtract",
-        "value": 10
+    "id": "betray_vaelen_dravon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "betray_vaelen_dravon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Vaelen Dravon",
+            "operator": "lessThanOrEqual",
+            "value": -31
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_dravon",
+            "operator": "subtract",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "instruction": "Word of the player's treatment of Vaelen Dravon is spreading through House Dravon. Doors are closing."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "instruction": "Word of the player's treatment of Vaelen Dravon is spreading through House Dravon. Doors are closing."
+      "Template": {},
+      "Order": {
+        "order": 334
       }
-    ]
+    }
   }
 }

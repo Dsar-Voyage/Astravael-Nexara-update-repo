@@ -1,42 +1,51 @@
 {
   "arena_highfire_season": {
-    "name": "arena_highfire_season",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "arena_highfire_season",
+    "components": {
+      "TriggerDefinition": {
+        "name": "arena_highfire_season",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.season_index",
+            "operator": "equals",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.tenday",
+            "operator": "lessThanOrEqual",
+            "value": 5
+          },
+          {
+            "type": "story",
+            "query": "The player is in Korrvane near the Arena, the bracket displays or the gate plazas, or is following the tournament season"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "korrvane"
+          }
+        ],
+        "script": "const _r=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_r)){skip=true;}",
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Highfire: tournament season in Korrvane. The weekly cycle runs as always, but the open-entry qualifiers swell with visiting fighters from other cities and offworld, the Gate Plazas and arrival platforms are crowded on bracket days, the minor houses field their strongest representatives every cycle rather than rotating, sponsorship offers and outsider entries are at their yearly peak, and the season builds toward the Grand Bracket in Highfire's last tenday. Lodging near the bowl is scarce; the Bracket Supply Market never fully closes."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "calendar.season_index",
-        "operator": "equals",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "calendar.tenday",
-        "operator": "lessThanOrEqual",
-        "value": 4
-      },
-      {
-        "type": "story",
-        "query": "The player is in Korrvane near the Arena, the bracket displays or the gate plazas, or is following the tournament season"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "korrvane"
+      "Template": {},
+      "Order": {
+        "order": 458
       }
-    ],
-    "script": "const _r=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_r)){skip=true;}",
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Highfire: tournament season in Korrvane. The weekly cycle runs as always, but the open-entry qualifiers swell with visiting fighters from other cities and offworld, the Gate Plazas and arrival platforms are crowded on bracket days, the minor houses field their strongest representatives every cycle rather than rotating, sponsorship offers and outsider entries are at their yearly peak, and the season builds toward the Grand Bracket in Highfire's last tenday. Lodging near the bowl is scarce; the Bracket Supply Market never fully closes."
-      }
-    ]
+    }
   }
 }

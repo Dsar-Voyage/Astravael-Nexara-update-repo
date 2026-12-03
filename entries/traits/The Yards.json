@@ -1,43 +1,52 @@
 {
   "The Yards": {
-    "name": "The Yards",
-    "description": "a Zencadian stewardship on Vigil responsible for ships and expansion: orbital industry, the gate station and offworld missions. The Yards builds what goes outward, including the Xeon Continuity Mission.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Agility, +5 Assembly.",
-    "traitNarrativeEffects": "Yards formative background means growing up within Vigil's construction and offworld culture. The character is comfortable with orbital industry, ship systems and the engineering mindset of building for distant destinations. Present situations involving construction, offworld logistics and the ambition of expansion. Explicit alternatives: agility; Logistics => [Creator culture] The Yards / agility / K133; agility; Diagnostics => [Creator culture] The Yards / agility / K076; awareness; Assembly => [Creator culture] The Yards / awareness / K062; awareness; Logistics => [Creator culture] The Yards / awareness / K133; awareness; Diagnostics => [Creator culture] The Yards / awareness / K076. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "intellect",
-        "modifier": 1
+    "id": "The Yards",
+    "components": {
+      "Trait": {
+        "name": "The Yards",
+        "description": "a Zencadian stewardship on Vigil responsible for ships and expansion: orbital industry, the gate station and offworld missions. The Yards builds what goes outward, including the Xeon Continuity Mission.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Agility, +5 Assembly.",
+        "traitNarrativeEffects": "Yards formative background means growing up within Vigil's construction and offworld culture. The character is comfortable with orbital industry, ship systems and the engineering mindset of building for distant destinations. Present situations involving construction, offworld logistics and the ambition of expansion. Explicit alternatives: agility; Logistics => [Creator culture] The Yards / agility / K133; agility; Diagnostics => [Creator culture] The Yards / agility / K076; awareness; Assembly => [Creator culture] The Yards / awareness / K062; awareness; Logistics => [Creator culture] The Yards / awareness / K133; awareness; Diagnostics => [Creator culture] The Yards / awareness / K076. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          },
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Assembly",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Zencadian — Vigil"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Elyri — Aethrys"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "agility",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 717
       }
-    ],
-    "skills": [
-      {
-        "skill": "Assembly",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Zencadian — Vigil"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Elyri — Aethrys"
-    ],
-    "requirements": []
+    }
   }
 }

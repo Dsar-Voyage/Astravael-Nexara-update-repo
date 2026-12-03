@@ -1,40 +1,49 @@
 {
   "nexara_work_offer_01": {
-    "name": "nexara_work_offer_01",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\b(offer|hire|hiring|contract|vacanc|opening|wage|paid|job)"
+    "id": "nexara_work_offer_01",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nexara_work_offer_01",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ww]ork|[Jj]obs?|[Ee]mployment|[Hh]ir(?:e|ing)|[Ss]hifts?|[Cc]ivic [Dd]esk)\\b"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Relstaris City"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Relstaris — A Shift at the Civic Desk",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "query": "The player explicitly sought paid civic desk work and the willing duty supervisor offered an actual shift in this conversation. Exclude shopping, lodging questions, background work and offers the player declined."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Relstaris — A Shift at the Civic Desk"
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Relstaris City"
-      },
-      {
-        "type": "quest-status",
-        "questId": "Relstaris — A Shift at the Civic Desk",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThan",
-        "value": 0
-      },
-      {
-        "type": "story",
-        "query": "At Relstaris City, the player has sought or discussed hospitality, visitor assistance or ordinary service and an actual willing counterpart has presented a concrete compatible offer. Mere arrival, background employment or somebody needing help does not satisfy this; the player has not already refused this offer."
+      "Template": {},
+      "Order": {
+        "order": 61
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Relstaris — A Shift at the Civic Desk"
-      }
-    ]
+    }
   }
 }

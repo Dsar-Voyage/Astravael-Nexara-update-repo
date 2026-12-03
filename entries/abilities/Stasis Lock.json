@@ -1,29 +1,38 @@
 {
   "Stasis Lock": {
-    "name": "Stasis Lock",
-    "description": "Arrest deterioration in a larger or more unstable subject, maintaining preservation conditions beyond what a standard seal sustains. Drains the user proportionally to what is being preserved.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Preservation and conditioning",
-        "amount": 1
+    "id": "Stasis Lock",
+    "components": {
+      "Ability": {
+        "name": "Stasis Lock",
+        "description": "Arrest deterioration in a larger or more unstable subject, maintaining preservation conditions beyond what a standard seal sustains. Drains the user proportionally to what is being preserved.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Preservation and conditioning",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Preservation",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Preservation",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 132
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

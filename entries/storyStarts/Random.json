@@ -1,12 +1,39 @@
 {
   "Random": {
-    "name": "Random",
-    "description": "🎲 Anywhere\n\nChance picks the city and the corner. You bring the reason. An ordinary Nexaran day starts wherever you land.\n★ Pairs with the Open Life mode",
-    "storyStart": "Generate a story start appropriate to the player's chosen traits. Draw on world lore to create a specific situation in a concrete location. The opening should present clear immediate circumstances while leaving many possible paths forward. Incorporate aspects of the character's background without forcing them into a predetermined narrative.\n\nANCHOR: Open on the first thing the player's hands or ears register in the chosen area, before any person. First voice: someone stationed in that area, with a reason to be speaking. Line: “You have the look of someone deciding whether to stay. Take a minute; the place is not going anywhere.”",
-    "locations": [],
-    "locationAreas": [],
-    "isDefault": false,
-    "firstQuest": "Find out what this place is for and decide what you want from it before anyone decides for you.",
-    "questGenerationGuidance": ""
+    "id": "Random",
+    "components": {
+      "StoryStart": {
+        "name": "Random",
+        "description": "🎲 Anywhere\n\nChance picks the city and the corner. You bring the reason. An ordinary Nexaran day starts wherever you land.\n★ Pairs with the Open Life mode",
+        "storyStart": "Generate a story start appropriate to the player's chosen traits. Draw on world lore to create a specific situation in a concrete location. The opening should present clear immediate circumstances while leaving many possible paths forward. Incorporate aspects of the character's background without forcing them into a predetermined narrative.\n\nANCHOR: Open on the first thing the player's hands or ears register in the chosen area, before any person. First voice: someone stationed in that area, with a reason to be speaking. Line: “You have the look of someone deciding whether to stay. Take a minute; the place is not going anywhere.”",
+        "locations": [
+          "Relstaris City",
+          "Solvraxis",
+          "Korrvane City",
+          "Vexorath City",
+          "Dustfall",
+          "The Quilrath Gate",
+          "Helvyra Lunar Gate Hub",
+          "The Emberward"
+        ],
+        "locationAreas": [
+          "Central Arrival Terrace",
+          "Luminous Gatecourt",
+          "City Arrival Platforms",
+          "Central Systems Walk",
+          "General Arrival Shelf",
+          "The Arrival Processing",
+          "Arrival Ring",
+          "The Arrival Steps"
+        ],
+        "isDefault": false,
+        "firstQuest": "Find out what this place is for and decide what you want from it before anyone decides for you.",
+        "questGenerationGuidance": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
   }
 }

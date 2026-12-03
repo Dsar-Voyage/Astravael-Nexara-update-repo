@@ -1,0 +1,59 @@
+{
+  "music_fallen_zephyra_genesis": {
+    "id": "music_fallen_zephyra_genesis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "music_fallen_zephyra_genesis",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "npc-in-party",
+            "npc": "Zephyra Genesis",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "npc-health-percent",
+            "npc": "Zephyra Genesis",
+            "operator": "lessThanOrEqual",
+            "value": 5
+          },
+          {
+            "type": "npc-relationship",
+            "npc": "Zephyra Genesis",
+            "operator": "greaterThanOrEqual",
+            "value": 40
+          },
+          {
+            "type": "read-boolean",
+            "key": "music.fallen",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "music-track-set",
+            "trackId": "Distraught"
+          },
+          {
+            "type": "write-boolean",
+            "key": "music.fallen",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-string",
+            "key": "music.fallen_by",
+            "operator": "set",
+            "value": "zephyra_genesis"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 769
+      }
+    }
+  }
+}

@@ -1,42 +1,46 @@
 {
   "quest_done_dustfall_the_yard_protection_debt": {
-    "name": "quest_done_dustfall_the_yard_protection_debt",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Dustfall — The Yard Protection Debt"
+    "id": "quest_done_dustfall_the_yard_protection_debt",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_dustfall_the_yard_protection_debt",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Dustfall — The Yard Protection Debt"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.dustfall",
+            "operator": "add",
+            "value": 5
+          },
+          {
+            "type": "write-number",
+            "key": "rep.iron_jackals",
+            "value": 2,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "Ralven Nox's ledger and Sennra Sol's shelf carry the same settlement and the town treats that as binding in the way Dustfall binds anything. Kaedra remembers whether the player argued weight or insult. Della and Mira Vossik owe exactly what was recorded and nothing more. Draxen remembers who sat with the Jackals; Orenik remembers who respected his rule."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 584
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 110
-      },
-      {
-        "type": "write-number",
-        "key": "city.dustfall",
-        "operator": "add",
-        "value": 5
-      },
-      {
-        "type": "write-number",
-        "key": "rep.iron_jackals",
-        "operator": "add",
-        "value": 2
-      },
-      {
-        "type": "story",
-        "instruction": "Ralven Nox's ledger and Sennra Sol's shelf carry the same settlement and the town treats that as binding in the way Dustfall binds anything. Kaedra remembers whether the player argued weight or insult. Della and Mira Vossik owe exactly what was recorded and nothing more. Draxen remembers who sat with the Jackals; Orenik remembers who respected his rule."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

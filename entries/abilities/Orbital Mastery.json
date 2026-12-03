@@ -1,24 +1,33 @@
 {
   "Orbital Mastery": {
-    "name": "Orbital Mastery",
-    "description": "Control orbital momentum paths with precision that allows mid-flight course correction, object retrieval, and momentum transfer between targets. Range and object mass are hard limits.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Orbital momentum",
-        "amount": 1
+    "id": "Orbital Mastery",
+    "components": {
+      "Ability": {
+        "name": "Orbital Mastery",
+        "description": "Control orbital momentum paths with precision that allows mid-flight course correction, object retrieval, and momentum transfer between targets. Range and object mass are hard limits.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Orbital momentum",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 207
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

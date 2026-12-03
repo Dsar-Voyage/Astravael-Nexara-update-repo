@@ -1,29 +1,38 @@
 {
   "Aerial Press": {
-    "name": "Aerial Press",
-    "description": "Use aerial position to initiate or sustain offensive pressure from above, combining flight mobility with committed striking angles that ground-bound opponents cannot easily match.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Starian aerial engagement",
-        "amount": 1
+    "id": "Aerial Press",
+    "components": {
+      "Ability": {
+        "name": "Aerial Press",
+        "description": "Use aerial position to initiate or sustain offensive pressure from above, combining flight mobility with committed striking angles that ground-bound opponents cannot easily match.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Starian aerial engagement",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 125
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

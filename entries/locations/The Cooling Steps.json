@@ -1,25 +1,20 @@
 {
   "The Cooling Steps": {
-    "name": "The Cooling Steps",
-    "region": "The Cooling Terrace",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Cooling Steps is Ignivex's recovery and medical district: a terraced quarter of engineered cooling canals, mist chambers, shaded courtyards and recovery baths. Workers, trainees, visitors and injured citizens come here when the city's heat becomes too much to carry. The district is terraced and its engineering is the point: cooling canals step down through it carrying treated water, mist chambers hold fine regulated vapour, shaded courts sit screened overhead, and sunken baths are held at graded temperatures for bringing a body back in stages. The sound throughout is moving water, which makes this the least loud ground in a loud city. An ordinary day is medical and unglamorous: heat injury, burns, collapse, the wear of industrial work, trainees off the Crucible Yard's floors, visitors the city has simply overwhelmed, and citizens serving a Cooling Oath doing the recovery work the Oath requires alongside the regular staff. Clinical work stays with qualified practitioners. The friction is cultural, since Ignivex patients understate everything and treat needing this district at all as something to be got through quietly. It is one of the quieter parts of Ignivex, and conversations happen here that would never be said aloud in the Emberward.",
-    "hiddenInfo": "Pride has a cost, and this district is where the city pays it. Medics see the same injuries the Crucible Yard produces and the same exhaustion the forges and the Wallworks produce, and they see who refuses treatment until it is nearly too late. House Meravil connects here — the house that counts casualties has business where the casualties are — so Meravil record keepers and continuity officers move through these terraces gathering the numbers that feed the surrender argument. That makes the district politically loaded in a way its calm surface hides: a conversation on the Quiet Terrace can be a genuine kindness or an intelligence visit, and sometimes both. Citizens serving a Cooling Oath perform their recovery work here under public obligation, which puts people who owe the city something in daily contact with people the city has already failed. Outsiders overwhelmed by Ignivex end up in the Outsider Ward, where their first honest impressions of the city get spoken to a stranger.",
-    "areas": {
-      "The Cooling Canals": {
-        "description": "Engineered canals step down through the district, carrying treated water that drops in temperature at each terrace. The sound of moving water is everywhere. The channels are cut in pale stone with low edges built for sitting on, and the water runs clear and fast enough to hear from anywhere on a terrace. Grates and stepped weirs handle the drop between runs. Workers coming off a shift arrive with their forearms still ash-marked and put them straight in, and the etiquette along the lower runs is that nobody remarks on anybody's condition. People sit along the edges with their feet in the lower runs, and the district's whole layout is legible from how cold a given step's water is.",
-        "paths": [
-          "The Medical Stations",
-          "The Mist Chambers",
-          "The Quiet Terrace",
-          "The Recovery Baths",
-          "The Shaded Courtyards"
-        ],
+    "id": "The Cooling Steps",
+    "components": {
+      "Location": {
+        "name": "The Cooling Steps",
+        "region": "The Cooling Terrace",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Cooling Steps is Ignivex's recovery and medical district: a terraced quarter of engineered cooling canals, mist chambers, shaded courtyards and recovery baths. Workers, trainees, visitors and injured citizens come here when the city's heat becomes too much to carry. The district is terraced and its engineering is the point: cooling canals step down through it carrying treated water, mist chambers hold fine regulated vapour, shaded courts sit screened overhead, and sunken baths are held at graded temperatures for bringing a body back in stages. The sound throughout is moving water, which makes this the least loud ground in a loud city. An ordinary day is medical and unglamorous: heat injury, burns, collapse, the wear of industrial work, trainees off the Crucible Yard's floors, visitors the city has simply overwhelmed, and citizens serving a Cooling Oath doing the recovery work the Oath requires alongside the regular staff. Clinical work stays with qualified practitioners. The friction is cultural, since Ignivex patients understate everything and treat needing this district at all as something to be got through quietly. It is one of the quieter parts of Ignivex, and conversations happen here that would never be said aloud in the Emberward.",
+        "hiddenInfo": "Pride has a cost, and this district is where the city pays it. Medics see the same injuries the Crucible Yard produces and the same exhaustion the forges and the Wallworks produce, and they see who refuses treatment until it is nearly too late. House Meravil connects here — the house that counts casualties has business where the casualties are — so Meravil record keepers and continuity officers move through these terraces gathering the numbers that feed the surrender argument. That makes the district politically loaded in a way its calm surface hides: a conversation on the Quiet Terrace can be a genuine kindness or an intelligence visit, and sometimes both. Citizens serving a Cooling Oath perform their recovery work here under public obligation, which puts people who owe the city something in daily contact with people the city has already failed. Outsiders overwhelmed by Ignivex end up in the Outsider Ward, where their first honest impressions of the city get spoken to a stranger.",
+        "x": 0,
+        "y": 8,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bc8288c3-27e7-47b5-b7bc-325cfd80a718.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0488029f-d34d-4bd6-bdbb-66926aa39ab0.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,199 +23,24 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Cooling Canals": true,
+          "The Mist Chambers": true,
+          "The Shaded Courtyards": true,
+          "The Medical Stations": true,
+          "The Recovery Baths": true,
+          "The Outsider Ward": true,
+          "The Quiet Terrace": true,
+          "The Post-Training Rooms": true,
+          "The Cooling Oath Service Rooms": true,
+          "The Held Cup": true
         }
       },
-      "The Mist Chambers": {
-        "description": "Chambers filled with fine regulated mist, used to bring core temperature down without shocking a body that has been working in heat all day. Occupants sit in near-silence. The chambers are enclosed and dim, softly lit, with benching around the walls and the mist fed from regulated nozzles that hiss at a rhythm occupants stop hearing within minutes. Attendants set the duration and look in without speaking. Everything inside beads with water almost immediately, which is why nothing is carried in that cannot be left damp. Visibility inside is short enough that two people can share a chamber for an hour without ever seeing each other clearly.",
-        "paths": [
-          "The Cooling Canals",
-          "The Outsider Ward",
-          "The Post-Training Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f1bd149-d8bf-464f-b11f-7ae1ae5f45a7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Shaded Courtyards": {
-        "description": "Broad shaded courts between the terraces, screened overhead and kept several degrees below the street. Recovering patients, families and visitors gather in them through the day. The courts are broad and paved, screened overhead against the district's own light, with low seating, running water at the edges and room enough for a family to spread out for an afternoon. Food is brought in rather than cooked here. Children play in them while somebody recovers a few doors away, and the two facts are held together on purpose. They are the district's social ground, and the fact that ordinary life goes on here is deliberate rather than accidental.",
-        "paths": [
-          "The Cooling Canals",
-          "The Held Cup",
-          "The Quiet Terrace"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ecc41b6-eed4-42d8-8e06-3a669613947a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Medical Stations": {
-        "description": "Working medical stations equipped for heat injury, burns, collapse and the ordinary damage of an industrial city. Medics triage arrivals as they come in off the transit lines. The stations are plain, well-lit working rooms with treatment bays, cooled surfaces and supplies laid out in the same order in every one of them, so that a medic moving between stations never has to look for anything. Triage happens at the door. Practitioners here are qualified and jealous about it, and relatives who want to help are given water to carry rather than anything clinical to do. Staff here are direct to the point of bluntness, having long since learned that Ignivex patients will understate everything they are asked about.",
-        "paths": [
-          "The Cooling Canals",
-          "The Cooling Oath Service Rooms",
-          "The Outsider Ward",
-          "The Recovery Baths"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0927a817-978a-4486-9861-f07a1b70a3d4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Recovery Baths": {
-        "description": "Sunken baths held at graded temperatures, used to bring people back from overheating in controlled stages. Attendants move between them with timers. Each one in the series is held at its own temperature, with handrails at every rim and steps down into the water rather than a drop. People enter at the stage that suits their state and are moved down through the series rather than straight to the coldest. An attendant will refuse a regular who wants to skip a stage, and the refusal is not a negotiation, because cooling too fast does more damage than the heat did. Regulars know which bath suits which kind of shift, and arguing about that ranking is one of the district's standing pastimes.",
-        "paths": [
-          "The Cooling Canals",
-          "The Cooling Oath Service Rooms",
-          "The Medical Stations",
-          "The Post-Training Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10bdc8f5-2e4b-4d9c-971e-65fda7f48ff3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Outsider Ward": {
-        "description": "A ward held at conditions tolerable to visitors whose bodies are not adapted to Ignivex, for people the city has simply overwhelmed. Staff are used to embarrassment as a symptom. The ward is held at conditions an unadapted body can manage, screened, quiet and deliberately unremarkable, its beds spaced for privacy rather than for volume. Most admissions are simple: somebody walked too far in the open, worked a shift they were not built for, or ate at a food counter and took the spice ranking as a dare. Staff take the history without comment and hand over water first. More candid opinions about Ignivex are spoken in this ward than anywhere else in the city, usually to a medic who has heard them all before.",
-        "paths": [
-          "The Medical Stations",
-          "The Mist Chambers"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4e03b04e-db06-4789-a5f0-1500c5c4600e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Quiet Terrace": {
-        "description": "A high terrace kept deliberately still, with low seating and sightlines out over the district. Conversations happen here that would not happen in the Emberward. The terrace sits apart, with low stone seating, screening at the edges and sightlines that let a person see who is approaching well before they arrive. No attendant is posted and no register is kept. Water is left out and nothing else is provided, and the district's staff have a settled habit of not walking through unless somebody calls. Nobody is asked their business on this terrace, which is exactly why some of the people using it are not there to recover.",
-        "paths": [
-          "The Cooling Canals",
-          "The Shaded Courtyards"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/405cdeda-1b05-4fac-844a-41153dd582b0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Post-Training Rooms": {
-        "description": "Rooms set aside for trainees coming off the Crucible Yard's floors — cooling, treatment and somewhere to sit until the shaking stops. Attendance is routine, not disgraceful. The rooms are small and functional, cooled benching, water, treatment kit, a basin and somewhere to put a head down, with an attendant checking through at intervals rather than standing over anyone. Trainees arrive shaking, sit, and are not spoken to until they speak first. Crucible Yard instructors send students here as routine and are told plainly when one has been sent back onto the floor too soon. Some students still arrive by the least visible route they can find, and the staff have stopped commenting on it.",
-        "paths": [
-          "The Mist Chambers",
-          "The Recovery Baths"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/94a8d549-4f6a-45eb-ab94-d1cef652b9e2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Cooling Oath Service Rooms": {
-        "description": "Service rooms where citizens under a Cooling Oath perform the recovery work the Oath requires, alongside the district's regular staff. The work is real and unglamorous. The rooms are working spaces rather than penitential ones: laundry, supply preparation, bath attendance, fetching and cleaning, done alongside regular staff who direct the work and make no speeches about it. Oath-servers are here because they caused harm through reckless fire or reckless violence, and the service is a condition of being publicly trusted again. Nobody in the district treats that as a secret. Oath-servers and the people they tend often arrive as strangers and leave the rooms knowing more about each other than either intended.",
-        "paths": [
-          "The Medical Stations",
-          "The Recovery Baths"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b06ace6e-f3f4-4850-9bdc-ea4f36585335.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Held Cup": {
-        "description": "A café concession in the Shaded Courtyards, run by an unnamed civilian operator and a counter cook: a Cyrra counter, shaded tables, a soft-voice seating corner and a clean preparation recess kept apart from treatment work. Regulars are residents who prefer mild food and friends waiting for one another. The concession takes a corner of a shaded court with a low counter, a handful of tables and the soft-voice corner screened off from the rest. The menu runs mild by Ignivex standards and says so plainly, which is the entire point of the place. The preparation recess is kept clean and apart from treatment work, and the counter cook holds that boundary more strictly than anyone has ever asked. Nobody here is required to be sad.",
-        "paths": [
-          "The Shaded Courtyards"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/96f030f5-4b72-40ac-9c2c-966eeca4916e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 121
       }
-    },
-    "x": 0,
-    "y": 8,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c7153956-9492-442a-86ab-5b60d70f0614.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

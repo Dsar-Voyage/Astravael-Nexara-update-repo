@@ -1,22 +1,31 @@
 {
   "Studied: Diplomacy": {
-    "name": "Studied: Diplomacy",
-    "description": "Prior study of navigating formal and informal negotiations between groups — representing interests, finding common ground, and avoiding conflict.\n\nUseful for faction relations, treaty discussions, cultural mediation, and resolving disputes between organizations. Grants Diplomacy +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Diplomacy before the story begins — prior training in navigating formal and informal negotiations between groups — representing interests, finding common ground, and avoiding conflict. The +15 Diplomacy bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Diplomacy",
-        "modifier": 15
+    "id": "Studied: Diplomacy",
+    "components": {
+      "Trait": {
+        "name": "Studied: Diplomacy",
+        "description": "Prior study of navigating formal and informal negotiations between groups — representing interests, finding common ground, and avoiding conflict.\n\nUseful for faction relations, treaty discussions, cultural mediation, and resolving disputes between organizations. Grants Diplomacy +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Diplomacy before the story begins — prior training in navigating formal and informal negotiations between groups — representing interests, finding common ground, and avoiding conflict. The +15 Diplomacy bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Diplomacy",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1229
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

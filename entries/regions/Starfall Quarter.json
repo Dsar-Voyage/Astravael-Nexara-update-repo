@@ -1,34 +1,42 @@
 {
   "Starfall Quarter": {
-    "x": 8,
-    "y": -11,
-    "name": "Starfall Quarter",
-    "basicInfo": "[Lv 2-51 · Moderate] Open ground carries most of this cell, building gathered into clusters with forest standing along the eastern side. Convergence Festival Grounds are a paved expanse kept deliberately empty; Nightglass Row and the Starfall Entertainment District set dark glass and saturated colour against it, and the Nexaran Table sits among them. The Grand Waypoint and Cargo Exchange takes freight down onto wide landing plates. Between the clusters the surface is packed earth scuffed to dust by crossing traffic, with lighting rigs standing out on it where nothing is built. Walkers cross unmade ground between clusters; fliers go over it. Part of Relstaris.\n\nA consignment of emergency medical cargo has gone missing at the Grand Waypoint and Cargo Exchange between manifest and pickup, and the Lost Parcel Department's file is thinner than it should be; Rexan Vossan knows the Quiet Reroute Office is the site's real vulnerability, legitimate emergency authority with minimal oversight, and a route that has become politically impossible to run is being replaced by a workaround that is barely legal. On Nightglass Row the Closed Window is suspected of preserving far more evidence than it destroyed, and at least one major-house member runs business through the private suites; Yara Aevon, Eris Nox and Ressa Halvar each hold a piece of who. The missing cargo's pickup window has already closed.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Starfall Quarter",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -11,
+        "name": "Starfall Quarter",
+        "basicInfo": "[Lv 2-51 · Moderate] Open ground carries most of this cell, building gathered into clusters with forest standing along the eastern side. Convergence Festival Grounds are a paved expanse kept deliberately empty; Nightglass Row and the Starfall Entertainment District set dark glass and saturated colour against it, and the Nexaran Table sits among them. The Grand Waypoint and Cargo Exchange takes freight down onto wide landing plates. Between the clusters the surface is packed earth scuffed to dust by crossing traffic, with lighting rigs standing out on it where nothing is built. Walkers cross unmade ground between clusters; fliers go over it. Part of Relstaris.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2229c91-0688-44ce-970f-4fc363c736de.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dabcb7f6-6d64-4351-b1cc-a8c8dd990c70.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 2,
+          "max": 51
+        },
+        "factions": [
+          "Starian Republic",
+          "House Luxaryn",
+          "House Corsair",
+          "House Caelthorn",
+          "House Aevon"
+        ],
+        "hiddenInfo": "A consignment of emergency medical cargo has gone missing at the Grand Waypoint and Cargo Exchange between manifest and pickup, and the Lost Parcel Department's file is thinner than it should be; Rexan Vossan knows the Quiet Reroute Office is the site's real vulnerability, legitimate emergency authority with minimal oversight, and a route that has become politically impossible to run is being replaced by a workaround that is barely legal. On Nightglass Row the Closed Window is suspected of preserving far more evidence than it destroyed, and at least one major-house member runs business through the private suites; Yara Aevon, Eris Nox and Ressa Halvar each hold a piece of who. The missing cargo's pickup window has already closed.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 167
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 2,
-      "max": 51
-    },
-    "factions": [
-      "Starian Republic",
-      "House Luxaryn",
-      "House Corsair",
-      "House Caelthorn",
-      "House Aevon"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

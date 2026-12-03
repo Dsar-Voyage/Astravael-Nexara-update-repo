@@ -1,20 +1,29 @@
 {
   "Combat visor": {
-    "name": "Combat visor",
-    "description": "🟢 Uncommon · A tactical half-helmet with an articulated visor and built-in threat indicators. Favoured by combat professionals who prioritise situational awareness over maximum head coverage. [ Standard | Uncommon | Vexorath Exchange ]",
-    "category": "Armor",
-    "slot": "head",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 30
+    "id": "Combat visor",
+    "components": {
+      "ItemDefinition": {
+        "name": "Combat visor",
+        "description": "🟢 Uncommon · A tactical half-helmet with an articulated visor and built-in threat indicators. Favoured by combat professionals who prioritise situational awareness over maximum head coverage. [ Standard | Uncommon | Vexorath Exchange ]",
+        "category": "Armor",
+        "slot": "head",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 199
       }
-    ]
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Corridor — Past the Quiet Mile": {
+    "id": "__generated_quest_progress__/Corridor — Past the Quiet Mile",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Corridor — Past the Quiet Mile",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The household has reached the Handoff's Receiving Apron with Cadi Selm, whole or in part, or has been turned safely back to the Ashrings, or has been arrested. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Corridor — Past the Quiet Mile"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
+      }
+    }
+  }
+}

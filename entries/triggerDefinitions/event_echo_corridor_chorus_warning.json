@@ -1,38 +1,23 @@
 {
   "event_echo_corridor_chorus_warning": {
-    "name": "event_echo_corridor_chorus_warning",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "corridor_chorus_warning",
-        "operator": "regex",
-        "value": "completed"
+    "id": "event_echo_corridor_chorus_warning",
+    "components": {
+      "TriggerDefinition": {
+        "name": "event_echo_corridor_chorus_warning",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
       },
-      {
-        "type": "read-boolean",
-        "key": "event.running.corridor_chorus_warning",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 795
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "event.active",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.running.corridor_chorus_warning",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "story",
-        "instruction": "The node is destroyed or gone, and the crew's overdue member is dead and has been since before they walked in; nothing that happened changes that. The Handoff keeps its quarantine habits for a while. Nobody who saw the eyes talks about it lightly, and nobody mistakes the next late arrival for the living without looking twice."
-      }
-    ]
+    }
   }
 }

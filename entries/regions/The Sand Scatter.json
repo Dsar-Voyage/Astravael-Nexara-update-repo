@@ -1,30 +1,38 @@
 {
   "The Sand Scatter": {
-    "x": 15,
-    "y": -17,
-    "name": "The Sand Scatter",
-    "basicInfo": "[Lv 3-23 · Low] Sand holds nearly two-thirds of this cell, open and wind-combed, with only a scatter of structure standing in it. Grit and Supply is the one that matters: a broad-fronted store of stacked modules and old stone, its awning weighted against the wind, water and parts sold across the same counter. A few worn flight markers lean out of the sand in a rough line eastward. The light is hard and shadowless, and the ground between buildings is walked rather than surfaced. Loose sand drifts against the windward walls and is shovelled back into ridges that last until the next blow. Fliers come down wherever the crust holds, which is most of the open ground. Part of Dustfall.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Sand Scatter",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -17,
+        "name": "The Sand Scatter",
+        "basicInfo": "[Lv 3-23 · Low] Sand holds nearly two-thirds of this cell, open and wind-combed, with only a scatter of structure standing in it. Grit and Supply is the one that matters: a broad-fronted store of stacked modules and old stone, its awning weighted against the wind, water and parts sold across the same counter. A few worn flight markers lean out of the sand in a rough line eastward. The light is hard and shadowless, and the ground between buildings is walked rather than surfaced. Loose sand drifts against the windward walls and is shovelled back into ridges that last until the next blow. Fliers come down wherever the crust holds, which is most of the open ground. Part of Dustfall.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c3ff4e64-0c51-4b96-89b9-e3d33eaa12fc.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/795f53ae-7629-41b6-a48e-b8dba97e6569.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 23
+        },
+        "factions": [
+          "House Corsair"
+        ],
+        "hiddenInfo": "Veyra Corsair reported the Corsair shipment missing and may be carrying a Corsair-side contract complication she has described to nobody in Dustfall. One manifest held ammunition, medical stock, spare parts and Lunar Gate components together, so the Gate Component Cage is the part of Grit and Supply that matters most: if the failed gate part is not locally replaceable, the settlement's argument moves from prices to isolation within days. Hidden humanitarian cargo, counterfeit goods, Corsair route politics and equipment bound for outer Quilrath buyers all move through the same rear bay, and Veyra prefers not to know which is which until a ledger entry forces her. Dravon inspection pressure reaches her through intermediaries, and the next one is due.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 359
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 23
-    },
-    "factions": [
-      "House Corsair"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Ward Array": {
-    "name": "Ward Array",
-    "description": "Inscribe and maintain multiple protective wards in a coordinated array, covering a larger area with layered defense. Each additional ward in the array dilutes the strength of all others.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Wards and protection",
-        "amount": 1
+    "id": "Ward Array",
+    "components": {
+      "Ability": {
+        "name": "Ward Array",
+        "description": "Inscribe and maintain multiple protective wards in a coordinated array, covering a larger area with layered defense. Each additional ward in the array dilutes the strength of all others.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Wards and protection",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Warding",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Warding",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 129
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

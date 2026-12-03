@@ -1,24 +1,33 @@
 {
   "Pattern Anticipation": {
-    "name": "Pattern Anticipation",
-    "description": "Project a recognized pattern forward, predicting the next likely state or movement based on observed sequence and rhythm. Novel or deliberately chaotic input defeats the projection.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Pattern recognition and recall",
-        "amount": 1
+    "id": "Pattern Anticipation",
+    "components": {
+      "Ability": {
+        "name": "Pattern Anticipation",
+        "description": "Project a recognized pattern forward, predicting the next likely state or movement based on observed sequence and rhythm. Novel or deliberately chaotic input defeats the projection.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pattern recognition and recall",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 88
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

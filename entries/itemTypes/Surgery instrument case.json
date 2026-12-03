@@ -1,15 +1,24 @@
 {
   "Surgery instrument case": {
-    "name": "Surgery instrument case",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "🔵 Rare · A sterilization-ready case containing scalpels, hemostats, retractors, and suturing supplies for field and clinic surgical procedures. Species-specific instrument profiles available. Surgical authority requires training, licensure, and a patient. Sterilize before and after every use. [ Standard | Rare | Myralis clinic supply ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Surgery",
-        "value": 1
+    "id": "Surgery instrument case",
+    "components": {
+      "ItemDefinition": {
+        "name": "Surgery instrument case",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "🔵 Rare · A sterilization-ready case containing scalpels, hemostats, retractors, and suturing supplies for field and clinic surgical procedures. Species-specific instrument profiles available. Surgical authority requires training, licensure, and a patient. Sterilize before and after every use. [ Standard | Rare | Myralis clinic supply ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Surgery",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 291
       }
-    ]
+    }
   }
 }

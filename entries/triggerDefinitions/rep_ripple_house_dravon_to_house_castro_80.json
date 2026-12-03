@@ -1,38 +1,47 @@
 {
   "rep_ripple_house_dravon_to_house_castro_80": {
-    "name": "rep_ripple_house_dravon_to_house_castro_80",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.house_dravon",
-        "operator": "greaterThanOrEqual",
-        "value": 80
+    "id": "rep_ripple_house_dravon_to_house_castro_80",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_ripple_house_dravon_to_house_castro_80",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.house_dravon",
+            "operator": "greaterThanOrEqual",
+            "value": 80
+          },
+          {
+            "type": "read-number",
+            "key": "ripple.house_dravon_to_house_castro_80",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "ripple.house_dravon_to_house_castro_80",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_castro",
+            "operator": "subtract",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "instruction": "Dravon's rising power threatens Castro's political position. The player's dominant position with House Dravon is costing them ground with House Castro. This should color interactions with House Castro members — not dramatically, but perceptibly."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "ripple.house_dravon_to_house_castro_80",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 143
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "ripple.house_dravon_to_house_castro_80",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_castro",
-        "operator": "subtract",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "Dravon's rising power threatens Castro's political position. The player's dominant position with House Dravon is costing them ground with House Castro. This should color interactions with House Castro members — not dramatically, but perceptibly."
-      }
-    ]
+    }
   }
 }

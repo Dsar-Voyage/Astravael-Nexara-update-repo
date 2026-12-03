@@ -1,9 +1,18 @@
 {
   "Maintenance Planning": {
-    "name": "Maintenance Planning",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: scheduling known preventive service around condition, workload and real support availability. Not: planning a specific repair, which is Repair Planning. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Maintenance Planning",
+    "components": {
+      "Skill": {
+        "name": "Maintenance Planning",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: scheduling known preventive service around condition, workload and real support availability. Not: planning a specific repair, which is Repair Planning. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 74
+      }
+    }
   }
 }

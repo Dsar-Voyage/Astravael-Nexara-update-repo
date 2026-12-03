@@ -1,47 +1,56 @@
 {
   "intro_lucan_castro_to_caivan_castro": {
-    "name": "intro_lucan_castro_to_caivan_castro",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Lucan Castro",
-        "operator": "greaterThanOrEqual",
-        "value": 41
+    "id": "intro_lucan_castro_to_caivan_castro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "intro_lucan_castro_to_caivan_castro",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Lucan Castro",
+            "operator": "greaterThanOrEqual",
+            "value": 41
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.intro_lucan_castro_to_caivan_castro",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Castro Compound"
+          },
+          {
+            "type": "story",
+            "query": "The player is currently interacting with or near Lucan Castro in a conversational context"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Caivan Castro",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Lucan Castro mentions Caivan Castro — someone the player should know. This is a genuine introduction, not a plot device."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.intro_lucan_castro_to_caivan_castro",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.intro_lucan_castro_to_caivan_castro",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Castro Compound"
-      },
-      {
-        "type": "story",
-        "query": "The player is currently interacting with or near Lucan Castro in a conversational context"
+      "Template": {},
+      "Order": {
+        "order": 338
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Caivan Castro",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "Lucan Castro mentions Caivan Castro — someone the player should know. This is a genuine introduction, not a plot device."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.intro_lucan_castro_to_caivan_castro",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

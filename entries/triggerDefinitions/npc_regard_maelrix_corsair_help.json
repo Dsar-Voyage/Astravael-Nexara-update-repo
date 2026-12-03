@@ -1,41 +1,50 @@
 {
   "npc_regard_maelrix_corsair_help": {
-    "name": "npc_regard_maelrix_corsair_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bMaelrix\\b"
+    "id": "npc_regard_maelrix_corsair_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_maelrix_corsair_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bMaelrix\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just done something personally meaningful for Maelrix Corsair — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Maelrix Corsair set — and Maelrix Corsair knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "FoNp1OTU"
+          },
+          {
+            "type": "npc-relationship",
+            "npc": "Maelrix Corsair",
+            "operator": "lessThanOrEqual",
+            "value": 78
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Maelrix Corsair",
+            "operator": "add",
+            "value": 2
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just done something personally meaningful for Maelrix Corsair — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Maelrix Corsair set — and Maelrix Corsair knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Open Circle"
-      },
-      {
-        "type": "npc-relationship",
-        "npc": "Maelrix Corsair",
-        "operator": "lessThanOrEqual",
-        "value": 78
+      "Template": {},
+      "Order": {
+        "order": 685
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Maelrix Corsair",
-        "operator": "add",
-        "value": 2
-      }
-    ]
+    }
   }
 }

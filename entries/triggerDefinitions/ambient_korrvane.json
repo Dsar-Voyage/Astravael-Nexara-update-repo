@@ -1,29 +1,38 @@
 {
   "ambient_korrvane": {
-    "name": "ambient_korrvane",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "event.active",
-        "operator": "equals",
-        "value": false
+    "id": "ambient_korrvane",
+    "components": {
+      "TriggerDefinition": {
+        "name": "ambient_korrvane",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "event.active",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Korrvane City"
+          },
+          {
+            "type": "story",
+            "query": "The player is arriving in, entering, or first exploring Korrvane City and the scene has not yet established the city's atmosphere"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Set the atmosphere of Korrvane: the cliff metropolis, stacked vertically with the Arena Bowl visible from every level. Flight lanes carry Starians between tiers — fast, casual, and everywhere. The Commerce Layer is loud and busy, the Gate Plazas connect the city's vertical stacks, and Genesis dark green and black appears on half the people passing through. The Arena's schedule is posted at every intersection and the current bracket standings are common conversation. The city runs on competition, craft, and altitude. Caelthorn emerald and Luxaryn wine-red appear among the Genesis green. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Korrvane City"
-      },
-      {
-        "type": "story",
-        "query": "The player is arriving in, entering, or first exploring Korrvane City and the scene has not yet established the city's atmosphere"
+      "Template": {},
+      "Order": {
+        "order": 651
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Set the atmosphere of Korrvane: the cliff metropolis, stacked vertically with the Arena Bowl visible from every level. Flight lanes carry Starians between tiers — fast, casual, and everywhere. The Commerce Layer is loud and busy, the Gate Plazas connect the city's vertical stacks, and Genesis dark green and black appears on half the people passing through. The Arena's schedule is posted at every intersection and the current bracket standings are common conversation. The city runs on competition, craft, and altitude. Caelthorn emerald and Luxaryn wine-red appear among the Genesis green. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
-      }
-    ]
+    }
   }
 }

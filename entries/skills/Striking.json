@@ -1,9 +1,18 @@
 {
   "Striking": {
-    "name": "Striking",
-    "attribute": "strength",
-    "type": "combat",
-    "description": "Covers: trained unarmed blows: punches, kicks, elbows and knees with controlled force within actual biology, including guard, footwork and target selection. Not: holds and leverage, which is Grappling. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Striking",
+    "components": {
+      "Skill": {
+        "name": "Striking",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Covers: trained unarmed blows: punches, kicks, elbows and knees with controlled force within actual biology, including guard, footwork and target selection. Not: holds and leverage, which is Grappling. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 143
+      }
+    }
   }
 }

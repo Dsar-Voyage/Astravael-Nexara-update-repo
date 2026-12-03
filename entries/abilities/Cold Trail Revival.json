@@ -1,24 +1,33 @@
 {
   "Cold Trail Revival": {
-    "name": "Cold Trail Revival",
-    "description": "Reopen a stalled or abandoned investigation and find the thread the original work missed, the witness never asked, the record never pulled or the assumption never tested.\n\nThe revival is a methodical re-walk of the case as it was worked, and yields a next step, not an answer; the thread may lead nowhere. It requires the original file and access to what remains of the scene, witnesses and records, and cannot recover what time destroyed. No omniscience: what was never recorded and no one remembers stays lost.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Cold Trail Revival",
+    "components": {
+      "Ability": {
+        "name": "Cold Trail Revival",
+        "description": "Reopen a stalled or abandoned investigation and find the thread the original work missed, the witness never asked, the record never pulled or the assumption never tested.\n\nThe revival is a methodical re-walk of the case as it was worked, and yields a next step, not an answer; the thread may lead nowhere. It requires the original file and access to what remains of the scene, witnesses and records, and cannot recover what time destroyed. No omniscience: what was never recorded and no one remembers stays lost.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "JMB_hQHl",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Investigative Method",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Investigation",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Investigative Method",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 555
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

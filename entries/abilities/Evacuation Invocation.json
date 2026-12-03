@@ -1,34 +1,43 @@
 {
   "Evacuation Invocation": {
-    "name": "Evacuation Invocation",
-    "description": "Invoke a prepared route working so that every mark in a network the practitioner laid lights at once and points toward the nearest safe exit, with movement assistance along each marked span for everyone reading it.\n\nPaid at making, the invocation runs the whole network from one token even with the practitioner injured or cut off from most of it. It points only along marks already laid and knows nothing of an exit that has since collapsed; the practitioner should choose the exits before the emergency, not during it. The assistance lasts for the minutes banked, moves no one who cannot walk, and a thin field leaves marks dark.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Evacuation Invocation",
+    "components": {
+      "Ability": {
+        "name": "Evacuation Invocation",
+        "description": "Invoke a prepared route working so that every mark in a network the practitioner laid lights at once and points toward the nearest safe exit, with movement assistance along each marked span for everyone reading it.\n\nPaid at making, the invocation runs the whole network from one token even with the practitioner injured or cut off from most of it. It points only along marks already laid and knows nothing of an exit that has since collapsed; the practitioner should choose the exits before the emergency, not during it. The assistance lasts for the minutes banked, moves no one who cannot walk, and a thin field leaves marks dark.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Route Marking",
+            "amount": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Invocation",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Working Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Route Marking",
-        "amount": 30
-      },
-      {
-        "type": "skill",
-        "variable": "Invocation",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Working Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 521
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

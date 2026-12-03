@@ -1,25 +1,34 @@
 {
   "Surgical Precision": {
-    "name": "Surgical Precision",
-    "description": "Apply fine motor control under pressure to any task requiring exact hand placement and timing—disarming a mechanism, placing a stitch, threading a connection. Steadiness degrades with fatigue and injury.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Rivani",
-        "amount": 1
+    "id": "Surgical Precision",
+    "components": {
+      "Ability": {
+        "name": "Surgical Precision",
+        "description": "Apply fine motor control under pressure to any task requiring exact hand placement and timing—disarming a mechanism, placing a stitch, threading a connection. Steadiness degrades with fatigue and injury.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "OZ1CqgAI",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Fine Handling",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Concentration",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Fine Handling",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Concentration",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 187
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

@@ -1,33 +1,42 @@
 {
   "Studied: Inscription": {
-    "name": "Studied: Inscription",
-    "description": "Prior study of writing magical symbols, runes, and patterns that store or activate arcane effects — precision, intent, and material preparation.\n\nUseful for creating enchantments, magical item production, warding, and recording arcane knowledge in durable form. Grants Inscription +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Inscription before the story begins — prior training in writing magical symbols, runes, and patterns that store or activate arcane effects — precision, intent, and material preparation. The +15 Inscription bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Inscription",
-        "modifier": 15
+    "id": "Studied: Inscription",
+    "components": {
+      "Trait": {
+        "name": "Studied: Inscription",
+        "description": "Prior study of writing magical symbols, runes, and patterns that store or activate arcane effects — precision, intent, and material preparation.\n\nUseful for creating enchantments, magical item production, warding, and recording arcane knowledge in durable form. Grants Inscription +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Inscription before the story begins — prior training in writing magical symbols, runes, and patterns that store or activate arcane effects — precision, intent, and material preparation. The +15 Inscription bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Inscription",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Illumination and signals",
+          "Elemental workings — selected thermal track",
+          "Directed force",
+          "Wards and protection",
+          "Binding and containment",
+          "Detection and inspection",
+          "Preservation and conditioning",
+          "Healing and stabilization",
+          "Route marks and movement assistance",
+          "Authentication and working upkeep"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1367
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Illumination and signals",
-      "Elemental workings — selected thermal track",
-      "Directed force",
-      "Wards and protection",
-      "Binding and containment",
-      "Detection and inspection",
-      "Preservation and conditioning",
-      "Healing and stabilization",
-      "Route marks and movement assistance",
-      "Authentication and working upkeep"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

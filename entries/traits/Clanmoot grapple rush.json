@@ -1,28 +1,37 @@
 {
   "Clanmoot grapple rush": {
-    "name": "Clanmoot grapple rush",
-    "description": "⚔️ The Kharai Clanmoot's grapple rush: exceptional balance, a low stance, fighting by ear, and the clan habit of committing slowly and then completely.\n\nRequires Kharai species and Clanmoot background. ⚔️ Starting action: Balanced Base. 🎯 Skills: Grappling +15, Listening +10.",
-    "traitNarrativeEffects": "Actual prior training in the Clanmoot grapple rush. The character keeps a low, balanced stance, listens to an opponent's footwork and breath, and does not commit until the moment is heard; then commits completely, closing and grappling. Superb hearing is not telepathy, and loud places overload it; hearing protection matters.",
-    "unlockedBy": [
-      "Clanmoot"
-    ],
-    "excludedBy": [],
-    "requirements": [],
-    "abilities": [
-      "Balanced Base"
-    ],
-    "attributes": [],
-    "resources": [],
-    "skills": [
-      {
-        "skill": "Grappling",
-        "modifier": 15
+    "id": "Clanmoot grapple rush",
+    "components": {
+      "Trait": {
+        "name": "Clanmoot grapple rush",
+        "description": "⚔️ The Kharai Clanmoot's grapple rush: exceptional balance, a low stance, fighting by ear, and the clan habit of committing slowly and then completely.\n\nRequires Kharai species and Clanmoot background. ⚔️ Starting action: Balanced Base. 🎯 Skills: Grappling +15, Listening +10.",
+        "traitNarrativeEffects": "Actual prior training in the Clanmoot grapple rush. The character keeps a low, balanced stance, listens to an opponent's footwork and breath, and does not commit until the moment is heard; then commits completely, closing and grappling. Superb hearing is not telepathy, and loud places overload it; hearing protection matters.",
+        "unlockedBy": [
+          "Clanmoot"
+        ],
+        "excludedBy": [],
+        "requirements": [],
+        "abilities": [
+          "Balanced Base"
+        ],
+        "attributes": [],
+        "resources": [],
+        "skills": [
+          {
+            "skill": "Grappling",
+            "modifier": 15
+          },
+          {
+            "skill": "Listening",
+            "modifier": 10
+          }
+        ],
+        "startingItems": []
       },
-      {
-        "skill": "Listening",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1780
       }
-    ],
-    "startingItems": []
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Fortress Stance": {
-    "name": "Fortress Stance",
-    "description": "Anchor a defensive position that multiple attackers cannot move, absorbing coordinated pressure while protecting what stands behind. The stance holds; the person in it eventually does not.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Dravon disciplined defense",
-        "amount": 1
+    "id": "Fortress Stance",
+    "components": {
+      "Ability": {
+        "name": "Fortress Stance",
+        "description": "Anchor a defensive position that multiple attackers cannot move, absorbing coordinated pressure while protecting what stands behind. The stance holds; the person in it eventually does not.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Dravon disciplined defense",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 121
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

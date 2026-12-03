@@ -1,29 +1,38 @@
 {
   "Nobody Else Falls": {
-    "name": "Nobody Else Falls",
-    "description": "Read the fight around a casualty and keep moving between them and each new threat. It protects by position; a threat that gets past you still lands.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Nobody Else Falls",
+    "components": {
+      "Ability": {
+        "name": "Nobody Else Falls",
+        "description": "Read the fight around a casualty and keep moving between them and each new threat. It protects by position; a threat that gets past you still lands.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Myralis / Meravil evasive weave",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Defensive Reading",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Myralis / Meravil evasive weave",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Defensive Reading",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 760
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

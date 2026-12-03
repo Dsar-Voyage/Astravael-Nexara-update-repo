@@ -1,38 +1,23 @@
 {
   "event_echo_weekly_final": {
-    "name": "event_echo_weekly_final",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "weekly_final",
-        "operator": "regex",
-        "value": "completed"
+    "id": "event_echo_weekly_final",
+    "components": {
+      "TriggerDefinition": {
+        "name": "event_echo_weekly_final",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
       },
-      {
-        "type": "read-boolean",
-        "key": "event.running.weekly_final",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 810
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "event.active",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.running.weekly_final",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "story",
-        "instruction": "The weekly final is over and its result is a record now. Carry forward exactly what was ruled: the injuries, the treatment, the equipment damage, what the House Seating Tiers saw and what the commentary perches said. If the player won, the Genesis Ladder is a public choice still to be made; no title exists unless it was fought and ruled."
-      }
-    ]
+    }
   }
 }

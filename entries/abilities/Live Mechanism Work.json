@@ -1,24 +1,33 @@
 {
   "Live Mechanism Work": {
-    "name": "Live Mechanism Work",
-    "description": "Work on a running mechanism, an energised system or a moving patient with the hands timed to its motion — adjusting, clearing, stitching or reconnecting without stopping it.\n\nExpert scope is fine handling against a moving target: the Rivani reads the rhythm of the mechanism or body and places each action in the gap. It needs the actual craft or medical skill for the task and a rhythm regular enough to read; an erratic or too-fast motion is not workable. Moving parts crush and cut light frames as readily as heavy ones, and the Rivani cannot brace against a mechanism's force, only avoid it.\n\n[species baseline refined by training]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Live Mechanism Work",
+    "components": {
+      "Ability": {
+        "name": "Live Mechanism Work",
+        "description": "Work on a running mechanism, an energised system or a moving patient with the hands timed to its motion — adjusting, clearing, stitching or reconnecting without stopping it.\n\nExpert scope is fine handling against a moving target: the Rivani reads the rhythm of the mechanism or body and places each action in the gap. It needs the actual craft or medical skill for the task and a rhythm regular enough to read; an erratic or too-fast motion is not workable. Moving parts crush and cut light frames as readily as heavy ones, and the Rivani cannot brace against a mechanism's force, only avoid it.\n\n[species baseline refined by training]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Fine Handling",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "OZ1CqgAI",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Fine Handling",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Rivani",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 475
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

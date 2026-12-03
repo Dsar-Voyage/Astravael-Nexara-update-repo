@@ -1,39 +1,48 @@
 {
   "Travelling Hush": {
-    "name": "Travelling Hush",
-    "description": "Hold a moving boundary of silence around a small group crossing an active environment, absorbing what the group makes while letting chosen sounds — alarms, a comrade's call, an engine — through to them.\n\nThe pinnacle combines mobile absorption, group scope and selective pass-through in one sustained working that survives the user being hurt or under fire. The boundary is only as quiet as the group's discipline: shouting, gunfire or a dropped load overload it and the excess escapes. It hides sound and nothing else, gives no protection from blast pressure, does not silence people outside it, and anyone who drifts out of the cluster is outside the hush.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Travelling Hush",
+    "components": {
+      "Ability": {
+        "name": "Travelling Hush",
+        "description": "Hold a moving boundary of silence around a small group crossing an active environment, absorbing what the group makes while letting chosen sounds — alarms, a comrade's call, an engine — through to them.\n\nThe pinnacle combines mobile absorption, group scope and selective pass-through in one sustained working that survives the user being hurt or under fire. The boundary is only as quiet as the group's discipline: shouting, gunfire or a dropped load overload it and the excess escapes. It hides sound and nothing else, gives no protection from blast pressure, does not silence people outside it, and anyone who drifts out of the cluster is outside the hush.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Sound separation and absorption",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Stealth",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Sound separation and absorption",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Stealth",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 400
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

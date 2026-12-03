@@ -1,24 +1,33 @@
 {
   "Restoration Authority": {
-    "name": "Restoration Authority",
-    "description": "Sustain restorative contact at a scale and depth that accelerates biological recovery from severe injury, stabilises failing systems, and supports extended treatment. The practitioner’s reserves set the ceiling.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Living Restoration",
-        "amount": 1
+    "id": "Restoration Authority",
+    "components": {
+      "Ability": {
+        "name": "Restoration Authority",
+        "description": "Sustain restorative contact at a scale and depth that accelerates biological recovery from severe injury, stabilises failing systems, and supports extended treatment. The practitioner’s reserves set the ceiling.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Living Restoration",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 239
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

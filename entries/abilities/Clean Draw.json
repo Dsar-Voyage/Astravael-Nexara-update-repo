@@ -1,24 +1,33 @@
 {
   "Clean Draw": {
-    "name": "Clean Draw",
-    "description": "Pull a steady stream of clean air from a better-aired space toward your own face or a small group, keeping smoke, dust or fumes moving away.\n\nThere must be breathable air somewhere near to draw on; in a sealed, filled space there is nothing to bring. The stream is narrow and holds only while you keep at it, and it does not filter what is already in the air or reach further than a room. It does not cure exposure, resist pressure or move anything heavier than a curtain.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Clean Draw",
+    "components": {
+      "Ability": {
+        "name": "Clean Draw",
+        "description": "Pull a steady stream of clean air from a better-aired space toward your own face or a small group, keeping smoke, dust or fumes moving away.\n\nThere must be breathable air somewhere near to draw on; in a sealed, filled space there is nothing to bring. The stream is narrow and holds only while you keep at it, and it does not filter what is already in the air or reach further than a room. It does not cure exposure, resist pressure or move anything heavier than a curtain.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Air currents and pressure",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Air currents and pressure",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 321
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

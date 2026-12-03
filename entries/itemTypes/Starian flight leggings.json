@@ -1,20 +1,29 @@
 {
   "Starian flight leggings": {
-    "name": "Starian flight leggings",
-    "description": "🟢 Uncommon · Streamlined leg armor designed for Starian aerial use — aerodynamic profile, secured panels that resist wind displacement, and articulation that accommodates airborne body positions. [ Standard | Uncommon | Korrvane ]",
-    "category": "Armor",
-    "slot": "legs",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 25
+    "id": "Starian flight leggings",
+    "components": {
+      "ItemDefinition": {
+        "name": "Starian flight leggings",
+        "description": "🟢 Uncommon · Streamlined leg armor designed for Starian aerial use — aerodynamic profile, secured panels that resist wind displacement, and articulation that accommodates airborne body positions. [ Standard | Uncommon | Korrvane ]",
+        "category": "Armor",
+        "slot": "legs",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 25
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 219
       }
-    ]
+    }
   }
 }

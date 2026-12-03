@@ -1,29 +1,38 @@
 {
   "Group Combat Awareness": {
-    "name": "Group Combat Awareness",
-    "description": "🎯 Tracking multiple opponents. +5 Tactics, +5 Dodging.",
-    "traitNarrativeEffects": "Ability to monitor multiple threats simultaneously and position accordingly.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Tactics",
-        "modifier": 5
+    "id": "Group Combat Awareness",
+    "components": {
+      "Trait": {
+        "name": "Group Combat Awareness",
+        "description": "🎯 Tracking multiple opponents. +5 Tactics, +5 Dodging.",
+        "traitNarrativeEffects": "Ability to monitor multiple threats simultaneously and position accordingly.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Tactics",
+            "modifier": 5
+          },
+          {
+            "skill": "Dodging",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 40
+          }
+        ]
       },
-      {
-        "skill": "Dodging",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1712
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 40
-      }
-    ]
+    }
   }
 }

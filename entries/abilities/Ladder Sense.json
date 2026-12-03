@@ -1,24 +1,33 @@
 {
   "Ladder Sense": {
-    "name": "Ladder Sense",
-    "description": "Know precisely where the practitioner's own Vitality sits on the fatigue, strain, injury and overdraft ladder during a working, and stop at a chosen line without overshooting into the next stage.\n\nThe sense is of the practitioner's own body only and gives no reading of another caster. It prevents accidental overdraft, not chosen overdraft: a practitioner who decides to cross into injury still pays injury. In a thin field the ladder climbs faster than it feels, and the sense reports the climb but cannot slow it.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Ladder Sense",
+    "components": {
+      "Ability": {
+        "name": "Ladder Sense",
+        "description": "Know precisely where the practitioner's own Vitality sits on the fatigue, strain, injury and overdraft ladder during a working, and stop at a chosen line without overshooting into the next stage.\n\nThe sense is of the practitioner's own body only and gives no reading of another caster. It prevents accidental overdraft, not chosen overdraft: a practitioner who decides to cross into injury still pays injury. In a thin field the ladder climbs faster than it feels, and the sense reports the climb but cannot slow it.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 537
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

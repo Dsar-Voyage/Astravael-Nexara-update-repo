@@ -1,20 +1,29 @@
 {
   "Contair-pattern rifle": {
-    "name": "Contair-pattern rifle",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "description": "🟢 Uncommon · A precision long-range weapon manufactured to Contair engineering standards. Reliable, accurate, and built for sustained use with minimal maintenance. The standard against which other manufacturers' rifles are measured. Sol-modified variants with unauthorized field adjustments are common on the frontier and may perform differently from factory specification. Ammunition and replacement parts follow Contair's proprietary format. Cost reflects the engineering; cheaper alternatives exist but are not this. Damage type: energy (wounds Starians). [ Reinforced | Restricted | Vexorath Exchange ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 22
+    "id": "Contair-pattern rifle",
+    "components": {
+      "ItemDefinition": {
+        "name": "Contair-pattern rifle",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "🟢 Uncommon · A precision long-range weapon manufactured to Contair engineering standards. Reliable, accurate, and built for sustained use with minimal maintenance. The standard against which other manufacturers' rifles are measured. Sol-modified variants with unauthorized field adjustments are common on the frontier and may perform differently from factory specification. Ammunition and replacement parts follow Contair's proprietary format. Cost reflects the engineering; cheaper alternatives exist but are not this. Damage type: energy (wounds Starians). [ Reinforced | Restricted | Vexorath Exchange ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 22
+          },
+          {
+            "type": "skill",
+            "variable": "Firearms",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Firearms",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 113
       }
-    ]
+    }
   }
 }

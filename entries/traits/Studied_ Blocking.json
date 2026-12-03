@@ -1,22 +1,31 @@
 {
   "Studied: Blocking": {
-    "name": "Studied: Blocking",
-    "description": "Prior study of using shields, arms, or weapons to intercept incoming attacks — timing, positioning, and absorbing or deflecting force.\n\nUseful for defensive combat, protecting others, holding positions, and reducing damage when evasion is not possible. Grants Blocking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Blocking before the story begins — prior training in using shields, arms, or weapons to intercept incoming attacks — timing, positioning, and absorbing or deflecting force. The +15 Blocking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Blocking",
-        "modifier": 15
+    "id": "Studied: Blocking",
+    "components": {
+      "Trait": {
+        "name": "Studied: Blocking",
+        "description": "Prior study of using shields, arms, or weapons to intercept incoming attacks — timing, positioning, and absorbing or deflecting force.\n\nUseful for defensive combat, protecting others, holding positions, and reducing damage when evasion is not possible. Grants Blocking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Blocking before the story begins — prior training in using shields, arms, or weapons to intercept incoming attacks — timing, positioning, and absorbing or deflecting force. The +15 Blocking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Blocking",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1355
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

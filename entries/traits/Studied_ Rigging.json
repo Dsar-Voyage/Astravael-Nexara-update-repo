@@ -1,29 +1,38 @@
 {
   "Studied: Rigging": {
-    "name": "Studied: Rigging",
-    "description": "Prior study of setting up ropes, cables, pulleys, and lifting systems — load calculation, knot work, and safe hoisting under tension.\n\nUseful for cargo operations, construction, rescue, climbing support, and any task requiring controlled lifting. Grants Rigging +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Rigging before the story begins — prior training in setting up ropes, cables, pulleys, and lifting systems — load calculation, knot work, and safe hoisting under tension. The +15 Rigging bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Rigging",
-        "modifier": 15
+    "id": "Studied: Rigging",
+    "components": {
+      "Trait": {
+        "name": "Studied: Rigging",
+        "description": "Prior study of setting up ropes, cables, pulleys, and lifting systems — load calculation, knot work, and safe hoisting under tension.\n\nUseful for cargo operations, construction, rescue, climbing support, and any task requiring controlled lifting. Grants Rigging +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Rigging before the story begins — prior training in setting up ropes, cables, pulleys, and lifting systems — load calculation, knot work, and safe hoisting under tension. The +15 Rigging bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Rigging",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Starian — Nexara",
+          "Starian",
+          "Zencadian — Vigil"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1339
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Starian — Nexara",
-      "Starian",
-      "Zencadian — Vigil"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,35 +1,44 @@
 {
   "rep_shift_house_myralis_help": {
-    "name": "rep_shift_house_myralis_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "Myralis"
+    "id": "rep_shift_house_myralis_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_shift_house_myralis_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "Myralis"
+          },
+          {
+            "type": "story",
+            "query": "The player has just taken an action that meaningfully supports House Myralis — aiding medical operations, supporting clinical research, or defending ethical healthcare practices in Vexorath"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_myralis",
+            "operator": "add",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "instruction": "House Myralis takes note of the player's support. Members of House Myralis should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
+          }
+        ],
+        "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_house_myralis_help\"]!==undefined&&_tk-_cd[\"rep_shift_house_myralis_help\"]<3){skip=true;}else{_cd[\"rep_shift_house_myralis_help\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "story",
-        "query": "The player has just taken an action that meaningfully supports House Myralis — aiding medical operations, supporting clinical research, or defending ethical healthcare practices in Vexorath"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 83
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_myralis",
-        "operator": "add",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "House Myralis takes note of the player's support. Members of House Myralis should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
-      }
-    ],
-    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_house_myralis_help\"]!==undefined&&_tk-_cd[\"rep_shift_house_myralis_help\"]<3){skip=true;}else{_cd[\"rep_shift_house_myralis_help\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

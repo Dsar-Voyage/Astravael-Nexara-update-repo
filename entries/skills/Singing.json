@@ -1,9 +1,18 @@
 {
   "Singing": {
-    "name": "Singing",
-    "attribute": "charisma",
-    "type": "profession",
-    "description": "Covers: performing a practiced vocal piece with the voice and range the character actually has, including breath, pitch, phrasing and stage presence. Not: playing an instrument, which is Musicianship. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Singing",
+    "components": {
+      "Skill": {
+        "name": "Singing",
+        "attribute": "charisma",
+        "type": "profession",
+        "description": "Covers: performing a practiced vocal piece with the voice and range the character actually has, including breath, pitch, phrasing and stage presence. Not: playing an instrument, which is Musicianship. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 102
+      }
+    }
   }
 }

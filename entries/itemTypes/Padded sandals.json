@@ -1,15 +1,24 @@
 {
   "Padded sandals": {
-    "name": "Padded sandals",
-    "description": "⚪ Common · Basic open footwear with reinforced sole padding. Minimal foot protection for indoor, training, and residential use. [ Basic | Common | Relstaris Grand Market ]",
-    "category": "Armor",
-    "slot": "feet",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 8
+    "id": "Padded sandals",
+    "components": {
+      "ItemDefinition": {
+        "name": "Padded sandals",
+        "description": "⚪ Common · Basic open footwear with reinforced sole padding. Minimal foot protection for indoor, training, and residential use. [ Basic | Common | Relstaris Grand Market ]",
+        "category": "Armor",
+        "slot": "feet",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 8
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 221
       }
-    ]
+    }
   }
 }

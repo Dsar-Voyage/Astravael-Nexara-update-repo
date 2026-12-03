@@ -1,48 +1,52 @@
 {
   "quest_done_corridor_the_manifest_that_lies": {
-    "name": "quest_done_corridor_the_manifest_that_lies",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Corridor — The Manifest That Lies"
+    "id": "quest_done_corridor_the_manifest_that_lies",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_corridor_the_manifest_that_lies",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Corridor — The Manifest That Lies"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.dustfall",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.bent_halo",
+            "operator": "add",
+            "value": 3
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_corsair",
+            "value": 1,
+            "operator": "subtract"
+          },
+          {
+            "type": "story",
+            "instruction": "The load and its false manifest are the player's business now as much as the crew's. What Brannoc counted is what actually travels; what Miren Tal or Veyra Corsair noticed stays noticed. Refusal leaves the crew looking elsewhere and remembering the refusal; acceptance binds the player to the run's terms and to nothing more."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 588
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 240
-      },
-      {
-        "type": "write-number",
-        "key": "city.dustfall",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.bent_halo",
-        "operator": "add",
-        "value": 3
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_corsair",
-        "operator": "subtract",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The load and its false manifest are the player's business now as much as the crew's. What Brannoc counted is what actually travels; what Miren Tal or Veyra Corsair noticed stays noticed. Refusal leaves the crew looking elsewhere and remembering the refusal; acceptance binds the player to the run's terms and to nothing more."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

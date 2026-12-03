@@ -1,15 +1,24 @@
 {
   "Threat Reading": {
-    "name": "Threat Reading",
-    "description": "Read a room, street or approach for the person who is about to become a problem: weight shifts, hand placement, eyes that check exits, tempers past their edge. Gives early warning and a likely first move, not a certain one; a trained infiltrator or a calm professional can pass the read. Works only on people actually in view and says nothing about what they carry that cannot be seen.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Perception",
-        "amount": 20
+    "id": "Threat Reading",
+    "components": {
+      "Ability": {
+        "name": "Threat Reading",
+        "description": "Read a room, street or approach for the person who is about to become a problem: weight shifts, hand placement, eyes that check exits, tempers past their edge. Gives early warning and a likely first move, not a certain one; a trained infiltrator or a calm professional can pass the read. Works only on people actually in view and says nothing about what they carry that cannot be seen.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Perception",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 696
       }
-    ]
+    }
   }
 }

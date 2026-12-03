@@ -1,24 +1,33 @@
 {
   "Weapons Down": {
-    "name": "Weapons Down",
-    "description": "Bring an armed and hostile party to lower their weapons and hear the practitioner out, through demonstrated composure and a credible offer, before anyone commits to violence.\n\nThe lowering is a pause, not a surrender: the weapons stay in hand, and the offer must be real. It fails against a party under orders to fight, a party that has already been fired on, or anyone who cannot see the practitioner's face. No deception, no compulsion, and nothing that holds once the offer is refused.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Weapons Down",
+    "components": {
+      "Ability": {
+        "name": "Weapons Down",
+        "description": "Bring an armed and hostile party to lower their weapons and hear the practitioner out, through demonstrated composure and a credible offer, before anyone commits to violence.\n\nThe lowering is a pause, not a surrender: the weapons stay in hand, and the offer must be real. It fails against a party under orders to fight, a party that has already been fired on, or anyone who cannot see the practitioner's face. No deception, no compulsion, and nothing that holds once the offer is refused.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Leadership",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Authority Projection",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Leadership",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Authority Projection",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 533
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

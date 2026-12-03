@@ -1,24 +1,33 @@
 {
   "Reshape Around": {
-    "name": "Reshape Around",
-    "description": "Reshape slightly to slip one grab or strike. Limited reshaping only; it costs hydration and recovery.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Reshape Around",
+    "components": {
+      "Ability": {
+        "name": "Reshape Around",
+        "description": "Reshape slightly to slip one grab or strike. Limited reshaping only; it costs hydration and recovery.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Pattern interlock defense",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Pattern interlock defense",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 824
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

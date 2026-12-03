@@ -1,52 +1,61 @@
 {
   "quest_unlock_house_corsair_three_branches_one_answer": {
-    "name": "quest_unlock_house_corsair_three_branches_one_answer",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Corsair Estate"
+    "id": "quest_unlock_house_corsair_three_branches_one_answer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_house_corsair_three_branches_one_answer",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Corsair Estate"
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_corsair",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          },
+          {
+            "type": "quest-status",
+            "questId": "House Corsair — Three Branches, One Answer",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "query": "Xyren Corsair has, in play and to the player's face, laid out three branch accounts of one short consignment and asked the player to find out which is true and say so before the family."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At Xyren’s Office in Corsair Estate, Xyren Corsair can offer this work during a direct conversation: Establish which of the three branches' accounts of the short consignment actually holds, and tell Xyren Corsair the answer in the Family Council Room with Korriven, Tavren and Maelrix present. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "House Corsair — Three Branches, One Answer"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.house_corsair_three_branches_one_answer",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.house_corsair_three_branches_one_answer'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.house_corsair_three_branches_one_answer'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.house_corsair_three_branches_one_answer',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "rep.house_corsair",
-        "operator": "greaterThanOrEqual",
-        "value": 30
-      },
-      {
-        "type": "quest-status",
-        "questId": "House Corsair — Three Branches, One Answer",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThan",
-        "value": 0
-      },
-      {
-        "type": "story",
-        "query": "Xyren Corsair has, in play and to the player's face, laid out three branch accounts of one short consignment and asked the player to find out which is true and say so before the family."
+      "Template": {},
+      "Order": {
+        "order": 607
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At Xyren’s Office in Corsair Estate, Xyren Corsair can offer this work during a direct conversation: Establish which of the three branches' accounts of the short consignment actually holds, and tell Xyren Corsair the answer in the Family Council Room with Korriven, Tavren and Maelrix present. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "House Corsair — Three Branches, One Answer"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.house_corsair_three_branches_one_answer",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.house_corsair_three_branches_one_answer'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.house_corsair_three_branches_one_answer'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.house_corsair_three_branches_one_answer',operator:'set',value:_d});}}}"
+    }
   }
 }

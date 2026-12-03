@@ -1,24 +1,33 @@
 {
   "Feint Discard": {
-    "name": "Feint Discard",
-    "description": "Recognise a feint as it begins and decline to answer it, holding guard for the true attack behind it.\n\nThe discard is a read of weight, hips and eyes, and works against fighters whose feints the practitioner has seen or whose style is known; a genuinely novel deception still draws the guard. It does not block the true attack by itself, only keeps the guard where it should be, and a feint that turns into a real strike is met as a real strike.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Feint Discard",
+    "components": {
+      "Ability": {
+        "name": "Feint Discard",
+        "description": "Recognise a feint as it begins and decline to answer it, holding guard for the true attack behind it.\n\nThe discard is a read of weight, hips and eyes, and works against fighters whose feints the practitioner has seen or whose style is known; a genuinely novel deception still draws the guard. It does not block the true attack by itself, only keeps the guard where it should be, and a feint that turns into a real strike is met as a real strike.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Defensive Reading",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Defensive Reading",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 540
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

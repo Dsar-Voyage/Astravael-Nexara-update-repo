@@ -1,54 +1,23 @@
 {
   "arena_ladder_accept_again": {
-    "name": "arena_ladder_accept_again",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "event.active",
-        "operator": "equals",
-        "value": false
+    "id": "arena_ladder_accept_again",
+    "components": {
+      "TriggerDefinition": {
+        "name": "arena_ladder_accept_again",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
       },
-      {
-        "type": "read-number",
-        "key": "arena.stage",
-        "operator": "equals",
-        "value": 5
-      },
-      {
-        "type": "quest-status",
-        "questId": "Korrvane — The Genesis Ladder",
-        "operator": "notEquals",
-        "value": "hidden"
-      },
-      {
-        "type": "story",
-        "query": "The player, as the certified weekly champion, has publicly accepted the Genesis Ladder before the judges"
+      "Template": {},
+      "Order": {
+        "order": 792
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "arena.stage",
-        "operator": "set",
-        "value": 6
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "genesis_ladder_attempt"
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.active",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.running.genesis_ladder_attempt",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

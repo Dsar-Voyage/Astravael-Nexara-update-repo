@@ -1,28 +1,36 @@
 {
   "Windscour Beach": {
-    "x": 5,
-    "y": -16,
-    "name": "Windscour Beach",
-    "basicInfo": "[Transit · Low] Ground holds nearly all of this cell, a mix of low green and grey broken rock, with the sea reduced to a bright strip along one side. Wind arrives salted and does not let the vegetation stand tall. Between the rock outcrops the turf is firm and open, which makes the whole stretch usable for landing and unremarkable to cross on foot. Luminous Forest holds the ground northward beyond the last of the outcrops. The rock stands proud in rounded backs rather than edges, worn smooth on top and easy to walk over.\n\nWhere Windscour Beach meets the water there is stone to stand on and little else; landings are possible and rarely worth it. Wildlife works the tideline; a careless camp attracts it.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Windscour Beach",
+    "components": {
+      "Region": {
+        "x": 5,
+        "y": -16,
+        "name": "Windscour Beach",
+        "basicInfo": "[Transit · Low] Ground holds nearly all of this cell, a mix of low green and grey broken rock, with the sea reduced to a bright strip along one side. Wind arrives salted and does not let the vegetation stand tall. Between the rock outcrops the turf is firm and open, which makes the whole stretch usable for landing and unremarkable to cross on foot. Luminous Forest holds the ground northward beyond the last of the outcrops. The rock stands proud in rounded backs rather than edges, worn smooth on top and easy to walk over.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/63209f39-65cf-4cc2-b95f-0aa32210e553.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/987bf303-d42b-4dcd-8919-1a66a02b6197.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Where Windscour Beach meets the water there is stone to stand on and little else; landings are possible and rarely worth it. Wildlife works the tideline; a careless camp attracts it.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 348
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

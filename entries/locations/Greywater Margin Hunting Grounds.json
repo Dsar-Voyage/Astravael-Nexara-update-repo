@@ -1,24 +1,20 @@
 {
   "Greywater Margin Hunting Grounds": {
-    "name": "Greywater Margin Hunting Grounds",
-    "region": "Greywater Margin",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 3,
-    "y": -12,
-    "basicInfo": "Open ground and scattered timber stands along the forest margin where the continuous canopy breaks apart. The transition zone draws fauna from both forest and open country — Trailhounds work this margin with their handlers, Dustrunners probe from the waste, and Fieldmoth swarms drift from the beacon lines at night. The mix of cover and open ground makes it natural hunting territory.",
-    "hiddenInfo": "Helvyra's route maintenance crews use the margin as a staging area for forest patrols, and an informal market in pelts, Dustrunner teeth, and Fieldmoth wing cases operates from a camp that no one officially acknowledges. The camp is technically on unclaimed ground, but a Dravon patrol has started visiting every second week, which the traders interpret as a protection arrangement and Dravon interprets as a census.",
-    "areas": {
-      "Forest Edge": {
-        "description": "The tree line — scattered conifers and scrub thinning to open ground. Game trails emerge from the timber and cross the margin toward water. Trailhound handler teams work the edge in pairs, tracking Dustrunner sign. Fieldmoth cocoons hang in the lower branches at the forest edge, dormant by day. The ground is a mix of needle litter, gravel, and the first grass-like growth.",
-        "paths": [
-          "Open Margin",
-          "Trader Camp"
-        ],
+    "id": "Greywater Margin Hunting Grounds",
+    "components": {
+      "Location": {
+        "name": "Greywater Margin Hunting Grounds",
+        "region": "Greywater Margin",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 3,
+        "y": -12,
+        "basicInfo": "Open ground and scattered stands of timber stretch along the forest margin where the continuous canopy finally breaks apart. This transition zone draws wildlife from both the forest and the open country beyond: Trailhounds work the margin alongside their handlers, Dustrunners probe from the waste, and Fieldmoth swarms drift from the beacon lines after nightfall. With its mix of tree cover and open terrain, the borderland serves as natural hunting territory.",
+        "hiddenInfo": "Helvyra's route maintenance crews use the margin as a staging area for forest patrols, while an informal market in pelts, Dustrunner teeth, and Fieldmoth wing cases operates out of a camp that no one officially acknowledges. Although the camp sits on technically unclaimed ground, a Dravon patrol has started visiting every second week—a routine that the traders interpret as a protection arrangement and Dravon interprets as a census.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f526c3a3-ac23-48e3-8819-92bbb906b75a.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd3c4f5a-a53d-4375-bdfc-52148587b8c5.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,59 +23,17 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Forest Edge": true,
+          "Open Margin": true,
+          "Trader Camp": true
         }
       },
-      "Open Margin": {
-        "description": "Open ground between the timber and the waste — low scrub, exposed rock, and grass tussocks. Visibility is good in all directions. Dustrunner tracks cross the margin from east to west, following the game trails. A beacon post on the margin edge hums at night, drawing Fieldmoth swarms from the forest. The post's light is dimmer than it should be — something has been feeding on its charge.",
-        "paths": [
-          "Forest Edge",
-          "Trader Camp"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bae240d2-ecab-4d60-a4eb-cc6ca1cf436c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Trader Camp": {
-        "description": "An informal camp at the margin where pelts, teeth, wing cases, and other fauna products change hands. Three shelters, a fire circle, and a drying rack for hides. The traders are frontier people — route crew, settlement volunteers, off-duty handlers. Prices are fair, provenance is not discussed. A Dravon patrol marker sits at the camp's north edge, planted two weeks ago. The traders have not moved it.",
-        "paths": [
-          "Forest Edge",
-          "Open Margin"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7073358b-bb94-4553-8803-493a7c9cfc79.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 154
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e2e0492-7a28-44c4-a1e1-dc3d6f25cb82.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Field Substitution": {
-    "name": "Field Substitution",
-    "description": "Substitute an unavailable resource with something at hand, another fuel, a different part, a comparable medicine, an unfamiliar food, that actually serves the purpose.\n\nThe substitute must exist in the scene and be recognisable to you as workable; it does no better than the original and may do worse. One substitution per need, and a substitution that fails safely is the standard, not one that guesses.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Field Substitution",
+    "components": {
+      "Ability": {
+        "name": "Field Substitution",
+        "description": "Substitute an unavailable resource with something at hand, another fuel, a different part, a comparable medicine, an unfamiliar food, that actually serves the purpose.\n\nThe substitute must exist in the scene and be recognisable to you as workable; it does no better than the original and may do worse. One substitution per need, and a substitution that fails safely is the standard, not one that guesses.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Provisioning",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Resource Efficiency",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Provisioning",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Resource Efficiency",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 622
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

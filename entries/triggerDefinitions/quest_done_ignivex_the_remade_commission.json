@@ -1,36 +1,40 @@
 {
   "quest_done_ignivex_the_remade_commission": {
-    "name": "quest_done_ignivex_the_remade_commission",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Ignivex — The Remade Commission"
+    "id": "quest_done_ignivex_the_remade_commission",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_ignivex_the_remade_commission",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Ignivex — The Remade Commission"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.ignivex",
+            "value": 4,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The Halessins remember who worked the after-hours furnace with them and what each finally said about the ruin. The client has what was delivered and knows only what the family chose to tell. Whatever blame was taken or set down stays where the three of them put it; the Rivalry Yard learns of it only if someone talks."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 570
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 180
-      },
-      {
-        "type": "write-number",
-        "key": "city.ignivex",
-        "operator": "add",
-        "value": 4
-      },
-      {
-        "type": "story",
-        "instruction": "The Halessins remember who worked the after-hours furnace with them and what each finally said about the ruin. The client has what was delivered and knows only what the family chose to tell. Whatever blame was taken or set down stays where the three of them put it; the Rivalry Yard learns of it only if someone talks."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

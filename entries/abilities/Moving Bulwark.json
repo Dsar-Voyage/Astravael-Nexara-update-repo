@@ -1,39 +1,48 @@
 {
   "Moving Bulwark": {
-    "name": "Moving Bulwark",
-    "description": "Hold a barrier over a moving group, a vehicle or a flight in formation while it travels at speed, keeping the cover intact through sustained fire, through turns and through the user's own injury.\n\nMovement broke every earlier barrier; this keeps one whole while what it covers moves fast and the user moves with it. The cover is still limited to the practised range around the user and thins as it spreads over a larger body. It is not immunity: heavy, repeated impact wears it down, and the strain of holding it under fire builds until the user fails. Nothing passes through in either direction while it stands, including the group's own return fire.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic barriers",
-        "amount": 1
+    "id": "Moving Bulwark",
+    "components": {
+      "Ability": {
+        "name": "Moving Bulwark",
+        "description": "Hold a barrier over a moving group, a vehicle or a flight in formation while it travels at speed, keeping the cover intact through sustained fire, through turns and through the user's own injury.\n\nMovement broke every earlier barrier; this keeps one whole while what it covers moves fast and the user moves with it. The cover is still limited to the practised range around the user and thins as it spreads over a larger body. It is not immunity: heavy, repeated impact wears it down, and the strain of holding it under fire builds until the user fails. Nothing passes through in either direction while it stands, including the group's own return fire.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic barriers",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "characterLevel",
-        "amount": 12
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 356
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

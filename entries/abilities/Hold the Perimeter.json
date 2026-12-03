@@ -1,24 +1,33 @@
 {
   "Hold the Perimeter": {
-    "name": "Hold the Perimeter",
-    "description": "Take a covered position on a perimeter and keep one approach closed against people coming at it. It covers one approach, from real cover, with real ammunition.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Hold the Perimeter",
+    "components": {
+      "Ability": {
+        "name": "Hold the Perimeter",
+        "description": "Take a covered position on a perimeter and keep one approach closed against people coming at it. It covers one approach, from real cover, with real ammunition.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Firearms",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Sol frontier kit practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Firearms",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Sol frontier kit practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 741
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

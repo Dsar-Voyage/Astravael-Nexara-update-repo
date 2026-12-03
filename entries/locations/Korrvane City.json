@@ -1,23 +1,20 @@
 {
   "Korrvane City": {
-    "name": "Korrvane City",
-    "region": "The Stacked City",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "Korrvane City is the broad civic hub of the cliff metropolis, the layer where visitors first understand that open sky is road space and public training is ordinary. It presents a three-dimensional Starian metropolis built through cliff faces, elevated platforms, suspended civic layers and open sky corridors, without absorbing the work of the specialized locations around it. Storm-metal platforms and suspended walks stack above the cliff faces, banners snapping in constant wind, while residents read house colors and match histories as casually as street signs. Vertical streets climb between layers, suspended bridges cross the gaps, and rooftop landing pads take the arrivals that never touch a stair. The sky here is not empty space above the city; it is the main road system, sorted by speed and marked with directional lights. Ordinary life fills the rest: deliveries dropped onto terrace pads, children learning lane control long before anything resembling combat, families watching practice from balconies, and lifts and ramps carrying the many residents who do not fly. Most people here hold occupations that have nothing to do with competition. It is loud, airborne and communal without being a warzone, and wind conditions reorganize more of the day than any schedule does.",
-    "hiddenInfo": "The hub's real tension is that Korrvane measures everyone in public and then has to live with the results. Challenge boards and bracket displays are officially neutral, but posting order, board placement and display prominence are quiet political instruments, and someone is always arguing that a legal challenge was buried under three open-house notices. City Watch Perches log far more than unsafe challenges: obstruction reports, repeat aggressors and the slow accumulation of grudges that have not yet become matches. The watch answers to civic administration, not to Genesis directly, and its officers are not Dravon-style enforcers, which means their authority depends entirely on the crowd agreeing with them in the moment. On the residential terraces, families who have never fielded a competitor carry opinions about the ladder as strong as any house's, and retired contenders teaching at the learning terraces pass down old rivalries alongside lane etiquette. The gap between what the boards say and what the neighborhoods know is where most city rumors begin.",
-    "areas": {
-      "City Arrival Platforms": {
-        "description": "Broad landing terraces cut into the upper cliff for gate traffic, long-distance fliers and civic transit. Arrivals are held here long enough to receive lane guidance before entering denser airspace, and directional lights sort them by speed. The decking is layered stone over storm-metal, scuffed pale where landings have worn the surface treatment away, and the perimeter markings carry two generations of lane symbols at once. Attendants point newcomers toward the outer bands and remind them that couriers hold priority inside the marked cuts, while ramps and lift heads at the inner edge take everyone who is not going to fly. The first thing most visitors notice is the wind, and the second is that nobody else is using the safety rails.",
-        "paths": [
-          "Upper Flight Courts",
-          "Mid-Level Civic Walks",
-          "Windbreak Balconies"
-        ],
+    "id": "Korrvane City",
+    "components": {
+      "Location": {
+        "name": "Korrvane City",
+        "region": "The Stacked City",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "Korrvane City is the broad civic hub of the cliff metropolis, the layer where visitors first understand that open sky is road space and public training is ordinary. Built through cliff faces, elevated platforms, suspended civic layers, and open sky corridors, this three-dimensional Starian metropolis introduces the city's scale without absorbing the work of the specialized locations around it. Storm-metal platforms and suspended walks stack above the cliff faces, banners snapping in constant wind while residents read house colors and match histories as casually as street signs. Vertical streets climb between layers, suspended bridges cross the open gaps, and rooftop landing pads take arrivals that never touch a stair. Here the sky is not empty space above the buildings; it is the main road system, sorted by speed and marked with directional lights. Everyday life fills the rest of the hub: deliveries drop onto terrace pads, children learn lane control long before anything resembling combat, families watch practice from balconies, and lifts and ramps carry the many residents who do not fly. Most people here hold occupations that have nothing to do with competition. The hub is loud, airborne, confident, and communal without being a warzone, and shifting wind conditions reorganize more of the day than any schedule does.",
+        "hiddenInfo": "The hub's real tension is that Korrvane measures everyone in public and then has to live with the results. Challenge boards and bracket displays are officially neutral, yet posting order, board placement, and display prominence work as quiet political instruments, and someone is always arguing that a legal challenge was buried under three open-house notices. The City Watch Perches log far more than unsafe challenges: they track obstruction reports, repeat aggressors, and the slow accumulation of grudges that have not yet become matches. Because the watch answers to civic administration rather than to Genesis directly—and because its officers are not Dravon-style enforcers—their authority depends entirely on the surrounding crowd agreeing with them in the moment. Out on the residential terraces, families who have never fielded a competitor carry opinions about the ladder as strong as any house's, while retired contenders teaching at the learning terraces pass down old rivalries alongside lane etiquette. The gap between what the official boards display and what the neighborhoods already know is where most city rumors begin.",
+        "x": 36,
+        "y": 153,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3a4a3f0d-c03c-438b-8b8f-6ddd2b58e489.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c19af36d-84cf-4901-adb4-f8d44bb31eb1.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -26,209 +23,25 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "City Arrival Platforms": true,
+          "Upper Flight Courts": true,
+          "Mid-Level Civic Walks": true,
+          "Windbreak Balconies": true,
+          "Mixed-House Residential Terraces": true,
+          "Civic Learning Terraces": true,
+          "Public Challenge Boards": true,
+          "Local Bracket Displays": true,
+          "Civic Training Platforms": true,
+          "City Watch Perches": true,
+          "Player Home — Korrvane": true
         }
       },
-      "Upper Flight Courts": {
-        "description": "Open public platforms where experienced fliers gather to stretch, warm up and drop into the high-speed city routes. Regulars trade route conditions and merge warnings while watching newcomers hesitate at the edge. The courts are bare working decks of heavy stone and bronze-black trim, with banner lines strung along the windward side so anyone can read the gusts before committing to a launch. Couriers cut through between jobs, off-shift civic workers use the far end for conditioning, and instructors bring older students up to practice merges under supervision rather than in live traffic. Launches are constant enough that the court has its own rhythm of shadows crossing the deck.",
-        "paths": [
-          "City Arrival Platforms",
-          "Mid-Level Civic Walks",
-          "City Watch Perches",
-          "Civic Training Platforms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/723bd82a-f223-4630-b57b-add0d9c68bfa.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Mid-Level Civic Walks": {
-        "description": "Wide pedestrian and low-flight paths threading administrative offices, public halls, food access and district routes together. This is the city's connective tissue, busy at every hour, with low-speed lanes marked directly into the decking. Storm-metal railings run the outer edges, worn smooth where people lean to watch the drop, and suspended bridges carry the walks across the open gaps without ever leaving the wind. Residents move between levels, couriers descend to hand-height for a delivery and lift away again, families walk children toward the learning terraces, and drifting above the low-flight lane draws immediate commentary from the ground. Conversations here are half-shouted over the traffic and half-conducted by hand signal.",
-        "paths": [
-          "City Arrival Platforms",
-          "Upper Flight Courts",
-          "Windbreak Balconies",
-          "Mixed-House Residential Terraces",
-          "Civic Learning Terraces",
-          "Public Challenge Boards",
-          "Local Bracket Displays",
-          "Civic Training Platforms",
-          "City Watch Perches"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3f78ae61-d0ed-44ba-a9ae-0f87231053a6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Windbreak Balconies": {
-        "description": "Sheltered civic balconies set behind storm-metal baffles, built for conversation, rest, family viewing and refuge when gust conditions turn dangerous. Older residents claim favored seats and hold them for years. The baffles are angled sheets pitted by years of grit, and behind them the noise of the city drops to something conversational, which is the entire reason the balconies exist. On ordinary afternoons they hold card games, homework, infants being fed and families watching practice on the courts opposite, and gust shelter here is a civic function rather than a courtesy. When the sirens call a hard-wind hold, these fill within minutes and the city goes unexpectedly quiet.",
-        "paths": [
-          "City Arrival Platforms",
-          "Mid-Level Civic Walks",
-          "Mixed-House Residential Terraces"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/58c6711f-f697-4c2e-9678-14b51671fbd2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Mixed-House Residential Terraces": {
-        "description": "Lived-in housing layers for ordinary families, smaller houses, civic workers and retired contenders whose lives are not organized around the six major districts. Shared balconies, reinforced courtyards, neighborhood kitchens and slow access lanes make this the clearest view of everyday Korrvane. The buildings are heavy stone with bronze-black trim, built back into the cliff where they can be and out onto platforms where they cannot, and every courtyard is reinforced because somebody's relative eventually lands in it badly. Banners hang from the balconies out of loyalty rather than obligation, and residents who have never competed argue about the bracket as fiercely as anyone who has. Laundry lines and practice dummies share the same courtyard.",
-        "paths": [
-          "Mid-Level Civic Walks",
-          "Windbreak Balconies",
-          "Civic Learning Terraces"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a88fa5aa-9ca2-470a-b345-781c1ef5f8d9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Civic Learning Terraces": {
-        "description": "Public school and youth-learning clusters teaching general education, house history, lane etiquette, movement safety and basic physical conditioning. These are schools first, not fighter academies, and teachers say so often. The terraces are stepped decks with low rails, sheltered classrooms cut back into the stone, and open floors where classes practice landing, stopping and holding position inside a marked band. Children learn to read directional lights and to yield to emergency descent before they learn any technique, and much of the rest is public conduct: how to decline a challenge, how to lose where others can see. Lessons are scheduled around tournament traffic because half the class will be at the Arena otherwise.",
-        "paths": [
-          "Mid-Level Civic Walks",
-          "Mixed-House Residential Terraces",
-          "Civic Training Platforms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d773ea4b-9c3c-4eb9-9919-4e989953e785.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Challenge Boards": {
-        "description": "Officially maintained boards carrying legal challenges, public sparring requests, training invitations and open-house events. Postings are verified before they go up, and pulling one down without authority is itself an offense. The boards are broad storm-metal panels set into a sheltered wall, close enough to the low-flight lane that a courier can read the top rows without landing, and the surface around them is scarred from generations of leaning and arguing. Onlookers make sure a declared challenge names an approved space, and ordinary notices share the same frame: a house looking for a trainer, a school asking for volunteers. A crowd forms whenever an unexpected name appears beside a well-known one.",
-        "paths": [
-          "Mid-Level Civic Walks",
-          "Local Bracket Displays",
-          "Civic Training Platforms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/18c6e45f-5227-485b-adf6-226bdeed7f8e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Local Bracket Displays": {
-        "description": "Citywide visual panels showing the running weekly bracket, prior results, public odds and ladder eligibility, rendered in symbols and portraits rather than dense text. They update mid-match, and the surrounding walkway noise rises and falls with them. The panels are mounted high on civic frontages and angled for readers on foot and in the low-flight lane alike, their reinforced glass replaced often enough that the newest are noticeably clearer than their neighbors. Vendors position themselves within sight of one, and off-shift workers stop to check a single line and stay for the next three. Arguments about a disputed result usually start within arm's reach of a display.",
-        "paths": [
-          "Mid-Level Civic Walks",
-          "Public Challenge Boards"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4b158a7b-f658-472c-9b3d-7529873ece28.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Civic Training Platforms": {
-        "description": "Open public exercise decks with training rigs mounted straight into the surrounding civic buildings, used for health, youth classes, physical education and non-professional sparring. Nobody here is preparing for the ladder. Older residents work through slow movement routines at one end while a school class occupies the other, and the middle belongs to whoever booked it. Practice bouts are agreed between partners with the exercise named in advance and either side free to stop, and the supervising instructors care more about control than outcomes. The impact marks on the walls are old, repainted, and treated as part of the finish.",
-        "paths": [
-          "Mid-Level Civic Walks",
-          "Upper Flight Courts",
-          "Civic Learning Terraces",
-          "Public Challenge Boards"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fc5e1da-2b0a-4920-80f0-9fd722e5409e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "City Watch Perches": {
-        "description": "Elevated observation posts for civic responders who break up unsafe challenges, clear lane obstructions and handle collateral damage. They are not enforcers in the Dravon sense; their job is to keep a physical culture from tipping into chaos. The perches are small storm-metal boxes bracketed onto structure where routes merge, fitted with signal lights, a clear view of several lanes and a bench nobody finds comfortable for a full shift. Officers watch for hovering in active merges, for deliberate wake disruption, which the city treats as hostile conduct, and for challenges that have not moved into an approved lane. Watch officers spend most shifts talking people down rather than intervening.",
-        "paths": [
-          "Upper Flight Courts",
-          "Mid-Level Civic Walks"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d06f609f-9377-49c1-bf48-eee0e8f5c8e7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 25
       }
-    },
-    "x": 36,
-    "y": 153,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5ef1550-6356-4f99-a630-a9797bf47325.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

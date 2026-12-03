@@ -1,24 +1,33 @@
 {
   "Cuff and Carry": {
-    "name": "Cuff and Carry",
-    "description": "Secure a subdued person with actual restraints, ties, cuffs or an improvised binding, and move them a distance without injuring them or letting them slip.\n\nThe restraints must be to hand; none are created. One person, already subdued, and the carry is at your actual strength over ground you can walk. A person who wakes or recovers fights the carry, and a rough carry over a long way is itself an injury to avoid.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Cuff and Carry",
+    "components": {
+      "Ability": {
+        "name": "Cuff and Carry",
+        "description": "Secure a subdued person with actual restraints, ties, cuffs or an improvised binding, and move them a distance without injuring them or letting them slip.\n\nThe restraints must be to hand; none are created. One person, already subdued, and the carry is at your actual strength over ground you can walk. A person who wakes or recovers fights the carry, and a rough carry over a long way is itself an injury to avoid.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Nonlethal Control",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Nonlethal Control",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 611
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

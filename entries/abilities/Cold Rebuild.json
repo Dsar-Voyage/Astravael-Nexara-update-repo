@@ -1,24 +1,33 @@
 {
   "Cold Rebuild": {
-    "name": "Cold Rebuild",
-    "description": "Rebuild a machine into a working whole from salvaged parts of different machines.\n\nThe new outcome is a working machine where none existed; parts must exist and be compatible enough, and it takes proper time and tools. The result is as good as its worst part.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Cold Rebuild",
+    "components": {
+      "Ability": {
+        "name": "Cold Rebuild",
+        "description": "Rebuild a machine into a working whole from salvaged parts of different machines.\n\nThe new outcome is a working machine where none existed; parts must exist and be compatible enough, and it takes proper time and tools. The result is as good as its worst part.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Mechanics",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Technical Aptitude",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Mechanics",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Technical Aptitude",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 632
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

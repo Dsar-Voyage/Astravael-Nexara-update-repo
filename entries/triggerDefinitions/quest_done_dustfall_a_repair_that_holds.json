@@ -1,42 +1,46 @@
 {
   "quest_done_dustfall_a_repair_that_holds": {
-    "name": "quest_done_dustfall_a_repair_that_holds",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Dustfall — Patch It Before Dark"
+    "id": "quest_done_dustfall_a_repair_that_holds",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_dustfall_a_repair_that_holds",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Dustfall — Patch It Before Dark"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.dustfall",
+            "operator": "add",
+            "value": 12
+          },
+          {
+            "type": "write-number",
+            "key": "rep.last_line_company",
+            "value": 5,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The repair holds. In Dustfall, that's the highest praise — something that works and keeps working. The community remembers who keeps things running."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 364
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 120
-      },
-      {
-        "type": "write-number",
-        "key": "city.dustfall",
-        "operator": "add",
-        "value": 12
-      },
-      {
-        "type": "write-number",
-        "key": "rep.last_line_company",
-        "operator": "add",
-        "value": 5
-      },
-      {
-        "type": "story",
-        "instruction": "The repair holds. In Dustfall, that's the highest praise — something that works and keeps working. The community remembers who keeps things running."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

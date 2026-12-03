@@ -1,25 +1,34 @@
 {
   "Formation Step": {
-    "name": "Formation Step",
-    "description": "Keep your place beside willing allies so that none of you is left exposed. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Meridian formation drill",
-        "amount": 1
+    "id": "Formation Step",
+    "components": {
+      "Ability": {
+        "name": "Formation Step",
+        "description": "Keep your place beside willing allies so that none of you is left exposed. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Meridian formation drill",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 786
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

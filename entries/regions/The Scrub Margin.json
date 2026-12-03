@@ -1,28 +1,36 @@
 {
   "The Scrub Margin": {
-    "x": 18,
-    "y": -6,
-    "name": "The Scrub Margin",
-    "basicInfo": "[Transit · High] Bare ground takes up as much of this cell as building does: grit, low scrub and hard-packed dust between the last composite rows. A patrol road runs the edge, surfaced and kerbed where the structures stop, with marker posts along it at even spacing. Off the road the dust holds tracks and the scrub grows only in the lee of the rows. Light on the open side is plain daylight, and the red fittings on the last frontages read weakly against it. A flier finds level ground on the open side and none at all among the rows. Part of Quilrath.\n\nCross The Scrub Margin to reach Quilrath's real districts; it holds only what the city overflows. Redline command-lights mark whose ground this is.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Scrub Margin",
+    "components": {
+      "Region": {
+        "x": 18,
+        "y": -6,
+        "name": "The Scrub Margin",
+        "basicInfo": "[Transit · High] Bare ground takes up as much of this cell as building does: grit, low scrub and hard-packed dust between the last composite rows. A patrol road runs the edge, surfaced and kerbed where the structures stop, with marker posts along it at even spacing. Off the road the dust holds tracks and the scrub grows only in the lee of the rows. Light on the open side is plain daylight, and the red fittings on the last frontages read weakly against it. A flier finds level ground on the open side and none at all among the rows. Part of Quilrath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c187a9e-5d63-4c6a-b282-910ede673abb.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c1a9622-6dde-4ed5-a7cc-dc640457ffa5.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 31
+        },
+        "factions": [],
+        "hiddenInfo": "Cross The Scrub Margin to reach Quilrath's real districts; it holds only what the city overflows. Redline command-lights mark whose ground this is.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 94
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 31
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

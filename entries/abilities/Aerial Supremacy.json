@@ -1,29 +1,38 @@
 {
   "Aerial Supremacy": {
-    "name": "Aerial Supremacy",
-    "description": "Absolute control in three-dimensional combat, combining Starian flight with trained engagement techniques at speeds and angles that ground-bound opponents cannot match. Gravity is not absent; it is managed.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Starian aerial engagement",
-        "amount": 1
+    "id": "Aerial Supremacy",
+    "components": {
+      "Ability": {
+        "name": "Aerial Supremacy",
+        "description": "Absolute control in three-dimensional combat, combining Starian flight with trained engagement techniques at speeds and angles that ground-bound opponents cannot match. Gravity is not absent; it is managed.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Starian aerial engagement",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 148
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

@@ -1,0 +1,26 @@
+{
+  "Relstaris — The Deepways Passenger": {
+    "id": "Relstaris — The Deepways Passenger",
+    "components": {
+      "Quest": {
+        "name": "Relstaris — The Deepways Passenger",
+        "questSource": "Kessa Ruun",
+        "questStatement": "Kessa Ruun needs a second pair of hands to smuggle a passenger who cannot use a legal gate out through the Deepways on Talik Nox's route. The pursuers are close, and the passenger is turning out to be more dangerous than they are.",
+        "mainObjective": "Get Kessa Ruun's passenger through the Deepways to the handoff alive, or decide to hand them over or expose them, and come out the other side.",
+        "detailType": "detailed",
+        "questLocation": "The Vein Market",
+        "questDesignBrief": "Kessa pitches the run at the Hidden Cargo Exchange; the player may refuse. The route runs Hidden Freight Route, Underworld Safe Passage, Old Corsair Passage and The Wrong Turn Residence, with collapses, pursuit, Kira Dorr possibly watching, and a passenger (generated unless already named) who may turn on them; Aelis Myralis only matters if the passenger is a patient. Kessa, Talik and Kira survive; injuries, lost gear and burned routes stick, and the player gains no place in Malk Veyr's network. Pays: Kessa Ruun pays 800 Credits on completion, paid once in the turn the quest completes.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Kessa Ruun's run is over: the passenger has reached the handoff, been handed over, or been exposed, and the player has come back out of the Deepways with Kessa. An attempt, promise or partial result does not count."
+        },
+        "conclusive": false,
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
+  }
+}

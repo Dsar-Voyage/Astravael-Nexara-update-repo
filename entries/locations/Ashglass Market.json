@@ -1,28 +1,20 @@
 {
   "Ashglass Market": {
-    "name": "Ashglass Market",
-    "region": "Ashglass Row",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Ashglass Market is Ignivex's market district, bright and crowded beneath heatproof awnings and the ashglass canopies that are its visual signature. Stalls sell food, clothing, fire-treated materials, heat-resistant tools, spices, thermal devices and Volen ceremonial goods — anything from a meal to a ceremony's regalia. The market is roofed rather than walled: ashglass panes over the central run filter the light into a dim amber that traders steer by, and the outer lanes shelter under heatproof awnings strung on copper frames. Underfoot the lanes are packed hard and swept constantly, because ash settles on everything in this city and a stall that looks dusty does not sell. Trade begins early and runs loud, with stallholders calling, buyers testing, porters shouldering through and cooking heat stacking on top of the city's own along the food counters. The spice rankings and heat waivers attached to the food are less a joke at an outsider's expense than a warning outsiders keep disregarding. What ashglass is made of is not something anyone in the lanes will explain, and the question is turned aside with the same easy courtesy the Corsair post uses when asked where its cargo comes from. Rumor is part of ordinary market business, and festival season brings custom through every row.",
-    "hiddenInfo": "The market runs on merchants and trade families, but the established Corsair trade presence is the part everyone has an opinion about. Which house or crew holds the trade post, what it actually carries, how its goods reach a city under standing Dravon pressure and what arrangement it has with House Volen are all genuinely unsettled — the goods appear, the prices are met, and questions get deflected pleasantly. That uncertainty makes the Rumor Tables valuable: traders, festival organisers and people simply listening trade information here faster than any civic channel moves it. A dispute that cannot be settled at the Dispute Bench becomes the kind of grievance that reaches the Smoke Court, which merchants know and use as leverage well before anyone files anything. Sabotage suspicion from the Red Forges lands here too, since a failed piece is often blamed on materials bought in these rows.",
-    "areas": {
-      "The Ashglass Canopies": {
-        "description": "The market's signature roofing: broad panes of ashglass spanning the central rows, filtering the light into a dim amber that traders navigate by. Everything passes under them. The panes are set in copper-bronze frames overhead, broad enough to roof the whole central run, and the amber light beneath them flattens colour so that cloth and metal both have to be carried out to the lane edge to be judged properly. Buyers do exactly that all day long. Maintenance crews work the frames between trading hours, and a cracked pane is replaced rather than repaired, without any account given of where the replacement came from. The panes tick faintly as they expand through the day, a sound regulars stop hearing within a week of working here.",
-        "paths": [
-          "Ceremonial Goods Row",
-          "Fire-Treated Goods Row",
-          "The Awning Rows",
-          "The Corsair Trade Post",
-          "The Food Rows",
-          "The Spice Line",
-          "The Thermal Device Stalls",
-          "The Tool Stalls"
-        ],
+    "id": "Ashglass Market",
+    "components": {
+      "Location": {
+        "name": "Ashglass Market",
+        "region": "Ashglass Row",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Ashglass Market is Ignivex's market district, bright and crowded beneath heatproof awnings and the ashglass canopies that serve as its visual signature. Stalls sell food, clothing, fire-treated materials, heat-resistant tools, spices, thermal devices, and Volen ceremonial goods — anything from a meal to a ceremony's regalia. The market is roofed rather than walled, with ashglass panes spanning the central run and filtering the light into a dim amber that traders steer by, while the outer lanes shelter under heatproof awnings strung on copper frames. Underfoot, the lanes are packed hard and swept constantly, because ash settles on everything in Ignivex and a stall that looks dusty simply does not sell. Trade begins early and runs loud, with stallholders calling out, buyers testing wares, porters shouldering through the press, and cooking heat stacking on top of the city's own warmth along the food counters. The spice rankings and heat waivers attached to the food are less a joke at an outsider's expense than an earnest warning that outsiders keep disregarding. What ashglass is actually made of is not something anyone in the lanes will explain, and the question is turned aside with the same easy courtesy the Corsair post uses when asked where its cargo comes from. Rumor is part of ordinary market business, and festival season brings custom through every row.",
+        "hiddenInfo": "The market runs on merchants and trade families, but the established Corsair trade presence is the part everyone has an opinion about. Which house or crew holds the trade post, what it actually carries, how its goods reach a city under standing Dravon pressure, and what arrangement it has with House Volen are all genuinely unsettled — the goods appear, the prices are met, and questions get deflected pleasantly. That uncertainty makes the Rumor Tables valuable to the traders, festival organizers, and people who are simply listening, all of whom trade information here faster than any civic channel moves it. A dispute that cannot be settled at the Dispute Bench becomes the kind of grievance that reaches the Smoke Court, a fact merchants know well and use as leverage well before anyone files anything. Sabotage suspicion from the Red Forges lands here too, since a failed piece is often blamed on the materials bought in these rows.",
+        "x": -10,
+        "y": -8,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/276cab37-1f3c-4edc-bc63-92bc86e9f3a2.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0d19bc14-5a96-4dea-8f37-f35d04f52fe2.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -31,234 +23,26 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Ashglass Canopies": true,
+          "The Awning Rows": true,
+          "The Spice Line": true,
+          "Fire-Treated Goods Row": true,
+          "The Tool Stalls": true,
+          "The Thermal Device Stalls": true,
+          "Ceremonial Goods Row": true,
+          "The Food Rows": true,
+          "The Corsair Trade Post": true,
+          "The Rumor Tables": true,
+          "The Dispute Bench": true,
+          "The Second Helping": true
         }
       },
-      "The Awning Rows": {
-        "description": "Ranks of heatproof awnings over the outer stalls, strung on copper frames and re-tensioned every morning. Clothing, household goods and general trade fill these lanes. The frames are re-tensioned at the start of trade and checked again when the heat peaks, and the cloth is heat-treated, patched, and patched again rather than replaced. Below them the stalls stand close enough that neighbours share a customer's attention whether they want to or not. General goods, household stock and clothing move through these lanes in volume, and the porters who carry for the traders know the row order better than the traders do. Stallholders compete for the deeper shade nearest the canopies, and the pecking order of who holds which pitch is older than most of the traders standing in them.",
-        "paths": [
-          "The Ashglass Canopies",
-          "The Rumor Tables"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7a47bbf4-4bf6-4720-9591-699c124f913c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Spice Line": {
-        "description": "A dense row of spice traders working from sealed bronze bins, selling the heat-forward seasonings Ignivex cooking is built around. Buyers taste before they commit. The bins stand in ranks, bronze-lidded and labelled by heat grade rather than by name, and the ranking is taken seriously enough that a trader who overstates one loses the row's custom. Tasting spoons, water and a bench for the overambitious are standard equipment at every stall. Cooks from the food rows buy here in bulk before the market has properly filled. The air along this line is thick enough to make an outsider's eyes water, and merchants treat that reaction as a perfectly good opening for a sale.",
-        "paths": [
-          "The Ashglass Canopies",
-          "The Food Rows"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0eb91a02-dea9-4d71-91ab-bdef5f07c6a0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Fire-Treated Goods Row": {
-        "description": "Stalls dealing in fire-treated materials and finished goods able to take sustained heat — cloth, cord, fittings and sheeting. Buyers from the forges and the Wallworks both source here. The stalls put the material itself on show, stacked by grade, each counter with an open element for demonstration. The forge trade wants tolerance under sustained work; emergency crews want gear that survives being handled badly at speed. Sellers keep their failed samples too, and produce them when a customer asks what the cheaper grade actually does. Sellers demonstrate by holding a sample to an open element, and a product that discolours in front of a customer does not sell twice.",
-        "paths": [
-          "Ceremonial Goods Row",
-          "The Ashglass Canopies"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d33de7c3-d01d-4f8a-af84-d4a68f530034.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Tool Stalls": {
-        "description": "Rows of heat-resistant tools laid out on dark benches: tongs, clamps, cutters and hand equipment built for working temperatures. Artisans and apprentices pick through them slowly. The benches are dark and scarred, tools laid out by hand size and working temperature, tongs and clamps hung from copper rails overhead. Apprentices arrive with a master's list and are watched to see whether they buy what is on it. The stalls repair as well as sell, and a bench with a queue of repairs waiting on it is read as a recommendation rather than as a backlog. The good sellers let a buyer take a tool away for a shift and bring it back, on the theory that a tool that comes back was never going to sell anyway.",
-        "paths": [
-          "The Ashglass Canopies",
-          "The Thermal Device Stalls"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/89e5a373-1521-414b-a0b9-04352f402cf5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Thermal Device Stalls": {
-        "description": "Traders in thermal devices — regulators, personal cooling units, heat-reading instruments and small engineered gear for living in Ignivex conditions. Buyers test units at the stall before purchase. The gear is engineered rather than crafted, regulators, personal cooling units and heat-reading instruments laid out with their casings open so buyers can see the work inside. Outsiders buy personal cooling here far more often than residents do, and the traders neither mock them for it nor discount it. A unit that reads wrong twice at the counter is pulled off the table there and then. Most stallholders can repair what they sell, and being unable to is treated as proof the device was not theirs to begin with.",
-        "paths": [
-          "The Ashglass Canopies",
-          "The Tool Stalls"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c7762f1-f99c-42e4-a4e7-17319c5fe827.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ceremonial Goods Row": {
-        "description": "The row supplying Volen ceremonial items and regalia: banners, ceremonial fittings, ritual dress and the equipment civic rites call for. Families buy here ahead of a First Flame or an oath. The row is quieter and better lit than the rest of the market, its goods laid on cloth rather than on boards: banners, formal clasps, ritual dress, shoulder pieces and the fittings a civic rite calls for. The Volen triple flame in its broken heat ring appears on much of it, because civic emblems default to Volen outside a family district. Families arrive with an older piece to be matched or repaired as often as they arrive to buy new. Trade is quieter and more careful in this row, and haggling over a ceremonial piece is considered poor form rather than shrewd.",
-        "paths": [
-          "Fire-Treated Goods Row",
-          "The Ashglass Canopies"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/980af092-4df4-466b-bb5d-f7157d71006d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Food Rows": {
-        "description": "The market's eating and provisioning quarter, where prepared food, produce and cooked portions are sold from close-packed counters. Market workers eat standing up between shifts. Counters run close on both sides with geothermal cooking lines built straight into them, and the air is thick with steam, spice and the smell of things held at working heat since before the market opened. Heat waivers and spice rankings are posted where they can be read before ordering rather than after. Portions are handed over fast and eaten standing, and the argument about which counter is best is conducted at volume by people who decided years ago. The cooking heat here stacks on top of the city's own, and the rows are still the busiest part of Ashglass at every hour it is open.",
-        "paths": [
-          "The Ashglass Canopies",
-          "The Rumor Tables",
-          "The Second Helping",
-          "The Spice Line"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51080aa5-7e03-4a66-a7d3-28b03674d6d1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Corsair Trade Post": {
-        "description": "The established Corsair trade presence keeps a fixed post at the market's edge, dealing in imported and unusual goods. Business is conducted courteously and without much explanation. The post is a fixed frontage at the market's edge, shuttered when it is not trading, plainly built and noticeably tidier than its neighbours. Goods appear on the counter in small quantities, unusual materials, imported oddities, things nobody else in the rows can source, and they are priced without haggling. The staff are unfailingly pleasant and answer almost nothing. Nobody at the post confirms which crew it answers to or how the cargo reaches Ignivex, and asking twice tends to end the conversation politely.",
-        "paths": [
-          "The Ashglass Canopies",
-          "The Dispute Bench"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1db475e-c45f-42b1-9749-d90d7be59ebf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Rumor Tables": {
-        "description": "A cluster of communal tables where traders, buyers and idlers sit to hear what is moving — prices, arrivals, festival plans, who is arguing with whom. Information is the actual commodity here. The tables are communal, scarred and shaded, with a drinks counter nearby and no obligation on anyone to buy in order to sit. Traders come between customers, porters between loads, and people with nothing to trade come simply to listen, which everyone understands and nobody objects to. Accuracy varies wildly and is corrected in public, at volume, by whoever believes they know better. A story that starts at these tables will reach the Hearth Rows before the person it concerns hears it.",
-        "paths": [
-          "The Awning Rows",
-          "The Dispute Bench",
-          "The Food Rows"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a9df6e78-25ee-4f48-8207-596a1c8586cd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Dispute Bench": {
-        "description": "A plain bench where market disagreements are put in front of other merchants and argued out on the spot. Most trade quarrels end here. The bench is plain stone under an awning, set where the rows can see it, with room for both parties and for the merchants who will hear them out. There is no appointed arbiter; whoever is trading nearby stops, listens, and the weight of the row's opinion does the work. Settlements are verbal and remembered, and a trader who ignores one finds the next argument going against them before it has started. The ones that do not become the kind of grievance that reaches the Smoke Court, and both parties usually know which category theirs is before they sit down.",
-        "paths": [
-          "The Corsair Trade Post",
-          "The Rumor Tables"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/056cb9bd-8dcf-4da2-b53e-17debfdde680.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Second Helping": {
-        "description": "A family-run restaurant in the Food Rows built around a geothermal cooking line, with a shared dining floor, smaller family tables and a takeaway counter. The unnamed household that runs it cooks for market workers, buyers and artisans finishing commissions. The floor runs noisy and close, and the geothermal line is open behind the counter so that guests can watch what is being done to their food and the takeaway queue can watch it too. Heat waivers hang on the wall as they do everywhere else, but this household treats them as paperwork rather than as a dare. Regulars have their usual order started before they have finished sitting down. Staff ask how hot a guest actually wants the food instead of treating the answer as a loyalty test.",
-        "paths": [
-          "The Food Rows"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/067e14f7-7d65-4cfb-8b82-41a288ae3dcc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 120
       }
-    },
-    "x": -10,
-    "y": -8,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3d1d115-8002-4455-b1d1-c7014543df60.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

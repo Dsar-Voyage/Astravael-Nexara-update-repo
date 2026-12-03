@@ -1,24 +1,33 @@
 {
   "Contact Residue": {
-    "name": "Contact Residue",
-    "description": "Read what a material has recently been in contact with, a hand, a container, a chemical, a surface, from the trace it left, well enough to name the class of thing if not the individual.\n\nProvenance Read traced handling history over a long timeline; this tier resolves the most recent contacts in finer detail. It names kinds, not people: skin rather than a person, an oil rather than a brand, a metal container rather than which one. Older contacts are overwritten by newer ones, and a surface washed or worn since gives little. Contact is required, and it cannot say what the contact meant or intended. It supports an investigation; it does not close one.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Material authenticity and trace",
-        "amount": 1
+    "id": "Contact Residue",
+    "components": {
+      "Ability": {
+        "name": "Contact Residue",
+        "description": "Read what a material has recently been in contact with, a hand, a container, a chemical, a surface, from the trace it left, well enough to name the class of thing if not the individual.\n\nProvenance Read traced handling history over a long timeline; this tier resolves the most recent contacts in finer detail. It names kinds, not people: skin rather than a person, an oil rather than a brand, a metal container rather than which one. Older contacts are overwritten by newer ones, and a surface washed or worn since gives little. Contact is required, and it cannot say what the contact meant or intended. It supports an investigation; it does not close one.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Material authenticity and trace",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "characterLevel",
+            "amount": 8
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "characterLevel",
-        "amount": 8
+      "Template": {},
+      "Order": {
+        "order": 378
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

@@ -1,37 +1,46 @@
 {
   "discover_region_the_academy_sprawl": {
-    "name": "discover_region_the_academy_sprawl",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-region",
-        "operator": "equals",
-        "value": "The Academy Sprawl"
+    "id": "discover_region_the_academy_sprawl",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_region_the_academy_sprawl",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-region",
+            "operator": "equals",
+            "value": "The Academy Sprawl"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.discover_region_the_academy_sprawl",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "The Academy Sprawl",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "The player has entered The Academy Sprawl for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Solvraxis."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.discover_region_the_academy_sprawl",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_region_the_academy_sprawl",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 211
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "The Academy Sprawl",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has entered The Academy Sprawl for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Solvraxis."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_region_the_academy_sprawl",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

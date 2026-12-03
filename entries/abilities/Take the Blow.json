@@ -1,29 +1,38 @@
 {
   "Take the Blow": {
-    "name": "Take the Blow",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Protective escort fundamentals",
-        "amount": 1
+    "id": "Take the Blow",
+    "components": {
+      "Ability": {
+        "name": "Take the Blow",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Protective escort fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Escorting",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Put your own body between one charge and an attack that is already coming, turning them away and taking what was meant for them.\n\nWhat grew is the last answer an escort has when the route and the timing have both failed. You must be close enough to reach your charge, and you take the blow, the shot or the fall yourself, with all the injury that means. It protects one person once; it does not stop the attacker or the next attack.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Escorting",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 844
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Put your own body between one charge and an attack that is already coming, turning them away and taking what was meant for them.\n\nWhat grew is the last answer an escort has when the route and the timing have both failed. You must be close enough to reach your charge, and you take the blow, the shot or the fall yourself, with all the injury that means. It protects one person once; it does not stop the attacker or the next attack.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

@@ -1,25 +1,20 @@
 {
   "Relstaris Grand Market": {
-    "name": "Relstaris Grand Market",
-    "region": "The Grand Approach",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The broadest legal consumer market on Nexara, where almost anything legally available anywhere on the planet can be found through an official seller, specialist importer, family stall or house gallery. Minor houses and independent makers use it to build influence without holding any political power at all. It is dense, colourful, competitive and socially layered from the salvage courts to the luxury galleries. The Market is a roofed and half-roofed sprawl of stone arcades, star-glass galleries and open courts laid over a much older star-metal frame, with Corsair balconies overhanging lanes that were cut long after they were built and old conduits reused to carry lane lighting and cold storage. No two lanes share a palette: each has been painted, hung and re-signed by the sellers who hold it, and the contrast between a salvage court and a luxury gallery is the first thing a visitor reads. Corelight crosses the open courts and sets the trading day, the food halls busiest before it reaches full daytime intensity and the galleries filling as it drops. Leases, pitch fees, verification charges and mediation costs are all real, and every rung of the Market is contested by somebody already standing on the one below.",
-    "hiddenInfo": "The Market is one of the few ladders in Relstaris that does not require a house behind you, which makes every rung contested. A minor-house product has become famous fast enough that larger sellers are trying to buy, copy or discredit it, and the Rising Name Promenade slot it holds expires soon. Counterfeit Contair-standard equipment is circulating through legal sellers who believe their paperwork is genuine, and the Vexorath Verification Desk has started rejecting whole consignments. A recent business collapse has turned into a property war over the lease, fought through the Mediation Court and the Failure Auction Floor at once. Dustfall salvage brought in stolen cargo that the Waypoint has been quietly looking for, and the seller cannot explain the chain of ownership. A public boycott is building against one gallery over a cultural claim it made about a regional product, and underworld goods are entering the Market through at least one seller who thinks they are simply getting a very good price.",
-    "areas": {
-      "Hundred-House Market": {
-        "description": "Stalls and shops run by minor houses from across Nexara, each flying its own small banner along crowded aisles. Families trade here for generations and treat a good pitch as inheritance. It is the most direct place in the capital to discover which small houses are rising. The aisles are narrow and roofed in mismatched panel, every frontage decorated to its own house's taste, so the lane changes colour every few paces and nobody has ever tried to standardise it. Pitches are leased through the contract hall and transferred within families as often as the rules allow. Trade runs from early, with the aisles cleared and swept at the close of the day. The corner pitches at each junction cost noticeably more, and the argument about who holds them is older than most of the sellers.",
-        "paths": [
-          "Independent Artisan Rows",
-          "Regional Food Exchange",
-          "Rising Name Promenade",
-          "Public Contract Hall",
-          "Luxury Trade Gallery"
-        ],
+    "id": "Relstaris Grand Market",
+    "components": {
+      "Location": {
+        "name": "Relstaris Grand Market",
+        "region": "The Grand Approach",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "This is the broadest legal consumer market on Nexara, where almost anything legally available anywhere on the planet can be found through an official seller, specialist importer, family stall, or house gallery. Minor houses and independent makers use it to build influence without holding any political power at all. It is dense, colorful, competitive, and socially layered from the salvage courts to the luxury galleries. The Market is a roofed and half-roofed sprawl of stone arcades, star-glass galleries, and open courts laid over a much older star-metal frame, with Corsair balconies overhanging lanes that were cut long after they were built and old conduits reused to carry lane lighting and cold storage. No two lanes share a palette: each has been painted, hung, and re-signed by the sellers who hold it, and the contrast between a salvage court and a luxury gallery is the first thing a visitor reads. Corelight crosses the open courts and sets the trading day, the food halls busiest before it reaches full daytime intensity and the galleries filling as it drops. Leases, pitch fees, verification charges, and mediation costs are all real, and every rung of the Market is contested by somebody already standing on the one below.",
+        "hiddenInfo": "The Market is one of the few ladders in Relstaris that does not require a house behind you, which makes every rung contested. A minor-house product has become famous fast enough that larger sellers are trying to buy, copy or discredit it, and the Rising Name Promenade slot it holds expires soon. Counterfeit Contair-standard equipment is circulating through legal sellers who believe their paperwork is genuine, and the Vexorath Verification Desk has started rejecting whole consignments. A recent business collapse has turned into a property war over the lease, fought through the Mediation Court and the Failure Auction Floor at once. Dustfall salvage brought in stolen cargo that the Waypoint has been quietly looking for, and the seller cannot explain the chain of ownership. A public boycott is building against one gallery over a cultural claim it made about a regional product, and underworld goods are entering the Market through at least one seller who thinks they are simply getting a very good price.",
+        "x": -227,
+        "y": -205,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/206ff1c1-ba31-40ac-a60d-9984d85319f1.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c4fda394-5768-42b9-9d5f-e8216c4e8d0b.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,337 +23,30 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Hundred-House Market": true,
+          "Luxury Trade Gallery": true,
+          "Independent Artisan Rows": true,
+          "Regional Food Exchange": true,
+          "Training Goods Hall": true,
+          "Dustfall Salvage Court": true,
+          "Ignivex Materials Lane": true,
+          "Korrvane Competition Market": true,
+          "Solvraxis Cultural Exhibition": true,
+          "Quilrath Equipment Row": true,
+          "Vexorath Verification Desk": true,
+          "Helvyra Trade Arcade": true,
+          "Public Contract Hall": true,
+          "Market Mediation Court": true,
+          "Failure Auction Floor": true,
+          "Rising Name Promenade": true
         }
       },
-      "Luxury Trade Gallery": {
-        "description": "High-value art, materials, clothing, equipment and private service, sold in quiet rooms behind star-glass where prices are never displayed. Major-house buyers shop by appointment. The gallery's discretion is part of the product and its provenance records are genuinely excellent. The gallery is a restored arcade of polished stone and dark star-metal, lit low and evenly, with rooms rather than shopfronts and staff who open a door rather than call from it. Appointments are made in advance and casual visitors are received politely and briefly. Provenance is documented for every significant piece and the documentation travels with it. The visitors' book at the arcade entrance is signed by everyone who enters, which is the gallery's oldest security arrangement and its most effective one.",
-        "paths": [
-          "Hundred-House Market",
-          "Solvraxis Cultural Exhibition",
-          "Helvyra Trade Arcade",
-          "Market Mediation Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/65d0a08b-ab75-4897-8ade-2c18760c7ba8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Independent Artisan Rows": {
-        "description": "Makers, designers, repair specialists and outright experimenters working from open-fronted units where the workshop is the shop. Customers watch things being finished. Many of these artisans keep a second bench over in Maker's Reach and sell the results here. The rows are lit from above through old star-glass panels, floors littered with offcuts, benches pushed close enough to the front that a customer can be handed a piece while it is still warm. Units are leased by the season and the good ones pass by recommendation rather than by advertisement. Commissions are taken with a deposit and a date that is usually optimistic. The chalked board at the end of the row lists which makers are taking work this season and which are not, and it is updated by the makers themselves.",
-        "paths": [
-          "Hundred-House Market",
-          "Training Goods Hall",
-          "Dustfall Salvage Court",
-          "Rising Name Promenade"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/31dae329-04b9-42db-8101-a24e5aff2141.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Regional Food Exchange": {
-        "description": "Ingredients and prepared food from every major city, traded in a hall of cold rooms, heat cabinets and arguments about freshness. Chefs from across Relstaris buy here at dawn. The Culinary Institute sends students to learn what an honest supplier looks like. The hall is high and hard-surfaced, its cold rooms running off reused conduit that the Market has maintained rather than replaced, the whole of it smelling of everything at once and rinsed down at the close of each day. Trade is done in bulk before the Corelight reaches full daytime intensity and in small quantities afterward. Stock depends entirely on what the routes delivered. The board at the entrance lists which cities' goods arrived this cycle, and a blank line on it moves prices across the hall before anyone announces anything.",
-        "paths": [
-          "Hundred-House Market",
-          "Ignivex Materials Lane",
-          "Helvyra Trade Arcade",
-          "Failure Auction Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9317f033-c72c-4390-a889-6dd3f4d81b53.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Training Goods Hall": {
-        "description": "Legal training equipment, clothing, protection systems and instruction materials sold under posted safety ratings, with testing rigs on the floor for buyers who insist. Open Circuit instructors kit out entire halls here. The counterfeit problem is worst in this room and everybody knows it. The hall is a broad space of racked stock under hard light, the rigs set in a cleared centre where a demonstration draws a crowd within moments. Sellers are required to display ratings and to permit a test on request. Equipment may be carried lawfully from here to approved schools and secured events, and the route restrictions are posted beside the door. The wall of withdrawn items behind the inspection bench is kept on display, each piece labelled with what it was sold as and what it actually was.",
-        "paths": [
-          "Independent Artisan Rows",
-          "Korrvane Competition Market",
-          "Vexorath Verification Desk",
-          "Quilrath Equipment Row"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dd3ecd82-f4b6-4858-a57a-bbc4fb047ab5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Dustfall Salvage Court": {
-        "description": "Recovered, repaired, repurposed and occasionally disputed goods from the independent mixed-house frontier, sold from open crates by traders of no single house identity. Everything here has had a previous life. Buyers hunt for parts nobody manufactures any more, and sometimes find more than that. The court is open to the air on three sides, floored in worn stone, its crates stacked on pallets and its lighting strung between poles because nothing here is permanent enough to justify fixed fittings. Ownership is asserted rather than documented, and a buyer who wants a chain of title is directed to the mediation court. The tarpaulins over the crates are patched in a dozen colours, and the patches are the most Dustfall thing in the Market.",
-        "paths": [
-          "Independent Artisan Rows",
-          "Quilrath Equipment Row",
-          "Failure Auction Floor",
-          "Market Mediation Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11fb32ab-3326-425d-8ba7-ac4459458101.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ignivex Materials Lane": {
-        "description": "Thermal materials, forge work, cooking systems and heat-resistant products, sold down a lane that stays several degrees warmer than the rest of the Market. Demonstrations involve real flame under real supervision. Ignivex sellers bargain loudly and consider silence rude. The lane is narrow, vented overhead and floored in plate rather than stone, its frontages dark with use and its stock stacked heavily enough that the Market inspects the loading annually. Demonstration bays are licensed and separated from the stock by a clear standing space. Prices are argued at volume and settled with a handshake that is expected to hold. The soot mark above each demonstration bay is cleaned on a schedule and back within days, and the sellers treat it as advertising.",
-        "paths": [
-          "Regional Food Exchange",
-          "Korrvane Competition Market",
-          "Helvyra Trade Arcade"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ba7e7e4a-5242-4684-90c1-f207300c2076.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Korrvane Competition Market": {
-        "description": "Tournament goods, training brands, fighter merchandise and match-analysis tools, arranged around display screens running recent bouts. Academy students and Open Circuit trainees shop side by side. Fan culture and equipment retail are entirely indistinguishable here. The stalls are bright and loud, hung with house and fighter colours in combinations nobody would choose for a building, and the screens are angled so that a crowd forms in the aisle and has to be moved on. Stock follows the Korrvane calendar and is discounted brutally when a favourite loses. The rack of last season's merchandise at the back of the market is the cheapest clothing in the district and is bought steadily by people with no interest in the sport at all.",
-        "paths": [
-          "Training Goods Hall",
-          "Ignivex Materials Lane",
-          "Rising Name Promenade"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/36d3f857-9e21-4d1b-a5b8-2d76f37596ea.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Solvraxis Cultural Exhibition": {
-        "description": "Refined clothing, art, educational goods and protected-city products presented with more restraint than anything around them. Stock is limited by what Solvraxis permits to leave. Buyers are given the cultural context whether or not they asked for it. The gallery is a quiet run of pale rooms with wide spacing between pieces, lit softly and deliberately unlike the lanes on either side of it, its frontage the only one in the arcade without a sign in more than one colour. Stock arrives in small consignments and sells slowly. Staff explain provenance and intended use at length, and a purchase takes longer here than anywhere else in the Market. The bench opposite the entrance is used by people waiting for companions who have been inside considerably longer than they expected.",
-        "paths": [
-          "Luxury Trade Gallery",
-          "Helvyra Trade Arcade",
-          "Public Contract Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/70cf06bd-4190-49cb-9ea4-a8be01c84207.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quilrath Equipment Row": {
-        "description": "Dravon-region manufactured goods, widely regarded as inferior to Contair standards and still bought steadily for price, availability, compatibility or political loyalty. Sellers make the case plainly. Customers who argue the quality point get a shrug and the number on the tag. The row is plain and practical, stock stacked in crates with the prices chalked on the side, its lighting adequate and its frontages undecorated beyond a painted name. Nothing here is sold as something it is not, which the sellers regard as their only real advantage. The verification desk is a short walk away and the row's sellers point customers toward it without being asked, because the alternative is worse for everyone.",
-        "paths": [
-          "Training Goods Hall",
-          "Dustfall Salvage Court",
-          "Vexorath Verification Desk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f6bdb23-ec71-4e3d-92a7-f9c59096e665.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Vexorath Verification Desk": {
-        "description": "Confirms legitimate Contair standards and rejects counterfeit claims, testing items brought in by sellers, buyers and inspectors alike. A rejection slip is public. The queue lengthens noticeably whenever a fake consignment reaches the Market, which is how the Market learns one has. The desk is a counter and a testing bay in a plain bay off the main arcade, finished to technical standard and kept deliberately unwelcoming to conversation. Tests are charged and run in order, with no allowance for who is waiting. Results are issued in writing and posted by item rather than by seller. The board of current rejections beside the counter is read by every buyer in the Training Goods Hall before a major purchase, and by every seller in it the moment a new slip goes up.",
-        "paths": [
-          "Training Goods Hall",
-          "Quilrath Equipment Row",
-          "Market Mediation Court",
-          "Public Contract Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/43d3359e-99c0-43d8-bd50-463805385fe4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Helvyra Trade Arcade": {
-        "description": "Corsair goods, travel supplies, alcohol, route-dependent stock, legal magical tools and specialized sword equipment under one long arcade. What is available depends entirely on which routes are running. Traders here have the best current information on route conditions in the district. The arcade is long and roofed in star-glass, its frontages hung with goods rather than signs, and the whole of it smells of oil, packing straw and whatever came in this cycle. Stock turns over fast and prices move with the routes rather than with the season. Magical tools are sold legally and openly and draw as many sightseers as buyers. The route board at the arcade's centre is copied from the Waypoint's own gallery and is annotated by traders who disagree with it.",
-        "paths": [
-          "Luxury Trade Gallery",
-          "Regional Food Exchange",
-          "Ignivex Materials Lane",
-          "Solvraxis Cultural Exhibition"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a478944-77ca-434b-9ceb-0c0f57ecd289.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Contract Hall": {
-        "description": "Vendor agreements, market leases and event contracts are registered and witnessed here, with standard terms posted on the wall for anyone negotiating alone. New sellers sign their first lease at these tables. So do the people about to lose one. The hall is a plain civic room of long tables and a registration counter, lit evenly, its walls carrying the standard terms in large plain lettering that has been repainted rather than reworded. Registration carries a fee and a witness is provided without charge. Clerks will read a document aloud on request, which is a service used more often than the Market admits. The bench along the back wall is where people sit to read what they are about to sign, and the hall keeps it deliberately far from the tables.",
-        "paths": [
-          "Hundred-House Market",
-          "Solvraxis Cultural Exhibition",
-          "Vexorath Verification Desk",
-          "Market Mediation Court",
-          "Rising Name Promenade"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d7839f81-0644-4116-a02f-4fe8d3e1ee62.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Market Mediation Court": {
-        "description": "Customer, landlord, counterfeit and commercial disputes are heard by mediators with authority to suspend a trading licence on the spot. Hearings are fast and public. A seller who loses twice in a season generally finds their lease is not renewed. The court sits in an open-fronted chamber where anyone passing can stop and listen, which is a deliberate arrangement and does more work than the penalties do. Filings are cheap and heard within days. Mediators rotate and are drawn from outside the trade in question. The bell above the chamber entrance is rung at the start of each hearing, and sellers in the surrounding lanes can tell from the number of rings what kind of dispute is being heard.",
-        "paths": [
-          "Luxury Trade Gallery",
-          "Dustfall Salvage Court",
-          "Vexorath Verification Desk",
-          "Public Contract Hall",
-          "Failure Auction Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4413aa81-2a7b-4038-81f5-e2b093bd5703.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Failure Auction Floor": {
-        "description": "Legal sale of inventory, equipment and leases from closed businesses, conducted in the open so that nothing disappears quietly into a rival's hands. Bidders include vultures and old friends. The former owner is entitled to attend, and some of them do. The floor is a plain hall with a raised block, banked standing room and a side table where lots are laid out for inspection before the sale. Lots are catalogued publicly in advance and the catalogue names the business. Payment is immediate and collection is the buyer's problem. The chairs set aside at the front for the former owner are kept there whether or not anyone uses them, a practice the auction officers have maintained for longer than any of them can account for.",
-        "paths": [
-          "Regional Food Exchange",
-          "Dustfall Salvage Court",
-          "Market Mediation Court",
-          "Rising Name Promenade"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ab43182-fc7c-4fc0-b614-3f6864958349.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Rising Name Promenade": {
-        "description": "Premium frontage awarded temporarily to small businesses gaining public attention, allocated by a committee whose decisions are argued over across the whole Market. A season here can make a maker's career. Losing the slot at the end of it has ended a few as well. The promenade is a wide paved run with star-glass frontages and the best light in the Market, its units fitted out to a standard the Market maintains rather than the tenant. Slots are granted for a set term and cannot be extended, and the rent is nominal precisely so that the award means something. Committee decisions are posted with reasons. The plaque list at the promenade's entrance records every business that has held a slot, and the names nobody recognises outnumber the ones they do.",
-        "paths": [
-          "Hundred-House Market",
-          "Independent Artisan Rows",
-          "Korrvane Competition Market",
-          "Public Contract Hall",
-          "Failure Auction Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/89939d5f-28c2-45de-99cb-18a8c64fe9d0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 70
       }
-    },
-    "x": -227,
-    "y": -205,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/01ae964e-a45b-48b2-8b49-e48e04ec41ab.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

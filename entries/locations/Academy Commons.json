@@ -1,24 +1,20 @@
 {
   "Academy Commons": {
-    "name": "Academy Commons",
-    "region": "Academy Quarter",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The student commercial and social district where formal Academy education spills into ordinary life: cheap food, clubs, resale stalls, tutors, rumours and small businesses run out of temporary units. It is one of the fastest-changing parts of Relstaris, loud and affordable and never quite the same two terms running. Shops fail, clubs split, and reputations are made and destroyed between cycles. The Commons is built low and dense against the campus edge, older star-metal frames filled in with cheap panel and star-glass, unit fronts repainted by every successive tenant so that the streets carry a dozen colours and no agreement between them. Reused conduit runs along the eaves feeding sign strips that were never in any plan. Corelight reaches the narrow lanes late and leaves them early, so the Commons runs on its own lamps for much of the day and comes properly alive on the evening shift, when classes end and the night counters open. Everything here is transactional and cheap rather than free: pitch fees, term leases, tutoring rates, a charge for the room a club books. Turnover is the one constant, and the empty units between tenants never stay empty long.",
-    "hiddenInfo": "The Commons is where the Academy's official structures lose their grip. Recruitment Lane hosts major houses, public institutions and underworld scouts working the same crowd, and the scouts are better at it — a current offer circulating among unsponsored students is dressed as ordinary employment and is nothing of the kind. The Questionable Assignment Service is investigated every term and reopens every term, and this cycle the Student News Office has an editor who intends to prove why. A rumour running through the Commons has already damaged one student faster than any evidence can repair, and the target is not the person who started it. A house society is attempting to take effective control of a public space here, booking it out permanently through a friendly club registration, which the Commons manager has noticed and not yet challenged. Meanwhile a student business has exploded in popularity, and its owners are being approached with investment terms that would quietly take it away from them.",
-    "areas": {
-      "Student Market": {
-        "description": "Supplies, clothing, inexpensive tools, art and student-made goods sold from tight rows of stalls that change hands constantly. Prices are argued openly and the good sellers are known by name. A quarter of the stock is somebody's coursework being sold to cover next term's rent. The rows are covered by mismatched awnings strung between the unit fronts, and the aisles are narrow enough that a loaded stall blocks traffic and is told so immediately. Pitches are let by the term and the fee rises where the footfall is best. Sellers set out before the teaching hours and pack down when the light shifts. The board at the entrance lists current pitch holders in chalk, amended so often that the surface has worn shiny where the same few names keep reappearing.",
-        "paths": [
-          "Academy Food Court",
-          "Used Equipment Row",
-          "Student Enterprise Arcade",
-          "Student Performance Steps"
-        ],
+    "id": "Academy Commons",
+    "components": {
+      "Location": {
+        "name": "Academy Commons",
+        "region": "Academy Quarter",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The student commercial and social district where formal Academy education spills into ordinary life: cheap food, clubs, resale stalls, tutors, rumours and small businesses run out of temporary units. It is one of the fastest-changing parts of Relstaris, loud and affordable and never quite the same two terms running. Shops fail, clubs split, and reputations are made and destroyed between cycles. The Commons is built low and dense against the campus edge, older star-metal frames filled in with cheap panel and star-glass, unit fronts repainted by every successive tenant so that the streets carry a dozen colours and no agreement between them. Reused conduit runs along the eaves feeding sign strips that were never in any plan. Corelight reaches the narrow lanes late and leaves them early, so the Commons runs on its own lamps for much of the day and comes properly alive on the evening shift, when classes end and the night counters open. Everything here is transactional and cheap rather than free: pitch fees, term leases, tutoring rates, a charge for the room a club books. Turnover is the one constant, and the empty units between tenants never stay empty long.",
+        "hiddenInfo": "The Commons is where the Academy's official structures lose their grip. Recruitment Lane hosts major houses, public institutions, and underworld scouts working the same crowd, and the scouts are better at it — a current offer circulating among unsponsored students is dressed as ordinary employment and is nothing of the kind. The Questionable Assignment Service is investigated every term and reopens every term, and this cycle the Student News Office has an editor who intends to prove why. A rumor running through the Commons has already damaged one student faster than any evidence can repair, and the target is not the person who started it. A house society is attempting to take effective control of a public space here, booking it out permanently through a friendly club registration, which the Commons manager has noticed and not yet challenged. Meanwhile, a student business has exploded in popularity, and its owners are being approached with investment terms that would quietly take it away from them.",
+        "x": -160,
+        "y": -172,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e7b47f89-c41c-45ec-90b8-3b5e6d28e7d7.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0952e7c7-ba8e-47d9-aadd-673e09c098f0.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,311 +23,29 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Student Market": true,
+          "Club Registration Hall": true,
+          "Academy Food Court": true,
+          "Used Equipment Row": true,
+          "Student Performance Steps": true,
+          "Recruitment Lane": true,
+          "Study Café Terrace": true,
+          "Student News Office": true,
+          "House Debate Rooms": true,
+          "Night Commons": true,
+          "Independent Tutor Hall": true,
+          "Questionable Assignment Service": true,
+          "Student Enterprise Arcade": true,
+          "Public Match Viewing Hall": true,
+          "Lost Sponsorship Office": true
         }
       },
-      "Club Registration Hall": {
-        "description": "House clubs, professional societies, cultural groups and organizations of dubious purpose all file here for recognition, room bookings and funding. The clerks approve almost everything. The wall of current registrations is the single best map of student politics in the city. The hall is a plain room with a counter down one side and the registration wall down the other, its panels replaced piecemeal so the newest ones are a different colour from the rest. Registration carries a small fee and a named officer who is answerable for the club's conduct. The ledger of refused registrations is kept under the counter and shown to anyone who asks, which is a courtesy the clerks extend because being refused is usually more interesting than being approved.",
-        "paths": [
-          "House Debate Rooms",
-          "Recruitment Lane",
-          "Student Performance Steps",
-          "Lost Sponsorship Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d12f1c9-d772-47bf-b827-ad445ba133eb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Academy Food Court": {
-        "description": "Affordable cuisine from cities across Nexara served under one long roof, from Ignivex heat to Helvyran travel food, at prices students can survive. Queues form by reputation rather than signage. Arguments about whose regional cooking is being done badly are effectively permanent. The court is one high span of reused star-metal trusses over a floor of shared tables, the counters ranged along both sides and vented into a common flue that makes the whole building smell of everything at once. Counters pay rent by the term and a share of takings. Tables are shared without ceremony and holding one for an absent friend is a recognized offence. The counter at the end that keeps changing hands has had its sign repainted so many times that the old lettering shows through underneath.",
-        "paths": [
-          "Student Market",
-          "Study Café Terrace",
-          "Night Commons",
-          "Public Match Viewing Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ecec060-201a-4e95-87b4-afae94f56bb8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Used Equipment Row": {
-        "description": "Legal resale, repair and trade in training gear, instruments, tools and protective systems, much of it on its third owner. Sellers test equipment in front of buyers because nobody trusts a description. Graduating students dump their whole kit here every cycle and prices drop overnight. The row is a run of deep narrow units with the stock hung from the ceiling and the workbenches at the back, so a repair and a sale happen within arm's reach of each other. Sellers are required to display safety ratings and are checked on it, irregularly. Trade-ins are valued on the spot and argued about at length. A sign on the busiest unit lists the items it will not take, and the list has grown by hand over several cycles.",
-        "paths": [
-          "Student Market",
-          "Student Enterprise Arcade",
-          "Independent Tutor Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f4c12272-34cf-4556-9c2a-18142f448b07.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Student Performance Steps": {
-        "description": "Wide public steps used for music, comedy, debate, open challenges and protest, with no booking system beyond arriving early. Conservatory students test material on the harshest audience available. A performance that works here tends to be in a real venue within a month. The steps face a small paved square and are backed by unit frontages whose owners have long since given up objecting to the noise. There is no amplification and no permission required; the acoustics of the square do the work. Performers put out a box and take what the crowd gives. The worn patch at the centre of the third step is where everyone stands, and stepping off it to address the square from the side is a choice the regulars will notice.",
-        "paths": [
-          "Student Market",
-          "Club Registration Hall",
-          "Night Commons",
-          "Public Match Viewing Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6af93c8e-4ef8-4eb1-95f9-6590759e24b8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Recruitment Lane": {
-        "description": "Major houses, businesses and public institutions hold hiring tables along a covered lane, beside underworld scouts putting considerable effort into not looking like underworld scouts. Offers are made on the spot. The difference between the two kinds of table is rarely visible on the day. The lane is roofed in panel and lit along its length, tables set in numbered bays that are booked and paid for by the day. Bay holders are registered and the register is public, which is a genuine protection and an easily satisfied one. Traffic peaks at term end and at any point when a cohort is anxious. The notice at the lane entrance advising students to have an offer reviewed before signing is read by fewer people than the tables beside it.",
-        "paths": [
-          "Club Registration Hall",
-          "Independent Tutor Hall",
-          "Questionable Assignment Service",
-          "Lost Sponsorship Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/164e32bb-0568-4375-b50e-f512478c4b27.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Study Café Terrace": {
-        "description": "A terrace café of smart brewing heads, a long collaborative table and a quieter reading edge behind acoustic dividers, with a small arrival space that keeps flying students from descending over hot drinks. Cyrra comes light or concentrated. Tutoring, group work, dates disguised as tutoring and pure academic panic share the tables. The terrace is raised a half level above the lane, floored in warm tile with planted troughs along the rail, and the dividers are moved through the day as the balance between noise and work shifts. Seats are held by purchase and the staff enforce it politely at the busiest hours. The collaborative table carries a permanent scatter of borrowed chargers and abandoned notes, and the corner seats behind the dividers are occupied by the same people every cycle.",
-        "paths": [
-          "Academy Food Court",
-          "Independent Tutor Hall",
-          "Student News Office",
-          "Night Commons"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/32ed0e17-be38-4e92-87bb-957f3909dbb9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Student News Office": {
-        "description": "A cramped newsroom of shared desks and pinned corrections where student reporting, rumour, investigation and reputation warfare are produced on a punishing schedule. The edition circulates across the whole Academy. Subjects of its stories learn about them at the same time as everyone else. The office is an upper unit reached by an outside stair, its windows papered over with layouts and its single door propped open for the heat of the press equipment below. Copies are printed cheaply and distributed free, funded by advertisements the editors dislike selling. Anyone may walk in with a story and many do. The corrections board by the door is kept deliberately at eye height, and a long-standing rule holds that a correction runs at the same size as the error.",
-        "paths": [
-          "Study Café Terrace",
-          "House Debate Rooms",
-          "Questionable Assignment Service"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4a9d0640-c692-4158-b334-ff17c234e0ab.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "House Debate Rooms": {
-        "description": "Bookable rooms for student-led political and cultural argument, scheduled back to back and often overrunning. Motions range from house reform to who should control the Commons itself. The rooms are soundproofed, which everyone agrees is the only reason the building survives. Each room holds a ring of benches, a speaker's floor and a clock that is visible from every seat and ignored by every speaker. Bookings are made through the registration hall, charged at a small hourly rate, and contested when two societies want the same evening. Audiences are open unless a society closes the session. The corridor outside carries a board of upcoming motions, and the annotations other societies add to it are half the reason anybody attends.",
-        "paths": [
-          "Club Registration Hall",
-          "Student News Office",
-          "Night Commons"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f5c4c3ab-b01e-4820-9d44-e3f0862b467a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Night Commons": {
-        "description": "The late social district that wakes when classes end: open counters, small venues, benches full of people who should be asleep. It is affordable, crowded and much safer than the entertainment district across the city. Most of what happens here is friendship conducted at unwise hours. The lanes are lit in strung colour rather than civic light, each frontage choosing its own, so the whole district reads as a patchwork after the Corelight drops. Counters and venues pay for late trading and the permission is checked. Fast flight is restricted through the lanes and the restriction is largely self-enforcing, since nobody can get up any speed in the crowd. The bench outside the closed lecture annex is where the night reliably ends, in groups that break up slowly and reform the following evening.",
-        "paths": [
-          "Academy Food Court",
-          "Study Café Terrace",
-          "Student Performance Steps",
-          "House Debate Rooms",
-          "Public Match Viewing Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/32a49c43-0b15-4d1c-820b-ca9aca5efc76.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Independent Tutor Hall": {
-        "description": "Legitimate private tutors work from partitioned booths alongside several services operating very near the edge of academic misconduct. Credentials are displayed; some of them are real. Students who cannot afford the Academy's own support end up here, and most of them do fine. The hall is one large floor divided into booths by shoulder-high panels, lit evenly and loud with a dozen quiet conversations, with a booking desk at the entrance that takes a cut of every session. Rates are posted at each booth and negotiated inside it. Tutors rent by the hour and the good ones keep the same booth for years. The complaints file at the desk is open for inspection, and students who check it before booking are notably rarer than students who consult it afterward.",
-        "paths": [
-          "Used Equipment Row",
-          "Recruitment Lane",
-          "Study Café Terrace",
-          "Questionable Assignment Service"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9f005b42-9dda-42c9-aacc-f5d4f14f770e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Questionable Assignment Service": {
-        "description": "A shopfront that publicly claims to provide editing support, is investigated every term, and has never once been closed. Its staff are unfailingly cooperative with investigators. Students who use it tend to stop admitting so around the time the disciplinary notices go up. The shopfront is clean, well lit and deliberately unmemorable, with a counter, a price list for editing services and a back room whose door is always shut. Payment is taken in advance and no records are kept beyond what the law requires. The staff answer questions with the same patient script every time. The frontage has been repainted twice in recent cycles, both times in the same colour, which the neighbouring units regard as its most honest feature.",
-        "paths": [
-          "Recruitment Lane",
-          "Student News Office",
-          "Independent Tutor Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b8d2b3d-1d67-44b9-a648-f70a8b5b818c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Student Enterprise Arcade": {
-        "description": "Temporary shopfronts and services launched through the professional campus incubator, leased by the term and rebuilt constantly. Half fail before the lease ends and the other half outgrow the arcade. The signage is changed so often the frames are permanently fitted for it. The arcade is a single covered run of small units with shared services and thin partitions, built cheaply on an older foundation and altered by every tenant who can afford to. Leases are short, deposits are real, and the terms are posted at the entrance. Tenants trade through the day and rebuild through the night. The end unit has been empty for two cycles because its previous tenant left the fittings in place and nobody has decided who owns them.",
-        "paths": [
-          "Student Market",
-          "Used Equipment Row",
-          "Lost Sponsorship Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/de5f26c2-9d8d-44d6-b392-2b422b57f84e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Match Viewing Hall": {
-        "description": "A hall of shared displays showing Academy competitions and major Nexaran events to a crowd that pays nothing and reacts to everything. Seats fill hours before a ranked match. Betting is prohibited inside and conducted energetically on the steps outside. The hall is a wide shed of a room with banked benches and displays hung from a reused truss frame, its walls bare because anything hung on them gets damaged on a big night. Entry is free and unmanaged until the room fills, at which point the doors are simply held. Food is not sold inside and arrives anyway. The floor is swept between events, and the count of broken bench slats after a close match is the district's informal measure of how good it was.",
-        "paths": [
-          "Academy Food Court",
-          "Student Performance Steps",
-          "Night Commons"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cccefdbb-6be2-475c-a68e-9226c35658bd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lost Sponsorship Office": {
-        "description": "Support and appeals for students whose house or private patron withdraws funding mid-cycle, offering emergency housing referrals and blunt advice about what comes next. The office is small and constantly busy. Nobody who walks in here is having a good week. It occupies two rooms above a food counter, reached by a stair that makes discretion impossible, with a waiting bench on the landing and a door that is kept closed. Appointments are free and given the same day where possible. Staff can argue a fee deferral, find a bed in the independent blocks and explain exactly how much time a student has. The card taped inside the door lists the offices to try in order, and it has been amended in three different hands.",
-        "paths": [
-          "Club Registration Hall",
-          "Recruitment Lane",
-          "Student Enterprise Arcade"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5552721d-4398-4707-87ab-8746251ca0ef.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 66
       }
-    },
-    "x": -160,
-    "y": -172,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7dc8ae01-b1f6-4bd5-ada9-4e64063534ae.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

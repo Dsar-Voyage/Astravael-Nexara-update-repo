@@ -1,28 +1,36 @@
 {
   "Deep Interior Waste": {
-    "x": 14,
-    "y": -10,
-    "name": "Deep Interior Waste",
-    "basicInfo": "[Transit · High] Deep interior waste: black rock in ridges and spines with ash banked between them, and no mark of anything living on any of it. The horizon repeats itself in every direction. Wind picks up through the afternoon and drives dust along the hollows. The air tastes of dry mineral grit and carries nothing else. The ridges run without pattern, and the ash between them lies deep, soft and level enough to walk quickly on until it shelves away underfoot. Light off the black rock is poor, and a shape at a distance stays a shape.\n\nDeep Interior Waste is old flow and ash: sharp underfoot, hot by afternoon and empty of anything living. Ignivex patrols and Dravon incursions both cross this ground and neither holds it.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Deep Interior Waste",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -10,
+        "name": "Deep Interior Waste",
+        "basicInfo": "[Transit · High] Deep interior waste: black rock in ridges and spines with ash banked between them, and no mark of anything living on any of it. The horizon repeats itself in every direction. Wind picks up through the afternoon and drives dust along the hollows. The air tastes of dry mineral grit and carries nothing else. The ridges run without pattern, and the ash between them lies deep, soft and level enough to walk quickly on until it shelves away underfoot. Light off the black rock is poor, and a shape at a distance stays a shape.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/76edfaa1-d19c-480d-90e7-859747e8421a.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/30aa039c-36d0-4c2d-8278-473c723aae0a.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Deep Interior Waste is old flow and ash: sharp underfoot, hot by afternoon and empty of anything living. Ignivex patrols and Dravon incursions both cross this ground and neither holds it.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 154
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

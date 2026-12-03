@@ -1,24 +1,33 @@
 {
   "Ground Transition Chain": {
-    "name": "Ground Transition Chain",
-    "description": "Move through a chain of positions on the ground, from underneath a single opponent to a stable top position, keeping control through their scrambling.\n\nWhat grew is continuity: instead of one hold or escape, you keep position through several changes without giving the opponent a clean reset. It is one opponent on ground that lets you move; a second person standing over you ends it, and a hard, cluttered or sloping surface makes every transition slower and riskier. Sustaining it drains stamina steadily.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Ground Transition Chain",
+    "components": {
+      "Ability": {
+        "name": "Ground Transition Chain",
+        "description": "Move through a chain of positions on the ground, from underneath a single opponent to a stable top position, keeping control through their scrambling.\n\nWhat grew is continuity: instead of one hold or escape, you keep position through several changes without giving the opponent a clean reset. It is one opponent on ground that lets you move; a second person standing over you ends it, and a hard, cluttered or sloping surface makes every transition slower and riskier. Sustaining it drains stamina steadily.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Grappling fundamentals",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Grappling fundamentals",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 561
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

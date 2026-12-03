@@ -1,20 +1,29 @@
 {
   "Gather Metal": {
-    "name": "Gather Metal",
-    "description": "Draw responsive loose components into the user’s reach or hold one in a chosen orientation.\n\nNo universal metal control, inaccessible implant manipulation, technical knowledge or automatic working machine. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Ferromorphic control",
-        "amount": 1
+    "id": "Gather Metal",
+    "components": {
+      "Ability": {
+        "name": "Gather Metal",
+        "description": "Draw responsive loose components into the user’s reach or hold one in a chosen orientation.\n\nNo universal metal control, inaccessible implant manipulation, technical knowledge or automatic working machine. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Ferromorphic control",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 19
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

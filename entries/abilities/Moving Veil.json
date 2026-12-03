@@ -1,39 +1,48 @@
 {
   "Moving Veil": {
-    "name": "Moving Veil",
-    "description": "Hold concealment for yourself and a small group while moving at speed or in flight through changing light and under active search.\n\nThe pinnacle takes the bending of light and attention off the still figure and onto a moving team crossing a lit street, a searchlight sweep or open sky, with the user managing the veil while hurt or hurried. The group must stay tight and disciplined; a runner who breaks formation or a bright piece of gear is visible. Active detection — scanners, thermal sight, dogs, a searcher who knows where to look — degrades it quickly, sustained use wears it thin, and it never hides sound, heat, scent or tracks.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Moving Veil",
+    "components": {
+      "Ability": {
+        "name": "Moving Veil",
+        "description": "Hold concealment for yourself and a small group while moving at speed or in flight through changing light and under active search.\n\nThe pinnacle takes the bending of light and attention off the still figure and onto a moving team crossing a lit street, a searchlight sweep or open sky, with the user managing the veil while hurt or hurried. The group must stay tight and disciplined; a runner who breaks formation or a bright piece of gear is visible. Active detection — scanners, thermal sight, dogs, a searcher who knows where to look — degrades it quickly, sustained use wears it thin, and it never hides sound, heat, scent or tracks.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Spatial concealment and shadowed presentation",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Stealth",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Spatial concealment and shadowed presentation",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Stealth",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 432
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

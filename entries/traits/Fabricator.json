@@ -1,35 +1,44 @@
 {
   "Fabricator": {
-    "name": "Fabricator",
-    "description": "Experienced in manufacturing components and assembling products — working with raw materials, precision tools, and production standards. A practiced fabricator builds reliable parts and tests material quality under workshop conditions.\n\n🎯 Skills: Assembly +20, Machining +10, Materials Testing +10. Agility +1.\nChoose the *In training* version if your character is a beginner or still learning.",
-    "traitNarrativeEffects": "This character has real experience manufacturing work: component assembly, precision machining, materials testing, and production-grade fabrication. The listed skill bonuses (Assembly +20, Machining +10, Materials Testing +10) and Agility +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
-    "attributes": [
-      {
-        "attribute": "agility",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Assembly",
-        "modifier": 20
+    "id": "Fabricator",
+    "components": {
+      "Trait": {
+        "name": "Fabricator",
+        "description": "Experienced in manufacturing components and assembling products — working with raw materials, precision tools, and production standards. A practiced fabricator builds reliable parts and tests material quality under workshop conditions.\n\n🎯 Skills: Assembly +20, Machining +10, Materials Testing +10. Agility +1.\nChoose the *In training* version if your character is a beginner or still learning.",
+        "traitNarrativeEffects": "This character has real experience manufacturing work: component assembly, precision machining, materials testing, and production-grade fabrication. The listed skill bonuses (Assembly +20, Machining +10, Materials Testing +10) and Agility +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Assembly",
+            "modifier": 20
+          },
+          {
+            "skill": "Machining",
+            "modifier": 10
+          },
+          {
+            "skill": "Materials Testing",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
       },
-      {
-        "skill": "Machining",
-        "modifier": 10
-      },
-      {
-        "skill": "Materials Testing",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1415
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

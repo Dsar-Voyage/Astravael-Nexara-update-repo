@@ -1,24 +1,20 @@
 {
   "Old Flow Ambush Point": {
-    "name": "Old Flow Ambush Point",
-    "region": "Old Flow Road",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 19,
-    "y": -11,
-    "basicInfo": "A bend in the old flow road where lava sheets narrow the corridor route to a single-hauler width. Every faction with corridor interests knows this bend — it is the most reliable ambush point on the southern route and has been used by the Black Pennant, the Claimants, and the Last Line Company at different times. Convoy escorts treat the approach with the respect it has earned.",
-    "hiddenInfo": "The bend has changed hands four times this season. Currently the Claimants hold the high ground — a team of three with a contract to intercept a specific Dravon courier run. The Bent Halo has used the same bend to extract refugees from convoys by arrangement with sympathetic drivers. The Last Line Company has standing orders to clear any faction blockade here for paying clients, and has done so twice. Nobody owns this ground; they borrow it.",
-    "areas": {
-      "Flow Road Approach": {
-        "description": "The corridor route runs straight across old flow country — dark grey to black stone lying in long low rolls. The road surface is compacted ash over rock, firm and flat. Ahead, the road narrows where two lava ridges close in from either side. Fresh vehicle tracks show recent traffic. A Claimants waymarker — a cairn with a coloured rag — sits at the approach, visible only to those who know the code.",
-        "paths": [
-          "The Narrows Bend",
-          "Ridge Observation Post"
-        ],
+    "id": "Old Flow Ambush Point",
+    "components": {
+      "Location": {
+        "name": "Old Flow Ambush Point",
+        "region": "Old Flow Road",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 19,
+        "y": -11,
+        "basicInfo": "Old Flow Ambush Point is a tight bend in the old flow road where lava sheets pinch the corridor route down to the width of a single hauler. Every faction with interests along the corridor knows this bottleneck well. As the most reliable ambush point on the southern route, the bend has been used at different times by the Black Pennant, the Claimants, and the Last Line Company. Convoy escorts treat the approach with the respect its history has earned.",
+        "hiddenInfo": "Control of this bend has changed hands four times this season alone. Currently, the Claimants hold the high ground with a three-person team under contract to intercept a specific Dravon courier run. The Bent Halo has also used this same bottleneck to pull refugees out of convoys by prior arrangement with sympathetic drivers. The Last Line Company carries standing orders to clear any faction blockade at the bend for paying clients and has already done so twice. Nobody owns this ground; they only borrow it.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1b478153-368f-472e-bb8e-eb98424d6f44.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d4235c6-6e2c-4d2b-b6aa-a417662dc66b.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,76 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Flow Road Approach": true,
+          "The Narrows Bend": true,
+          "Ridge Observation Post": true,
+          "Lava Ridge High Ground": true
         }
       },
-      "The Narrows Bend": {
-        "description": "The corridor narrows to single-hauler width between walls of frozen lava, the road curving sharply left around a ridge shoulder. A vehicle entering the bend cannot see what waits beyond it. Cargo nets, cable, and debris from previous blockades litter the margins. The walls are too steep and smooth to climb quickly. This is where convoys are stopped.",
-        "paths": [
-          "Flow Road Approach",
-          "Lava Ridge High Ground"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e23554b5-67fc-46c6-b9e1-bc495888f0c6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ridge Observation Post": {
-        "description": "A position on top of the lava ridge overlooking both the approach and the narrows bend, reached by a scramble up a rough natural staircase in the flow rock. Shell casings and food wrappers mark long watches. The position gives a clear sightline in both directions along the corridor. A signal mirror, a water flask, and a rolled ground cloth sit in a crack in the rock — someone was here recently.",
-        "paths": [
-          "Flow Road Approach"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/87988acb-d376-48a5-be2c-f5f2cf3d3b76.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lava Ridge High Ground": {
-        "description": "The top of the lava ridge above the narrows bend, a narrow spine of dark rock with drop-offs on both sides. From here, the entire corridor route is visible for a kilometre in each direction, and a person on the ridge can speak to anyone trapped in the narrows below. Faction graffiti from three different groups marks the rock — territory claims layered over each other in scratched paint.",
-        "paths": [
-          "The Narrows Bend"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f46b3762-3c8f-41d9-b4c1-70d013a1169f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 150
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/52bf6243-fd89-4652-bec8-532e164b02ae.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

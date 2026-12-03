@@ -1,15 +1,24 @@
 {
   "Fermentation monitoring kit": {
-    "name": "Fermentation monitoring kit",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "🟢 Uncommon · A hydrometer, pH strips, temperature probes, and a culture-assessment guide for monitoring active fermentation processes. Covers brewing, pickling, and other controlled biological conversion. The kit reads what is happening; it does not fix a batch that has already turned. [ Standard | Uncommon | Helvyra suppliers ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Fermentation",
-        "value": 1
+    "id": "Fermentation monitoring kit",
+    "components": {
+      "ItemDefinition": {
+        "name": "Fermentation monitoring kit",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "🟢 Uncommon · A hydrometer, pH strips, temperature probes, and a culture-assessment guide for monitoring active fermentation processes. Covers brewing, pickling, and other controlled biological conversion. The kit reads what is happening; it does not fix a batch that has already turned. [ Standard | Uncommon | Helvyra suppliers ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Fermentation",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 273
       }
-    ]
+    }
   }
 }

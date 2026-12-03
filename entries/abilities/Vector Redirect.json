@@ -1,24 +1,33 @@
 {
   "Vector Redirect": {
-    "name": "Vector Redirect",
-    "description": "Seize and redirect an incoming force's vector through controlled gravitational adjustment, turning momentum against its source. Requires sustained contact with the local field and fails if the source force exceeds the user's practiced threshold.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Gravity and vectors",
-        "amount": 1
+    "id": "Vector Redirect",
+    "components": {
+      "Ability": {
+        "name": "Vector Redirect",
+        "description": "Seize and redirect an incoming force's vector through controlled gravitational adjustment, turning momentum against its source. Requires sustained contact with the local field and fails if the source force exceeds the user's practiced threshold.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Gravity and vectors",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 69
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

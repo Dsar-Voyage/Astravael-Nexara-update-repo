@@ -1,34 +1,43 @@
 {
   "Decoy Departure": {
-    "name": "Decoy Departure",
-    "description": "Mislead pursuers about where a charge has gone by route change, a stand-in or timing, so that the charge leaves an area unseen while attention follows the wrong direction.\n\nThis is a qualitatively different outcome from moving a charge under cover: the pursuers lose the charge rather than follow them. It needs a plausible alternative to exist in the scene and a moment when the pursuers cannot see the charge directly; a pursuer with eyes on them is not fooled. A stand-in must be a willing person, not a disguise or a working. It buys a departure, not permanent safety, and a drone or tracker on the charge defeats it.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Decoy Departure",
+    "components": {
+      "Ability": {
+        "name": "Decoy Departure",
+        "description": "Mislead pursuers about where a charge has gone by route change, a stand-in or timing, so that the charge leaves an area unseen while attention follows the wrong direction.\n\nThis is a qualitatively different outcome from moving a charge under cover: the pursuers lose the charge rather than follow them. It needs a plausible alternative to exist in the scene and a moment when the pursuers cannot see the charge directly; a pursuer with eyes on them is not fooled. A stand-in must be a willing person, not a disguise or a working. It buys a departure, not permanent safety, and a drone or tracker on the charge defeats it.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Escorting",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Protective escort fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Group Combat Awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Escorting",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Protective escort fundamentals",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Group Combat Awareness",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 579
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

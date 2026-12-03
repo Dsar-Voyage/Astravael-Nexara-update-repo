@@ -1,29 +1,38 @@
 {
   "Flowing Evasion": {
-    "name": "Flowing Evasion",
-    "description": "Flow around one opponent's sequence of attacks through field-sense and movement. It reads the field, not intent; a still, patient opponent gives little to read.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Flowing Evasion",
+    "components": {
+      "Ability": {
+        "name": "Flowing Evasion",
+        "description": "Flow around one opponent's sequence of attacks through field-sense and movement. It reads the field, not intent; a still, patient opponent gives little to read.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Elyri responsive flow",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Elyri responsive flow",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 835
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

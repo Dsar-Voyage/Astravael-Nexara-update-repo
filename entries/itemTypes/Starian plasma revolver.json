@@ -1,15 +1,24 @@
 {
   "Starian plasma revolver": {
-    "name": "Starian plasma revolver",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "description": "🟢 Uncommon · A plasma-based sidearm common across Nexara, particularly on the frontier. Compact rotating cylinder design with a vented barrel for heat management. Effective at close to medium range. Ammunition is a sealed plasma cartridge; spent cartridges must be replaced, not recharged in the field. Legal in most cities with a standard carry permit; restricted in Solvraxis, where all weapons must be surrendered at entry checkpoints. Damage type: plasma (wounds Starians). [ Standard | Uncommon | Grit and Supply ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 18
+    "id": "Starian plasma revolver",
+    "components": {
+      "ItemDefinition": {
+        "name": "Starian plasma revolver",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "🟢 Uncommon · A plasma-based sidearm common across Nexara, particularly on the frontier. Compact rotating cylinder design with a vented barrel for heat management. Effective at close to medium range. Ammunition is a sealed plasma cartridge; spent cartridges must be replaced, not recharged in the field. Legal in most cities with a standard carry permit; restricted in Solvraxis, where all weapons must be surrendered at entry checkpoints. Damage type: plasma (wounds Starians). [ Standard | Uncommon | Grit and Supply ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 18
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 112
       }
-    ]
+    }
   }
 }

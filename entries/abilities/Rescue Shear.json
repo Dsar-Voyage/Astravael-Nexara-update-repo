@@ -1,39 +1,48 @@
 {
   "Rescue Shear": {
-    "name": "Rescue Shear",
-    "description": "Separate a bonded or jammed thing from the thing beside it without harming either: a trapped limb from twisted wreckage, a fused component from a live device, a collapsed beam from the person beneath it.\n\nThe cut is fine and slow and requires clear sight and a steady hand; movement, panic or poor light make it a hazard rather than a tool. It is precision, not power: it will not cut a heavy mass or hold anything up, and the freed person still needs a medic. Working a long extraction leaves your own hands numb and shaking.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Rescue Shear",
+    "components": {
+      "Ability": {
+        "name": "Rescue Shear",
+        "description": "Separate a bonded or jammed thing from the thing beside it without harming either: a trapped limb from twisted wreckage, a fused component from a live device, a collapsed beam from the person beneath it.\n\nThe cut is fine and slow and requires clear sight and a steady hand; movement, panic or poor light make it a hazard rather than a tool. It is precision, not power: it will not cut a heavy mass or hold anything up, and the freed person still needs a medic. Working a long extraction leaves your own hands numb and shaking.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Pressure shearing",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Professional Standard",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Rescue",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Pressure shearing",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Professional Standard",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Rescue",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 328
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

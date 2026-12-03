@@ -1,30 +1,39 @@
 {
   "school_rest_day": {
-    "name": "school_rest_day",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "school_rest_day",
+    "components": {
+      "TriggerDefinition": {
+        "name": "school_rest_day",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.day_of_tenday",
+            "operator": "equals",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "query": "The player is at or near a school, academy or training annex"
+          }
+        ],
+        "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}",
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Tenth day — rest day. The campus is quiet: no lessons, offices closed, libraries on reduced hours, dining halls on a single service. Practice courts and flight yards stay open for unsupervised use by those permitted, and the students who are still on campus are the ones with nowhere else to be, the ones behind, or the ones who love the work. Instructors are people with their own day. Nothing official can be arranged today; tomorrow the tenday starts again."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "calendar.day_of_tenday",
-        "operator": "equals",
-        "value": 10
-      },
-      {
-        "type": "story",
-        "query": "The player is at or near a school, academy or training annex"
+      "Template": {},
+      "Order": {
+        "order": 436
       }
-    ],
-    "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}",
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Tenth day — rest day. The campus is quiet: no lessons, offices closed, libraries on reduced hours, dining halls on a single service. Practice courts and flight yards stay open for unsupervised use by those permitted, and the students who are still on campus are the ones with nowhere else to be, the ones behind, or the ones who love the work. Instructors are people with their own day. Nothing official can be arranged today; tomorrow the tenday starts again."
-      }
-    ]
+    }
   }
 }

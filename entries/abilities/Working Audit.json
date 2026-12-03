@@ -1,29 +1,38 @@
 {
   "Working Audit": {
-    "name": "Working Audit",
-    "description": "Conduct a comprehensive assessment of an entire working or inscribed system, identifying degradation, tampering, and structural weakness across all connected elements.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Authentication and working upkeep",
-        "amount": 1
+    "id": "Working Audit",
+    "components": {
+      "Ability": {
+        "name": "Working Audit",
+        "description": "Conduct a comprehensive assessment of an entire working or inscribed system, identifying degradation, tampering, and structural weakness across all connected elements.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Authentication and working upkeep",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Sealcraft",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Inspection",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Sealcraft",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Arcane Inspection",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 135
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

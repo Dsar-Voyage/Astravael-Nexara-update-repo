@@ -1,38 +1,23 @@
 {
   "event_echo_vexorath_ward_refusal": {
-    "name": "event_echo_vexorath_ward_refusal",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "vexorath_ward_refusal",
-        "operator": "regex",
-        "value": "completed"
+    "id": "event_echo_vexorath_ward_refusal",
+    "components": {
+      "TriggerDefinition": {
+        "name": "event_echo_vexorath_ward_refusal",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
       },
-      {
-        "type": "read-boolean",
-        "key": "event.running.vexorath_ward_refusal",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 809
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "event.active",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.running.vexorath_ward_refusal",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "story",
-        "instruction": "The emergency is closed and the Ward-class drone's refusal is logged for Contair review. Whoever was saved or lost by that refusal is a fact of the city now. Rezulith's Workshop will decide what it means; nobody else's opinion changes the log."
-      }
-    ]
+    }
   }
 }

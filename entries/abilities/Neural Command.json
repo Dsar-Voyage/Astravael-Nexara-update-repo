@@ -1,24 +1,33 @@
 {
   "Neural Command": {
-    "name": "Neural Command",
-    "description": "Perceive neural stress states in living beings within range—pain, exhaustion, injury location, cognitive load—with diagnostic precision. The sense reads; it does not heal or cause.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Neural stress sensitivity",
-        "amount": 1
+    "id": "Neural Command",
+    "components": {
+      "Ability": {
+        "name": "Neural Command",
+        "description": "Perceive neural stress states in living beings within range—pain, exhaustion, injury location, cognitive load—with diagnostic precision. The sense reads; it does not heal or cause.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Neural stress sensitivity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 231
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

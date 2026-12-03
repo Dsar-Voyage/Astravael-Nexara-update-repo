@@ -1,29 +1,38 @@
 {
   "Ember Stride": {
-    "name": "Ember Stride",
-    "description": "Sustain crimson force through the whole body over an extended exertion, running, climbing, hauling, fighting on, at an output your muscles could not otherwise keep up.\n\nThe heat of the expression builds visibly in the skin and breath, and the cost is paid in true fatigue afterward: cramp, dehydration and days of soreness. Pushed past the body's tolerance it causes real internal injury. It lends stamina and force, not speed beyond the body's mechanics, and it does not heal, deaden pain or armour you.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Ember Stride",
+    "components": {
+      "Ability": {
+        "name": "Ember Stride",
+        "description": "Sustain crimson force through the whole body over an extended exertion, running, climbing, hauling, fighting on, at an output your muscles could not otherwise keep up.\n\nThe heat of the expression builds visibly in the skin and breath, and the cost is paid in true fatigue afterward: cramp, dehydration and days of soreness. Pushed past the body's tolerance it causes real internal injury. It lends stamina and force, not speed beyond the body's mechanics, and it does not heal, deaden pain or armour you.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Crimson energy and force",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Crimson energy and force",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 307
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

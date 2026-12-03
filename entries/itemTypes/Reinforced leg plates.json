@@ -1,15 +1,24 @@
 {
   "Reinforced leg plates": {
-    "name": "Reinforced leg plates",
-    "description": "🟢 Uncommon · Heavy lower-body armor with articulated knee joints and rigid shin plates. Combat-rated protection for front-line security and garrison duty. [ Reinforced | Restricted | Dravon garrison issue ]",
-    "category": "Armor",
-    "slot": "legs",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 40
+    "id": "Reinforced leg plates",
+    "components": {
+      "ItemDefinition": {
+        "name": "Reinforced leg plates",
+        "description": "🟢 Uncommon · Heavy lower-body armor with articulated knee joints and rigid shin plates. Combat-rated protection for front-line security and garrison duty. [ Reinforced | Restricted | Dravon garrison issue ]",
+        "category": "Armor",
+        "slot": "legs",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 40
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 216
       }
-    ]
+    }
   }
 }

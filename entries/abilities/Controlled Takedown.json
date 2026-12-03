@@ -1,24 +1,33 @@
 {
   "Controlled Takedown": {
-    "name": "Controlled Takedown",
-    "description": "Apply restraint techniques designed to subdue without causing lasting injury—joint control, position management, and controlled pressure. Requires physical contact and favourable positioning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Nonlethal Control",
-        "amount": 1
+    "id": "Controlled Takedown",
+    "components": {
+      "Ability": {
+        "name": "Controlled Takedown",
+        "description": "Apply restraint techniques designed to subdue without causing lasting injury—joint control, position management, and controlled pressure. Requires physical contact and favourable positioning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Nonlethal Control",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 281
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

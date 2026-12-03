@@ -1,26 +1,20 @@
 {
   "Vexorath City": {
-    "name": "Vexorath City",
-    "region": "The Eastward Face",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "Vexorath City is the surface civic hub and the first broad impression of Contair civilisation: white structural frames, charcoal recesses, cobalt guidance lines and repair channels left deliberately open to view. Curved functional surfaces turn where a corner would have been cheaper, illumination stays restrained and internal rather than thrown across a facade, and public worktables sit out in the open beside modular civic spaces and quiet planted terraces. Vexorath is the compact independent city of House Contair and the surface layer of a three-part civilisation extending from Nexara into orbit, deliberately small by Nexaran standards rather than an incomplete metropolis; its strength comes from density, redundancy, precision, and the ability to make every failure part of the next design. Residents assemble here, garden here and argue about automation here, while the city quietly anticipates where everyone is going: doors open before anyone touches them, public furniture adjusts to whoever sits down, and delivery drones reroute around a conversation instead of through it. It feels compact, exact, safe and faintly strange to anyone who did not grow up in it. The strangeness is rarely dramatic. It is a visitor standing at an entrance that has already decided, and a resident walking through without noticing a decision was made.",
-    "hiddenInfo": "The city behaves like an active participant without anyone treating it as a conscious person, and that gap is where its trouble lives. A civic system can reach a technically correct decision that lands badly on real people; an environmental route can begin favouring the wrong users; a maintenance alert can turn out to be the visible edge of something deeper. Residents debate proposed automation changes on the Assembly Floor, and the Assembly does not overrule a genuine systems emergency — though technical authority must explain its restrictions once the emergency ends, and the venue for that explanation has never been fixed. Visitors lose arguments with access systems often enough that the city runs an orientation space for it. The Lumina Core Indicator Court is the standing puzzle: nobody publicly states what the indicator displays, what its states mean, whether it can be wrong, or who is entitled to stand in the court and read it.",
-    "areas": {
-      "Central Systems Walk": {
-        "description": "A public walk threaded with cobalt guidance lines, charcoal recesses and open repair channels, so the city's working parts stay in plain sight rather than hidden behind panels. The frames overhead are white, the light is restrained and internal rather than glaring, and the guidance lines run low enough that they never compete with a face. Where a channel stands open the conduit inside is visible and marked, and nobody treats that as untidy. People cross it on ordinary errands and run into neighbours they were not looking for. A utility drone works a section at its own pace and edges around a conversation rather than through it, and the public worktables along the edge collect whoever has carried something out to fix. Nothing about it is signposted as important; it simply carries the day.",
-        "paths": [
-          "Civic Assembly Floor",
-          "Environmental Garden",
-          "Lumina Core Indicator Court",
-          "Modular Public Plaza",
-          "Surface-to-Workshop Transit Ring",
-          "Visitor Systems Orientation"
-        ],
+    "id": "Vexorath City",
+    "components": {
+      "Location": {
+        "name": "Vexorath City",
+        "region": "The Eastward Face",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "Vexorath City is the surface civic hub and the first broad impression of Contair civilization: white structural frames, charcoal recesses, cobalt guidance lines, and repair channels left deliberately open to view. Curved functional surfaces turn where a corner would have been cheaper, illumination stays restrained and internal rather than thrown across a facade, and public worktables sit out in the open beside modular civic spaces and quiet planted terraces. Vexorath is the compact independent city of House Contair and the surface layer of a three-part civilization extending from Nexara into orbit. It is deliberately small by Nexaran standards rather than an incomplete metropolis, drawing its strength from density, redundancy, precision, and the habit of making every failure part of the next design. Residents assemble here, maintain gardens here, and argue about automation here while the city quietly anticipates where everyone is going: doors open before anyone touches them, public furniture adjusts to whoever sits down, and delivery drones reroute around a conversation instead of cutting through it. The city feels compact, exact, observant, safe, and faintly strange to anyone who did not grow up in it. That strangeness is rarely dramatic; it is simply a visitor standing before an entrance that has already decided, while a resident walks through without noticing a decision was made.",
+        "hiddenInfo": "The city behaves like an active participant without anyone treating it as a conscious person, and that gap is where its trouble lives. A civic system can reach a technically correct decision that lands badly on real people; an environmental route can begin favoring the wrong users; a maintenance alert can turn out to be the visible edge of a deeper problem. Residents debate proposed automation changes on the Assembly Floor, and the Assembly does not overrule a genuine systems emergency while it is underway—though technical authority must explain its restrictions once the emergency ends, and the venue for that explanation has never been fixed. Visitors lose arguments with access systems often enough that the city maintains a dedicated orientation space for outsiders meeting its automation. Meanwhile, the Lumina Core Indicator Court remains a standing puzzle: nobody publicly states what the indicator displays, what its states mean, whether it can be wrong, or who is entitled to stand in the court and read it.",
+        "x": -118,
+        "y": 43,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c7eaf3c2-0e21-4d16-911d-d20e3281fcb5.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/152a6120-4aff-4ee2-bdc4-26436d658457.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -29,162 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Central Systems Walk": true,
+          "Civic Assembly Floor": true,
+          "Lumina Core Indicator Court": true,
+          "Modular Public Plaza": true,
+          "Environmental Garden": true,
+          "Visitor Systems Orientation": true,
+          "Surface-to-Workshop Transit Ring": true,
+          "Emergency Seal Demonstration Area": true
         }
       },
-      "Civic Assembly Floor": {
-        "description": "A tiered open floor where residents meet and decide. The tiers step down toward a clear centre, the seating adjusts to whoever takes it, and the light is even enough that nobody at the back is speaking out of a shadow. Housing, education, family services, public spaces, meal programs, recreation and community disputes all come through resident review here, and the arguments can run long past anyone's patience. Somebody always objects that a system is technically correct and still lands badly on real people, and somebody always answers that the alternative was worse. Serious sessions are sometimes interrupted by a maintenance notice nobody can silence politely. What the floor cannot do is overrule a genuine systems emergency while it is happening.",
-        "paths": [
-          "Central Systems Walk",
-          "Lumina Core Indicator Court",
-          "Modular Public Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbde63df-8b1f-435a-b3de-d1f526efa8fc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lumina Core Indicator Court": {
-        "description": "A court organised around a single named Lumina Core indicator that residents read without agreeing on what it means. The court is open and quiet, the surrounding frames pale and the recesses charcoal, and the habit of looking up has worn a slow bend into how people cross it. What it displays, how accurate it is and who may stand here are all unstated, and residents fill the gap with confident interpretations that contradict one another. Older residents claim to know what a particular state meant once; younger ones point out that nobody has ever published a key. It is not the Core itself and holds no part of it, only the name connects the two, which is precisely why people stop and look up.",
-        "paths": [
-          "Central Systems Walk",
-          "Civic Assembly Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4166e74f-94ad-4086-b46b-adea43f3fa04.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Modular Public Plaza": {
-        "description": "A broad flexible civic space kept open for whatever the day asks of it. White structural framing bounds it instead of walls, the light comes from within its own edges, and the centre is left deliberately unfurnished so that nothing has to be cleared before something can begin. Modular is its name rather than a demonstrated mechanism; nobody documents how, how often or by whom it reconfigures, and residents who have lived beside it their whole lives give different accounts. Children cut across the corners, groups claim the edges for an hour at a time, and the pale surface underfoot stays unnervingly clean. Nothing is scheduled here and nothing is guaranteed to be happening, which is much of the point.",
-        "paths": [
-          "Central Systems Walk",
-          "Civic Assembly Floor",
-          "Emergency Seal Demonstration Area",
-          "Environmental Garden",
-          "Visitor Systems Orientation"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dc22e3db-8b39-4b41-b88b-e1bdb5f90596.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Environmental Garden": {
-        "description": "Planted terraces and open air inside a city otherwise built of systems, and one of the places ordinary life actually happens. The terraces step in curves rather than corners, the planting is real and worked by hand, and the illumination stays low and warm so the greenery reads as greenery rather than as display. Residents maintain it as named work while Mote-Class utility drones handle routine care, and the two do not always agree on what routine covers. People rest here, meet here and lose track of time here; someone is usually eating something they carried in, and someone else is arguing quietly about whether a bed was pruned early. What environmental refers to has never been explained.",
-        "paths": [
-          "Central Systems Walk",
-          "Modular Public Plaza",
-          "Surface-to-Workshop Transit Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/307daf68-dedc-4274-bdfc-6abab98bfdc0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Visitor Systems Orientation": {
-        "description": "A room where outsiders are introduced to Vexorath's automation before it embarrasses them. It is plain and evenly lit, with adjusting seating that demonstrates the lesson by adjusting, and the pace inside is unhurried in a way the rest of the city is not. Doors open untouched, public furniture adjusts to the user, transit anticipates a destination nobody spoke aloud, and none of it asks permission first. Visitors frequently lose arguments with access systems, and this space exists because of that, though who staffs it is never quite stated. The usual complaint is not that the city refused something but that it had already decided before the question was finished.",
-        "paths": [
-          "Central Systems Walk",
-          "Modular Public Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c0dd2873-cc4a-4992-8af1-5ad07a10b3b7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Surface-to-Workshop Transit Ring": {
-        "description": "The city-side transit space associated with reaching Rezulith's Workshop. It establishes that a connection exists and nothing further: no published route, stops, direction or travel time, and no claim that this is the only way. The space itself is functional and restrained, white framing over charcoal recesses, guidance lines arriving and stopping where the city's account of them stops. People wait here with the composure of those who know that arriving at the Workshop is not remotely the same thing as being let inside it. Some are expected and unhurried about it; some are carrying a case for admission that was settled elsewhere long before they got here, and know it.",
-        "paths": [
-          "Central Systems Walk",
-          "Emergency Seal Demonstration Area",
-          "Environmental Garden"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/011ae186-5eb9-4347-b7dc-9bbdb3a604be.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Seal Demonstration Area": {
-        "description": "A demonstration space for emergency sealing, built on hard-won history. Contair measured how long civilians needed to reach shelter and which systems could be isolated, then kept the lessons in the open instead of burying them, and this area is that decision made into a room. The construction is deliberately legible: visible mechanical purpose, components that read as components, nothing smoothed over into a surface that hides what it does. What actually seals, how fast and on whose authority is not described, and neither is who the demonstrations are for. No drill routine is established, so a visitor may find the space simply standing there, explaining itself to nobody. The city's calm has a source, and this is one of the places willing to show the working.",
-        "paths": [
-          "Modular Public Plaza",
-          "Surface-to-Workshop Transit Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/abd9e6e0-91d3-4d0f-800c-cb330018aa60.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 97
       }
-    },
-    "x": -118,
-    "y": 43,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/193c62cf-5679-4f2e-ac68-112766c5b3b2.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

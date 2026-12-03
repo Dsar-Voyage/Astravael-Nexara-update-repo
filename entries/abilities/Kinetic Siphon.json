@@ -1,24 +1,33 @@
 {
   "Kinetic Siphon": {
-    "name": "Kinetic Siphon",
-    "description": "Drain kinetic energy from objects and people in contact range, slowing them and storing the energy for later release. The siphoned energy must be used or dissipated.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic barriers",
-        "amount": 1
+    "id": "Kinetic Siphon",
+    "components": {
+      "Ability": {
+        "name": "Kinetic Siphon",
+        "description": "Drain kinetic energy from objects and people in contact range, slowing them and storing the energy for later release. The siphoned energy must be used or dissipated.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic barriers",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 243
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

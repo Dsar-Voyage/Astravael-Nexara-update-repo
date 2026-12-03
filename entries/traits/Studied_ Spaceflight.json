@@ -1,32 +1,41 @@
 {
   "Studied: Spaceflight": {
-    "name": "Studied: Spaceflight",
-    "description": "Prior study of operating spacecraft in orbital or interplanetary environments — trajectory management, docking, and zero-gravity operations.\n\nUseful for station transit, orbital work, long-range travel, and operating in vacuum conditions. Grants Spaceflight +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Spaceflight before the story begins — prior training in operating spacecraft in orbital or interplanetary environments — trajectory management, docking, and zero-gravity operations. The +15 Spaceflight bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Spaceflight",
-        "modifier": 15
+    "id": "Studied: Spaceflight",
+    "components": {
+      "Trait": {
+        "name": "Studied: Spaceflight",
+        "description": "Prior study of operating spacecraft in orbital or interplanetary environments — trajectory management, docking, and zero-gravity operations.\n\nUseful for station transit, orbital work, long-range travel, and operating in vacuum conditions. Grants Spaceflight +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Spaceflight before the story begins — prior training in operating spacecraft in orbital or interplanetary environments — trajectory management, docking, and zero-gravity operations. The +15 Spaceflight bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Spaceflight",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Starian — Nexara",
+          "Starian",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Xeon",
+          "Zencadian — Vigil"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1338
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Starian — Nexara",
-      "Starian",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Xeon",
-      "Zencadian — Vigil"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

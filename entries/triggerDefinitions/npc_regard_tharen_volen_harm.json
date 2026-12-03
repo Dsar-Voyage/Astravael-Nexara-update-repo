@@ -1,35 +1,44 @@
 {
   "npc_regard_tharen_volen_harm": {
-    "name": "npc_regard_tharen_volen_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bTharen\\b"
+    "id": "npc_regard_tharen_volen_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_tharen_volen_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bTharen\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just wronged Tharen Volen — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Tharen Volen knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Geothermal Core Facilities"
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Tharen Volen",
+            "operator": "subtract",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just wronged Tharen Volen — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Tharen Volen knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Geothermal Core Facilities"
+      "Template": {},
+      "Order": {
+        "order": 716
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Tharen Volen",
-        "operator": "subtract",
-        "value": 3
-      }
-    ]
+    }
   }
 }

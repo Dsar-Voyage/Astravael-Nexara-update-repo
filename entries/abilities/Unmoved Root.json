@@ -1,29 +1,38 @@
 {
   "Unmoved Root": {
-    "name": "Unmoved Root",
-    "description": "Hold ground against sustained pressure from one opponent so that nothing they do moves you from the spot. This is body and training, not an affinity; the root holds while stamina does.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Unmoved Root",
+    "components": {
+      "Ability": {
+        "name": "Unmoved Root",
+        "description": "Hold ground against sustained pressure from one opponent so that nothing they do moves you from the spot. This is body and training, not an affinity; the root holds while stamina does.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Orvantis old forms practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Defensive Reading",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Orvantis old forms practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Defensive Reading",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 730
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

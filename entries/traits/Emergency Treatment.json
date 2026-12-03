@@ -1,24 +1,33 @@
 {
   "Emergency Treatment": {
-    "name": "Emergency Treatment",
-    "description": "🏙️ Stabilizing injuries in the field. +5 First Aid, +5 Triage.",
-    "traitNarrativeEffects": "Practiced ability to stabilize critical injuries with available materials before proper care arrives.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "First Aid",
-        "modifier": 5
+    "id": "Emergency Treatment",
+    "components": {
+      "Trait": {
+        "name": "Emergency Treatment",
+        "description": "🏙️ Stabilizing injuries in the field. +5 First Aid, +5 Triage.",
+        "traitNarrativeEffects": "Practiced ability to stabilize critical injuries with available materials before proper care arrives.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "First Aid",
+            "modifier": 5
+          },
+          {
+            "skill": "Triage",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Triage",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1721
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

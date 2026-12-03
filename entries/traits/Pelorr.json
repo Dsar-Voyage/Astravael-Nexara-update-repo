@@ -1,51 +1,60 @@
 {
   "Pelorr": {
-    "name": "Pelorr",
-    "description": "a diminished technical and fabrication House associated with Dustfall and Relstaris. Lost market standing as major-city standards changed, but Dustfall values work that can be repaired. Specialises in practical domestic and cargo repair.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Agility, +5 Mechanics.",
-    "traitNarrativeEffects": "House Pelorr formative training emphasises practical repair, mechanical ingenuity and making things work with available materials. The character fixes what others discard, understands household and cargo systems intimately, and values functional results over elegant engineering. Present repair challenges and situations where practical skill outweighs formal credentials. Explicit alternatives: agility; Assembly => [Creator culture] Pelorr / agility / K062; agility; Repair Planning => [Creator culture] Pelorr / agility / K078; awareness; Mechanics => [Creator culture] Pelorr / awareness / K074; awareness; Assembly => [Creator culture] Pelorr / awareness / K062; awareness; Repair Planning => [Creator culture] Pelorr / awareness / K078. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "intellect",
-        "modifier": 1
+    "id": "Pelorr",
+    "components": {
+      "Trait": {
+        "name": "Pelorr",
+        "description": "a diminished technical and fabrication House associated with Dustfall and Relstaris. Lost market standing as major-city standards changed, but Dustfall values work that can be repaired. Specialises in practical domestic and cargo repair.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Agility, +5 Mechanics.",
+        "traitNarrativeEffects": "House Pelorr formative training emphasises practical repair, mechanical ingenuity and making things work with available materials. The character fixes what others discard, understands household and cargo systems intimately, and values functional results over elegant engineering. Present repair challenges and situations where practical skill outweighs formal credentials. Explicit alternatives: agility; Assembly => [Creator culture] Pelorr / agility / K062; agility; Repair Planning => [Creator culture] Pelorr / agility / K078; awareness; Mechanics => [Creator culture] Pelorr / awareness / K074; awareness; Assembly => [Creator culture] Pelorr / awareness / K062; awareness; Repair Planning => [Creator culture] Pelorr / awareness / K078. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          },
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Mechanics",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "agility",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 698
       }
-    ],
-    "skills": [
-      {
-        "skill": "Mechanics",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "Low Reef Shore": {
-    "x": 4,
-    "y": -17,
-    "name": "Low Reef Shore",
-    "basicInfo": "[Transit · Low] Hard dark ground makes up most of this stretch, bare and low, running out to a waterline that shows as a narrow band of deep blue along one side. Nothing of any height grows on it. The surf is heard rather than seen from the inland part, and the crossing on foot is straightforward and exposed the whole way over. Open Ocean holds the water both south and west, and the deep blue band is the near edge of it. The surface is not loose stone but fine material pressed hard, and it rings under a heel and takes almost no print, so nothing crossing it leaves a record.\n\nThe shore at Low Reef Shore is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. The nearest help is the nearest city, and it is not close.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Low Reef Shore",
+    "components": {
+      "Region": {
+        "x": 4,
+        "y": -17,
+        "name": "Low Reef Shore",
+        "basicInfo": "[Transit · Low] Hard dark ground makes up most of this stretch, bare and low, running out to a waterline that shows as a narrow band of deep blue along one side. Nothing of any height grows on it. The surf is heard rather than seen from the inland part, and the crossing on foot is straightforward and exposed the whole way over. Open Ocean holds the water both south and west, and the deep blue band is the near edge of it. The surface is not loose stone but fine material pressed hard, and it rings under a heel and takes almost no print, so nothing crossing it leaves a record.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69842a1e-8ac6-4194-8530-8aecf8fbfa43.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5cbcf13d-2181-4e81-b520-db2138e3a03b.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The shore at Low Reef Shore is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. The nearest help is the nearest city, and it is not close.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 256
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

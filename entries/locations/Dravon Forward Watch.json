@@ -1,24 +1,20 @@
 {
   "Dravon Forward Watch": {
-    "name": "Dravon Forward Watch",
-    "region": "The Outer Blockworks",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 13,
-    "y": -5,
-    "basicInfo": "A Dravon security outpost on the edge of Quilrath's outer blockworks, where grey composite structures give way to open volcanic rock. Ward-Class drones hold a perimeter grid while ground patrols sweep the approaches. The outpost monitors the eastern wilderness for unauthorized movement, smuggling routes, and Dustrunner incursions toward the city's outer districts.",
-    "hiddenInfo": "House Dravon uses this outpost as a staging point for sweeps into the wilderness east of Quilrath. The patrol rotation is undermanned in Deephold, and the eastern perimeter has blind spots that smugglers and Claimant scouts have learned to use. The drone grid has a maintenance gap every third cycle that a careful observer can time.",
-    "areas": {
-      "Patrol Staging Yard": {
-        "description": "A surfaced yard between two composite blockwork ranges, fenced with mesh and lit by overhead panels. Dravon security officers brief patrol teams here before sweeps into the eastern waste. A drone charging rack holds four Ward-Class units in standby. Equipment lockers line the southern wall. The yard is exposed to observation from the blockwork rooftops to the west.",
-        "paths": [
-          "Dravon Beacon Line",
-          "Observation Gantry"
-        ],
+    "id": "Dravon Forward Watch",
+    "components": {
+      "Location": {
+        "name": "Dravon Forward Watch",
+        "region": "The Outer Blockworks",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 13,
+        "y": -5,
+        "basicInfo": "A Dravon security outpost stands on the edge of Quilrath's outer blockworks, where gray composite structures give way to open volcanic rock. Ward-Class drones hold a perimeter grid while ground patrols sweep the approaches. From this boundary post, the watch monitors the eastern wilderness for unauthorized movement, smuggling routes, and Dustrunner incursions toward the city's outer districts.",
+        "hiddenInfo": "House Dravon uses this outpost as a staging point for sweeps into the wilderness east of Quilrath. In Deephold, the patrol rotation runs undermanned, and the eastern perimeter holds blind spots that smugglers and Claimant scouts have learned to exploit. The drone grid also suffers a maintenance gap every third cycle that a careful observer can time.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7883eacf-f413-498c-9dd9-2d3a8c830980.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2d68466c-500a-4d8a-8e11-4a47a8325cb0.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,78 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Patrol Staging Yard": true,
+          "Dravon Beacon Line": true,
+          "Observation Gantry": true,
+          "Eastern Scree Approach": true
         }
       },
-      "Dravon Beacon Line": {
-        "description": "A line of beacon posts marking the boundary between Quilrath's built ground and the open volcanic rock beyond. Each post carries a light and a motion sensor. The gaps between posts are wide enough for a crouched person to cross, and the sensor coverage has dead angles where the terrain dips. Dravon patrols walk this line on rotation.",
-        "paths": [
-          "Patrol Staging Yard",
-          "Eastern Scree Approach"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3846385-1461-45c5-828f-4d1cef433274.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Observation Gantry": {
-        "description": "A raised metal platform bolted to the top of the outermost blockwork range, giving a clear sightline over the waste to the east and the route approaches to the south. A mounted optic and a comms relay sit at the forward rail. The gantry sways in high wind and offers no cover from above — a Ridgewing's territory begins two ridges east.",
-        "paths": [
-          "Patrol Staging Yard",
-          "Eastern Scree Approach"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0030a4b5-82a4-4c9e-a028-16cde2cb7b29.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Eastern Scree Approach": {
-        "description": "Loose volcanic scree and fractured dark rock beyond the beacon line, sloping downward into the waste. Boot tracks and drone marks show where patrols have swept recently. A shallow gully runs north-south through the scree, deep enough to move through unseen from the gantry. Dustrunner scat and gnawed cargo strapping litter the gully floor.",
-        "paths": [
-          "Dravon Beacon Line",
-          "Observation Gantry"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/30f57baa-c884-4810-a068-e739aa17337d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 138
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/540a049e-f1fc-4042-a876-7028d79acdc2.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,0 +1,44 @@
+{
+  "nx_qualifier_play_observed": {
+    "id": "nx_qualifier_play_observed",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_qualifier_play_observed",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Arena"
+          },
+          {
+            "type": "read-number",
+            "operator": "equals",
+            "value": 1,
+            "key": "arena.stage"
+          },
+          {
+            "type": "party-area",
+            "operator": "regex",
+            "value": "^(The Tournament Grounds|The Aerial Ring)$"
+          },
+          {
+            "type": "story",
+            "query": "The player and their appointed opponent actually played a live exchange in today’s official qualifier under an attending judge. Exclude admission, plans, practice, other matches, and recaps."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\n\nconst q=JSON.parse(storage.nxBracket||'{}');\nconst civil=d+(c.offset||12);\nconst cycle=Math.floor((civil-1)/10), day=(civil-1)%10+1;\nconst stage=Number(check({type:'read-number',key:'arena.stage'}))||0;\nconst round=Number(check({type:'read-number',key:'arena.round'}))||0;\nconst story=String(check({type:'story-text'})||'').replace(/<[^>]*>/g,'');\nconst qualifierVenue=at==='The Arena'&&['The Tournament Grounds','The Aerial Ring'].includes(area);\n\nconst qualifierIntake=/\\b(?:check[ -]in|call[ -]board|(?:present|show|hand over) (?:my |our |the )?(?:paid )?(?:receipt|slip|booking|appointment)|(?:let|ask) the judge (?:name|introduce))\\b/i.test(action);\nif(!qualifierVenue||qualifierIntake||q.cycle!==cycle||q.qualifier!==d||!(q.booked<t)||c.tx?.tick===t||\n   !check({type:'quest-status',questId:\"Korrvane — The Qualifier\",operator:'equals',value:'accepted'})){\n  skip=true;return;\n}\nconst play=JSON.parse(storage.nxQualifierPlay||'{}');\nif(play.day===d&&play.booked===q.booked&&play.area===area){skip=true;return;}\nstorage.nxQualifierPlay=JSON.stringify({day:d,booked:q.booked,area,tick:t});\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 787
+      }
+    }
+  }
+}

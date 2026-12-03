@@ -1,42 +1,46 @@
 {
   "quest_done_study_a_mark_the_hall_never_issued": {
-    "name": "quest_done_study_a_mark_the_hall_never_issued",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Study — The Hand Behind the Mark"
+    "id": "quest_done_study_a_mark_the_hall_never_issued",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_study_a_mark_the_hall_never_issued",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Study — The Hand Behind the Mark"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.helvyra",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.open_circle",
+            "value": 2,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The Certification Hall knows what its mark was doing on that charm and has upheld it, withdrawn it, or called in the student who made it, which is the Circle's business and not the market's. Bareth Kollo has one more thing he knows about the stalls. Maelrix Corsair has an opinion about the Circle's process and Quenna Sil has heard it before. Whoever forged the Common Scale Hall's seal is no closer to being named."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 626
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 300
-      },
-      {
-        "type": "write-number",
-        "key": "city.helvyra",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.open_circle",
-        "operator": "add",
-        "value": 2
-      },
-      {
-        "type": "story",
-        "instruction": "The Certification Hall knows what its mark was doing on that charm and has upheld it, withdrawn it, or called in the student who made it, which is the Circle's business and not the market's. Bareth Kollo has one more thing he knows about the stalls. Maelrix Corsair has an opinion about the Circle's process and Quenna Sil has heard it before. Whoever forged the Common Scale Hall's seal is no closer to being named."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

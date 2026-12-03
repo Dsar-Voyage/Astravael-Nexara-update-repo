@@ -1,36 +1,45 @@
 {
   "Agrarian household": {
-    "name": "Agrarian household",
-    "description": "you grew up with seasonal work, known crops and the rhythms of cultivation. Planting, harvesting, preserving food and reading weather were part of your daily routine.\n\nThis is your raised background, separate from any current occupation. You understand growing cycles, soil and food preservation, and you are comfortable with sustained physical work outdoors.\n\n📊 Default bonuses: +1 Endurance; +5 Cultivation, +5 Food Preservation.",
-    "traitNarrativeEffects": "The character grew up working land or managed growing environments. They read weather instinctively, know when soil or a growing medium is healthy, and can preserve food through multiple methods. Their endurance comes from seasons of repetitive physical work. They are practical about food — they know what is in season, what keeps, and how to make a meal stretch. They notice changes in natural environments that city-raised characters miss.",
-    "attributes": [
-      {
-        "attribute": "endurance",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Cultivation",
-        "modifier": 5
+    "id": "Agrarian household",
+    "components": {
+      "Trait": {
+        "name": "Agrarian household",
+        "description": "you grew up with seasonal work, known crops and the rhythms of cultivation. Planting, harvesting, preserving food and reading weather were part of your daily routine.\n\nThis is your raised background, separate from any current occupation. You understand growing cycles, soil and food preservation, and you are comfortable with sustained physical work outdoors.\n\n📊 Default bonuses: +1 Endurance; +5 Cultivation, +5 Food Preservation.",
+        "traitNarrativeEffects": "The character grew up working land or managed growing environments. They read weather instinctively, know when soil or a growing medium is healthy, and can preserve food through multiple methods. Their endurance comes from seasons of repetitive physical work. They are practical about food — they know what is in season, what keeps, and how to make a meal stretch. They notice changes in natural environments that city-raised characters miss.",
+        "attributes": [
+          {
+            "attribute": "endurance",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Cultivation",
+            "modifier": 5
+          },
+          {
+            "skill": "Food Preservation",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Starian — Nexara",
+          "Starian",
+          "Kharai — Terra, Terran lineage",
+          "Rivani — Terra, Terran lineage",
+          "Olyth — Terra"
+        ],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Food Preservation",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1398
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Starian — Nexara",
-      "Starian",
-      "Kharai — Terra, Terran lineage",
-      "Rivani — Terra, Terran lineage",
-      "Olyth — Terra"
-    ],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

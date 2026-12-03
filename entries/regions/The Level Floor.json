@@ -1,28 +1,36 @@
 {
   "The Level Floor": {
-    "x": 5,
-    "y": -15,
-    "name": "The Level Floor",
-    "basicInfo": "[Transit · Low] Level forest floor runs through most of this cell, the canopy moderate and the undergrowth thick where light gets through. Tracks run north toward Windbreak Edge and east onto the worked ground, firm in dry weather and soft after rain. Streams cross them in shallow beds. The glowing growth is even and unremarkable here, lighting the floor to a low steady pale that makes the tracks readable while hiding the roots in them. The worked ground east is The Longreach, and Verdant Coast lies south past the last of the cover. The level floor makes the walking even and the roots in it the only obstacle, and they run shallow and are easy to catch in poor light.\n\nThe Level Floor is Luminous Forest country: close cover, small watercourses and quiet that carries sound a long way. Wildlife is the ordinary hazard; Starian bandits the less ordinary one, and both need story evidence.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Level Floor",
+    "components": {
+      "Region": {
+        "x": 5,
+        "y": -15,
+        "name": "The Level Floor",
+        "basicInfo": "[Transit · Low] Level forest floor runs through most of this cell, the canopy moderate and the undergrowth thick where light gets through. Tracks run north toward Windbreak Edge and east onto the worked ground, firm in dry weather and soft after rain. Streams cross them in shallow beds. The glowing growth is even and unremarkable here, lighting the floor to a low steady pale that makes the tracks readable while hiding the roots in them. The worked ground east is The Longreach, and Verdant Coast lies south past the last of the cover. The level floor makes the walking even and the roots in it the only obstacle, and they run shallow and are easy to catch in poor light.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66821081-a45d-4f9a-a6dd-6286f5812d0d.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c3b532a5-8d0f-4660-8fdc-de8f47c784c0.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The Level Floor is Luminous Forest country: close cover, small watercourses and quiet that carries sound a long way. Wildlife is the ordinary hazard; Starian bandits the less ordinary one, and both need story evidence.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 228
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

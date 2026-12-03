@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Dust On The Route": {
+    "id": "__generated_quest_progress__/Dust On The Route",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Dust On The Route",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The fate of the shipment was settled in play and its cargo, whole or in part, was recovered, split, traded or knowingly given up, with the result brought face to face to Veyra and Dustfall, and Veyra paid the player. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Dust On The Route"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  }
+}

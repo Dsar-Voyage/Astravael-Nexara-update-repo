@@ -1,36 +1,45 @@
 {
   "city_gate_dustfall_20_r1": {
-    "name": "city_gate_dustfall_20_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "city_gate_dustfall_20_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "city_gate_dustfall_20_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.dustfall",
+            "operator": "lessThan",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Dustfall that would require Known face-level standing"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "dustfall"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The locals share careful glances when you approach — Dustfall survives by knowing who it can trust, and strangers haven't earned that yet. Help out, prove you're not just passing through."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Dustfall\\ Core|Refit\\ Strip|The\\ Sand\\ Scatter|Black\\ Dust\\ Quarter|The\\ Beacon\\ Line|The\\ Gate\\ Apron|The\\ Stacked\\ Rows|Frontier\\ Edge|The\\ Routehead\\ Flats|The\\ Walkway\\ Warrens|The\\ Last\\ Stacks|The\\ Cluster\\ Gaps|The\\ Salvage\\ Yards|The\\ Outer\\ Scatter)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "read-number",
-        "key": "city.dustfall",
-        "operator": "lessThan",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Dustfall that would require Known face-level standing"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "dustfall"
+      "Template": {},
+      "Order": {
+        "order": 485
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The locals share careful glances when you approach — Dustfall survives by knowing who it can trust, and strangers haven't earned that yet. Help out, prove you're not just passing through."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Dustfall\\ Core|Refit\\ Strip|The\\ Sand\\ Scatter|Black\\ Dust\\ Quarter|The\\ Beacon\\ Line|The\\ Gate\\ Apron|The\\ Stacked\\ Rows|Frontier\\ Edge|The\\ Routehead\\ Flats|The\\ Walkway\\ Warrens|The\\ Last\\ Stacks|The\\ Cluster\\ Gaps|The\\ Salvage\\ Yards|The\\ Outer\\ Scatter)$').test(_rg)){skip=true;}"
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Cover to Cover": {
-    "name": "Cover to Cover",
-    "description": "Fire accurately at a single moving target while you yourself move between cover positions, without stopping to plant.\n\nWhat grew is accuracy while both parties move; it is single, aimed shots, not automatic fire, and covers one target you can see. Shooting behind you or through smoke is not part of it. Ammunition, recoil and the real range of the weapon remain, and a stumble on bad ground still spoils the shot.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Cover to Cover",
+    "components": {
+      "Ability": {
+        "name": "Cover to Cover",
+        "description": "Fire accurately at a single moving target while you yourself move between cover positions, without stopping to plant.\n\nWhat grew is accuracy while both parties move; it is single, aimed shots, not automatic fire, and covers one target you can see. Shooting behind you or through smoke is not part of it. Ammunition, recoil and the real range of the weapon remain, and a stumble on bad ground still spoils the shot.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Firearms",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Firearm fundamentals",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Firearms",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Firearm fundamentals",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 573
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

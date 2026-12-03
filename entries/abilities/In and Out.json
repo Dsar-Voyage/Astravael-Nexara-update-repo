@@ -1,29 +1,38 @@
 {
   "In and Out": {
-    "name": "In and Out",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Rivani blade dance",
-        "amount": 1
+    "id": "In and Out",
+    "components": {
+      "Ability": {
+        "name": "In and Out",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Rivani blade dance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Knife Fighting",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Acrobatics",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Slip inside a larger opponent's reach, make one precise cut and get back out before they can close their arms or weight on you.\n\nWhat grew is the exit: getting in is no longer the end of the plan. It needs room behind you to leave by; in a corner it is only getting in, one solid hit still costs a light frame dearly, and armour over the target stops the cut.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Knife Fighting",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Acrobatics",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 857
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Slip inside a larger opponent's reach, make one precise cut and get back out before they can close their arms or weight on you.\n\nWhat grew is the exit: getting in is no longer the end of the plan. It needs room behind you to leave by; in a corner it is only getting in, one solid hit still costs a light frame dearly, and armour over the target stops the cut.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

@@ -1,35 +1,44 @@
 {
   "gate_routes_vexorath": {
-    "name": "gate_routes_vexorath",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Vexorath Gate District"
+    "id": "gate_routes_vexorath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gate_routes_vexorath",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Vexorath Gate District"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Vexorath Gate District",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "The player is at Vexorath Gate District and is considering travel, asking about destinations, or looking at departure options"
+          },
+          {
+            "type": "read-number",
+            "key": "city.vexorath",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The player is at Vexorath Gate District. Available Lunar Gate destinations from Vexorath: Relstaris, Korrvane and Helvyra. The player can travel to any destination whose gate they have previously discovered. Undiscovered destinations are listed on the boards but marked as requiring prior registration at the destination — the player needs to have been there before. Describe the boards and the departure process; whether a departure goes through is settled when the party steps through the gate, so do not narrate a transfer or an arrival from this note. Passage through the gate carries no fare; permits, inspection and processing still apply."
+          }
+        ]
       },
-      {
-        "type": "known-entity",
-        "entity": "Vexorath Gate District",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "The player is at Vexorath Gate District and is considering travel, asking about destinations, or looking at departure options"
-      },
-      {
-        "type": "read-number",
-        "key": "city.vexorath",
-        "operator": "greaterThanOrEqual",
-        "value": 15
+      "Template": {},
+      "Order": {
+        "order": 390
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The player is at Vexorath Gate District. Available Lunar Gate destinations from Vexorath: Relstaris, Korrvane and Helvyra. The player can travel to any destination whose gate they have previously discovered. Undiscovered destinations are listed on the boards but marked as requiring prior registration at the destination — the player needs to have been there before. Describe the boards and the departure process; whether a departure goes through is settled when the party steps through the gate, so do not narrate a transfer or an arrival from this note. Passage through the gate carries no fare; permits, inspection and processing still apply."
-      }
-    ]
+    }
   }
 }

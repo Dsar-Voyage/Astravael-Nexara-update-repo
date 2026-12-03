@@ -1,9 +1,18 @@
 {
   "Carpentry": {
-    "name": "Carpentry",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: shaping and assembling known wood or analogous workable stock with suitable tools, including joints, frames, fittings and repairs. Not: shaping metal stock, which is Metalworking. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Carpentry",
+    "components": {
+      "Skill": {
+        "name": "Carpentry",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: shaping and assembling known wood or analogous workable stock with suitable tools, including joints, frames, fittings and repairs. Not: shaping metal stock, which is Metalworking. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 51
+      }
+    }
   }
 }

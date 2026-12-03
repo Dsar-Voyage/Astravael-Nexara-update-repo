@@ -1,25 +1,20 @@
 {
   "The Smoke Court": {
-    "name": "The Smoke Court",
-    "region": "Cinderline Junction",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 1,
-    "basicInfo": "The Smoke Court is Ignivex's dispute-settlement chamber — a civic institution rather than a royal court, where people are expected to speak plainly and accept the heat of the truth. Citizens bring personal conflicts, family grievances, public insults, broken agreements and honor disputes here. The Court is a chamber rather than a palace: a level speaking floor with benches ringing it, side rooms for family matters, an antechamber hazed with warm smoke from low vents, and a record desk where what is said on the floor is written down. The stone is dark, the light is muted red, and the acoustics are built to carry a raised voice cleanly to the back rather than to soften it. Ordinary days bring merchants whose dispute outgrew a market bench, neighbours whose argument outgrew a row step, families with grievances they cannot hold at home, and citizens facing public accountability in front of people who know them. What the chamber asks for is plain speech and what it refuses is evasion: a party found at fault is expected to stand and say what they did rather than have it said for them. Proceedings generate records that go on to the city's archive vaults. Selyra Volen serves and speaks in the chamber, and she lets people shout.",
-    "hiddenInfo": "Selyra's method is deliberate: anger reveals the truth faster than politeness, so she permits the shouting and waits. Once the truth surfaces she expects accountability immediately, and excuses do not survive long in her chamber — which is why some parties arrive having rehearsed and leave having admitted something they never meant to say. Ignivex culture backs this up; public argument is not shameful here, and it is normal for two people to shout at each other across the Speaking Floor and eat together afterwards if the truth was reached. The Court is also where the city's other frictions converge. Market disputes that outgrew the Dispute Bench, neighborhood grievances that outgrew the Row Step, and forge accusations of sabotage all arrive as private conflicts with political shadows attached. Proceedings generate records, and the city's archive vaults sit in Meravil Ash Hall, which connects here — meaning the house that counts casualties also holds what was said.",
-    "areas": {
-      "The Speaking Floor": {
-        "description": "The chamber's central floor, open and unraised, where both parties stand at the same level and say their piece. Nobody sits above anyone else. The floor is dark stone, unraised and unfurnished, with benches stepping up around it on every side so that the crowd always sits higher than the people speaking. There is no rail and nothing to stand behind. Parties are placed within arm's reach of each other deliberately, and the chamber treats a case where nobody raises their voice as either already settled or not yet honest. The acoustics carry a raised voice to every bench without distortion, which is the point — the Court is built to be heard, not to be dignified.",
-        "paths": [
-          "Selyra’s Chamber",
-          "The Accountability Step",
-          "The Grievance Benches",
-          "The Record Desk",
-          "The Verbal Duel Ring"
-        ],
+    "id": "The Smoke Court",
+    "components": {
+      "Location": {
+        "name": "The Smoke Court",
+        "region": "Cinderline Junction",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 1,
+        "basicInfo": "The Smoke Court is Ignivex's dispute-settlement chamber — a civic institution rather than a royal court, where people are expected to speak plainly and accept the heat of the truth. Citizens bring personal conflicts, family grievances, public insults, broken agreements, and honor disputes here to be settled. The Court is a working chamber rather than a palace: it is built around a level speaking floor with benches ringing it, side rooms for family matters, an antechamber hazed with warm smoke from low vents, and a record desk where everything said on the floor is written down. The stone is dark, the light is muted red, and the acoustics are built to carry a raised voice cleanly to the back rows rather than to soften it. Ordinary days bring merchants whose dispute outgrew a market bench, neighbors whose argument outgrew a row step, families with grievances they cannot hold at home, and citizens facing public accountability in front of people who know them. What the chamber demands is plain speech, and what it refuses is evasion: a party found at fault is expected to stand and say plainly what they did rather than have it said for them. Every proceeding generates written records that go on to the city's archive vaults. Selyra Volen serves and speaks in the chamber, and she lets people shout.",
+        "hiddenInfo": "Selyra's method is deliberate: anger reveals the truth faster than politeness, so she permits the shouting and waits for what comes out in the heat of it. Once the truth surfaces, she expects accountability immediately, and excuses do not survive long in her chamber — which is why some parties arrive having carefully rehearsed their defense and leave having admitted something they never meant to say aloud. Ignivex culture backs this directness up; public argument is not shameful here, and it is normal for two people to shout at each other across the Speaking Floor and eat together afterward if the truth was reached. The Court is also where the city's wider frictions converge. Market disputes that outgrew the Dispute Bench, neighborhood grievances that outgrew the Row Step, and forge accusations of sabotage all arrive as private conflicts with political shadows attached. Every proceeding generates formal records, and the city's archive vaults sit in Meravil Ash Hall, which connects here — meaning the house that counts casualties also holds what was said.",
+        "x": -34,
+        "y": -234,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8ffd327-8ea4-4f39-953a-be4430ee113a.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ceb4625-4ece-41ce-a8ea-f2a59a5d9c2b.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,157 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Speaking Floor": true,
+          "Selyra’s Chamber": true,
+          "The Grievance Benches": true,
+          "The Family Rooms": true,
+          "The Accountability Step": true,
+          "The Waiting Smoke": true,
+          "The Record Desk": true,
+          "The Verbal Duel Ring": true
         }
       },
-      "Selyra’s Chamber": {
-        "description": "Selyra Volen's own working room off the main floor, where she reads submissions, takes parties aside and decides what a case actually is. It is plain and warm. The room is small and warm, plainly furnished: a working table, submissions stacked in order, water, and seating that puts everybody at the same height. Selyra reads before she speaks and asks short questions. She lets people shout on the floor because anger reveals the truth faster than politeness does, and in here she expects the accountability that is supposed to follow it. People who expected her to be impressed by their standing usually revise that opinion within a few minutes of sitting down in it.",
-        "paths": [
-          "The Family Rooms",
-          "The Speaking Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ab131bb-7d18-43a4-aea1-d12e37a87d8b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Grievance Benches": {
-        "description": "Benches where citizens waiting to be heard sit with the people they are about to argue with. Cases are called in order. The benches are long, worn and deliberately undivided, set where the chamber's noise carries out to them. An attendant calls the order and nobody is told how long the wait will be. Water is brought round to everyone at once, which means both parties to a grievance are handed a cup by the same person at the same moment. A surprising number of grievances are settled on these benches before they reach the floor, purely because sitting next to someone for an hour is harder than shouting at them.",
-        "paths": [
-          "The Speaking Floor",
-          "The Waiting Smoke"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f0f57ad0-6081-4797-95d6-a6536807dd31.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Family Rooms": {
-        "description": "Side rooms used when a dispute is a family matter and a public floor would make it worse. Doors close, but the expectation of plain speech does not change. The rooms are small and screened, with a door that closes, low seating and no bench for spectators, used when airing a matter publicly would do more damage than settling it. A clerk sits in and records; nothing else about the procedure changes. Families who have refused to discuss surrender at their own tables discuss it here, because plain speech is easier to manage in a room that belongs to none of them. These rooms see the Court's hardest conversations, including the ones about surrender that families cannot have at home.",
-        "paths": [
-          "Selyra’s Chamber",
-          "The Waiting Smoke"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/63957abc-d0ed-42b2-925f-65dfa2940848.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Accountability Step": {
-        "description": "A single raised step where a party who has been found at fault stands to answer for it in front of the chamber. There is no ceremony to it. The step is a single block of dark stone set at the floor's edge, unmarked and unornamented, low enough that standing on it is visibility rather than elevation. No formula is recited and nobody prompts the words. The chamber simply waits, which is worse than being questioned, and the waiting is the whole of the procedure. Standing on the step and saying plainly what one did is treated as settling the matter; refusing to is remembered far longer than the original offence.",
-        "paths": [
-          "The Speaking Floor",
-          "The Verbal Duel Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ba5676b-e0f1-49b9-8885-2d2d9dc824bb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Waiting Smoke": {
-        "description": "The antechamber, hazed with fine warm smoke from low vents, where parties wait and cool their tempers before being called. The haze softens every face in the room. The antechamber is warm and low-lit, its haze fed from vents at floor level, thick enough to blur a face across the room without ever making it hard to breathe. Benches line the walls and there is nowhere to pace. Parties, relatives and advocates share the space without separation, and the Court's position is that a temper which cannot survive a wait in here was never going to survive the floor. Advocates and relatives use the time to talk people down, with mixed and frequently audible results.",
-        "paths": [
-          "The Family Rooms",
-          "The Grievance Benches",
-          "The Record Desk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a472b35f-256d-4fae-9075-3ff503ac0339.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Record Desk": {
-        "description": "The desk where proceedings are recorded, submissions logged and rulings written up before being sent on to the city's archive vaults. Attendants work steadily through the noise. The desk stands at the chamber's edge in dark wood with bronze fittings, submissions stacked by case, rulings written out in a plain hand before they leave the building. Attendants work through the shouting without looking up. A party may ask what has been written and will have it read back, which has settled more arguments about the record than any seal ever has. What ends up in these records is often the only account of an argument that anyone can later point to.",
-        "paths": [
-          "The Speaking Floor",
-          "The Waiting Smoke"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2491ce6d-7d1c-49e6-9073-391c77c653f9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Verbal Duel Ring": {
-        "description": "A marked ring where a dispute is settled by formal verbal duel — two parties, strict turns, and the chamber judging who held the truth. It is bruising and entirely legitimate. The ring is marked into the floor in ember line, wide enough for two people to stand apart and not wide enough for either to walk away mid-turn. Turns are strict, an interruption ends a turn, and the chamber judges on the weight of what was said rather than its volume. Duellists shake hands afterwards as a matter of form, sometimes while still furious. Ignivex treats a well-landed word here with the same respect it gives a clean strike in the Crucible Yard.",
-        "paths": [
-          "The Accountability Step",
-          "The Speaking Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ec31ce08-3ec7-4c0f-8e02-ab939f02603d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 124
       }
-    },
-    "x": -34,
-    "y": -234,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/094ce665-45fd-4fb0-bb09-b73666f8005c.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

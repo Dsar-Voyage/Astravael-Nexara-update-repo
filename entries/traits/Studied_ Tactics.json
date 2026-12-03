@@ -1,22 +1,31 @@
 {
   "Studied: Tactics": {
-    "name": "Studied: Tactics",
-    "description": "Prior study of planning and executing combat maneuvers — reading terrain, positioning forces, timing attacks, and adapting to changing situations.\n\nUseful for team combat, ambush planning, defense organization, and turning battlefield conditions to your advantage. Grants Tactics +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Tactics before the story begins — prior training in planning and executing combat maneuvers — reading terrain, positioning forces, timing attacks, and adapting to changing situations. The +15 Tactics bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Tactics",
-        "modifier": 15
+    "id": "Studied: Tactics",
+    "components": {
+      "Trait": {
+        "name": "Studied: Tactics",
+        "description": "Prior study of planning and executing combat maneuvers — reading terrain, positioning forces, timing attacks, and adapting to changing situations.\n\nUseful for team combat, ambush planning, defense organization, and turning battlefield conditions to your advantage. Grants Tactics +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Tactics before the story begins — prior training in planning and executing combat maneuvers — reading terrain, positioning forces, timing attacks, and adapting to changing situations. The +15 Tactics bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Tactics",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1357
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

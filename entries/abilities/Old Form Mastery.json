@@ -1,34 +1,43 @@
 {
   "Old Form Mastery": {
-    "name": "Old Form Mastery",
-    "description": "Fight in the complete Old Forms, meeting every approach from a root that cannot be hurried and turning each attacker's commitment into a trade on your ground. This is the Orvantis tradition and may be named as such. A mobile opponent who never commits can still leave it waiting.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Old Form Mastery",
+    "components": {
+      "Ability": {
+        "name": "Old Form Mastery",
+        "description": "Fight in the complete Old Forms, meeting every approach from a root that cannot be hurried and turning each attacker's commitment into a trade on your ground. This is the Orvantis tradition and may be named as such. A mobile opponent who never commits can still leave it waiting.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Orvantis old forms practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Orvantis old forms practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 731
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

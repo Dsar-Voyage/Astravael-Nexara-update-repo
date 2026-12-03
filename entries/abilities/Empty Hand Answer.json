@@ -1,34 +1,43 @@
 {
   "Empty Hand Answer": {
-    "name": "Empty Hand Answer",
-    "description": "Meet an attacker armed with a blade, baton or sidearm at contact range bare-handed, controlling the weapon arm while moving off the line, and disarm or disable them within a single exchange.\n\nThis is the first tier that addresses a weapon at all, and only at arm's length: a firearm beyond reach cannot be answered, two armed attackers are not covered, and a powered or energised blade still cuts if the control slips. Injury to you remains real. The outcome is the weapon out of their hand or the attacker unable to continue; it is not a killing technique and does not pretend to be.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Empty Hand Answer",
+    "components": {
+      "Ability": {
+        "name": "Empty Hand Answer",
+        "description": "Meet an attacker armed with a blade, baton or sidearm at contact range bare-handed, controlling the weapon arm while moving off the line, and disarm or disable them within a single exchange.\n\nThis is the first tier that addresses a weapon at all, and only at arm's length: a firearm beyond reach cannot be answered, two armed attackers are not covered, and a powered or energised blade still cuts if the control slips. Injury to you remains real. The outcome is the weapon out of their hand or the attacker unable to continue; it is not a killing technique and does not pretend to be.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Basic unarmed defense",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Strike Discipline",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Basic unarmed defense",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Strike Discipline",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 559
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

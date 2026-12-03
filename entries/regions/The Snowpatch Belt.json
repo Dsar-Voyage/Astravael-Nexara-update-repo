@@ -1,28 +1,36 @@
 {
   "The Snowpatch Belt": {
-    "x": 15,
-    "y": -4,
-    "name": "The Snowpatch Belt",
-    "basicInfo": "[Transit · Low] Timber runs unbroken over a gradient that never eases, green-black in daylight and nearly solid to look down on. Snow lies in patches where the slope faces away from the sun and the trees stand more open. Above the tree line the ground climbs toward The Snowpatch Belt; below, the fall continues south past The Gray Rings, with no level footing anywhere between except what has been cut. The cut ground is narrow, benched into the slope and banked along its outer edge, and it holds where everything either side of it does not. Snow on the shaded patches lies over needle litter that gives beneath it, so the footing there is worse than on the bare gradient.\n\nThe tracks through The Snowpatch Belt are kept open by use and would close within a season without it. Foraging is possible for those who know the growth; most do not.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Snowpatch Belt",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -4,
+        "name": "The Snowpatch Belt",
+        "basicInfo": "[Transit · Low] Timber runs unbroken over a gradient that never eases, green-black in daylight and nearly solid to look down on. Snow lies in patches where the slope faces away from the sun and the trees stand more open. Above the tree line the ground climbs toward The Snowpatch Belt; below, the fall continues south past The Gray Rings, with no level footing anywhere between except what has been cut. The cut ground is narrow, benched into the slope and banked along its outer edge, and it holds where everything either side of it does not. Snow on the shaded patches lies over needle litter that gives beneath it, so the footing there is worse than on the bare gradient.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/785e11c3-aa80-4956-87cf-66a68438b5bf.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7489c0c0-22df-4ef2-b0d5-2f72ebb5293b.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The tracks through The Snowpatch Belt are kept open by use and would close within a season without it. Foraging is possible for those who know the growth; most do not.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 68
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

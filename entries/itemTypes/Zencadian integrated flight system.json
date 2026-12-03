@@ -1,20 +1,29 @@
 {
   "Zencadian integrated flight system": {
-    "name": "Zencadian integrated flight system",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "description": "🔵 Rare · A flight module integrated into the Zencadian exoframe architecture — distributed thrust points embedded in the frame's lattice rather than a bolted-on pack. Provides the smoothest non-Starian aerial movement available: responsive directional control, quiet operation, and sustained flight duration measured in hours rather than minutes. Still not Starian flight — louder, less maneuverable, power-dependent — but the closest any technology comes. Requires a compatible Zencadian exoframe. [ Vigil Engineering | Rare | Zencadian-fitted ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Piloting",
-        "value": 2
+    "id": "Zencadian integrated flight system",
+    "components": {
+      "ItemDefinition": {
+        "name": "Zencadian integrated flight system",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "🔵 Rare · A flight module integrated into the Zencadian exoframe architecture — distributed thrust points embedded in the frame's lattice rather than a bolted-on pack. Provides the smoothest non-Starian aerial movement available: responsive directional control, quiet operation, and sustained flight duration measured in hours rather than minutes. Still not Starian flight — louder, less maneuverable, power-dependent — but the closest any technology comes. Requires a compatible Zencadian exoframe. [ Vigil Engineering | Rare | Zencadian-fitted ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Piloting",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Electronics",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Electronics",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 327
       }
-    ]
+    }
   }
 }

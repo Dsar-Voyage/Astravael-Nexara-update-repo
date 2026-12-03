@@ -1,48 +1,57 @@
 {
   "quilrath_curfew_recorded": {
-    "name": "quilrath_curfew_recorded",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "quilrath_curfew_recorded",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quilrath_curfew_recorded",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "quilrath.grade",
+            "operator": "greaterThanOrEqual",
+            "value": 4
+          },
+          {
+            "type": "read-number",
+            "key": "quilrath.night_permit",
+            "operator": "equals",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "query": "The player, a curfewed resident of Quilrath, has been found on the rows or at a closed curfew gate after closing without a permit covering the hours, and an operator, a reader post or a drone has logged it"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "quilrath"
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}",
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "quilrath.marks",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "The record notes it. No fine, no cell, no speech: the operator's reader logs the identity, the time and whether the player argued, and the entry joins the file the next audit will read. If the player has family on the rows, the entry touches them too. Let the scene carry the weight of a small thing that is not small."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "quilrath.grade",
-        "operator": "greaterThanOrEqual",
-        "value": 4
-      },
-      {
-        "type": "read-number",
-        "key": "quilrath.night_permit",
-        "operator": "equals",
-        "value": 0
-      },
-      {
-        "type": "story",
-        "query": "The player, a curfewed resident of Quilrath, has been found on the rows or at a closed curfew gate after closing without a permit covering the hours, and an operator, a reader post or a drone has logged it"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "quilrath"
+      "Template": {},
+      "Order": {
+        "order": 475
       }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}",
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "quilrath.marks",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The record notes it. No fine, no cell, no speech: the operator's reader logs the identity, the time and whether the player argued, and the entry joins the file the next audit will read. If the player has family on the rows, the entry touches them too. Let the scene carry the weight of a small thing that is not small."
-      }
-    ]
+    }
   }
 }

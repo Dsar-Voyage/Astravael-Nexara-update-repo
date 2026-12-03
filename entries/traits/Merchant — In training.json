@@ -1,33 +1,42 @@
 {
   "Merchant — In training": {
-    "name": "Merchant — In training",
-    "description": "Beginning or supervised preparation for this profession. Experienced in buying and selling goods — negotiating prices, assessing value, managing inventory, and tracking finances.\n\n🎯 Skills: Bargaining +10, Appraisal +5, Accounting +5. Charisma +1.\nFor beginners of any eligible age, including supervised teenage work.",
-    "traitNarrativeEffects": "This character is learning to become a merchant — commercial trade: negotiation, goods appraisal, inventory accounting, and market-aware buying and selling. The listed junior skill bonuses (Bargaining +10, Appraisal +5, Accounting +5) and Charisma +1 come directly from this selection. This does NOT also grant the practiced version. Describe actual supervision, training context, and limited authority — no independent professional work, clinical procedures, or official certifications from this label alone. Overlapping training sources add their modifiers without creating XP or progression traits.",
-    "attributes": [
-      {
-        "attribute": "charisma",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Bargaining",
-        "modifier": 10
+    "id": "Merchant — In training",
+    "components": {
+      "Trait": {
+        "name": "Merchant — In training",
+        "description": "Beginning or supervised preparation for this profession. Experienced in buying and selling goods — negotiating prices, assessing value, managing inventory, and tracking finances.\n\n🎯 Skills: Bargaining +10, Appraisal +5, Accounting +5. Charisma +1.\nFor beginners of any eligible age, including supervised teenage work.",
+        "traitNarrativeEffects": "This character is learning to become a merchant — commercial trade: negotiation, goods appraisal, inventory accounting, and market-aware buying and selling. The listed junior skill bonuses (Bargaining +10, Appraisal +5, Accounting +5) and Charisma +1 come directly from this selection. This does NOT also grant the practiced version. Describe actual supervision, training context, and limited authority — no independent professional work, clinical procedures, or official certifications from this label alone. Overlapping training sources add their modifiers without creating XP or progression traits.",
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Bargaining",
+            "modifier": 10
+          },
+          {
+            "skill": "Appraisal",
+            "modifier": 5
+          },
+          {
+            "skill": "Accounting",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Appraisal",
-        "modifier": 5
-      },
-      {
-        "skill": "Accounting",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1643
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

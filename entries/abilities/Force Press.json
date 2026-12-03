@@ -1,29 +1,38 @@
 {
   "Force Press": {
-    "name": "Force Press",
-    "description": "Apply sustained directional force at range, pressing or holding objects and individuals along a chosen vector. The press maintains as long as concentration does; resistance reduces its effectiveness.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Directed force",
-        "amount": 1
+    "id": "Force Press",
+    "components": {
+      "Ability": {
+        "name": "Force Press",
+        "description": "Apply sustained directional force at range, pressing or holding objects and individuals along a chosen vector. The press maintains as long as concentration does; resistance reduces its effectiveness.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Directed force",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Forcecraft",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Forcecraft",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 128
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

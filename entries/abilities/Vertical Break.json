@@ -1,24 +1,33 @@
 {
   "Vertical Break": {
-    "name": "Vertical Break",
-    "description": "Break a pursuit in the air with a sudden climb or dive so that one flying pursuer overshoots and loses the line.\n\nWhat grew is the use of the third dimension against another flier. It works on one pursuer who is following, not on one who is waiting. Airspace limits and the ceiling of the space are real, as is the stamina a hard climb costs, and a diving break near the ground ends on the ground if misjudged.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Vertical Break",
+    "components": {
+      "Ability": {
+        "name": "Vertical Break",
+        "description": "Break a pursuit in the air with a sudden climb or dive so that one flying pursuer overshoots and loses the line.\n\nWhat grew is the use of the third dimension against another flier. It works on one pursuer who is following, not on one who is waiting. Airspace limits and the ceiling of the space are real, as is the stamina a hard climb costs, and a diving break near the ground ends on the ground if misjudged.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Starian aerial engagement",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Starian aerial engagement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 604
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

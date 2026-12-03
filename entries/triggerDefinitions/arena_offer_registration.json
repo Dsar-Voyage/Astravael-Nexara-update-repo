@@ -1,41 +1,50 @@
 {
   "arena_offer_registration": {
-    "name": "arena_offer_registration",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Arena"
+    "id": "arena_offer_registration",
+    "components": {
+      "TriggerDefinition": {
+        "name": "arena_offer_registration",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Arena"
+          },
+          {
+            "type": "read-number",
+            "key": "city.korrvane",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "quest-status",
+            "questId": "Korrvane — Fighting Your Way In",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player has explicitly chosen the sponsor proving bout and a recognized sponsor offers an actual opponent. Exclude open entry, paperwork, appointment offers and fee payment."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Korrvane — Fighting Your Way In"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "city.korrvane",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "quest-status",
-        "questId": "Korrvane — Fighting Your Way In",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "query": "The player has actually sought or asked about entering Korrvane's Weekly Bracket and a registrar, sponsor or contender has responded with the entry route; not spectating, not hearing announcements, and the player has not already refused"
+      "Template": {},
+      "Order": {
+        "order": 444
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Korrvane — Fighting Your Way In"
-      }
-    ]
+    }
   }
 }

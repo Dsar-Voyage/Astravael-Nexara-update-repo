@@ -1,24 +1,20 @@
 {
   "Lumina Reach": {
-    "name": "Lumina Reach",
-    "region": "The Gate Approach",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "Lumina Reach is Contair's sovereign orbital station, not a city district and not on the surface at all, but a ring structure in orbit above Nexara, reached by a private gate link rather than by any public route. Curved rings, white-cobalt armour, elegant docking structures, rotational residences and broad views of the planet make it calm, elegant, watchful and self-contained, and the visual clutter the surface tolerates is simply absent here: quiet automation corridors, contained defence systems, and light kept low enough that the planet stays the brightest thing in most rooms. Solanis Contair manages station operations, automation and scheduling, and people genuinely live and work up here. The station is neither closed nor public. Access follows legitimate purpose and operational responsibility rather than surname or social standing, so being Contair bypasses nothing, curiosity creates no access, no standing tour programme exists, and House Dravon's permanent denial remains controlling. Residents and assigned personnel treat the gate as a commute. Lumina Reach is also the reason attacking Vexorath stopped being something a house could plan as a territorial campaign, and it carries that fact without ever mentioning it.",
-    "hiddenInfo": "The station is neither closed nor public: access follows legitimate purpose and operational responsibility rather than surname or social standing, so being Contair bypasses nothing, curiosity creates no access, and no standing tour program exists. House Dravon's permanent denial remains controlling. Authorised visits, docking coordination and ordinary access decisions sit with Solanis or with station systems under him and do not routinely climb to Rezulith, who engages where access becomes a genuine technical or defensive question. Lumina Major is central to station life but is not equipment and is not the gatekeeper — when she declines something asked of her directly, that is personhood rather than security policy. The Orbital Defense Ring, Solanis Command Gallery, sensitive fabrication, Deep-Space Sensor Hall and Emergency Isolation Sector stay restricted absent a justified operational purpose. Known Space routes, traffic and politics remain deliberately undeveloped, and Solanis has already found a deep-space traffic pattern that does not match known routes.",
-    "areas": {
-      "Lumina Major Operational Hub": {
-        "description": "Lumina Major's operational centre aboard the station, where canon places her. She has persistent identity, social judgment, independent preference, continuity of memory, relationships not reducible to assignments, and operational authority residents accept, plus the standing ability to redirect Aegis units to preserve life in an immediate emergency. She may coordinate systems and drones without being the property of any of them, and named synthetics are not commanded as equipment. A hub named for her does not make her the hub. It is distinct from the Workshop's chamber that also carries her name, and she is not duplicated as two individuals. What the hub physically consists of, whether she is always present and who else may enter is unestablished.",
-        "paths": [
-          "Nexara Observation Deck",
-          "Private Gate Arrival Chamber",
-          "Rotational Residential Ring",
-          "Solanis Command Gallery"
-        ],
+    "id": "Lumina Reach",
+    "components": {
+      "Location": {
+        "name": "Lumina Reach",
+        "region": "The Gate Approach",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "Lumina Reach is Contair's sovereign orbital station, not a city district and not on the surface at all, but a ring structure in orbit above Nexara, reached by a private gate link rather than by any public route. Curved rings, white-cobalt armor, elegant docking structures, rotational residences, and broad views of the planet make it calm, elegant, watchful, and self-contained, and the visual clutter the surface tolerates is simply absent here: quiet automation corridors, contained defense systems, and light kept low enough that the planet stays the brightest thing in most rooms. Solanis Contair manages station operations, automation, and scheduling, and people genuinely live and work up here. The station is neither closed nor public. Access follows legitimate purpose and operational responsibility rather than surname or social standing, so being Contair bypasses nothing, curiosity creates no access, no standing tour program exists, and House Dravon's permanent denial remains controlling. Residents and assigned personnel treat the gate as a commute. Lumina Reach is also the reason why attacking Vexorath stopped being something a house could plan as a territorial campaign, and it carries that fact without ever mentioning it.",
+        "hiddenInfo": "The station is neither closed nor public: access follows legitimate purpose and operational responsibility rather than surname or social standing, so being Contair bypasses nothing, curiosity creates no access, and no standing tour program exists. House Dravon's permanent denial remains controlling. Authorized visits, docking coordination, and ordinary access decisions sit with Solanis or with station systems under him and do not routinely climb to Rezulith, who engages where access becomes a genuine technical or defensive question. Lumina Major is central to station life, yet she is not equipment and is not the gatekeeper — when she declines something asked of her directly, that is personhood rather than security policy. The Orbital Defense Ring, Solanis Command Gallery, sensitive fabrication, Deep-Space Sensor Hall, and Emergency Isolation Sector stay restricted absent a justified operational purpose. Known Space routes, traffic, and politics remain deliberately undeveloped, and Solanis has already found a deep-space traffic pattern that does not match known routes.",
+        "x": 58,
+        "y": 205,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8533caf6-55cb-4cb5-8090-da71fe651fa1.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/880b66b4-d3ae-401b-aad5-2625e19c7e8a.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,244 +23,26 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Lumina Major Operational Hub": true,
+          "Solanis Command Gallery": true,
+          "Orbital Defense Ring": true,
+          "Nexara Observation Deck": true,
+          "Deep-Space Survey Chamber": true,
+          "Docking Spine": true,
+          "Rotational Residential Ring": true,
+          "Deep-Space Sensor Hall": true,
+          "Station Fabrication Bay": true,
+          "Private Gate Arrival Chamber": true,
+          "Emergency Isolation Sector": true,
+          "Known Space Preparation Deck": true
         }
       },
-      "Solanis Command Gallery": {
-        "description": "Solanis Contair's command space, restricted unless a separately justified operational purpose requires access. He values routine, automation discipline, station continuity and the invisible work that keeps orbital life uneventful, and the gallery reflects that: quiet, ordered, low-lit, built for a shift that is meant to be uneventful and is staffed as though it will not be. He may command station-defence formations, and authorised visits and docking coordination sit with him or with station systems acting under him rather than climbing to Rezulith. What he can order without Rezulith is not stated, and neither is who else staffs the gallery or what is actually done in it.",
-        "paths": [
-          "Deep-Space Sensor Hall",
-          "Emergency Isolation Sector",
-          "Lumina Major Operational Hub",
-          "Orbital Defense Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ec48d5d-a2e9-46e6-8225-aceacaca69c2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Orbital Defense Ring": {
-        "description": "The station's defensive systems, and the reason attacking Vexorath stopped being a conventional territorial campaign. Surface defences led to orbital defences, and Aegis units list Lumina Reach among their primary locations, though Aegis use outside Contair territory requires extraordinary authorisation and never extends to routine civic enforcement. What the defences are, their range, capability and coverage are deliberately undescribed, and no statistic exists. Explicitly restricted. The ring reads as structure rather than as armament, contained and integrated into the station's own curve, which is consistent with a House that would rather a defence be unnoticed than be admired.",
-        "paths": [
-          "Solanis Command Gallery",
-          "Station Fabrication Bay"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b686e48d-2fea-4cb1-80ad-1ba3a3a09d5f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Nexara Observation Deck": {
-        "description": "Where residents and visitors look down at the planet, through broad views of Nexara and open space. The deck is kept dim so the view is the brightest thing in it, with curved white-cobalt structure framing the glass and seating that adjusts to whoever stops. It is named among the spaces that may be visitor-compatible when a visit genuinely requires them, a permission conditional on purpose rather than a guarantee anyone gets in. Its size, whether it ever closes, and what is visible at a given moment are all unstated. Station residents use it as a room rather than an occasion, which is the clearest evidence available that people actually live here rather than merely working a posting.",
-        "paths": [
-          "Deep-Space Survey Chamber",
-          "Lumina Major Operational Hub",
-          "Private Gate Arrival Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5521667f-22a5-4d3a-a72b-f5541f6f901f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Deep-Space Survey Chamber": {
-        "description": "A survey chamber for the station's deep-space work: navigation, orbital safety, future colonies and long-range preparation. It is a working room of terminals and quiet, the light kept low for reading, with the station's minimal visual clutter carried through so that nothing competes with the work. It is a distinct area from the Sensor Hall, and any division of labour between them is deliberately undefined; no sensing-versus-interpretation split is asserted, and this chamber's own access status is not recorded. What has been found, and whether findings are public, nobody states. Known Space routes, traffic and politics remain deliberately undeveloped, so what the chamber is actually looking at is an open question.",
-        "paths": [
-          "Deep-Space Sensor Hall",
-          "Known Space Preparation Deck",
-          "Nexara Observation Deck"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3face8e6-08c3-4d74-b1c5-daa149067865.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Docking Spine": {
-        "description": "Working infrastructure for authorised orbital docking, logistics, approved outside deliveries, service activity and emergency arrivals. It is the least elegant part of an elegant station, functional structure and hard surfaces where the rest of the ring curves, built for cargo and for crews who are not staying. One lock governs everything here: permission to dock is not permission to enter Lumina Reach. A crew may arrive, transfer cargo, take service or shelter without any access to the interior, and crew access beyond appropriate docking or reception space needs its own purpose and authorisation. A Corsair delivery establishes no standing arrangement, berth, office or unrestricted access. Berth count and traffic volume are unrecorded.",
-        "paths": [
-          "Emergency Isolation Sector",
-          "Known Space Preparation Deck",
-          "Private Gate Arrival Chamber",
-          "Rotational Residential Ring",
-          "Station Fabrication Bay"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4ac7ef9b-a696-4bbc-9d9d-38dd61889987.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Rotational Residential Ring": {
-        "description": "Residential space aboard the station, and the thing that keeps Lumina Reach an inhabited place rather than a security menu. The ring is domestic in a way nothing else up here is, warm light, ordinary furniture, the white-cobalt structure softened by whatever people have done to their own quarters. People whose home or work is in orbit live here, and for them the private gate is simply the way back. Meals, families, arguments and off-shift time all happen in rotation. Population and family composition are unstated, as is whether children live aboard, and no rotation rate or physical effect is described. Selected residential and social spaces may be visitor-compatible when a visit genuinely requires them, and family aboard is one of the named purposes.",
-        "paths": [
-          "Docking Spine",
-          "Emergency Isolation Sector",
-          "Lumina Major Operational Hub",
-          "Private Gate Arrival Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c0fae0c-1008-49b3-955a-7eb10c5b13f1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Deep-Space Sensor Hall": {
-        "description": "The station's deep-space sensing infrastructure, explicitly restricted unless a separately justified operational purpose requires access. The hall is dark and quiet, the instrumentation integrated into the station's structure rather than mounted on it, the kind of room where the only light is the work. Sensor range, resolution, capability and what has been detected are deliberately undescribed, as is any division of labour with the survey chamber. Somewhere in this work Solanis found a pattern in deep-space traffic that does not match known routes; canon places that detection in no particular room, and nothing has been concluded from it. Known Space itself stays deliberately undeveloped, which is the honest shape of the problem.",
-        "paths": [
-          "Deep-Space Survey Chamber",
-          "Solanis Command Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/247e8fa1-827d-4424-b7e6-50151677249c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Station Fabrication Bay": {
-        "description": "A fabrication bay in orbit, consistent with a House that values independence and redundancy enough to duplicate capability rather than depend on a gate. It is a working space in a station built for calm, contained and tidy by the standards of the surface Yards, with tool frames and stock stowed against the curve of the structure. The restricted list names sensitive fabrication rather than the bay as a whole, and no line between sensitive and ordinary work is drawn here, so its access status is genuinely undefined. What is made, who staffs it, and why fabrication happens in orbit at all, is unstated, along with any relationship to the Fabrication Yards on the surface.",
-        "paths": [
-          "Docking Spine",
-          "Orbital Defense Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4b68f9e-dfe2-4e89-874d-745f5f2758d8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Private Gate Arrival Chamber": {
-        "description": "The station-side arrival space of the private gate system, and for residents and assigned personnel a doorway home or to work rather than a public checkpoint; station life runs on that ordinariness. The chamber is plain and calm, white-cobalt structure with restrained light and nothing arranged to impress an arrival. It corresponds functionally to the Workshop's Private Lunar Gate Wing and nothing more is recorded between them, with no adjacency, duration or mechanism stated anywhere. A guest's approval is settled before they reach the Workshop rather than argued at a threshold, and what that means for procedure here is not stated. Station systems log gate activity, because that is a system, and the rule about recording systems rather than private lives does not stop at the atmosphere.",
-        "paths": [
-          "Docking Spine",
-          "Lumina Major Operational Hub",
-          "Nexara Observation Deck",
-          "Rotational Residential Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b1920af-86df-4f1e-b5c3-f90cf9c42cfc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Isolation Sector": {
-        "description": "Isolation during an emergency, explicitly restricted. In a genuine emergency normal access may narrow, pause or redirect, and visitors may be moved or held somewhere safe; those restrictions stay temporary and subject to the same later review expected anywhere in Vexorath, because emergency control everywhere in this civilisation is temporary and reviewed afterward. Being held somewhere safe is not detention. What it isolates against is undefined, whether contamination, decompression, hostile boarding, systems failure or something else, and no hazard, capacity or procedure is described. House Myralis holds a standing emergency clinical-response pathway to the station, which creates no permanent Myralis territory, clinic or routine presence in orbit.",
-        "paths": [
-          "Docking Spine",
-          "Rotational Residential Ring",
-          "Solanis Command Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/998a20c3-9848-49be-ab4e-49609da21e13.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Known Space Preparation Deck": {
-        "description": "The station's forward-looking space, left open toward a future that has not been written. Contair serves off-world customers without treating origin as a status marker and observes deep space for navigation, orbital safety, future colonies and long-range preparation, and this deck is where that intention has been given a room rather than a plan. What preparation consists of, and whether anyone has ever left from here, is deliberately unanswered. Known Space routes, traffic, politics and access relationships remain undeveloped, and no routine direct off-world arrival at Lumina Reach is established. The deck is a door the civilisation has built and not yet opened, which is a very Contair way to prepare for something.",
-        "paths": [
-          "Deep-Space Survey Chamber",
-          "Docking Spine"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0daaebd9-0ae2-48ed-9117-56dd04f196fe.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 109
       }
-    },
-    "x": 58,
-    "y": 205,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b72d5735-10bb-4d8a-b973-a5efd0b5c018.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

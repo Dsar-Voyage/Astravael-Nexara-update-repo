@@ -1,24 +1,33 @@
 {
   "Plate Interpose": {
-    "name": "Plate Interpose",
-    "description": "Shift a worn or carried metal plate, a buckler, a pauldron, a breastplate section, to meet an incoming blow without moving your hands or breaking stride.\n\nOnly metal already fitted to you or in your grasp answers; it moves as far as its straps and your own body allow, and a blow heavy enough to crush the plate is not stopped by moving it. It does not catch projectiles you have not seen, does not raise a full guard and cannot be held ready indefinitely.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Plate Interpose",
+    "components": {
+      "Ability": {
+        "name": "Plate Interpose",
+        "description": "Shift a worn or carried metal plate, a buckler, a pauldron, a breastplate section, to meet an incoming blow without moving your hands or breaking stride.\n\nOnly metal already fitted to you or in your grasp answers; it moves as far as its straps and your own body allow, and a blow heavy enough to crush the plate is not stopped by moving it. It does not catch projectiles you have not seen, does not raise a full guard and cannot be held ready indefinitely.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Ferromorphic control",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Ferromorphic control",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 330
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

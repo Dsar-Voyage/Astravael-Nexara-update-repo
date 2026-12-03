@@ -1,53 +1,62 @@
 {
   "quest_unlock_dustfall_the_contract_tavra_dropped": {
-    "name": "quest_unlock_dustfall_the_contract_tavra_dropped",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Dustfall Perimeter"
+    "id": "quest_unlock_dustfall_the_contract_tavra_dropped",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_dustfall_the_contract_tavra_dropped",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Dustfall Perimeter"
+          },
+          {
+            "type": "read-number",
+            "key": "city.dustfall",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Dustfall — The Contract Tavra Dropped",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "The Last Line Company",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "Tavra Korrin or Maela Drin has told the player in person that the Last Line dropped a client's escort over a planned raid on refugee housing and that the client has gone to the Claimants, and asked for help."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At Contract Table in Dustfall Perimeter, Tavra Korrin can offer this work during a direct conversation: Warn the housing the client meant to raid and help hold it until the raid is called off, turned back or answered, then settle with Tavra Korrin what the dropped contract cost. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Dustfall — The Contract Tavra Dropped"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.dustfall_the_contract_tavra_dropped",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.dustfall_the_contract_tavra_dropped'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.dustfall_the_contract_tavra_dropped'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.dustfall_the_contract_tavra_dropped',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.dustfall",
-        "operator": "greaterThanOrEqual",
-        "value": 15
-      },
-      {
-        "type": "quest-status",
-        "questId": "Dustfall — The Contract Tavra Dropped",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "The Last Line Company",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "Tavra Korrin or Maela Drin has told the player in person that the Last Line dropped a client's escort over a planned raid on refugee housing and that the client has gone to the Claimants, and asked for help."
+      "Template": {},
+      "Order": {
+        "order": 585
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At Contract Table in Dustfall Perimeter, Tavra Korrin can offer this work during a direct conversation: Warn the housing the client meant to raid and help hold it until the raid is called off, turned back or answered, then settle with Tavra Korrin what the dropped contract cost. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Dustfall — The Contract Tavra Dropped"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.dustfall_the_contract_tavra_dropped",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.dustfall_the_contract_tavra_dropped'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.dustfall_the_contract_tavra_dropped'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.dustfall_the_contract_tavra_dropped',operator:'set',value:_d});}}}"
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "Windtrail Shore": {
-    "x": 14,
-    "y": -20,
-    "name": "Windtrail Shore",
-    "basicInfo": "[Transit · High] Blown grit lies in thin trails across black stone, marking out how the wind runs along this coast rather than across it. Most of the cell is rock, with the sea taking a dark strip at the southern side. The surf is heavy against the low edge, and the ground back from it is solid and open, which makes it straightforward both to cross and to land on. The Dark Terraces holds the ground inland to the north. The grit banks on the downwind side of every crack in the stone and leaves the upwind side swept bare, so each crack carries a pale streak on one flank and none on the other.\n\nThe fissures and tubes of Windtrail Shore give real shade and real drops, and cut across any line of travel. Cover here shelters danger as readily as travellers; Starian bandits use it, given story evidence.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Windtrail Shore",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -20,
+        "name": "Windtrail Shore",
+        "basicInfo": "[Transit · High] Blown grit lies in thin trails across black stone, marking out how the wind runs along this coast rather than across it. Most of the cell is rock, with the sea taking a dark strip at the southern side. The surf is heavy against the low edge, and the ground back from it is solid and open, which makes it straightforward both to cross and to land on. The Dark Terraces holds the ground inland to the north. The grit banks on the downwind side of every crack in the stone and leaves the upwind side swept bare, so each crack carries a pale streak on one flank and none on the other.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3a1e4bf-8d41-4048-ba44-dc8916c9dad3.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/38342443-c3a5-40fb-95bb-7fed620425aa.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The fissures and tubes of Windtrail Shore give real shade and real drops, and cut across any line of travel. Cover here shelters danger as readily as travellers; Starian bandits use it, given story evidence.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 312
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

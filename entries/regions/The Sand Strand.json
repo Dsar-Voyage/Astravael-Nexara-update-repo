@@ -1,28 +1,36 @@
 {
   "The Sand Strand": {
-    "x": 2,
-    "y": -14,
-    "name": "The Sand Strand",
-    "basicInfo": "[Transit · Low] Ridges of stone run out through the vegetation toward the water, each one carrying growth on its back and ending in bare rock. Between them the ground is soft and green. Surf comes in against the ridge ends and drains out of the hollows behind, and fliers use the ridge tops, which stay dry and level where the hollows do neither. Open Ocean holds the view west beyond the ridge ends, and inland east the cover thickens and closes into Luminous Forest. The soft ground in the hollows takes a boot in and lets it out slowly, and it closes behind a walker so that no track holds.\n\nThe Sand Strand is a margin rather than a place: salt, rock and the swell working at both. Wildlife works the tideline; a careless camp attracts it.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Sand Strand",
+    "components": {
+      "Region": {
+        "x": 2,
+        "y": -14,
+        "name": "The Sand Strand",
+        "basicInfo": "[Transit · Low] Ridges of stone run out through the vegetation toward the water, each one carrying growth on its back and ending in bare rock. Between them the ground is soft and green. Surf comes in against the ridge ends and drains out of the hollows behind, and fliers use the ridge tops, which stay dry and level where the hollows do neither. Open Ocean holds the view west beyond the ridge ends, and inland east the cover thickens and closes into Luminous Forest. The soft ground in the hollows takes a boot in and lets it out slowly, and it closes behind a walker so that no track holds.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ba8d45cc-1802-4b2b-a57e-c62b50aa08e7.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f5ad1477-293d-4f75-9a4a-29610b0fc75f.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The Sand Strand is a margin rather than a place: salt, rock and the swell working at both. Wildlife works the tideline; a careless camp attracts it.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 211
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

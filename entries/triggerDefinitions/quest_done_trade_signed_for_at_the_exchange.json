@@ -1,42 +1,46 @@
 {
   "quest_done_trade_signed_for_at_the_exchange": {
-    "name": "quest_done_trade_signed_for_at_the_exchange",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Trade — Running the Lot to Helvyra"
+    "id": "quest_done_trade_signed_for_at_the_exchange",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_trade_signed_for_at_the_exchange",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Trade — Running the Lot to Helvyra"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.vexorath",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_corsair",
+            "value": 1,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The lot is in Helvyra and the inventor is paid on the terms that were actually signed, which the Exchange floor will hear about either way. Mavriel Varriko has a policy on her book or a refusal on her record, and either tells her something. Whatever she knew about the route she still knows. The Vexorath Waypoint moved what it was given and the operator remembers who bounded the clause."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 616
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 300
-      },
-      {
-        "type": "write-number",
-        "key": "city.vexorath",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_corsair",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The lot is in Helvyra and the inventor is paid on the terms that were actually signed, which the Exchange floor will hear about either way. Mavriel Varriko has a policy on her book or a refusal on her record, and either tells her something. Whatever she knew about the route she still knows. The Vexorath Waypoint moved what it was given and the operator remembers who bounded the clause."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Zoned Lightfield": {
-    "name": "Zoned Lightfield",
-    "description": "Fill a whole enclosed space, a hall, a yard or a loading floor, with even working light divided into zones the practitioner brightens, dims or colours independently, and pin one zone to a moving person or vehicle.\n\nSustained channelling now carries several lights as one working, so a search line, a surgery and a signal at the door are lit at once. The cost climbs with every zone and the size of the space, moving quickly from fatigue into strain; holding it through a fight or an injury shortens the working to minutes. Light cannot pass walls, project images or blind on its own; a thin field shrinks what the effort covers.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Zoned Lightfield",
+    "components": {
+      "Ability": {
+        "name": "Zoned Lightfield",
+        "description": "Fill a whole enclosed space, a hall, a yard or a loading floor, with even working light divided into zones the practitioner brightens, dims or colours independently, and pin one zone to a moving person or vehicle.\n\nSustained channelling now carries several lights as one working, so a search line, a surgery and a signal at the door are lit at once. The cost climbs with every zone and the size of the space, moving quickly from fatigue into strain; holding it through a fight or an injury shortens the working to minutes. Light cannot pass walls, project images or blind on its own; a thin field shrinks what the effort covers.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Lightcraft",
+            "amount": 20
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 20
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Lightcraft",
-        "amount": 20
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 487
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Seal Mastery": {
-    "name": "Seal Mastery",
-    "description": "Authenticate, audit, and maintain magical workings at mastery level—diagnosing failure modes, repairing degraded inscriptions, and verifying seal integrity across complex systems.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Authentication and working upkeep",
-        "amount": 1
+    "id": "Seal Mastery",
+    "components": {
+      "Ability": {
+        "name": "Seal Mastery",
+        "description": "Authenticate, audit, and maintain magical workings at mastery level—diagnosing failure modes, repairing degraded inscriptions, and verifying seal integrity across complex systems.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Authentication and working upkeep",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Sealcraft",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Inspection",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Sealcraft",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Arcane Inspection",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 265
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

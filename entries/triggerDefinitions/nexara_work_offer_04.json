@@ -1,40 +1,49 @@
 {
   "nexara_work_offer_04": {
-    "name": "nexara_work_offer_04",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\b(offer|hire|hiring|contract|vacanc|opening|wage|paid|job)"
+    "id": "nexara_work_offer_04",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nexara_work_offer_04",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\b(offer|hire|hiring|contract|vacanc|opening|wage|paid|job)"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Grand Waypoint"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Helvyra — A Run on the Skyhooks",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "query": "At The Grand Waypoint, the player has sought or discussed a supported freight, storage or passenger-assistance handoff and an actual willing counterpart has presented a concrete compatible offer. Mere arrival, background employment or somebody needing help does not satisfy this; the player has not already refused this offer."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Helvyra — A Run on the Skyhooks"
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Grand Waypoint"
-      },
-      {
-        "type": "quest-status",
-        "questId": "Helvyra — A Run on the Skyhooks",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThan",
-        "value": 0
-      },
-      {
-        "type": "story",
-        "query": "At The Grand Waypoint, the player has sought or discussed a supported freight, storage or passenger-assistance handoff and an actual willing counterpart has presented a concrete compatible offer. Mere arrival, background employment or somebody needing help does not satisfy this; the player has not already refused this offer."
+      "Template": {},
+      "Order": {
+        "order": 64
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Helvyra — A Run on the Skyhooks"
-      }
-    ]
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Preservation Authority": {
-    "name": "Preservation Authority",
-    "description": "Apply preservation workings at a scale and durability that maintains material, biological, or structural integrity indefinitely under normal conditions. Extreme environments and active interference degrade over time.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Preservation and conditioning",
-        "amount": 1
+    "id": "Preservation Authority",
+    "components": {
+      "Ability": {
+        "name": "Preservation Authority",
+        "description": "Apply preservation workings at a scale and durability that maintains material, biological, or structural integrity indefinitely under normal conditions. Extreme environments and active interference degrade over time.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Preservation and conditioning",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Preservation",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Preservation",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 263
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

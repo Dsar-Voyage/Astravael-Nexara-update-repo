@@ -1,15 +1,24 @@
 {
   "Weather observation instruments": {
-    "name": "Weather observation instruments",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · A portable barometer, wind-speed gauge, humidity indicator, and a cloud-classification reference card. Supports short-term weather prediction based on local observation. Long-range forecasting requires network data. Useful for pilots, farmers, and anyone whose plans depend on what the sky intends. [ Standard | Common | Contair manufacturing ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Weather Reading",
-        "value": 1
+    "id": "Weather observation instruments",
+    "components": {
+      "ItemDefinition": {
+        "name": "Weather observation instruments",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · A portable barometer, wind-speed gauge, humidity indicator, and a cloud-classification reference card. Supports short-term weather prediction based on local observation. Long-range forecasting requires network data. Useful for pilots, farmers, and anyone whose plans depend on what the sky intends. [ Standard | Common | Contair manufacturing ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Weather Reading",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 296
       }
-    ]
+    }
   }
 }

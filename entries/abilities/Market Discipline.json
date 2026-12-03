@@ -1,24 +1,33 @@
 {
   "Market Discipline": {
-    "name": "Market Discipline",
-    "description": "Keep a small group together and moving through a busy, dangerous space. It keeps them together; it does not fight for them.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Market Discipline",
+    "components": {
+      "Ability": {
+        "name": "Market Discipline",
+        "description": "Keep a small group together and moving through a busy, dangerous space. It keeps them together; it does not fight for them.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Ravello / Bellovari cooperation drill",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Ravello / Bellovari cooperation drill",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 765
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

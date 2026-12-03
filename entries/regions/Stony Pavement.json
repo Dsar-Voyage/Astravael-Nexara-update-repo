@@ -1,28 +1,36 @@
 {
   "Stony Pavement": {
-    "x": 19,
-    "y": -16,
-    "name": "Stony Pavement",
-    "basicInfo": "[Transit · Moderate] Stony desert with little loose sand covers this ground, the surface a pavement of dark chips set in pale grit. Scrub is almost absent. What little there is grows flat against the pavement rather than up out of it. Wind comes off the sea beyond Ashen Coast and keeps the air moving without making it cool. The chips are sharp, close-set and loud underfoot, and they lie level enough that a flier can come down almost anywhere across the pavement. Nothing standing on this ground breaks a sightline.\n\nStony Pavement is crossed by crews who know it and avoided by everyone else. Water stations do not exist out here; the Routehead has the last one.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Stony Pavement",
+    "components": {
+      "Region": {
+        "x": 19,
+        "y": -16,
+        "name": "Stony Pavement",
+        "basicInfo": "[Transit · Moderate] Stony desert with little loose sand covers this ground, the surface a pavement of dark chips set in pale grit. Scrub is almost absent. What little there is grows flat against the pavement rather than up out of it. Wind comes off the sea beyond Ashen Coast and keeps the air moving without making it cool. The chips are sharp, close-set and loud underfoot, and they lie level enough that a flier can come down almost anywhere across the pavement. Nothing standing on this ground breaks a sightline.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5dc006a8-ce6f-47c2-88aa-4c231c6beb71.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d36d0053-e145-4a9f-bb57-d4f3102c0cf1.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Stony Pavement is crossed by crews who know it and avoided by everyone else. Water stations do not exist out here; the Routehead has the last one.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 353
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

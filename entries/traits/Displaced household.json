@@ -1,29 +1,38 @@
 {
   "Displaced household": {
-    "name": "Displaced household",
-    "description": "you grew up adapting to a place that was not originally home. Your family or guardians were rebuilding — learning new systems, new neighbours and new rules while preserving what they could of where they came from.\n\nThis is your raised background, separate from your current stability. You are observant, resourceful and comfortable navigating unfamiliar situations.\n\n📊 Default bonuses: +1 Resolve; +5 Inspection, +5 Bargaining.",
-    "traitNarrativeEffects": "The character grew up navigating displacement. They are alert to social cues that signal whether they are welcome, tolerated or unwanted. They adapt quickly to new environments, learn local rules fast and are resourceful with limited resources. They may carry habits from a previous home that do not quite fit the current one. Their resilience is practical — they have rebuilt before and know how to start over.",
-    "attributes": [
-      {
-        "attribute": "resolve",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Inspection",
-        "modifier": 5
+    "id": "Displaced household",
+    "components": {
+      "Trait": {
+        "name": "Displaced household",
+        "description": "you grew up adapting to a place that was not originally home. Your family or guardians were rebuilding — learning new systems, new neighbours and new rules while preserving what they could of where they came from.\n\nThis is your raised background, separate from your current stability. You are observant, resourceful and comfortable navigating unfamiliar situations.\n\n📊 Default bonuses: +1 Resolve; +5 Inspection, +5 Bargaining.",
+        "traitNarrativeEffects": "The character grew up navigating displacement. They are alert to social cues that signal whether they are welcome, tolerated or unwanted. They adapt quickly to new environments, learn local rules fast and are resourceful with limited resources. They may carry habits from a previous home that do not quite fit the current one. Their resilience is practical — they have rebuilt before and know how to start over.",
+        "attributes": [
+          {
+            "attribute": "resolve",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Inspection",
+            "modifier": 5
+          },
+          {
+            "skill": "Bargaining",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Bargaining",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1403
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

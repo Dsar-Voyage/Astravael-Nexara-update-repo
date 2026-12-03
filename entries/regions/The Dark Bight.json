@@ -1,28 +1,36 @@
 {
   "The Dark Bight": {
-    "x": 5,
-    "y": -17,
-    "name": "The Dark Bight",
-    "basicInfo": "[Transit · Low] Sea occupies rather more than a third of what lies here and the rest is low bare shore, dark and flat, with no growth to break the line between them. The swell arrives mid-blue and veined white. Ground dries slowly after weather and holds shallow pools in the depressions, and fliers looking for footing pick the higher patches out by their colour. Open Ocean lies south and east and carries the water out of sight both ways. The pools stand shallow enough to walk through rather than around, and clear enough that the dark ground shows unbroken beneath.\n\nThe Dark Bight is a margin rather than a place: salt, rock and the swell working at both. Nothing crosses here on any schedule.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Dark Bight",
+    "components": {
+      "Region": {
+        "x": 5,
+        "y": -17,
+        "name": "The Dark Bight",
+        "basicInfo": "[Transit · Low] Sea occupies rather more than a third of what lies here and the rest is low bare shore, dark and flat, with no growth to break the line between them. The swell arrives mid-blue and veined white. Ground dries slowly after weather and holds shallow pools in the depressions, and fliers looking for footing pick the higher patches out by their colour. Open Ocean lies south and east and carries the water out of sight both ways. The pools stand shallow enough to walk through rather than around, and clear enough that the dark ground shows unbroken beneath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/75124057-4e97-4d4b-939d-6793cd3eb73b.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e8daf61b-e9d6-4de9-8451-dacc38c53f12.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The Dark Bight is a margin rather than a place: salt, rock and the swell working at both. Nothing crosses here on any schedule.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 257
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

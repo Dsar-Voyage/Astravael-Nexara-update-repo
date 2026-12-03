@@ -1,4 +1,4 @@
-# abilities: 868 entries (10.23)
+# abilities: 869 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -777,6 +777,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Targeted Severance | `Targeted Severance` | [Targeted Severance.json](<Targeted Severance.json>) |
 | Teaching Craft | `Teaching Craft` | [Teaching Craft.json](<Teaching Craft.json>) |
 | Technically Permitted | `Technically Permitted` | [Technically Permitted.json](<Technically Permitted.json>) |
+| Technique Development | `Technique Development` | [Technique Development.json](<Technique Development.json>) |
 | Tectonic Authority | `Tectonic Authority` | [Tectonic Authority.json](<Tectonic Authority.json>) |
 | Tell Reading | `Tell Reading` | [Tell Reading.json](<Tell Reading.json>) |
 | Tempo Reset | `Tempo Reset` | [Tempo Reset.json](<Tempo Reset.json>) |

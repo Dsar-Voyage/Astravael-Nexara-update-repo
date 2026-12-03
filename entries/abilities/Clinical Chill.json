@@ -1,39 +1,48 @@
 {
   "Clinical Chill": {
-    "name": "Clinical Chill",
-    "description": "Lower the temperature of a contacted living patient evenly and deliberately, cooling a heatstroke, slowing bleeding and swelling, or stabilising someone until surgery.\n\nThis is the one point in the lane where a living body may be cooled, and only with genuine medical judgment: uneven, too deep or too fast, the cold does what cold does to flesh. It is care, not attack: it cannot be used at range, cannot be forced on a struggling person and never freezes tissue. Holding a patient's temperature for a long stretch is exhausting and leaves your own hands white.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Clinical Chill",
+    "components": {
+      "Ability": {
+        "name": "Clinical Chill",
+        "description": "Lower the temperature of a contacted living patient evenly and deliberately, cooling a heatstroke, slowing bleeding and swelling, or stabilising someone until surgery.\n\nThis is the one point in the lane where a living body may be cooled, and only with genuine medical judgment: uneven, too deep or too fast, the cold does what cold does to flesh. It is care, not attack: it cannot be used at range, cannot be forced on a struggling person and never freezes tissue. Holding a patient's temperature for a long stretch is exhausting and leaves your own hands white.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Cryothermal expression",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Professional Standard",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "First Aid",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Cryothermal expression",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Professional Standard",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "First Aid",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 316
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

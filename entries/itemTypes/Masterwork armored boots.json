@@ -1,20 +1,29 @@
 {
   "Masterwork armored boots": {
-    "name": "Masterwork armored boots",
-    "description": "🟣 Epic · Exceptional protective footwear produced to the highest available specification — maximum impact protection, fitted ankle support, and sole construction that handles any surface. [ Masterwork | Named-maker | Vexorath Exchange ]",
-    "category": "Armor",
-    "slot": "feet",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 40
+    "id": "Masterwork armored boots",
+    "components": {
+      "ItemDefinition": {
+        "name": "Masterwork armored boots",
+        "description": "🟣 Epic · Exceptional protective footwear produced to the highest available specification — maximum impact protection, fitted ankle support, and sole construction that handles any surface. [ Masterwork | Named-maker | Vexorath Exchange ]",
+        "category": "Armor",
+        "slot": "feet",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 40
+          },
+          {
+            "type": "attribute",
+            "variable": "endurance",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "endurance",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 225
       }
-    ]
+    }
   }
 }

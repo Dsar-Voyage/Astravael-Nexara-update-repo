@@ -1,24 +1,33 @@
 {
   "Moving Silhouette": {
-    "name": "Moving Silhouette",
-    "description": "Compose a figure of light that moves on its own path — a guide that walks ahead down a corridor, a decoy that crosses a window, a marker that circles a hazard.\n\nIndependent motion is the new application: the figure follows a route set at composition and keeps to it while the user does other things nearby. It is convincing at a distance and in poor light, and plainly light up close or under direct inspection. It casts no shadow that bears weight, makes no sound, cannot be touched and cannot carry anything; it is not hard light and it does not think. Complex routes and more than a single figure quickly exceed steady attention.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Moving Silhouette",
+    "components": {
+      "Ability": {
+        "name": "Moving Silhouette",
+        "description": "Compose a figure of light that moves on its own path — a guide that walks ahead down a corridor, a decoy that crosses a window, a marker that circles a hazard.\n\nIndependent motion is the new application: the figure follows a route set at composition and keeps to it while the user does other things nearby. It is convincing at a distance and in poor light, and plainly light up close or under direct inspection. It casts no shadow that bears weight, makes no sound, cannot be touched and cannot carry anything; it is not hard light and it does not think. Complex routes and more than a single figure quickly exceed steady attention.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Light composition and imprint",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Light composition and imprint",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 394
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

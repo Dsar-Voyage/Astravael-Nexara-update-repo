@@ -1,25 +1,34 @@
 {
   "Measured Entry": {
-    "name": "Measured Entry",
-    "description": "Enter a doorway or confined space ready to meet whatever is inside. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Vanguard breach practice",
-        "amount": 1
+    "id": "Measured Entry",
+    "components": {
+      "Ability": {
+        "name": "Measured Entry",
+        "description": "Enter a doorway or confined space ready to meet whatever is inside. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Vanguard breach practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Augmentation",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Augmentation",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 792
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

@@ -1,9 +1,18 @@
 {
   "Prosthetics": {
-    "name": "Prosthetics",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: fitting and adjusting a supported prosthetic or assistive device using actual feedback and limits. Not: calibrating augmentation functions, which is Augmentation. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Prosthetics",
+    "components": {
+      "Skill": {
+        "name": "Prosthetics",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: fitting and adjusting a supported prosthetic or assistive device using actual feedback and limits. Not: calibrating augmentation functions, which is Augmentation. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 99
+      }
+    }
   }
 }

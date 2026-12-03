@@ -1,29 +1,38 @@
 {
   "ambient_helvyra": {
-    "name": "ambient_helvyra",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "event.active",
-        "operator": "equals",
-        "value": false
+    "id": "ambient_helvyra",
+    "components": {
+      "TriggerDefinition": {
+        "name": "ambient_helvyra",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "event.active",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Helvyra Lunar Gate Hub"
+          },
+          {
+            "type": "story",
+            "query": "The player is arriving in, entering, or first exploring the Helvyra Lunar Gate Hub and the scene has not yet established the hub's atmosphere"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Set the atmosphere of Helvyra: the transit hub, highest ring above the terraces, open to the sky with the Lunar Gate visible. Barges on the Quays below, travellers from every city passing through, cargo being graded and loaded, route boards updated with the day's connections. The Open Circle hosts conversation between strangers who share nothing but a destination. Multi-source postings from other cities paper the Traveller Orientation Deck. Helvyra is movement — nobody stays, everyone passes through, and the city exists to make the passage work. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Helvyra Lunar Gate Hub"
-      },
-      {
-        "type": "story",
-        "query": "The player is arriving in, entering, or first exploring the Helvyra Lunar Gate Hub and the scene has not yet established the hub's atmosphere"
+      "Template": {},
+      "Order": {
+        "order": 652
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Set the atmosphere of Helvyra: the transit hub, highest ring above the terraces, open to the sky with the Lunar Gate visible. Barges on the Quays below, travellers from every city passing through, cargo being graded and loaded, route boards updated with the day's connections. The Open Circle hosts conversation between strangers who share nothing but a destination. Multi-source postings from other cities paper the Traveller Orientation Deck. Helvyra is movement — nobody stays, everyone passes through, and the city exists to make the passage work. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
-      }
-    ]
+    }
   }
 }

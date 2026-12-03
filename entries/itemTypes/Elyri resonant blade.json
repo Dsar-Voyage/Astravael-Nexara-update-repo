@@ -1,20 +1,29 @@
 {
   "Elyri resonant blade": {
-    "name": "Elyri resonant blade",
-    "description": "🟢 Uncommon · A blade forged from resonance-compatible alloys that respond to embodied field contact. The weapon’s cutting properties are real and physical; the resonance enhances the wielder’s field connection, not the edge. [ Standard | Uncommon | Vexorath Fabrication Yards ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 5
+    "id": "Elyri resonant blade",
+    "components": {
+      "ItemDefinition": {
+        "name": "Elyri resonant blade",
+        "description": "🟢 Uncommon · A blade forged from resonance-compatible alloys that respond to embodied field contact. The weapon’s cutting properties are real and physical; the resonance enhances the wielder’s field connection, not the edge. [ Standard | Uncommon | Vexorath Fabrication Yards ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 191
       }
-    ]
+    }
   }
 }

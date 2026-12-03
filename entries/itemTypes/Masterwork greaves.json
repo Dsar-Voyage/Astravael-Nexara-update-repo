@@ -1,20 +1,29 @@
 {
   "Masterwork greaves": {
-    "name": "Masterwork greaves",
-    "description": "🟣 Epic · Exceptional lower-body armor produced to specialist specifications — maximum protection with articulation that preserves natural movement. [ Masterwork | Named-maker | Vexorath Exchange ]",
-    "category": "Armor",
-    "slot": "legs",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 55
+    "id": "Masterwork greaves",
+    "components": {
+      "ItemDefinition": {
+        "name": "Masterwork greaves",
+        "description": "🟣 Epic · Exceptional lower-body armor produced to specialist specifications — maximum protection with articulation that preserves natural movement. [ Masterwork | Named-maker | Vexorath Exchange ]",
+        "category": "Armor",
+        "slot": "legs",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 55
+          },
+          {
+            "type": "attribute",
+            "variable": "agility",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "agility",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 218
       }
-    ]
+    }
   }
 }

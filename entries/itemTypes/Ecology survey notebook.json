@@ -1,15 +1,24 @@
 {
   "Ecology survey notebook": {
-    "name": "Ecology survey notebook",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · A weather-resistant field notebook with pre-printed survey grids, species tally sheets, and habitat classification references for Nexaran ecosystems. Includes a hand magnifier and a water-testing strip pouch. Data collection, not data analysis; the laboratory comes later. [ Standard | Common | Solvraxis Academy supply ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Ecology",
-        "value": 1
+    "id": "Ecology survey notebook",
+    "components": {
+      "ItemDefinition": {
+        "name": "Ecology survey notebook",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · A weather-resistant field notebook with pre-printed survey grids, species tally sheets, and habitat classification references for Nexaran ecosystems. Includes a hand magnifier and a water-testing strip pouch. Data collection, not data analysis; the laboratory comes later. [ Standard | Common | Solvraxis Academy supply ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Ecology",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 271
       }
-    ]
+    }
   }
 }

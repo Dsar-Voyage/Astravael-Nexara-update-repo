@@ -1,32 +1,40 @@
 {
   "Freight Staging": {
-    "x": 19,
-    "y": -8,
-    "name": "Freight Staging",
-    "basicInfo": "[Transit · High] Drifted sand lies across the worked surface in this stretch and no one has cleared it, so the route reads as a paler band through dark rock rather than a made thing. Shoulders are soft. The wind refills whatever traffic scours out. The sand is shallow enough that the compacted ground beneath it can be felt through a boot but not seen. Open Ocean stands past the eastern rock and the wind arrives off it steadily. Movement is straightforward and slow, and the firm line gets judged by where the last wheels went rather than by any surviving edge.\n\nThe worked line through Freight Staging belongs to the North Route toward Dustfall: made, patched, unmaintained. Redline sweeps from Quilrath reach this far on no schedule, and Accord runners time the gaps.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Freight Staging",
+    "components": {
+      "Region": {
+        "x": 19,
+        "y": -8,
+        "name": "Freight Staging",
+        "basicInfo": "[Transit · High] Drifted sand lies across the worked surface in this stretch and no one has cleared it, so the route reads as a paler band through dark rock rather than a made thing. Shoulders are soft. The wind refills whatever traffic scours out. The sand is shallow enough that the compacted ground beneath it can be felt through a boot but not seen. Open Ocean stands past the eastern rock and the wind arrives off it steadily. Movement is straightforward and slow, and the firm line gets judged by where the last wheels went rather than by any surviving edge.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9c581497-4ad9-448b-9601-9bdc7ae7187a.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f9fed909-e243-453f-8d39-b6b25216989c.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 10,
+          "max": 35
+        },
+        "factions": [
+          "House Dravon",
+          "The Unbroken Accord",
+          "The Claimants"
+        ],
+        "hiddenInfo": "The worked line through Freight Staging belongs to the North Route toward Dustfall: made, patched, unmaintained. Redline sweeps from Quilrath reach this far on no schedule, and Accord runners time the gaps.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 123
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 10,
-      "max": 35
-    },
-    "factions": [
-      "House Dravon",
-      "The Unbroken Accord",
-      "The Claimants"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

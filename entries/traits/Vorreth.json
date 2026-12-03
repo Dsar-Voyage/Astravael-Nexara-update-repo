@@ -1,51 +1,60 @@
 {
   "Vorreth": {
-    "name": "Vorreth",
-    "description": "Korrvane district House. The wildcard — impossible to model consistently. Vorreth refuses to produce a stable pattern, making them unpredictable observers in a city that runs on public measurement. Their composure under scrutiny is deliberate.\n\nNo mystery is automatically resolved. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Agility, +5 Perception.",
-    "traitNarrativeEffects": "House Vorreth formative training emphasises observation, composure and deliberate unpredictability. The character watches more than they act, gives little away and is comfortable being misread. Present situations where observation is power, where being underestimated is an advantage, and where the expected response is the wrong one. Explicit alternatives: agility; Stealth => [Creator culture] Vorreth / agility / K006; agility; Concentration => [Creator culture] Vorreth / agility / K011; resolve; Perception => [Creator culture] Vorreth / resolve / K012; resolve; Stealth => [Creator culture] Vorreth / resolve / K006; resolve; Concentration => [Creator culture] Vorreth / resolve / K011. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "awareness",
-        "modifier": 1
+    "id": "Vorreth",
+    "components": {
+      "Trait": {
+        "name": "Vorreth",
+        "description": "Korrvane district House. The wildcard — impossible to model consistently. Vorreth refuses to produce a stable pattern, making them unpredictable observers in a city that runs on public measurement. Their composure under scrutiny is deliberate.\n\nNo mystery is automatically resolved. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Agility, +5 Perception.",
+        "traitNarrativeEffects": "House Vorreth formative training emphasises observation, composure and deliberate unpredictability. The character watches more than they act, gives little away and is comfortable being misread. Present situations where observation is power, where being underestimated is an advantage, and where the expected response is the wrong one. Explicit alternatives: agility; Stealth => [Creator culture] Vorreth / agility / K006; agility; Concentration => [Creator culture] Vorreth / agility / K011; resolve; Perception => [Creator culture] Vorreth / resolve / K012; resolve; Stealth => [Creator culture] Vorreth / resolve / K006; resolve; Concentration => [Creator culture] Vorreth / resolve / K011. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          },
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Perception",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "agility",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 683
       }
-    ],
-    "skills": [
-      {
-        "skill": "Perception",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

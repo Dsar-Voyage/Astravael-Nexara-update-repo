@@ -1,28 +1,36 @@
 {
   "Scattered Light": {
-    "x": 1,
-    "y": -15,
-    "name": "Scattered Light",
-    "basicInfo": "[Transit · Moderate] Sharp clean blue, the surface lightly ruffled and the swell running low and regular beneath it. The ruffle is fine and even and breaks the light into a countless scatter of points. The green of the Verdant Coast holds the eastern side and the water darkens westward away from it. There is no cloud. Westward the darkening runs on to the edge of the frame with no change in the pattern of the swell. Glare builds through the middle of the day. Fliers along this line have the shore always in view and treat the run as ordinary working flight.\n\nNothing marks Scattered Light but swell; the crossing is made on held height and remembered bearing. A downed traveller is a rescue only if someone saw them go down.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Scattered Light",
+    "components": {
+      "Region": {
+        "x": 1,
+        "y": -15,
+        "name": "Scattered Light",
+        "basicInfo": "[Transit · Moderate] Sharp clean blue, the surface lightly ruffled and the swell running low and regular beneath it. The ruffle is fine and even and breaks the light into a countless scatter of points. The green of the Verdant Coast holds the eastern side and the water darkens westward away from it. There is no cloud. Westward the darkening runs on to the edge of the frame with no change in the pattern of the swell. Glare builds through the middle of the day. Fliers along this line have the shore always in view and treat the run as ordinary working flight.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fdb9171d-382f-44be-b78d-f377879b67ac.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c578be0-63bf-43f0-aa03-ba3b77648c74.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing marks Scattered Light but swell; the crossing is made on held height and remembered bearing. A downed traveller is a rescue only if someone saw them go down.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 225
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

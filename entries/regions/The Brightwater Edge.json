@@ -1,28 +1,36 @@
 {
   "The Brightwater Edge": {
-    "x": 8,
-    "y": -15,
-    "name": "The Brightwater Edge",
-    "basicInfo": "[Transit · Low] Most of this ground is land: green over broken rock, with pale sand collected in the low places and the sea showing only as a bright edge along one side. Wind comes across it steadily and keeps the growth short. The walking is straightforward, the footing changes from turf to grit without warning, and the open sand takes a landing where the turf does not. Luminous Forest closes the ground north and west, and the bright edge east is Radiant Strait. Broken rock shows through the turf as flat plates the size of a stride, level with the surface and easy to cross until one lifts underfoot.\n\nThe shore at The Brightwater Edge is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. Wildlife works the tideline; a careless camp attracts it.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Brightwater Edge",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -15,
+        "name": "The Brightwater Edge",
+        "basicInfo": "[Transit · Low] Most of this ground is land: green over broken rock, with pale sand collected in the low places and the sea showing only as a bright edge along one side. Wind comes across it steadily and keeps the growth short. The walking is straightforward, the footing changes from turf to grit without warning, and the open sand takes a landing where the turf does not. Luminous Forest closes the ground north and west, and the bright edge east is Radiant Strait. Broken rock shows through the turf as flat plates the size of a stride, level with the surface and easy to cross until one lifts underfoot.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a1c71755-958c-4720-b2c4-0ff6fd2ac26d.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8eece131-a73a-41f1-8153-6851a0102e8c.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The shore at The Brightwater Edge is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. Wildlife works the tideline; a careless camp attracts it.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 345
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

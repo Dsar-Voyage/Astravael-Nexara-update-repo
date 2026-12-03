@@ -1,16 +1,25 @@
 {
   "Quilrath access card — visitor": {
-    "name": "Quilrath access card — visitor",
-    "category": "Tool",
-    "description": "⚪ Common · An issued visitor-grade access credential for Quilrath, granting Level 1 access and Grade 3 civic standing. Permits movement in designated public areas of the Gray Rings only. All movements are logged. The card must be carried at all times within Quilrath; failure to present it on request results in immediate detention. Issued at Quilrath's entry checkpoint and must be returned on departure. [ Basic | Restricted | Quilrath entry checkpoint ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Navigation",
-        "value": 1
+    "id": "Quilrath access card — visitor",
+    "components": {
+      "ItemDefinition": {
+        "name": "Quilrath access card — visitor",
+        "category": "Tool",
+        "description": "⚪ Common · An issued visitor-grade access credential for Quilrath, granting Level 1 access and Grade 3 civic standing. Permits movement in designated public areas of the Gray Rings only. All movements are logged. The card must be carried at all times within Quilrath; failure to present it on request results in immediate detention. Issued at Quilrath's entry checkpoint and must be returned on departure. [ Basic | Restricted | Quilrath entry checkpoint ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Navigation",
+            "value": 1
+          }
+        ],
+        "mediaContent": "QUILRATH VISITOR CREDENTIAL\n\nACCESS LEVEL: 1\nCIVIC STANDING: 3 (Probationary)\nVALID ZONES: Gray Ring public areas only\n\nCONDITIONS OF ENTRY:\n- Carry this credential at all times\n- Present on request to any authorized official\n- Do not enter restricted zones\n- Do not photograph or record government facilities\n- Report to exit checkpoint before credential expiry\n\nFAILURE TO COMPLY RESULTS IN DETENTION AND CREDENTIAL REVOCATION.\n\nIssued under the authority of the Balrath Administrative Complex.",
+        "slot": "Carried gear"
+      },
+      "Template": {},
+      "Order": {
+        "order": 141
       }
-    ],
-    "mediaContent": "QUILRATH VISITOR CREDENTIAL\n\nACCESS LEVEL: 1\nCIVIC STANDING: 3 (Probationary)\nVALID ZONES: Gray Ring public areas only\n\nCONDITIONS OF ENTRY:\n- Carry this credential at all times\n- Present on request to any authorized official\n- Do not enter restricted zones\n- Do not photograph or record government facilities\n- Report to exit checkpoint before credential expiry\n\nFAILURE TO COMPLY RESULTS IN DETENTION AND CREDENTIAL REVOCATION.\n\nIssued under the authority of the Balrath Administrative Complex.",
-    "slot": "Carried gear"
+    }
   }
 }

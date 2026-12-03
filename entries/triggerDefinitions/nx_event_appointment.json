@@ -1,0 +1,33 @@
+{
+  "nx_event_appointment": {
+    "id": "nx_event_appointment",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_event_appointment",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story-text",
+            "operator": "contains",
+            "value": "NX-APPOINTMENT "
+          },
+          {
+            "type": "story",
+            "query": "The player explicitly accepts a local event appointment or lesson with the actual participants and an agreed civic date in the current scene. No implied interest, spectator notice or announced festival alone."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\nconst m=String(check({type:'story-text'})||'').match(/^(?:Narrator:\\s*)?NX-APPOINTMENT ([a-z_]+) \\| (\\d{1,7})\\s*$/im);\nconst calendar={\"helvyra_first_barge_refusal\":\"First Barge\",\"helvyra_great_reckoning\":\"Great Reckoning\",\"ignivex_kiln_flame_dance\":\"Flame Dance\",\"agreed_lesson\":\"Agreed Lesson\"};\nconst civil=+m?.[2]||0;\nconst due=civil-(c.offset||12);\nif(!m||!calendar[m[1]]||due<d||due>d+60||ledger.done[m[1]]){skip=true;return;}\nif(ledger.appointment?.day>=d){skip=true;return;}\nconst event=m[1]==='agreed_lesson'?null:m[1];\nledger.appointment={id:m[1],day:due,key:m[1]+':'+due,title:calendar[m[1]],event};\nstorage.nxEvents=JSON.stringify(ledger);\neffects.push({type:'write-number',key:'nx.event.appointment_day',operator:'set',value:due});\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 790
+      }
+    }
+  }
+}

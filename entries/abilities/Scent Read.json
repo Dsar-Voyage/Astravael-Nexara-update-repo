@@ -1,20 +1,29 @@
 {
   "Scent Read": {
-    "name": "Scent Read",
-    "description": "Identify emotional state indicators, substance traces, or recent presence through scent within actual olfactory capability. Conditions like wind, distance, contamination, and unfamiliar chemistry all limit reliability.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kharai",
-        "amount": 1
+    "id": "Scent Read",
+    "components": {
+      "Ability": {
+        "name": "Scent Read",
+        "description": "Identify emotional state indicators, substance traces, or recent presence through scent within actual olfactory capability. Conditions like wind, distance, contamination, and unfamiliar chemistry all limit reliability.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "l56vUxjw",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Scenting",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Scenting",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 181
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

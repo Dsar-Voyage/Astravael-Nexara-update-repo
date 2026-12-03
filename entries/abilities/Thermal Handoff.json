@@ -1,24 +1,33 @@
 {
   "Thermal Handoff": {
-    "name": "Thermal Handoff",
-    "description": "Move retained heat from one contacted nonliving object into another that is also in contact, warming a cold-soaked part from a hot one or drawing excess heat out of an overheating component into a sink you hold.\n\nTransfer is the new application: heat that already exists is shifted between two things the user touches at the same time, at a pace steady effort can sustain. Nothing is generated or destroyed; the receiving object warms only as much as the source can give, at a pace set by their masses and materials. It does not draw heat from living bodies, extinguish a real fire or turn a hand into a heat shield.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Thermal Handoff",
+    "components": {
+      "Ability": {
+        "name": "Thermal Handoff",
+        "description": "Move retained heat from one contacted nonliving object into another that is also in contact, warming a cold-soaked part from a hot one or drawing excess heat out of an overheating component into a sink you hold.\n\nTransfer is the new application: heat that already exists is shifted between two things the user touches at the same time, at a pace steady effort can sustain. Nothing is generated or destroyed; the receiving object warms only as much as the source can give, at a pace set by their masses and materials. It does not draw heat from living bodies, extinguish a real fire or turn a hand into a heat shield.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Thermal mapping and retention",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Thermal mapping and retention",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 390
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

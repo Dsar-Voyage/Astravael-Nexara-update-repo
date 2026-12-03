@@ -1,24 +1,20 @@
 {
   "Jackal Salvage Blind": {
-    "name": "Jackal Salvage Blind",
-    "region": "Hummock Waste",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 18,
-    "y": -12,
-    "basicInfo": "An Iron Jackals outpost in the hummock waste between the corridor and the coast, used for intercepting salvage convoys and stripping Derelict Cargo Lifters that wander off the freight lanes. The hummocked black rock provides natural concealment, and the Jackals have improved it with camouflaged observation points and a processing yard hidden in a shallow depression.",
-    "hiddenInfo": "Ralven Nox's second ledger records the salvage that passes through this blind — the material that was never purchased and never auctioned. Stripped drone cores, Dravon security components with serial numbers filed off, and cargo that fell off a lifter that was helped to fall. The Jackals consider this their territory and will negotiate before fighting, but they will fight.",
-    "areas": {
-      "Hummock Observation Point": {
-        "description": "A camouflaged hide built into the lee side of a black rock hummock, overlooking the freight lane to the east and the coast approach to the west. A mounted optic on a swivel tracks movement. The hide is invisible from the lane unless you know where to look. A signal mirror connects to the processing yard below.",
-        "paths": [
-          "Processing Depression",
-          "Lifter Intercept Lane"
-        ],
+    "id": "Jackal Salvage Blind",
+    "components": {
+      "Location": {
+        "name": "Jackal Salvage Blind",
+        "region": "Hummock Waste",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 18,
+        "y": -12,
+        "basicInfo": "An Iron Jackals outpost sits in the hummock waste between the corridor and the coast, where the Jackals intercept salvage convoys and strip Derelict Cargo Lifters that wander off the freight lanes. The hummocked black rock provides natural concealment, and the Jackals have improved that cover with camouflaged observation points and a processing yard tucked out of sight inside a shallow depression.",
+        "hiddenInfo": "Ralven Nox's second ledger records the salvage that passes through this blind — the material that was never purchased and never auctioned. The haul includes stripped drone cores, Dravon security components with their serial numbers filed off, and cargo that fell off a lifter that was helped to fall. The Jackals consider this blind their territory and will negotiate before fighting, but they will fight.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cec7b4eb-da11-4f36-8282-5c4bfacca3a9.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d0155140-95df-47b3-85c2-bfa441c599c7.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,59 +23,17 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Hummock Observation Point": true,
+          "Processing Depression": true,
+          "Lifter Intercept Lane": true
         }
       },
-      "Processing Depression": {
-        "description": "A natural depression in the hummock waste, deepened and levelled, where the Jackals strip salvage. Cutting tools, a portable forge, and racks of sorted components fill the space. A tarpaulin rigged on poles keeps the work out of sight from above. Two heavy hauler sleds sit ready for moving processed material back to Vossan Yard.",
-        "paths": [
-          "Hummock Observation Point",
-          "Lifter Intercept Lane"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1f523e15-5dda-4185-ac5b-17c2008d1cf0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lifter Intercept Lane": {
-        "description": "A stretch of flat dark rock between hummocks where Derelict Cargo Lifters pass on their way along the coast. The Jackals have placed debris to channel lifters toward a narrowing where a magnetic clamp can stop one. Stripped lifter shells lie at the edges of the lane — previous catches. The ground is stained with leaked hydraulic fluid.",
-        "paths": [
-          "Hummock Observation Point",
-          "Processing Depression"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/13c619a8-aaae-41b3-bf3d-25e2389220cf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 141
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e9a9a6d0-121b-4dfd-9319-2cd407994b0d.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

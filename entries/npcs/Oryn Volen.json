@@ -1,48 +1,56 @@
 {
   "Oryn Volen": {
-    "name": "Oryn Volen",
-    "type": "Security Officer",
-    "currentLocation": "The Emberward",
-    "currentArea": "The Challenge Ground",
-    "properName": "Oryn Volen",
-    "level": 45,
-    "detailType": "detailed",
-    "portraitUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6994371c-e588-4adf-a408-0b92bc5a6731.png",
-    "hpMax": 645,
-    "hpCurrent": 645,
-    "tier": "strong",
-    "basicInfo": "Cynar's son, an aggressive front-line fighter and one of the most popular figures in Ignivex. Dark-skinned and grinning, with a bright flame-orange glimmer in his eyes and hair that gradients from black roots to living-ember red. Loud, fearless, and almost impossible to keep out of a fight, he makes defiance look exciting, and younger citizens love him for it. He fights wherever Dravon pressure lands hardest and celebrates afterward like the city is already free.\n\nSpeaking Style: Loud, grinning, and generous, pitched to be heard across a full room and usually is. 'We held! Food's on me! Who is hurt?' He calls friends 'brother' and 'sister', names fallen comrades aloud at every meal, and makes a joke of anything that frightens him. With Maeryn, he lowers his voice. 'Don't tell anyone, sister, but that one scared me.'\nCombat Role: Volen doctrine at maximum volume: instant closure, explosive fire, forward pressure that never considers stopping, damage absorbed as fuel. He can be baited and drawn out of position by anyone who knows what Dravon means to him.\nUnder Pressure: First voice raised and first fist forward when Dravon is mentioned, he remembers names, buys the food, and carries the mood, and performs confidence loudest on the days the casualty lists are longest.",
-    "hiddenInfo": "Oryn is not stupid, and that is the tragedy waiting in him: he knows he is easy to provoke where Dravon is concerned and charges anyway, because backing down in front of the city feels like letting his mother's killers win twice. He may become exactly the weapon Ignivex needs or exactly the excuse Dravon needs to justify greater force, and Dravon agents have almost certainly identified him as the cheapest lever in the Volen family after his father. Beneath the grin, he measures himself against a father hardened by grief and wonders whether Cynar sees Serava when he looks at him or only sees a risk. His public fearlessness is real, but it is also armor over the fear that he will get people killed by being what the crowds cheer for.\n\nThread: Dravon agents have almost certainly identified him as the cheapest lever in the family after his father. Leverage: The city's affection; backing down publicly feels like letting his mother's killers win twice.\n\nOryn is running a patrol rotation that is one officer short and compensating by covering the gap personally, which cannot last. Oryn treats heat and hardship as background rather than complaint, and the threshold for what registers as uncomfortable is higher than most outsiders expect.\n\nRomance Style: He is aromantic, and has one long-standing attachment that neither of them names. Loud, grinning and generous, carrying the mood of every room; flirtation gets food, a laugh and nothing further.",
-    "personality": [
-      "First voice raised and first fist forward when Dravon is mentioned",
-      "Charismatic and generous, remembers names, buys the food, carries the mood",
-      "Treats every raid survived as a festival earned",
-      "Bristles instantly at any suggestion of negotiating with Dravon",
-      "Softens completely around children and the elderly of the residential districts",
-      "Listens to his sister Maeryn even while pretending not to",
-      "Performs confidence loudest on the days the casualty lists are longest",
-      "Learns the names of the injured and visits each one after every raid",
-      "Buys the first round of food whether he won or lost"
-    ],
-    "abilities": [
-      "(Adaptation) Starian Physiology: A front-line fighter's baseline — two hearts turning absorbed damage into more speed instead of less, real trained strength, deep heat conditioning, and committed flight.",
-      "(Attack) Burning Fist of Ignivex: His individual innate fire affinity is explosive — flame that detonates off his strikes in bright, concussive bursts. It is his own expression rather than a House Volen entitlement, and in a raid it is a rallying banner that happens to break bones.",
-      "(Counter) Pain-Fueled Momentum: Where his sister breathes through pain, Oryn burns it as fuel. Getting hit accelerates him, each absorbed strike answered with more speed and more fire. Opponents learn too late that hurting him without stopping him is the worst possible strategy.",
-      "(Shared) Courier Running [Hesitation is not in him, the gap between decision and contact is nearly zero]; Crowd Reading [Commanders deploy him as much for morale as for damage]; Threat Reading [It fails him only when provocation is aimed at him personally]; Pursuit Craft [House Caldris patrol leaders both bless and curse his name]"
-    ],
-    "gender": "male",
-    "voiceTag": "male young charismatic",
-    "faction": "House Volen",
-    "visualDescription": "",
-    "resistances": [
-      "piercing",
-      "slashing",
-      "bludgeoning"
-    ],
-    "immunities": [
-      "fire"
-    ],
-    "initialRelationship": 0,
-    "initialKnown": false
+    "id": "Oryn Volen",
+    "components": {
+      "NPC": {
+        "name": "Oryn Volen",
+        "type": "Security Officer",
+        "currentLocation": "The Emberward",
+        "currentArea": "The Challenge Ground",
+        "properName": "Oryn Volen",
+        "level": 45,
+        "detailType": "detailed",
+        "portraitUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d964c337-addd-43e4-b4f8-360d4717fcca.png",
+        "hpMax": 645,
+        "hpCurrent": 645,
+        "tier": "strong",
+        "basicInfo": "Cynar's son, an aggressive front-line fighter and one of the most popular figures in Ignivex. Dark-skinned and grinning, he carries a bright flame-orange glimmer in his eyes and hair that gradients from black roots to living-ember red. Loud, fearless, and almost impossible to keep out of a fight, he makes defiance look exciting, and the city's younger citizens love him for it. He fights wherever Dravon pressure lands hardest, celebrating afterward as if Ignivex is already free.\n\nSpeaking Style: Loud, grinning, and generous, pitched to be heard across a full room and usually managing it. 'We held! Food's on me! Who is hurt?' He calls friends 'brother' and 'sister', names fallen comrades aloud at every meal, and makes a joke out of anything that frightens him. With Maeryn, he lowers his voice. 'Don't tell anyone, sister, but that one scared me.'\nCombat Role: Volen doctrine at maximum volume: instant closure, explosive fire, forward pressure that never considers stopping, and incoming damage absorbed as fuel. He can be baited and drawn out of position by anyone who understands what Dravon means to him.\nUnder Pressure: First voice raised and first fist forward whenever Dravon is mentioned, he remembers names, buys the food, carries the mood, and performs confidence loudest on the days the casualty lists are longest.",
+        "hiddenInfo": "Oryn is not stupid, and that is the tragedy waiting inside him: he knows perfectly well that he is easy to provoke where Dravon is concerned, yet he charges anyway, because backing down in front of the city feels like letting his mother's killers win twice. He may become exactly the weapon Ignivex needs, or exactly the excuse Dravon needs to justify greater force, and Dravon agents have almost certainly identified him as the cheapest lever in the Volen family after his father. Beneath the grin, he measures himself against a father hardened by grief and wonders whether Cynar sees Serava when he looks at him—or only sees a risk waiting to happen. His public fearlessness is genuine, but it is also armor worn over the fear that he will get people killed simply by being what the crowds cheer for.\n\nThread: Dravon agents have almost certainly identified him as the cheapest lever in the family after his father. Leverage: The city's affection; backing down publicly feels like letting his mother's killers win twice.\n\nOryn is currently running a patrol rotation that is one officer short and compensating by covering the gap personally, a pace that cannot last. Oryn treats heat and hardship as background rather than reason for complaint, and his threshold for what registers as uncomfortable is higher than most outsiders expect.\n\nRomance Style: He is aromantic, and has one long-standing attachment that neither of them names. Loud, grinning, and generous, he carries the mood of every room; flirtation gets food, a warm laugh, and nothing further.",
+        "personality": [
+          "First voice raised and first fist forward whenever Dravon is mentioned",
+          "Charismatic and generous, remembers names, buys the food, and carries the mood",
+          "Treats every raid survived as a festival earned",
+          "Bristles instantly at any suggestion of negotiating with Dravon",
+          "Softens completely around the children and the elderly of the residential districts",
+          "Listens closely to his sister Maeryn even while pretending not to",
+          "Performs confidence loudest on the days the casualty lists are longest",
+          "Learns the names of the injured and visits each one personally after every raid",
+          "Buys the first round of food whether he won or lost"
+        ],
+        "abilities": [
+          "(Adaptation) Starian Physiology: A front-line fighter's baseline — two hearts turning absorbed damage into more speed instead of less, real trained strength, deep heat conditioning, and committed flight.",
+          "(Attack) Burning Fist of Ignivex: His individual innate fire affinity is explosive — flame that detonates off his strikes in bright, concussive bursts. It is his own expression rather than a House Volen entitlement, and in a raid it is a rallying banner that happens to break bones.",
+          "(Counter) Pain-Fueled Momentum: Where his sister breathes through pain, Oryn burns it as fuel. Getting hit accelerates him, each absorbed strike answered with more speed and more fire. Opponents learn too late that hurting him without stopping him is the worst possible strategy.",
+          "(Shared) Courier Running [Hesitation is not in him, the gap between decision and contact is nearly zero]; Crowd Reading [Commanders deploy him as much for morale as for damage]; Threat Reading [It fails him only when provocation is aimed at him personally]; Pursuit Craft [House Caldris patrol leaders both bless and curse his name]"
+        ],
+        "gender": "male",
+        "voiceTag": "male young charismatic",
+        "faction": "House Volen",
+        "visualDescription": "",
+        "resistances": [
+          "piercing",
+          "slashing",
+          "bludgeoning"
+        ],
+        "immunities": [
+          "fire"
+        ],
+        "initialRelationship": 0,
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 305
+      }
+    }
   }
 }

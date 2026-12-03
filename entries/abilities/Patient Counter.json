@@ -1,29 +1,38 @@
 {
   "Patient Counter": {
-    "name": "Patient Counter",
-    "description": "Let one opponent attack until the pattern shows, then counter it cleanly. It waits for the opponent; if they never commit, it never answers.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Patient Counter",
+    "components": {
+      "Ability": {
+        "name": "Patient Counter",
+        "description": "Let one opponent attack until the pattern shows, then counter it cleanly. It waits for the opponent; if they never commit, it never answers.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Orvessa / Veyth counterstrike method",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Orvessa / Veyth counterstrike method",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 781
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

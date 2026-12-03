@@ -1,41 +1,50 @@
 {
   "npc_regard_lucan_castro_help": {
-    "name": "npc_regard_lucan_castro_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bLucan\\b"
+    "id": "npc_regard_lucan_castro_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_lucan_castro_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bLucan\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just done something personally meaningful for Lucan Castro — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Lucan Castro set — and Lucan Castro knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Castro Compound"
+          },
+          {
+            "type": "npc-relationship",
+            "npc": "Lucan Castro",
+            "operator": "lessThanOrEqual",
+            "value": 78
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Lucan Castro",
+            "operator": "add",
+            "value": 2
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just done something personally meaningful for Lucan Castro — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Lucan Castro set — and Lucan Castro knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Castro Compound"
-      },
-      {
-        "type": "npc-relationship",
-        "npc": "Lucan Castro",
-        "operator": "lessThanOrEqual",
-        "value": 78
+      "Template": {},
+      "Order": {
+        "order": 683
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Lucan Castro",
-        "operator": "add",
-        "value": 2
-      }
-    ]
+    }
   }
 }

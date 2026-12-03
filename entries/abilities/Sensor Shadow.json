@@ -1,24 +1,33 @@
 {
   "Sensor Shadow": {
-    "name": "Sensor Shadow",
-    "description": "Bend the scanning fields around your own body so that electromagnetic sensors, proximity detectors and field-based alarms read nothing where you stand.\n\nThe shadow covers you and what you carry; it does not hide anyone else, defeat a watching eye or a camera, silence noise, or stop a sensor that works by another medium. Moving quickly through a dense array lets edges of you show, and the effort of holding it while doing anything else is a steady drain.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Sensor Shadow",
+    "components": {
+      "Ability": {
+        "name": "Sensor Shadow",
+        "description": "Bend the scanning fields around your own body so that electromagnetic sensors, proximity detectors and field-based alarms read nothing where you stand.\n\nThe shadow covers you and what you carry; it does not hide anyone else, defeat a watching eye or a camera, silence noise, or stop a sensor that works by another medium. Moving quickly through a dense array lets edges of you show, and the effort of holding it while doing anything else is a steady drain.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Electromagnetic perception and redirection",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Electromagnetic perception and redirection",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 334
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

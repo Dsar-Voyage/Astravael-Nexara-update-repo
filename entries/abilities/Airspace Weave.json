@@ -1,39 +1,48 @@
 {
   "Airspace Weave": {
-    "name": "Airspace Weave",
-    "description": "Perceive routes through a district's airspace in three dimensions at flight speed, tracking many moving craft and flyers at once and holding a continuous picture of the open lines between them.\n\nReach grows to the volume of a district and the subjects tracked to everything moving in it that the expression can sense, sustained through the user's own fast flight and through injury. It is perception, not control: nothing in the sky moves because the user sees it, and a craft turning without warning can close a line. Reading a crowded sky for long is draining and the picture narrows as the user tires; it does not see through weather or structure.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Spatial line and route perception",
-        "amount": 1
+    "id": "Airspace Weave",
+    "components": {
+      "Ability": {
+        "name": "Airspace Weave",
+        "description": "Perceive routes through a district's airspace in three dimensions at flight speed, tracking many moving craft and flyers at once and holding a continuous picture of the open lines between them.\n\nReach grows to the volume of a district and the subjects tracked to everything moving in it that the expression can sense, sustained through the user's own fast flight and through injury. It is perception, not control: nothing in the sky moves because the user sees it, and a craft turning without warning can close a line. Reading a crowded sky for long is draining and the picture narrows as the user tires; it does not see through weather or structure.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Spatial line and route perception",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "characterLevel",
-        "amount": 12
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 364
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

@@ -1,51 +1,60 @@
 {
   "Caelthorn": {
-    "name": "Caelthorn",
-    "description": "Korrvane district House. The rule-edge manipulators — always technically within the rules and universally mistrusted. Caelthorn understands law, procedure and boundaries better than anyone, and uses that understanding to gain every possible advantage.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Intellect, +5 Law.",
-    "traitNarrativeEffects": "House Caelthorn formative training emphasises legal knowledge, procedural awareness and precise wording. The character knows rules, finds loopholes and operates at the edge of what is permitted. Present situations involving contracts, disputes and moments where knowing the rules better than your opponent is the real weapon. Explicit alternatives: intellect; Contracting => [Creator culture] Caelthorn / intellect / K138; intellect; Etiquette => [Creator culture] Caelthorn / intellect / K036; awareness; Law => [Creator culture] Caelthorn / awareness / K122; awareness; Contracting => [Creator culture] Caelthorn / awareness / K138; awareness; Etiquette => [Creator culture] Caelthorn / awareness / K036. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "resolve",
-        "modifier": 1
+    "id": "Caelthorn",
+    "components": {
+      "Trait": {
+        "name": "Caelthorn",
+        "description": "Korrvane district House. The rule-edge manipulators — always technically within the rules and universally mistrusted. Caelthorn understands law, procedure and boundaries better than anyone, and uses that understanding to gain every possible advantage.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Intellect, +5 Law.",
+        "traitNarrativeEffects": "House Caelthorn formative training emphasises legal knowledge, procedural awareness and precise wording. The character knows rules, finds loopholes and operates at the edge of what is permitted. Present situations involving contracts, disputes and moments where knowing the rules better than your opponent is the real weapon. Explicit alternatives: intellect; Contracting => [Creator culture] Caelthorn / intellect / K138; intellect; Etiquette => [Creator culture] Caelthorn / intellect / K036; awareness; Law => [Creator culture] Caelthorn / awareness / K122; awareness; Contracting => [Creator culture] Caelthorn / awareness / K138; awareness; Etiquette => [Creator culture] Caelthorn / awareness / K036. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "resolve",
+            "modifier": 1
+          },
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Law",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "intellect",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 680
       }
-    ],
-    "skills": [
-      {
-        "skill": "Law",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

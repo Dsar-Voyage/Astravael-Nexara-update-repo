@@ -1,31 +1,40 @@
 {
   "Common blade fundamentals": {
-    "name": "Common blade fundamentals",
-    "description": "trained technique with a familiar edged weapon. You can maintain distance, execute controlled exchanges and defend yourself with a blade you know.\n\nAvailable to all species with actual instruction. No named House tradition is granted. ⚔️ Starting action: Measured Blade Exchange. 🎯 Skills: Swordsmanship +15, Dodging +10. 🎒 Starts with: Ordinary personal blade.",
-    "traitNarrativeEffects": "Actual prior training in common blade fundamentals. The character can fight with a familiar blade — maintaining distance, timing exchanges and defending against incoming attacks. Their technique is functional and disciplined but lacks the distinctive style of a House tradition. They need their actual weapon in hand; an unfamiliar blade of different weight or balance degrades their performance.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Swordsmanship",
-        "modifier": 15
+    "id": "Common blade fundamentals",
+    "components": {
+      "Trait": {
+        "name": "Common blade fundamentals",
+        "description": "trained technique with a familiar edged weapon. You can maintain distance, execute controlled exchanges and defend yourself with a blade you know.\n\nAvailable to all species with actual instruction. No named House tradition is granted. ⚔️ Starting action: Measured Blade Exchange. 🎯 Skills: Swordsmanship +15, Dodging +10. 🎒 Starts with: Ordinary personal blade.",
+        "traitNarrativeEffects": "Actual prior training in common blade fundamentals. The character can fight with a familiar blade — maintaining distance, timing exchanges and defending against incoming attacks. Their technique is functional and disciplined but lacks the distinctive style of a House tradition. They need their actual weapon in hand; an unfamiliar blade of different weight or balance degrades their performance.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Swordsmanship",
+            "modifier": 15
+          },
+          {
+            "skill": "Dodging",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Measured Blade Exchange"
+        ],
+        "startingItems": [
+          {
+            "item": "Ordinary personal blade",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Dodging",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 839
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Measured Blade Exchange"
-    ],
-    "startingItems": [
-      {
-        "item": "Ordinary personal blade",
-        "quantity": 1
-      }
-    ],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

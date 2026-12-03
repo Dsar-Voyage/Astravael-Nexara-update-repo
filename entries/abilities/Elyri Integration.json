@@ -1,24 +1,33 @@
 {
   "Elyri Integration": {
-    "name": "Elyri Integration",
-    "description": "Full resonant integration with the local field within Elyri biological limits. The environment’s resonant structure becomes an extension of practised awareness—changes register immediately, and deliberate resonant influence becomes precise. Sustained use demands proportional recovery.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Elyri",
-        "amount": 1
+    "id": "Elyri Integration",
+    "components": {
+      "Ability": {
+        "name": "Elyri Integration",
+        "description": "Full resonant integration with the local field within Elyri biological limits. The environment’s resonant structure becomes an extension of practised awareness—changes register immediately, and deliberate resonant influence becomes precise. Sustained use demands proportional recovery.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "qZBV7Nph",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 202
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

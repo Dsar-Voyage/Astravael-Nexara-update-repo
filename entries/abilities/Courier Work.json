@@ -1,15 +1,24 @@
 {
   "Courier Work": {
-    "name": "Courier Work",
-    "description": "Move messages, parcels and small cargo across a district or a route on time: know the handoffs, the transport that actually runs, the door that opens fastest on each street. Reliability is the product, not speed; a route never run is a guess, and a courier carries what fits in two hands.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Route Coordination",
-        "amount": 15
+    "id": "Courier Work",
+    "components": {
+      "Ability": {
+        "name": "Courier Work",
+        "description": "Move messages, parcels and small cargo across a district or a route on time: know the handoffs, the transport that actually runs, the door that opens fastest on each street. Reliability is the product, not speed; a route never run is a guess, and a courier carries what fits in two hands.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Route Coordination",
+            "amount": 15
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 672
       }
-    ]
+    }
   }
 }

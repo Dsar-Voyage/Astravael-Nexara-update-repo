@@ -1,51 +1,60 @@
 {
   "Ren": {
-    "name": "Ren",
-    "description": "a widespread minor House with little collective prestige, found across multiple Nexaran cities. Members can become locally important through profession and personal choices, but the lineage itself carries no established power.\n\nNo invented collective vocation. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Charisma, +5 Inspection.",
-    "traitNarrativeEffects": "House Ren formative background means growing up in an unremarkable but widespread lineage. The character has no family prestige to leverage but also no family baggage to carry. Present situations where personal merit matters more than name recognition, and where being from everywhere and nowhere is an advantage. Explicit alternatives: charisma; Hospitality => [Creator culture] Ren / charisma / K043; charisma; Administration => [Creator culture] Ren / charisma / K131; intellect; Inspection => [Creator culture] Ren / intellect / K077; intellect; Hospitality => [Creator culture] Ren / intellect / K043; intellect; Administration => [Creator culture] Ren / intellect / K131. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "awareness",
-        "modifier": 1
+    "id": "Ren",
+    "components": {
+      "Trait": {
+        "name": "Ren",
+        "description": "a widespread minor House with little collective prestige, found across multiple Nexaran cities. Members can become locally important through profession and personal choices, but the lineage itself carries no established power.\n\nNo invented collective vocation. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Charisma, +5 Inspection.",
+        "traitNarrativeEffects": "House Ren formative background means growing up in an unremarkable but widespread lineage. The character has no family prestige to leverage but also no family baggage to carry. Present situations where personal merit matters more than name recognition, and where being from everywhere and nowhere is an advantage. Explicit alternatives: charisma; Hospitality => [Creator culture] Ren / charisma / K043; charisma; Administration => [Creator culture] Ren / charisma / K131; intellect; Inspection => [Creator culture] Ren / intellect / K077; intellect; Hospitality => [Creator culture] Ren / intellect / K043; intellect; Administration => [Creator culture] Ren / intellect / K131. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          },
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Inspection",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "charisma",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 695
       }
-    ],
-    "skills": [
-      {
-        "skill": "Inspection",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

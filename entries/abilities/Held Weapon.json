@@ -1,24 +1,33 @@
 {
   "Held Weapon": {
-    "name": "Held Weapon",
-    "description": "Hold a weapon or a strike ready on a live target through a prolonged standoff without firing or striking early, and release only on your own decision.\n\nThe new outcome is a standoff that does not end by your nerves. Fatigue is real over a long hold, and a target who moves first is not stopped by your patience. It does not hold anyone else's hand; if others fire, they fire.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Held Weapon",
+    "components": {
+      "Ability": {
+        "name": "Held Weapon",
+        "description": "Hold a weapon or a strike ready on a live target through a prolonged standoff without firing or striking early, and release only on your own decision.\n\nThe new outcome is a standoff that does not end by your nerves. Fatigue is real over a long hold, and a target who moves first is not stopped by your patience. It does not hold anyone else's hand; if others fire, they fire.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Concentration",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Restraint Under Provocation",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Concentration",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Restraint Under Provocation",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 624
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

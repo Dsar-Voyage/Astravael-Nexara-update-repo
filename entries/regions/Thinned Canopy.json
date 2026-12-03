@@ -1,28 +1,36 @@
 {
   "Thinned Canopy": {
-    "x": 4,
-    "y": -6,
-    "name": "Thinned Canopy",
-    "basicInfo": "[Transit · Low] Thinned forest gives way here to worked ground and hard surfaces, the canopy standing only in patches between cleared lots and made-up tracks. The pale growth that lights the rest of this forest survives in the shaded margins and nowhere else, so dusk comes down darker than it does further south. Outcrop Maze stands close enough east that its lights carry over the remaining trees, and a flier crossing the cell has open sightlines most of the way. Verdant Coast lies north and west, near enough that salt reaches the cleared lots on a steady wind. The made tracks are surfaced coarse and cambered, so they stay usable where the turned ground between them does not.\n\nCover at Thinned Canopy is total below the canopy and useless above it. The canopy gives no landing; the clearings decide the route.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Thinned Canopy",
+    "components": {
+      "Region": {
+        "x": 4,
+        "y": -6,
+        "name": "Thinned Canopy",
+        "basicInfo": "[Transit · Low] Thinned forest gives way here to worked ground and hard surfaces, the canopy standing only in patches between cleared lots and made-up tracks. The pale growth that lights the rest of this forest survives in the shaded margins and nowhere else, so dusk comes down darker than it does further south. Outcrop Maze stands close enough east that its lights carry over the remaining trees, and a flier crossing the cell has open sightlines most of the way. Verdant Coast lies north and west, near enough that salt reaches the cleared lots on a steady wind. The made tracks are surfaced coarse and cambered, so they stay usable where the turned ground between them does not.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/57e8d7ac-85fd-4f2a-8e54-41b3eae25baa.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b24092b-7cd9-4322-a7ea-b4bf9166c1fb.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Cover at Thinned Canopy is total below the canopy and useless above it. The canopy gives no landing; the clearings decide the route.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 370
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

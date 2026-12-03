@@ -1,15 +1,24 @@
 {
   "Surveying measure chain": {
-    "name": "Surveying measure chain",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "🟢 Uncommon · A calibrated measuring chain, sighting poles, a clinometer, and a recording slate for land survey and boundary verification. Covers distance, elevation, and angle measurement in field conditions. Official survey records require registered surveyor attestation. [ Standard | Uncommon | Corsair trade goods ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Surveying",
-        "value": 1
+    "id": "Surveying measure chain",
+    "components": {
+      "ItemDefinition": {
+        "name": "Surveying measure chain",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "🟢 Uncommon · A calibrated measuring chain, sighting poles, a clinometer, and a recording slate for land survey and boundary verification. Covers distance, elevation, and angle measurement in field conditions. Official survey records require registered surveyor attestation. [ Standard | Uncommon | Corsair trade goods ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Surveying",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 292
       }
-    ]
+    }
   }
 }

@@ -1,33 +1,41 @@
 {
   "The Bronze Tiers": {
-    "x": 6,
-    "y": -5,
-    "name": "The Bronze Tiers",
-    "basicInfo": "[Lv 3-69 · Moderate] Aevon, Orvantis and Vorreth quarters stack down the cliff in bronze-black tiers, each platform hung under the shadow of the one above and joined by suspended bridges that shift in the wind. Building is looser here than deeper in the city, bare rock showing between terraces, the decking laid in storm-metal panels bolted over stone with the seams left plain. Sea lies off the northern lip, green coast country off the east. Sound arrives in layers: wind across the open gaps, bridge cable humming under load, voices carrying down from the tier above rather than along the same level. Part of Korrvane.\n\nThree houses on one cliff are each arguing with their own history. Each house fields a competitor this week, and the seeding language is already under Caelthorn challenge.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Bronze Tiers",
+    "components": {
+      "Region": {
+        "x": 6,
+        "y": -5,
+        "name": "The Bronze Tiers",
+        "basicInfo": "[Lv 3-69 · Moderate] Aevon, Orvantis and Vorreth quarters stack down the cliff in bronze-black tiers, each platform hung under the shadow of the one above and joined by suspended bridges that shift in the wind. Building is looser here than deeper in the city, bare rock showing between terraces, the decking laid in storm-metal panels bolted over stone with the seams left plain. Sea lies off the northern lip, green coast country off the east. Sound arrives in layers: wind across the open gaps, bridge cable humming under load, voices carrying down from the tier above rather than along the same level. Part of Korrvane.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/362678f3-b854-44a5-8260-2b62df9654ae.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0eb79de0-0345-4719-bbc6-c14eff5267ec.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 69
+        },
+        "factions": [
+          "House Genesis",
+          "House Orvantis",
+          "House Aevon",
+          "House Vorreth"
+        ],
+        "hiddenInfo": "Three houses on one cliff are each arguing with their own history. Orvantis has stayed physically steady while its standing shifted and has not decided whether continuity is foundation or burden: Sophira trains against a standard of dignified defeat she rejects, Hannovar watches from the balcony instead of competing, Hasdrovex decides policy over a corner table, and Vaelris keeps a connection with Sophavel Caelthorn that neither family would endorse. Yadira Aevon knows courier cuts that officially do not exist, and every lane-obstruction investigation asks whether Aevon routes are safe for those flying beneath. Vorreth's Bomivex keeps a record wall that contradicts the civic archives, and Magovar's platform stands empty often enough to be a subject. Each house fields a competitor this week, and the seeding language is already under Caelthorn challenge.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 77
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 69
-    },
-    "factions": [
-      "House Genesis",
-      "House Orvantis",
-      "House Aevon",
-      "House Vorreth"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

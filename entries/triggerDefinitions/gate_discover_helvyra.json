@@ -1,43 +1,52 @@
 {
   "gate_discover_helvyra": {
-    "name": "gate_discover_helvyra",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Helvyra Lunar Gate Hub"
+    "id": "gate_discover_helvyra",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gate_discover_helvyra",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Helvyra Lunar Gate Hub"
+          },
+          {
+            "type": "read-number",
+            "operator": "equals",
+            "value": 0,
+            "key": "gate.helvyra"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Helvyra Lunar Gate Hub",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "gate.helvyra",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "The player has discovered Helvyra Lunar Gate Hub in Helvyra. Helvyra's Lunar Gate Hub — the terminus on the highest ring above the terraces, open to sky with gate frames set around its inner face. Gates move travelers; the Waypoints below move the economy. Helvyra's trade network extends its reach through both. This gate is now available as a fast travel point."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.gate_discover_helvyra",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.gate_discover_helvyra",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 378
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Helvyra Lunar Gate Hub",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "write-number",
-        "key": "gate.helvyra",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The player has discovered Helvyra Lunar Gate Hub in Helvyra. Helvyra's Lunar Gate Hub — the terminus on the highest ring above the terraces, open to sky with gate frames set around its inner face. Gates move travelers; the Waypoints below move the economy. Helvyra's trade network extends its reach through both. This gate is now available as a fast travel point."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.gate_discover_helvyra",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Pressure Dominion": {
-    "name": "Pressure Dominion",
-    "description": "Generate and direct shearing pressure forces with enough control to cut, separate, or deflect at range. The forces are real and dangerous—collateral control requires full attention.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Pressure shearing",
-        "amount": 1
+    "id": "Pressure Dominion",
+    "components": {
+      "Ability": {
+        "name": "Pressure Dominion",
+        "description": "Generate and direct shearing pressure forces with enough control to cut, separate, or deflect at range. The forces are real and dangerous—collateral control requires full attention.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pressure shearing",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 217
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

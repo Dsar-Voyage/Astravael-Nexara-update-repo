@@ -1,29 +1,38 @@
 {
   "Redcourt Chase": {
-    "name": "Redcourt Chase",
-    "description": "Pursue a fleeing opponent in the Veltrax Redcourt tradition across obstacles and changes of level at a pace that closes the gap, and arrive with breath and guard intact.\n\nThis is the protected House tradition and may be named as such. It is a pursuit within your own running and climbing; flight, a vehicle or a door that locks behind them escapes it. A pursuit that turns is a fight, and the Redcourt does not make you stronger in it, only ready. It does not force the opponent's choices and it stays mindful of bystanders in the way.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Redcourt Chase",
+    "components": {
+      "Ability": {
+        "name": "Redcourt Chase",
+        "description": "Pursue a fleeing opponent in the Veltrax Redcourt tradition across obstacles and changes of level at a pace that closes the gap, and arrive with breath and guard intact.\n\nThis is the protected House tradition and may be named as such. It is a pursuit within your own running and climbing; flight, a vehicle or a door that locks behind them escapes it. A pursuit that turns is a fight, and the Redcourt does not make you stronger in it, only ready. It does not force the opponent's choices and it stays mindful of bystanders in the way.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Veltrax pursuit blade practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Adaptive Engagement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Veltrax pursuit blade practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Adaptive Engagement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 597
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

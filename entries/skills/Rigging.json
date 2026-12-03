@@ -1,9 +1,18 @@
 {
   "Rigging": {
-    "name": "Rigging",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: securing and balancing a load through appropriate attachment arrangements, knots and anchors. Not: the physical moving of cargo, which is Freight Handling. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Rigging",
+    "components": {
+      "Skill": {
+        "name": "Rigging",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: securing and balancing a load through appropriate attachment arrangements, knots and anchors. Not: the physical moving of cargo, which is Freight Handling. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 137
+      }
+    }
   }
 }

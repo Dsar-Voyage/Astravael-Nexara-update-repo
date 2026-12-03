@@ -1,30 +1,38 @@
 {
   "The Cooling Terrace": {
-    "x": 14,
-    "y": -14,
-    "name": "The Cooling Terrace",
-    "basicInfo": "[Lv 22-28 · Low] Ignivex Lunar Gate stands on this ground as a plated structure with cleared approaches and painted flight markers on the stone around it. The Cooling Steps descend nearby in broad terraces of canal and shaded court, water running in cut channels from step to step. Air over the steps is cool and damp against the dry heat of the surrounding streets. The approach stone is swept flat and painted in worn lines, while the step terraces are dressed and slightly dished so the water keeps to its channels. Sound at the gate is plated and hollow; at the steps it is water. Part of Ignivex.\n\nThe Ignivex Lunar Gate reaches Relstaris and Dustfall only, which gives both an outsized place in Ignivex logistics, and under standing Dravon pressure the watch rooms treat who arrives, who departs and who meets them as intelligence. The gate is not the only way in or out of Ignivex, which is why the watch rooms are never satisfied, and the next casualty count will be argued before it is finished.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Cooling Terrace",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -14,
+        "name": "The Cooling Terrace",
+        "basicInfo": "[Lv 22-28 · Low] Ignivex Lunar Gate stands on this ground as a plated structure with cleared approaches and painted flight markers on the stone around it. The Cooling Steps descend nearby in broad terraces of canal and shaded court, water running in cut channels from step to step. Air over the steps is cool and damp against the dry heat of the surrounding streets. The approach stone is swept flat and painted in worn lines, while the step terraces are dressed and slightly dished so the water keeps to its channels. Sound at the gate is plated and hollow; at the steps it is water. Part of Ignivex.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66c798fd-4441-4a61-8533-1114cc1dd050.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/562c9637-229d-4a2a-83a4-6f83f9fcbbe9.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 22,
+          "max": 28
+        },
+        "factions": [
+          "House Volen"
+        ],
+        "hiddenInfo": "A gate with two destinations shapes a city's politics. The Ignivex Lunar Gate reaches Relstaris and Dustfall only, which gives both an outsized place in Ignivex logistics, and under standing Dravon pressure the watch rooms treat who arrives, who departs and who meets them as intelligence. Meravil Ash Hall connects here, so the surrender-leaning house has standing business at the one monitored point where people and information leave, and everyone including House Volen knows it. Down the Cooling Steps, Meravil record keepers move through the recovery terraces gathering the numbers that feed the surrender argument, so a conversation on the Quiet Terrace can be kindness or an intelligence visit or both. The gate is not the only way in or out of Ignivex, which is why the watch rooms are never satisfied, and the next casualty count will be argued before it is finished.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 219
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 22,
-      "max": 28
-    },
-    "factions": [
-      "House Volen"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

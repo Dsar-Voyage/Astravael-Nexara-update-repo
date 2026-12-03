@@ -1,24 +1,33 @@
 {
   "Room Map": {
-    "name": "Room Map",
-    "description": "In a gathering, identify who defers to whom, who is armed, who is afraid, and who is watching whom, from what is visible.\n\nThis reads what bodies and eyes show and nothing more; a room of trained faces gives less. It does not tell you why, does not reach through walls, and covers the room you are in at that moment.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Room Map",
+    "components": {
+      "Ability": {
+        "name": "Room Map",
+        "description": "In a gathering, identify who defers to whom, who is armed, who is afraid, and who is watching whom, from what is visible.\n\nThis reads what bodies and eyes show and nothing more; a room of trained faces gives less. It does not tell you why, does not reach through walls, and covers the room you are in at that moment.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Perception",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Social Perception",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Perception",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Social Perception",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 625
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

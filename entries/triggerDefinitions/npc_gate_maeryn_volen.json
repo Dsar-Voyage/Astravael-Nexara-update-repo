@@ -1,47 +1,56 @@
 {
   "npc_gate_maeryn_volen": {
-    "name": "npc_gate_maeryn_volen",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Crucible Yard"
+    "id": "npc_gate_maeryn_volen",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_maeryn_volen",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Crucible Yard"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_maeryn_volen",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.ignivex",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at The Crucible Yard where they could plausibly encounter Maeryn Volen — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Maeryn Volen",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Maeryn Volen of House Volen. Introduce them properly: appearance, manner, what makes them distinctive. Maeryn Volen treats the player as a stranger who has earned enough standing in Ignivex to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_maeryn_volen",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_maeryn_volen",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.ignivex",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at The Crucible Yard where they could plausibly encounter Maeryn Volen — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 246
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Maeryn Volen",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Maeryn Volen of House Volen. Introduce them properly: appearance, manner, what makes them distinctive. Maeryn Volen treats the player as a stranger who has earned enough standing in Ignivex to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_maeryn_volen",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

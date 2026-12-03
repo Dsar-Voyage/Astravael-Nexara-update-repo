@@ -1,35 +1,39 @@
 {
   "rhythm_relstaris_forum_session": {
-    "name": "rhythm_relstaris_forum_session",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "value": 1,
-        "operator": "greaterThanOrEqual"
+    "id": "rhythm_relstaris_forum_session",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rhythm_relstaris_forum_session",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "value": 1,
+            "operator": "greaterThanOrEqual"
+          },
+          {
+            "type": "story",
+            "query": "The player is near Forum Heights and notices political activity — delegates gathering, public debates, or civic proceedings"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "relstaris"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The Forum is in session. Delegates from the houses gather in Forum Heights, their entourages filling the public galleries. Today's agenda is displayed on the civic boards — trade regulations, military appropriations, or the eternal question of frontier settlement policy. The debates are public, the decisions less so."
+          }
+        ],
+        "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Academy Quarter|Corelight Crown|Forum Heights|Scrub-Thinned Rise|The Corelight Approach|The Deep Shade|The Grand Approach');if(!_rx.test(_r)){skip=true;}else{}"
       },
-      {
-        "type": "story",
-        "query": "The player is near Forum Heights and notices political activity — delegates gathering, public debates, or civic proceedings"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "relstaris"
+      "Template": {},
+      "Order": {
+        "order": 354
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The Forum is in session. Delegates from the houses gather in Forum Heights, their entourages filling the public galleries. Today's agenda is displayed on the civic boards — trade regulations, military appropriations, or the eternal question of frontier settlement policy. The debates are public, the decisions less so."
-      }
-    ],
-    "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Academy Quarter|Corelight Crown|Forum Heights|Scrub-Thinned Rise|The Corelight Approach|The Deep Shade|The Grand Approach');if(!_rx.test(_r)){skip=true;}else{}"
+    }
   }
 }

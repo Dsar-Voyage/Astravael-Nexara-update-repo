@@ -1,53 +1,62 @@
 {
   "quest_unlock_ignivex_heat_below_the_streets": {
-    "name": "quest_unlock_ignivex_heat_below_the_streets",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Geothermal Core Facilities"
+    "id": "quest_unlock_ignivex_heat_below_the_streets",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_ignivex_heat_below_the_streets",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Geothermal Core Facilities"
+          },
+          {
+            "type": "read-number",
+            "key": "city.ignivex",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Ignivex — Heat Below the Streets",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Tharen Volen",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "A pressure fault has actually opened in the Geothermal Core Facilities in play with a crew cut off, and Tharen Volen or Rava Caldris has enlisted the player."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At Tharen’s Overseer Station in Geothermal Core Facilities, Tharen Volen can offer this work during a direct conversation: Reach the cut-off crew and help Tharen Volen contain the fault, then record with him what the Sabotage Watch Point actually showed. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Ignivex — Heat Below the Streets"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.ignivex_heat_below_the_streets",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.ignivex_heat_below_the_streets'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.ignivex_heat_below_the_streets'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.ignivex_heat_below_the_streets',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.ignivex",
-        "operator": "greaterThanOrEqual",
-        "value": 15
-      },
-      {
-        "type": "quest-status",
-        "questId": "Ignivex — Heat Below the Streets",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "Tharen Volen",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "A pressure fault has actually opened in the Geothermal Core Facilities in play with a crew cut off, and Tharen Volen or Rava Caldris has enlisted the player."
+      "Template": {},
+      "Order": {
+        "order": 573
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At Tharen’s Overseer Station in Geothermal Core Facilities, Tharen Volen can offer this work during a direct conversation: Reach the cut-off crew and help Tharen Volen contain the fault, then record with him what the Sabotage Watch Point actually showed. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Ignivex — Heat Below the Streets"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.ignivex_heat_below_the_streets",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.ignivex_heat_below_the_streets'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.ignivex_heat_below_the_streets'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.ignivex_heat_below_the_streets',operator:'set',value:_d});}}}"
+    }
   }
 }

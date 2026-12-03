@@ -1,29 +1,38 @@
 {
   "Let Them Spend": {
-    "name": "Let Them Spend",
-    "description": "Absorb one opponent's committed attack sequence until they overextend, then answer once. It costs you every blow you absorb along the way.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Let Them Spend",
+    "components": {
+      "Ability": {
+        "name": "Let Them Spend",
+        "description": "Absorb one opponent's committed attack sequence until they overextend, then answer once. It costs you every blow you absorb along the way.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Caelthorn endurance stance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Concentration",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Caelthorn endurance stance",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Concentration",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 751
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

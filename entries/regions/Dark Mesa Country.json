@@ -1,28 +1,36 @@
 {
   "Dark Mesa Country": {
-    "x": 15,
-    "y": -16,
-    "name": "Dark Mesa Country",
-    "basicInfo": "[Transit · Moderate] Darker mesas crowd this part of the barrens, their sides sheer and their bases skirted with fallen rubble and blown sand. Between them the ground is stony rather than sandy. Mesa faces are streaked dark where water has run down them at some point. Wind funnels through the gaps and carries grit at face height. The rubble is angular and unstable, banked at the angle it fell at, while the stony ground between mesas is firm walking the whole way across. The gaps hold noise and throw it back off the walls.\n\nDark Mesa Country keeps vehicle tracks for weeks and footprints until the next wind. Wildlife is sparse, thirsty and occasionally dangerous.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Dark Mesa Country",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -16,
+        "name": "Dark Mesa Country",
+        "basicInfo": "[Transit · Moderate] Darker mesas crowd this part of the barrens, their sides sheer and their bases skirted with fallen rubble and blown sand. Between them the ground is stony rather than sandy. Mesa faces are streaked dark where water has run down them at some point. Wind funnels through the gaps and carries grit at face height. The rubble is angular and unstable, banked at the angle it fell at, while the stony ground between mesas is firm walking the whole way across. The gaps hold noise and throw it back off the walls.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f76726d-22f3-456c-8f19-fc197834f3ac.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b6a148a-6a55-4fd9-a90c-3a5048418f24.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Dark Mesa Country keeps vehicle tracks for weeks and footprints until the next wind. Wildlife is sparse, thirsty and occasionally dangerous.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 248
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

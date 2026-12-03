@@ -1,29 +1,38 @@
 {
   "People Behind You": {
-    "name": "People Behind You",
-    "description": "Fight a small group while keeping the civilians behind you out of their reach, choosing every shot and cut by where those people stand. It protects by position, not by magic; a threat you cannot see gets through.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "People Behind You",
+    "components": {
+      "Ability": {
+        "name": "People Behind You",
+        "description": "Fight a small group while keeping the civilians behind you out of their reach, choosing every shot and cut by where those people stand. It protects by position, not by magic; a threat you cannot see gets through.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Firearms",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Sol frontier kit practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Group Combat Awareness",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Firearms",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Sol frontier kit practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Group Combat Awareness",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 742
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

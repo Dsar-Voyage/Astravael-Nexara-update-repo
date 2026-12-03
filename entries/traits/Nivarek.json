@@ -1,51 +1,60 @@
 {
   "Nivarek": {
-    "name": "Nivarek",
-    "description": "Quilrath, Dravon's legal-memory House. Serves Dravon's classification and record system: loyalty records, family audits, oath enforcement and procedural authority. Nivarek makes obedience institutional and bureaucratic.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Presence, +1 Intellect, +5 Administration.",
-    "traitNarrativeEffects": "House Nivarek formative training emphasises institutional procedure, record authority and systematic classification. The character understands bureaucracy, knows how documentation creates power and is comfortable in hierarchical systems. Present situations involving institutional authority, classification systems and moments where paperwork is a weapon. Explicit alternatives: intellect; Law => [Creator culture] Nivarek / intellect / K122; intellect; Etiquette => [Creator culture] Nivarek / intellect / K036; resolve; Administration => [Creator culture] Nivarek / resolve / K131; resolve; Law => [Creator culture] Nivarek / resolve / K122; resolve; Etiquette => [Creator culture] Nivarek / resolve / K036. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "presence",
-        "modifier": 1
+    "id": "Nivarek",
+    "components": {
+      "Trait": {
+        "name": "Nivarek",
+        "description": "Quilrath, Dravon's legal-memory House. Serves Dravon's classification and record system: loyalty records, family audits, oath enforcement and procedural authority. Nivarek makes obedience institutional and bureaucratic.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Presence, +1 Intellect, +5 Administration.",
+        "traitNarrativeEffects": "House Nivarek formative training emphasises institutional procedure, record authority and systematic classification. The character understands bureaucracy, knows how documentation creates power and is comfortable in hierarchical systems. Present situations involving institutional authority, classification systems and moments where paperwork is a weapon. Explicit alternatives: intellect; Law => [Creator culture] Nivarek / intellect / K122; intellect; Etiquette => [Creator culture] Nivarek / intellect / K036; resolve; Administration => [Creator culture] Nivarek / resolve / K131; resolve; Law => [Creator culture] Nivarek / resolve / K122; resolve; Etiquette => [Creator culture] Nivarek / resolve / K036. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "presence",
+            "modifier": 1
+          },
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Administration",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "intellect",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 691
       }
-    ],
-    "skills": [
-      {
-        "skill": "Administration",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,4 +1,4 @@
-# aiInstructions: 18 entries (10.23)
+# aiInstructions: 18 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

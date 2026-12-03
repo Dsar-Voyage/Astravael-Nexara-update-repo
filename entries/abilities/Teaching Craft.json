@@ -1,15 +1,24 @@
 {
   "Teaching Craft": {
-    "name": "Teaching Craft",
-    "description": "Bring a student from not knowing to doing: sequence the lesson, find the misunderstanding under the wrong answer, adjust to the learner in front of you, notice hunger and fear before the work explains them. It changes what the student can do, not what they choose to; and a teacher's praise, once cheapened, stops working.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Teaching",
-        "amount": 20
+    "id": "Teaching Craft",
+    "components": {
+      "Ability": {
+        "name": "Teaching Craft",
+        "description": "Bring a student from not knowing to doing: sequence the lesson, find the misunderstanding under the wrong answer, adjust to the learner in front of you, notice hunger and fear before the work explains them. It changes what the student can do, not what they choose to; and a teacher's praise, once cheapened, stops working.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Teaching",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 676
       }
-    ]
+    }
   }
 }

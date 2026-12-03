@@ -1,29 +1,38 @@
 {
   "Guard Crusher": {
-    "name": "Guard Crusher",
-    "description": "Drive one heavy blow through an opponent's guard by force. It breaks a guard, not an armored body, and a dodge makes it a wasted swing.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Guard Crusher",
+    "components": {
+      "Ability": {
+        "name": "Guard Crusher",
+        "description": "Drive one heavy blow through an opponent's guard by force. It breaks a guard, not an armored body, and a dodge makes it a wasted swing.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Luxaryn / Vorreth power striking",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Blunt Weapons",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Luxaryn / Vorreth power striking",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Blunt Weapons",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 769
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

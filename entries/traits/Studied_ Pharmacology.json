@@ -1,22 +1,31 @@
 {
   "Studied: Pharmacology": {
-    "name": "Studied: Pharmacology",
-    "description": "Prior study of understanding medications — dosing, interactions, side effects, preparation, and selecting the right treatment for a condition.\n\nUseful for prescribing treatment, managing drug supplies, identifying poisoning, and understanding substance effects. Grants Pharmacology +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Pharmacology before the story begins — prior training in understanding medications — dosing, interactions, side effects, preparation, and selecting the right treatment for a condition. The +15 Pharmacology bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Pharmacology",
-        "modifier": 15
+    "id": "Studied: Pharmacology",
+    "components": {
+      "Trait": {
+        "name": "Studied: Pharmacology",
+        "description": "Prior study of understanding medications — dosing, interactions, side effects, preparation, and selecting the right treatment for a condition.\n\nUseful for prescribing treatment, managing drug supplies, identifying poisoning, and understanding substance effects. Grants Pharmacology +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Pharmacology before the story begins — prior training in understanding medications — dosing, interactions, side effects, preparation, and selecting the right treatment for a condition. The +15 Pharmacology bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Pharmacology",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1298
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

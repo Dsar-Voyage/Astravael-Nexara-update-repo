@@ -1,24 +1,33 @@
 {
   "Electromagnetic Sovereignty": {
-    "name": "Electromagnetic Sovereignty",
-    "description": "Perceive and redirect electromagnetic fields across the local area with enough range and precision to disable electronics, deflect energy, or create localised interference patterns. Sustained use produces visible strain.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Electromagnetic perception and redirection",
-        "amount": 1
+    "id": "Electromagnetic Sovereignty",
+    "components": {
+      "Ability": {
+        "name": "Electromagnetic Sovereignty",
+        "description": "Perceive and redirect electromagnetic fields across the local area with enough range and precision to disable electronics, deflect energy, or create localised interference patterns. Sustained use produces visible strain.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Electromagnetic perception and redirection",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 219
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

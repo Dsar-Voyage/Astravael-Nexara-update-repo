@@ -1,24 +1,33 @@
 {
   "Thermal Authority": {
-    "name": "Thermal Authority",
-    "description": "Map thermal signatures across an entire area in real time—body heat, residual warmth, cold spots, hidden fires, insulated compartments. Resolution degrades with distance and interference.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Thermal mapping and retention",
-        "amount": 1
+    "id": "Thermal Authority",
+    "components": {
+      "Ability": {
+        "name": "Thermal Authority",
+        "description": "Map thermal signatures across an entire area in real time—body heat, residual warmth, cold spots, hidden fires, insulated compartments. Resolution degrades with distance and interference.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Thermal mapping and retention",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 225
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

@@ -1,32 +1,41 @@
 {
   "Ravessa's Boarding Kit": {
-    "name": "Ravessa's Boarding Kit",
-    "skills": [],
-    "abilities": [],
-    "resources": [],
-    "attributes": [],
-    "excludedBy": [],
-    "unlockedBy": [],
-    "description": "A frontier host's working kit: an Emberseam Warmstack service set for the shared kitchen court, mending supplies for bedding that never stops tearing, small food tools, a hand-copied Frontier customs guide to hand new arrivals and a bag for market runs.",
-    "startingItems": [
-      {
-        "item": "Emberseam Warmstack",
-        "quantity": 1
+    "id": "Ravessa's Boarding Kit",
+    "components": {
+      "Trait": {
+        "name": "Ravessa's Boarding Kit",
+        "skills": [],
+        "abilities": [],
+        "resources": [],
+        "attributes": [],
+        "excludedBy": [],
+        "unlockedBy": [],
+        "description": "A frontier host's working kit: an Emberseam Warmstack service set for the shared kitchen court, mending supplies for bedding that never stops tearing, small food tools, a hand-copied Frontier customs guide to hand new arrivals and a bag for market runs.",
+        "startingItems": [
+          {
+            "item": "Emberseam Warmstack",
+            "quantity": 1
+          },
+          {
+            "item": "Mending supplies",
+            "quantity": 1
+          },
+          {
+            "item": "Small food-preparation tools",
+            "quantity": 1
+          },
+          {
+            "item": "Frontier customs guide",
+            "quantity": 1
+          }
+        ],
+        "traitNarrativeEffects": "Ravessa runs rooms that belong to the household, not to her. She can feed, mend, settle and read a guest's mood, and she keeps the ledger honestly. Nothing in the kit grants her authority over who stays; that is Avessa's call, and in Dustfall the customs guide matters more than any rule she could write.",
+        "requirements": []
       },
-      {
-        "item": "Mending supplies",
-        "quantity": 1
-      },
-      {
-        "item": "Small food-preparation tools",
-        "quantity": 1
-      },
-      {
-        "item": "Frontier customs guide",
-        "quantity": 1
+      "Template": {},
+      "Order": {
+        "order": 1757
       }
-    ],
-    "traitNarrativeEffects": "Ravessa runs rooms that belong to the household, not to her. She can feed, mend, settle and read a guest's mood, and she keeps the ledger honestly. Nothing in the kit grants her authority over who stays; that is Avessa's call, and in Dustfall the customs guide matters more than any rule she could write.",
-    "requirements": []
+    }
   }
 }

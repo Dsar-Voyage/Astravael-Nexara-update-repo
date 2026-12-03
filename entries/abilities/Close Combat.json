@@ -1,15 +1,24 @@
 {
   "Close Combat": {
-    "name": "Close Combat",
-    "description": "Fight at contact range with trained fundamentals: strikes, clinch, footwork, the plain doctrine of hurting the other person first and not stopping. Competent, not exceptional; it does not overcome a house-trained fighter, an affinity user at full expression, or a weapon it has no answer for, and it costs stamina fast.",
-    "bonus": 25,
-    "cooldown": 6,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 25
+    "id": "Close Combat",
+    "components": {
+      "Ability": {
+        "name": "Close Combat",
+        "description": "Fight at contact range with trained fundamentals: strikes, clinch, footwork, the plain doctrine of hurting the other person first and not stopping. Competent, not exceptional; it does not overcome a house-trained fighter, an affinity user at full expression, or a weapon it has no answer for, and it costs stamina fast.",
+        "bonus": 25,
+        "cooldown": 6,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 25
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 691
       }
-    ]
+    }
   }
 }

@@ -1,34 +1,43 @@
 {
   "Horizon Flare Call": {
-    "name": "Horizon Flare Call",
-    "description": "Invoke a prepared light working from a carried token to throw a single coded signal into the sky bright enough to be read from across a district or by craft in flight, or to drop a blinding sheet of light over an open area at will.\n\nInvocation fires the banked working instantly, even with the practitioner wounded or mid-fall, because the cost was paid at making; each token holds one call and is spent. The signal's duration and pattern are set at the moment of use rather than at inscription. The flare does not aim, burn or hide the sender, and in a thin field its reach collapses to a rooftop's worth. No token, no call.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Horizon Flare Call",
+    "components": {
+      "Ability": {
+        "name": "Horizon Flare Call",
+        "description": "Invoke a prepared light working from a carried token to throw a single coded signal into the sky bright enough to be read from across a district or by craft in flight, or to drop a blinding sheet of light over an open area at will.\n\nInvocation fires the banked working instantly, even with the practitioner wounded or mid-fall, because the cost was paid at making; each token holds one call and is spent. The signal's duration and pattern are set at the moment of use rather than at inscription. The flare does not aim, burn or hide the sender, and in a thin field its reach collapses to a rooftop's worth. No token, no call.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Lightcraft",
+            "amount": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Invocation",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Working Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Lightcraft",
-        "amount": 30
-      },
-      {
-        "type": "skill",
-        "variable": "Invocation",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Working Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 489
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

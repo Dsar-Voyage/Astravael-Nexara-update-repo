@@ -1,20 +1,29 @@
 {
   "Genesis heavy pistol": {
-    "name": "Genesis heavy pistol",
-    "description": "🔵 Rare · A high-output sidearm from the Genesis and Orvantis tradition — built heavier, kicks harder, and puts more energy into each shot than standard sidearms. Wrist strength is not optional. Damage type: energy (wounds Starians). [ Reinforced | Named-maker | House Genesis ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 24
+    "id": "Genesis heavy pistol",
+    "components": {
+      "ItemDefinition": {
+        "name": "Genesis heavy pistol",
+        "description": "🔵 Rare · A high-output sidearm from the Genesis and Orvantis tradition — built heavier, kicks harder, and puts more energy into each shot than standard sidearms. Wrist strength is not optional. Damage type: energy (wounds Starians). [ Reinforced | Named-maker | House Genesis ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 24
+          },
+          {
+            "type": "attribute",
+            "variable": "strength",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "strength",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 160
       }
-    ]
+    }
   }
 }

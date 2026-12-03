@@ -1,9 +1,18 @@
 {
   "Diplomacy": {
-    "name": "Diplomacy",
-    "attribute": "charisma",
-    "type": "social",
-    "description": "Covers: negotiating relations between parties with distinct interests and actual authority, framing terms both can carry home. Not: helping two willing parties settle a specific dispute, which is Mediation. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Diplomacy",
+    "components": {
+      "Skill": {
+        "name": "Diplomacy",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Covers: negotiating relations between parties with distinct interests and actual authority, framing terms both can carry home. Not: helping two willing parties settle a specific dispute, which is Mediation. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
   }
 }

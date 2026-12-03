@@ -1,25 +1,20 @@
 {
   "Sand Flat Waystation": {
-    "name": "Sand Flat Waystation",
-    "region": "Broad Sand Flats",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 18,
-    "y": -18,
-    "basicInfo": "A Corsair-maintained waystation on the broad sand flats south of the Ignivex approaches, marking a route junction where the southern corridor meets the desert crossing toward the coastal settlements. Water, shade, and a charging point for drones and equipment. The waystation is open to all corridor traffic but Corsair keeps the water supply and takes a use fee.",
-    "hiddenInfo": "The waystation's water comes from a buried pipeline tapped off the Ignivex geothermal system — House Volen knows about it and permits it because Corsair route crews maintain the section of desert road that Volen's own patrols refuse to walk. The Bent Halo uses the waystation as a handoff point for refugee movement, paying Corsair's fee without questions. A Dustrunner pack has learned the waystation's resupply schedule and raids the water cache on the nights between deliveries.",
-    "areas": {
-      "Waystation Yard": {
-        "description": "A cleared area of compacted sand around a prefab shelter and a water tank on a raised platform. A Corsair route marker — a painted post with distance plates — stands at the yard centre. A charging point for drones and equipment hums on a solar-thermal unit. The yard is swept clean but Dustrunner tracks cross it from the northeast, and the water tank's drain valve has been chewed.",
-        "paths": [
-          "Water Cache",
-          "Desert Overlook",
-          "Junction Marker"
-        ],
+    "id": "Sand Flat Waystation",
+    "components": {
+      "Location": {
+        "name": "Sand Flat Waystation",
+        "region": "Broad Sand Flats",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 18,
+        "y": -18,
+        "basicInfo": "A Corsair-maintained waystation stands on the broad sand flats south of the Ignivex approaches, marking a route junction where the southern corridor meets the desert crossing toward the coastal settlements. It provides water, shade, and a charging point for drones and equipment. The waystation remains open to all corridor traffic, though Corsair controls the water supply and collects a standard use fee from travelers passing through.",
+        "hiddenInfo": "The waystation's water comes from a buried pipeline tapped directly off the Ignivex geothermal system. House Volen knows about the tap and permits it because Corsair route crews maintain the section of desert road that Volen's own patrols refuse to walk. Meanwhile, The Bent Halo uses the waystation as a regular handoff point for refugee movement, paying Corsair's use fee without questions. A Dustrunner pack that has learned the waystation's resupply schedule raids the water cache on the nights between deliveries.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a9740fbf-fbb0-4874-bc0a-7f5656e0d65e.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f8eaaaf-7129-4d6f-b46c-21db1e1b505c.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,75 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Waystation Yard": true,
+          "Water Cache": true,
+          "Desert Overlook": true,
+          "Junction Marker": true
         }
       },
-      "Water Cache": {
-        "description": "A buried cistern accessed through a locked hatch behind the shelter, fed by a pipeline from the Ignivex geothermal system. The hatch shows tool marks from unauthorized access — both Dustrunner claw damage and pry marks from something with hands. Water level is low. A Corsair maintenance log on the wall records deliveries and discrepancies. The last entry notes 'cache short again — tracks NE'.",
-        "paths": [
-          "Waystation Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/21a1896b-e7dc-448e-a8a8-b49509b87338.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Desert Overlook": {
-        "description": "A low rise of weathered dark rock behind the waystation, giving a view across the sand flats in all directions. The southern corridor is visible as a dark line heading toward the coast. The Ignivex wall routes are a distant dark line to the north. At night, Ignivex's forge-glow lights the northern horizon orange. Desert wind carries fine sand that stings exposed skin.",
-        "paths": [
-          "Waystation Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/200f390e-a8ad-43b8-ad54-62d0b49cc66c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Junction Marker": {
-        "description": "The route junction itself — a post with directional plates pointing toward Ignivex (north), the coastal settlements (south-west), and the Dustfall corridor (east). The sand around the junction is churned with vehicle and foot traffic. Corsair route signs give distances, hazard warnings, and water availability. A Bent Halo signal mark — a tilted circle scratched into the post's base — is visible only if you know to look.",
-        "paths": [
-          "Waystation Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb4fae59-fc51-4e6f-8cef-7536483ca934.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 153
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/acccbeb0-c207-439a-a156-e873dfdc8245.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

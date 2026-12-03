@@ -1,28 +1,36 @@
 {
   "Salt-Bitten Shore": {
-    "x": 9,
-    "y": -9,
-    "name": "Salt-Bitten Shore",
-    "basicInfo": "[Transit · Low] Low shore, more water than land, with a thin strip of rock and salt-bitten green holding the western edge against a swell that arrives steadily and without much force. Light comes off the surface hard through the middle of the day. A flier can put down on the strip, but it narrows and widens without warning and offers no cover once the wind rises. Behind the strip the ground rises into Luminous Forest, and the brighter water of Radiant Strait lies north and east of the swell running here. Close in, the sea passes over a pale bottom and reads green rather than blue for a short way out from the rock.\n\nFliers use Salt-Bitten Shore as a coast mark; walkers find the going slow and the shelter poor. The route inland is whatever the rock allows.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Salt-Bitten Shore",
+    "components": {
+      "Region": {
+        "x": 9,
+        "y": -9,
+        "name": "Salt-Bitten Shore",
+        "basicInfo": "[Transit · Low] Low shore, more water than land, with a thin strip of rock and salt-bitten green holding the western edge against a swell that arrives steadily and without much force. Light comes off the surface hard through the middle of the day. A flier can put down on the strip, but it narrows and widens without warning and offers no cover once the wind rises. Behind the strip the ground rises into Luminous Forest, and the brighter water of Radiant Strait lies north and east of the swell running here. Close in, the sea passes over a pale bottom and reads green rather than blue for a short way out from the rock.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/133b5f02-bc93-41a1-9224-fc75a6d3c571.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2195824b-e1c2-40aa-b109-41848c3f2bf0.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Fliers use Salt-Bitten Shore as a coast mark; walkers find the going slow and the shelter poor. The route inland is whatever the rock allows.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 129
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

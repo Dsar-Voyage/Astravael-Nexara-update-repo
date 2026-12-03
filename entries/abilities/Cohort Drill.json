@@ -1,24 +1,33 @@
 {
   "Cohort Drill": {
-    "name": "Cohort Drill",
-    "description": "Train a willing group over days into one shared procedure, an evacuation, a search pattern, a handling routine, so that they carry it out together reliably later without you present.\n\nThe new outcome is a coordinated group action that exists after the training ends. It takes real time and repeated sessions, the participants must want it, and a procedure is not a skill: they can run the drill, not improvise beyond it. Roughly a squad or a class at a time. Nothing they learn exceeds what you know.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Cohort Drill",
+    "components": {
+      "Ability": {
+        "name": "Cohort Drill",
+        "description": "Train a willing group over days into one shared procedure, an evacuation, a search pattern, a handling routine, so that they carry it out together reliably later without you present.\n\nThe new outcome is a coordinated group action that exists after the training ends. It takes real time and repeated sessions, the participants must want it, and a procedure is not a skill: they can run the drill, not improvise beyond it. Roughly a squad or a class at a time. Nothing they learn exceeds what you know.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Teaching",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Mentorship Practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Teaching",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Mentorship Practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 608
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "Greystone Margin": {
-    "x": 2,
-    "y": -8,
-    "name": "Greystone Margin",
-    "basicInfo": "[Transit · Low] Grey rock carries the landward margin, stepped and wet, the swell filling and draining the gaps in it with every set. Most of what lies in view is still water, bright and open. Salt has stripped the stone of everything but the toughest low growth, and the flat tops of the steps are the only reliable place to set down along this stretch. Open Ocean runs west without anything on it, and inland east the ground carries the cover of Luminous Forest. The steps are not of a height with one another, so a walker working up off the water takes them in an uneven scramble and then finds level going above.\n\nWhere Greystone Margin meets the water there is stone to stand on and little else; landings are possible and rarely worth it. A stranded hull or a lost load washes up here before anyone reports it missing.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Greystone Margin",
+    "components": {
+      "Region": {
+        "x": 2,
+        "y": -8,
+        "name": "Greystone Margin",
+        "basicInfo": "[Transit · Low] Grey rock carries the landward margin, stepped and wet, the swell filling and draining the gaps in it with every set. Most of what lies in view is still water, bright and open. Salt has stripped the stone of everything but the toughest low growth, and the flat tops of the steps are the only reliable place to set down along this stretch. Open Ocean runs west without anything on it, and inland east the ground carries the cover of Luminous Forest. The steps are not of a height with one another, so a walker working up off the water takes them in an uneven scramble and then finds level going above.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/706cbec4-1b6b-4553-9192-d299848c8ada.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/30f3583f-c1a5-4fe4-a103-67d54184a92a.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Where Greystone Margin meets the water there is stone to stand on and little else; landings are possible and rarely worth it. A stranded hull or a lost load washes up here before anyone reports it missing.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 114
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

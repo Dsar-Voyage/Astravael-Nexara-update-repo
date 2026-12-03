@@ -1,39 +1,48 @@
 {
   "Carried Frame": {
-    "name": "Carried Frame",
-    "description": "Anchor several objects or people to your own moving body as their reference frame, so that a wounded companion, a load or a strung set of equipment stays fixed relative to you as you fly or run, without hands or straps.\n\nEverything carried still has its own mass, and every anchored body draws on your strength and attention together; sharp manoeuvres, a hit or a lapse in concentration lets one or more of them slip. The frame does not protect what it carries from impact, weather or fire, and it cannot hold an unwilling, struggling person.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Carried Frame",
+    "components": {
+      "Ability": {
+        "name": "Carried Frame",
+        "description": "Anchor several objects or people to your own moving body as their reference frame, so that a wounded companion, a load or a strung set of equipment stays fixed relative to you as you fly or run, without hands or straps.\n\nEverything carried still has its own mass, and every anchored body draws on your strength and attention together; sharp manoeuvres, a hit or a lapse in concentration lets one or more of them slip. The frame does not protect what it carries from impact, weather or fire, and it cannot hold an unwilling, struggling person.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Spatial anchoring",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Spatial anchoring",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 300
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

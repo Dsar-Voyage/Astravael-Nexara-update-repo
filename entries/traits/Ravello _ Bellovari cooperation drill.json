@@ -1,29 +1,38 @@
 {
   "Ravello / Bellovari cooperation drill": {
-    "name": "Ravello / Bellovari cooperation drill",
-    "description": "⚔️ A cooperative drill from the archive and market houses: fighting in pairs and small groups, clearing crowds and getting everyone home.\n\nRequires Starian + Ravello or Bellovari background. ⚔️ Starting action: Partner Cover. 🎯 Skills: Tactics +15, Escorting +10.",
-    "traitNarrativeEffects": "Actual prior training in the Ravello / Bellovari cooperation drill. The character fights with other people, never alone: covering a partner, calling and answering, clearing a crowd and keeping a group together. It depends on real, willing partners; alone it is ordinary.",
-    "unlockedBy": [
-      "Ravello",
-      "Bellovari"
-    ],
-    "excludedBy": [],
-    "requirements": [],
-    "abilities": [
-      "Partner Cover"
-    ],
-    "attributes": [],
-    "resources": [],
-    "skills": [
-      {
-        "skill": "Tactics",
-        "modifier": 15
+    "id": "Ravello / Bellovari cooperation drill",
+    "components": {
+      "Trait": {
+        "name": "Ravello / Bellovari cooperation drill",
+        "description": "⚔️ A cooperative drill from the archive and market houses: fighting in pairs and small groups, clearing crowds and getting everyone home.\n\nRequires Starian + Ravello or Bellovari background. ⚔️ Starting action: Partner Cover. 🎯 Skills: Tactics +15, Escorting +10.",
+        "traitNarrativeEffects": "Actual prior training in the Ravello / Bellovari cooperation drill. The character fights with other people, never alone: covering a partner, calling and answering, clearing a crowd and keeping a group together. It depends on real, willing partners; alone it is ordinary.",
+        "unlockedBy": [
+          "Ravello",
+          "Bellovari"
+        ],
+        "excludedBy": [],
+        "requirements": [],
+        "abilities": [
+          "Partner Cover"
+        ],
+        "attributes": [],
+        "resources": [],
+        "skills": [
+          {
+            "skill": "Tactics",
+            "modifier": 15
+          },
+          {
+            "skill": "Escorting",
+            "modifier": 10
+          }
+        ],
+        "startingItems": []
       },
-      {
-        "skill": "Escorting",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1787
       }
-    ],
-    "startingItems": []
+    }
   }
 }

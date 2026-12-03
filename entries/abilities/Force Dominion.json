@@ -1,29 +1,38 @@
 {
   "Force Dominion": {
-    "name": "Force Dominion",
-    "description": "Apply directed magical force at structural scale with controlled precision—enough to move walls, redirect vehicles, or pin a crowd. The practitioner’s reserves and channelling set the ceiling.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Directed force",
-        "amount": 1
+    "id": "Force Dominion",
+    "components": {
+      "Ability": {
+        "name": "Force Dominion",
+        "description": "Apply directed magical force at structural scale with controlled precision—enough to move walls, redirect vehicles, or pin a crowd. The practitioner’s reserves and channelling set the ceiling.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Directed force",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Forcecraft",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Forcecraft",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 259
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

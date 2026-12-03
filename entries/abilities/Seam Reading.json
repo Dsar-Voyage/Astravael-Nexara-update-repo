@@ -1,24 +1,33 @@
 {
   "Seam Reading": {
-    "name": "Seam Reading",
-    "description": "Feel, through a hand laid on a joint, seam or fastening, how the real load runs through it and where it will give first.\n\nThis is the sensing side of the joining expression: a read of stress paths in one contacted join at a time, good enough to say which bolt is carrying the weight, whether a weld is bearing or merely closed, and which way a crack wants to run. It reads only what the hand touches and does not extend through a whole frame, name a material grade or replace an inspection credential. Reading while the joint is being struck or vibrated blurs the picture.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Seam Reading",
+    "components": {
+      "Ability": {
+        "name": "Seam Reading",
+        "description": "Feel, through a hand laid on a joint, seam or fastening, how the real load runs through it and where it will give first.\n\nThis is the sensing side of the joining expression: a read of stress paths in one contacted join at a time, good enough to say which bolt is carrying the weight, whether a weld is bearing or merely closed, and which way a crack wants to run. It reads only what the hand touches and does not extend through a whole frame, name a material grade or replace an inspection credential. Reading while the joint is being struck or vibrated blurs the picture.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Joining and structural stabilization",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Joining and structural stabilization",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 385
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

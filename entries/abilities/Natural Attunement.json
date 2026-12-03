@@ -1,15 +1,24 @@
 {
   "Natural Attunement": {
-    "name": "Natural Attunement",
-    "description": "Sense the resonant condition of the immediate environment through Elyri biology—whether a space is settled or disturbed, whether workings are active nearby, whether living things are present. The sense is general, not specific.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Elyri",
-        "amount": 1
+    "id": "Natural Attunement",
+    "components": {
+      "Ability": {
+        "name": "Natural Attunement",
+        "description": "Sense the resonant condition of the immediate environment through Elyri biology—whether a space is settled or disturbed, whether workings are active nearby, whether living things are present. The sense is general, not specific.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "qZBV7Nph",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 1
+      },
+      "Template": {},
+      "Order": {
+        "order": 198
       }
-    ],
-    "bonus": 10,
-    "cooldown": 1
+    }
   }
 }

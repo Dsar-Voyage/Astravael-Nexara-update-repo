@@ -1,29 +1,38 @@
 {
   "Seam Release": {
-    "name": "Seam Release",
-    "description": "Relax the stabilisation in a chosen seam so a structure parts along that line and nowhere else, dropping a section, opening a wall or shedding a damaged member in a controlled way.\n\nThis is the reverse of holding: controlled separation through a contacted structure, with the rest of the frame kept stable while the chosen seam lets go. Refinement lets the release be timed and staged while moving, under fire or injured, and lets several seams be sequenced in one working. It does not cut sound material, disintegrate anything or throw the freed section; the piece falls as its own weight dictates, so misjudging the load endangers everyone beneath it.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Seam Release",
+    "components": {
+      "Ability": {
+        "name": "Seam Release",
+        "description": "Relax the stabilisation in a chosen seam so a structure parts along that line and nowhere else, dropping a section, opening a wall or shedding a damaged member in a controlled way.\n\nThis is the reverse of holding: controlled separation through a contacted structure, with the rest of the frame kept stable while the chosen seam lets go. Refinement lets the release be timed and staged while moving, under fire or injured, and lets several seams be sequenced in one working. It does not cut sound material, disintegrate anything or throw the freed section; the piece falls as its own weight dictates, so misjudging the load endangers everyone beneath it.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Joining and structural stabilization",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Joining and structural stabilization",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 387
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Glance Plane": {
-    "name": "Glance Plane",
-    "description": "Set the barrier at an angle across an approach so incoming force glances off it and away instead of being borne head-on.\n\nGuard Face took impacts squarely; this tier turns them. Deflection needs less of the user than absorption, but the angle must be set before the impact and chosen for that impact; a blow from an unexpected line meets no plane. What is deflected goes somewhere real and can strike a wall, a companion or the user's own leg. The plane covers a single approach at once and cannot be wrapped around the body.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic barriers",
-        "amount": 1
+    "id": "Glance Plane",
+    "components": {
+      "Ability": {
+        "name": "Glance Plane",
+        "description": "Set the barrier at an angle across an approach so incoming force glances off it and away instead of being borne head-on.\n\nGuard Face took impacts squarely; this tier turns them. Deflection needs less of the user than absorption, but the angle must be set before the impact and chosen for that impact; a blow from an unexpected line meets no plane. What is deflected goes somewhere real and can strike a wall, a companion or the user's own leg. The plane covers a single approach at once and cannot be wrapped around the body.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic barriers",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 353
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

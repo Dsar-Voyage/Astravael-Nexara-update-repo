@@ -1,0 +1,30 @@
+{
+  "nx_relstaris_express_rail": {
+    "id": "nx_relstaris_express_rail",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_relstaris_express_rail",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[\\s\\S]*"
+          },
+          {
+            "type": "read-string",
+            "operator": "equals",
+            "value": "relstaris",
+            "key": "loc.city"
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\nconst input=check({type:'action-text'});\nconst action=String(Array.isArray(input)?input.at(-1)||'':input||'').trim()\n  .replace(/^(?!(?:i|we)\\b)[\\p{L}\\p{M} .'’-]{1,80}:[ \\t]+/iu,'');\n\nif(!/^(?:i |we )?take (?:the |a )?(?:public )?express rail to (?:relstaris city['’]s )?grand lunar gate hub\\s*[,—–-]\\s*city transit exchange[.!]?$/i.test(action)){\n  skip=true;return;\n}\nconst stop=\"Grand Lunar Gate Hub\",area=\"City Transit Exchange\";\neffects.push(\n  {type:'party-location',operator:'set',value:stop},\n  {type:'party-area',operator:'set',value:area},\n  {type:'write-string',key:'transit.dest',operator:'set',value:stop},\n  {type:'write-string',key:'transit.darea',operator:'set',value:area},\n  {type:'write-string',key:'transit.hold',operator:'set',value:String(check({type:'game-tick'}))}\n);\nlog('[CITY TRANSIT] relstaris: express rail -> '+stop+' / '+area);\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      }
+    }
+  }
+}

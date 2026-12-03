@@ -1,43 +1,52 @@
 {
   "Echo": {
-    "name": "Echo",
-    "description": "an Elyri Attunement of Aethrys focused on memory and the dead. The traditions that commune with echoes, keep the remembrance-arts and hold that love does not end at the field's edge. One pole of Aethrys's deepest philosophical argument.\n\nNo resurrection. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Resolve, +5 History.",
-    "traitNarrativeEffects": "Echo formative background means growing up within the Elyri Attunement of memory and death. The character respects the dead, practises remembrance traditions and carries the weight of maintaining connections that others consider ended. Present situations involving memory, loss and the philosophical questions around persistence. Explicit alternatives: resolve; Archiving => [Creator culture] Echo / resolve / K129; resolve; Teaching => [Creator culture] Echo / resolve / K034; awareness; History => [Creator culture] Echo / awareness / K121; awareness; Archiving => [Creator culture] Echo / awareness / K129; awareness; Teaching => [Creator culture] Echo / awareness / K034. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "intellect",
-        "modifier": 1
+    "id": "Echo",
+    "components": {
+      "Trait": {
+        "name": "Echo",
+        "description": "an Elyri Attunement of Aethrys focused on memory and the dead. The traditions that commune with echoes, keep the remembrance-arts and hold that love does not end at the field's edge. One pole of Aethrys's deepest philosophical argument.\n\nNo resurrection. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Resolve, +5 History.",
+        "traitNarrativeEffects": "Echo formative background means growing up within the Elyri Attunement of memory and death. The character respects the dead, practises remembrance traditions and carries the weight of maintaining connections that others consider ended. Present situations involving memory, loss and the philosophical questions around persistence. Explicit alternatives: resolve; Archiving => [Creator culture] Echo / resolve / K129; resolve; Teaching => [Creator culture] Echo / resolve / K034; awareness; History => [Creator culture] Echo / awareness / K121; awareness; Archiving => [Creator culture] Echo / awareness / K129; awareness; Teaching => [Creator culture] Echo / awareness / K034. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          },
+          {
+            "attribute": "resolve",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "History",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Elyri — Aethrys"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "resolve",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 722
       }
-    ],
-    "skills": [
-      {
-        "skill": "History",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Elyri — Aethrys"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil"
-    ],
-    "requirements": []
+    }
   }
 }

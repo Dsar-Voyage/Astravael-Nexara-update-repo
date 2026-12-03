@@ -1,15 +1,24 @@
 {
   "Standard gauntlets": {
-    "name": "Standard gauntlets",
-    "description": "⚪ Common · Protective hand coverings meeting security baseline specifications — reinforced knuckles, secured wrist, and enough articulation for weapon handling. [ Standard | Common | Quilrath Equipment Row ]",
-    "category": "Armor",
-    "slot": "hands",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 20
+    "id": "Standard gauntlets",
+    "components": {
+      "ItemDefinition": {
+        "name": "Standard gauntlets",
+        "description": "⚪ Common · Protective hand coverings meeting security baseline specifications — reinforced knuckles, secured wrist, and enough articulation for weapon handling. [ Standard | Common | Quilrath Equipment Row ]",
+        "category": "Armor",
+        "slot": "hands",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 228
       }
-    ]
+    }
   }
 }

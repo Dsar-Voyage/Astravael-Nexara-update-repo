@@ -1,29 +1,38 @@
 {
   "Sealed Ward": {
-    "name": "Sealed Ward",
-    "description": "A ward inscribed with authentication that responds only to authorised individuals—others trigger the defensive response, while cleared personnel pass without resistance.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Authentication and working upkeep",
-        "amount": 1
+    "id": "Sealed Ward",
+    "components": {
+      "Ability": {
+        "name": "Sealed Ward",
+        "description": "A ward inscribed with authentication that responds only to authorised individuals—others trigger the defensive response, while cleared personnel pass without resistance.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Authentication and working upkeep",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Sealcraft",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Warding",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Sealcraft",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Warding",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 277
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

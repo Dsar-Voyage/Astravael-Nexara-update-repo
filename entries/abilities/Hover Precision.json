@@ -1,20 +1,29 @@
 {
   "Hover Precision": {
-    "name": "Hover Precision",
-    "description": "Hold a precise hover position in complex airspace—beside a structure, inside a shaft, in crosswinds—with the control that basic flight does not guarantee. Requires active attention to wind and load.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Starian",
-        "amount": 1
+    "id": "Hover Precision",
+    "components": {
+      "Ability": {
+        "name": "Hover Precision",
+        "description": "Hold a precise hover position in complex airspace—beside a structure, inside a shaft, in crosswinds—with the control that basic flight does not guarantee. Requires active attention to wind and load.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Starian",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 203
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

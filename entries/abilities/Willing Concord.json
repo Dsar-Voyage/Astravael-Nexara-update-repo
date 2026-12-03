@@ -1,20 +1,29 @@
 {
   "Willing Concord": {
-    "name": "Willing Concord",
-    "description": "Align active fields with another willing trained Elyri to support one explicitly chosen shared expression.\n\nEach participant needs the actual technique/system access appropriate to their contribution, both gates and prior learning. No free partner, merged selves, shared memories, imposed obedience, telepathy or limitless sum of power.\n\nElyri embodied action: actual core stability, effort and support apply. Nexara naturally sustains Elyri; no compulsory recharge pack here. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Concordant Surge",
-        "amount": 1
+    "id": "Willing Concord",
+    "components": {
+      "Ability": {
+        "name": "Willing Concord",
+        "description": "Align active fields with another willing trained Elyri to support one explicitly chosen shared expression.\n\nEach participant needs the actual technique/system access appropriate to their contribution, both gates and prior learning. No free partner, merged selves, shared memories, imposed obedience, telepathy or limitless sum of power.\n\nElyri embodied action: actual core stability, effort and support apply. Nexara naturally sustains Elyri; no compulsory recharge pack here. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Concordant Surge",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 67
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

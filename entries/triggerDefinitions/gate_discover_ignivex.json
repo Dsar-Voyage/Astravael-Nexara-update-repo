@@ -1,43 +1,52 @@
 {
   "gate_discover_ignivex": {
-    "name": "gate_discover_ignivex",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Ignivex Lunar Gate"
+    "id": "gate_discover_ignivex",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gate_discover_ignivex",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ignivex Lunar Gate"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.gate_discover_ignivex",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Ignivex Lunar Gate",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "gate.ignivex",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "The player has discovered Ignivex Lunar Gate in Ignivex. The Ignivex Lunar Gate — heat-armored security, a Volen civic presence, and emergency lockdown systems make this heavily monitored. Two destinations only: Relstaris and Dustfall. The gate complex is built heavy and watched, reflecting the city's industrial security posture. This gate is now available as a fast travel point."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.gate_discover_ignivex",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.gate_discover_ignivex",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 380
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Ignivex Lunar Gate",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "write-number",
-        "key": "gate.ignivex",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The player has discovered Ignivex Lunar Gate in Ignivex. The Ignivex Lunar Gate — heat-armored security, a Volen civic presence, and emergency lockdown systems make this heavily monitored. Two destinations only: Relstaris and Dustfall. The gate complex is built heavy and watched, reflecting the city's industrial security posture. This gate is now available as a fast travel point."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.gate_discover_ignivex",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

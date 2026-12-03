@@ -1,26 +1,35 @@
 {
   "betray_xyren_corsair": {
-    "name": "betray_xyren_corsair",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Xyren Corsair",
-        "operator": "lessThanOrEqual",
-        "value": -31
-      }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_corsair",
-        "operator": "subtract",
-        "value": 10
+    "id": "betray_xyren_corsair",
+    "components": {
+      "TriggerDefinition": {
+        "name": "betray_xyren_corsair",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Xyren Corsair",
+            "operator": "lessThanOrEqual",
+            "value": -31
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_corsair",
+            "operator": "subtract",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "instruction": "Word of the player's treatment of Xyren Corsair is spreading through House Corsair. Doors are closing."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "instruction": "Word of the player's treatment of Xyren Corsair is spreading through House Corsair. Doors are closing."
+      "Template": {},
+      "Order": {
+        "order": 328
       }
-    ]
+    }
   }
 }

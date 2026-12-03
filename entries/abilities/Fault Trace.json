@@ -1,24 +1,33 @@
 {
   "Fault Trace": {
-    "name": "Fault Trace",
-    "description": "Follow a fault through a linked system to its origin, sensing which component in a chain of connected machines is actually failing and which are only reacting to it.\n\nSystem Diagnosis read one machine in full; this tier reads across several connected ones and separates cause from symptom. The trace runs along physical or electrical connection the user can reach or stay close to, and stops at any break the expression cannot cross. It names the failing element, not the repair, and does not restore anything. Systems built to hide faults from each other can mislead it, and a large network takes time and steady attention to walk.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Machine-state awareness",
-        "amount": 1
+    "id": "Fault Trace",
+    "components": {
+      "Ability": {
+        "name": "Fault Trace",
+        "description": "Follow a fault through a linked system to its origin, sensing which component in a chain of connected machines is actually failing and which are only reacting to it.\n\nSystem Diagnosis read one machine in full; this tier reads across several connected ones and separates cause from symptom. The trace runs along physical or electrical connection the user can reach or stay close to, and stops at any break the expression cannot cross. It names the failing element, not the repair, and does not restore anything. Systems built to hide faults from each other can mislead it, and a large network takes time and steady attention to walk.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Machine-state awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "characterLevel",
+            "amount": 8
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "characterLevel",
-        "amount": 8
+      "Template": {},
+      "Order": {
+        "order": 370
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

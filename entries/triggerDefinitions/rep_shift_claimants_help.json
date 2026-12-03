@@ -1,35 +1,44 @@
 {
   "rep_shift_claimants_help": {
-    "name": "rep_shift_claimants_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "Claimant"
+    "id": "rep_shift_claimants_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_shift_claimants_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "Claimant"
+          },
+          {
+            "type": "story",
+            "query": "The player has just taken an action that meaningfully supports the Claimants — bringing in bounties, providing target intelligence, or supporting their legal enforcement role"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.claimants",
+            "operator": "add",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "instruction": "The Claimants takes note of the player's support. Members of The Claimants should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
+          }
+        ],
+        "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_claimants_help\"]!==undefined&&_tk-_cd[\"rep_shift_claimants_help\"]<3){skip=true;}else{_cd[\"rep_shift_claimants_help\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "story",
-        "query": "The player has just taken an action that meaningfully supports the Claimants — bringing in bounties, providing target intelligence, or supporting their legal enforcement role"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 99
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.claimants",
-        "operator": "add",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "The Claimants takes note of the player's support. Members of The Claimants should react slightly more warmly going forward — not dramatically, just the difference between a stranger and someone who's done right by them."
-      }
-    ],
-    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_claimants_help\"]!==undefined&&_tk-_cd[\"rep_shift_claimants_help\"]<3){skip=true;}else{_cd[\"rep_shift_claimants_help\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

@@ -1,30 +1,34 @@
 {
   "companion_stabilized_after_care": {
-    "name": "companion_stabilized_after_care",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "npc-health-percent",
-        "npc": "anyPartyNPC",
-        "operator": "lessThanOrEqual",
-        "value": 5
+    "id": "companion_stabilized_after_care",
+    "components": {
+      "TriggerDefinition": {
+        "name": "companion_stabilized_after_care",
+        "conditions": [
+          {
+            "type": "npc-health-percent",
+            "operator": "lessThanOrEqual",
+            "value": 5,
+            "npc": "anyPartyNPC"
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\[\\[NX5 CARE\\|"
+          },
+          {
+            "type": "story",
+            "query": "A downed or critically injured companion in the party has just received real medical treatment or first aid from someone able to give it."
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "script": "const notes=[], heals=[], membership=[];\n(function(){\nconst C={\"animals_stay_dead\":{\"enabled\":true,\"fauna_types\":[\"Ridgewing\",\"Dustrunner\",\"Ventcrawler\",\"Longreach Lurker\",\"Glassmidge Swarm\",\"Fieldmoth Swarm\",\"Slowhide Grazer\",\"Trailhound\",\"Eavesdart\",\"Tideclaw\"],\"hazard_types\":[\"Glassmidge Swarm\",\"Fieldmoth Swarm\"],\"settled_limit\":256},\"safety\":{\"arena_percent\":15,\"care_percent\":5,\"care_health\":150,\"living_ticks\":4,\"actor_effect_cap\":8}}, D={}, N={\"care.stable\":\"A real act of qualified care stabilized each identified injured companion. Use script-prefixed names (even shortened) and live metrics with established treatment evidence. Preserve each one's remaining injury and need for supported care.\"};\nconst tick = check({type:'game-tick'});\nconst read = key => {\nconst value = storage[key];\nif (typeof value !== 'string') return {};\ntry { return JSON.parse(value) || {}; } catch (_) { return {}; }\n};\nconst put = (key, value) => { storage[key] = JSON.stringify(value); };\nconst owns = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);\nconst num = value => typeof value === 'number' && Number.isFinite(value);\nconst map = value => value && typeof value === 'object' && !Array.isArray(value) ? value : {};\nconst npc = (type, selector = 'anySceneNPC') => check({type, npc:selector});\nconst loc = () => [check({type:'party-location'}) || '', check({type:'party-area'}) || ''];\nconst samePlace = (a, b) => !!a && !!b && a[0] === b[0] && a[1] === b[1];\nconst here = map(npc('npc-in-scene'));\nconst present = name => owns(here, name) && here[name] !== false && here[name] != null;\nconst text = type => {\nconst raw = check({type});\nreturn Array.isArray(raw) ? raw[raw.length - 1] || '' : typeof raw === 'string' ? raw : '';\n};\nconst safeName = name => typeof name === 'string' && name.length > 0 && name.length <= 100 &&\n!/[\\r\\n|[\\]\\u0000-\\u001f]/.test(name) && !['anySceneNPC','anyPartyNPC','satisfyingNPCs','__proto__','constructor','prototype'].includes(name);\nconst story = (id, context = '') => {\nif (N[id]) notes.push(context + N[id]);\n};\nconst healthEffect = (name, operator, value) => heals.push({name, operator, value});\nconst exact = (obj, key) => owns(obj, key) ? obj[key] : undefined;\nconst ledger = read('nxCombat');\nconst dead = n => owns(map(ledger.settled), n);\nconst catalogue = read('nxCombatPeople');\nconst people = new Set(catalogue.people || []);\nconst excluded = new Set(catalogue.excluded || []);\nconst fauna = new Set(C.animals_stay_dead.fauna_types);\nconst isPerson = n => people.has(n) && !fauna.has(n);\nconst restored = (n, incident) => exact(read('nxKoSeen'), n) === incident;\nconst living = n => {\nconst record = exact(map(ledger.living), n);\nreturn isPerson(n) && !dead(n) && record && tick >= record.tick\n&& tick - record.tick <= C.safety.living_ticks && samePlace(record.place, loc());\n};\nconst inSparScene = name => present(name) || (!owns(here, name) && npc('npc-in-scene', name) === true);\nconst validNames = (a, b, kind) => safeName(a) && safeName(b) && a !== b &&\n(kind === 'BOUT START' ? inSparScene(a) && inSparScene(b) : present(a) && present(b));\nconst receiptText = text('story-text');\nconst all = receiptText.split(/\\r?\\n/).flatMap(line => {\nconst m = /^\\[\\[NX5 ([A-Z ]+)\\|([^|\\]\\r\\n]+)(?:\\|([^|\\]\\r\\n]+))?\\]\\]$/.exec(line.trim());\nif (m) return [{kind:m[1], a:m[2], b:m[3]}];\nconst short = line.trim().replace(/^Narrator:\\s*/i, '').replace(/^([*`]+)(.*)\\1$/, '$2')\n.replace(/^\\[\\[(.*)\\]\\]$/, '$1');\nconst spar = /^(NX5 )(BOUT (?:START|END))\\s*\\|\\s*([^|\\[\\]\\r\\n]+?)\\s*\\|\\s*([^|\\[\\]\\r\\n]+?)$/.exec(short);\nreturn spar ? [{kind:spar[2], a:spar[3], b:spar[4]}] : [];\n}).slice(0, 16);\nconst fatal = new Set(all.filter(row => row.kind === 'DEAD' || row.kind === 'FAUNA DEAD').map(row => row.a));\nconst prior = read('nxCare');\nconst hp = map(npc('npc-health-percent', 'anyPartyNPC'));\nconst chosen = [...new Set(all.filter(r => r.kind === 'CARE' && !r.b).map(r => r.a))]\n.filter(n => isPerson(n) && !dead(n) && !fatal.has(n) && present(n) && num(exact(hp, n))\n&& hp[n] <= C.safety.care_percent)\n.filter(n => !num(exact(prior, n)) || tick - prior[n] > C.safety.living_ticks)\n.slice(0, C.safety.actor_effect_cap);\nconst keep = Object.fromEntries(Object.entries(prior).filter(([, t]) => tick - t <= C.safety.living_ticks));\nfor (const n of chosen) {\nhealthEffect(n, 'add', C.safety.care_health);\nkeep[n] = tick;\n}\nif (chosen.length) {\nstory('care.stable', chosen.map(n => n.slice(0, 32)).join(', ') + ' | ');\nput('nxCare', keep);\n} else if (Object.keys(keep).length !== Object.keys(prior).length) put('nxCare', keep);\n})();\nif (heals[0]) effects.push({type:'npc-health', npc:heals[0].name, operator:heals[0].operator, value:heals[0].value});\nif (heals[1]) effects.push({type:'npc-health', npc:heals[1].name, operator:heals[1].operator, value:heals[1].value});\nif (heals[2]) effects.push({type:'npc-health', npc:heals[2].name, operator:heals[2].operator, value:heals[2].value});\nif (heals[3]) effects.push({type:'npc-health', npc:heals[3].name, operator:heals[3].operator, value:heals[3].value});\nif (heals[4]) effects.push({type:'npc-health', npc:heals[4].name, operator:heals[4].operator, value:heals[4].value});\nif (heals[5]) effects.push({type:'npc-health', npc:heals[5].name, operator:heals[5].operator, value:heals[5].value});\nif (heals[6]) effects.push({type:'npc-health', npc:heals[6].name, operator:heals[6].operator, value:heals[6].value});\nif (heals[7]) effects.push({type:'npc-health', npc:heals[7].name, operator:heals[7].operator, value:heals[7].value});\nif (notes[0]) effects.push({type:'story', instruction:String(notes[0]).slice(0, 900)});\nif (!effects.length) skip = true;"
       },
-      {
-        "type": "story",
-        "query": "A downed or critically injured companion in the party has just received real medical treatment or first aid from someone able to give it."
+      "Template": {},
+      "Order": {
+        "order": 762
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-health",
-        "npc": "satisfyingNPCs",
-        "operator": "add",
-        "value": 150
-      },
-      {
-        "type": "story",
-        "instruction": "The treated companion is stabilized: conscious and able to move with help, still badly hurt. Full recovery needs rest and further care."
-      }
-    ]
+    }
   }
 }

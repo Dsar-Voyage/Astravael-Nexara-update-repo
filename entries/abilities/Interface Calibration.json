@@ -1,24 +1,33 @@
 {
   "Interface Calibration": {
-    "name": "Interface Calibration",
-    "description": "Adapt to and operate unfamiliar mechanical or technical interfaces through direct tactile perception, bypassing the need for instruction or documentation. Complexity still limits speed.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Tactile interface adaptation",
-        "amount": 1
+    "id": "Interface Calibration",
+    "components": {
+      "Ability": {
+        "name": "Interface Calibration",
+        "description": "Adapt to and operate unfamiliar mechanical or technical interfaces through direct tactile perception, bypassing the need for instruction or documentation. Complexity still limits speed.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Tactile interface adaptation",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 99
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

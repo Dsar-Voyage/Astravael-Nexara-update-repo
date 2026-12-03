@@ -1,47 +1,56 @@
 {
   "npc_gate_tyra_volen": {
-    "name": "npc_gate_tyra_volen",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Volen Compound"
+    "id": "npc_gate_tyra_volen",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_tyra_volen",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Volen Compound"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_tyra_volen",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.relstaris",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at Volen Compound where they could plausibly encounter Tyra Volen — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Tyra Volen",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Tyra Volen of House Volen. Introduce them properly: appearance, manner, what makes them distinctive. Tyra Volen treats the player as a stranger who has earned enough standing in Relstaris to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_tyra_volen",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_tyra_volen",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.relstaris",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at Volen Compound where they could plausibly encounter Tyra Volen — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 231
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Tyra Volen",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Tyra Volen of House Volen. Introduce them properly: appearance, manner, what makes them distinctive. Tyra Volen treats the player as a stranger who has earned enough standing in Relstaris to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_tyra_volen",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

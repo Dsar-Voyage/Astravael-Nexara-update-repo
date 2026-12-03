@@ -1,28 +1,36 @@
 {
   "The Low Shelf": {
-    "x": 2,
-    "y": -9,
-    "name": "The Low Shelf",
-    "basicInfo": "[Transit · Low] Stone and water share this ground about evenly, a low shelf of pale rock running out into mid-blue swell that veins white as it turns. Growth is sparse and wind-flattened where it holds at all. Worked country begins a little inland, and the tracks that serve it come down to the shelf in places but do not follow the water for long. That worked country is Solvraxis Outskirts, and Open Ocean holds the whole of the western view beyond the shelf. Parallel channels are cut into the pale rock at intervals, filling on each set and draining slowly enough that they stay part full between, so a crossing on foot is a matter of stepping over rather than around. Part of Solvraxis.\n\nNothing on The Low Shelf is a destination; travel here arrives at the nearest named site of Solvraxis. Weapons are unlawful here as everywhere in the city.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Low Shelf",
+    "components": {
+      "Region": {
+        "x": 2,
+        "y": -9,
+        "name": "The Low Shelf",
+        "basicInfo": "[Transit · Low] Stone and water share this ground about evenly, a low shelf of pale rock running out into mid-blue swell that veins white as it turns. Growth is sparse and wind-flattened where it holds at all. Worked country begins a little inland, and the tracks that serve it come down to the shelf in places but do not follow the water for long. That worked country is Solvraxis Outskirts, and Open Ocean holds the whole of the western view beyond the shelf. Parallel channels are cut into the pale rock at intervals, filling on each set and draining slowly enough that they stay part full between, so a crossing on foot is a matter of stepping over rather than around. Part of Solvraxis.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f483011d-dcbf-4949-94bf-d160cfcd5388.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c399695-d85d-4cb4-8bd8-2cb5d82361fa.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 26
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing on The Low Shelf is a destination; travel here arrives at the nearest named site of Solvraxis. Weapons are unlawful here as everywhere in the city.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 126
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 26
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

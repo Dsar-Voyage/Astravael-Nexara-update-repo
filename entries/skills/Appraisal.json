@@ -1,9 +1,18 @@
 {
   "Appraisal": {
-    "name": "Appraisal",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: estimating an object's likely quality and value from supported evidence and market familiarity, including authenticity, condition, maker marks and demand. Not: negotiating the price, which is Bargaining. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Appraisal",
+    "components": {
+      "Skill": {
+        "name": "Appraisal",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: estimating an object's likely quality and value from supported evidence and market familiarity, including authenticity, condition, maker marks and demand. Not: negotiating the price, which is Bargaining. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 124
+      }
+    }
   }
 }

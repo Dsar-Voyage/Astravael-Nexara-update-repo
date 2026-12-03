@@ -1,22 +1,31 @@
 {
   "Studied: Firearms": {
-    "name": "Studied: Firearms",
-    "description": "Prior study of operating ranged projectile weapons — aiming, recoil management, reloading, and understanding ballistic behavior.\n\nUseful for ranged combat, hunting, guard duty, and engagements where distance provides tactical advantage. Grants Firearms +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Firearms before the story begins — prior training in operating ranged projectile weapons — aiming, recoil management, reloading, and understanding ballistic behavior. The +15 Firearms bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Firearms",
-        "modifier": 15
+    "id": "Studied: Firearms",
+    "components": {
+      "Trait": {
+        "name": "Studied: Firearms",
+        "description": "Prior study of operating ranged projectile weapons — aiming, recoil management, reloading, and understanding ballistic behavior.\n\nUseful for ranged combat, hunting, guard duty, and engagements where distance provides tactical advantage. Grants Firearms +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Firearms before the story begins — prior training in operating ranged projectile weapons — aiming, recoil management, reloading, and understanding ballistic behavior. The +15 Firearms bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Firearms",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1351
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

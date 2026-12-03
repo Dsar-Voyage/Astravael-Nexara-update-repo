@@ -1,24 +1,33 @@
 {
   "Committed Rush": {
-    "name": "Committed Rush",
-    "description": "Once you have committed, close on one opponent and take them into a grapple without hesitation. It commits completely; a wrong read cannot be taken back.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Committed Rush",
+    "components": {
+      "Ability": {
+        "name": "Committed Rush",
+        "description": "Once you have committed, close on one opponent and take them into a grapple without hesitation. It commits completely; a wrong read cannot be taken back.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Clanmoot grapple rush",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Clanmoot grapple rush",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 813
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

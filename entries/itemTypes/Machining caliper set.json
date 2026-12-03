@@ -1,15 +1,24 @@
 {
   "Machining caliper set": {
-    "name": "Machining caliper set",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "🟢 Uncommon · Precision calipers, a micrometer, thread gauges, and a surface-finish comparator in a padded case. Supports measurement and quality verification for machined parts. Actual machining requires shop equipment. Calibrate against known references periodically. [ Standard | Uncommon | Contair manufacturing ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Machining",
-        "value": 1
+    "id": "Machining caliper set",
+    "components": {
+      "ItemDefinition": {
+        "name": "Machining caliper set",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "🟢 Uncommon · Precision calipers, a micrometer, thread gauges, and a surface-finish comparator in a padded case. Supports measurement and quality verification for machined parts. Actual machining requires shop equipment. Calibrate against known references periodically. [ Standard | Uncommon | Contair manufacturing ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Machining",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 280
       }
-    ]
+    }
   }
 }

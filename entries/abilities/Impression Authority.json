@@ -1,24 +1,33 @@
 {
   "Impression Authority": {
-    "name": "Impression Authority",
-    "description": "Extract detailed psychometric impressions from objects—events, emotions, and identities associated with sustained contact. Older or fainter impressions require more effort and yield less detail.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Object impressions and residue",
-        "amount": 1
+    "id": "Impression Authority",
+    "components": {
+      "Ability": {
+        "name": "Impression Authority",
+        "description": "Extract detailed psychometric impressions from objects—events, emotions, and identities associated with sustained contact. Older or fainter impressions require more effort and yield less detail.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Object impressions and residue",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 230
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

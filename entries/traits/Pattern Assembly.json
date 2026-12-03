@@ -1,43 +1,52 @@
 {
   "Pattern Assembly": {
-    "name": "Pattern Assembly",
-    "description": "the deliberate congress of Xeon's Olyth Slowwater communities. A people whose every member was composed on purpose does not improvise: the Assembly plans in decades, keeps meticulous records and treats each decision as composition.\n\nComposition-family context, not registry authority. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Charisma, +5 Archiving.",
-    "traitNarrativeEffects": "Pattern Assembly formative background means growing up within Olyth Slowwater culture on Xeon. The character values careful planning, meticulous records and the patient composition of long-term outcomes. Present situations requiring patience, documentation and the understanding that some things cannot be rushed. Explicit alternatives: charisma; Materials Testing => [Creator culture] Pattern Assembly / charisma / K067; charisma; Administration => [Creator culture] Pattern Assembly / charisma / K131; intellect; Archiving => [Creator culture] Pattern Assembly / intellect / K129; intellect; Materials Testing => [Creator culture] Pattern Assembly / intellect / K067; intellect; Administration => [Creator culture] Pattern Assembly / intellect / K131. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "resolve",
-        "modifier": 1
+    "id": "Pattern Assembly",
+    "components": {
+      "Trait": {
+        "name": "Pattern Assembly",
+        "description": "the deliberate congress of Xeon's Olyth Slowwater communities. A people whose every member was composed on purpose does not improvise: the Assembly plans in decades, keeps meticulous records and treats each decision as composition.\n\nComposition-family context, not registry authority. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Resolve, +1 Charisma, +5 Archiving.",
+        "traitNarrativeEffects": "Pattern Assembly formative background means growing up within Olyth Slowwater culture on Xeon. The character values careful planning, meticulous records and the patient composition of long-term outcomes. Present situations requiring patience, documentation and the understanding that some things cannot be rushed. Explicit alternatives: charisma; Materials Testing => [Creator culture] Pattern Assembly / charisma / K067; charisma; Administration => [Creator culture] Pattern Assembly / charisma / K131; intellect; Archiving => [Creator culture] Pattern Assembly / intellect / K129; intellect; Materials Testing => [Creator culture] Pattern Assembly / intellect / K067; intellect; Administration => [Creator culture] Pattern Assembly / intellect / K131. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "resolve",
+            "modifier": 1
+          },
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Archiving",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Olyth — Xeon"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "charisma",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 713
       }
-    ],
-    "skills": [
-      {
-        "skill": "Archiving",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Olyth — Xeon"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys"
-    ],
-    "requirements": []
+    }
   }
 }

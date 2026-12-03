@@ -1,24 +1,33 @@
 {
   "Controlled Breathing": {
-    "name": "Controlled Breathing",
-    "description": "Regulate physical state through disciplined breathing, managing pain, stress, or fatigue to maintain functional capacity. Does not heal; delays the consequences of accumulated strain.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Pain Tolerance",
-        "amount": 1
+    "id": "Controlled Breathing",
+    "components": {
+      "Ability": {
+        "name": "Controlled Breathing",
+        "description": "Regulate physical state through disciplined breathing, managing pain, stress, or fatigue to maintain functional capacity. Does not heal; delays the consequences of accumulated strain.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pain Tolerance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Concentration",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Concentration",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 155
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

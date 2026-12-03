@@ -1,9 +1,18 @@
 {
   "Sheltercraft": {
-    "name": "Sheltercraft",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: choosing a site and assembling a workable field shelter from actual materials and environmental knowledge. Not: establishing and managing fire, which is Firecraft. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Sheltercraft",
+    "components": {
+      "Skill": {
+        "name": "Sheltercraft",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: choosing a site and assembling a workable field shelter from actual materials and environmental knowledge. Not: establishing and managing fire, which is Firecraft. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
   }
 }

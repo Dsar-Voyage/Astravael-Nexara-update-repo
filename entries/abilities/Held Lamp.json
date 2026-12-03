@@ -1,30 +1,39 @@
 {
   "Held Lamp": {
-    "name": "Held Lamp",
-    "description": "Shape a steady light over a chosen work area while actively channeling it.\n\nChanneling and later inscription/invocation competence are required. Active light costs vitality; prepared marks pay at making and need suitable media/renewal. No hard-light structures, automatic location tracking or control of readers.\n\nLearned external magic: preserve field dependence, actual prior instruction, method, materials and Vitality costs. Prepared work pays its making cost when made; do not charge that debt twice at invocation. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Illumination and signals",
-        "amount": 1
+    "id": "Held Lamp",
+    "components": {
+      "Ability": {
+        "name": "Held Lamp",
+        "description": "Shape a steady light over a chosen work area while actively channeling it.\n\nChanneling and later inscription/invocation competence are required. Active light costs vitality; prepared marks pay at making and need suitable media/renewal. No hard-light structures, automatic location tracking or control of readers.\n\nLearned external magic: preserve field dependence, actual prior instruction, method, materials and Vitality costs. Prepared work pays its making cost when made; do not charge that debt twice at invocation. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Illumination and signals",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Lightcraft",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Lightcraft",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 26
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

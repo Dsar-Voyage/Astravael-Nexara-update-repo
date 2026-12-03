@@ -1,47 +1,56 @@
 {
   "npc_gate_alcandrus_genesis": {
-    "name": "npc_gate_alcandrus_genesis",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Arena"
+    "id": "npc_gate_alcandrus_genesis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_alcandrus_genesis",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Arena"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_alcandrus_genesis",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.korrvane",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at The Arena where they could plausibly encounter Alcandrus Genesis — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Alcandrus Genesis",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Alcandrus Genesis of House Genesis. Introduce them properly: appearance, manner, what makes them distinctive. Alcandrus Genesis treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_alcandrus_genesis",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_alcandrus_genesis",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.korrvane",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at The Arena where they could plausibly encounter Alcandrus Genesis — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 235
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Alcandrus Genesis",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Alcandrus Genesis of House Genesis. Introduce them properly: appearance, manner, what makes them distinctive. Alcandrus Genesis treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_alcandrus_genesis",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Improvised Countermeasure": {
-    "name": "Improvised Countermeasure",
-    "description": "Assemble a working answer to an unfamiliar capability — an affinity expression, a craft working, a hostile drone, a species advantage — from preparation, observation and whatever is to hand, while the situation is still moving.\n\nMaster scope is adaptation under pressure: the human reads how the capability behaves, recalls what preparation covered, and improvises a countermeasure from learned craft, tools and allies. The countermeasure is only as good as the observation behind it and the materials available; it fails against a capability the human has misread. It confers no power, no immunity and no knowledge the human never had; it is the practised habit of turning what is known into something usable.\n\n[species baseline refined by training]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Improvised Countermeasure",
+    "components": {
+      "Ability": {
+        "name": "Improvised Countermeasure",
+        "description": "Assemble a working answer to an unfamiliar capability — an affinity expression, a craft working, a hostile drone, a species advantage — from preparation, observation and whatever is to hand, while the situation is still moving.\n\nMaster scope is adaptation under pressure: the human reads how the capability behaves, recalls what preparation covered, and improvises a countermeasure from learned craft, tools and allies. The countermeasure is only as good as the observation behind it and the materials available; it fails against a capability the human has misread. It confers no power, no immunity and no knowledge the human never had; it is the practised habit of turning what is known into something usable.\n\n[species baseline refined by training]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Concentration",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Human",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Adaptive Engagement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Concentration",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Human",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Adaptive Engagement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 470
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

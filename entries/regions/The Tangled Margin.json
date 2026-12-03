@@ -1,28 +1,36 @@
 {
   "The Tangled Margin": {
-    "x": 2,
-    "y": -13,
-    "name": "The Tangled Margin",
-    "basicInfo": "[Transit · Low] Trees stand close to the edge of the rock, salt-pruned on the seaward side so the whole stand leans inland. Below them the water runs dark navy and heavy, and the surf sounds hollow where it enters the undercut. Ground between the trees and the drop is narrow but continuous, and it carries a walker along the coast without ever going down to the water. The stand is the seaward end of Luminous Forest, which runs on inland to the east without thinning. Roots stand proud along the lip where the soil has gone from under them, and they take weight well enough to serve as steps on the steeper parts.\n\nUnder the canopy at The Tangled Margin the going is tracks and roots, and the glow-growth on wet stone does the lighting after dusk. Cities patrol their own edges and nothing past them.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Tangled Margin",
+    "components": {
+      "Region": {
+        "x": 2,
+        "y": -13,
+        "name": "The Tangled Margin",
+        "basicInfo": "[Transit · Low] Trees stand close to the edge of the rock, salt-pruned on the seaward side so the whole stand leans inland. Below them the water runs dark navy and heavy, and the surf sounds hollow where it enters the undercut. Ground between the trees and the drop is narrow but continuous, and it carries a walker along the coast without ever going down to the water. The stand is the seaward end of Luminous Forest, which runs on inland to the east without thinning. Roots stand proud along the lip where the soil has gone from under them, and they take weight well enough to serve as steps on the steeper parts.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/86957cfd-d64d-40b7-a12f-e1ba233c3c7b.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b4fd8563-a251-4998-b815-17d056ee95cf.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Under the canopy at The Tangled Margin the going is tracks and roots, and the glow-growth on wet stone does the lighting after dusk. Cities patrol their own edges and nothing past them.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 195
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

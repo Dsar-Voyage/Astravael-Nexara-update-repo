@@ -1,24 +1,33 @@
 {
   "Attrition Stance": {
-    "name": "Attrition Stance",
-    "description": "Hold a defensive stance through a long exchange so the opponent tires before you do. Stamina decides it, and a stronger opponent can simply break the guard.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Attrition Stance",
+    "components": {
+      "Ability": {
+        "name": "Attrition Stance",
+        "description": "Hold a defensive stance through a long exchange so the opponent tires before you do. Stamina decides it, and a stronger opponent can simply break the guard.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Caelthorn endurance stance",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Caelthorn endurance stance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 753
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "Wind-Ruffled Calm": {
-    "x": 8,
-    "y": -2,
-    "name": "Wind-Ruffled Calm",
-    "basicInfo": "[Transit · Moderate] Flat strong blue with a low swell that barely lifts, the surface just ruffled enough by wind to kill any true reflection. The sky above carries almost no cloud. The ruffling is fine and even, a grain laid over the whole frame that does not change from one part of it to another. Heat rises off the water through the day and makes the lower air unsteady. Colour comes from within the water rather than off it, deep and slightly cold in tone. Crossings here are easy in the sense that nothing interferes, and hard in the sense that nothing helps either.\n\nWind-Ruffled Calm offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Distance is the danger; the sea itself is indifferent.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Wind-Ruffled Calm",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -2,
+        "name": "Wind-Ruffled Calm",
+        "basicInfo": "[Transit · Moderate] Flat strong blue with a low swell that barely lifts, the surface just ruffled enough by wind to kill any true reflection. The sky above carries almost no cloud. The ruffling is fine and even, a grain laid over the whole frame that does not change from one part of it to another. Heat rises off the water through the day and makes the lower air unsteady. Colour comes from within the water rather than off it, deep and slightly cold in tone. Crossings here are easy in the sense that nothing interferes, and hard in the sense that nothing helps either.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0034d380-7ba2-42c6-857b-0555dcd2ee46.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5598727f-5120-4d48-997c-6902f7d324b6.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Wind-Ruffled Calm offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Distance is the danger; the sea itself is indifferent.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 27
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

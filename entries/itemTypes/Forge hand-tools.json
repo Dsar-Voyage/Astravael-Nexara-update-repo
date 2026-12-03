@@ -1,15 +1,24 @@
 {
   "Forge hand-tools": {
-    "name": "Forge hand-tools",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · A portable set of metalworking hand-tools — hammer, tongs, files, and measuring instruments. Sufficient for basic repair and finishing work away from a full forge. Not a substitute for the Red Forges' heavy equipment; these handle maintenance, field repair, and small-scale fabrication. Quality matters — cheap tools damage workpieces. Ignivex-made tools command a premium for good reason. [ Standard | Common | Red Forges, Ignivex ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Metalworking",
-        "value": 1
+    "id": "Forge hand-tools",
+    "components": {
+      "ItemDefinition": {
+        "name": "Forge hand-tools",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · A portable set of metalworking hand-tools — hammer, tongs, files, and measuring instruments. Sufficient for basic repair and finishing work away from a full forge. Not a substitute for the Red Forges' heavy equipment; these handle maintenance, field repair, and small-scale fabrication. Quality matters — cheap tools damage workpieces. Ignivex-made tools command a premium for good reason. [ Standard | Common | Red Forges, Ignivex ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Metalworking",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 134
       }
-    ]
+    }
   }
 }

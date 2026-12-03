@@ -1,24 +1,20 @@
 {
   "Luxaryn Quarter": {
-    "name": "Luxaryn Quarter",
-    "region": "The Arena Bowl",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Luxaryn Quarter proves that standing in Korrvane is not built only through victories. Set in the mid-to-lower transition toward the Commerce Layer, it sits naturally along the broad post-match flow leaving the Arena without controlling the civic routes that carry it. Away from tournament traffic it remains a lived-in residential district of family homes, practice spaces, guest balconies, food and ordinary neighborhood life. The quarter is warm-lit and generously proportioned, wine-red and cream against bronze fittings, with wide flightways, deep balconies and stalls built into every approach, and the smell of cooking reaching the lane above it at most hours. Feeding people, hosting rivals, keeping relationships alive and controlling the city's post-match social rhythm create genuine influence, and the house does not apologize for having built its standing that way. Winners and losers arrive together after a bracket and are fed the same way, which is the method rather than the decoration. The house competes seriously as well, and its contenders resent being read as an extension of the party. On an ordinary week the district runs on deliveries, neighborhood kitchens, children underfoot, music in the evening and a great deal of invisible work by the people who arrange who sits where. A guest list here is a political document nobody calls one.",
-    "hiddenInfo": "Feeding people, hosting rivals, keeping relationships alive and controlling the city's post-match social rhythm create genuine political influence, and Luxaryn understands exactly what it holds. Qartessa's food routes reach through the Commerce Layer and the Arena's street ring, which is why Luxaryn vendors occupy the best positions without ever having taken them by force. Salambor's control of access to the feast hall handles guest lists and rival spacing, and an invitation withheld is a message the whole city can read. Cross-house diplomacy happens here in a way it cannot at the Judges' Dais, because a shared table permits conversations that a tribunal forbids. The quarter's private frustration is Didobara, whose combat ambition is serious and who is persistently taken less seriously than the party around her; reducing her achievements to an excuse for a celebration is the fastest way to insult this house. Hannix carries the opposite reputation and is equally capable in both directions. Celebrating after a defeat is a genuine Luxaryn practice, not a consolation.",
-    "areas": {
-      "Hadavar’s Feast Hall": {
-        "description": "A warm, rearrangeable hall with a main feast floor, a family seating edge, a serving pass, a reception point for announced events and a working kitchen behind it. It handles celebrations, cross-house gatherings and ordinary neighborhood dining with equal seriousness. Hadavar receives here, universally liked and entirely aware of it, turning genuine friendship into political weight without pretending otherwise, while Salambor arranges who sits with whom, who needs distance and how to redirect a rematch before the furniture suffers. The floor is re-set between an event and an ordinary evening meal in the time it takes to clear the passes. Slow-roasted Korrin shoulder is the hall's prestige dish, though nobody has to eat heroically to belong.",
-        "paths": [
-          "After-Match Commons",
-          "Street Food Crown",
-          "House Guest Balconies",
-          "Festival Flightway"
-        ],
+    "id": "Luxaryn Quarter",
+    "components": {
+      "Location": {
+        "name": "Luxaryn Quarter",
+        "region": "The Arena Bowl",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Luxaryn Quarter proves that standing in Korrvane is not built only through victories. Set in the mid-to-lower transition toward the Commerce Layer, the district sits naturally along the broad post-match flow leaving the Arena without controlling the civic routes that carry that traffic. Away from tournament traffic, it remains a lived-in residential neighborhood of family homes, practice spaces, guest balconies, food, and ordinary daily life. The quarter is warm-lit and generously proportioned, finished in wine-red and cream against bronze fittings, with wide flightways, deep balconies, and stalls built into every approach. At most hours, the smell of cooking rises to reach the lane above. Feeding people, hosting rivals, keeping relationships alive, and controlling the city's post-match social rhythm create genuine influence, and the house does not apologize for having built its standing that way. Winners and losers arrive together after a bracket and are fed in the same way, which is the house's deliberate method rather than mere decoration. Even so, the house competes seriously, and its contenders sharply resent being read as a mere extension of the party. On an ordinary week, the district runs on deliveries, neighborhood kitchens, children underfoot, evening music, and a great deal of invisible work by the people who arrange who sits where. Here, a guest list is a political document, though nobody calls it one.",
+        "hiddenInfo": "Feeding people, hosting rivals, keeping relationships alive, and controlling the city's post-match social rhythm generate real political leverage, and Luxaryn understands the exact weight of what it holds. Qartessa's food routes reach through both the Commerce Layer and the Arena's street ring, which is how Luxaryn vendors occupy the best positions without ever having seized them by force. Salambor's command over access to the feast hall governs guest lists and rival spacing alike. An invitation withheld is a message the entire city knows how to read. Cross-house diplomacy takes place here in a way it never can at the Judges' Dais, because a shared table permits conversations that a tribunal forbids. The quarter's private frustration centers on Didobara, whose combat ambition is dead serious and who is persistently taken less seriously than the festivities around her. Reducing her achievements to an excuse for a celebration is the fastest way to insult this house. Hannix carries the opposite reputation while remaining equally capable in both directions. Celebrating after a defeat is a genuine Luxaryn practice and is no consolation.",
+        "x": 39,
+        "y": -19,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ce64f436-9adb-4d6b-9fc7-4406d42d3b09.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9380372b-0a2c-41b0-baf3-46818d4772d3.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,170 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Hadavar’s Feast Hall": true,
+          "Festival Flightway": true,
+          "Didobara’s Practice Yard": true,
+          "Hannix’s Party Court": true,
+          "Street Food Crown": true,
+          "House Guest Balconies": true,
+          "After-Match Commons": true,
+          "Music Steps": true
         }
       },
-      "Festival Flightway": {
-        "description": "A broad ceremonial flight route through the quarter, hung with banners and lit for announced events and processions. On celebration nights it carries slow formation flying rather than fast transit. The lane is wider than the traffic needs, its banner lines strung between the terraces on either side and re-tensioned before any announced event, and the balconies along it are treated as seating by everyone living behind them. Families fly it together at low speed, children included, and the etiquette shifts accordingly: no overtaking, no wake games, nothing that would make a slower flier uncomfortable. The rest of the week it is an ordinary, generously proportioned lane home.",
-        "paths": [
-          "Hadavar’s Feast Hall",
-          "After-Match Commons",
-          "Street Food Crown",
-          "Didobara’s Practice Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9baa38a4-1a0d-4d16-a61c-10ec0931e4be.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Didobara’s Practice Yard": {
-        "description": "A serious working training yard set back from the celebration spaces, in use at hours when the rest of the quarter is asleep or recovering. Didobara's combat ambition is genuine and the yard's condition proves it. The floor is worn through to the bedding in the working lines, the rigs are maintained rather than decorative, and the yard is screened from the flightway so nothing about it reads as part of the entertainment. She is a capable contender who wants to be recognized for her results, has considered competing under another name, and remains loyal anyway. Treating her results as a pretext for a party is the local definition of an insult.",
-        "paths": [
-          "Festival Flightway",
-          "After-Match Commons",
-          "Music Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/162e01bf-9adb-4eeb-ad08-a4d8e6dfb4c5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Hannix’s Party Court": {
-        "description": "An open court with a main gathering floor, a music position, a drinks-and-snacks edge, conversational seating and a kept-clear arrival zone that separates landings from dancing. The equipment is modern and maintained, not improvised. Hannix hosts here, seeing no contradiction between fighting seriously in the afternoon and hosting immediately afterward, and arrives dressed as though the celebration has already started. Rival houses mix on this floor because the arrival zone keeps the entrances from becoming confrontations. An evening can open with an energetic set and end with friends talking long after the music stops.",
-        "paths": [
-          "After-Match Commons",
-          "Music Steps",
-          "Street Food Crown",
-          "House Guest Balconies"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3bbe4bc1-83a7-4b86-9db0-60fc4611eaf0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Street Food Crown": {
-        "description": "A ring of stalls and carts crowning the quarter's main approach, serving portable food continuously from midday into the night. Vendors here supply the Arena's food ring as well and know the bracket schedule better than most competitors. Qartessa Luxaryn holds the route, knows what everyone orders and rather more of their private business than they realize, and fighters, officials, families and visitors talk freely around her counters. Queues form along the approach rail, orders are called across the ring, and a stall that runs out of something gets loudly and publicly mocked by the stall beside it. The smell reaches the flight lane above it.",
-        "paths": [
-          "Hadavar’s Feast Hall",
-          "Festival Flightway",
-          "Hannix’s Party Court",
-          "After-Match Commons"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/afa923c3-d528-45c2-b8fc-75188c9cf3e3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "House Guest Balconies": {
-        "description": "Guest accommodation balconies looking out over the quarter, kept ready for visiting houses, sponsors and cross-house friends. Placement on these balconies communicates standing precisely, which is why Salambor assigns them personally. The balconies are deep, sheltered on the windward side and furnished for people who intend to stay a while, each with its own landing step so a guest never has to arrive through anyone else's. Milkon works this part of the quarter hardest, wanting Luxaryn's informal popularity converted into explicit leverage, which Hadavar appreciates and others distrust. Rival guests are spaced with a care that looks accidental.",
-        "paths": [
-          "Hadavar’s Feast Hall",
-          "Hannix’s Party Court",
-          "Music Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a95c1ea3-2ecb-4344-8e3d-ba1c03c02943.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "After-Match Commons": {
-        "description": "The wide open commons where post-match traffic from the Arena settles into food, argument and company. Winners and losers arrive together and are fed the same way, which is the quarter's actual political method. The commons is open paving ringed with serving points and long shared tables, sheltered enough to hold a crowd in wind and large enough that nobody has to sit where they do not want to. Salambor works the room, separating people who should not be adjacent and steering an argument toward a table rather than a lane. A fighter who celebrates after losing is not thought unserious here. It is fullest on the nights when Luxaryn's own competitor lost.",
-        "paths": [
-          "Hadavar’s Feast Hall",
-          "Festival Flightway",
-          "Didobara’s Practice Yard",
-          "Hannix’s Party Court",
-          "Street Food Crown",
-          "Music Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/192e0806-9f59-4d41-a5fb-16a6adc51dd5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Music Steps": {
-        "description": "A terraced run of open steps where musicians play and audiences arrange themselves by how closely they want to listen. It remains open air and unenclosed, distinct from the party court next to it. The steps are broad stone treads cut into the terrace face, warm from the day, with the lower runs taken by people who came for the music and the upper ones by people who came to talk over it. Players work in rotation without any formal arrangement, and residents on the balconies above listen without ever coming down. Late in the evening the playing gets quieter and the steps fill with people who have stopped dancing.",
-        "paths": [
-          "Hannix’s Party Court",
-          "Didobara’s Practice Yard",
-          "House Guest Balconies",
-          "After-Match Commons"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/47f538fd-9cd9-401e-9c9e-66b28b52e4b4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 37
       }
-    },
-    "x": 39,
-    "y": -19,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/202fa3ea-a098-4a77-9e49-e8f9d1525d12.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

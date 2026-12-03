@@ -1,37 +1,46 @@
 {
   "discover_location_saltwind_route_waystation": {
-    "name": "discover_location_saltwind_route_waystation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Saltwind Route Waystation"
+    "id": "discover_location_saltwind_route_waystation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_saltwind_route_waystation",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "Saltwind Route Waystation",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found Saltwind Route Waystation for the first time. An unmanned waystation along the coastal freight corridor where route teamsters rest and check loads. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_saltwind_route_waystation",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "Saltwind Route Waystation",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_saltwind_route_waystation",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_saltwind_route_waystation",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 753
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Saltwind Route Waystation",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found Saltwind Route Waystation for the first time. An unmanned waystation along the coastal freight corridor where route teamsters rest and check loads. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_saltwind_route_waystation",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

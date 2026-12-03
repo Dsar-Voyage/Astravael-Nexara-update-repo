@@ -1,24 +1,33 @@
 {
   "Evidence Chain": {
-    "name": "Evidence Chain",
-    "description": "Connect physical evidence into a coherent investigative sequence, identifying what happened, in what order, and what is missing from the visible record.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Investigative Method",
-        "amount": 1
+    "id": "Evidence Chain",
+    "components": {
+      "Ability": {
+        "name": "Evidence Chain",
+        "description": "Connect physical evidence into a coherent investigative sequence, identifying what happened, in what order, and what is missing from the visible record.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Investigative Method",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "JMB_hQHl",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Investigation",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 157
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

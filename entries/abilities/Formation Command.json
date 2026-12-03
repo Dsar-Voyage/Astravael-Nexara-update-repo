@@ -1,15 +1,24 @@
 {
   "Formation Command": {
-    "name": "Formation Command",
-    "description": "Direct armed units as one instrument: deploy, hold, deny ground, rotate the line, pull back before it breaks. Effective only over troops trained to the doctrine and within the communications actually available; a formation whose commander is down or cut off reverts to its own fallback, and the plan is worth what its scouts saw.",
-    "bonus": 25,
-    "cooldown": 7,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Command",
-        "amount": 25
+    "id": "Formation Command",
+    "components": {
+      "Ability": {
+        "name": "Formation Command",
+        "description": "Direct armed units as one instrument: deploy, hold, deny ground, rotate the line, pull back before it breaks. Effective only over troops trained to the doctrine and within the communications actually available; a formation whose commander is down or cut off reverts to its own fallback, and the plan is worth what its scouts saw.",
+        "bonus": 25,
+        "cooldown": 7,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Command",
+            "amount": 25
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 694
       }
-    ]
+    }
   }
 }

@@ -1,19 +1,28 @@
 {
   "pulse_memory_220": {
-    "name": "pulse_memory_220",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "equals",
-        "value": 220
+    "id": "pulse_memory_220",
+    "components": {
+      "TriggerDefinition": {
+        "name": "pulse_memory_220",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "equals",
+            "value": 220
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "A memory beat: someone repeats a public fact about the player, accurate or slightly wrong in the way rumour is, and it has changed how one ordinary person treats them. Private facts stay private; only what was witnessed travels."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 630
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "A memory beat: someone repeats a public fact about the player, accurate or slightly wrong in the way rumour is, and it has changed how one ordinary person treats them. Private facts stay private; only what was witnessed travels."
-      }
-    ]
+    }
   }
 }

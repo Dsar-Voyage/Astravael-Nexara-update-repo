@@ -1,39 +1,48 @@
 {
   "Span Listening": {
-    "name": "Span Listening",
-    "description": "Read a whole connected structural network, a bridge span, a tower cluster or a rail line, through vibration, holding continuous awareness of movement, load and fault across all of it while machines run.\n\nScale grows to everything the user's contact point is structurally connected to, and reliability grows to reading through the ordinary noise of a working structure rather than needing quiet. It cannot cross a true break or an isolating joint, and the farthest parts of the network are read only coarsely. It is awareness, not intervention, and does not identify people or read intent. Sustaining it is exhausting and narrows as the user tires.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Vibration and structural sensing",
-        "amount": 1
+    "id": "Span Listening",
+    "components": {
+      "Ability": {
+        "name": "Span Listening",
+        "description": "Read a whole connected structural network, a bridge span, a tower cluster or a rail line, through vibration, holding continuous awareness of movement, load and fault across all of it while machines run.\n\nScale grows to everything the user's contact point is structurally connected to, and reliability grows to reading through the ordinary noise of a working structure rather than needing quiet. It cannot cross a true break or an isolating joint, and the farthest parts of the network are read only coarsely. It is awareness, not intervention, and does not identify people or read intent. Sustaining it is exhausting and narrows as the user tires.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Vibration and structural sensing",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Professional Standard",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Perception",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "characterLevel",
-        "amount": 12
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Professional Standard",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Perception",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 368
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

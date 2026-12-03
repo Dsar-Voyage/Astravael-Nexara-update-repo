@@ -1,24 +1,20 @@
 {
   "Ashslope Vent Crossing": {
-    "name": "Ashslope Vent Crossing",
-    "region": "The Ash Slopes",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 14,
-    "y": -12,
-    "basicInfo": "A treacherous traverse across loose ash slopes south of Ignivex where active vents open without warning and the ground shifts underfoot. Corsair route crews use this crossing to bypass the formal gate checkpoints on the wall routes. The ash is deep, grey, and featureless — a Glassmidge swarm rises here before every storm, and the crossing is impassable until the front has passed.",
-    "hiddenInfo": "Corsair smugglers maintain a cached rope line across the worst section of the slope, anchored to buried stakes that look like vent markers. The route bypasses Volen's wall gate entirely, which is the point. A Ventcrawler gallery system runs beneath the crossing, and the ash has collapsed into it twice this season — the second time with a Corsair runner on top. They survived. The crawler did not appreciate the visit.",
-    "areas": {
-      "Upper Ash Field": {
-        "description": "Deep loose ash on a slope steep enough that every step slides backward half its length. The ash is grey, fine, and warm. Vent steam rises in thin columns from cracks in the slope. A rope line — old, frayed, anchored to buried stakes — runs across the slope at chest height. Without the rope, the crossing is a controlled slide toward the vent cracks below. Glassmidge casings crunch underfoot.",
-        "paths": [
-          "Vent Crack Zone",
-          "Collapsed Gallery"
-        ],
+    "id": "Ashslope Vent Crossing",
+    "components": {
+      "Location": {
+        "name": "Ashslope Vent Crossing",
+        "region": "The Ash Slopes",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 14,
+        "y": -12,
+        "basicInfo": "A treacherous traverse cuts across the loose ash slopes south of Ignivex, where active vents break open without warning and the ground shifts underfoot. Corsair route crews use this crossing to bypass the formal gate checkpoints along the wall routes. The ash lies deep, gray, and featureless across the incline. Before every storm, a Glassmidge swarm rises here, and the crossing is impassable until the weather front moves past.",
+        "hiddenInfo": "Corsair smugglers maintain a cached rope line across the worst section of the slope, anchoring it to buried stakes that look like vent markers. The whole point of the trail is that it bypasses Volen's wall gate entirely. Beneath the crossing runs a Ventcrawler gallery system, and the surface ash has collapsed into those tunnels twice this season. The second time the ash gave way, a Corsair runner was on top of it. The runner survived, though the crawler did not appreciate the intrusion.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0f772588-cf10-4eb4-a807-c69f9bd93538.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee63addb-7671-4ed6-b82e-19d395db50b2.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,76 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Upper Ash Field": true,
+          "Vent Crack Zone": true,
+          "Collapsed Gallery": true,
+          "Lower Ash Runout": true
         }
       },
-      "Vent Crack Zone": {
-        "description": "A band of cracked ground across the middle of the slope where vents open in narrow fissures. Steam and heat rise from the cracks — some hiss, some are silent. The silent ones are worse: they open without warning when the pressure below shifts. The ash around active cracks is discoloured yellow-grey with mineral deposits. A burned boot lies beside a crack that was not there last week.",
-        "paths": [
-          "Upper Ash Field",
-          "Lower Ash Runout"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad2f43b2-8526-41fb-9f14-cc5c3673ef96.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Collapsed Gallery": {
-        "description": "A section of slope where the ash has dropped into a Ventcrawler gallery below, leaving a ragged pit two Starian-lengths across. The gallery is visible at the bottom — smooth-walled, warm, glowing faintly with mineral deposits. A Ventcrawler's tail club is visible in the gallery, wedged defensively. Rope fragments hang from the slope above where the cached line broke during the collapse.",
-        "paths": [
-          "Upper Ash Field"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a1d9ca73-2c7c-490f-9e16-6e96f0cd9959.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lower Ash Runout": {
-        "description": "The base of the ash slope where loose material has run out into a fan of grey debris on flat dark rock. The Corsair route emerges here, marked with small cairns of dark stone that blend into the natural rubble. The formal wall routes are visible to the north as a dark line against the sky. Anyone standing here is visible from the wall-top walkway if the watch is looking south.",
-        "paths": [
-          "Vent Crack Zone"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4606b909-8b7e-4194-bbab-71e8bf5efa0b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 149
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf51ea8f-a47f-4a34-a2ac-8f5cbf1ec40f.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

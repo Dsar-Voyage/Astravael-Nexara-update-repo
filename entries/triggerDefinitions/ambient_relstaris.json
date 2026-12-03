@@ -1,29 +1,38 @@
 {
   "ambient_relstaris": {
-    "name": "ambient_relstaris",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "event.active",
-        "operator": "equals",
-        "value": false
+    "id": "ambient_relstaris",
+    "components": {
+      "TriggerDefinition": {
+        "name": "ambient_relstaris",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "event.active",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Relstaris City"
+          },
+          {
+            "type": "story",
+            "query": "The player is arriving in, entering, or first exploring the public areas of Relstaris City and the scene has not yet established the city's atmosphere"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Set the atmosphere of Relstaris: the planetary capital, silver and white terraces ascending toward the Citadel, the Republic Forum visible above, Republic banners on the Grand Approach. The air carries conversation from a hundred districts. Academy students cross in house colors, civic workers move between the Forum Heights and the Grand Market, and the Living Archive's terraces hold people reading in the open. The Citadel's presence overhead is constant — old stone, old power, and the Republic built on top of it. The city feels governed, educated, and aware of its own importance. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Relstaris City"
-      },
-      {
-        "type": "story",
-        "query": "The player is arriving in, entering, or first exploring the public areas of Relstaris City and the scene has not yet established the city's atmosphere"
+      "Template": {},
+      "Order": {
+        "order": 649
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Set the atmosphere of Relstaris: the planetary capital, silver and white terraces ascending toward the Citadel, the Republic Forum visible above, Republic banners on the Grand Approach. The air carries conversation from a hundred districts. Academy students cross in house colors, civic workers move between the Forum Heights and the Grand Market, and the Living Archive's terraces hold people reading in the open. The Citadel's presence overhead is constant — old stone, old power, and the Republic built on top of it. The city feels governed, educated, and aware of its own importance. Do not start a quest or introduce a named NPC. Describe what the player sees, hears, and feels."
-      }
-    ]
+    }
   }
 }

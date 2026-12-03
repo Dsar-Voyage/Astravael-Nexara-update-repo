@@ -1,27 +1,30 @@
 {
   "arena_cycle_reset": {
-    "name": "arena_cycle_reset",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "arena_cycle_reset",
+    "components": {
+      "TriggerDefinition": {
+        "name": "arena_cycle_reset",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "operator": "greaterThanOrEqual",
+            "value": 1,
+            "key": "arena.stage"
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\n\nconst q=JSON.parse(storage.nxBracket||'{}');\nconst civil=d+(c.offset||12);\nconst cycle=Math.floor((civil-1)/10), day=(civil-1)%10+1;\nconst stage=Number(check({type:'read-number',key:'arena.stage'}))||0;\nconst round=Number(check({type:'read-number',key:'arena.round'}))||0;\nconst story=String(check({type:'story-text'})||'').replace(/<[^>]*>/g,'');\nif(q.cycle===undefined||q.cycle===cycle||stage<1){skip=true;return;}\nstorage.nxBracket=JSON.stringify({cycle});\neffects.push(\n {type:'write-number',key:'arena.stage',operator:'set',value:0},\n {type:'write-number',key:'arena.round',operator:'set',value:0},\n {type:'story',instruction:\"New Korrvane bracket tenday: results stand on Victory Wall and Local Bracket Displays. The old title and record remain; only the current run resets. Nothing is defended; entrants register afresh. Qualifiers open days 1–6; state today's phase.\"}\n);\n})();"
       },
-      {
-        "type": "read-number",
-        "key": "calendar.day_of_tenday",
-        "operator": "equals",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "arena.stage",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 454
       }
-    ],
-    "script": "const d=check({type:'read-number',key:'calendar.day'})||0;if(storage.lastReset===d){skip=true;}else{storage.lastReset=d;effects.push({type:'write-number',key:'arena.stage',operator:'set',value:0});effects.push({type:'write-number',key:'arena.round',operator:'set',value:0});effects.push({type:'story',instruction:'A new tenday and a new bracket cycle in Korrvane: last cycle\\'s results are on the Victory Wall and the Local Bracket Displays, the qualifier lists are open again, and any entrant who wants to compete registers afresh. Titles already won are kept as record; nothing is defended.'});}",
-    "effects": []
+    }
   }
 }

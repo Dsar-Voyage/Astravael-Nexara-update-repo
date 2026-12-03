@@ -1,35 +1,44 @@
 {
   "npc_regard_vaelor_corsair_harm": {
-    "name": "npc_regard_vaelor_corsair_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bVaelor\\b"
+    "id": "npc_regard_vaelor_corsair_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_vaelor_corsair_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bVaelor\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just wronged Vaelor Corsair — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Vaelor Corsair knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Rux Corsair's Sword School"
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Vaelor Corsair",
+            "operator": "subtract",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just wronged Vaelor Corsair — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Vaelor Corsair knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Rux Corsair's Sword School"
+      "Template": {},
+      "Order": {
+        "order": 722
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Vaelor Corsair",
-        "operator": "subtract",
-        "value": 3
-      }
-    ]
+    }
   }
 }

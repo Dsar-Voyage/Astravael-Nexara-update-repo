@@ -1,37 +1,46 @@
 {
   "discover_location_the_relstaris_core": {
-    "name": "discover_location_the_relstaris_core",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Relstaris Core"
+    "id": "discover_location_the_relstaris_core",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_the_relstaris_core",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "The Relstaris Core",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found The Relstaris Core for the first time. The Relstaris Core is the vast ancient energy system housed beneath the Citadel that powers the capital. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_the_relstaris_core",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "The Relstaris Core",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_the_relstaris_core",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_the_relstaris_core",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 742
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "The Relstaris Core",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found The Relstaris Core for the first time. The Relstaris Core is the vast ancient energy system housed beneath the Citadel that powers the capital. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_the_relstaris_core",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

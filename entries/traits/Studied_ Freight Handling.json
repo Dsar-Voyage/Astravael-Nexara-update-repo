@@ -1,22 +1,31 @@
 {
   "Studied: Freight Handling": {
-    "name": "Studied: Freight Handling",
-    "description": "Prior study of loading, securing, and organizing cargo for transport — weight distribution, damage prevention, and efficient space use.\n\nUseful for dock work, warehouse operations, vehicle loading, and ensuring goods arrive undamaged. Grants Freight Handling +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Freight Handling before the story begins — prior training in loading, securing, and organizing cargo for transport — weight distribution, damage prevention, and efficient space use. The +15 Freight Handling bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Freight Handling",
-        "modifier": 15
+    "id": "Studied: Freight Handling",
+    "components": {
+      "Trait": {
+        "name": "Studied: Freight Handling",
+        "description": "Prior study of loading, securing, and organizing cargo for transport — weight distribution, damage prevention, and efficient space use.\n\nUseful for dock work, warehouse operations, vehicle loading, and ensuring goods arrive undamaged. Grants Freight Handling +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Freight Handling before the story begins — prior training in loading, securing, and organizing cargo for transport — weight distribution, damage prevention, and efficient space use. The +15 Freight Handling bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Freight Handling",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1340
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,24 +1,20 @@
 {
   "Steepfall Trailhound Run": {
-    "name": "Steepfall Trailhound Run",
-    "region": "Steepfall Timber",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 13,
-    "y": -4,
-    "basicInfo": "Dense conifer forest on a steep pitch below the Quilrath highlands, used by Dravon patrol crews and Dustfall volunteer handlers for Trailhound training runs and fauna tracking exercises. The close timber and deadfall-covered floor make visibility poor and scent work essential. Ridgewing territory begins at the treeline above.",
-    "hiddenInfo": "Dravon security uses this ground to train Trailhounds for urban search-and-rescue — the steep, cluttered terrain simulates collapsed blockwork. Unofficial hunts happen here too: off-duty patrol officers tracking Dustrunners that have pushed into the timber from the east. The handlers keep this quiet because Quilrath's civic code technically prohibits recreational hunting within the city's patrol radius.",
-    "areas": {
-      "Trailhead Clearing": {
-        "description": "A small clearing where the timber thins enough for a handler to brief a team. Packed needle litter underfoot, a wooden equipment rack between two conifers, and Trailhound scratching posts worn smooth. Boot tracks and paw prints lead in three directions into the dark timber. A Dravon patrol marker post stands at the north edge.",
-        "paths": [
-          "Dense Canopy Track",
-          "Deadfall Gully"
-        ],
+    "id": "Steepfall Trailhound Run",
+    "components": {
+      "Location": {
+        "name": "Steepfall Trailhound Run",
+        "region": "Steepfall Timber",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 13,
+        "y": -4,
+        "basicInfo": "A dense conifer forest rises on a steep pitch below the Quilrath highlands, where Dravon patrol crews and Dustfall volunteer handlers conduct Trailhound training runs and fauna-tracking exercises. Close-standing timber and a deadfall-covered forest floor keep visibility poor, making scent work essential on the slope. Above the timber, Ridgewing territory begins right at the treeline.",
+        "hiddenInfo": "Dravon security uses this steep, cluttered ground to train Trailhounds for urban search-and-rescue work, since the pitched slope and cluttered terrain closely simulate collapsed blockwork. Unofficial hunts take place in the timber as well, with off-duty patrol officers tracking Dustrunners that have pushed in from the east. The handlers keep those runs quiet because Quilrath's civic code technically prohibits recreational hunting within the city's patrol radius.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2fc9b3ea-7641-41d4-afa6-b053ec69e434.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45faa520-6c2a-40e2-b8fa-80f637badcf0.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,78 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Trailhead Clearing": true,
+          "Dense Canopy Track": true,
+          "Deadfall Gully": true,
+          "Ridge Treeline": true
         }
       },
-      "Dense Canopy Track": {
-        "description": "A narrow game trail through close-standing conifers, the canopy so tight overhead that the light drops to a green-grey twilight. The trail is marked with handler blazes on the trunks — claw marks at hip height, Trailhound nose-level. Fieldmoth cocoons hang in clusters from the lower branches. The ground is soft, wet, and nearly silent underfoot.",
-        "paths": [
-          "Trailhead Clearing",
-          "Ridge Treeline"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3519d1f9-c447-40b4-a802-687bd70233af.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Deadfall Gully": {
-        "description": "A steep gully choked with fallen timber, the trunks green with moss and treacherous underfoot. Water runs beneath the deadfall in a thin cold stream. Scent pools here — Trailhounds work this gully with focused intensity. A Dustrunner den has been dug into the bank beneath a root mass, the entrance screened by fallen branches.",
-        "paths": [
-          "Trailhead Clearing",
-          "Ridge Treeline"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5929ae86-8da1-43d2-9cea-c3b90cd72f00.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ridge Treeline": {
-        "description": "The timber thins and stops at a line of bare grey rock where the slope steepens toward the highland ridges above. Wind comes across the open rock in gusts that carry the smell of snow. Ridgewing territory markers — large pellet accumulations and talon-scored stone — line the treeline. Looking up, the sky above the ridge is watched.",
-        "paths": [
-          "Dense Canopy Track",
-          "Deadfall Gully"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d79435a0-a90d-47b3-8adc-7ae149162b30.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 143
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbf96c72-3e5a-4d07-b1e7-4b08c46e3d4b.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

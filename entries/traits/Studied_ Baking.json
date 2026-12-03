@@ -1,22 +1,31 @@
 {
   "Studied: Baking": {
-    "name": "Studied: Baking",
-    "description": "Prior study of preparing baked goods — bread, pastries, and grain-based foods using precise measurements and temperature control.\n\nUseful for food production, hospitality, market trade, and provisioning for travel or events. Grants Baking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Baking before the story begins — prior training in preparing baked goods — bread, pastries, and grain-based foods using precise measurements and temperature control. The +15 Baking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Baking",
-        "modifier": 15
+    "id": "Studied: Baking",
+    "components": {
+      "Trait": {
+        "name": "Studied: Baking",
+        "description": "Prior study of preparing baked goods — bread, pastries, and grain-based foods using precise measurements and temperature control.\n\nUseful for food production, hospitality, market trade, and provisioning for travel or events. Grants Baking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Baking before the story begins — prior training in preparing baked goods — bread, pastries, and grain-based foods using precise measurements and temperature control. The +15 Baking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Baking",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1237
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

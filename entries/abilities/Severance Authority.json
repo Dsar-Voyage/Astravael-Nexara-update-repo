@@ -1,24 +1,33 @@
 {
   "Severance Authority": {
-    "name": "Severance Authority",
-    "description": "Break resonant connections—magical workings, affinity expressions, embodied effects—with precision that isolates the target from its source without collateral disruption. Stronger connections require more effort.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Resonance Severance",
-        "amount": 1
+    "id": "Severance Authority",
+    "components": {
+      "Ability": {
+        "name": "Severance Authority",
+        "description": "Break resonant connections—magical workings, affinity expressions, embodied effects—with precision that isolates the target from its source without collateral disruption. Stronger connections require more effort.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Resonance Severance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 240
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

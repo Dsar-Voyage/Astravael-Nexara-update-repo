@@ -1,29 +1,38 @@
 {
   "Fault Split": {
-    "name": "Fault Split",
-    "description": "Open a controlled break through a mass of stone, masonry or compacted debris along a line you choose, splitting it into pieces that can be moved or letting a wall section drop where you want it.\n\nThe split follows real weaknesses; sound, homogeneous material resists, and the pieces fall as gravity dictates, not by your choice. It is demolition: loud, slow to set up and dangerous to everyone near the line, and used on an occupied or load-bearing element it brings down more than intended. Living bodies are not a valid target.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Fault Split",
+    "components": {
+      "Ability": {
+        "name": "Fault Split",
+        "description": "Open a controlled break through a mass of stone, masonry or compacted debris along a line you choose, splitting it into pieces that can be moved or letting a wall section drop where you want it.\n\nThe split follows real weaknesses; sound, homogeneous material resists, and the pieces fall as gravity dictates, not by your choice. It is demolition: loud, slow to set up and dangerous to everyone near the line, and used on an occupied or load-bearing element it brings down more than intended. Living bodies are not a valid target.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Pressure shearing",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Pressure shearing",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 327
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

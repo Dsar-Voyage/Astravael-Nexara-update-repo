@@ -1,9 +1,18 @@
 {
   "Trapping": {
-    "name": "Trapping",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: placing, baiting and maintaining an appropriate capture device for a known quarry and checking it safely, without granting its construction expertise. Not: building the device from raw stock, which is Carpentry. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Trapping",
+    "components": {
+      "Skill": {
+        "name": "Trapping",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: placing, baiting and maintaining an appropriate capture device for a known quarry and checking it safely, without granting its construction expertise. Not: building the device from raw stock, which is Carpentry. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
   }
 }

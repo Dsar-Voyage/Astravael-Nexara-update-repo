@@ -1,29 +1,20 @@
 {
   "Dustfall": {
-    "name": "Dustfall",
-    "region": "Dustfall Core",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "Dustfall is the broad settlement itself: stacked cargo homes, patched environmental towers and salvaged plating strung along a single working strip. It stands in tropical coastal desert near volcanic Ignivex, with ocean access and no major freshwater river serving as a settlement-wide supply artery, so the air is dry, the wind scores every exposed surface and the daylight arrives hard and flat off pale ground. The place is built from cargo modules, alien metal, old stone, reinforced glass and salvaged infrastructure, lit by practical work lamps, gate light, strip lighting and that desert daylight, and personalised throughout with house fragments, paint, fabric, tools, signs and family objects. Nobody rules it, so the strip carries the town's civic life instead, from the water station to the job rail to the communal meal yard. Nothing here is technologically backward: advanced Starian machinery stands inside hand-built repair, and shortage turns on cost, compatible parts, maintenance and coordination rather than on primitive equipment. Households tell different accounts of when the accumulation became home and agree on no founding date. It is dry, armed, worn and genuinely inhabited, with weapons rests standing beside family tables, childcare shared across doorways and shopkeepers sweeping dust off good machinery before opening.",
-    "hiddenInfo": "The settlement hub deliberately does not absorb the specialised work of its bars, repair district, housing, gate, perimeter or routehead, and the gap shows most when something breaks. A Corsair shipment of Contair equipment has failed to arrive, so ammunition, medical stock, spare parts and Lunar Gate components are all short at once, and no major house is coming to sort it out. Prices along the strip are already moving. Public arguments about who is hoarding, who is feeding undeclared arrivals and whether the gate should be shut for a while surface here before they reach the Long Shot's dispute table. Draxen Sol organises town-wide response without holding any office, Sennra Sol's reputation spills out of her bar into the street, and Kell Ardan is reliably somewhere he is not supposed to be. Maressa Oryn keeps an immaculate garment-cleaning storefront here and accepts contract killings elsewhere, which the strip knows and does not discuss. Temporary incident delegates can be authorised by affected households, businesses and crews during an emergency; their mandate expires with the incident and creates no permanent authority.",
-    "areas": {
-      "Main Settlement Strip": {
-        "description": "The settlement's spine: a wind-scored run of reinforced shopfronts, cargo-module frontage and hard-worn paving under strip lighting and work lamps. It is open to the sky, and the desert daylight comes down hard enough that most frontage carries improvised shade in whatever materials a household had spare. Everything civic passes along it, from deliveries to arguments to first arrivals. Carriers work loads along the paving, shopkeepers clear their thresholds before opening, children are sent along it on errands, and crews back from a route walk it slowly so that people can see them. No one holds an office here and no one directs the traffic; precedence is settled face to face and then honoured. The dust gets into everything, and every doorway has a seal somebody has repaired at least twice.",
-        "paths": [
-          "Public Water and Environmental Station",
-          "Shared Cargo Court",
-          "Open Carry Walk",
-          "Informal Job Rail",
-          "Dustfall Meal Yard",
-          "Public Repair Board",
-          "Quiet Thread storefront",
-          "The Held Seat",
-          "General Arrival Shelf"
-        ],
+    "id": "Dustfall",
+    "components": {
+      "Location": {
+        "name": "Dustfall",
+        "region": "Dustfall Core",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "Dustfall is the broad settlement itself: stacked cargo homes, patched environmental towers, and salvaged plating strung along a single working strip. It stands in tropical coastal desert near volcanic Ignivex, with ocean access and no major freshwater river serving as a settlement-wide supply artery, so the air stays dry, the wind scores every exposed surface, and the daylight arrives hard and flat off pale ground. Built from cargo modules, alien metal, old stone, reinforced glass, and salvaged infrastructure, the town is lit by practical work lamps, gate light, strip lighting, and that hard desert glare, and personalized throughout with house fragments, paint, fabric, tools, signs, and family objects. Nobody rules it, so the strip carries the settlement's civic life instead, running from the water station to the job rail to the communal meal yard. Nothing here is technologically backward: advanced Starian machinery stands inside hand-built repairs, and shortages turn on cost, compatible parts, maintenance, and coordination rather than on primitive equipment. Households tell different accounts of when this accumulation became home and agree on no founding date. It is dry, armed, worn, and genuinely inhabited, a place where weapons rests stand beside family tables, childcare is shared across doorways, and shopkeepers sweep dust off good machinery before opening.",
+        "hiddenInfo": "The settlement hub deliberately does not absorb the specialized work of its bars, repair district, housing, gate, perimeter, or routehead, and the gap shows most when something breaks. A Corsair shipment carrying Contair equipment has failed to arrive, leaving ammunition, medical stock, spare parts, and Lunar Gate components all short at once, and no major house is coming to sort it out. Prices along the strip are already moving. Public arguments about who is hoarding, who is feeding undeclared arrivals, and whether the gate should be shut for a while surface out here in the open before they ever reach the Long Shot's dispute table. Draxen Sol organizes town-wide response without holding any office, Sennra Sol's reputation spills out of her bar into the street, and Kell Ardan is reliably somewhere he is not supposed to be. Maressa Oryn keeps an immaculate garment-cleaning storefront here and accepts contract killings elsewhere—a fact the strip knows and does not discuss. During an emergency, affected households, businesses, and crews can authorize temporary incident delegates. Their mandate expires with the incident and creates no permanent authority.",
+        "x": -15,
+        "y": 55,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/72253805-54d4-4fae-829f-2eebe002d6ca.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7575f6c6-4131-4e28-8cfb-f75b1317f0b1.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -32,222 +23,25 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Main Settlement Strip": true,
+          "Public Water and Environmental Station": true,
+          "Shared Cargo Court": true,
+          "Open Carry Walk": true,
+          "Informal Job Rail": true,
+          "Dustfall Meal Yard": true,
+          "Public Repair Board": true,
+          "Mixed-House Housing Edge": true,
+          "Quiet Thread storefront": true,
+          "General Arrival Shelf": true,
+          "The Held Seat": true
         }
       },
-      "Public Water and Environmental Station": {
-        "description": "A patched treatment and distribution point where households draw potable supply, top up collectors and argue about contribution and maintenance. It is a squat block of plating and reinforced glass with tanks braced against the wind, humming at a pitch residents stop hearing within a week of moving in. Filter stacks and control panels are advanced machinery wrapped in hand-built repairs. Ocean water can be processed with the technology available, but no authority has held Dustfall long enough to sustain a settlement-wide coastal supply, so local treatment, recycling, storage and purchased deliveries cover the difference unevenly. Households bring their own containers and take their turn. Queue conversation is almost always about whose turn it is to pay for the part that failed last month.",
-        "paths": [
-          "Main Settlement Strip",
-          "Dustfall Meal Yard",
-          "Mixed-House Housing Edge"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d4f473f-6c39-4e37-84cc-c2fbe2d6f682.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Shared Cargo Court": {
-        "description": "An open square of stacked containers and sling frames where incoming freight is broken down and divided among carriers and crews. The container walls make the only real shade in the middle of the day, and the ground between them is packed hard and scarred by years of dragged crates. Loads are sorted by terrain, warning and passenger need rather than by any schedule. Dustfall is a transshipment point rather than a destination, so much of what lands here is bound elsewhere before long, and the division is argued out among operators who have handled one another's freight for years. Fragile stock, medicine, restricted cargo and ordinary household goods pass through the same frames. On a good day the court smells of hot metal and packing foam; on a bad one it sits conspicuously empty.",
-        "paths": [
-          "Main Settlement Strip",
-          "General Arrival Shelf",
-          "Informal Job Rail",
-          "Public Repair Board"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/06f25998-0bfa-4551-b70a-c78e7bdc0be9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Open Carry Walk": {
-        "description": "The stretch where Dustfall's weapons culture is simply visible: sidearms worn openly, rifles slung, nobody remarking on it. Weapons stay visible unless someone has a reason to hide one, and the people carrying them are cooks, teachers, parents, haulers and boarding-house keepers as often as they are crew. Patched armour plates, flight-safe holsters and repaired field kit pass along the walk beside shopping and lesson bags. Custom rather than law governs behaviour here, and the custom is strict about muzzle discipline near children. Nothing about the display is theatrical; it is compensation for the plain fact that the settlement offers no guarantee danger will wait for a defender. Newcomers who overreact to an armed passerby are identified within the first hour.",
-        "paths": [
-          "Main Settlement Strip",
-          "General Arrival Shelf",
-          "Mixed-House Housing Edge"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/96007aac-ff30-4927-8ff1-0fc782dae114.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Informal Job Rail": {
-        "description": "A length of railing and posted scrap where day work is offered and taken without contracts: hauling, digging out a buried housing, standing a night watch. The rail is a welded run of salvaged bar, polished bright along the top by the forearms of people waiting, with slates and scrap panel hung off it carrying whatever is on offer this morning. Payment is agreed face to face and remembered publicly, in credits or in a favour whose terms both sides can state. People are free to refuse a job, and everyone else is free to remember the refusal. Householders come here for an afternoon's help as readily as crews come for a body to fill out a run. Standing at the rail is not shameful in Dustfall, but standing there too many days running gets noticed.",
-        "paths": [
-          "Main Settlement Strip",
-          "Shared Cargo Court",
-          "Public Repair Board"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2e8f237d-718d-4e68-996f-1ef4d48c8a40.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Dustfall Meal Yard": {
-        "description": "The communal kitchen yard: cooking stations, a shared serving line, household tables, a container-return point and a preservation-and-wash workspace. It is walled enough to break the wind and roofed in sections against the glare, and the cooking equipment is sophisticated, repeatedly repaired and kept scrupulously clean. Resident cooks assemble a substantial mixed grill from whatever actually arrived, with Messa Taar and Brask Hollan often involved. Households that cannot each run a full kitchen eat here as routine rather than charity, children are fed first and watched by whoever is nearest, and a crew coming back intact is reason enough for the yard to fill. During real shortage the temporary-sharing custom takes over and debts resume afterwards, which everyone understands going in.",
-        "paths": [
-          "Main Settlement Strip",
-          "Mixed-House Housing Edge",
-          "Public Water and Environmental Station"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9351939-0e59-4af3-995f-342e9ccdcb3f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Repair Board": {
-        "description": "A weathered display of open repair requests, parts wanted, warnings and settled jobs, updated by anyone with a marker and a grievance. The board is a panel of salvaged plate under a shade hood, its surface written over so many times that old entries show faintly through the new ones. It is the closest thing the settlement has to public works. Breaking essential infrastructure means helping repair it or paying someone who can, and this is where that obligation becomes public: a household names what failed, a technician names what it would take, and the gap between the two sits there in front of everybody. Longstanding entries that nobody will fund become a running joke and, occasionally, a genuine emergency.",
-        "paths": [
-          "Main Settlement Strip",
-          "Shared Cargo Court",
-          "Informal Job Rail"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9175b81-c662-4ec7-960c-8f2e1c312f48.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Mixed-House Housing Edge": {
-        "description": "Where the strip frays into housing: cargo modules painted with fragments of half a dozen house colours, none of them ruling anything. Stairs run up the outsides, walkways bridge between roofs, and the gaps between modules are strung with drying laundry and cable runs somebody has labelled by hand. Small-house survivors, refugees and unaffiliated workers live side by side with their old banners cut down into curtains. Some marks are displayed proudly, some cut away, some painted over and still legible underneath, and the neighbours know which is which without discussing it. Doors stand open in the cooler hours and the households mind one another's children as a matter of course. Children fly short hops between roofs while somebody shouts about landing distances.",
-        "paths": [
-          "Open Carry Walk",
-          "Dustfall Meal Yard",
-          "Public Water and Environmental Station",
-          "Quiet Thread storefront"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/30688d7c-0f86-423a-89ae-617efbc7a076.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quiet Thread storefront": {
-        "description": "Maressa Oryn's public counter for garment cleaning, residue removal and formal repair, with everything returned in better condition than it arrived. The room is sealed properly and lit evenly rather than harshly, and the equipment behind the counter is well-maintained current work rather than anything improvised. The shop is quiet, precise and noticeably free of dust, which in Dustfall reads as a considerable and deliberate expense. Ordinary customers bring mourning clothes, a child's coat to be let out, armour-cloth whose weave needs restoring, and they are served with the same exactness as anyone else. Customers who bring in clothing with awkward stains are asked no questions, which is part of what they are paying for.",
-        "paths": [
-          "Main Settlement Strip",
-          "Mixed-House Housing Edge"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/249258aa-ceb9-4289-9e57-226de4c84030.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "General Arrival Shelf": {
-        "description": "A broad open landing shelf with worn flight markers where travellers set down and orient themselves. The surface is plated, swept and scoured pale by wind-driven dust, the markers repainted often enough to be read and never often enough to look new. Arrivals are met by nobody official; the shelf simply faces the strip and lets people work out where to go. There is no checkpoint, no registration and nobody asking for documents, which is the first thing most arrivals notice and the second thing they distrust. Water sits at the edge of the shelf and a first container is not charged for. Newcomers usually stand here a moment too long, which locals read as accurately as a manifest.",
-        "paths": [
-          "Main Settlement Strip",
-          "Shared Cargo Court",
-          "Open Carry Walk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b4b71829-876e-4a9f-b3f8-7599a1e88ec0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Held Seat": {
-        "description": "A small café on the strip with repaired fittings, an effective dust seal and seats people actually want to use: a brew-and-order counter, inside tables, a waiting bench and a wash-and-service compartment. The seal is the selling point; inside, the air is still and the light softer than the glare outside, and people linger well past what they ordered. Cyrra comes straight or with Selka, alongside Terva bread and whatever cooked stock exists. A clear display shows what is genuinely available rather than an impossible menu, and it is amended through the day as things run out. Off-shift workers, parents waiting on lessons and crews killing an hour before a load is ready all use the same tables, and the bench by the door is where people sit when they are early for something they are dreading.",
-        "paths": [
-          "Main Settlement Strip"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6deef33b-8a97-4f00-a280-957d4780bb2f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 0
       }
-    },
-    "x": -15,
-    "y": 55,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4682685d-57ab-4415-bf66-458111f6e546.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

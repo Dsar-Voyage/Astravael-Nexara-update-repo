@@ -1,51 +1,60 @@
 {
   "Marrik": {
-    "name": "Marrik",
-    "description": "a diminished combat and acceleration House associated with Dustfall and Relstaris. Once tried to sell rising combat prestige; repeated injuries from exceeding control led to ridicule and lost standing. What remains is honest training and conditioning.\n\nNo accelerated innate power. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Endurance, +1 Agility, +5 Starian Flight.",
-    "traitNarrativeEffects": "House Marrik formative training emphasises physical conditioning, flight practice and honest effort within actual limits. The character trains hard, respects the line between ambition and recklessness, and carries the family lesson that overreaching has consequences. Present situations where physical conditioning matters and where pride must be earned carefully. Explicit alternatives: agility; Running => [Creator culture] Marrik / agility / K002; agility; Teaching => [Creator culture] Marrik / agility / K034; presence; Starian Flight => [Creator culture] Marrik / presence / K164; presence; Running => [Creator culture] Marrik / presence / K002; presence; Teaching => [Creator culture] Marrik / presence / K034. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "endurance",
-        "modifier": 1
+    "id": "Marrik",
+    "components": {
+      "Trait": {
+        "name": "Marrik",
+        "description": "a diminished combat and acceleration House associated with Dustfall and Relstaris. Once tried to sell rising combat prestige; repeated injuries from exceeding control led to ridicule and lost standing. What remains is honest training and conditioning.\n\nNo accelerated innate power. This is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Endurance, +1 Agility, +5 Starian Flight.",
+        "traitNarrativeEffects": "House Marrik formative training emphasises physical conditioning, flight practice and honest effort within actual limits. The character trains hard, respects the line between ambition and recklessness, and carries the family lesson that overreaching has consequences. Present situations where physical conditioning matters and where pride must be earned carefully. Explicit alternatives: agility; Running => [Creator culture] Marrik / agility / K002; agility; Teaching => [Creator culture] Marrik / agility / K034; presence; Starian Flight => [Creator culture] Marrik / presence / K164; presence; Running => [Creator culture] Marrik / presence / K002; presence; Teaching => [Creator culture] Marrik / presence / K034. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "endurance",
+            "modifier": 1
+          },
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "g9l2uPdk",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "agility",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 697
       }
-    ],
-    "skills": [
-      {
-        "skill": "Starian Flight",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

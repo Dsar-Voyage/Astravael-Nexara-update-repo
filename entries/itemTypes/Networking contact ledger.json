@@ -1,15 +1,24 @@
 {
   "Networking contact ledger": {
-    "name": "Networking contact ledger",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · A secured personal ledger with indexed contact pages, meeting-note templates, and a follow-up scheduling system. Used by trade representatives, political aides, and anyone whose work depends on remembering who said what and when. The ledger records; the relationships are earned elsewhere. [ Standard | Common | Corsair trade goods ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Networking",
-        "value": 1
+    "id": "Networking contact ledger",
+    "components": {
+      "ItemDefinition": {
+        "name": "Networking contact ledger",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · A secured personal ledger with indexed contact pages, meeting-note templates, and a follow-up scheduling system. Used by trade representatives, political aides, and anyone whose work depends on remembering who said what and when. The ledger records; the relationships are earned elsewhere. [ Standard | Common | Corsair trade goods ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Networking",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 282
       }
-    ]
+    }
   }
 }

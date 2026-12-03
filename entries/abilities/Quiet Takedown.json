@@ -1,29 +1,38 @@
 {
   "Quiet Takedown": {
-    "name": "Quiet Takedown",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Thovex / Yalven ambush practice",
-        "amount": 1
+    "id": "Quiet Takedown",
+    "components": {
+      "Ability": {
+        "name": "Quiet Takedown",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Thovex / Yalven ambush practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Stealth",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "From concealment, bring one unaware target down quietly with a hold or a strike that takes them out of the fight without raising an alarm.\n\nWhat grew is the silence after the first move. The target must be unaware and roughly your size class; a sound, a second person watching or a target who turns in time makes it an open fight, and an open fight is where this practice stops helping.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Stealth",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 866
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "From concealment, bring one unaware target down quietly with a hold or a strike that takes them out of the fight without raising an alarm.\n\nWhat grew is the silence after the first move. The target must be unaware and roughly your size class; a sound, a second person watching or a target who turns in time makes it an open fight, and an open fight is where this practice stops helping.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

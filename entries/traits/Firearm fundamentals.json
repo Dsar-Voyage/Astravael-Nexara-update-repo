@@ -1,35 +1,44 @@
 {
   "Firearm fundamentals": {
-    "name": "Firearm fundamentals",
-    "description": "trained marksmanship and weapon safety with a familiar firearm class. You can take deliberate, controlled shots after assessing the situation.\n\nNo permit is granted by this trait. ⚔️ Starting action: Controlled Shot. 🎯 Skills: Firearms +15, Inspection +10. 🎒 Starts with: Personal sidearm, Sidearm charge pack.",
-    "traitNarrativeEffects": "Actual prior training in firearm fundamentals. The character can handle, maintain and fire a familiar weapon class with trained discipline — checking target, line of fire and surroundings before shooting. Their training emphasises safety and controlled fire, not rapid engagement. They inspect and maintain their weapon by habit. An unfamiliar weapon class requires retraining.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Firearms",
-        "modifier": 15
+    "id": "Firearm fundamentals",
+    "components": {
+      "Trait": {
+        "name": "Firearm fundamentals",
+        "description": "trained marksmanship and weapon safety with a familiar firearm class. You can take deliberate, controlled shots after assessing the situation.\n\nNo permit is granted by this trait. ⚔️ Starting action: Controlled Shot. 🎯 Skills: Firearms +15, Inspection +10. 🎒 Starts with: Personal sidearm, Sidearm charge pack.",
+        "traitNarrativeEffects": "Actual prior training in firearm fundamentals. The character can handle, maintain and fire a familiar weapon class with trained discipline — checking target, line of fire and surroundings before shooting. Their training emphasises safety and controlled fire, not rapid engagement. They inspect and maintain their weapon by habit. An unfamiliar weapon class requires retraining.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Firearms",
+            "modifier": 15
+          },
+          {
+            "skill": "Inspection",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Controlled Shot"
+        ],
+        "startingItems": [
+          {
+            "item": "Personal sidearm",
+            "quantity": 1
+          },
+          {
+            "item": "Sidearm charge pack",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Inspection",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 840
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Controlled Shot"
-    ],
-    "startingItems": [
-      {
-        "item": "Personal sidearm",
-        "quantity": 1
-      },
-      {
-        "item": "Sidearm charge pack",
-        "quantity": 1
-      }
-    ],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

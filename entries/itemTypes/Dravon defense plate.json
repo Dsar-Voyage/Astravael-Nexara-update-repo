@@ -1,20 +1,29 @@
 {
   "Dravon defense plate": {
-    "name": "Dravon defense plate",
-    "description": "🟢 Uncommon · Heavy body armor manufactured to Dravon garrison standards — maximum protection, minimal concession to mobility. Built for holding a position, not chasing targets. [ Reinforced | Restricted | Dravon garrison issue ]",
-    "category": "Armor",
-    "slot": "body",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 60
+    "id": "Dravon defense plate",
+    "components": {
+      "ItemDefinition": {
+        "name": "Dravon defense plate",
+        "description": "🟢 Uncommon · Heavy body armor manufactured to Dravon garrison standards — maximum protection, minimal concession to mobility. Built for holding a position, not chasing targets. [ Reinforced | Restricted | Dravon garrison issue ]",
+        "category": "Armor",
+        "slot": "body",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 60
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 204
       }
-    ]
+    }
   }
 }

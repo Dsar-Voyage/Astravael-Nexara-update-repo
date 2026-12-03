@@ -1,29 +1,38 @@
 {
   "Descent Strike": {
-    "name": "Descent Strike",
-    "description": "Drop from altitude onto one opponent below with the whole height of the fall behind a single strike. The descent is seen coming by anyone watching the sky, a missed strike leaves you low and slow, and it needs real height to be worth anything.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Descent Strike",
+    "components": {
+      "Ability": {
+        "name": "Descent Strike",
+        "description": "Drop from altitude onto one opponent below with the whole height of the fall behind a single strike. The descent is seen coming by anyone watching the sky, a missed strike leaves you low and slow, and it needs real height to be worth anything.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Aevon open-sky practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Aevon open-sky practice",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 721
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

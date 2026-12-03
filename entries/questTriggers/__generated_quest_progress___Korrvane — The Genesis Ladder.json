@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Korrvane — The Genesis Ladder": {
+    "id": "__generated_quest_progress__/Korrvane — The Genesis Ladder",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Korrvane — The Genesis Ladder",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The actual certified Genesis Ladder attempt is fought and ruled, and the player has appeared before the medics or the judges. A stopped, never-started or auto-expired scene is insufficient."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Korrvane — The Genesis Ladder"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 56
+      }
+    }
+  }
+}

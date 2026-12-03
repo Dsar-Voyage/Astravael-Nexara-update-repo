@@ -1,32 +1,41 @@
 {
   "rep_stage_iron_jackals_warm": {
-    "name": "rep_stage_iron_jackals_warm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.iron_jackals",
-        "operator": "greaterThanOrEqual",
-        "value": 30
+    "id": "rep_stage_iron_jackals_warm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_stage_iron_jackals_warm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.iron_jackals",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          },
+          {
+            "type": "read-number",
+            "key": "rep_stage.iron_jackals_warm",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep_stage.iron_jackals_warm",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "The player has built enough goodwill with Iron Jackals to be recognized as a friend. Iron Jackals members now volunteer information, offer help unprompted, and treat the player as someone worth investing in."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "rep_stage.iron_jackals_warm",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 123
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep_stage.iron_jackals_warm",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The player has built enough goodwill with Iron Jackals to be recognized as a friend. Iron Jackals members now volunteer information, offer help unprompted, and treat the player as someone worth investing in."
-      }
-    ]
+    }
   }
 }

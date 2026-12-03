@@ -1,40 +1,49 @@
 {
   "Workshop household": {
-    "name": "Workshop household",
-    "description": "you grew up around tools, repairs and supervised bench work. Fixing things, inspecting parts and understanding how objects are assembled was part of daily life.\n\nThis is your raised background, separate from any professional training. You have practical hands and an eye for how things fit together, even if you never completed a formal apprenticeship.\n\n📊 Default bonuses: +1 Intellect; +5 Assembly, +5 Inspection.",
-    "traitNarrativeEffects": "The character grew up handling tools and watching repairs. They instinctively check how things are put together, notice when a fastener is wrong or a joint is stressed, and feel comfortable picking up unfamiliar hand tools. Their understanding is practical and tactile — they learn by taking things apart, not from manuals. They keep a tidy workspace by habit and treat borrowed tools with care.",
-    "attributes": [
-      {
-        "attribute": "intellect",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Assembly",
-        "modifier": 5
+    "id": "Workshop household",
+    "components": {
+      "Trait": {
+        "name": "Workshop household",
+        "description": "you grew up around tools, repairs and supervised bench work. Fixing things, inspecting parts and understanding how objects are assembled was part of daily life.\n\nThis is your raised background, separate from any professional training. You have practical hands and an eye for how things fit together, even if you never completed a formal apprenticeship.\n\n📊 Default bonuses: +1 Intellect; +5 Assembly, +5 Inspection.",
+        "traitNarrativeEffects": "The character grew up handling tools and watching repairs. They instinctively check how things are put together, notice when a fastener is wrong or a joint is stressed, and feel comfortable picking up unfamiliar hand tools. Their understanding is practical and tactile — they learn by taking things apart, not from manuals. They keep a tidy workspace by habit and treat borrowed tools with care.",
+        "attributes": [
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Assembly",
+            "modifier": 5
+          },
+          {
+            "skill": "Inspection",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Starian — Nexara",
+          "Starian",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil"
+        ],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Inspection",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1394
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Starian — Nexara",
-      "Starian",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil"
-    ],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

@@ -1,41 +1,50 @@
 {
   "festival_helvyra_corsair_expo_r1": {
-    "name": "festival_helvyra_corsair_expo_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "festival_helvyra_corsair_expo_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "festival_helvyra_corsair_expo_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player notices a Corsair-organized logistics exhibition or trade fair in Helvyra — demonstrations of new transport routes, cargo technology, or commercial partnerships being announced"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.helvyra",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "helvyra"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Corsair Commercial Expo at Helvyra. House Corsair showcases the logistics network that keeps Nexara's economy moving — new routes, cargo capacity expansions, partnership announcements, and demonstrations of transport technology. It's part trade fair, part power display. The message is clear: everything moves because Corsair makes it move. The Waypoint infrastructure is on full display, and the trade captains of both Contair and Corsair are cutting deals in the margins."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Waypoint\\ Sprawl|The\\ Cold\\ Steps|Hauler\\'s\\ Row|Forgeworks\\ Ground|The\\ Ledger\\ Terraces|Skyhook\\ Clearing|The\\ Barge\\ Terrace|Barge\\ Country)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "story",
-        "query": "The player notices a Corsair-organized logistics exhibition or trade fair in Helvyra — demonstrations of new transport routes, cargo technology, or commercial partnerships being announced"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "city.helvyra",
-        "operator": "greaterThanOrEqual",
-        "value": 15
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "helvyra"
+      "Template": {},
+      "Order": {
+        "order": 501
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Corsair Commercial Expo at Helvyra. House Corsair showcases the logistics network that keeps Nexara's economy moving — new routes, cargo capacity expansions, partnership announcements, and demonstrations of transport technology. It's part trade fair, part power display. The message is clear: everything moves because Corsair makes it move. The Waypoint infrastructure is on full display, and the trade captains of both Contair and Corsair are cutting deals in the margins."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Waypoint\\ Sprawl|The\\ Cold\\ Steps|Hauler\\'s\\ Row|Forgeworks\\ Ground|The\\ Ledger\\ Terraces|Skyhook\\ Clearing|The\\ Barge\\ Terrace|Barge\\ Country)$').test(_rg)){skip=true;}"
+    }
   }
 }

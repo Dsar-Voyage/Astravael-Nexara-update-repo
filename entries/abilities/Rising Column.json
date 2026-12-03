@@ -1,24 +1,33 @@
 {
   "Rising Column": {
-    "name": "Rising Column",
-    "description": "Raise a sustained column of ascending air beneath yourself or another flier, giving lift for a hard climb, slowing a fall or holding a hover with less effort.\n\nThe column needs open air above and a floor or ground to push from; it does not work under a low ceiling or through a rain of falling debris. It softens a fall rather than stopping it and cannot lift a non-flier off the ground on its own. Holding it under a companion while you yourself fly demands real coordination and grows tiring fast.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Rising Column",
+    "components": {
+      "Ability": {
+        "name": "Rising Column",
+        "description": "Raise a sustained column of ascending air beneath yourself or another flier, giving lift for a hard climb, slowing a fall or holding a hover with less effort.\n\nThe column needs open air above and a floor or ground to push from; it does not work under a low ceiling or through a rain of falling debris. It softens a fall rather than stopping it and cannot lift a non-flier off the ground on its own. Holding it under a companion while you yourself fly demands real coordination and grows tiring fast.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Air currents and pressure",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Air currents and pressure",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 322
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

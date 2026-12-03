@@ -1,52 +1,61 @@
 {
   "quest_unlock_corridor_the_name_on_the_wrong_list": {
-    "name": "quest_unlock_corridor_the_name_on_the_wrong_list",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Dustfall Residential Rows"
+    "id": "quest_unlock_corridor_the_name_on_the_wrong_list",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_corridor_the_name_on_the_wrong_list",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Dustfall Residential Rows"
+          },
+          {
+            "type": "read-number",
+            "key": "city.dustfall",
+            "operator": "greaterThanOrEqual",
+            "value": 5
+          },
+          {
+            "type": "quest-status",
+            "questId": "Corridor — The Name on the Wrong List",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Corridor — Past the Quiet Mile"
+          },
+          {
+            "type": "story",
+            "query": "Ovar Kethrin, having heard the household's names in the Last Names Room, has in play asked the player who brought them to sit with him because one of the names is already on a list it should not be on."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At The Last Names Room in Dustfall Residential Rows, Ovar Kethrin can offer this work during a direct conversation: Establish with Ovar Kethrin, the household and the Dustfall people who receive them which name is theirs to live under here, see the household placed, hidden, moved on or taken, and carry back what was learned so the Binder's list can be amended. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Corridor — The Name on the Wrong List"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.corridor_the_name_on_the_wrong_list",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.corridor_the_name_on_the_wrong_list'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.corridor_the_name_on_the_wrong_list'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.corridor_the_name_on_the_wrong_list',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.dustfall",
-        "operator": "greaterThanOrEqual",
-        "value": 5
-      },
-      {
-        "type": "quest-status",
-        "questId": "Corridor — The Name on the Wrong List",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Corridor — Past the Quiet Mile"
-      },
-      {
-        "type": "story",
-        "query": "Ovar Kethrin, having heard the household's names in the Last Names Room, has in play asked the player who brought them to sit with him because one of the names is already on a list it should not be on."
+      "Template": {},
+      "Order": {
+        "order": 597
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At The Last Names Room in Dustfall Residential Rows, Ovar Kethrin can offer this work during a direct conversation: Establish with Ovar Kethrin, the household and the Dustfall people who receive them which name is theirs to live under here, see the household placed, hidden, moved on or taken, and carry back what was learned so the Binder's list can be amended. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Corridor — The Name on the Wrong List"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.corridor_the_name_on_the_wrong_list",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.corridor_the_name_on_the_wrong_list'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.corridor_the_name_on_the_wrong_list'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.corridor_the_name_on_the_wrong_list',operator:'set',value:_d});}}}"
+    }
   }
 }

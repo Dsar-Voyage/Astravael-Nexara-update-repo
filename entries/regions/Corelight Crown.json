@@ -1,34 +1,42 @@
 {
   "Corelight Crown": {
-    "x": 7,
-    "y": -9,
-    "name": "Corelight Crown",
-    "basicInfo": "[Lv 2-98 · Low] The Citadel rises over this ground in stacked star-glass, and the Relstaris Core housed beneath it makes the light: white at the centre, going gold through the layers above, so the structure is lit from inside rather than from overhead. That intensity shifts through the day, and work periods and evening activity are read off the shifts. Public flight corridors converge here at several levels. Paving around the base is laid in wide plates that take the light up and hold it, and the glass faces above return a second, weaker version of it onto the walkways. Landing ground is on the upper terraces, not at street level. Part of Relstaris.\n\nDarkstar Castro holds the Core, and the next demand cycle will show which district is being made to wait.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Corelight Crown",
+    "components": {
+      "Region": {
+        "x": 7,
+        "y": -9,
+        "name": "Corelight Crown",
+        "basicInfo": "[Lv 2-98 · Low] The Citadel rises over this ground in stacked star-glass, and the Relstaris Core housed beneath it makes the light: white at the centre, going gold through the layers above, so the structure is lit from inside rather than from overhead. That intensity shifts through the day, and work periods and evening activity are read off the shifts. Public flight corridors converge here at several levels. Paving around the base is laid in wide plates that take the light up and hold it, and the glass faces above return a second, weaker version of it onto the walkways. Landing ground is on the upper terraces, not at street level. Part of Relstaris.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d4248fe-e258-4942-a543-2e0b1359fec5.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0383d5ff-b0bc-42e0-9447-139f36d9f779.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 2,
+          "max": 98
+        },
+        "factions": [
+          "Starian Republic",
+          "House Orvessa",
+          "House Caldris",
+          "House Castro",
+          "House Contair"
+        ],
+        "hiddenInfo": "Nearly everything decided in the Citadel is decided before it is announced. The Advisor Review Office has open work on conflicts of interest inside the administrative floors, which is why some advisors have become conspicuously cooperative, and Kaelis Morven, Brenn Ordan and Maris Othrel are among the staff whose cooperation is being read. Below, routing decisions on the Core Control Platform determine which districts feel a shortage first, and those decisions have repeatedly been leaned on for political reasons that never appear in the log; Talris Contair monitors the interfaces without authority over the machine. Long-serving maintenance crews know passages the current security model does not account for. Darkstar Castro holds the Core, and the next demand cycle will show which district is being made to wait.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 127
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 2,
-      "max": 98
-    },
-    "factions": [
-      "Starian Republic",
-      "House Orvessa",
-      "House Caldris",
-      "House Castro",
-      "House Contair"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

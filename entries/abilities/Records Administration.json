@@ -1,15 +1,24 @@
 {
   "Records Administration": {
-    "name": "Records Administration",
-    "description": "Keep an office's filings, compliance, schedules and case routing accurate enough to survive hostile audit: the right form, the right stamp, the right copy in the right drawer, the case sent to the desk that can act on it. It moves paper, not policy; it cannot make an authority rule a certain way, and it is only as fast as the office it serves.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Administration",
-        "amount": 20
+    "id": "Records Administration",
+    "components": {
+      "Ability": {
+        "name": "Records Administration",
+        "description": "Keep an office's filings, compliance, schedules and case routing accurate enough to survive hostile audit: the right form, the right stamp, the right copy in the right drawer, the case sent to the desk that can act on it. It moves paper, not policy; it cannot make an authority rule a certain way, and it is only as fast as the office it serves.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Administration",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 650
       }
-    ]
+    }
   }
 }

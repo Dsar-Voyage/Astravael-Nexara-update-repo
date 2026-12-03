@@ -1,46 +1,55 @@
 {
   "Elyri bars: set up on first action": {
-    "name": "Elyri bars: set up on first action",
-    "scope": "player",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Elyri"
+    "id": "Elyri bars: set up on first action",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Elyri bars: set up on first action",
+        "scope": "player",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "qZBV7Nph"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "[Mark] Elyri core attuned"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[\\s\\S]*"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-resource",
+            "resource": "Core Stability",
+            "operator": "set",
+            "value": 100,
+            "target": "satisfyingPlayers"
+          },
+          {
+            "type": "player-resource",
+            "resource": "Reservoir Charge",
+            "operator": "set",
+            "value": 100,
+            "target": "satisfyingPlayers"
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "[Mark] Elyri core attuned",
+            "target": "satisfyingPlayers"
+          }
+        ]
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "[Mark] Elyri core attuned"
-      },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[\\s\\S]*"
+      "Template": {},
+      "Order": {
+        "order": 731
       }
-    ],
-    "effects": [
-      {
-        "type": "player-resource",
-        "resource": "Core Stability",
-        "operator": "set",
-        "value": 100,
-        "target": "satisfyingPlayers"
-      },
-      {
-        "type": "player-resource",
-        "resource": "Reservoir Charge",
-        "operator": "set",
-        "value": 100,
-        "target": "satisfyingPlayers"
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "[Mark] Elyri core attuned",
-        "target": "satisfyingPlayers"
-      }
-    ]
+    }
   }
 }

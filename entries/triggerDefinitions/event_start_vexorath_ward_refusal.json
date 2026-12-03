@@ -1,47 +1,39 @@
 {
   "event_start_vexorath_ward_refusal": {
-    "name": "event_start_vexorath_ward_refusal",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "event.active",
-        "operator": "equals",
-        "value": false
+    "id": "event_start_vexorath_ward_refusal",
+    "components": {
+      "TriggerDefinition": {
+        "name": "event_start_vexorath_ward_refusal",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": ".*"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Armada Holds"
+          },
+          {
+            "type": "read-boolean",
+            "operator": "equals",
+            "value": true,
+            "key": "nx.clock.ready"
+          },
+          {
+            "type": "story",
+            "query": "A live civic emergency in Vexorath has put Ward-class security drones into deployment with the player present at Armada Holds or in the emergency's path This is the current local scene; a recap, offsite report or timetable is insufficient."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\nconst id=\"vexorath_ward_refusal\";\nconst scene=[\"vexorath\",\"Armada Holds\",\"\",[],[],\"\"];\nconst [city,place,room,required,either,window]=scene;\nif(c.tx?.tick===t||/^(?:(?:i|we|please|let['’]s)\\s+)?(?:skip|fast.forward|wait (?:until|for)|sleep|go to bed)\\b/i.test(action)){\n  skip=true;return;\n}\nif(place&&place!==at||room&&room!==area){skip=true;return;}\nconst actualCity=check({type:'read-string',key:'loc.city'});\nif(city!=='open_country'&&actualCity!==city){skip=true;return;}\nconst day=check({type:'read-number',key:'calendar.day_of_tenday'});\nconst season=check({type:'read-number',key:'calendar.season_index'});\nconst tenday=check({type:'read-number',key:'calendar.tenday'});\nconst year=check({type:'read-number',key:'calendar.year'});\nconst cycle=Math.floor((d+(c.offset||12)-1)/10);\nconst current=ledger.current;\nconst previous=ledger.done[id];\nconst st=status(id);\nconst instance=window==='reopening'?id+':spring':window==='reckoning'?id+':'+year:\n  window==='final'||window==='ladder'?id+':'+cycle:id;\nif(previous?.key===instance||st==='active'||st==='completed'&&(!previous||!window||window==='reopening'||window==='longburn')){\n  skip=true;return;\n}\nconst retry=current?.id===id&&current.key===instance&&current.tick<t&&\n  (st==='inactive'&&t-(current.startedAt??current.tick)<=2||\n   st==='stopped'&&t-current.tick<=1&&!current.retried);\nif(current&&!retry||ledger.settledTick===t||ledger.awaiting&&status(ledger.awaiting)==='active'){\n  skip=true;return;\n}\ndelete ledger.awaiting;\nif(window==='reopening'&&(season!==0||Number(check({type:'read-number',key:'nx.civic.reopening'}))!==d+1)||\n   window==='reckoning'&&(season!==7||tenday!==5)||window==='longburn'&&season!==2||\n   window==='final'&&day!==9){skip=true;return;}\nconst sceneNPCs=required.length||either.length?check({type:'npc-in-scene',npc:'anySceneNPC'}):null;\nconst present=n=>!!sceneNPCs?.[n]||check({type:'npc-in-scene',npc:n})===true||check({type:'npc-in-party',npc:n})===true;\nif(!required.every(present)||either.length&&!either.some(present)){skip=true;return;}\nledger.current={id,key:instance,tick:t,startedAt:current?.startedAt??t,day:d,\n                location:at,area,window,retried:!!retry};\nstorage.nxEvents=JSON.stringify(ledger);\neffects.push(\n  {type:'narrative-event-start',eventId:id},\n  {type:'write-boolean',key:'event.active',operator:'set',value:true},\n  {type:'write-boolean',key:'event.running.'+id,operator:'set',value:true},\n  {type:'story',instruction:\"Live Vexorath civic emergency deploys Ward-class drones; player at Armada Holds or in its path. Start now with actual participants; no summons, placement or mandatory acceptance.\"}\n);\n})();"
       },
-      {
-        "type": "narrative-event-status",
-        "eventId": "vexorath_ward_refusal",
-        "operator": "regex",
-        "value": "inactive|stopped"
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Armada Holds"
-      },
-      {
-        "type": "story",
-        "query": "A live civic emergency in Vexorath has put Ward-class security drones into deployment with the player present at Armada Holds or in the emergency's path"
+      "Template": {},
+      "Order": {
+        "order": 39
       }
-    ],
-    "effects": [
-      {
-        "type": "narrative-event-start",
-        "eventId": "vexorath_ward_refusal"
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.active",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.running.vexorath_ward_refusal",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

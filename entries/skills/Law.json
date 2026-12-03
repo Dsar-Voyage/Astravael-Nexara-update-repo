@@ -1,9 +1,18 @@
 {
   "Law": {
-    "name": "Law",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: interpreting rules of an actually studied jurisdiction without granting legal office, including statutes, procedure, rights and how a case is argued. Not: drafting the agreement itself, which is Contracting. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Law",
+    "components": {
+      "Skill": {
+        "name": "Law",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: interpreting rules of an actually studied jurisdiction without granting legal office, including statutes, procedure, rights and how a case is argued. Not: drafting the agreement itself, which is Contracting. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 116
+      }
+    }
   }
 }

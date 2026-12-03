@@ -1,15 +1,24 @@
 {
   "Common Scale seal stamp": {
-    "name": "Common Scale seal stamp",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · A stamp tool for applying the Common Scale seal — the standard trade authentication mark on Nexara. Used by licensed merchants to certify weights, measures, and cargo grades. The seal is also described as 'the most forged object on Nexara,' so a legitimate stamp carries its own verification features. Carrying one without a merchant license raises questions. [ Standard | Restricted | Common Scale, Helvyra ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Appraisal",
-        "value": 1
+    "id": "Common Scale seal stamp",
+    "components": {
+      "ItemDefinition": {
+        "name": "Common Scale seal stamp",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · A stamp tool for applying the Common Scale seal — the standard trade authentication mark on Nexara. Used by licensed merchants to certify weights, measures, and cargo grades. The seal is also described as 'the most forged object on Nexara,' so a legitimate stamp carries its own verification features. Carrying one without a merchant license raises questions. [ Standard | Restricted | Common Scale, Helvyra ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Appraisal",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 133
       }
-    ]
+    }
   }
 }

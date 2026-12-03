@@ -1,47 +1,56 @@
 {
   "npc_gate_myris_corsair": {
-    "name": "npc_gate_myris_corsair",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Academy Research and Applied Sciences Campus"
+    "id": "npc_gate_myris_corsair",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_myris_corsair",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Academy Research and Applied Sciences Campus"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_myris_corsair",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.relstaris",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at Academy Research and Applied Sciences Campus where they could plausibly encounter Myris Corsair — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Myris Corsair",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Myris Corsair of House Corsair. Introduce them properly: appearance, manner, what makes them distinctive. Myris Corsair treats the player as a stranger who has earned enough standing in Relstaris to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_myris_corsair",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_myris_corsair",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.relstaris",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at Academy Research and Applied Sciences Campus where they could plausibly encounter Myris Corsair — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 224
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Myris Corsair",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Myris Corsair of House Corsair. Introduce them properly: appearance, manner, what makes them distinctive. Myris Corsair treats the player as a stranger who has earned enough standing in Relstaris to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_myris_corsair",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,47 +1,56 @@
 {
   "intro_rux_corsair_to_xyren_corsair": {
-    "name": "intro_rux_corsair_to_xyren_corsair",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Rux Corsair",
-        "operator": "greaterThanOrEqual",
-        "value": 41
+    "id": "intro_rux_corsair_to_xyren_corsair",
+    "components": {
+      "TriggerDefinition": {
+        "name": "intro_rux_corsair_to_xyren_corsair",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Rux Corsair",
+            "operator": "greaterThanOrEqual",
+            "value": 41
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.intro_rux_corsair_to_xyren_corsair",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Rux Corsair's Sword School"
+          },
+          {
+            "type": "story",
+            "query": "The player is currently interacting with or near Rux Corsair in a conversational context"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Xyren Corsair",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Rux Corsair mentions Xyren Corsair — someone the player should know. This is a genuine introduction, not a plot device."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.intro_rux_corsair_to_xyren_corsair",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.intro_rux_corsair_to_xyren_corsair",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Rux Corsair's Sword School"
-      },
-      {
-        "type": "story",
-        "query": "The player is currently interacting with or near Rux Corsair in a conversational context"
+      "Template": {},
+      "Order": {
+        "order": 348
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Xyren Corsair",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "Rux Corsair mentions Xyren Corsair — someone the player should know. This is a genuine introduction, not a plot device."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.intro_rux_corsair_to_xyren_corsair",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "Clifftop Green": {
-    "x": 2,
-    "y": -15,
-    "name": "Clifftop Green",
-    "basicInfo": "[Transit · Low] Little land shows here, a thin bright line of rock along one side and open blue everywhere else, the swells running long and breaking only against that line. Growth is negligible. Anyone working this stretch on foot is on wet stone most of the way, and the flying route stays out over the water because the shore gives so little to follow. Open Ocean holds the water west and south, and the bright line of stone stands between the two reaches. The rock is pale enough to read almost white under strong light and shows from well out, which makes it useful as a mark even where it is useless as ground.\n\nAlong Clifftop Green the line between sea and land moves with every set of swell. Nothing crosses here on any schedule.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Clifftop Green",
+    "components": {
+      "Region": {
+        "x": 2,
+        "y": -15,
+        "name": "Clifftop Green",
+        "basicInfo": "[Transit · Low] Little land shows here, a thin bright line of rock along one side and open blue everywhere else, the swells running long and breaking only against that line. Growth is negligible. Anyone working this stretch on foot is on wet stone most of the way, and the flying route stays out over the water because the shore gives so little to follow. Open Ocean holds the water west and south, and the bright line of stone stands between the two reaches. The rock is pale enough to read almost white under strong light and shows from well out, which makes it useful as a mark even where it is useless as ground.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f97577a5-eece-404e-9825-5996df2ea183.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d4b27b05-9f6c-4c7a-9784-6773ff317c26.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Along Clifftop Green the line between sea and land moves with every set of swell. Nothing crosses here on any schedule.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 344
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

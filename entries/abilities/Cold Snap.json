@@ -1,24 +1,33 @@
 {
   "Cold Snap": {
-    "name": "Cold Snap",
-    "description": "Drop temperature across a defined area rapidly enough to create frost, ice slicks, and fog. Duration depends on ambient conditions and sustained attention.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Cryothermal expression",
-        "amount": 1
+    "id": "Cold Snap",
+    "components": {
+      "Ability": {
+        "name": "Cold Snap",
+        "description": "Drop temperature across a defined area rapidly enough to create frost, ice slicks, and fog. Duration depends on ambient conditions and sustained attention.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Cryothermal expression",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 246
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

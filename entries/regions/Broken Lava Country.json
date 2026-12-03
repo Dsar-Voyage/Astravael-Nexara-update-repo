@@ -1,28 +1,36 @@
 {
   "Broken Lava Country": {
-    "x": 12,
-    "y": -10,
-    "name": "Broken Lava Country",
-    "basicInfo": "[Transit · High] Broken lava country, all of it bare: slabs tilted against one another, fissures too wide to step and too narrow to be useful, ash banked in the shade. Fissure walls show the layered edges of successive flows. No plant survives on it. The surface rings hollow in places where a tube has collapsed and left a thin roof, so weight goes where the rock is visibly continuous, and a route across becomes a sequence of small decisions rather than a heading. Slab edges are knife-cut where they have snapped and rounded where the wind has had them longer. Ashen Coast lies west past the broken ground.\n\nGlare off the bleached stone at Broken Lava Country is severe; dust rises with the afternoon wind and sits in the hollows. Water is whatever a traveller carried in.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Broken Lava Country",
+    "components": {
+      "Region": {
+        "x": 12,
+        "y": -10,
+        "name": "Broken Lava Country",
+        "basicInfo": "[Transit · High] Broken lava country, all of it bare: slabs tilted against one another, fissures too wide to step and too narrow to be useful, ash banked in the shade. Fissure walls show the layered edges of successive flows. No plant survives on it. The surface rings hollow in places where a tube has collapsed and left a thin roof, so weight goes where the rock is visibly continuous, and a route across becomes a sequence of small decisions rather than a heading. Slab edges are knife-cut where they have snapped and rounded where the wind has had them longer. Ashen Coast lies west past the broken ground.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/895bdeb2-9a88-4f47-b098-ef150c9af57f.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/876eed55-30b6-4537-ba4d-5961af900293.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Glare off the bleached stone at Broken Lava Country is severe; dust rises with the afternoon wind and sits in the hollows. Water is whatever a traveller carried in.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 152
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

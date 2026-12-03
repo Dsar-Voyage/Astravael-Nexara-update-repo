@@ -1,24 +1,33 @@
 {
   "Social Leverage": {
-    "name": "Social Leverage",
-    "description": "Apply instinctive social reading and conversational positioning to shift a negotiation, defuse tension, or establish rapport in situations where cultural or species barriers would normally slow things down.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Human",
-        "amount": 1
+    "id": "Social Leverage",
+    "components": {
+      "Ability": {
+        "name": "Social Leverage",
+        "description": "Apply instinctive social reading and conversational positioning to shift a negotiation, defuse tension, or establish rapport in situations where cultural or species barriers would normally slow things down.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Human",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Persuasion",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 4
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Persuasion",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 4
+      "Template": {},
+      "Order": {
+        "order": 177
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

@@ -1,47 +1,56 @@
 {
   "npc_gate_saren_valcoro": {
-    "name": "npc_gate_saren_valcoro",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Academy Affinity and Combat Campus"
+    "id": "npc_gate_saren_valcoro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_saren_valcoro",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Academy Affinity and Combat Campus"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_saren_valcoro",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.relstaris",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at Academy Affinity and Combat Campus where they could plausibly encounter Saren Valcoro — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Saren Valcoro",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Saren Valcoro of House Valcoro. Introduce them properly: appearance, manner, what makes them distinctive. Saren Valcoro treats the player as a stranger who has earned enough standing in Relstaris to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_saren_valcoro",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_saren_valcoro",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.relstaris",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at Academy Affinity and Combat Campus where they could plausibly encounter Saren Valcoro — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 226
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Saren Valcoro",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Saren Valcoro of House Valcoro. Introduce them properly: appearance, manner, what makes them distinctive. Saren Valcoro treats the player as a stranger who has earned enough standing in Relstaris to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_saren_valcoro",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

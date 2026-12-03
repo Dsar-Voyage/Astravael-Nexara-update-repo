@@ -1,0 +1,26 @@
+{
+  "Dustfall — Patch It Before Dark": {
+    "id": "Dustfall — Patch It Before Dark",
+    "components": {
+      "Quest": {
+        "name": "Dustfall — Patch It Before Dark",
+        "questSource": "Refit Row",
+        "questStatement": "A Refit Row mechanic has a family's water pump in pieces and a dust storm coming in before dark. The part they need is out on a salvage heap someone else is already picking over.",
+        "mainObjective": "Salvage the missing part and get the pump running before the storm hits.",
+        "detailType": "detailed",
+        "questLocation": "Refit Row",
+        "questDesignBrief": "A short, repeatable salvage and repair job under pressure. Complication: a rival scavenger got to the heap first and wants to trade or fight for the part, and the storm cuts the time short; the player gets the part and the pump runs. Pays: the Refit Row mechanic pays 120 Credits on completion, paid once in the turn the quest completes.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The pump was running for the family before the storm hit and the Refit Row mechanic paid the player. An attempt, promise or partial result does not count."
+        },
+        "conclusive": false,
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
+  }
+}

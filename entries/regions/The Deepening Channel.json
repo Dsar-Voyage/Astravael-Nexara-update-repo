@@ -1,28 +1,36 @@
 {
   "The Deepening Channel": {
-    "x": 9,
-    "y": -18,
-    "name": "The Deepening Channel",
-    "basicInfo": "[Transit · Moderate] Colour deepens through this part of the channel, the bright shallow read giving way to a heavier blue that takes light in rather than throwing it back. Swells arrive longer and further apart. The western side opens toward ocean, and a flier drifting that way loses the shelter of the strait without much warning, since under cloud the two waters look alike. The water opening west is Open Ocean, heavier again and slower to answer the wind. Light falls into the surface here instead of skipping off it, so the reach reads dull even under a clear sky.\n\nOpen water with no landing under The Deepening Channel: a flier who loses a heading here has only the sun to correct it. Distance is the danger; the sea itself is indifferent.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Deepening Channel",
+    "components": {
+      "Region": {
+        "x": 9,
+        "y": -18,
+        "name": "The Deepening Channel",
+        "basicInfo": "[Transit · Moderate] Colour deepens through this part of the channel, the bright shallow read giving way to a heavier blue that takes light in rather than throwing it back. Swells arrive longer and further apart. The western side opens toward ocean, and a flier drifting that way loses the shelter of the strait without much warning, since under cloud the two waters look alike. The water opening west is Open Ocean, heavier again and slower to answer the wind. Light falls into the surface here instead of skipping off it, so the reach reads dull even under a clear sky.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/905669b7-3559-439b-afae-3ae52d94a52c.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2581ab98-e947-4806-b76c-e46c495d9220.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Open water with no landing under The Deepening Channel: a flier who loses a heading here has only the sun to correct it. Distance is the danger; the sea itself is indifferent.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 275
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

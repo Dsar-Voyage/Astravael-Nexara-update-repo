@@ -1,24 +1,33 @@
 {
   "Protocol Access": {
-    "name": "Protocol Access",
-    "description": "Use the correct forms, introductions and timing of a House to gain an audience, entry or a hearing that a stranger would be refused.\n\nThe access is what protocol grants: a door opened, a hearing given, a message received; not agreement, not trust. It works in Houses whose forms the practitioner actually knows, and a House that has closed its doors on purpose is not opened by manners. A misstep in front of the wrong person costs the access it gained.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Protocol Access",
+    "components": {
+      "Ability": {
+        "name": "Protocol Access",
+        "description": "Use the correct forms, introductions and timing of a House to gain an audience, entry or a hearing that a stranger would be refused.\n\nThe access is what protocol grants: a door opened, a hearing given, a message received; not agreement, not trust. It works in Houses whose forms the practitioner actually knows, and a House that has closed its doors on purpose is not opened by manners. A misstep in front of the wrong person costs the access it gained.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Etiquette",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "House Fluency",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Etiquette",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "House Fluency",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 552
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

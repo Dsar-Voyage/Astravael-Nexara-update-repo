@@ -1,43 +1,52 @@
 {
   "Table of Fellowships": {
-    "name": "Table of Fellowships",
-    "description": "the joint body of Xeon's Rivani craft fellowships. The Table's strength is leverage: Rivani fellowships run half of Gatefall's skilled work, and a withdrawn vouch can stall a colonial project entirely. Craft mastery is political power.\n\nCraft/community context, not master standing. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Charisma, +1 Intellect, +5 Assembly.",
-    "traitNarrativeEffects": "Table of Fellowships formative background means growing up within Rivani craft culture on Xeon. The character values skilled work, understands apprenticeship traditions and recognises that controlling essential skills gives a community real power. Present crafting situations, guild politics and moments where expertise is leverage. Explicit alternatives: intellect; Inspection => [Creator culture] Table of Fellowships / intellect / K077; intellect; Teaching => [Creator culture] Table of Fellowships / intellect / K034; agility; Assembly => [Creator culture] Table of Fellowships / agility / K062; agility; Inspection => [Creator culture] Table of Fellowships / agility / K077; agility; Teaching => [Creator culture] Table of Fellowships / agility / K034. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "charisma",
-        "modifier": 1
+    "id": "Table of Fellowships",
+    "components": {
+      "Trait": {
+        "name": "Table of Fellowships",
+        "description": "the joint body of Xeon's Rivani craft fellowships. The Table's strength is leverage: Rivani fellowships run half of Gatefall's skilled work, and a withdrawn vouch can stall a colonial project entirely. Craft mastery is political power.\n\nCraft/community context, not master standing. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Charisma, +1 Intellect, +5 Assembly.",
+        "traitNarrativeEffects": "Table of Fellowships formative background means growing up within Rivani craft culture on Xeon. The character values skilled work, understands apprenticeship traditions and recognises that controlling essential skills gives a community real power. Present crafting situations, guild politics and moments where expertise is leverage. Explicit alternatives: intellect; Inspection => [Creator culture] Table of Fellowships / intellect / K077; intellect; Teaching => [Creator culture] Table of Fellowships / intellect / K034; agility; Assembly => [Creator culture] Table of Fellowships / agility / K062; agility; Inspection => [Creator culture] Table of Fellowships / agility / K077; agility; Teaching => [Creator culture] Table of Fellowships / agility / K034. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          },
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Assembly",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Rivani — Xeon, Xeon lineage"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "intellect",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 712
       }
-    ],
-    "skills": [
-      {
-        "skill": "Assembly",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Rivani — Xeon, Xeon lineage"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys"
-    ],
-    "requirements": []
+    }
   }
 }

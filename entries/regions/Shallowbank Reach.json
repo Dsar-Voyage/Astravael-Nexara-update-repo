@@ -1,28 +1,36 @@
 {
   "Shallowbank Reach": {
-    "x": 10,
-    "y": -10,
-    "name": "Shallowbank Reach",
-    "basicInfo": "[Transit · Moderate] Shallow banks reach out from both rims into the channel and show plainly from the air as pale green-blue patches inside the deeper blue. The water over them is loud in any weather, breaking white with no shore to break on. Fliers use those patches as waypoints down the length of the strait, and anything on the surface gives them a wide margin. Those rims are the Verdant Coast to the west and the Ashen Coast to the east, and the banks reaching out from each are the same pale colour whatever the ground behind them is. Water over them is loud enough to be heard from a height, which gives them away before the colour does under cloud.\n\nThe colour of Shallowbank Reach says nothing about what lies beneath, and nothing here will catch a tired flier. A downed traveller is a rescue only if someone saw them go down.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Shallowbank Reach",
+    "components": {
+      "Region": {
+        "x": 10,
+        "y": -10,
+        "name": "Shallowbank Reach",
+        "basicInfo": "[Transit · Moderate] Shallow banks reach out from both rims into the channel and show plainly from the air as pale green-blue patches inside the deeper blue. The water over them is loud in any weather, breaking white with no shore to break on. Fliers use those patches as waypoints down the length of the strait, and anything on the surface gives them a wide margin. Those rims are the Verdant Coast to the west and the Ashen Coast to the east, and the banks reaching out from each are the same pale colour whatever the ground behind them is. Water over them is loud enough to be heard from a height, which gives them away before the colour does under cloud.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a4d58aa0-15eb-4c7b-9034-d64bf5b602b8.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69006f61-8167-4669-be51-9a7988a8fbcd.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The colour of Shallowbank Reach says nothing about what lies beneath, and nothing here will catch a tired flier. A downed traveller is a rescue only if someone saw them go down.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 150
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

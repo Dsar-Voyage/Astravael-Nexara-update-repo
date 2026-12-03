@@ -3,8 +3,11 @@
 
 Input: the published Creator API world document (as returned by GET /worlds/<id>), in either the
 old layout (triggers, quests ... at the top of initialGameState) or the Voyage 2.52 layout
-(triggerDefinitions, parties[""]). The release is always written in the 2.52 layout, the one live
-worlds and saves use.
+(triggerDefinitions, parties[""]), or the Voyage engine v38 layout (initialGameState.entities, 2026-12-02 on).
+Old-layout input is written in the 2.52 layout. v38 input is written as is (world files keep `entities`), and its
+records are split into one section per record type (npcs, locations, areas, triggerDefinitions ...), each entry keyed
+by its entity id (the key a v38 world and save use; usually the record's name, an 8-character id when the name
+collides with another record type). Each entry file holds the whole entity: `{"<id>": {"id", "components"}}`.
 
 Writes (all paths relative to the repository root):
   world/Astravael_Nexara.json        the full world document (data.world)
@@ -97,12 +100,30 @@ SECTIONS = {
     "triggerDefinitions": ("content", "Every trigger: the clock, events, combat, homes, portrait looks ..."),
     "worldLore": ("content", "World lore entries"),
     "worldVoices": ("settings", "Voice assignments"),
+    # engine v38 record sections (from initialGameState.entities)
+    "areas": ("content", "Every area inside a location (v38 keeps areas as their own records)"),
+    "quests": ("content", "Every quest"),
+    "questTriggers": ("content", "Quest progress triggers"),
+    "narrativeEvents": ("content", "Timeline events and side events"),
+    "arcs": ("content", "Long story arcs"),
+    "resources": ("settings", "Health, Stamina and the species resources"),
 }
+# engine v38: record type -> section
+TYPE_SEC = {"Trait": "traits", "Area": "areas", "TriggerDefinition": "triggerDefinitions", "Ability": "abilities",
+            "WorldLore": "worldLore", "Region": "regions", "NPC": "npcs", "ItemDefinition": "itemTypes",
+            "Skill": "skills", "Location": "locations", "StoryStart": "storyStarts", "NPCType": "npcTypes",
+            "Quest": "quests", "QuestTrigger": "questTriggers", "NarrativeEvent": "narrativeEvents",
+            "Faction": "factions", "PremadeCharacter": "premadeCharacters", "GameMode": "gameModes",
+            "TraitCategory": "traitCategories", "Resource": "resources", "Realm": "realms", "Arc": "arcs",
+            "WorldVoice": "worldVoices"}
+EXTRA_TYPES = ("Order", "Template")
 # sections whose value is a map of named entries: each entry also gets its own file
 ENTRY_SECTIONS = ("abilities", "aiInstructions", "characterArchetypes", "encounterElements", "factions", "gameModes",
                   "itemTypes", "locationArchetypes", "locations", "npcTypes", "npcs", "parties.narrativeEvents",
                   "parties.questTriggers", "parties.quests", "regionArchetypes", "regions", "skills", "storyStarts",
-                  "traitCategories", "traits", "triggerDefinitions", "worldLore", "worldVoices")
+                  "traitCategories", "traits", "triggerDefinitions", "worldLore", "worldVoices",
+                  "areas", "quests", "questTriggers", "narrativeEvents", "arcs", "resources", "premadeCharacters",
+                  "realms")
 
 
 def to_new(G):
@@ -122,7 +143,13 @@ def to_new(G):
 def sections_of(G):
     out = {}
     for k, v in G.items():
-        if k == "parties":
+        if k == "entities":
+            for eid, e in v.items():
+                types = [t for t in e["components"] if t not in EXTRA_TYPES]
+                if len(types) != 1 or types[0] not in TYPE_SEC:
+                    sys.exit(f"ERROR: entity {eid} has record types {types}; add them to TYPE_SEC")
+                out.setdefault(TYPE_SEC[types[0]], {})[eid] = e
+        elif k == "parties":
             for pk, pv in (v.get("") or {}).items():
                 out["parties." + pk] = pv
         else:
@@ -150,6 +177,8 @@ def safe_name(key, used):
 
 
 def label_of(key, v):
+    if isinstance(v, dict) and isinstance(v.get("components"), dict):
+        v = next((c for t, c in v["components"].items() if t not in EXTRA_TYPES), v)
     if isinstance(v, dict):
         for f in ("name", "title", "displayName"):
             if isinstance(v.get(f), str) and v[f].strip():
@@ -173,7 +202,9 @@ def main():
     doc = json.loads(raw)
     world = doc["data"]["world"] if "data" in doc else doc
     world = json.loads(json.dumps(world))
-    world["initialGameState"] = to_new(world["initialGameState"])
+    v38 = "entities" in world["initialGameState"]
+    if not v38:
+        world["initialGameState"] = to_new(world["initialGameState"])
     G = world["initialGameState"]
     S = sections_of(G)
     unknown = sorted(set(S) - set(SECTIONS))
@@ -237,9 +268,13 @@ def main():
                 continue
             new_e, old_e = hashes["entries"].get(name), prev["entries"].get(name)
             if new_e is not None and old_e is not None:
-                added = [new_e[k]["name"] for k in new_e if k not in old_e]
-                removed = [old_e[k]["name"] for k in old_e if k not in new_e]
-                modified = [new_e[k]["name"] for k in new_e if k in old_e and new_e[k]["sha"] != old_e[k]["sha"]]
+                # a record that only changed key (v38 gave it an 8-character id) is "modified", not added + removed
+                old_by_name = {old_e[k]["name"]: k for k in old_e}
+                pair = {k: (k if k in old_e else old_by_name.get(new_e[k]["name"])) for k in new_e}
+                matched = {v for v in pair.values() if v}
+                added = [new_e[k]["name"] for k in new_e if not pair[k]]
+                removed = [old_e[k]["name"] for k in old_e if k not in matched]
+                modified = [new_e[k]["name"] for k in new_e if pair[k] and new_e[k]["sha"] != old_e[pair[k]]["sha"]]
                 changed[name] = {"added": added, "removed": removed, "modified": modified}
             else:
                 changed[name] = None
@@ -283,7 +318,7 @@ def main():
         files[rel] = sha(open(os.path.join(ROOT, rel), encoding="utf-8").read())
     manifest = {"world": world.get("title"), "worldId": world.get("shortId"), "release": a.label,
                 "published": a.published, "heroesVersion": G.get("heroesVersion"),
-                "compatibilityRevision": G.get("compatibilityRevision"), "layout": "Voyage 2.52 (triggerDefinitions, parties)",
+                "compatibilityRevision": G.get("compatibilityRevision"), "layout": "Voyage engine v38 (initialGameState.entities)" if v38 else "Voyage 2.52 (triggerDefinitions, parties)",
                 "sections": len(S), "files": files}
     json.dump(manifest, open(os.path.join(ROOT, "MANIFEST.json"), "w", encoding="utf-8", newline="\n"),
               ensure_ascii=False, indent=2)

@@ -1,36 +1,45 @@
 {
   "city_gate_korrvane_20_r1": {
-    "name": "city_gate_korrvane_20_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "city_gate_korrvane_20_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "city_gate_korrvane_20_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.korrvane",
+            "operator": "lessThan",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Korrvane that would require Lower bracket eligible-level standing"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "korrvane"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The arena registrars glance at you and move on — spectators watch from the stands. To enter the brackets you need a reputation in Korrvane that proves you are worth the crowd's time, or an eligible sponsor willing to say so."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "read-number",
-        "key": "city.korrvane",
-        "operator": "lessThan",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Korrvane that would require Lower bracket eligible-level standing"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "korrvane"
+      "Template": {},
+      "Order": {
+        "order": 491
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The arena registrars glance at you and move on — spectators watch from the stands. To enter the brackets you need a reputation in Korrvane that proves you are worth the crowd's time, or an eligible sponsor willing to say so."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
+    }
   }
 }

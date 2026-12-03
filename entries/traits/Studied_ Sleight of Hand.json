@@ -1,22 +1,31 @@
 {
   "Studied: Sleight of Hand": {
-    "name": "Studied: Sleight of Hand",
-    "description": "Prior study of fine manual dexterity for quick, precise hand movements — palming, swapping, and subtle manipulation.\n\nUseful for pick-pocketing, magic tricks, planting objects, concealing items, and delicate manual tasks. Grants Sleight of Hand +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Sleight of Hand before the story begins — prior training in fine manual dexterity for quick, precise hand movements — palming, swapping, and subtle manipulation. The +15 Sleight of Hand bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Sleight of Hand",
-        "modifier": 15
+    "id": "Studied: Sleight of Hand",
+    "components": {
+      "Trait": {
+        "name": "Studied: Sleight of Hand",
+        "description": "Prior study of fine manual dexterity for quick, precise hand movements — palming, swapping, and subtle manipulation.\n\nUseful for pick-pocketing, magic tricks, planting objects, concealing items, and delicate manual tasks. Grants Sleight of Hand +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Sleight of Hand before the story begins — prior training in fine manual dexterity for quick, precise hand movements — palming, swapping, and subtle manipulation. The +15 Sleight of Hand bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Sleight of Hand",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1206
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

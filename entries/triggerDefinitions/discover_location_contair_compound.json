@@ -1,37 +1,46 @@
 {
   "discover_location_contair_compound": {
-    "name": "discover_location_contair_compound",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Contair Compound"
+    "id": "discover_location_contair_compound",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_contair_compound",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "Contair Compound",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found Contair Compound for the first time. The Contair Compound exists because Relstaris cannot responsibly run its most important technical systems without Contair expertise, and everyone involved finds the arrangement slightly annoying. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_contair_compound",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "Contair Compound",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_contair_compound",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_contair_compound",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 739
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Contair Compound",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found Contair Compound for the first time. The Contair Compound exists because Relstaris cannot responsibly run its most important technical systems without Contair expertise, and everyone involved finds the arrangement slightly annoying. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_contair_compound",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

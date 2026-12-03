@@ -1,15 +1,30 @@
 {
   "weather_helvyra": {
-    "name": "weather_helvyra",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "weather_helvyra",
+    "components": {
+      "TriggerDefinition": {
+        "name": "weather_helvyra",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "helvyra"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "script": "const R=[\"Waypoint Sprawl\", \"The Cold Steps\", \"Hauler's Row\", \"Forgeworks Ground\", \"The Ledger Terraces\", \"Skyhook Clearing\", \"The Barge Terrace\", \"Barge Country\"];\nconst cities=JSON.parse(storage.nxTravelCity||'{}'),regions=storage.nxTravelRegions||{},labels=storage.nxTravelLabels||{};\nconst cityOf=(loc,area)=>cities[loc]??(regions[area]||labels[String(loc).toLowerCase()]||regions[check({type:'party-region'})]||0);\nconst at=check({type:'party-location'}),ar=check({type:'party-area'});\nconst here=cityOf(at,ar),rg=String(check({type:'party-region'})||'');\nif(here?here!==labels[\"helvyra\"]:R.indexOf(rg)<0){skip=true;}else{const s=check({type:'read-number',key:'calendar.season_index'})||0;const band=[0, 1, 1, 2, 2, 3, 3, 0];const B=['Helvyra, river terraces and freight ground with the Luminous Forest close on three sides: river mist in the mornings that burns off by mid-morning, damp stone on the Cold Steps, a breeze that comes up the water. Green seasons bring the smell of wet timber and the sound of full quays; the skyhooks work in clear air.','Helvyra in the heat: still, humid air trapped between terraces, the river low and slow, tar-warm decking on the Barge Quays, the Forgeworks vents making their own weather across the yard. Thunderheads build over the forest in the afternoons and break in short hard rain that empties the quays for an hour and leaves everything steaming.','Helvyra cooling: fog on the water that lingers into the day and stops the skyhooks until it lifts; wet leaves on the terraces; the river rising with the season\\'s rain and the Bank Warden watching it. Lantern amber matters early in the evening. Good haulage weather when the fog is gone.','Helvyra cold seasons: hard frost on the Cold Steps, breath in the air along Merchant Row, ice at the quay edges the barge families break by hand, the forest bare and dripping. Low water then the thaw\\'s high water; rigging checked twice. Warm rooms and cold stores share the same lane.'];const L=['Brightrise: the year\\'s renewal, light at its fullest, mornings fresh and afternoons warm.','Highfire: early summer at peak activity, long bright days, heat building through the afternoon.','Longburn: late summer, the hardest heat, short tempers, dust and glare, storms when they come.','Ashfall: cooling, the first cold mornings, clear sharp light, the year\\'s efforts being weighed.','Dimcycle: early winter, the light dimming, shorter days, interiors and lamps mattering more.','Deephold: midwinter, coldest and darkest, wind with teeth, cities turned inward.','Ironbreak: late winter, the thaw beginning, wet ground, cold nights and hopeful days.','Greenward: the turn before spring, routes reopening, green returning where anything grows.'];var _ws=(storage.weatherSeason&&typeof storage.weatherSeason==='object')?storage.weatherSeason:{};if(_ws['helvyra']===s){skip=true;}else{_ws['helvyra']=s;storage.weatherSeason=_ws;effects.push({type:'story',instruction:String('Weather note (helvyra). '+L[s]+' '+B[band[s]]+' Carry this forward as texture; do not announce it.').slice(0,900)});}}",
+        "effects": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 531
       }
-    ],
-    "script": "const R=[\"Waypoint Sprawl\", \"The Cold Steps\", \"Hauler's Row\", \"Forgeworks Ground\", \"The Ledger Terraces\", \"Skyhook Clearing\", \"The Barge Terrace\", \"Barge Country\"];const rg=String(check({type:'party-region'})||'');if(R.indexOf(rg)<0){skip=true;}else{const s=check({type:'read-number',key:'calendar.season_index'})||0;const band=[0, 1, 1, 2, 2, 3, 3, 0];const B=['Helvyra, river terraces and freight ground with the Luminous Forest close on three sides: river mist in the mornings that burns off by mid-morning, damp stone on the Cold Steps, a breeze that comes up the water. Green seasons bring the smell of wet timber and the sound of full quays; the skyhooks work in clear air.','Helvyra in the heat: still, humid air trapped between terraces, the river low and slow, tar-warm decking on the Barge Quays, the Forgeworks vents making their own weather across the yard. Thunderheads build over the forest in the afternoons and break in short hard rain that empties the quays for an hour and leaves everything steaming.','Helvyra cooling: fog on the water that lingers into the day and stops the skyhooks until it lifts; wet leaves on the terraces; the river rising with the season\\'s rain and the Bank Warden watching it. Lantern amber matters early in the evening. Good haulage weather when the fog is gone.','Helvyra cold seasons: hard frost on the Cold Steps, breath in the air along Merchant Row, ice at the quay edges the barge families break by hand, the forest bare and dripping. Low water then the thaw\\'s high water; rigging checked twice. Warm rooms and cold stores share the same lane.'];const L=['Brightrise: the year\\'s renewal, light at its fullest, mornings fresh and afternoons warm.','Highfire: early summer at peak activity, long bright days, heat building through the afternoon.','Longburn: late summer, the hardest heat, short tempers, dust and glare, storms when they come.','Ashfall: cooling, the first cold mornings, clear sharp light, the year\\'s efforts being weighed.','Dimcycle: early winter, the light dimming, shorter days, interiors and lamps mattering more.','Deephold: midwinter, coldest and darkest, wind with teeth, cities turned inward.','Ironbreak: late winter, the thaw beginning, wet ground, cold nights and hopeful days.','Greenward: the turn before spring, routes reopening, green returning where anything grows.'];var _ws=(storage.weatherSeason&&typeof storage.weatherSeason==='object')?storage.weatherSeason:{};if(_ws['helvyra']===s){skip=true;}else{_ws['helvyra']=s;storage.weatherSeason=_ws;effects.push({type:'story',instruction:'Weather note (helvyra). '+L[s]+' '+B[band[s]]+' Carry this forward as texture; do not announce it.'});}}",
-    "effects": []
+    }
   }
 }

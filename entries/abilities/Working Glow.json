@@ -1,24 +1,33 @@
 {
   "Working Glow": {
-    "name": "Working Glow",
-    "description": "Let a soft, even radiance rise from your skin to light your hands and immediate surroundings for as long as your work lasts.\n\nThe light is enough to read, repair, treat a wound or walk a dark corridor; it does not reach far, blind, burn or hide you, and it makes you plainly visible to anyone watching. Holding it for hours is tiring in the way a long shift is tiring, and it stops when you sleep or lose focus.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Working Glow",
+    "components": {
+      "Ability": {
+        "name": "Working Glow",
+        "description": "Let a soft, even radiance rise from your skin to light your hands and immediate surroundings for as long as your work lasts.\n\nThe light is enough to read, repair, treat a wound or walk a dark corridor; it does not reach far, blind, burn or hide you, and it makes you plainly visible to anyone watching. Holding it for hours is tiring in the way a long shift is tiring, and it stops when you sleep or lose focus.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Stellar light and radiance",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Stellar light and radiance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 301
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

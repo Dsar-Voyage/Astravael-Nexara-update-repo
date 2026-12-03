@@ -1,15 +1,24 @@
 {
   "Light work tunic": {
-    "name": "Light work tunic",
-    "description": "⚪ Common · A reinforced tunic with modest torso protection for general work and light security duties. Comfortable enough for a full shift; protective enough to matter in an incident. [ Basic | Common | Relstaris Grand Market ]",
-    "category": "Armor",
-    "slot": "body",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 20
+    "id": "Light work tunic",
+    "components": {
+      "ItemDefinition": {
+        "name": "Light work tunic",
+        "description": "⚪ Common · A reinforced tunic with modest torso protection for general work and light security duties. Comfortable enough for a full shift; protective enough to matter in an incident. [ Basic | Common | Relstaris Grand Market ]",
+        "category": "Armor",
+        "slot": "body",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 202
       }
-    ]
+    }
   }
 }

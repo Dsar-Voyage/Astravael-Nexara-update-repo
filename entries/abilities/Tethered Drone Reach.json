@@ -1,24 +1,33 @@
 {
   "Tethered Drone Reach": {
-    "name": "Tethered Drone Reach",
-    "description": "Fly a paired drone through a hand or wrist interface into a space you cannot enter — a flooded compartment, a hot duct, a live cable tray — to inspect, retrieve or manipulate through its tools.\n\nExpert scope is remote hands via hardware: the Zencadian pilots the drone by its actual feed and controls, working within the drone's battery, tether, reach and tool set. Signal loss, jamming, damage or a space smaller than the drone ends the reach. The interface is a device the Zencadian carries and maintains, not a sense; take the drone away and there is nothing. Skilled piloting does not make the drone stronger than it is.\n\n[species baseline refined by training]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Tethered Drone Reach",
+    "components": {
+      "Ability": {
+        "name": "Tethered Drone Reach",
+        "description": "Fly a paired drone through a hand or wrist interface into a space you cannot enter — a flooded compartment, a hot duct, a live cable tray — to inspect, retrieve or manipulate through its tools.\n\nExpert scope is remote hands via hardware: the Zencadian pilots the drone by its actual feed and controls, working within the drone's battery, tether, reach and tool set. Signal loss, jamming, damage or a space smaller than the drone ends the reach. The interface is a device the Zencadian carries and maintains, not a sense; take the drone away and there is nothing. Skilled piloting does not make the drone stronger than it is.\n\n[species baseline refined by training]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Electronics",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Zencadian",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Electronics",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Zencadian",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 481
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Rivani paired thrust unit": {
-    "name": "Rivani paired thrust unit",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "description": "🟢 Uncommon · Paired lateral thrust modules sized for Rivani proportions — compact, balanced, and responsive to light-body aerodynamics. Provides short aerial hops, controlled glide descent, and enough sustained thrust for brief tactical repositioning. The Rivani's lower mass means better thrust-to-weight than heavier species get from similar power. Craft-fellowship construction; consistent quality. [ Rivani Craft-Fellowship | Uncommon | Rivani-fitted ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Piloting",
-        "value": 1
+    "id": "Rivani paired thrust unit",
+    "components": {
+      "ItemDefinition": {
+        "name": "Rivani paired thrust unit",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "🟢 Uncommon · Paired lateral thrust modules sized for Rivani proportions — compact, balanced, and responsive to light-body aerodynamics. Provides short aerial hops, controlled glide descent, and enough sustained thrust for brief tactical repositioning. The Rivani's lower mass means better thrust-to-weight than heavier species get from similar power. Craft-fellowship construction; consistent quality. [ Rivani Craft-Fellowship | Uncommon | Rivani-fitted ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Piloting",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Fine Handling",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Fine Handling",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 333
       }
-    ]
+    }
   }
 }

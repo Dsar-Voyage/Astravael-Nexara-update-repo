@@ -1,28 +1,36 @@
 {
   "The Stepped Descent": {
-    "x": 18,
-    "y": -4,
-    "name": "The Stepped Descent",
-    "basicInfo": "[Transit · High] Broken cloud hangs at the level of the outer ridges, and the gaps in it show grey stone falling away eastward in steps. Light comes through in hard moving patches that change what the ground looks like minute by minute. Beneath, the slope eases southward until it meets The North Route, which gives a flier a line to follow down out of the high air when the weather closes above. West of the broken cloud the ground falls into the timber of Highland Forest, dark and continuous where the stone runs out.\n\nNothing lives at The Stepped Descent but wind; the rock is too steep and too broken to walk. Rescue at this height is a Contair drone or nothing.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Stepped Descent",
+    "components": {
+      "Region": {
+        "x": 18,
+        "y": -4,
+        "name": "The Stepped Descent",
+        "basicInfo": "[Transit · High] Broken cloud hangs at the level of the outer ridges, and the gaps in it show grey stone falling away eastward in steps. Light comes through in hard moving patches that change what the ground looks like minute by minute. Beneath, the slope eases southward until it meets The North Route, which gives a flier a line to follow down out of the high air when the weather closes above. West of the broken cloud the ground falls into the timber of Highland Forest, dark and continuous where the stone runs out.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2fe2293f-b215-4e4b-954a-7913a90fffac.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/848c617d-3d0e-4dcb-94d0-7b9b435cd10a.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing lives at The Stepped Descent but wind; the rock is too steep and too broken to walk. Rescue at this height is a Contair drone or nothing.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 70
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

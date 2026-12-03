@@ -1,32 +1,40 @@
 {
   "Forgeworks Ground": {
-    "x": 4,
-    "y": -14,
-    "name": "Forgeworks Ground",
-    "basicInfo": "[Lv 2-66 · Moderate] Workshop ground, loud and open: the Yalven Forgeworks vents heat and hammering across a yard of scorched paving, and smaller shops crowd the terraces around it with their shutters run up. The Common Scale Hall stands on cleaner stone nearby, its weighing floor open to anyone with a load to settle, while the Veltrax Redcourt frontages keep to tighter, older walling with planted courts behind. Cut steps and cargo ramps link the levels. The yard surfacing is warm underfoot and gritted with scale swept into the gutters, and hot metal carries on the air further than the noise does. Fliers use the forge roofs, the only flat ground clear of stacked stock. Part of Helvyra.\n\nTwo investigations are running toward each other across the river and neither bank will admit it. Daxor Veltrax is working a forensic question out of the Redcourt's own Recovery Room log that pairs exactly with the injury pattern Meya Orlin is logging at Bankside Care Hall, and comparing notes would mean conceding the wounds came from neither school.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Forgeworks Ground",
+    "components": {
+      "Region": {
+        "x": 4,
+        "y": -14,
+        "name": "Forgeworks Ground",
+        "basicInfo": "[Lv 2-66 · Moderate] Workshop ground, loud and open: the Yalven Forgeworks vents heat and hammering across a yard of scorched paving, and smaller shops crowd the terraces around it with their shutters run up. The Common Scale Hall stands on cleaner stone nearby, its weighing floor open to anyone with a load to settle, while the Veltrax Redcourt frontages keep to tighter, older walling with planted courts behind. Cut steps and cargo ramps link the levels. The yard surfacing is warm underfoot and gritted with scale swept into the gutters, and hot metal carries on the air further than the noise does. Fliers use the forge roofs, the only flat ground clear of stacked stock. Part of Helvyra.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9f6001af-3409-47c9-aaec-650ede79c73f.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a088d73d-a6fc-48bf-b159-957e1ae9ad71.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 2,
+          "max": 66
+        },
+        "factions": [
+          "House Corsair",
+          "House Veltrax",
+          "House Yalven"
+        ],
+        "hiddenInfo": "Two investigations are running toward each other across the river and neither bank will admit it. Daxor Veltrax is working a forensic question out of the Redcourt's own Recovery Room log that pairs exactly with the injury pattern Meya Orlin is logging at Bankside Care Hall, and comparing notes would mean conceding the wounds came from neither school. The Yalven Quality Review Office is pulling material traces on charm-bearing components, convinced the Circle Isle failures are a materials fault; canon leaves them wrong, and the actual cause goes unexamined. At the Common Scale Hall, Verel Ondin is tracing a forged seal toward Oren Varriko's impossibly perfect bond. The House Veltrax Office is drafting escort commissions, and at least one is a route meant to be walked visibly past people who will read it correctly; once signed it becomes a Corsair scheduling problem within a day.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 212
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 2,
-      "max": 66
-    },
-    "factions": [
-      "House Corsair",
-      "House Veltrax",
-      "House Yalven"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

@@ -1,37 +1,46 @@
 {
   "discover_region_skyhook_clearing": {
-    "name": "discover_region_skyhook_clearing",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-region",
-        "operator": "equals",
-        "value": "Skyhook Clearing"
+    "id": "discover_region_skyhook_clearing",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_region_skyhook_clearing",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-region",
+            "operator": "equals",
+            "value": "Skyhook Clearing"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.discover_region_skyhook_clearing",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Skyhook Clearing",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "The player has entered Skyhook Clearing for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Helvyra."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.discover_region_skyhook_clearing",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_region_skyhook_clearing",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 206
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Skyhook Clearing",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has entered Skyhook Clearing for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Helvyra."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_region_skyhook_clearing",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,0 +1,40 @@
+{
+  "nx_b6_home_route_readback_legacy": {
+    "id": "nx_b6_home_route_readback_legacy",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_b6_home_route_readback_legacy",
+        "scope": "player",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-boolean",
+            "operator": "equals",
+            "value": false,
+            "key": "event.active"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Quilrath"
+          },
+          {
+            "type": "story",
+            "query": "The owner just arrived inside their own assigned Quilrath home by the permitted route. Exclude refusal, interruption, or another unit."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\nif (!true) return;\nconst players = Object.keys(check({type:'player-level'}) || {});\nif (players.length !== 1 || !players[0] || players[0].length > 120) return;\nconst owner = ':' + players[0];\nconst ledger = JSON.parse(storage.nxHomes || '{\"owners\":{}}');\nconst homes = ledger.owners[owner] || {};\nconst tick = check({type:'game-tick'});\nif (!Number.isSafeInteger(tick) || tick < 0) return;\nconst parent = check({type:'party-location'});\nconst area = check({type:'party-area'});\n\nconst arrival = ledger.quilrathReturn;\nif (area !== 'Unit 3-02' || !homes.quilrath || arrival?.owner !== owner || arrival.tick !== tick) return;\n\ndelete ledger.quilrathReturn;\nstorage.nxHomes = JSON.stringify(ledger);\neffects.push({type:'party-location', operator:'set', value:\"The Gray Rings\"});\neffects.push({type:'party-area', operator:'set', value:\"Player Home — Quilrath\"});\n\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 875
+      }
+    }
+  }
+}

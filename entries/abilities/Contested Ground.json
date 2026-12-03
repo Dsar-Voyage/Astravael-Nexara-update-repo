@@ -1,44 +1,53 @@
 {
   "Contested Ground": {
-    "name": "Contested Ground",
-    "description": "Hold your domain against another active domain, a large hostile working or a natural field surge, negotiating the overlap so that your conditions stand where they are needed.\n\nPinnacle scope is contest: two organized fields pressing on each other, the user choosing where to concede and where to hold. Neither domain erases the other or its holder's agency; the boundary sits where the stronger organization is, and it moves. Holding against a larger opponent drains fast and drives the ladder; the user cannot attack or fly while contesting. Not suppression of another practitioner, not seizure of their working, and no automatic superiority over the craft.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Contested Ground",
+    "components": {
+      "Ability": {
+        "name": "Contested Ground",
+        "description": "Hold your domain against another active domain, a large hostile working or a natural field surge, negotiating the overlap so that your conditions stand where they are needed.\n\nPinnacle scope is contest: two organized fields pressing on each other, the user choosing where to concede and where to hold. Neither domain erases the other or its holder's agency; the boundary sits where the stronger organization is, and it moves. Holding against a larger opponent drains fast and drives the ladder; the user cannot attack or fly while contesting. Not suppression of another practitioner, not seizure of their working, and no automatic superiority over the craft.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Harmonic Domain",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Restraint Under Provocation",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Echo",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Harmonic Domain",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Restraint Under Provocation",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Echo",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 456
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

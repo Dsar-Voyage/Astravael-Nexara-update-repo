@@ -1,28 +1,36 @@
 {
   "Stone Pavement Flats": {
-    "x": 16,
-    "y": -16,
-    "name": "Stone Pavement Flats",
-    "basicInfo": "[Transit · Moderate] Stone pavement shows through the sand across much of this ground, dark and flat, with drifts collected against every rise. Scrub is thinner here than further west and lower. Glare off the pale patches is sharp enough to matter. The pavement is set tight, its stones pressed level into the ground and polished on their upper faces, and it carries weight anywhere across its width. The Gate Apron stands beyond the northern edge.\n\nNothing at Stone Pavement Flats is built, marked or watered; the beacon line is the nearest made thing. Anything lost here is found by the Claimants or by no one.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Stone Pavement Flats",
+    "components": {
+      "Region": {
+        "x": 16,
+        "y": -16,
+        "name": "Stone Pavement Flats",
+        "basicInfo": "[Transit · Moderate] Stone pavement shows through the sand across much of this ground, dark and flat, with drifts collected against every rise. Scrub is thinner here than further west and lower. Glare off the pale patches is sharp enough to matter. The pavement is set tight, its stones pressed level into the ground and polished on their upper faces, and it carries weight anywhere across its width. The Gate Apron stands beyond the northern edge.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/541678d3-9e5d-488f-b366-83669c9a01d7.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6cc337f0-e380-446e-af50-c0fef469befa.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing at Stone Pavement Flats is built, marked or watered; the beacon line is the nearest made thing. Anything lost here is found by the Claimants or by no one.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 249
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

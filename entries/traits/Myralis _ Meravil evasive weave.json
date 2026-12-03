@@ -1,29 +1,38 @@
 {
   "Myralis / Meravil evasive weave": {
-    "name": "Myralis / Meravil evasive weave",
-    "description": "⚔️ An evasive, harm-avoiding style of the medical and care lineages: move through a fight without adding to it, and reach the wounded.\n\nRequires Starian + Myralis or Meravil background. ⚔️ Starting action: Clinical Weave. 🎯 Skills: Dodging +15, First Aid +10.",
-    "traitNarrativeEffects": "Actual prior training in the Myralis / Meravil evasive weave. The character fights by not being hit: slipping, weaving and moving through a fight to reach the injured, adding as little harm as possible. It protects the carer and the patient; it is not built to defeat anyone.",
-    "unlockedBy": [
-      "Myralis",
-      "Meravil"
-    ],
-    "excludedBy": [],
-    "requirements": [],
-    "abilities": [
-      "Clinical Weave"
-    ],
-    "attributes": [],
-    "resources": [],
-    "skills": [
-      {
-        "skill": "Dodging",
-        "modifier": 15
+    "id": "Myralis / Meravil evasive weave",
+    "components": {
+      "Trait": {
+        "name": "Myralis / Meravil evasive weave",
+        "description": "⚔️ An evasive, harm-avoiding style of the medical and care lineages: move through a fight without adding to it, and reach the wounded.\n\nRequires Starian + Myralis or Meravil background. ⚔️ Starting action: Clinical Weave. 🎯 Skills: Dodging +15, First Aid +10.",
+        "traitNarrativeEffects": "Actual prior training in the Myralis / Meravil evasive weave. The character fights by not being hit: slipping, weaving and moving through a fight to reach the injured, adding as little harm as possible. It protects the carer and the patient; it is not built to defeat anyone.",
+        "unlockedBy": [
+          "Myralis",
+          "Meravil"
+        ],
+        "excludedBy": [],
+        "requirements": [],
+        "abilities": [
+          "Clinical Weave"
+        ],
+        "attributes": [],
+        "resources": [],
+        "skills": [
+          {
+            "skill": "Dodging",
+            "modifier": 15
+          },
+          {
+            "skill": "First Aid",
+            "modifier": 10
+          }
+        ],
+        "startingItems": []
       },
-      {
-        "skill": "First Aid",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1786
       }
-    ],
-    "startingItems": []
+    }
   }
 }

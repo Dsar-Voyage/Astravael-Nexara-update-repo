@@ -1,9 +1,18 @@
 {
   "Rescue": {
-    "name": "Rescue",
-    "attribute": "strength",
-    "type": "utility",
-    "description": "Covers: the physical recovery or extraction of someone from water, rubble, height or a vehicle using actual equipment and capacity. Not: treating their injuries afterwards, which is First Aid. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Rescue",
+    "components": {
+      "Skill": {
+        "name": "Rescue",
+        "attribute": "strength",
+        "type": "utility",
+        "description": "Covers: the physical recovery or extraction of someone from water, rubble, height or a vehicle using actual equipment and capacity. Not: treating their injuries afterwards, which is First Aid. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 24
+      }
+    }
   }
 }

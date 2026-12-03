@@ -1,24 +1,33 @@
 {
   "Base and Frame": {
-    "name": "Base and Frame",
-    "description": "Keep a low balanced base and use forearm and hip frames so that a single opponent cannot take you down or pin you, and work back to your feet from any hold they do get.\n\nThis covers standing balance and escape from one opponent's hold; it does not reverse the hold into control of them, and a much heavier opponent can still drag you down through it. Escaping costs a moment and a step, not nothing, and it stops when a second person takes hold.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Base and Frame",
+    "components": {
+      "Ability": {
+        "name": "Base and Frame",
+        "description": "Keep a low balanced base and use forearm and hip frames so that a single opponent cannot take you down or pin you, and work back to your feet from any hold they do get.\n\nThis covers standing balance and escape from one opponent's hold; it does not reverse the hold into control of them, and a much heavier opponent can still drag you down through it. Escaping costs a moment and a step, not nothing, and it stops when a second person takes hold.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Grappling fundamentals",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Grappling fundamentals",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 560
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

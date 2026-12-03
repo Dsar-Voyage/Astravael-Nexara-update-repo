@@ -1,20 +1,29 @@
 {
   "House-forged blade": {
-    "name": "House-forged blade",
-    "description": "🔵 Rare · A sword produced by a recognised house forge to inherited specifications — consistent metallurgy, fitted grip, and a maker's mark that means something in the right circles. A step above frontier work. [ Reinforced | Named-maker | Yalven Forgeworks ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 7
+    "id": "House-forged blade",
+    "components": {
+      "ItemDefinition": {
+        "name": "House-forged blade",
+        "description": "🔵 Rare · A sword produced by a recognised house forge to inherited specifications — consistent metallurgy, fitted grip, and a maker's mark that means something in the right circles. A step above frontier work. [ Reinforced | Named-maker | Yalven Forgeworks ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 7
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "value": 2
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 154
       }
-    ]
+    }
   }
 }

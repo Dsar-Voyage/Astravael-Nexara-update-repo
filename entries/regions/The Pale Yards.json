@@ -1,32 +1,40 @@
 {
   "The Pale Yards": {
-    "x": 15,
-    "y": -15,
-    "name": "The Pale Yards",
-    "basicInfo": "[Lv 3-11 · Low] Ash-grey stone sets this ground apart from the darker building around it: Meravil Ash Hall stands here, broad and low, with cooling channels cut along its flanks and running out into the surrounding yards. Air is cooler and the light paler, closer to white than to ember. Paving is smooth and unvented. The channel stone is cut in single lengths and worn at the lips where water passes over, and the yard surfacing is the same pale material laid in wide plates. Sound off the hall walls comes back flat and unhurried. Ways in are at ground level through plain openings, and the channels are bridged at every approach. Part of Ignivex.\n\nThe displacement count now being compiled will be read in the Emberward, and whichever total Ilvara signs will be used by both sides of the house.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Pale Yards",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -15,
+        "name": "The Pale Yards",
+        "basicInfo": "[Lv 3-11 · Low] Ash-grey stone sets this ground apart from the darker building around it: Meravil Ash Hall stands here, broad and low, with cooling channels cut along its flanks and running out into the surrounding yards. Air is cooler and the light paler, closer to white than to ember. Paving is smooth and unvented. The channel stone is cut in single lengths and worn at the lips where water passes over, and the yard surfacing is the same pale material laid in wide plates. Sound off the hall walls comes back flat and unhurried. Ways in are at ground level through plain openings, and the channels are bridged at every approach. Part of Ignivex.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab5dc874-df38-46e9-86df-112d75efc5eb.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/af26b18b-a3f8-4702-baf7-138b33a75358.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 11
+        },
+        "factions": [
+          "House Volen",
+          "House Meravil",
+          "House Dravon"
+        ],
+        "hiddenInfo": "Meravil Ash Hall does not feel cowardly; it feels exhausted. House Meravil's surrender-leaning politics come from casualty lists, grieving families, damaged homes and ration forecasts rather than treachery, and the house is not a monolith. Vennik Meravil operates politically; Auralis Meravil dissents against surrender from inside, which makes the Controlled Meeting Rooms genuinely contested. Caevan Meravil's marriage to Nyssara Dravon makes the whole district a living pressure point, and suspicion in Ignivex attaches to that tie and to the politics, not to the cool channels outsiders envy. Ilvara Meravil keeps the casualty records, and the families who come searching for a name are handed numbers that become the argument. The displacement count now being compiled will be read in the Emberward, and whichever total Ilvara signs will be used by both sides of the house.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 235
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 11
-    },
-    "factions": [
-      "House Volen",
-      "House Meravil",
-      "House Dravon"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Trade — Running the Lot to Helvyra": {
+    "id": "__generated_quest_progress__/Trade — Running the Lot to Helvyra",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Trade — Running the Lot to Helvyra",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has got the inventor's lot from Vexorath to the buyer at the Grand Waypoint in Helvyra and the buyer has paid in full on fair terms, or the player has walked the lot away from a crooked buyer and back to the inventor. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Trade — Running the Lot to Helvyra"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 47
+      }
+    }
+  }
+}

@@ -1,15 +1,24 @@
 {
   "Cultivation hand-tool set": {
-    "name": "Cultivation hand-tool set",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · A trowel, pruning shears, a soil probe, and seed-spacing guides for small-scale growing. Suitable for garden plots, balcony containers, and greenhouse starts. Larger-scale agricultural work requires field equipment. Clean soil from blades between plantings to prevent disease transfer. [ Basic | Common | Helvyra suppliers ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Cultivation",
-        "value": 1
+    "id": "Cultivation hand-tool set",
+    "components": {
+      "ItemDefinition": {
+        "name": "Cultivation hand-tool set",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · A trowel, pruning shears, a soil probe, and seed-spacing guides for small-scale growing. Suitable for garden plots, balcony containers, and greenhouse starts. Larger-scale agricultural work requires field equipment. Clean soil from blades between plantings to prevent disease transfer. [ Basic | Common | Helvyra suppliers ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Cultivation",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 267
       }
-    ]
+    }
   }
 }

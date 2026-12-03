@@ -1,15 +1,24 @@
 {
   "Standard boots": {
-    "name": "Standard boots",
-    "description": "⚪ Common · General-purpose protective footwear with reinforced toe, ankle support, and a sole rated for mixed terrain. Adequate for most duties short of combat. [ Standard | Common | Relstaris Grand Market ]",
-    "category": "Armor",
-    "slot": "feet",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 20
+    "id": "Standard boots",
+    "components": {
+      "ItemDefinition": {
+        "name": "Standard boots",
+        "description": "⚪ Common · General-purpose protective footwear with reinforced toe, ankle support, and a sole rated for mixed terrain. Adequate for most duties short of combat. [ Standard | Common | Relstaris Grand Market ]",
+        "category": "Armor",
+        "slot": "feet",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 222
       }
-    ]
+    }
   }
 }

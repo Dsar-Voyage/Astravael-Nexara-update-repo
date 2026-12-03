@@ -1,30 +1,39 @@
 {
   "Stabilizing Working": {
-    "name": "Stabilizing Working",
-    "description": "Apply a learned supportive working to a compatible patient with an injury within actual care competence.\n\nCare knowledge and suitable channeling are prerequisites. Vitality cost and species/injury limits remain. No universal cure, organ replacement or resurrection; ordinary healing remains below Elyri Living Restoration’s greater capability.\n\nLearned external magic: preserve field dependence, actual prior instruction, method, materials and Vitality costs. Prepared work pays its making cost when made; do not charge that debt twice at invocation. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Healing and stabilization",
-        "amount": 1
+    "id": "Stabilizing Working",
+    "components": {
+      "Ability": {
+        "name": "Stabilizing Working",
+        "description": "Apply a learned supportive working to a compatible patient with an injury within actual care competence.\n\nCare knowledge and suitable channeling are prerequisites. Vitality cost and species/injury limits remain. No universal cure, organ replacement or resurrection; ordinary healing remains below Elyri Living Restoration’s greater capability.\n\nLearned external magic: preserve field dependence, actual prior instruction, method, materials and Vitality costs. Prepared work pays its making cost when made; do not charge that debt twice at invocation. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Healing and stabilization",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Healing",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Healing",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 53
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

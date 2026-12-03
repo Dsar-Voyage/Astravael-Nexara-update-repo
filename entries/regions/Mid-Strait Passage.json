@@ -1,28 +1,36 @@
 {
   "Mid-Strait Passage": {
-    "x": 10,
-    "y": -13,
-    "name": "Mid-Strait Passage",
-    "basicInfo": "[Transit · Moderate] Steady blue water, the foam of a light swell running over it in broken lines that form and disperse without changing the colour beneath. Ground rises green along the western rim above a working shore. This is the most ordinary stretch of the channel and the most heavily crossed, and traffic spreads over its whole width rather than following any one line. That rim is the Verdant Coast, its slope falling to rock that has been cut back at the water. The broken lines of foam form on the crests and are gone before the next crest arrives, so nothing on the surface lasts long enough to steer by.\n\nThe colour of Mid-Strait Passage says nothing about what lies beneath, and nothing here will catch a tired flier. Weather arrives from the open quarter with little warning and no shelter.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Mid-Strait Passage",
+    "components": {
+      "Region": {
+        "x": 10,
+        "y": -13,
+        "name": "Mid-Strait Passage",
+        "basicInfo": "[Transit · Moderate] Steady blue water, the foam of a light swell running over it in broken lines that form and disperse without changing the colour beneath. Ground rises green along the western rim above a working shore. This is the most ordinary stretch of the channel and the most heavily crossed, and traffic spreads over its whole width rather than following any one line. That rim is the Verdant Coast, its slope falling to rock that has been cut back at the water. The broken lines of foam form on the crests and are gone before the next crest arrives, so nothing on the surface lasts long enough to steer by.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1dfb221-12ce-40fd-b102-aa07ace97fb4.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/30b0d8c4-885e-4be9-a7b1-3adb88d42a36.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The colour of Mid-Strait Passage says nothing about what lies beneath, and nothing here will catch a tired flier. Weather arrives from the open quarter with little warning and no shelter.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 200
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

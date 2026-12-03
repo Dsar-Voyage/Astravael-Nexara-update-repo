@@ -1,20 +1,29 @@
 {
   "Living Platform": {
-    "name": "Living Platform",
-    "description": "Shape and sustain a substantial force-bearing platform or protective structure of organized energy through the user’s living field.\n\nNot illumination, permanent matter creation or an instant city. Connected load and dynamic changes demand core stability/field support; failures can compromise real users and need a safe plan.\n\nElyri embodied action: actual core stability, effort and support apply. Nexara naturally sustains Elyri; no compulsory recharge pack here. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Resonant Architecture",
-        "amount": 1
+    "id": "Living Platform",
+    "components": {
+      "Ability": {
+        "name": "Living Platform",
+        "description": "Shape and sustain a substantial force-bearing platform or protective structure of organized energy through the user’s living field.\n\nNot illumination, permanent matter creation or an instant city. Connected load and dynamic changes demand core stability/field support; failures can compromise real users and need a safe plan.\n\nElyri embodied action: actual core stability, effort and support apply. Nexara naturally sustains Elyri; no compulsory recharge pack here. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Resonant Architecture",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 33
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Stopping Hit": {
-    "name": "Stopping Hit",
-    "description": "From an accurate defensive read, deliver one disciplined strike to a chosen structural target such as the knee, liver or jaw, intended to end the exchange rather than continue it.\n\nThe new element is choice: the strike lands on the part you named, with the force you intended and no more, which keeps it inside arena and legal norms of stoppage rather than killing. It is one strike on one exposed target; a covered target means no hit, armour over the target means nothing happens, and a missed read leaves you extended. It does not chain into further strikes.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Stopping Hit",
+    "components": {
+      "Ability": {
+        "name": "Stopping Hit",
+        "description": "From an accurate defensive read, deliver one disciplined strike to a chosen structural target such as the knee, liver or jaw, intended to end the exchange rather than continue it.\n\nThe new element is choice: the strike lands on the part you named, with the force you intended and no more, which keeps it inside arena and legal norms of stoppage rather than killing. It is one strike on one exposed target; a covered target means no hit, armour over the target means nothing happens, and a missed read leaves you extended. It does not chain into further strikes.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Basic unarmed defense",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Strike Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Basic unarmed defense",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Strike Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 558
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

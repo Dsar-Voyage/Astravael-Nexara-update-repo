@@ -1,28 +1,36 @@
 {
   "Sandrise Alternation": {
-    "x": 8,
-    "y": -12,
-    "name": "Sandrise Alternation",
-    "basicInfo": "[Transit · Low] Mixed cover holds this ground, closed canopy in the hollows and thin stands with sandy floor on the rises, the two alternating often enough that the going changes constantly. Tracks run north toward Starfall Quarter and east toward Verdant Coast, neither of them improved. Water collects in the hollows rather than running through. Pale growth is heaviest in those wet places and almost absent on the dry rises. The hollows hold their water and the rises shed it at once, so the going changes between firm and soft within a few strides. Sand on the rises is loose and pale and shows every track across it.\n\nCover at Sandrise Alternation is total below the canopy and useless above it. Foraging is possible for those who know the growth; most do not.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Sandrise Alternation",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -12,
+        "name": "Sandrise Alternation",
+        "basicInfo": "[Transit · Low] Mixed cover holds this ground, closed canopy in the hollows and thin stands with sandy floor on the rises, the two alternating often enough that the going changes constantly. Tracks run north toward Starfall Quarter and east toward Verdant Coast, neither of them improved. Water collects in the hollows rather than running through. Pale growth is heaviest in those wet places and almost absent on the dry rises. The hollows hold their water and the rises shed it at once, so the going changes between firm and soft within a few strides. Sand on the rises is loose and pale and shows every track across it.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e039f83c-7b2b-4fdc-98de-abd52ef86050.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6cfd8d6f-74d8-4bd3-ae42-7183e7f1eeac.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Cover at Sandrise Alternation is total below the canopy and useless above it. Foraging is possible for those who know the growth; most do not.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 183
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

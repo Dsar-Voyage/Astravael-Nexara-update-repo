@@ -1,30 +1,38 @@
 {
   "The Residential Tier": {
-    "x": 14,
-    "y": -3,
-    "name": "The Residential Tier",
-    "basicInfo": "[Lv 2-38 · Low] Housing terraces take most of this ground, low and curved, each with a small planted court kept quiet behind screening. The Learning and Development Annex stands among them on a broader platform, frame white, recesses charcoal, repair channels visible along every joint. Public seating shifts to fit whoever settles on it. Walkways through the Residential District are surfaced in a fine pale composite that takes no marks, and the internal illumination stays restrained enough that the courts hold their own shade through the day. Conversation carries no further than the screening allows. Level ground is common here and easy to come down onto. Part of Vexorath.\n\nThe proposal goes to the Assembly at the next sitting.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Residential Tier",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -3,
+        "name": "The Residential Tier",
+        "basicInfo": "[Lv 2-38 · Low] Housing terraces take most of this ground, low and curved, each with a small planted court kept quiet behind screening. The Learning and Development Annex stands among them on a broader platform, frame white, recesses charcoal, repair channels visible along every joint. Public seating shifts to fit whoever settles on it. Walkways through the Residential District are surfaced in a fine pale composite that takes no marks, and the internal illumination stays restrained enough that the courts hold their own shade through the day. Conversation carries no further than the screening allows. Level ground is common here and easy to come down onto. Part of Vexorath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1bb6012d-1d5e-474a-959c-00d8d434f5dc.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ef19e1fb-7303-4006-8c61-6503d925a235.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 2,
+          "max": 38
+        },
+        "factions": [
+          "House Contair"
+        ],
+        "hiddenInfo": "Seris Contair lives here rather than inside her mother's Workshop, and the choice is a statement of independence and a practical boundary, not estrangement and not political conflict. She is an independent inventor, the creator of Lumina Minor, and the strongest internal source of change in Vexorath; her childhood friendships with Nina Castro and Zephyra Genesis stay personal rather than alliances between Houses. The district's running tension is the city's worst habit: Vexorath must never become a place where every resident is an engineer, and the Non-Engineer Community Hall is where the educators, cooks, artists, historians, carers and mediators organise against exactly that, with a proposal for the Assembly Floor now being drafted. The proposal goes to the Assembly at the next sitting.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 49
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 2,
-      "max": 38
-    },
-    "factions": [
-      "House Contair"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

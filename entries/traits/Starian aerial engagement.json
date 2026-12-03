@@ -1,35 +1,44 @@
 {
   "Starian aerial engagement": {
-    "name": "Starian aerial engagement",
-    "description": "aerial combat practice using innate Starian flight. You can execute controlled manoeuvres, defensive turns and altitude changes in a fight, using your body's own flight as a trained instrument rather than raw instinct.\n\nRequires Starian species with learned aerial practice. ⚔️ Starting action: Aerial Defensive Turn. 🎯 Skills: Starian Flight +15, Dodging +10.",
-    "traitNarrativeEffects": "Actual prior training in Starian aerial engagement. The character uses ordinary Starian flight combined with drilled aerial technique — controlled direction changes, altitude shifts and defensive turns that use three-dimensional space to evade or reposition. The training builds on innate flight biology; at zero flight skill, it provides fundamentals rather than advanced manoeuvres. Effective in open spaces; confined environments severely limit aerial options.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Starian Flight",
-        "modifier": 15
+    "id": "Starian aerial engagement",
+    "components": {
+      "Trait": {
+        "name": "Starian aerial engagement",
+        "description": "aerial combat practice using innate Starian flight. You can execute controlled manoeuvres, defensive turns and altitude changes in a fight, using your body's own flight as a trained instrument rather than raw instinct.\n\nRequires Starian species with learned aerial practice. ⚔️ Starting action: Aerial Defensive Turn. 🎯 Skills: Starian Flight +15, Dodging +10.",
+        "traitNarrativeEffects": "Actual prior training in Starian aerial engagement. The character uses ordinary Starian flight combined with drilled aerial technique — controlled direction changes, altitude shifts and defensive turns that use three-dimensional space to evade or reposition. The training builds on innate flight biology; at zero flight skill, it provides fundamentals rather than advanced manoeuvres. Effective in open spaces; confined environments severely limit aerial options.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "g9l2uPdk",
+            "modifier": 15
+          },
+          {
+            "skill": "Dodging",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Aerial Defensive Turn"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
       },
-      {
-        "skill": "Dodging",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 848
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Aerial Defensive Turn"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

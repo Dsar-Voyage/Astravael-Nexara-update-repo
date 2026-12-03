@@ -1,25 +1,20 @@
 {
   "The Barge Quays": {
-    "name": "The Barge Quays",
-    "region": "The Barge Terrace",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The working waterline of the Longreach, serving both banks: stepped composite quays cut with cargo ramps, automated heavy-lifter barges nosing into berth under their own power, and transfer gantries feeding the cable runs up to the terraces. Wet, loud and cold in the mornings. This is Helvyra's primary bulk-freight complex, though not the river's only landing, and smaller landings, ferry crossings and private moorings exist along the water besides. The quays are one complex rather than two facilities, with ramps and lifts running up to the terraces and the west-bank working quarters and cable transfer climbing to the Skyhook Docks. Warehouse frontages along the band log their own contents and argue with clerks about it; wardens' float-craft sit on standing readiness at the current line. Barge families who live aboard, dock crews, warehouse keepers and transfer clerks work here, and the work follows the river rather than the clock: the high season, the low water, the seasonal reopening. Corsair allocates berths, the Bank Wardens hold safety authority, and Common Scale grading applies to bulk cargo. This is the floor the whole city stands on.\n\nWork on offer here: Helvyra — The River Watching (ask Juna Dray).",
-    "hiddenInfo": "Imma Dray refused a rich contract to haul unmarked crates and the client did not take the refusal well, which means the crates found another hull and the Drays are watching the berth line to see whose. Tolvir Nash of the Bank Wardens has a separate open question: cargo went into the river upstream and never surfaced anywhere, which should be impossible on a river the wardens work this closely, and the trackers involved may connect to the non-Dravon signal question Dustfall keeps raising. The self-inventorying warehouse frontages argue with clerks about their own contents as a matter of routine, so a warehouse that has stopped disagreeing has either been corrected or interfered with. Berth allocation is Corsair's and contested daily. First Barge launches from the Low Water Steps with the blessing of the fleet, the high season raises the water over the year-lines, and a barge family inheritance argument is running on the moorings in full view of everyone who ties up there.",
-    "areas": {
-      "Main Berth Line": {
-        "description": "The long stepped quay where automated heavy-lifters come in under their own power and hold station against the current. Berth allocation is Corsair's and contested daily, because a good slot is worth arguing about in public. Cold spray, engine wash, and the specific smell of river water and cargo sealant. The berths step down to the water in composite courses cut with ramps, and a heavy-lifter holding station makes the whole quay vibrate underfoot at a frequency dock crews stop noticing within a season. Barges come and go on the river's schedule rather than the city's, and in the mornings the line is working before the terraces above have finished refreshing their boards.",
-        "paths": [
-          "Bank Warden Station",
-          "Barge Family Moorings",
-          "Bulk Transfer Gantries",
-          "Low Water Steps",
-          "Warehouse Band"
-        ],
+    "id": "The Barge Quays",
+    "components": {
+      "Location": {
+        "name": "The Barge Quays",
+        "region": "The Barge Terrace",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The working waterline of the Longreach serves both banks as one unified complex rather than two separate facilities: stepped composite quays cut with cargo ramps down to the water, automated heavy-lifter barges nosing into berth under their own power, and heavy transfer gantries feeding the cable runs up to the terraces. Wet, loud, and cold in the mornings, this is Helvyra's primary bulk-freight complex. It is not the river's only landing—smaller landings, ferry crossings, and private moorings exist along the water besides—but it is the floor the whole city stands on. Ramps and lifts run from the quays up to the terraces and the west-bank working quarters, while direct cable transfer climbs to the Skyhook Docks above. Warehouse frontages along the band log their own contents and argue with clerks about it, while wardens' float-craft sit on standing readiness at the current line. Barge families who live aboard, dock crews, warehouse keepers, and transfer clerks work here, and the work follows the river rather than the clock through the high season, the low water, and the seasonal reopening. Corsair allocates berths, the Bank Wardens hold safety authority, and Common Scale grading applies to bulk cargo.\n\nWork on offer here: Helvyra — The River Watching (ask Juna Dray).",
+        "hiddenInfo": "Imma Dray refused a rich contract to haul unmarked crates and the client did not take the refusal well; that means the crates found another hull, and the Drays are closely watching the berth line to see whose deck took the load. Tolvir Nash of the Bank Wardens has a separate open question: cargo went into the river upstream and never surfaced anywhere, which should be impossible on a waterway the wardens work this closely, and the trackers involved may connect to the non-Dravon signal question Dustfall keeps raising. Along the quay, the self-inventorying warehouse frontages argue with clerks about their own contents as a matter of routine, so any warehouse that has stopped disagreeing has either been corrected or quietly interfered with. Berth allocation is Corsair's and contested daily along the waterline. First Barge launches from the Low Water Steps with the blessing of the fleet, the high season raises the water over the year-lines, and a barge family inheritance argument is running on the moorings in full view of everyone who ties up there.",
+        "x": -105,
+        "y": 25,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0178a2c2-a1fb-40b9-b845-122853e99809.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/509284d8-6dd3-44d6-b98f-97ffc66f7c20.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,142 +23,21 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Main Berth Line": true,
+          "Bulk Transfer Gantries": true,
+          "Warehouse Band": true,
+          "Bank Warden Station": true,
+          "Barge Family Moorings": true,
+          "Ramp Head": true,
+          "Low Water Steps": true
         }
       },
-      "Bulk Transfer Gantries": {
-        "description": "Heavy gantries that lift bulk off the decks and hand it up to the cable runs climbing toward the Skyhook Docks. This is the vertical seam of the city's entire freight economy. Transfer clerks reconcile counts at the foot of the gantries while the load is already halfway up the terrace above them. The gantries are deliberate machines that make the transfer look slower than it is, and the noise beneath them is the deepest sound in Helvyra. Everything is smart-cable and automated handling rather than muscle, with crews reading grade markings instead of lifting. A gantry stopped mid-cycle backs the berth line up within the hour.",
-        "paths": [
-          "Main Berth Line",
-          "Ramp Head",
-          "Warehouse Band"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/59c45572-fe96-4fb2-9ecd-ca5fe9ccf66e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Warehouse Band": {
-        "description": "A frontage of self-inventorying warehouses along the quay, each logging its own contents and entirely willing to disagree with the clerk holding the manifest. Keepers spend as much time reconciling those arguments as moving goods. A warehouse that has stopped disagreeing is either perfectly correct or has been interfered with. The frontages are long, plain and lit from within, opening straight onto the quay so a load can go from deck to store without crossing open ground. Inside, preservation seals and ward-marks on high-value crates are checked as routinely as counts, and the disagreement is usually about grade rather than quantity.",
-        "paths": [
-          "Bulk Transfer Gantries",
-          "Main Berth Line",
-          "Ramp Head"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bffe2ad3-d476-47f2-a2e7-5035a999466e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Bank Warden Station": {
-        "description": "Tolvir Nash's station, float-craft on standing readiness at the current line and grapple gear racked by the door. Current rescue, crane discipline, fire watch and drunk retrieval, all of it unarmoured and all of it obeyed. The recovery log on the wall is long, and one page of it concerns cargo rather than people. The station is small, plain and permanently open, built at the current line rather than above it so a launch takes seconds. In the high season it runs on a shorter rotation and the float-craft go out several times a night, most often for people rather than for cargo. Grapple gear, line and float-craft are checked at the head of every rotation and logged on the same wall as the recoveries.",
-        "paths": [
-          "Low Water Steps",
-          "Main Berth Line",
-          "Ramp Head"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bca210e1-dd7a-417e-9340-a0517300b0b9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Barge Family Moorings": {
-        "description": "Where the families who live aboard tie up: laundry strung through rigging, children on deck learning current before arithmetic, three generations on one hull. The Drays moor here. Work follows the river rather than the clock, so the moorings empty and refill with the season instead of the day. The moorings are their own small district at water level, hulls tied close enough to step between and rigged with lines that have nothing to do with cargo. Preservation seals and hull marks are renewed at the start of the season by whichever charm-writer the families trust that year, and a family's standing is read off how it ties up.",
-        "paths": [
-          "Low Water Steps",
-          "Main Berth Line"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/62f8bdb5-0631-4ea0-95f8-9aab82517faf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ramp Head": {
-        "description": "The top of the cargo ramps, where quay level meets the routes up to the terraces and across to the west-bank working quarters. Handcarts, lifts and foot traffic converge and tangle. It is where somebody up from the Underbank stands to be seen by somebody who needs hands before the shift starts. It is the busiest point on the quays that carries no cargo of its own, a wide junction where everything changes direction, with route colour-codes painted large on the surfacing because the sorting happens at speed. Cold air comes up the ramps off the water even when the terraces above are warm. Nobody works this junction and everybody passes through it, which is why news reaches the quays here first.",
-        "paths": [
-          "Bank Warden Station",
-          "Bulk Transfer Gantries",
-          "Warehouse Band"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b68df509-caaf-4084-aafb-f05811688921.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Low Water Steps": {
-        "description": "Broad steps the river covers in high season and exposes in low, marked with year-lines the city reads like a ledger. In low water they serve as a landing, a meeting place and a drying yard. First Barge launches from this stretch, and the blessing of the fleet is called from the top step. The steps are broad enough to seat a crowd and shallow enough to work from, cut in the same pale composite as the quays and stained along every line the water has reached. The year-lines are read as a record rather than a warning, and people argue over what a given season's mark meant for the trade that followed it.",
-        "paths": [
-          "Bank Warden Station",
-          "Barge Family Moorings",
-          "Main Berth Line"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b340201d-86d0-4ff9-8f7d-7a172f9d5c9a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 113
       }
-    },
-    "x": -105,
-    "y": 25,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f29720b-05bf-4cb0-873b-eca0ccba259e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

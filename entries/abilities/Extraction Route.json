@@ -1,29 +1,38 @@
 {
   "Extraction Route": {
-    "name": "Extraction Route",
-    "description": "Identify and secure an evacuation path while maintaining protective coverage, moving a charge through hostile territory. The route must actually exist; no path means no extraction.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Protective escort fundamentals",
-        "amount": 1
+    "id": "Extraction Route",
+    "components": {
+      "Ability": {
+        "name": "Extraction Route",
+        "description": "Identify and secure an evacuation path while maintaining protective coverage, moving a charge through hostile territory. The route must actually exist; no path means no extraction.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Protective escort fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Escorting",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Escorting",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 118
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

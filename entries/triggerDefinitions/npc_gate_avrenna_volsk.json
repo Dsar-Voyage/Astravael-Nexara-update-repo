@@ -1,47 +1,56 @@
 {
   "npc_gate_avrenna_volsk": {
-    "name": "npc_gate_avrenna_volsk",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Southreach"
+    "id": "npc_gate_avrenna_volsk",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_avrenna_volsk",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Southreach"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_avrenna_volsk",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.dustfall",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at The Southreach where they could plausibly encounter Avrenna Volsk — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Avrenna Volsk",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Avrenna Volsk. Introduce them properly: appearance, manner, what makes them distinctive. Avrenna Volsk treats the player as a stranger who has earned enough standing in Dustfall to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_avrenna_volsk",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_avrenna_volsk",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.dustfall",
-        "operator": "greaterThanOrEqual",
-        "value": 15
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at The Southreach where they could plausibly encounter Avrenna Volsk — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 255
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Avrenna Volsk",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Avrenna Volsk. Introduce them properly: appearance, manner, what makes them distinctive. Avrenna Volsk treats the player as a stranger who has earned enough standing in Dustfall to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_avrenna_volsk",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

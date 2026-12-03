@@ -1,28 +1,36 @@
 {
   "The Surf Wall": {
-    "x": 7,
-    "y": -16,
-    "name": "The Surf Wall",
-    "basicInfo": "[Transit · Low] Growth covers most of what lies here, deep and low and shaped by the wind into one continuous slope toward the water. Sand shows in thin streaks near the edge of it. Surf works a short run of rock at the foot of the slope, loud enough to hear from well back, and the ground above is even enough to cross at speed on foot. Luminous Forest stands above the slope north, and the water south runs into Open Ocean. The cover is matted tight enough to carry a stride on its surface rather than through it, and a fall onto it is broken rather than cushioned.\n\nThe Surf Wall is a margin rather than a place: salt, rock and the swell working at both. The nearest help is the nearest city, and it is not close.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Surf Wall",
+    "components": {
+      "Region": {
+        "x": 7,
+        "y": -16,
+        "name": "The Surf Wall",
+        "basicInfo": "[Transit · Low] Growth covers most of what lies here, deep and low and shaped by the wind into one continuous slope toward the water. Sand shows in thin streaks near the edge of it. Surf works a short run of rock at the foot of the slope, loud enough to hear from well back, and the ground above is even enough to cross at speed on foot. Luminous Forest stands above the slope north, and the water south runs into Open Ocean. The cover is matted tight enough to carry a stride on its surface rather than through it, and a fall onto it is broken rather than cushioned.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42403e6e-c4bf-4605-97fe-a742bc0bc4bf.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/53d57e4d-5f67-462f-922f-6be324a63a42.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The Surf Wall is a margin rather than a place: salt, rock and the swell working at both. The nearest help is the nearest city, and it is not close.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 350
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

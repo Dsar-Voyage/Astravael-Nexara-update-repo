@@ -1,24 +1,33 @@
 {
   "Exposure Warming": {
-    "name": "Exposure Warming",
-    "description": "Channel gentle heat into a living person's clothing, gloves and exposed skin against cold exposure, or thaw a frozen catch, hinge or valve without scorching it.\n\nThe practitioner now works on living subjects and on delicate mechanisms, holding a warmth the body tolerates rather than a workpiece temperature. Heat is steady, not fast: it treats chill, not deep hypothermia, and cannot be sustained on more than one person without the cost climbing into strain. No open flame, no cooling, no heating of a target the practitioner cannot touch or stand beside. Every minute of warmth is paid as Vitality fatigue.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Exposure Warming",
+    "components": {
+      "Ability": {
+        "name": "Exposure Warming",
+        "description": "Channel gentle heat into a living person's clothing, gloves and exposed skin against cold exposure, or thaw a frozen catch, hinge or valve without scorching it.\n\nThe practitioner now works on living subjects and on delicate mechanisms, holding a warmth the body tolerates rather than a workpiece temperature. Heat is steady, not fast: it treats chill, not deep hypothermia, and cannot be sustained on more than one person without the cost climbing into strain. No open flame, no cooling, no heating of a target the practitioner cannot touch or stand beside. Every minute of warmth is paid as Vitality fatigue.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Thermal Magic",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Thermal Magic",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 490
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

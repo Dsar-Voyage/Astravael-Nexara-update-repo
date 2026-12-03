@@ -1,22 +1,31 @@
 {
   "Studied: Rescue": {
-    "name": "Studied: Rescue",
-    "description": "Prior study of extracting people from dangerous situations — structural collapse, water hazards, heights, and confined spaces.\n\nUseful for emergency response, disaster relief, and saving lives in hazardous conditions. Grants Rescue +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Rescue before the story begins — prior training in extracting people from dangerous situations — structural collapse, water hazards, heights, and confined spaces. The +15 Rescue bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Rescue",
-        "modifier": 15
+    "id": "Studied: Rescue",
+    "components": {
+      "Trait": {
+        "name": "Studied: Rescue",
+        "description": "Prior study of extracting people from dangerous situations — structural collapse, water hazards, heights, and confined spaces.\n\nUseful for emergency response, disaster relief, and saving lives in hazardous conditions. Grants Rescue +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Rescue before the story begins — prior training in extracting people from dangerous situations — structural collapse, water hazards, heights, and confined spaces. The +15 Rescue bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Rescue",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1223
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

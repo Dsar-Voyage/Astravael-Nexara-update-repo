@@ -1,44 +1,53 @@
 {
   "Patterned Regrowth": {
-    "name": "Patterned Regrowth",
-    "description": "Guide the regrowth of a lost or destroyed living structure — a nerve, a section of limb, a portion of organ — from the patient's own remaining tissue pattern across repeated sessions.\n\nPinnacle scope is regrowth, not repair: the user reads what the body still carries of the missing structure and shapes new growth along it, session after session, with actual clinical knowledge of that species' anatomy. Progress is slow, each session costs the user a rung on the ladder, and the patient needs rest and care in between. What the body has no pattern for cannot be grown, and nothing here reverses a confirmed death, cures a fractured core or replaces a person.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Patterned Regrowth",
+    "components": {
+      "Ability": {
+        "name": "Patterned Regrowth",
+        "description": "Guide the regrowth of a lost or destroyed living structure — a nerve, a section of limb, a portion of organ — from the patient's own remaining tissue pattern across repeated sessions.\n\nPinnacle scope is regrowth, not repair: the user reads what the body still carries of the missing structure and shapes new growth along it, session after session, with actual clinical knowledge of that species' anatomy. Progress is slow, each session costs the user a rung on the ladder, and the patient needs rest and care in between. What the body has no pattern for cannot be grown, and nothing here reverses a confirmed death, cures a fractured core or replaces a person.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Living Restoration",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Restraint Under Provocation",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Core Stabilization",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Stillness",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Living Restoration",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Restraint Under Provocation",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Core Stabilization",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Stillness",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 452
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

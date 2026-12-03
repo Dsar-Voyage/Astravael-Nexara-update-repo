@@ -1,24 +1,20 @@
 {
   "South Service Terraces": {
-    "name": "South Service Terraces",
-    "region": "Hundred Houses",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Stepped residential terraces housing the gate, market, cargo, maintenance and service workers who keep Relstaris moving while remaining nearly invisible in formal accounts of the city. Housing, childcare, clinics and transit here are organized around rotating shifts rather than daylight. It is practical, crowded, strongly communal and consistently undervalued by the districts it serves. The terraces step back in courses of grey-green stone over an older star-metal frame, linked by public stairs, lifts and walkways, with reused conduit run up the outside of the blocks to feed rooms and stairwell lamps that were added long after the buildings were finished. Frontages are painted by the households that hold them and no two courses match, which residents regard as the point. Corelight reaches the lower terraces briefly and the upper ones for longer, so the district reads the shift pattern off its own lamps as much as off the light, and the maintenance window is when the water pressure drops and everybody knows it. Rent, utilities, childcare and clinic charges are all real costs on a service wage, and the district's institutions exist because those costs are the ordinary pressure of life here.",
-    "hiddenInfo": "The terraces know how much leverage they have and are increasingly willing to use it. Labour action here would halt the Gate Hub and the Grand Market within a day, and the Service Association Rooms — called the Service Union Rooms by Branna Sol and the service workers themselves, the same place under a working name — are currently weighing exactly that over shift conditions on the cargo floors. A routine maintenance contract has been found to contain assignments far more dangerous than its terms admit, and the worker who noticed is deciding who to take it to. Redevelopment out of Maker's Reach is displacing families from the older terraces, and the Rent Dispute Office is fighting cases faster than it can win them. A service worker who cleans a compound in the east has overheard something political they were never meant to hear and has told nobody outside their own stair. The Supply Shortage Kitchen has been running longer than usual this season, which means the disruption upstream is worse than the Market is admitting.",
-    "areas": {
-      "Gateworker Housing": {
-        "description": "Residences organized around rotating Gate Hub shifts, with sound-damped walls and stairwells where someone is always asleep. Households coordinate meals across incompatible schedules. Everyone here can report the Hub's real staffing situation better than its records can. The blocks are plain and solidly built, their windows shuttered at all hours and their stair lamps kept low, with a shared drying court at the base of each stack. Tenancies are held by workers and their families and are not tied to the employer, a protection the district fought for. Rent is collected monthly and utilities are metered separately. The rota sheets pinned inside each entrance are the household schedules rather than the Hub's, and neighbours read them to know when it is safe to use the stairs at speed.",
-        "paths": [
-          "Shift Change Plaza",
-          "Maintenance Family Terraces",
-          "Night Transit Station",
-          "Worker Food Court"
-        ],
+    "id": "South Service Terraces",
+    "components": {
+      "Location": {
+        "name": "South Service Terraces",
+        "region": "Hundred Houses",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Stepped residential terraces house the gate, market, cargo, maintenance, and service workers who keep Relstaris moving while remaining nearly invisible in formal accounts of the city. Housing, childcare, clinics, and transit here are organized around rotating shifts rather than daylight. The district is practical, crowded, strongly communal, and consistently undervalued by the quarters it serves. Its blocks step back in courses of gray-green stone over an older star-metal frame, linked by public stairs, lifts, and walkways, with reused conduit running up the outside of the blocks to feed rooms and stairwell lamps added long after the buildings were finished. Frontages are painted by the households that hold them, and no two courses match—a fact residents regard as the whole point. Corelight reaches the lower terraces only briefly and lingers longer on the upper levels, so the neighborhood reads the shift pattern off its own lamps as much as off the light, and everybody knows when the maintenance window arrives by the sudden drop in water pressure. Rent, utilities, childcare, and clinic charges are all real burdens on a service wage, and the district's local institutions exist precisely because those costs are the ordinary pressure of daily life here.",
+        "hiddenInfo": "The terraces know how much leverage they hold and are increasingly willing to use it. Labor action here would halt both the Gate Hub and the Grand Market within a day, and the Service Association Rooms — called the Service Union Rooms by Branna Sol and the service workers themselves, the same place under a working name — are currently weighing exactly that response over shift conditions on the cargo floors. At the same time, a routine maintenance contract has been found to contain assignments far more dangerous than its written terms admit, and the worker who noticed is deciding whom to take it to. Redevelopment spreading out of Maker's Reach is displacing families from the older terraces, leaving the Rent Dispute Office fighting cases faster than it can win them. Meanwhile, a service worker who cleans an eastern compound has overheard a piece of political talk they were never meant to hear and has told nobody outside their own stair. Finally, the Supply Shortage Kitchen has been running longer than usual this season, which means the supply disruption upstream is far worse than the Market is publicly admitting.",
+        "x": 115,
+        "y": -138,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/91a526eb-7a99-4641-9af6-ca81e4a1d394.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e51aacdd-4ae8-4ae5-866a-796b71bbf308.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,298 +23,28 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Gateworker Housing": true,
+          "Market Staff Rows": true,
+          "Maintenance Family Terraces": true,
+          "Shift Change Plaza": true,
+          "Worker Food Court": true,
+          "Public Childcare Hall": true,
+          "Service Association Rooms": true,
+          "Affordable Clinic": true,
+          "Night Transit Station": true,
+          "Community Repair Court": true,
+          "Worker School Annex": true,
+          "Public Bath and Recovery Hall": true,
+          "Rent Dispute Office": true,
+          "Supply Shortage Kitchen": true
         }
       },
-      "Market Staff Rows": {
-        "description": "Housing for vendors, cleaners, security and support workers from the Grand Market, built in long low rows with storage at street level. Stock and personal property share the same lockups. Residents leave before dawn and the rows are silent until mid-morning. The rows are older than most of the district, brick and plate under a continuous walkway, their street level given over to shuttered lockups and their upper floors reached by external stairs. Lockups are rented separately from the dwelling and the rents are a standing grievance. Handcarts stand outside every second door through the night. The walkway above the lockups is where the rows conduct their social life, and the chairs left along it are moved only for repairs.",
-        "paths": [
-          "Shift Change Plaza",
-          "Worker Food Court",
-          "Community Repair Court",
-          "Rent Dispute Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/014960c6-f5a7-40f5-a2d2-83d25523e196.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Maintenance Family Terraces": {
-        "description": "Multi-generation households connected to civic repair work, where three generations of the same family may hold posts on the same crews. Tools live in the hallway. Skills and job referrals both pass down these stairs as a matter of course. The terraces are deep and narrow, built back into the terrace step, with workshops and stores at the lowest level, their stairwells wide enough to carry equipment and worn accordingly. Tenancies pass within families where the district's housing rules allow it. Households keep their own stock of parts and lend it freely. The hooks and brackets fitted along every hallway are the district's most characteristic detail, and a new household is judged quietly on how quickly it puts them to use.",
-        "paths": [
-          "Gateworker Housing",
-          "Community Repair Court",
-          "Public Childcare Hall",
-          "Worker School Annex"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d3cacbb-42af-4045-9ee7-dfb3d475fcc3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Shift Change Plaza": {
-        "description": "The district's centre: food stalls, news boards, transit stops and labour organizing all crowded into one plaza that surges four times a day as shifts turn over. Announcements are shouted from the steps. It is the fastest place in the south to hear anything true. The plaza is a paved square with a covered edge, stalls along two sides, the transit head at one corner and a set of broad steps that serve as the district's platform. Pitches are licensed and cheap. The surge empties as fast as it fills, leaving the stalls to restock and the boards to be rewritten. The steps are worn hollow at the centre and the district has resurfaced them once, badly, in a slightly different stone that everybody still remarks on.",
-        "paths": [
-          "Gateworker Housing",
-          "Market Staff Rows",
-          "Worker Food Court",
-          "Service Association Rooms",
-          "Night Transit Station",
-          "Affordable Clinic"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/86fd5c87-1e5e-4c41-bda2-053e028a717a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Worker Food Court": {
-        "description": "Affordable heavy meals served at every hour by cooks who know which shift is coming in next and cook accordingly. Portions are sized for physical work. A worker can eat here for a week on what one meal costs in the entertainment district. The court is a covered run of counters and long shared tables, tiled for cleaning and vented straight up through the roof, warm at every hour and never empty for long. Counters pay a pitch fee to the district and hold their pitches for years. Meals are paid for at the counter and there is a slate arrangement that is never discussed in front of strangers. The table at the far end is kept clear for crews coming off a night shift, by a convention nobody has ever had to explain twice.",
-        "paths": [
-          "Gateworker Housing",
-          "Market Staff Rows",
-          "Shift Change Plaza",
-          "Supply Shortage Kitchen",
-          "Public Bath and Recovery Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/721262ab-334d-4d2a-bd42-cdf1fa34aec4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Childcare Hall": {
-        "description": "Essential support for households whose work hours do not resemble a school day, staffed continuously and organized around shift patterns rather than terms. Children stay overnight when a rota demands it. Without this hall, a large share of the district could not work at all. The hall is low and bright, divided into rooms by age with a quiet room for sleeping and a walled yard that is used at every hour. Places are charged on a sliding contribution and the contribution is assessed privately. Staff are trained, paid and permanently short-handed. The handover book at the door records who brought a child and who is expected to collect them, and it is the single document in the district that is never allowed to fall behind.",
-        "paths": [
-          "Maintenance Family Terraces",
-          "Worker School Annex",
-          "Affordable Clinic",
-          "Service Association Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6a0795f6-cb23-4533-b79a-2434bbadc04e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Service Association Rooms": {
-        "description": "Worker councils, labour disputes and mutual aid run from plain meeting rooms with a noticeboard older than most of the members. Branna Sol and the service workers call the same place the Service Union Rooms; it is a working name, not a second institution. Decisions made here reach the Gate Hub within hours. The rooms occupy a converted terrace with a hall at the front and smaller rooms behind, furnished in mismatched chairs and lit by lamps the association owns rather than rents. Membership is by subscription and the subscription is small. Meetings are held at the shift changes so that every rota can reach one. The noticeboard carries current disputes, aid appeals and funeral notices on the same surface, and nothing is removed from it until the matter is settled.",
-        "paths": [
-          "Shift Change Plaza",
-          "Public Childcare Hall",
-          "Rent Dispute Office",
-          "Community Repair Court",
-          "Supply Shortage Kitchen"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a483f73-687e-4948-8f92-58193341554c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Affordable Clinic": {
-        "description": "Routine care and workplace injury treatment at rates a service wage can actually meet, with evening and night hours that match the district's shifts. Its injury log reads as an accurate account of which employers cut corners. The physicians here know every family by name. The clinic is a plain building with a waiting room that opens straight off the plaza, consulting rooms behind and a treatment room fitted for the injuries this district actually produces. Charges are posted and reduced through an access arrangement the desk explains without being asked. The waiting room noticeboard carries employment advice and childcare notices alongside health information, because the staff long ago accepted that people read whatever is in front of them.",
-        "paths": [
-          "Shift Change Plaza",
-          "Public Childcare Hall",
-          "Public Bath and Recovery Hall",
-          "Night Transit Station"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/07bc495c-330e-4632-94fa-881e81b3d64a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Night Transit Station": {
-        "description": "Reliable movement through the small hours, when wealthier districts thin their service to almost nothing. Platforms are lit, staffed and busy at three in the morning. The operators know their regulars and hold a car for someone running from a late shift. The station is a plain covered platform on the district's transit ring, its shelters glazed and its lamps kept at full through the night, with a staffed booth that sells fares and answers questions nobody else is awake to answer. Fares are the same as anywhere on the ring and are paid at the barrier. Services run at intervals that the district negotiated and defends at every review. The timetable board is amended by hand whenever a service changes, and the corrections are trusted more than the printed sheet.",
-        "paths": [
-          "Gateworker Housing",
-          "Shift Change Plaza",
-          "Affordable Clinic",
-          "Community Repair Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/37ee8f3e-454a-4b02-aded-2a50637023a1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Community Repair Court": {
-        "description": "Shared tools, loaned equipment and practical help, run on a book of favours rather than fees. Neighbours fix each other's homes on rest days. Professional makers from Maker's Reach turn up on their own time and pretend it is nothing. The court is an open yard behind the terraces with a lockup of tools, a couple of benches under a roof and a tap that everyone uses. Tools are signed out in a book and returned; anything broken is replaced by whoever broke it or by the court's own fund. Materials are bought jointly when several households need the same thing. The book itself is the court's institution, and the entries in it run back far enough that people look up what their grandparents borrowed.",
-        "paths": [
-          "Market Staff Rows",
-          "Maintenance Family Terraces",
-          "Service Association Rooms",
-          "Night Transit Station"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd1ccf73-282c-4045-a7c3-f1167b2ee424.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Worker School Annex": {
-        "description": "Education timed around family shifts, with classes running early, late and at weekends so children and adults can both attend. Teachers are supplied through the Academy's education institute. Adult literacy and trade certification classes are the best attended sessions. The annex is two floors of classrooms over a shared hall, plainly fitted, with a crèche corner so that a parent can attend a class without arranging anything else first. Classes are free or nearly so, and the certification examinations carry a fee that the association helps with. Teachers rotate through from the institute and the good ones are asked to stay. The certificates pinned along the stair are adult ones, and the school puts them there deliberately where the children pass them.",
-        "paths": [
-          "Maintenance Family Terraces",
-          "Public Childcare Hall",
-          "Public Bath and Recovery Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/df666f42-e67a-4636-bd52-f7738f829ee7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Bath and Recovery Hall": {
-        "description": "Rest, heat, water and recovery after physical work, and the district's main social space for people too tired to go anywhere else. Conversation here is unhurried and frank. Disputes between neighbours are more often settled in this hall than in any office. The hall is warm and tiled, its pools and heat rooms fed from a reused conduit line that the district maintains itself, with benches along the walls and a tea counter by the entrance. Entry is charged by the visit at a rate set low on purpose, and the charge is waived for anyone the attendants recognise as having a hard week. Hours run around the shifts. The attendants keep a basket of spare towels that is refilled by regulars rather than by the district.",
-        "paths": [
-          "Worker Food Court",
-          "Affordable Clinic",
-          "Worker School Annex",
-          "Supply Shortage Kitchen"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/732874ad-c046-4ab8-8f88-2b72decc2d67.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Rent Dispute Office": {
-        "description": "Housing pressure, sudden rent increases and displacement fought case by case from a cramped office with more files than shelving. Advocates here know the civic code exactly. They win often enough to matter and lose often enough to stay angry. The office is one room and a corridor, its walls stacked with boxes and its single window facing a stairwell, staffed by advocates who work from a shared desk because there is no room for two. Advice is free and representation is arranged where the case justifies it. Cases are logged and the log is used to show patterns rather than incidents. The map on the back wall marks every building in the district with a redevelopment notice against it, and the pins on it have been moving in one direction for some time.",
-        "paths": [
-          "Market Staff Rows",
-          "Service Association Rooms",
-          "Supply Shortage Kitchen"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/65203adb-6d8a-452b-bb5a-b27e55915256.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Supply Shortage Kitchen": {
-        "description": "A community food response activated whenever market disruption reaches the district, cooking bulk meals from whatever the routes actually delivered. It opens faster than any civic programme. How long it has been running is the district's honest measure of how bad things are. The kitchen is a plain hall with heavy equipment, a serving hatch onto the street and a store that is kept stocked between activations by the association's own fund. Meals are free while it runs and nobody is asked to account for themselves. Cooks are volunteers from the food court and the terraces, working rotas pinned beside the hatch. The chalk line on the store wall marks each activation and how long it lasted, and it is the first thing anyone looks at when the hatch opens again.",
-        "paths": [
-          "Worker Food Court",
-          "Service Association Rooms",
-          "Public Bath and Recovery Hall",
-          "Rent Dispute Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/24d9a3df-0fb2-4a1d-b719-11a5b55210bb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 74
       }
-    },
-    "x": 115,
-    "y": -138,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/de98dc0e-b990-46c6-b70b-409d8e4858f3.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

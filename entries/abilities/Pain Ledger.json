@@ -1,29 +1,38 @@
 {
   "Pain Ledger": {
-    "name": "Pain Ledger",
-    "description": "Take a hit meant for a charge and, in Volen's doctrine of pain as information, read from your own pain exactly what was struck and how badly, staying on your feet and reporting your true condition rather than a brave one.\n\nThis is the protected Volen doctrine and may be named as such. It does not reduce the injury; it keeps you functional and informed for the moment after it, which is what a charge needs. A killing hit still kills. With Group Combat Awareness you keep track of the other threats while you take it. It works for one hit at a time and does not remove the need for treatment afterwards.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Pain Ledger",
+    "components": {
+      "Ability": {
+        "name": "Pain Ledger",
+        "description": "Take a hit meant for a charge and, in Volen's doctrine of pain as information, read from your own pain exactly what was struck and how badly, staying on your feet and reporting your true condition rather than a brave one.\n\nThis is the protected Volen doctrine and may be named as such. It does not reduce the injury; it keeps you functional and informed for the moment after it, which is what a charge needs. A killing hit still kills. With Group Combat Awareness you keep track of the other threats while you take it. It works for one hit at a time and does not remove the need for treatment afterwards.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Volen / Caldris protective practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Group Combat Awareness",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Volen / Caldris protective practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Group Combat Awareness",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 601
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

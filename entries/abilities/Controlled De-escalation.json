@@ -1,29 +1,38 @@
 {
   "Controlled De-escalation": {
-    "name": "Controlled De-escalation",
-    "description": "Restrain an aggressive individual with minimum force while simultaneously calming the situation, preventing escalation into lethal violence. Does not work on opponents committed to killing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Castro / Valcoro restraint practice",
-        "amount": 1
+    "id": "Controlled De-escalation",
+    "components": {
+      "Ability": {
+        "name": "Controlled De-escalation",
+        "description": "Restrain an aggressive individual with minimum force while simultaneously calming the situation, preventing escalation into lethal violence. Does not work on opponents committed to killing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Castro / Valcoro restraint practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Escorting",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Escorting",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 119
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

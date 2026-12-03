@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Solvraxis — Counting on No One Armed": {
+    "id": "__generated_quest_progress__/Solvraxis — Counting on No One Armed",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Solvraxis — Counting on No One Armed",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The stranger shadowing Selene Castro has been stopped with no weapon used: escorted out of the city, held at a Civic Peace Station, or exposed in public and driven off. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Solvraxis — Counting on No One Armed"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
+  }
+}

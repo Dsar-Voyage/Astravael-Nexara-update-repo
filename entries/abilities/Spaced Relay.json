@@ -1,24 +1,33 @@
 {
   "Spaced Relay": {
-    "name": "Spaced Relay",
-    "description": "Chain concord through several willing trained Elyri spaced apart so that one expression — a platform, a domain, a field of protection — spans the distance between them.\n\nExpert scope is reach across a line of contributors, each holding their segment and matched to their neighbours. Every contributor must have the technique for the shared expression and enough core to hold their part; the relay is only as strong as its weakest link and fails there. Contributors beyond each other's field reach drop out. The relay adds up to no more than the contributors put in, cannot include unwilling or untrained people, and shares no thought or memory along the chain.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Spaced Relay",
+    "components": {
+      "Ability": {
+        "name": "Spaced Relay",
+        "description": "Chain concord through several willing trained Elyri spaced apart so that one expression — a platform, a domain, a field of protection — spans the distance between them.\n\nExpert scope is reach across a line of contributors, each holding their segment and matched to their neighbours. Every contributor must have the technique for the shared expression and enough core to hold their part; the relay is only as strong as its weakest link and fails there. Contributors beyond each other's field reach drop out. The relay adds up to no more than the contributors put in, cannot include unwilling or untrained people, and shares no thought or memory along the chain.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Concordant Surge",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Concordant Surge",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 462
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

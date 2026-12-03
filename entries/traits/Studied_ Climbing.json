@@ -1,22 +1,31 @@
 {
   "Studied: Climbing": {
-    "name": "Studied: Climbing",
-    "description": "Prior study of ascending walls, cliffs, and vertical structures using grip strength, balance, and route-finding.\n\nUseful for reaching elevated locations, escaping terrain, or navigating vertical environments. Grants Climbing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Climbing before the story begins — prior training in ascending walls, cliffs, and vertical structures using grip strength, balance, and route-finding. The +15 Climbing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Climbing",
-        "modifier": 15
+    "id": "Studied: Climbing",
+    "components": {
+      "Trait": {
+        "name": "Studied: Climbing",
+        "description": "Prior study of ascending walls, cliffs, and vertical structures using grip strength, balance, and route-finding.\n\nUseful for reaching elevated locations, escaping terrain, or navigating vertical environments. Grants Climbing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Climbing before the story begins — prior training in ascending walls, cliffs, and vertical structures using grip strength, balance, and route-finding. The +15 Climbing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Climbing",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1197
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

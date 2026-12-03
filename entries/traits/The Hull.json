@@ -1,43 +1,52 @@
 {
   "The Hull": {
-    "name": "The Hull",
-    "description": "a Zencadian stewardship on Vigil responsible for world maintenance: the crust, core machinery, weather engines and deep levels. The stewardship the others secretly defer to, carrying the heaviest responsibilities beneath Vigil's surface.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Endurance, +1 Intellect, +5 Maintenance Planning.",
-    "traitNarrativeEffects": "Hull formative background means growing up within Vigil's world-maintenance culture. The character understands infrastructure at planetary scale, respects the weight of keeping fundamental systems running and carries the quiet authority of essential work. Present situations involving deep infrastructure, maintenance under pressure and the responsibility of keeping a world alive. Explicit alternatives: intellect; Inspection => [Creator culture] The Hull / intellect / K077; intellect; Mechanics => [Creator culture] The Hull / intellect / K074; awareness; Maintenance Planning => [Creator culture] The Hull / awareness / K079; awareness; Inspection => [Creator culture] The Hull / awareness / K077; awareness; Mechanics => [Creator culture] The Hull / awareness / K074. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "endurance",
-        "modifier": 1
+    "id": "The Hull",
+    "components": {
+      "Trait": {
+        "name": "The Hull",
+        "description": "a Zencadian stewardship on Vigil responsible for world maintenance: the crust, core machinery, weather engines and deep levels. The stewardship the others secretly defer to, carrying the heaviest responsibilities beneath Vigil's surface.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Endurance, +1 Intellect, +5 Maintenance Planning.",
+        "traitNarrativeEffects": "Hull formative background means growing up within Vigil's world-maintenance culture. The character understands infrastructure at planetary scale, respects the weight of keeping fundamental systems running and carries the quiet authority of essential work. Present situations involving deep infrastructure, maintenance under pressure and the responsibility of keeping a world alive. Explicit alternatives: intellect; Inspection => [Creator culture] The Hull / intellect / K077; intellect; Mechanics => [Creator culture] The Hull / intellect / K074; awareness; Maintenance Planning => [Creator culture] The Hull / awareness / K079; awareness; Inspection => [Creator culture] The Hull / awareness / K077; awareness; Mechanics => [Creator culture] The Hull / awareness / K074. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "endurance",
+            "modifier": 1
+          },
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Maintenance Planning",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Zencadian — Vigil"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Elyri — Aethrys"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "intellect",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 714
       }
-    ],
-    "skills": [
-      {
-        "skill": "Maintenance Planning",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Zencadian — Vigil"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Elyri — Aethrys"
-    ],
-    "requirements": []
+    }
   }
 }

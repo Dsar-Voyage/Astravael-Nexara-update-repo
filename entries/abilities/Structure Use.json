@@ -1,24 +1,33 @@
 {
   "Structure Use": {
-    "name": "Structure Use",
-    "description": "Use corners, bulkheads, hatches and structure to set the range of a fight. It needs a built space.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Structure Use",
+    "components": {
+      "Ability": {
+        "name": "Structure Use",
+        "description": "Use corners, bulkheads, hatches and structure to set the range of a fight. It needs a built space.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Zencadian hull combat",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Zencadian hull combat",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 830
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

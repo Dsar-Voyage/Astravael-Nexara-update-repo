@@ -1,24 +1,33 @@
 {
   "Ferrous Strike": {
-    "name": "Ferrous Strike",
-    "description": "Shape available metal into a fast-moving projectile or striking surface and direct it at a target. Speed and impact scale with available metal mass.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Ferromorphic control",
-        "amount": 1
+    "id": "Ferrous Strike",
+    "components": {
+      "Ability": {
+        "name": "Ferrous Strike",
+        "description": "Shape available metal into a fast-moving projectile or striking surface and direct it at a target. Speed and impact scale with available metal mass.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Ferromorphic control",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 247
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

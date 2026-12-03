@@ -1,29 +1,38 @@
 {
   "Inscribed Glowline": {
-    "name": "Inscribed Glowline",
-    "description": "Inscribe a line of light-marks onto walls, posts or a corridor floor that stay lit without the practitioner present, with a coded pulse pattern any companion can trigger by touch.\n\nThe debt is banked at making and grows with the length of the line and the brightness set into it; the marks then run on their inscription, fading over weeks and faster in weather or a thin field until renewed. The inscriber can set a night-only cycle, a dim standby and a full-bright alarm pattern. Marks cannot move, cannot follow a target, cannot be re-lit from a distance once dead, and are scraped away like any inscription.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Inscribed Glowline",
+    "components": {
+      "Ability": {
+        "name": "Inscribed Glowline",
+        "description": "Inscribe a line of light-marks onto walls, posts or a corridor floor that stay lit without the practitioner present, with a coded pulse pattern any companion can trigger by touch.\n\nThe debt is banked at making and grows with the length of the line and the brightness set into it; the marks then run on their inscription, fading over weeks and faster in weather or a thin field until renewed. The inscriber can set a night-only cycle, a dim standby and a full-bright alarm pattern. Marks cannot move, cannot follow a target, cannot be re-lit from a distance once dead, and are scraped away like any inscription.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Lightcraft",
+            "amount": 25
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Lightcraft",
-        "amount": 25
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 488
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

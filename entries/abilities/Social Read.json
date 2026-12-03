@@ -1,24 +1,33 @@
 {
   "Social Read": {
-    "name": "Social Read",
-    "description": "Perceive the unspoken dynamics in a conversation or negotiation — who holds power, who is bluffing, and what is not being said. Cannot detect thoughts; only trained observation of behavior.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Social Perception",
-        "amount": 1
+    "id": "Social Read",
+    "components": {
+      "Ability": {
+        "name": "Social Read",
+        "description": "Perceive the unspoken dynamics in a conversation or negotiation — who holds power, who is bluffing, and what is not being said. Cannot detect thoughts; only trained observation of behavior.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Social Perception",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Diplomacy",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Diplomacy",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 154
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

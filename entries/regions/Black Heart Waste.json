@@ -1,28 +1,36 @@
 {
   "Black Heart Waste": {
-    "x": 15,
-    "y": -10,
-    "name": "Black Heart Waste",
-    "basicInfo": "[Transit · Severe] Black almost without relief, this is the darkest ground in the interior waste: fresh-looking flows, unweathered, taking the light in rather than returning it. Heat builds on the surface until the air above it moves. Ash is sparse, scoured off by wind that meets nothing to slow it. Heat comes up through boot leather from the rock itself rather than off the air above it, and the surface is loud underfoot wherever the glass breaks. The flow surface is glassy in patches and breaks through to rough rock at the edge of every patch. Nothing standing on it throws a shadow worth using.\n\nBlack Heart Waste is the darkest ground in the interior: fresh unweathered flow that drinks the light and builds heat until the air above it moves. A heading is lost in minutes here, and no crew works it by choice.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Black Heart Waste",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -10,
+        "name": "Black Heart Waste",
+        "basicInfo": "[Transit · Severe] Black almost without relief, this is the darkest ground in the interior waste: fresh-looking flows, unweathered, taking the light in rather than returning it. Heat builds on the surface until the air above it moves. Ash is sparse, scoured off by wind that meets nothing to slow it. Heat comes up through boot leather from the rock itself rather than off the air above it, and the surface is loud underfoot wherever the glass breaks. The flow surface is glassy in patches and breaks through to rough rock at the edge of every patch. Nothing standing on it throws a shadow worth using.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/de2c91d1-3a1a-49e1-a0ef-7f494a7de427.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c321dcb7-8c91-46d4-80db-36ad23296b06.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Black Heart Waste is the darkest ground in the interior: fresh unweathered flow that drinks the light and builds heat until the air above it moves. A heading is lost in minutes here, and no crew works it by choice.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 155
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

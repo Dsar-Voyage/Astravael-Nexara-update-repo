@@ -1,15 +1,24 @@
 {
   "Robotics diagnostic probe": {
-    "name": "Robotics diagnostic probe",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "🟢 Uncommon · A multi-head diagnostic probe, a servo-testing jig, and a sensor-calibration reference for civilian robotics maintenance and troubleshooting. Compatible with standard Contair automation platforms. Reprogramming and structural modification require workshop access. [ Standard | Uncommon | Contair manufacturing ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Robotics",
-        "value": 1
+    "id": "Robotics diagnostic probe",
+    "components": {
+      "ItemDefinition": {
+        "name": "Robotics diagnostic probe",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "🟢 Uncommon · A multi-head diagnostic probe, a servo-testing jig, and a sensor-calibration reference for civilian robotics maintenance and troubleshooting. Compatible with standard Contair automation platforms. Reprogramming and structural modification require workshop access. [ Standard | Uncommon | Contair manufacturing ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Robotics",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 298
       }
-    ]
+    }
   }
 }

@@ -1,0 +1,24 @@
+{
+  "nx_quest_regard_observe": {
+    "id": "nx_quest_regard_observe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_quest_regard_observe",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\nconst owners={\"Dust On The Route\":\"Veyra Corsair\",\"Relstaris — The Sealed Wing\":\"Hadrik Vaelith\",\"Relstaris — The Signed Shift\":\"Branna Sol\",\"Relstaris — The Deepways Passenger\":\"Kessa Ruun\",\"Solvraxis — Who Left Whom\":\"Viaro Bellovari\",\"Solvraxis — The Reserve Count\":\"Renzo Orvessa\",\"Solvraxis — Counting on No One Armed\":\"Neressa Valcoro\",\"Korrvane — Under Whose Mark\":\"Nira Drathen\",\"Korrvane — Wounds That Don't Match\":\"Bostarix Orvantis\",\"Korrvane — The Lane Failure\":\"Yadira Aevon\",\"Helvyra — The River Watching\":\"Juna Dray\",\"Helvyra — Three Signed Records\":\"Dren Varriko\",\"Helvyra — The Escort Proof\":\"Sava Veltrax\",\"Vexorath — The Other Architecture\":\"Seris Contair\",\"Vexorath — More Than Intended\":\"Paul Thovex\",\"Vexorath — The Layer That Woke\":\"Tavris Contair\",\"Ignivex — The Remade Commission\":\"Tavren Halessin\",\"Ignivex — Rows After the Raid\":\"Ilvara Meravil\",\"Ignivex — Heat Below the Streets\":\"Tharen Volen\",\"Quilrath — The Corrected File\":\"Odrin Kathvar\",\"Quilrath — The Gate's Last Failure\":\"Pelna Ostrek\",\"Quilrath — The Schedule That Changed\":\"Cadi Selm\",\"Dustfall — Marrik's Invitation\":\"Sev Marrik\",\"Dustfall — The Yard Protection Debt\":\"Della Vossik\",\"Dustfall — The Contract Tavra Dropped\":\"Tavra Korrin\",\"Corridor — The Manifest That Lies\":\"Saevik Ruun\",\"Corridor — Around the Eastern Mountains\":\"Neyra Vey\",\"Corridor — Into the Outer Rings\":\"Torbek Karn\",\"Corridor — Names That Hold\":\"Edda Nhalor\",\"Corridor — Past the Quiet Mile\":\"Cadi Selm\",\"Corridor — The Name on the Wrong List\":\"Ovar Kethrin\",\"House Castro — The Offer That Can Be Refused\":\"Lucan Castro\",\"House Genesis — Word for Word\":\"Tacitus Genesis\",\"House Dravon — Walk the Gates Unknown\":\"Orvane Dravon\",\"House Contair — The Way It Is Actually Used\":\"Maelis Contair\",\"House Corsair — Three Branches, One Answer\":\"Xyren Corsair\",\"House Volen — Through the Heat\":\"Varessa Volen\",\"House Myralis — What Living With It Costs\":\"Ilyan Myralis\",\"Trade — A Consignment for the Ashglass Canopies\":\"Raxen Caelrix\",\"Trade — Parts That Can Take the Heat\":\"Halvora Orvantis\",\"Trade — Star-Glass for the Hundred-House Market\":\"Darian Bellovari\",\"Study — The Agreement Nobody Can Find\":\"Nessa Ravello\",\"Study — Readings from the Flooded Foundation\":\"Nexis Contair\",\"Study — The Hand Behind the Mark\":\"Quenna Sil\"}, npcs=new Set(Object.values(owners));\nconst old=JSON.parse(storage.nxQuestRegard||'{}');\nconst justCompleted=(check({type:'quests-completed'})||[]).filter(q=>owners[q]&&!old.seen?.includes(q));\nconst onScene=Object.keys(check({type:'npc-in-scene',npc:'anySceneNPC'})||{}).filter(n=>npcs.has(n));\nif(!justCompleted.length&&!onScene.length){skip=true;return;}\nconst sample=n=>{\n const score=check({type:'npc-relationship',npc:n});\n return typeof score==='number'&&Number.isFinite(score)?score:null;\n};\nconst before=old.samples||{};\nconst recent=(old.recent||[]).concat(justCompleted.map(quest=>{\n const npc=owners[quest], after=sample(npc), prior=before[npc]??null;\n return {quest,npc,tick:t,day:d,outcome:'completed',prior,after,\n   delta:prior===null||after===null?null:after-prior,attributedAward:null};\n})).slice(-8);\nconst samples=Object.fromEntries([...Object.entries(before),...onScene.map(n=>[n,sample(n)])]\n  .filter(([n,v])=>v!==null).slice(-24));\nconst seen=[...(old.seen||[]),...justCompleted];\nif(!justCompleted.length&&JSON.stringify(before)===JSON.stringify(samples)){skip=true;return;}\nstorage.nxQuestRegard=JSON.stringify({samples,recent,seen});\neffects.push({type:'write-number',key:'nx.quest.regard_tick',operator:'set',value:t});\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 853
+      }
+    }
+  }
+}

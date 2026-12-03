@@ -1,19 +1,28 @@
 {
   "pulse_memory_40": {
-    "name": "pulse_memory_40",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "equals",
-        "value": 40
+    "id": "pulse_memory_40",
+    "components": {
+      "TriggerDefinition": {
+        "name": "pulse_memory_40",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "equals",
+            "value": 40
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "A memory beat, not news: let one small consequence of something the player did earlier surface in the scene through a person or object that would plausibly carry it, a repaired thing still holding, a refused offer remembered, a name said back to them. No summons, no bulletin, nothing the character could not observe."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 627
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "A memory beat, not news: let one small consequence of something the player did earlier surface in the scene through a person or object that would plausibly carry it, a repaired thing still holding, a refused offer remembered, a name said back to them. No summons, no bulletin, nothing the character could not observe."
-      }
-    ]
+    }
   }
 }

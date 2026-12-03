@@ -1,20 +1,29 @@
 {
   "Inscription-compatible gloves": {
-    "name": "Inscription-compatible gloves",
-    "description": "🟢 Uncommon · Lightweight gloves constructed from materials that do not interfere with magical inscription work. The fingertip conductivity preserves the practitioner’s contact with the working surface. [ Basic | Uncommon | Routefall Market ]",
-    "category": "Armor",
-    "slot": "hands",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 15
+    "id": "Inscription-compatible gloves",
+    "components": {
+      "ItemDefinition": {
+        "name": "Inscription-compatible gloves",
+        "description": "🟢 Uncommon · Lightweight gloves constructed from materials that do not interfere with magical inscription work. The fingertip conductivity preserves the practitioner’s contact with the working surface. [ Basic | Uncommon | Routefall Market ]",
+        "category": "Armor",
+        "slot": "hands",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 230
       }
-    ]
+    }
   }
 }

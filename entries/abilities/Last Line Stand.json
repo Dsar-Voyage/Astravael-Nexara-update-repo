@@ -1,34 +1,43 @@
 {
   "Last Line Stand": {
-    "name": "Last Line Stand",
-    "description": "Hold as the last barrier between a small group of charges and a threat when there is no exit, keeping all of them behind you in a corner, an alcove or a doorway.\n\nThe scope grew to several charges, three practical and five at the edge, and the outcome is that everything comes to you first. It lasts as long as your body does, which is not long against sustained fire, and it ends when help arrives, the threat stops or you go down. It is not an assault, does not command the charges beyond keeping them behind you, and a threat that reaches past you is theirs to face.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Last Line Stand",
+    "components": {
+      "Ability": {
+        "name": "Last Line Stand",
+        "description": "Hold as the last barrier between a small group of charges and a threat when there is no exit, keeping all of them behind you in a corner, an alcove or a doorway.\n\nThe scope grew to several charges, three practical and five at the edge, and the outcome is that everything comes to you first. It lasts as long as your body does, which is not long against sustained fire, and it ends when help arrives, the threat stops or you go down. It is not an assault, does not command the charges beyond keeping them behind you, and a threat that reaches past you is theirs to face.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Volen / Caldris protective practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Group Combat Awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Escorting",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Volen / Caldris protective practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Group Combat Awareness",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Escorting",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 602
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

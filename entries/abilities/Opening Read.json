@@ -1,24 +1,33 @@
 {
   "Opening Read": {
-    "name": "Opening Read",
-    "description": "Read where the next committed attack will land from an opponent's set-up and have the guard, angle or step already there when it arrives.\n\nThe read is of one opponent in view and lasts one exchange; a second attacker or a thrown weapon from outside the read is not covered. It positions the defence, it does not make it succeed: a stronger or faster attacker still gets through a well-placed guard. It fails against attacks with no set-up, such as a shove from a crowd.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Opening Read",
+    "components": {
+      "Ability": {
+        "name": "Opening Read",
+        "description": "Read where the next committed attack will land from an opponent's set-up and have the guard, angle or step already there when it arrives.\n\nThe read is of one opponent in view and lasts one exchange; a second attacker or a thrown weapon from outside the read is not covered. It positions the defence, it does not make it succeed: a stronger or faster attacker still gets through a well-placed guard. It fails against attacks with no set-up, such as a shove from a crowd.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Defensive Reading",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Defensive Reading",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 541
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

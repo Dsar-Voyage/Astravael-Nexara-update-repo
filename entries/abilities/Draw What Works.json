@@ -1,25 +1,34 @@
 {
   "Draw What Works": {
-    "name": "Draw What Works",
-    "description": "Choose between the weapon you actually carry for range and the one for close work, and use the right one for the distance in front of you. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Sol frontier kit practice",
-        "amount": 1
+    "id": "Draw What Works",
+    "components": {
+      "Ability": {
+        "name": "Draw What Works",
+        "description": "Choose between the weapon you actually carry for range and the one for close work, and use the right one for the distance in front of you. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Sol frontier kit practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Firearms",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Firearms",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 738
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

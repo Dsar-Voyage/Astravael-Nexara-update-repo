@@ -1,0 +1,26 @@
+{
+  "Ignivex — Keep the Fires Lit": {
+    "id": "Ignivex — Keep the Fires Lit",
+    "components": {
+      "Quest": {
+        "name": "Ignivex — Keep the Fires Lit",
+        "questSource": "The Red Forges",
+        "questStatement": "A smith at the Red Forges needs a hand finishing a run of tools on deadline, and halfway through the shift the raid alarm sounds. The fires cannot be left untended and the order is due today.",
+        "mainObjective": "Work the forge shift through the raid alarm and finish the order on time.",
+        "detailType": "detailed",
+        "questLocation": "The Red Forges",
+        "questDesignBrief": "A short, repeatable forge job during a raid alarm. Complication: workers scatter, the hearth threatens to flare out of control and a frightened apprentice needs getting to shelter; the player keeps the forge safe and the work moving. The alarm is a city drill or a passing threat, not a new attack plot. Pays: the smith pays 160 Credits on completion, paid once in the turn the quest completes.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The tool order was finished on time through the raid alarm, nobody was hurt at the forge, and the smith paid the player. An attempt, promise or partial result does not count."
+        },
+        "conclusive": false,
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
+  }
+}

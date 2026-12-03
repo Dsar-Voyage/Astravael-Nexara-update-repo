@@ -1,15 +1,24 @@
 {
   "Agility anklet": {
-    "name": "Agility anklet",
-    "description": "⚪ Common · A light weighted anklet designed to improve proprioception and reflexive ankle stabilisation through constant low-level resistance. Worn during training and carried into practice. [ Standard | Common | Korrvane Recovery Yards ]",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "attribute",
-        "variable": "agility",
-        "value": 1
+    "id": "Agility anklet",
+    "components": {
+      "ItemDefinition": {
+        "name": "Agility anklet",
+        "description": "⚪ Common · A light weighted anklet designed to improve proprioception and reflexive ankle stabilisation through constant low-level resistance. Worn during training and carried into practice. [ Standard | Common | Korrvane Recovery Yards ]",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "attribute",
+            "variable": "agility",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 255
       }
-    ]
+    }
   }
 }

@@ -1,30 +1,38 @@
 {
   "The Wellhead Fields": {
-    "x": 15,
-    "y": -13,
-    "name": "The Wellhead Fields",
-    "basicInfo": "[Lv 49-55 · High] Machinery is the built form on this ground: Geothermal Core Facilities occupy it as pressure chambers, capped wellheads and turbine halls, with conduit runs carried on trestles between them. Ash slopes climb behind the works and lava shows in the seams above. The paving is warm underfoot and grilled at intervals to vent. Trestle legs are footed in poured blocks set straight onto the rock, and the conduit lagging is banded and patched along its whole length. The turbine halls hold a low note that is felt as much as heard. Part of Ignivex.\n\nThe current inspection rotation has an unresolved reading on one conduit that Tharen has not yet classified as wear or act, and that classification decides whether the next shift is maintenance or a manhunt through tunnels nobody has fully drawn.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Wellhead Fields",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -13,
+        "name": "The Wellhead Fields",
+        "basicInfo": "[Lv 49-55 · High] Machinery is the built form on this ground: Geothermal Core Facilities occupy it as pressure chambers, capped wellheads and turbine halls, with conduit runs carried on trestles between them. Ash slopes climb behind the works and lava shows in the seams above. The paving is warm underfoot and grilled at intervals to vent. Trestle legs are footed in poured blocks set straight onto the rock, and the conduit lagging is banded and patched along its whole length. The turbine halls hold a low note that is felt as much as heard. Part of Ignivex.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb8a8adb-2691-4604-b5cb-3aa903a92b4e.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c0f5dc8f-4cc8-4c6c-828b-4b706e447260.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 49,
+          "max": 55
+        },
+        "factions": [
+          "House Volen"
+        ],
+        "hiddenInfo": "The geothermal network is why Ignivex can refuse Contair-managed infrastructure and Dravon in the same breath, and it is the city's largest single exposure. Sabotage here can threaten whole districts, so the Sabotage Watch Points exist and a cracked conduit is investigated as a possible act before it is written off as wear. Tharen Volen's battlefield is underground: heat tunnels, pressure chambers, thermal gates and engines that would kill most outsiders in minutes, and the accessible face of the system at the Core Facilities is deliberately not the system, whose plant count, depth, capacity and extent stay undefined and partly hidden. The current inspection rotation has an unresolved reading on one conduit that Tharen has not yet classified as wear or act, and that classification decides whether the next shift is maintenance or a manhunt through tunnels nobody has fully drawn.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 205
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 49,
-      "max": 55
-    },
-    "factions": [
-      "House Volen"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

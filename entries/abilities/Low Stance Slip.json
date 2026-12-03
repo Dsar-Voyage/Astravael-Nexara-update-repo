@@ -1,24 +1,33 @@
 {
   "Low Stance Slip": {
-    "name": "Low Stance Slip",
-    "description": "Slip under one attack from the low stance, keeping balance.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Low Stance Slip",
+    "components": {
+      "Ability": {
+        "name": "Low Stance Slip",
+        "description": "Slip under one attack from the low stance, keeping balance.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Clanmoot grapple rush",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Clanmoot grapple rush",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 812
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

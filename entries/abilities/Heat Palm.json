@@ -1,20 +1,29 @@
 {
   "Heat Palm": {
-    "name": "Heat Palm",
-    "description": "Apply deliberate heat to an exposed contacted target or workpiece.\n\nThe projection belongs to this proposed expression. Fire immunity, smoke control and safe heating of unknown materials are not granted; actual heat can cause collateral damage. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Pyrothermal force",
-        "amount": 1
+    "id": "Heat Palm",
+    "components": {
+      "Ability": {
+        "name": "Heat Palm",
+        "description": "Apply deliberate heat to an exposed contacted target or workpiece.\n\nThe projection belongs to this proposed expression. Fire immunity, smoke control and safe heating of unknown materials are not granted; actual heat can cause collateral damage. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pyrothermal force",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 24
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

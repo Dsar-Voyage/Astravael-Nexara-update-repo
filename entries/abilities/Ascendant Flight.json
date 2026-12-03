@@ -1,24 +1,33 @@
 {
   "Ascendant Flight": {
-    "name": "Ascendant Flight",
-    "description": "Fieldborne flight operating at peak embodied capacity—speed, altitude, endurance, and manoeuvrability at the biological ceiling. The field sustains what the body can tolerate.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Fieldborne Flight",
-        "amount": 1
+    "id": "Ascendant Flight",
+    "components": {
+      "Ability": {
+        "name": "Ascendant Flight",
+        "description": "Fieldborne flight operating at peak embodied capacity—speed, altitude, endurance, and manoeuvrability at the biological ceiling. The field sustains what the body can tolerate.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Fieldborne Flight",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 237
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

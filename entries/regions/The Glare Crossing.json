@@ -1,28 +1,36 @@
 {
   "The Glare Crossing": {
-    "x": 9,
-    "y": -4,
-    "name": "The Glare Crossing",
-    "basicInfo": "[Transit · Moderate] Glare comes off this stretch through the whole middle of the day, the water lit so evenly that it reads flat until a swell passes beneath and the light slides across it. Nothing stands above the surface. Crossing fliers hold a steady line and a steady height, because dropping low buys no shelter and costs the horizon that keeps a heading honest. Open Ocean lies north and west, darker in tone and heavier in its swell, and the boundary between the two waters is a change of colour with nothing on the surface to mark it. The channel's own set runs along its length here rather than across, so anything adrift on it travels steadily.\n\nThe Glare Crossing offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Weather arrives from the open quarter with little warning and no shelter.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Glare Crossing",
+    "components": {
+      "Region": {
+        "x": 9,
+        "y": -4,
+        "name": "The Glare Crossing",
+        "basicInfo": "[Transit · Moderate] Glare comes off this stretch through the whole middle of the day, the water lit so evenly that it reads flat until a swell passes beneath and the light slides across it. Nothing stands above the surface. Crossing fliers hold a steady line and a steady height, because dropping low buys no shelter and costs the horizon that keeps a heading honest. Open Ocean lies north and west, darker in tone and heavier in its swell, and the boundary between the two waters is a change of colour with nothing on the surface to mark it. The channel's own set runs along its length here rather than across, so anything adrift on it travels steadily.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3ef948b2-fa7f-4dda-b3da-08269083fa5a.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71e75b9e-3f71-4460-890c-e5d4c3560c93.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The Glare Crossing offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Weather arrives from the open quarter with little warning and no shelter.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 322
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

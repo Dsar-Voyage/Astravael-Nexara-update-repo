@@ -1,31 +1,40 @@
 {
   "Vocal resonance": {
-    "name": "Vocal resonance",
-    "description": "Your voice carries. Your affinity projects your actual voice with clarity and reach through environments that would normally drown it out — a command across a battlefield, a call through a storm, a word heard in a crowd.\n\nPracticed technique: *Carried Voice* — make your voice carry intelligibly through a distracting environment.\n\nGood for: leadership, command, performance, search and rescue, crowd situations.",
-    "traitNarrativeEffects": "Vocal resonance expression. The character projects their actual voice with enhanced clarity and reach through affinity. No forced obedience, automatic emotional calming, telepathy, or proof that a listener understood or complied. The voice carries — what people do with it is still their choice. Practice grants Carried Voice and Affinity Control +10. Sustained projection is physically taxing, like shouting but channeled through affinity rather than lungs alone.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Affinity Control",
-        "modifier": 1
+    "id": "Vocal resonance",
+    "components": {
+      "Trait": {
+        "name": "Vocal resonance",
+        "description": "Your voice carries. Your affinity projects your actual voice with clarity and reach through environments that would normally drown it out — a command across a battlefield, a call through a storm, a word heard in a crowd.\n\nPracticed technique: *Carried Voice* — make your voice carry intelligibly through a distracting environment.\n\nGood for: leadership, command, performance, search and rescue, crowd situations.",
+        "traitNarrativeEffects": "Vocal resonance expression. The character projects their actual voice with enhanced clarity and reach through affinity. No forced obedience, automatic emotional calming, telepathy, or proof that a listener understood or complied. The voice carries — what people do with it is still their choice. Practice grants Carried Voice and Affinity Control +10. Sustained projection is physically taxing, like shouting but channeled through affinity rather than lungs alone.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Affinity Control",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Carried Voice"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1515
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Carried Voice"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

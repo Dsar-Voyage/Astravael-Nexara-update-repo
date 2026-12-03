@@ -1,29 +1,38 @@
 {
   "Warded Force": {
-    "name": "Warded Force",
-    "description": "Channel directed force through a warding structure, creating a shielded strike that protects the caster during delivery. The combined cost is higher than either working alone.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Wards and protection",
-        "amount": 1
+    "id": "Warded Force",
+    "components": {
+      "Ability": {
+        "name": "Warded Force",
+        "description": "Channel directed force through a warding structure, creating a shielded strike that protects the caster during delivery. The combined cost is higher than either working alone.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Wards and protection",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Warding",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Forcecraft",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Warding",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Forcecraft",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 271
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

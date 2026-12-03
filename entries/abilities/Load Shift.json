@@ -1,29 +1,38 @@
 {
   "Load Shift": {
-    "name": "Load Shift",
-    "description": "Move the balance point of a large object under contact by redistributing density within it, tipping a leaning slab back over its support or settling a nose-light vehicle.\n\nEarlier anchoring made things heavy or light as a whole; this places the weight precisely inside a single object, with enough finesse to steady it rather than drop it. Mass is moved, not created: total weight is unchanged and something must still bear it. Contact is required throughout and the effect ends when the hand leaves. Objects in free fall, liquids and living bodies cannot be rebalanced, and a member that is failing will still fail.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Density anchoring",
-        "amount": 1
+    "id": "Load Shift",
+    "components": {
+      "Ability": {
+        "name": "Load Shift",
+        "description": "Move the balance point of a large object under contact by redistributing density within it, tipping a leaning slab back over its support or settling a nose-light vehicle.\n\nEarlier anchoring made things heavy or light as a whole; this places the weight precisely inside a single object, with enough finesse to steady it rather than drop it. Mass is moved, not created: total weight is unchanged and something must still bear it. Contact is required throughout and the effect ends when the hand leaves. Objects in free fall, liquids and living bodies cannot be rebalanced, and a member that is failing will still fail.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Density anchoring",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 339
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

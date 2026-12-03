@@ -1,24 +1,33 @@
 {
   "Split Expression": {
-    "name": "Split Expression",
-    "description": "Hold one affinity expression on two separate targets or points at once, steadying two falling loads, warming two hands or lighting two marks, each at reduced strength.\n\nThe practitioner's medium does not change and no second expression appears; it is the same expression divided, and the division divides attention as well as effect. Either half fails the moment the practitioner is struck or startled, and the strain of the split is felt as fatigue and feedback in the body, not as a magical cost. No stacking with any other ability's effect.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Split Expression",
+    "components": {
+      "Ability": {
+        "name": "Split Expression",
+        "description": "Hold one affinity expression on two separate targets or points at once, steadying two falling loads, warming two hands or lighting two marks, each at reduced strength.\n\nThe practitioner's medium does not change and no second expression appears; it is the same expression divided, and the division divides attention as well as effect. Either half fails the moment the practitioner is struck or startled, and the strain of the split is felt as fatigue and feedback in the body, not as a magical cost. No stacking with any other ability's effect.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 529
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

@@ -1,40 +1,49 @@
 {
   "festival_vexorath_honor_ceremony_r1": {
-    "name": "festival_vexorath_honor_ceremony_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "festival_vexorath_honor_ceremony_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "festival_vexorath_honor_ceremony_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player notices a formal recognition ceremony at Vexorath — distinguished technical, civic or defense service being acknowledged before the city"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.vexorath",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_contair",
+            "operator": "greaterThanOrEqual",
+            "value": 5
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "A recognition ceremony at Vexorath. House Contair and the Resident Assembly acknowledge service above the expected standard: engineers, custodians, medical staff of the Myralis Continuum, drone crews and civilians whose work held during an emergency. It is precise and solemn, with the names entered in the city's permanent record and the Luminas present as the city's own. Contair confers no military rank in the Genesis or Dravon sense; authority here follows the problem, and the ceremony honours competence, review and responsibility. Attendance at the public portions is a privilege, and a civilian who witnesses it sees Vexorath at its most sincere."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player notices a formal recognition ceremony at Vexorath — distinguished technical, civic or defense service being acknowledged before the city"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "city.vexorath",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "read-number",
-        "key": "rep.house_contair",
-        "operator": "greaterThanOrEqual",
-        "value": 5
+      "Template": {},
+      "Order": {
+        "order": 513
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "A recognition ceremony at Vexorath. House Contair and the Resident Assembly acknowledge service above the expected standard: engineers, custodians, medical staff of the Myralis Continuum, drone crews and civilians whose work held during an emergency. It is precise and solemn, with the names entered in the city's permanent record and the Luminas present as the city's own. Contair confers no military rank in the Genesis or Dravon sense; authority here follows the problem, and the ceremony honours competence, review and responsibility. Attendance at the public portions is a privilege, and a civilian who witnesses it sees Vexorath at its most sincere."
-      }
-    ]
+    }
   }
 }

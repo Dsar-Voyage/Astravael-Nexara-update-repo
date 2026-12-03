@@ -1,0 +1,30 @@
+{
+  "nx_korrvane_gate_refusal_preview": {
+    "id": "nx_korrvane_gate_refusal_preview",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_korrvane_gate_refusal_preview",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[\\s\\S]*"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst input=check({type:'action-text'});\nconst action=String(Array.isArray(input)?input.at(-1)||'':input||'').trim()\n  .replace(/^(?!(?:i|we)\\b)[\\p{L}\\p{M} .'’-]{1,80}:[ \\t]+/iu,'');\n\nif(!/^(?:once [^,]+,\\s*)?(?:(?:i|we|please)\\s+)?(?:board|cross|take|use|enter|(?:step|walk|go)\\s+(?:through|into))\\b/i.test(action)){skip=true;return;}\nconst previous=JSON.parse(storage.nxClock||'{}').pos;\nconst hub=\"The Gate Plazas\";\nconst native=check({type:'party-location'});\nif((previous?.[0]||native)!==hub||!/\\b(?:through|cross|take|use|board|step into|by) (?:the |a )?(?:lunar gate\\b|gate(?:[.!]|$| (?:to|for)\\b))/i.test(action)||/[?]/.test(action)){skip=true;return;}\nconst dest=action.toLowerCase().match(/\\b(relstaris|solvraxis|helvyra|quilrath|ignivex|vexorath|dustfall)\\b/)?.[1];\nif(![\"relstaris\",\"solvraxis\",\"helvyra\",\"vexorath\"].includes(dest)||Number(check({type:'read-number',key:'gate.'+dest}))>=1){\n  skip=true;return;\n}\neffects.push({type:'story',instruction:\"LUNAR GATE REFUSAL. Begin at the departure desk with the attendant refusing passage for missing registration. The gate stays closed. Keep the scene and party at the source.\"});\n\n})();",
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 772
+      }
+    }
+  }
+}

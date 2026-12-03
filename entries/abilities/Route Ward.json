@@ -1,29 +1,38 @@
 {
   "Route Ward": {
-    "name": "Route Ward",
-    "description": "Route marks protected by integrated warding that deflects interference, resists tampering, and alerts the inscriber to attempted disruption along the network.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Route marks and movement assistance",
-        "amount": 1
+    "id": "Route Ward",
+    "components": {
+      "Ability": {
+        "name": "Route Ward",
+        "description": "Route marks protected by integrated warding that deflects interference, resists tampering, and alerts the inscriber to attempted disruption along the network.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Route marks and movement assistance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Route Marking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Warding",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Route Marking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Warding",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 280
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

@@ -1,22 +1,31 @@
 {
   "Studied: Perception": {
-    "name": "Studied: Perception",
-    "description": "Prior study of noticing details others miss — visual scanning, pattern recognition, and environmental awareness.\n\nUseful for spotting hidden objects, reading body language, detecting danger, and gathering information. Grants Perception +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Perception before the story begins — prior training in noticing details others miss — visual scanning, pattern recognition, and environmental awareness. The +15 Perception bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Perception",
-        "modifier": 15
+    "id": "Studied: Perception",
+    "components": {
+      "Trait": {
+        "name": "Studied: Perception",
+        "description": "Prior study of noticing details others miss — visual scanning, pattern recognition, and environmental awareness.\n\nUseful for spotting hidden objects, reading body language, detecting danger, and gathering information. Grants Perception +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Perception before the story begins — prior training in noticing details others miss — visual scanning, pattern recognition, and environmental awareness. The +15 Perception bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Perception",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1208
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

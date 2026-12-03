@@ -1,34 +1,43 @@
 {
   "Elyri — Aethrys": {
-    "name": "Elyri — Aethrys",
-    "description": "Elyri raised on Aethrys. You grew up on the Elyri homeworld where aether energy is abundant — your physical shell shows strong characteristic colouration, vivid energy channels and a pronounced core glow.\n\nAethrys-raised Elyri have the strongest natural connection to aether fields. Your concentration skills reflect a culture built around managing and channeling living energy.\n\n📊 Default bonuses: +1 Resolve; +5 Concentration.",
-    "traitNarrativeEffects": "Portrait: Elyri from Aethrys. Physical shell with aether core shows strong Aethrys-characteristic colouration — energy channels more vivid, core glow at sternum more pronounced, translucent areas more defined. Hair-analogue is luminous energy-formed material in the individual's signature colour. Carries themselves with quiet certainty — physically grounded despite visible internal radiance.\n\nYour formative origin, not current citizenship or travel permission. Default bonuses: +1 Resolve; +5 Concentration. Optional explicit adjustments: Elyri — Aethrys · RES · Reservoir Handling => [Creator adjustment] Elyri — Aethrys / 2; Elyri — Aethrys · AWR · Concentration => [Creator adjustment] Elyri — Aethrys / 3; Elyri — Aethrys · AWR · Reservoir Handling => [Creator adjustment] Elyri — Aethrys / 4. Apply at most one before the opening floor check; never choose one for the player.",
-    "attributes": [
-      {
-        "attribute": "resolve",
-        "modifier": 1
+    "id": "Elyri — Aethrys",
+    "components": {
+      "Trait": {
+        "name": "Elyri — Aethrys",
+        "description": "Elyri raised on Aethrys. You grew up on the Elyri homeworld where aether energy is abundant — your physical shell shows strong characteristic colouration, vivid energy channels and a pronounced core glow.\n\nAethrys-raised Elyri have the strongest natural connection to aether fields. Your concentration skills reflect a culture built around managing and channeling living energy.\n\n📊 Default bonuses: +1 Resolve; +5 Concentration.",
+        "traitNarrativeEffects": "Portrait: Elyri from Aethrys. Physical shell with aether core shows strong Aethrys-characteristic colouration — energy channels more vivid, core glow at sternum more pronounced, translucent areas more defined. Hair-analogue is luminous energy-formed material in the individual's signature colour. Carries themselves with quiet certainty — physically grounded despite visible internal radiance.\n\nYour formative origin, not current citizenship or travel permission. Default bonuses: +1 Resolve; +5 Concentration. Optional explicit adjustments: Elyri — Aethrys · RES · Reservoir Handling => [Creator adjustment] Elyri — Aethrys / 2; Elyri — Aethrys · AWR · Concentration => [Creator adjustment] Elyri — Aethrys / 3; Elyri — Aethrys · AWR · Reservoir Handling => [Creator adjustment] Elyri — Aethrys / 4. Apply at most one before the opening floor check; never choose one for the player.",
+        "attributes": [
+          {
+            "attribute": "resolve",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Concentration",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "qZBV7Nph"
+        ],
+        "excludedBy": [
+          "Starian",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1392
       }
-    ],
-    "skills": [
-      {
-        "skill": "Concentration",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Elyri"
-    ],
-    "excludedBy": [
-      "Starian",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian"
-    ],
-    "requirements": []
+    }
   }
 }

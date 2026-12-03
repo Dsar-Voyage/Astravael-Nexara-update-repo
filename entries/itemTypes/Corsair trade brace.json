@@ -1,20 +1,29 @@
 {
   "Corsair trade brace": {
-    "name": "Corsair trade brace",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "description": "⚪ Common · A leather wrist brace embossed with Corsair trade-route marks, worn by licensed merchants and freight handlers as informal identification. Some versions incorporate a small abacus rail. Recognized at waypoints and trade arcades across Helvyra and the Longreach corridor. [ Standard | Common | Corsair trade goods ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Merchandising",
-        "value": 1
+    "id": "Corsair trade brace",
+    "components": {
+      "ItemDefinition": {
+        "name": "Corsair trade brace",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "⚪ Common · A leather wrist brace embossed with Corsair trade-route marks, worn by licensed merchants and freight handlers as informal identification. Some versions incorporate a small abacus rail. Recognized at waypoints and trade arcades across Helvyra and the Longreach corridor. [ Standard | Common | Corsair trade goods ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Merchandising",
+            "value": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "charisma",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "charisma",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 322
       }
-    ]
+    }
   }
 }

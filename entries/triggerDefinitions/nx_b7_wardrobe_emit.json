@@ -1,0 +1,24 @@
+{
+  "nx_b7_wardrobe_emit": {
+    "id": "nx_b7_wardrobe_emit",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_b7_wardrobe_emit",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "script": "const work = JSON.parse(storage.nxB7Queue || 'null');\nif (!work || work[0] !== check({type:'game-tick'})) { skip = true; }\nelse {\n  const queue = work[1];\n  storage.nxB7Issued = work[2];\n  storage.nxB7Queue = '';\n  if (queue[0]) effects.push({type:'npc-portrait',npc:queue[0][0],operator:'set',value:queue[0][1]});\n  if (queue[1]) effects.push({type:'npc-portrait',npc:queue[1][0],operator:'set',value:queue[1][1]});\n  if (queue[2]) effects.push({type:'npc-portrait',npc:queue[2][0],operator:'set',value:queue[2][1]});\n  if (queue[3]) effects.push({type:'npc-portrait',npc:queue[3][0],operator:'set',value:queue[3][1]});\n  if (queue[4]) effects.push({type:'npc-portrait',npc:queue[4][0],operator:'set',value:queue[4][1]});\n  if (queue[5]) effects.push({type:'npc-portrait',npc:queue[5][0],operator:'set',value:queue[5][1]});\n  if (queue[6]) effects.push({type:'npc-portrait',npc:queue[6][0],operator:'set',value:queue[6][1]});\n  if (queue[7]) effects.push({type:'npc-portrait',npc:queue[7][0],operator:'set',value:queue[7][1]});\n  if (queue[8]) effects.push({type:'npc-portrait',npc:queue[8][0],operator:'set',value:queue[8][1]});\n  if (queue[9]) effects.push({type:'npc-portrait',npc:queue[9][0],operator:'set',value:queue[9][1]});\n}",
+        "effects": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 894
+      }
+    }
+  }
+}

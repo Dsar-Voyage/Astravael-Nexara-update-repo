@@ -1,30 +1,38 @@
 {
   "The Camp Line": {
-    "x": 13,
-    "y": -8,
-    "name": "The Camp Line",
-    "basicInfo": "[Lv 2-10 · High] Camp construction fills this ground: modular units set in ruled blocks on graded rock, with service runs laid on the surface rather than buried. Part of The Camp Belt stands here, its lanes numbered on painted boards at each corner. Lighting is pole-mounted and white rather than red, spaced to leave no dark ground between. The lanes are graded rock rolled hard, and the service runs cross them in covered trays that have to be stepped over. Unit walls are thin enough to pass sound out into the lanes. Graded rock shows through wherever a tray has been lifted and reset. Part of Quilrath.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Camp Line",
+    "components": {
+      "Region": {
+        "x": 13,
+        "y": -8,
+        "name": "The Camp Line",
+        "basicInfo": "[Lv 2-10 · High] Camp construction fills this ground: modular units set in ruled blocks on graded rock, with service runs laid on the surface rather than buried. Part of The Camp Belt stands here, its lanes numbered on painted boards at each corner. Lighting is pole-mounted and white rather than red, spaced to leave no dark ground between. The lanes are graded rock rolled hard, and the service runs cross them in covered trays that have to be stepped over. Unit walls are thin enough to pass sound out into the lanes. Graded rock shows through wherever a tray has been lifted and reset. Part of Quilrath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/def0126c-a98c-42b5-8ec2-fbae87f7a0bc.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b116e582-0e6d-45e7-ad03-e06cbf068b37.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 2,
+          "max": 10
+        },
+        "factions": [
+          "House Dravon"
+        ],
+        "hiddenInfo": "No single House governs the Camp Belt and none is invented: classification is Nivarek's, the labour transit system is Balrath's, and the work orders, allotments and clinic coordination are Kathvar's, which means a family can be crushed by three offices none of which considers itself responsible. Maru Sorn keeps the old survey route-songs alive as work rhythms, and the Archive knows every verse is a map; lately the verses are reaching them incomplete, because someone in the camps is editing them, and the next crew release will carry another edited verse out. The residents are not uniformly exhausted or rebellious, and the Erased are not a camp population: erasure is removal from the records, and the people here are still on the ladder.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 120
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 2,
-      "max": 10
-    },
-    "factions": [
-      "House Dravon"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

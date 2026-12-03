@@ -1,24 +1,33 @@
 {
   "Iron Sense": {
-    "name": "Iron Sense",
-    "description": "Feel the presence and rough position of responsive metal nearby through cover: a hidden blade, buried fittings, a dropped tool in dark water, the frame behind a panel.\n\nThe sense is coarse, a pull rather than a picture; it distinguishes near from far and heavy from light, not shape or kind, and it fades quickly through thick stone or many layers. It cannot identify what a piece is, read a device or reach through a shielded case, and searching a wide area is a long, patient job.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Iron Sense",
+    "components": {
+      "Ability": {
+        "name": "Iron Sense",
+        "description": "Feel the presence and rough position of responsive metal nearby through cover: a hidden blade, buried fittings, a dropped tool in dark water, the frame behind a panel.\n\nThe sense is coarse, a pull rather than a picture; it distinguishes near from far and heavy from light, not shape or kind, and it fades quickly through thick stone or many layers. It cannot identify what a piece is, read a device or reach through a shielded case, and searching a wide area is a long, patient job.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Ferromorphic control",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Ferromorphic control",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 329
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

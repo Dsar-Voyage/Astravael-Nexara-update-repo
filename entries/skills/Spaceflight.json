@@ -1,9 +1,18 @@
 {
   "Spaceflight": {
-    "name": "Spaceflight",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: operating a learned spacecraft class where a supported scenario supplies the vessel and setting, including docking, manoeuvres and system checks. Not: atmospheric aircraft, which is Piloting. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Spaceflight",
+    "components": {
+      "Skill": {
+        "name": "Spaceflight",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: operating a learned spacecraft class where a supported scenario supplies the vessel and setting, including docking, manoeuvres and system checks. Not: atmospheric aircraft, which is Piloting. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 136
+      }
+    }
   }
 }

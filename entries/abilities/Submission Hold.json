@@ -1,29 +1,38 @@
 {
   "Submission Hold": {
-    "name": "Submission Hold",
-    "description": "Transition from grapple control into a restraining hold that limits the opponent's options to escape, compliance, or unconsciousness. Maintaining the hold requires sustained effort and position.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Grappling fundamentals",
-        "amount": 1
+    "id": "Submission Hold",
+    "components": {
+      "Ability": {
+        "name": "Submission Hold",
+        "description": "Transition from grapple control into a restraining hold that limits the opponent's options to escape, compliance, or unconsciousness. Maintaining the hold requires sustained effort and position.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Grappling fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 114
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Living Field": {
-    "name": "Living Field",
-    "description": "Organize a substantial surrounding active field through sustained personal resonance, shaping conditions for the user’s embodied work.\n\nNot sovereignty, mind control, infinite external fuel, altered physical law or automatic suppression of other powers. Domain conditions do not supply unlearned techniques or erase other practitioners’ agency.\n\nElyri embodied action: actual core stability, effort and support apply. Nexara naturally sustains Elyri; no compulsory recharge pack here. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Harmonic Domain",
-        "amount": 1
+    "id": "Living Field",
+    "components": {
+      "Ability": {
+        "name": "Living Field",
+        "description": "Organize a substantial surrounding active field through sustained personal resonance, shaping conditions for the user’s embodied work.\n\nNot sovereignty, mind control, infinite external fuel, altered physical law or automatic suppression of other powers. Domain conditions do not supply unlearned techniques or erase other practitioners’ agency.\n\nElyri embodied action: actual core stability, effort and support apply. Nexara naturally sustains Elyri; no compulsory recharge pack here. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Harmonic Domain",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 31
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

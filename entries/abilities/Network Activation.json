@@ -1,24 +1,33 @@
 {
   "Network Activation": {
-    "name": "Network Activation",
-    "description": "Call on established contacts for time-sensitive information or support, leveraging maintained relationships for immediate practical benefit. Contacts are people with their own interests and limits.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Network Cultivation",
-        "amount": 1
+    "id": "Network Activation",
+    "components": {
+      "Ability": {
+        "name": "Network Activation",
+        "description": "Call on established contacts for time-sensitive information or support, leveraging maintained relationships for immediate practical benefit. Contacts are people with their own interests and limits.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Network Cultivation",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Persuasion",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Persuasion",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 171
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

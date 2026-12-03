@@ -1,24 +1,20 @@
 {
   "Volen Compound": {
-    "name": "Volen Compound",
-    "region": "The House Precincts",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Volen Compound represents Ignivex in the capital as something far broader than fire combat: thermal materials expertise, food and feast traditions, memorial practice, energy knowledge and a direct emotional style that many Relstaris officials find difficult to handle. It is warm in every sense, opening its hearth hall and feast chamber to the public and keeping an emergency heat response team on standby for the city. Politically it is impatient, and does not disguise it. The compound stands on the same inherited ground as its neighbours, ancient star-metal footings and old reused conduits beneath, but the house has rebuilt above them in its own materials, so dark heat-worked metal and deep fired surfaces run where the rest of the shared ground shows pale stone and glass. Nothing here matches the frontages on either side and nobody has ever suggested that it should. Corelight reaches the outer courts through the civic markings and moves with routing, but inside the compound the light is mostly its own, hearth and forge and ember, which is why the buildings look occupied at hours when their neighbours look closed. Materials, contract work and trade support are sold at posted terms, the public meals are given without charge and paid for by the house, and the distinction between the two is something the delegation explains far more often than it should have to.",
-    "hiddenInfo": "Volen's usefulness is also its leverage. The Emergency Heat Response Bay is a genuine civic asset that the city relies on during fire, geothermal and high-temperature incidents, and each deployment strengthens an argument the house is already making about being taken seriously between crises. The Direct Complaint Desk was created after Volen representatives refused to keep routing concerns through five layers of polite administration, and it now receives complaints from residents with no connection to the house at all, which quietly embarrasses several Republic offices. Memorial practice on the Ember Terrace regularly collides with Dravon, since Volen's remembrance of war losses names causes the Dravon delegation disputes in public. Ignivex materials become critical during city failures, giving the Trade Office influence out of proportion to its size. And more honest negotiation happens over a meal in the Feast Chamber than in any formal session, a fact Volen exploits deliberately.",
-    "areas": {
-      "Volen Hearth Hall": {
-        "description": "The main public reception and cultural center, built around a controlled open hearth whose heat carries through the whole hall. Guests are fed before they are asked their business. The warmth is not metaphor: the room runs several degrees above capital standard and unapologetically so. The hall is older structure stripped back and refitted in the house's own materials, its ancient wall base left exposed beneath dark heat-worked facing. Its light is hearth light rather than civic, steady and warm, so the room does not dim when the streets do. Anyone may enter during open hours, nobody is asked their standing at the door, and the house declines offers to pay for the food. A bench nearest the hearth is worn smooth and is understood to belong to whoever is coldest.",
-        "paths": [
-          "Cultural Performance Room",
-          "Ignivex Delegation Office",
-          "Public Feast Chamber",
-          "Thermal Materials Gallery"
-        ],
+    "id": "Volen Compound",
+    "components": {
+      "Location": {
+        "name": "Volen Compound",
+        "region": "The House Precincts",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Volen Compound represents Ignivex in the capital as something far broader than fire combat: thermal materials expertise, food and feast traditions, memorial practice, energy knowledge, and a direct emotional style that many Relstaris officials find difficult to handle. It is warm in every sense, opening its hearth hall and feast chamber to the public and keeping an emergency heat response team on standby for the city. Politically, it is impatient, and it does not disguise it. The compound stands on the same inherited ground as its neighbors, with ancient star-metal footings and old reused conduits beneath, but the house has rebuilt above them in its own materials, so dark heat-worked metal and deep fired surfaces run where the rest of the shared ground shows pale stone and glass. Nothing here matches the frontages on either side, and nobody has ever suggested that it should. Corelight reaches the outer courts through the civic markings and moves with routing, but inside the compound the light is mostly its own, hearth and forge and ember, which is why the buildings look occupied at hours when their neighbors look closed. Materials, contract work, and trade support are sold at posted terms, the public meals are given without charge and paid for by the house, and the distinction between the two is something the delegation explains far more often than it should have to.",
+        "hiddenInfo": "Volen's practical usefulness in the capital is also its political leverage. The Emergency Heat Response Bay is a genuine civic asset that the city relies on during fire, geothermal, and high-temperature incidents, and every deployment strengthens an argument the house is already making about being taken seriously between crises. The Direct Complaint Desk was created after Volen representatives refused to keep routing concerns through five layers of polite administration; it now receives complaints from residents with no connection to the house at all, a habit that quietly embarrasses several Republic offices. Memorial practice on the Ember Terrace regularly collides with Dravon, since Volen's remembrance of war losses names specific causes that the Dravon delegation disputes in public. Ignivex materials also become critical during city failures, giving the Trade Office influence well out of proportion to its size. Finally, more honest negotiation happens over a shared meal in the Feast Chamber than in any formal session, a fact Volen exploits deliberately.",
+        "x": 25,
+        "y": -122,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/070c566a-67ac-4ff4-86bd-320480d917b1.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/349c3a60-aa1b-4ae0-8e74-3ebc56f89d29.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,236 +23,26 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Volen Hearth Hall": true,
+          "Ignivex Delegation Office": true,
+          "Thermal Materials Gallery": true,
+          "Controlled Flame Court": true,
+          "Public Feast Chamber": true,
+          "Memorial Ember Terrace": true,
+          "Volen Residential Wing": true,
+          "Emergency Heat Response Bay": true,
+          "Cultural Performance Room": true,
+          "Direct Complaint Desk": true,
+          "Ignivex Trade Office": true,
+          "Cooling Garden": true
         }
       },
-      "Ignivex Delegation Office": {
-        "description": "Republic and civic representation, run from working offices with an open door policy that other compounds consider reckless. Staff answer questions directly, including uncomfortable ones. The delegation's reputation for bluntness starts here and is entirely deserved. The offices are plain fitting inside an older wing, heavy original beams left visible with everything below replaced in the compound's darker materials. Light comes from upper glazing and moves with the city's routing, and the staff read the maintenance window as the point where the arguing starts. Callers are seen without appointment, given an answer rather than a procedure, and told plainly when the answer is no. A stack of Republic forms on the counter is annotated in the margins by whoever last found them confusing.",
-        "paths": [
-          "Direct Complaint Desk",
-          "Ignivex Trade Office",
-          "Volen Hearth Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f43cc5b-b09f-4c82-996d-7773a06febaa.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Thermal Materials Gallery": {
-        "description": "A gallery of forge work, heat-resistant construction and materials expertise, with samples visitors are encouraged to handle and test rigs running demonstrations. Engineers from across the city come for consultation. What looks like a cultural display is also a working technical showroom. The gallery is newer construction built against an older wall, its rig mounts bolted into ancient fabric that carries the load without complaint. The lighting is strong and constant, on the compound's own supply, because the demonstrations need to read the same whatever the grid is doing. Consultation is charged at posted rates, and staff refuse to certify a material for a use it will not survive. A sample block at the end of the bench has been handled so often that its edges have gone round.",
-        "paths": [
-          "Controlled Flame Court",
-          "Ignivex Trade Office",
-          "Volen Hearth Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/069b77da-bcaa-4ae4-b98d-46a10285cfd4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Controlled Flame Court": {
-        "description": "An open court for training, ceremony, cooking demonstration and technical practice, with containment systems built into its walls and floor. Flame here is precise and purposeful. The court is one of the few places in Relstaris where fire is treated as a tool rather than an emergency. The court sits inside old walling refaced in heat-worked plate, the original stone visible at the corners where the facing could not be turned. Its own light overwhelms the civic glow entirely, and the court is brightest exactly when the streets outside are dimmest. Use is scheduled, containment is checked before and after every session, and civic inspectors attend unannounced and are admitted without argument. A scorched ring near the centre is resurfaced on a cycle and never quite disappears.",
-        "paths": [
-          "Emergency Heat Response Bay",
-          "Public Feast Chamber",
-          "Thermal Materials Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/84bee70d-f9d2-407c-a382-0a47ece04a44.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Feast Chamber": {
-        "description": "A long shared hall for public meals and direct political conversation, tables set for anyone who arrives and seating that mixes visitors with residents. Food is Ignivex in style and generous in quantity. More genuine negotiation happens here in an evening than in a week of sessions. The chamber is an old hall reroofed and refitted, its ancient columns left bare between tables and serving ranges of much newer work. Its light is warm and low and holds steady through the evening, indifferent to the routing shifts outside. Seating is not allocated, guests are not asked who they represent, and the house pays for the meals rather than recovering the cost from anyone. The long tables carry burn marks where dishes have been set down straight from the fire, and nobody sands them out.",
-        "paths": [
-          "Controlled Flame Court",
-          "Cultural Performance Room",
-          "Memorial Ember Terrace",
-          "Volen Hearth Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aea48097-5bad-4767-92c6-4bbfd574a436.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Memorial Ember Terrace": {
-        "description": "An open terrace of small maintained embers remembering war dead, lost family and public sacrifice, each tended by the people it belongs to. Visitors are asked only to be quiet. The practice names causes as well as losses, which has made the terrace politically contentious more than once. The terrace is built on an older platform whose edge mouldings remain, the ember stations set in a plain grid of newer stone. The embers are the only light here, and they do not answer to the grid at all, so the terrace looks the same at every hour. Tending is done by families rather than by staff, the house maintains the stations and nothing else, and requests to remove a named cause are refused. A station at the far end has been tended by different hands for so long that its stone is worn unevenly.",
-        "paths": [
-          "Cooling Garden",
-          "Public Feast Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/df78f40f-c858-42c3-9c44-3d0b094738d2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Volen Residential Wing": {
-        "description": "Housing for representatives, workers and visiting family, communal in layout with shared kitchens that stay in use most of the day. Privacy is available but not assumed. New arrivals from Ignivex find it the only part of the capital that feels immediately survivable. The wing is older structure adapted, rooms opened into one another and kitchens fitted where a previous arrangement had none, its blocked doorways still visible. The interior is kept warm and lit from its own supply, which is why the wing does not go quiet when the district dims. Rooms are allocated by the house at cost, longer stays are charged against a delegation, and nobody is moved out for a more senior arrival. A kitchen table in the main range has been repaired with a plate of the house's own metalwork.",
-        "paths": [
-          "Cooling Garden",
-          "Emergency Heat Response Bay"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3846e64d-59c4-4c21-9760-9ade9d934d97.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Heat Response Bay": {
-        "description": "Ready bay for specialists in fire, geothermal and high-temperature incidents, with equipment racked for immediate launch and a standing duty crew. Calls come from across the city. The crew's response record is the strongest political argument House Volen has ever made without speaking. The bay is a later hall driven through an older outer wall, its cut edges left raw rather than faced because the work was needed quickly. Its lighting runs on the compound supply and never dims, and the launch markings outside are civic and do. Calls are taken from any district without asking who is paying, and the crew stands down when lane control refuses a clearance. A board by the door lists the last call and the time it took, and it is updated before the crew sits down.",
-        "paths": [
-          "Controlled Flame Court",
-          "Volen Residential Wing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7203636b-30bf-4f69-8b1f-184dcc679592.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Cultural Performance Room": {
-        "description": "A room for music, oral history and community events, acoustically warm and used several evenings a week by Ignivex-descended residents and curious locals alike. Performances run late. It is where Relstaris hears Ignivex culture as something other than a war story. The room is built inside an older shell with its acoustic lining fitted against the original stone, which is left visible at the doorways. Its light is warm and low and on the house's supply, so performances run on past the point where the street outside has dimmed. Entry is free, performers are not auditioned, and the house refuses requests to programme the room for political events. A row of instruments on the back wall belongs to nobody in particular and is borrowed constantly.",
-        "paths": [
-          "Public Feast Chamber",
-          "Volen Hearth Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd368c70-c071-452e-81da-a66ae991bbda.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Direct Complaint Desk": {
-        "description": "An office created after Volen representatives refused to keep submitting concerns through five layers of polite administration, taking complaints in person and forwarding them with the original wording intact. Residents unaffiliated with the house use it constantly. Several Republic offices find its existence deeply irritating. The desk sits in the outermost range so that nobody has to enter the compound proper to reach it, plain fitting in an old gate room. Its light is warm and stays on well after the surrounding rooms have dimmed, which is the point of putting it there. Complaints are taken from anyone, free of charge, and are not edited, softened or summarised before they are sent on. A copy of every forwarded complaint is pinned on the wall behind the desk until it is answered.",
-        "paths": [
-          "Ignivex Delegation Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f4d252f7-eb21-439a-b065-9af0592b6d48.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ignivex Trade Office": {
-        "description": "Materials, food and specialist contract support, handling supply agreements that become critical whenever a city system fails. Terms are plain and negotiation is short. The office's importance is invisible in good months and impossible to ignore in bad ones. The office is a working room in an older wing, its shelving and sample racks fitted against original stone and its counter clearly newer than anything else in it. Its lighting is bright and even and runs independently of the civic grid, because the office keeps hours that the grid does not. Prices are posted, terms are not negotiated downward for political goodwill, and emergency supply is charged at the same rate as ordinary supply. A sample board by the counter carries offcuts with the price marked directly on each in grease pencil.",
-        "paths": [
-          "Ignivex Delegation Office",
-          "Thermal Materials Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c27602b2-6c34-47fe-b158-479916f1d9f9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Cooling Garden": {
-        "description": "A quiet planted space designed by Relstaris residents for Volen visitors who find the capital's standard environment emotionally and physically flat, layered with running water and shifting light. It was a gift, and is treated as one. Visitors from Ignivex use it to recover from the city's politeness. The garden fills a gap between two older structures, its retaining walls original and the water channels cut through them later, the cut edges left visible. Its light is not the compound's own but the civic glow taken up through the water, so the garden brightens and dims with the city rather than the hearths. The house maintains it as designed, refuses to alter the planting, and keeps it open to anyone. A plaque naming it as a gift is small, plain and set where it is easy to miss.",
-        "paths": [
-          "Memorial Ember Terrace",
-          "Volen Residential Wing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c6617fdf-6f14-4391-b766-65b2fa71d21c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 59
       }
-    },
-    "x": 25,
-    "y": -122,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f10c0a2b-414a-4747-bf19-37d9b828fe66.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

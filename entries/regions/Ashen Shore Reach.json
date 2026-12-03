@@ -1,28 +1,36 @@
 {
   "Ashen Shore Reach": {
-    "x": 11,
-    "y": -11,
-    "name": "Ashen Shore Reach",
-    "basicInfo": "[Transit · Low] The eastern side of the channel runs up against black rock: burnt shelves at the waterline, and behind them the stripped ridges of the Ashen Wastes going inland. Water here is bright but restless, thrown back off the stone into confused chop. Heat comes off that shore through the middle of the day and lifts fliers unevenly, so crossings out of the east are generally begun early. The shore between the water and that inland ground is the Ashen Coast, black and low along the whole eastern side. Chop thrown back off the stone meets the swell coming up the channel and stands the surface into short peaks that do not travel.\n\nAshen Shore Reach holds standing water in its hollows and no soil worth the name. Wildlife works the tideline; a careless camp attracts it.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Ashen Shore Reach",
+    "components": {
+      "Region": {
+        "x": 11,
+        "y": -11,
+        "name": "Ashen Shore Reach",
+        "basicInfo": "[Transit · Low] The eastern side of the channel runs up against black rock: burnt shelves at the waterline, and behind them the stripped ridges of the Ashen Wastes going inland. Water here is bright but restless, thrown back off the stone into confused chop. Heat comes off that shore through the middle of the day and lifts fliers unevenly, so crossings out of the east are generally begun early. The shore between the water and that inland ground is the Ashen Coast, black and low along the whole eastern side. Chop thrown back off the stone meets the swell coming up the channel and stands the surface into short peaks that do not travel.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0f54119a-4161-4fcc-bfea-0cd544f141e7.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88725a8c-6723-4ada-8758-4214da60ed01.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Ashen Shore Reach holds standing water in its hollows and no soil worth the name. Wildlife works the tideline; a careless camp attracts it.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 169
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Protective work boots": {
-    "name": "Protective work boots",
-    "category": "Armor",
-    "slot": "feet",
-    "description": "⚪ Common · Reinforced work footwear fitted to the actual feet, with protective construction and maintained soles. Practical physical protection; no immunity to environmental hazards or unrestricted access to dangerous workplaces. [ Basic | Common | Relstaris Grand Market ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 15
+    "id": "Protective work boots",
+    "components": {
+      "ItemDefinition": {
+        "name": "Protective work boots",
+        "category": "Armor",
+        "slot": "feet",
+        "description": "⚪ Common · Reinforced work footwear fitted to the actual feet, with protective construction and maintained soles. Practical physical protection; no immunity to environmental hazards or unrestricted access to dangerous workplaces. [ Basic | Common | Relstaris Grand Market ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 15
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 54
       }
-    ]
+    }
   }
 }

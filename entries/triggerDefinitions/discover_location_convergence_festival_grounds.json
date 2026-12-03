@@ -1,37 +1,46 @@
 {
   "discover_location_convergence_festival_grounds": {
-    "name": "discover_location_convergence_festival_grounds",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Convergence Festival Grounds"
+    "id": "discover_location_convergence_festival_grounds",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_convergence_festival_grounds",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "Convergence Festival Grounds",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found Convergence Festival Grounds for the first time. The Convergence Festival Grounds are the open district Relstaris built so the whole of Nexara can be celebrated without forcing every large event into the civic centre. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_convergence_festival_grounds",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "Convergence Festival Grounds",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_convergence_festival_grounds",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_convergence_festival_grounds",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 755
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Convergence Festival Grounds",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found Convergence Festival Grounds for the first time. The Convergence Festival Grounds are the open district Relstaris built so the whole of Nexara can be celebrated without forcing every large event into the civic centre. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_convergence_festival_grounds",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

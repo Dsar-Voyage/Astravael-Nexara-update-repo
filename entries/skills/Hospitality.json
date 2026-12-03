@@ -1,9 +1,18 @@
 {
   "Hospitality": {
-    "name": "Hospitality",
-    "attribute": "charisma",
-    "type": "profession",
-    "description": "Covers: receiving guests, seating, service and resolving ordinary service problems within the establishment's capacity. Not: the domestic cleaning and upkeep behind it, which is Housekeeping. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Hospitality",
+    "components": {
+      "Skill": {
+        "name": "Hospitality",
+        "attribute": "charisma",
+        "type": "profession",
+        "description": "Covers: receiving guests, seating, service and resolving ordinary service problems within the establishment's capacity. Not: the domestic cleaning and upkeep behind it, which is Housekeeping. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
   }
 }

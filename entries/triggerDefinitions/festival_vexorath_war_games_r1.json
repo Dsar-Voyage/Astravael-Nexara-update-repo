@@ -1,40 +1,49 @@
 {
   "festival_vexorath_war_games_r1": {
-    "name": "festival_vexorath_war_games_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "festival_vexorath_war_games_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "festival_vexorath_war_games_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player notices large-scale defense exercises at Vexorath — coordinated drone drills, simulated breach responses and logistics stress tests across the systems-city"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.vexorath",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_contair",
+            "operator": "greaterThanOrEqual",
+            "value": 5
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Defense exercises at Vexorath. House Contair runs the systems-city through a full drill: Ward and Aegis formations deploying from Armada Holds, simulated breach responses on the Outer Shell, lift and supply stress tests, emergency priority passing to the most relevant qualified person and back again, and every decision logged for review afterward, because Vexorath reviews everything. Drones outnumber people in the streets. For Contair it is maintenance of a city built from centuries of Dravon assaults; for visitors it is a demonstration of exactly how prepared the city is. Observation is permitted from designated platforms for those with clearance, and Rezulith Contair's technical authority, not any other House, governs the exercise."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player notices large-scale defense exercises at Vexorath — coordinated drone drills, simulated breach responses and logistics stress tests across the systems-city"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "city.vexorath",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "read-number",
-        "key": "rep.house_contair",
-        "operator": "greaterThanOrEqual",
-        "value": 5
+      "Template": {},
+      "Order": {
+        "order": 514
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Defense exercises at Vexorath. House Contair runs the systems-city through a full drill: Ward and Aegis formations deploying from Armada Holds, simulated breach responses on the Outer Shell, lift and supply stress tests, emergency priority passing to the most relevant qualified person and back again, and every decision logged for review afterward, because Vexorath reviews everything. Drones outnumber people in the streets. For Contair it is maintenance of a city built from centuries of Dravon assaults; for visitors it is a demonstration of exactly how prepared the city is. Observation is permitted from designated platforms for those with clearance, and Rezulith Contair's technical authority, not any other House, governs the exercise."
-      }
-    ]
+    }
   }
 }

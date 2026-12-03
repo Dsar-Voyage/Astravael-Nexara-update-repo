@@ -1,34 +1,43 @@
 {
   "Starian — Xeon": {
-    "name": "Starian — Xeon",
-    "description": "Born and raised in the five-House Starian colony on Xeon. You grew up in its shared city or one of its three towns under native charter, a Starian among Kharai, Rivani and Olyth neighbours, with Nexara a homeworld you knew from family stories until now.\n\nThis is your formative origin, not your current citizenship or travel permission. Colony-raised Starians have no House of their own: in Faction you take Colonist on Pilgrimage.\n\n📊 Default bonuses: +1 Presence; +5 Diplomacy.",
-    "traitNarrativeEffects": "Portrait: Starian raised on Xeon. Human-passing Starian biology per Race trait; practical colony dress. Carries themselves like someone at ease among other peoples and new to the homeworld.\n\nRaised in the five-House colony on Xeon (Castro, Genesis, Contair, Corsair and Volen; no Dravon), in the shared city or one of its three towns under native charter, beside Kharai, Rivani and Olyth hosts and Terran, Zencadian and Elyri settlers. Knows life under native law and the Witness Compact at first hand, and Nexara mostly from family stories: Nexaran cities, Houses and customs can surprise them. Affinity, if any, works as for any Starian.\n\nYour formative origin, not current citizenship or travel permission. Default bonuses: +1 Presence; +5 Diplomacy. Optional explicit adjustments: Starian — Xeon · PRE · Navigation => [Creator adjustment] Starian — Xeon / 2; Starian — Xeon · AWR · Diplomacy => [Creator adjustment] Starian — Xeon / 3; Starian — Xeon · AWR · Navigation => [Creator adjustment] Starian — Xeon / 4. Apply at most one before the opening floor check; never choose one for the player.",
-    "attributes": [
-      {
-        "attribute": "presence",
-        "modifier": 1
+    "id": "Starian — Xeon",
+    "components": {
+      "Trait": {
+        "name": "Starian — Xeon",
+        "description": "Born and raised in the five-House Starian colony on Xeon. You grew up in its shared city or one of its three towns under native charter, a Starian among Kharai, Rivani and Olyth neighbours, with Nexara a homeworld you knew from family stories until now.\n\nThis is your formative origin, not your current citizenship or travel permission. Colony-raised Starians have no House of their own: in Faction you take Colonist on Pilgrimage.\n\n📊 Default bonuses: +1 Presence; +5 Diplomacy.",
+        "traitNarrativeEffects": "Portrait: Starian raised on Xeon. Human-passing Starian biology per Race trait; practical colony dress. Carries themselves like someone at ease among other peoples and new to the homeworld.\n\nRaised in the five-House colony on Xeon (Castro, Genesis, Contair, Corsair and Volen; no Dravon), in the shared city or one of its three towns under native charter, beside Kharai, Rivani and Olyth hosts and Terran, Zencadian and Elyri settlers. Knows life under native law and the Witness Compact at first hand, and Nexara mostly from family stories: Nexaran cities, Houses and customs can surprise them. Affinity, if any, works as for any Starian.\n\nYour formative origin, not current citizenship or travel permission. Default bonuses: +1 Presence; +5 Diplomacy. Optional explicit adjustments: Starian — Xeon · PRE · Navigation => [Creator adjustment] Starian — Xeon / 2; Starian — Xeon · AWR · Diplomacy => [Creator adjustment] Starian — Xeon / 3; Starian — Xeon · AWR · Navigation => [Creator adjustment] Starian — Xeon / 4. Apply at most one before the opening floor check; never choose one for the player.",
+        "attributes": [
+          {
+            "attribute": "presence",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Diplomacy",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1797
       }
-    ],
-    "skills": [
-      {
-        "skill": "Diplomacy",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,25 +1,20 @@
 {
   "The Numbered Streets": {
-    "name": "The Numbered Streets",
-    "region": "The Numbered Streets",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 1,
-    "x": 17,
-    "y": -6,
-    "basicInfo": "Quilrath's eastern working district where streets meet at right angles and are known by numbers instead of names. Composite frontages, dark-toned and unbroken, with red command-lines dimmer than the inner city's. The grid was laid out for efficiency and has not been redesigned since. Residents here are industrial workers, maintenance crews, lower-grade administrators, and the families of people who were here before Dravon and have nowhere else to be. The district is orderly, functional, and forgotten by anyone who does not live in it.",
-    "hiddenInfo": "The street-numbering system was imposed by Nivarek during the first census after Dravon consolidated Quilrath, replacing the original neighbourhood names that residents still use among themselves. Street 14 is still called Ashwall Lane by everyone who lives on it, and the Dravon census clerk who processes that block's records has started using the old name without realising it. An Unbroken Accord contact operates from a repair shop on Street 22, running a document service that helps residents correct Standing Grade errors without going through the official appeals process.",
-    "areas": {
-      "Street 14 Block": {
-        "description": "A residential block on the street residents still call Ashwall Lane — dark composite frontage, recessed doorways, grated drainage channels running down the centre. The block is five storeys of identical units, each with a narrow balcony enclosed by the residents in mismatched materials for extra space. Ground-floor units have been converted to services: a laundry, a ration supplement shop, a repair counter. The street is quiet during shifts and crowded at changeover.",
-        "paths": [
-          "Street 22 Junction",
-          "The Shift Canteen",
-          "Drainage Works"
-        ],
+    "id": "The Numbered Streets",
+    "components": {
+      "Location": {
+        "name": "The Numbered Streets",
+        "region": "gTKLrPB1",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 1,
+        "x": 17,
+        "y": -6,
+        "basicInfo": "In Quilrath's eastern working district, streets meet at strict right angles and go by numbers instead of names. Dark-toned, unbroken composite frontages line the thoroughfares, marked with red command-lines that burn dimmer than those in the inner city. Laid out purely for efficiency, the grid has never been redesigned. Its residents are industrial workers, maintenance crews, lower-grade administrators, and the families of people who lived here before Dravon took hold and now have nowhere else to go. The district remains orderly, functional, and largely forgotten by anyone who does not live within its grid.",
+        "hiddenInfo": "Nivarek imposed the street-numbering system during the first census after Dravon consolidated Quilrath, stripping away the original neighborhood names that locals still use among themselves. Everyone living on Street 14 still calls it Ashwall Lane, and even the Dravon census clerk who processes that block's records has begun using the old name without realizing it. Meanwhile, an Unbroken Accord contact operates out of a repair shop on Street 22, quietly running a document service that helps residents correct Standing Grade errors without risking the official appeals process.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe52a900-13ac-44d6-ba4b-8575eeba8d24.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f92dfbb3-5794-4c68-b2be-537ed61707d9.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,96 +23,19 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Street 14 Block": true,
+          "Street 22 Junction": true,
+          "The Shift Canteen": true,
+          "Patrol Kiosk": true,
+          "Drainage Works": true
         }
       },
-      "Street 22 Junction": {
-        "description": "Where Streets 14 and 22 meet at a precise right angle, forming a small square where a public water point and a civic notice board stand. The junction is the district's informal centre — shift workers cross it four times a day, market runners set up on the corners at dawn, and children gather at the water point after school hours. A repair shop on the 22 corner has been open longer than the current numbering system, and its owner knows everyone.",
-        "paths": [
-          "Street 14 Block",
-          "The Shift Canteen",
-          "Patrol Kiosk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c0578d81-7308-4ab0-a7c3-8345cc6e5d71.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Shift Canteen": {
-        "description": "A workers' canteen at the end of Street 14, serving three shift changes a day from a kitchen that has not closed in years. The food is institutional but hot — grain bowls, protein cuts, a thick broth that varies by season and by what the cook could find. Tables are communal and the room is loud at changeover. Off-shift workers come here because their units are cold. An unofficial job board covers the wall by the door — maintenance postings, favour trades, shift swaps written on scraps.",
-        "paths": [
-          "Street 14 Block",
-          "Street 22 Junction"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7395f374-c167-4dd8-b3b8-97c30a82fd90.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Patrol Kiosk": {
-        "description": "A small Dravon patrol kiosk at the northern end of the Numbered Streets, staffed by two officers per shift who process document checks, movement queries, and standing complaints. The kiosk is a prefab unit with a counter window and a door that locks from inside. The officers assigned here are typically junior — a Numbered Streets posting is not a career step. They know the district, they know the residents by face, and they enforce by the book because the book is all they have.",
-        "paths": [
-          "Street 22 Junction"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a51f3749-0136-42d5-90cc-c577c446d6b8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Drainage Works": {
-        "description": "A below-street maintenance access where the district's drainage channels converge at a junction chamber. The chamber is large enough to stand in and smells of chemical treatment and damp composite. Maintenance crews access it through a grated hatch on Street 14. The drainage system runs under the entire Numbered Streets grid and connects, eventually, to the inner city's sealed utilities — a fact that unauthorized travellers have occasionally exploited. The most recent attempt ended at a locked grate that was not there last season.",
-        "paths": [
-          "Street 14 Block"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/85032620-b311-477e-be43-aa2366eb5a1f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 157
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ddc9a13-7818-431f-b9de-9840c23e884c.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

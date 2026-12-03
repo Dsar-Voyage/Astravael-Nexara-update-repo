@@ -1,0 +1,46 @@
+{
+  "music_fallen_release_zephyra_genesis": {
+    "id": "music_fallen_release_zephyra_genesis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "music_fallen_release_zephyra_genesis",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "music.fallen",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "music.fallen_by",
+            "operator": "equals",
+            "value": "zephyra_genesis"
+          },
+          {
+            "type": "npc-health-percent",
+            "npc": "Zephyra Genesis",
+            "operator": "greaterThan",
+            "value": 25
+          }
+        ],
+        "effects": [
+          {
+            "type": "music-track-clear"
+          },
+          {
+            "type": "write-boolean",
+            "key": "music.fallen",
+            "operator": "set",
+            "value": false
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 770
+      }
+    }
+  }
+}

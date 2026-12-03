@@ -1,29 +1,38 @@
 {
   "gate_restrict_vexorath_clearance": {
-    "name": "gate_restrict_vexorath_clearance",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Vexorath Gate District"
+    "id": "gate_restrict_vexorath_clearance",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gate_restrict_vexorath_clearance",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Vexorath Gate District"
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_genesis",
+            "operator": "lessThan",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "query": "The player is attempting to use the Lunar Gate at Vexorath Gate District but may face restriction from House Genesis"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Departing Vexorath through the gate requires security clearance. Genesis officers at the departure concourse check travel authorization — a baseline of standing with the citadel's military command is not optional."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "rep.house_genesis",
-        "operator": "lessThan",
-        "value": 10
-      },
-      {
-        "type": "story",
-        "query": "The player is attempting to use the Lunar Gate at Vexorath Gate District but may face restriction from House Genesis"
+      "Template": {},
+      "Order": {
+        "order": 406
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Departing Vexorath through the gate requires security clearance. Genesis officers at the departure concourse check travel authorization — a baseline of standing with the citadel's military command is not optional."
-      }
-    ]
+    }
   }
 }

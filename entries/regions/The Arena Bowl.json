@@ -1,33 +1,41 @@
 {
   "The Arena Bowl": {
-    "x": 6,
-    "y": -6,
-    "name": "The Arena Bowl",
-    "basicInfo": "[Lv 3-89 · Moderate] A bowl of worked stone below the cliff line holds the Arena, its rim ringed by the Gate Plazas where walkers funnel in from the tiers above. The Flight Lanes run as marked open sky over it, busy in both directions, with the Commerce Layer strung beneath them on suspended decking that flexes underfoot as crowds move across it. Caelthorn and Luxaryn quarters press in from either side, ordinary housing with balconies turned out of the wind, gust screens and stacked crates crowding the landings. Bronze-black trim, reinforced glass and moving banners everywhere. The bowl gathers sound and hands it back, so the Plazas stay loud whatever is happening below. Part of Korrvane.\n\nBetting odds move in ways nobody can account for; Caelthorn objections arrive at the Judges' Dais already drafted from Adherix Caelthorn's archive of superseded rules; Vorreth results keep breaking prediction models; medical clearances are occasionally optimistic and the Medic Gate sees the consequences. In Luxaryn Quarter, Salambor's withheld invitations are messages the whole city can read, and Didobara's serious ambition keeps being taken less seriously than the party around her. Alcandrus Genesis judges the ladder attempt; Everything comes due at the next weekly final.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Arena Bowl",
+    "components": {
+      "Region": {
+        "x": 6,
+        "y": -6,
+        "name": "The Arena Bowl",
+        "basicInfo": "[Lv 3-89 · Moderate] A bowl of worked stone below the cliff line holds the Arena, its rim ringed by the Gate Plazas where walkers funnel in from the tiers above. The Flight Lanes run as marked open sky over it, busy in both directions, with the Commerce Layer strung beneath them on suspended decking that flexes underfoot as crowds move across it. Caelthorn and Luxaryn quarters press in from either side, ordinary housing with balconies turned out of the wind, gust screens and stacked crates crowding the landings. Bronze-black trim, reinforced glass and moving banners everywhere. The bowl gathers sound and hands it back, so the Plazas stay loud whatever is happening below. Part of Korrvane.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b6b26cb-00e9-48c4-a9b8-19e299a1bc73.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10ada575-cd9d-4b19-9c11-67fcb5f0c166.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 89
+        },
+        "factions": [
+          "House Genesis",
+          "House Caelthorn",
+          "House Luxaryn",
+          "House Castro"
+        ],
+        "hiddenInfo": "The Arena runs on a weekly cycle that never fully stops, and under it sit the pressures worth discovering. Betting odds move in ways nobody can account for; Caelthorn objections arrive at the Judges' Dais already drafted from Adherix Caelthorn's archive of superseded rules; Vorreth results keep breaking prediction models; medical clearances are occasionally optimistic and the Medic Gate sees the consequences. Sophavel Caelthorn's quiet connection with Vaelris Orvantis crosses a line his family would not sanction, and the argument in The Ascent over whether Caelthorn should stay tournament-eligible is not idle. In Luxaryn Quarter, Salambor's withheld invitations are messages the whole city can read, and Didobara's serious ambition keeps being taken less seriously than the party around her. Alcandrus Genesis judges the ladder attempt; Everything comes due at the next weekly final.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 88
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 89
-    },
-    "factions": [
-      "House Genesis",
-      "House Caelthorn",
-      "House Luxaryn",
-      "House Castro"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

@@ -1,30 +1,38 @@
 {
   "Civic Systems Level": {
-    "x": 15,
-    "y": -3,
-    "name": "Civic Systems Level",
-    "basicInfo": "[Lv 4-23 · Low] Density is the whole character of this ground: frames set shoulder to shoulder, walkways threaded between them at three or four working levels, cobalt guidance lines everywhere underfoot. The Vexorath Exchange opens onto the widest of the decks, and the Civic Systems Quarter around it runs maintenance in the open, panels swung back and components resetting themselves. Lighting stays low and even. The decks are curved composite with repair channels visible along their edges, and delivery drones crossing overhead break their lines around anyone standing to talk. Landing space is allotted rather than found, and every approach lane is marked. Part of Vexorath.\n\nTwo live problems sit in the Civic Systems Quarter. The Privacy Challenge hearing is scheduled; the venue for the explanation is not.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Civic Systems Level",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -3,
+        "name": "Civic Systems Level",
+        "basicInfo": "[Lv 4-23 · Low] Density is the whole character of this ground: frames set shoulder to shoulder, walkways threaded between them at three or four working levels, cobalt guidance lines everywhere underfoot. The Vexorath Exchange opens onto the widest of the decks, and the Civic Systems Quarter around it runs maintenance in the open, panels swung back and components resetting themselves. Lighting stays low and even. The decks are curved composite with repair channels visible along their edges, and delivery drones crossing overhead break their lines around anyone standing to talk. Landing space is allotted rather than found, and every approach lane is marked. Part of Vexorath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6173600b-3d05-4bf9-9996-f3d6c94738da.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/96cd6a98-7294-4a60-82e5-287bfca65d41.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 4,
+          "max": 23
+        },
+        "factions": [
+          "House Contair"
+        ],
+        "hiddenInfo": "Two live problems sit in the Civic Systems Quarter. Maelis Contair has found that residents have been quietly working around a system rather than reporting it, a complaint pattern that never arrived because people solved it themselves. Sharper: Vexorath records systems rather than private lives, but connected systems reveal behaviour indirectly, and a resident who found that infrastructure monitoring recorded more than intended has brought it to the Privacy Challenge Chamber, where it stays an ongoing tension. Technical authority must explain restrictions once an emergency ends, but no venue for that duty has ever been assigned. The Privacy Challenge hearing is scheduled; the venue for the explanation is not.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 50
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 4,
-      "max": 23
-    },
-    "factions": [
-      "House Contair"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

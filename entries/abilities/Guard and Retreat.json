@@ -1,24 +1,33 @@
 {
   "Guard and Retreat": {
-    "name": "Guard and Retreat",
-    "description": "Keep one attacker off you with your familiar blade held in guard while backing towards an exit you have chosen.\n\nThis is defence and distance with a blade actually in hand, against one attacker who respects the edge. It makes no strike, gives no ground advantage back, and does nothing against a firearm or a second attacker coming from the side. It ends at the exit or when your back meets something you did not plan for.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Guard and Retreat",
+    "components": {
+      "Ability": {
+        "name": "Guard and Retreat",
+        "description": "Keep one attacker off you with your familiar blade held in guard while backing towards an exit you have chosen.\n\nThis is defence and distance with a blade actually in hand, against one attacker who respects the edge. It makes no strike, gives no ground advantage back, and does nothing against a firearm or a second attacker coming from the side. It ends at the exit or when your back meets something you did not plan for.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Common blade fundamentals",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Common blade fundamentals",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 568
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Digital Sovereignty": {
-    "name": "Digital Sovereignty",
-    "description": "Command local digital infrastructure with the authority of complete technical mastery. Every system in operational range responds to deliberate, skilled intervention. The expertise is real but not magical—hostile security, hardware limits, and unfamiliar architectures still apply.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Zencadian",
-        "amount": 1
+    "id": "Digital Sovereignty",
+    "components": {
+      "Ability": {
+        "name": "Digital Sovereignty",
+        "description": "Command local digital infrastructure with the authority of complete technical mastery. Every system in operational range responds to deliberate, skilled intervention. The expertise is real but not magical—hostile security, hardware limits, and unfamiliar architectures still apply.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Zencadian",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Networking",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Electronics",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Networking",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Electronics",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 197
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

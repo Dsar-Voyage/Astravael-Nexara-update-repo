@@ -1,26 +1,20 @@
 {
   "The Crucible Yard": {
-    "name": "The Crucible Yard",
-    "region": "The Forgelight",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Crucible Yard is Ignivex's training and discipline ground — not a tournament arena but a survival school, with floors and rings held at deliberately punishing temperatures. What is taught here is pain tolerance, hand-to-hand offense, breath control and restraint, all of it at once. The Yard is a working ground rather than a built showpiece: open floors, marked rings, sealed chambers and plain halls in basalt-black stone, with copper-bronze fittings and ember-line markings at the boundaries that matter. The heat is engineered and held high on purpose, fed from the same geothermal supply that runs the rest of the city, and the air above the working surfaces moves visibly. Sessions run in rotations from early morning, instructors calling corrections across the floor, students queueing at the water points, attendants pulling the ones who have stopped answering properly. A local tolerance for heat is not an affinity, and nobody on this ground confuses the two. Outsiders may watch from the edges with permission and are not invited onto the floors, because the conditioning temperatures that make the training work would make an unadapted visitor a casualty. Maeryn Volen instructs, and her standard is control rather than power.",
-    "hiddenInfo": "Korrvane trains people to win a match; the Crucible Yard trains people to keep moving after they have already been hit, because Ignivex expects to be attacked. That difference shows in who struggles here. Kaivor Volen's raw surges outrun his control, and the Restraint Trials exist precisely for students like him — Maeryn has little patience for anyone who confuses anger with strength, and she will fail a trainee for winning badly. Tessan Caldris trains alongside the Volen students, admires Oryn and wants to prove himself, which is its own hazard in a place where the instructors are watching for exactly that impulse. Trainees who overrun the heat end up at the Cooling Steps to recover; that is a routine functional relationship, not a scandal, though some students treat needing it as a defeat. The First Flame Ground is the ceremonial ground for the coming-of-age rite, and the rite tests the same qualities the Yard drills daily: controlled power, discipline, restraint.",
-    "areas": {
-      "The Heat Floor": {
-        "description": "The Yard's main working floor, a broad surface held at conditioning temperatures that outsiders cannot stand for long. Drills run across it in rotating groups from dawn. The surface is laid in dark heat-rated stone, marked out in ember lines for drill spacing and worn shiny along the routes the rotations take. Water points stand at the edges and are used constantly. Instructors work the floor rather than watch it, moving between groups, correcting a stance with a hand and a short word, pulling anyone whose colour or gait has changed. The air above it shimmers visibly, and instructors judge a trainee's state by their breathing long before the trainee is willing to admit anything is wrong.",
-        "paths": [
-          "Maeryn’s Instruction Ring",
-          "The Breath Chambers",
-          "The Duel Rings",
-          "The First Flame Ground",
-          "The Pain Line",
-          "The Restraint Trials"
-        ],
+    "id": "The Crucible Yard",
+    "components": {
+      "Location": {
+        "name": "The Crucible Yard",
+        "region": "The Forgelight",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Crucible Yard is Ignivex's training and discipline ground — not a tournament arena but a survival school, with floors and rings held at deliberately punishing temperatures. What is taught here is pain tolerance, hand-to-hand offense, breath control and restraint, all of it at once. The Yard is a working ground rather than a built showpiece: open floors, marked rings, sealed chambers and plain halls in basalt-black stone, with copper-bronze fittings and ember-line markings at the boundaries that matter. The heat is engineered and held high on purpose, fed from the same geothermal supply that runs the rest of the city, and the air above the working surfaces moves visibly. Sessions run in rotations from early morning, instructors calling corrections across the floor, students queueing at the water points, attendants pulling the ones who have stopped answering properly. A local tolerance for heat is not an affinity, and nobody on this ground confuses the two. Outsiders may watch from the edges with permission and are not invited onto the floors, because the conditioning temperatures that make the training work would make an unadapted visitor a casualty. Maeryn Volen instructs, and her standard is control rather than power.",
+        "hiddenInfo": "Korrvane trains people to win a match; the Crucible Yard trains people to keep moving after they have already been hit, because Ignivex expects to be attacked. That difference shows in who struggles here. Kaivor Volen's raw surges outrun his control, and the Restraint Trials exist precisely for students like him — Maeryn has little patience for anyone who confuses anger with strength, and she will fail a trainee for winning badly. Tessan Caldris trains alongside the Volen students, admires Oryn and wants to prove himself, which is its own hazard in a place where the instructors are watching for exactly that impulse. Trainees who overrun the heat end up at the Cooling Steps to recover; that is a routine functional relationship, not a scandal, though some students treat needing it as a defeat. The First Flame Ground is the ceremonial ground for the coming-of-age rite, and the rite tests the same qualities the Yard drills daily: controlled power, discipline, restraint.",
+        "x": -183,
+        "y": -112,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d9f3d680-5b04-4a29-a6ab-48393ea4e6fd.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4229986-5b93-47e7-aae6-4d1d6ba4eb2a.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -29,177 +23,23 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Heat Floor": true,
+          "The Breath Chambers": true,
+          "The Pain Line": true,
+          "Maeryn’s Instruction Ring": true,
+          "The Duel Rings": true,
+          "The First Flame Ground": true,
+          "The Restraint Trials": true,
+          "Student Quarters": true,
+          "The Instructors’ Hall": true
         }
       },
-      "The Breath Chambers": {
-        "description": "Sealed chambers where breath control is trained under regulated heat and thin, dry air. Students learn to pace lungs that want to panic, one session at a time. Each chamber is small and dark-walled, lined with plain benching, its heat and air regulated from a panel outside where an instructor watches the session through a narrow port. Students enter in small groups and leave in the same order. Sessions are ended from outside rather than from within, which is the part trainees find hardest to accept and the part they are told is not open to argument. The doors are heavy and the silence inside is total, which is why several trainees find these rooms harder than the Heat Floor despite nobody hitting them.",
-        "paths": [
-          "Student Quarters",
-          "The Heat Floor",
-          "The Pain Line"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/76446bc9-140c-45fc-895f-4ec900bf0d23.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Pain Line": {
-        "description": "A marked run of graded surfaces where pain tolerance is trained deliberately and in measured increments. Trainees cross it, stop, and cross it again. The run is a line of graded surfaces set into the floor, each harder to cross than the last, bounded in ember marking and worked in materials that hold their heat evenly. Instructors stand along it and ask questions, a name, a count, an instruction, listening for whether the answers still come back clean. Students who stop are walked off, treated, and put back on the first grade the following day. Nobody pretends it is pleasant; the instructors' only interest is whether a student can still think clearly and act at the far end of it.",
-        "paths": [
-          "The Breath Chambers",
-          "The Heat Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f95f627-4768-486b-9de9-59508e9818a7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Maeryn’s Instruction Ring": {
-        "description": "Maeryn Volen's own ring, smaller and harder-floored than the duel rings, where she takes students one and two at a time. Her corrections are short and physical. The ring is small enough that there is nowhere to retreat to, floored harder than the duel rings and bare of anything decorative. Maeryn works from inside it rather than from the edge, and the students waiting their turn stand close enough to hear every correction she gives. Her own expression of fire is precision, heat held exactly where she puts it, and she treats that as a standard to teach toward rather than a thing to display. A trainee who lands a wild, furious hit here is stopped immediately and made to repeat it slowly, because control is the only thing she grades.",
-        "paths": [
-          "The Heat Floor",
-          "The Instructors’ Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1da0846-4930-42bb-a7e8-cc0d5adcf788.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Duel Rings": {
-        "description": "A row of controlled sparring rings with reinforced boundaries and raised edges, used for supervised duels between trainees. Matches are stopped early and often. The rings sit in a row with raised reinforced edges and floors that run hot, each overseen by an instructor who stops bouts on breath and stance rather than on damage. Trainees queue along the boundary and call the next pairing among themselves. Argument about a stopped match is permitted, loudly, and changes the ruling almost never. The rings run hot enough that a bout ending on the floor ends fast, which teaches footwork more efficiently than any lecture does.",
-        "paths": [
-          "The First Flame Ground",
-          "The Heat Floor",
-          "The Restraint Trials"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b6140506-4c91-4b5f-96aa-38c1b0a90410.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The First Flame Ground": {
-        "description": "The Yard's ceremonial ground for the First Flame coming-of-age rite, kept clear and unused between ceremonies. It tests controlled power, discipline and restraint — the qualities drilled everywhere else in this district. The ground is kept swept and empty between ceremonies, a plain marked circle with a low surround where families stand, and nothing about it is dressed for the occasion. Preparation is practical: the surface checked, the surround cleared, the order of candidates set. A candidate who produces something spectacular without holding it is understood by everyone present to have failed. Families ring the ground on the day, and the silence before a candidate begins is the loudest thing in the Yard.",
-        "paths": [
-          "The Duel Rings",
-          "The Heat Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f422cdd5-cdea-42da-9af2-35603340f68b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Restraint Trials": {
-        "description": "Purpose-built trials where trainees are pressured, provoked and measured on what they do not do. Stopping short, pulling a strike and standing down all score. The trial spaces are enclosed and deliberately awkward, with instructors and senior students running provocation in relays, insults, feints, interruptions, unfair calls, while the trainee under test is scored on what they hold back. Sessions are short and repeated often. What is recorded is stops, pulled strikes and stand-downs, and a trainee's file here counts toward readiness as much as anything on the Heat Floor. Students who have spent years being praised for aggression find this the most humiliating ground in the city, which is exactly the intent behind it.",
-        "paths": [
-          "The Duel Rings",
-          "The Heat Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d2ea5c1-386d-4513-a825-8f2d1ea88be1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Student Quarters": {
-        "description": "Plain shared lodging for trainees, with cooled sleeping alcoves, equipment lockers and a communal wash line. Injuries, rivalries and homesickness all come back here at the end of the day. The quarters are plain and close-packed: alcoves cooled just enough for sleep, lockers scratched with the marks of everyone who has used them, and a wash line where gear is scrubbed of ash and blood in the same bucket. Students eat communally and cook almost nothing. Visitors are family or nobody, and the day's injuries are compared across the alcoves with more pride than sense. The walls are thin enough that a student crying after a bad session is heard, and the Yard's unwritten rule is that nobody mentions it.",
-        "paths": [
-          "The Breath Chambers",
-          "The Instructors’ Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c3b54fd7-4d1a-440f-bd80-65a99ade3ebc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Instructors’ Hall": {
-        "description": "The instructors' working hall, where training rotations are set, trainee records kept and arguments about a student's readiness settled among themselves. Bronze-framed boards track each cohort. The hall is a working room with a long table, bronze-framed boards down one wall and a heat source at the centre that gets used for meals as much as for anything else. Rotations, injuries, ceremonies and equipment are all settled here in the same conversation. Instructors disagree openly about students, and the disagreement is usually over whether a trainee is dangerous to others or only to themselves. Instructors eat here between sessions, and a name spoken twice in one week over that table usually means someone is about to be pulled from the floor.",
-        "paths": [
-          "Maeryn’s Instruction Ring",
-          "Student Quarters"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/50a902b3-edaf-4859-b71d-05f55cd66309.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 19
       }
-    },
-    "x": -183,
-    "y": -112,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1568dd8-02ec-434c-8a76-a2f4f239b1e4.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

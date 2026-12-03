@@ -1,0 +1,46 @@
+{
+  "music_fallen_release_seris_contair": {
+    "id": "music_fallen_release_seris_contair",
+    "components": {
+      "TriggerDefinition": {
+        "name": "music_fallen_release_seris_contair",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "music.fallen",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "music.fallen_by",
+            "operator": "equals",
+            "value": "seris_contair"
+          },
+          {
+            "type": "npc-health-percent",
+            "npc": "Seris Contair",
+            "operator": "greaterThan",
+            "value": 25
+          }
+        ],
+        "effects": [
+          {
+            "type": "music-track-clear"
+          },
+          {
+            "type": "write-boolean",
+            "key": "music.fallen",
+            "operator": "set",
+            "value": false
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 768
+      }
+    }
+  }
+}

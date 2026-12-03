@@ -1,24 +1,33 @@
 {
   "Cognitive Mastery": {
-    "name": "Cognitive Mastery",
-    "description": "Maintain multiple independent cognitive threads and conceptual connections simultaneously at a level that allows real-time analysis of complex systems, parallel problem-solving, and accelerated learning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Cognitive partitioning and conceptual links",
-        "amount": 1
+    "id": "Cognitive Mastery",
+    "components": {
+      "Ability": {
+        "name": "Cognitive Mastery",
+        "description": "Maintain multiple independent cognitive threads and conceptual connections simultaneously at a level that allows real-time analysis of complex systems, parallel problem-solving, and accelerated learning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Cognitive partitioning and conceptual links",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 232
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

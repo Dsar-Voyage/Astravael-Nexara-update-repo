@@ -1,41 +1,50 @@
 {
   "festival_open_circle_gathering_r1": {
-    "name": "festival_open_circle_gathering_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "festival_open_circle_gathering_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "festival_open_circle_gathering_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player notices an open assembly of the Open Circle on Circle Isle in Helvyra — demonstrations of learned magic, certifications, students and visiting practitioners gathering"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.helvyra",
+            "operator": "greaterThanOrEqual",
+            "value": 5
+          },
+          {
+            "type": "read-number",
+            "key": "rep.open_circle",
+            "operator": "greaterThanOrEqual",
+            "value": 5
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The Open Circle's open assembly on Circle Isle: Nexara's home of learned magic opens its Lecture Rings to anyone willing to come across the bridges or the ferry. Certifications are conferred, students demonstrate workings paid for in their own Vitality, cargo-seal and route-charm piecework is shown beside serious inscription, the Corsair Magic Branch attends, and the Academy's people come to compare. It is a school's public day, not a diplomatic body: the Circle mediates nothing and rules nothing, and most Helvyrans watch with curiosity rather than reverence."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-location'})||'');if(_rg!=='The Open Circle'){skip=true;}"
       },
-      {
-        "type": "story",
-        "query": "The player notices an open assembly of the Open Circle on Circle Isle in Helvyra — demonstrations of learned magic, certifications, students and visiting practitioners gathering"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "city.helvyra",
-        "operator": "greaterThanOrEqual",
-        "value": 5
-      },
-      {
-        "type": "read-number",
-        "key": "rep.open_circle",
-        "operator": "greaterThanOrEqual",
-        "value": 5
+      "Template": {},
+      "Order": {
+        "order": 507
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The Open Circle's open assembly on Circle Isle: Nexara's home of learned magic opens its Lecture Rings to anyone willing to come across the bridges or the ferry. Certifications are conferred, students demonstrate workings paid for in their own Vitality, cargo-seal and route-charm piecework is shown beside serious inscription, the Corsair Magic Branch attends, and the Academy's people come to compare. It is a school's public day, not a diplomatic body: the Circle mediates nothing and rules nothing, and most Helvyrans watch with curiosity rather than reverence."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-location'})||'');if(_rg!=='The Open Circle'){skip=true;}"
+    }
   }
 }

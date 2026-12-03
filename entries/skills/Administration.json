@@ -1,9 +1,18 @@
 {
   "Administration": {
-    "name": "Administration",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: organising schedules, procedures and paperwork within actual institutional authority, including rosters, filing, permits and meeting records. Not: reconciling money, which is Accounting. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Administration",
+    "components": {
+      "Skill": {
+        "name": "Administration",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: organising schedules, procedures and paperwork within actual institutional authority, including rosters, filing, permits and meeting records. Not: reconciling money, which is Accounting. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 125
+      }
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Clinical Weave": {
-    "name": "Clinical Weave",
-    "description": "Slip an attack with minimal movement while staying calm enough to keep working. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Myralis / Meravil evasive weave",
-        "amount": 1
+    "id": "Clinical Weave",
+    "components": {
+      "Ability": {
+        "name": "Clinical Weave",
+        "description": "Slip an attack with minimal movement while staying calm enough to keep working. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Myralis / Meravil evasive weave",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "First Aid",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "First Aid",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 756
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

@@ -1,47 +1,56 @@
 {
   "npc_gate_sevran_castro": {
-    "name": "npc_gate_sevran_castro",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Castro Citadel"
+    "id": "npc_gate_sevran_castro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_sevran_castro",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Castro Citadel"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_sevran_castro",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.solvraxis",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at Castro Citadel where they could plausibly encounter Sevran Castro — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Sevran Castro",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Sevran Castro of House Castro. Introduce them properly: appearance, manner, what makes them distinctive. Sevran Castro treats the player as a stranger who has earned enough standing in Solvraxis to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_sevran_castro",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_sevran_castro",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.solvraxis",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at Castro Citadel where they could plausibly encounter Sevran Castro — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 227
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Sevran Castro",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Sevran Castro of House Castro. Introduce them properly: appearance, manner, what makes them distinctive. Sevran Castro treats the player as a stranger who has earned enough standing in Solvraxis to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_sevran_castro",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

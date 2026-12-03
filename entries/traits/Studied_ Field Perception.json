@@ -1,33 +1,42 @@
 {
   "Studied: Field Perception": {
-    "name": "Studied: Field Perception",
-    "description": "Prior study of sensing magical fields, energy flows, and arcane activity in the surrounding environment through trained awareness.\n\nUseful for detecting enchantments, finding magical sources, avoiding arcane hazards, and reading the magical landscape. Grants Field Perception +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Field Perception before the story begins — prior training in sensing magical fields, energy flows, and arcane activity in the surrounding environment through trained awareness. The +15 Field Perception bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Field Perception",
-        "modifier": 15
+    "id": "Studied: Field Perception",
+    "components": {
+      "Trait": {
+        "name": "Studied: Field Perception",
+        "description": "Prior study of sensing magical fields, energy flows, and arcane activity in the surrounding environment through trained awareness.\n\nUseful for detecting enchantments, finding magical sources, avoiding arcane hazards, and reading the magical landscape. Grants Field Perception +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Field Perception before the story begins — prior training in sensing magical fields, energy flows, and arcane activity in the surrounding environment through trained awareness. The +15 Field Perception bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Field Perception",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Illumination and signals",
+          "Elemental workings — selected thermal track",
+          "Directed force",
+          "Wards and protection",
+          "Binding and containment",
+          "Detection and inspection",
+          "Preservation and conditioning",
+          "Healing and stabilization",
+          "Route marks and movement assistance",
+          "Authentication and working upkeep"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1365
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Illumination and signals",
-      "Elemental workings — selected thermal track",
-      "Directed force",
-      "Wards and protection",
-      "Binding and containment",
-      "Detection and inspection",
-      "Preservation and conditioning",
-      "Healing and stabilization",
-      "Route marks and movement assistance",
-      "Authentication and working upkeep"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

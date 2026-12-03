@@ -1,49 +1,58 @@
 {
   "quest_unlock_helvyra_the_actual_handoff": {
-    "name": "quest_unlock_helvyra_the_actual_handoff",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "known-entity",
-        "entity": "House Contair",
-        "operator": "equals",
-        "value": true
+    "id": "quest_unlock_helvyra_the_actual_handoff",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_helvyra_the_actual_handoff",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "known-entity",
+            "entity": "House Contair",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "city.helvyra",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "quest-status",
+            "questId": "Helvyra — A Run on the Skyhooks",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Grand Waypoint"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At The Grand Waypoint, someone who actually works at The Grand Waypoint can offer this work during a direct conversation: Complete the agreed handoff and obtain acknowledgment from its actual recipient. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Helvyra — A Run on the Skyhooks"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.helvyra_the_actual_handoff",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.helvyra_the_actual_handoff'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.helvyra_the_actual_handoff'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.helvyra_the_actual_handoff',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.helvyra",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "quest-status",
-        "questId": "Helvyra — A Run on the Skyhooks",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Grand Waypoint"
+      "Template": {},
+      "Order": {
+        "order": 259
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At The Grand Waypoint, someone who actually works at The Grand Waypoint can offer this work during a direct conversation: Complete the agreed handoff and obtain acknowledgment from its actual recipient. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Helvyra — A Run on the Skyhooks"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.helvyra_the_actual_handoff",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.helvyra_the_actual_handoff'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.helvyra_the_actual_handoff'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.helvyra_the_actual_handoff',operator:'set',value:_d});}}}"
+    }
   }
 }

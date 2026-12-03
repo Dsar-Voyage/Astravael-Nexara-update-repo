@@ -1,24 +1,33 @@
 {
   "Safe Abort": {
-    "name": "Safe Abort",
-    "description": "Collapse an active working of your own, or one you can touch and read with its maker's consent, releasing its held Vitality without backlash.\n\nThe new outcome is an abort with no injury. Not a dispel of hostile workings, not a refund of what was already paid; only what is still held is released. One working, in contact.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Safe Abort",
+    "components": {
+      "Ability": {
+        "name": "Safe Abort",
+        "description": "Collapse an active working of your own, or one you can touch and read with its maker's consent, releasing its held Vitality without backlash.\n\nThe new outcome is an abort with no injury. Not a dispel of hostile workings, not a refund of what was already paid; only what is still held is released. One working, in contact.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Working Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Working Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 636
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

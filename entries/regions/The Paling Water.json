@@ -1,28 +1,36 @@
 {
   "The Paling Water": {
-    "x": 10,
-    "y": -2,
-    "name": "The Paling Water",
-    "basicInfo": "[Transit · Moderate] Southward the water begins to pale toward the bright shallow tone of the Radiant Strait, while in this frame it still holds the deeper open blue of the outer sea. The change of tone along the southern edge is gradual, a lightening through several shades rather than a boundary. Swell is low and regular and the wind light. Cloud amounts to a few scattered pieces. Light reaches well into the deeper water without finding anything to return from, while over the paler ground southward it comes back sooner and brighter. This is the approach rather than the crossing proper, and fliers bound for the strait pick up their line somewhere in it.\n\nOver The Paling Water the wind is the only fixed thing, and it changes. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Paling Water",
+    "components": {
+      "Region": {
+        "x": 10,
+        "y": -2,
+        "name": "The Paling Water",
+        "basicInfo": "[Transit · Moderate] Southward the water begins to pale toward the bright shallow tone of the Radiant Strait, while in this frame it still holds the deeper open blue of the outer sea. The change of tone along the southern edge is gradual, a lightening through several shades rather than a boundary. Swell is low and regular and the wind light. Cloud amounts to a few scattered pieces. Light reaches well into the deeper water without finding anything to return from, while over the paler ground southward it comes back sooner and brighter. This is the approach rather than the crossing proper, and fliers bound for the strait pick up their line somewhere in it.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/efc5259f-d239-43e5-a3d7-507bb8ffa36c.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1b032114-6552-46a8-9b42-855acf906dca.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Over The Paling Water the wind is the only fixed thing, and it changes. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 29
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

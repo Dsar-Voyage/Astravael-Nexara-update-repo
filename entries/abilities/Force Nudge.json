@@ -1,30 +1,39 @@
 {
   "Force Nudge": {
-    "name": "Force Nudge",
-    "description": "Apply a learned directed push to a visible loose target for handling or disruption.\n\nRequires channeling. Actual mass/resistance and access matter. Sustained force pays greater vitality strain; no unrestricted telekinesis, internal-organ attack or Radiant Lance power.\n\nLearned external magic: preserve field dependence, actual prior instruction, method, materials and Vitality costs. Prepared work pays its making cost when made; do not charge that debt twice at invocation. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Directed force",
-        "amount": 1
+    "id": "Force Nudge",
+    "components": {
+      "Ability": {
+        "name": "Force Nudge",
+        "description": "Apply a learned directed push to a visible loose target for handling or disruption.\n\nRequires channeling. Actual mass/resistance and access matter. Sustained force pays greater vitality strain; no unrestricted telekinesis, internal-organ attack or Radiant Lance power.\n\nLearned external magic: preserve field dependence, actual prior instruction, method, materials and Vitality costs. Prepared work pays its making cost when made; do not charge that debt twice at invocation. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Directed force",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Forcecraft",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Forcecraft",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 18
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

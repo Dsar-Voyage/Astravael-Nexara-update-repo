@@ -1,29 +1,38 @@
 {
   "Adaptive Engagement": {
-    "name": "Adaptive Engagement",
-    "description": "🎯 Adjusting tactics mid-fight. +5 Tactics, +5 Acrobatics.",
-    "traitNarrativeEffects": "Ability to abandon a failing approach and switch to a better one without losing momentum.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Tactics",
-        "modifier": 5
+    "id": "Adaptive Engagement",
+    "components": {
+      "Trait": {
+        "name": "Adaptive Engagement",
+        "description": "🎯 Adjusting tactics mid-fight. +5 Tactics, +5 Acrobatics.",
+        "traitNarrativeEffects": "Ability to abandon a failing approach and switch to a better one without losing momentum.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Tactics",
+            "modifier": 5
+          },
+          {
+            "skill": "Acrobatics",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "skill": "Acrobatics",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1710
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 20
-      }
-    ]
+    }
   }
 }

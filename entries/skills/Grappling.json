@@ -1,9 +1,18 @@
 {
   "Grappling": {
-    "name": "Grappling",
-    "attribute": "strength",
-    "type": "combat",
-    "description": "Covers: controlling an opponent through holds, throws and leverage subject to their actual resistance, including takedowns, pins, joint control and escapes from holds. Not: blows, which is Striking. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Grappling",
+    "components": {
+      "Skill": {
+        "name": "Grappling",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Covers: controlling an opponent through holds, throws and leverage subject to their actual resistance, including takedowns, pins, joint control and escapes from holds. Not: blows, which is Striking. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 144
+      }
+    }
   }
 }

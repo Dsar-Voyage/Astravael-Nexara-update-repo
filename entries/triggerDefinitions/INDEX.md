@@ -1,4 +1,4 @@
-# triggerDefinitions: 812 entries (10.23)
+# triggerDefinitions: 896 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -131,6 +131,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | city_transit_settle | `city_transit_settle` | [city_transit_settle.json](<city_transit_settle.json>) |
 | city_transit_solvraxis | `city_transit_solvraxis` | [city_transit_solvraxis.json](<city_transit_solvraxis.json>) |
 | city_transit_vexorath | `city_transit_vexorath` | [city_transit_vexorath.json](<city_transit_vexorath.json>) |
+| companion_downed_failsafe | `companion_downed_failsafe` | [companion_downed_failsafe.json](<companion_downed_failsafe.json>) |
 | companion_stabilized_after_care | `companion_stabilized_after_care` | [companion_stabilized_after_care.json](<companion_stabilized_after_care.json>) |
 | compound_academy_republic_sync | `compound_academy_republic_sync` | [compound_academy_republic_sync.json](<compound_academy_republic_sync.json>) |
 | compound_frontier_solidarity | `compound_frontier_solidarity` | [compound_frontier_solidarity.json](<compound_frontier_solidarity.json>) |
@@ -211,6 +212,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | event_release_helvyra_first_barge_refusal | `event_release_helvyra_first_barge_refusal` | [event_release_helvyra_first_barge_refusal.json](<event_release_helvyra_first_barge_refusal.json>) |
 | event_release_helvyra_forged_seal | `event_release_helvyra_forged_seal` | [event_release_helvyra_forged_seal.json](<event_release_helvyra_forged_seal.json>) |
 | event_release_helvyra_gate_failure | `event_release_helvyra_gate_failure` | [event_release_helvyra_gate_failure.json](<event_release_helvyra_gate_failure.json>) |
+| event_release_helvyra_great_reckoning | `event_release_helvyra_great_reckoning` | [event_release_helvyra_great_reckoning.json](<event_release_helvyra_great_reckoning.json>) |
 | event_release_ignivex_boundary_probe | `event_release_ignivex_boundary_probe` | [event_release_ignivex_boundary_probe.json](<event_release_ignivex_boundary_probe.json>) |
 | event_release_ignivex_hearth_refusal | `event_release_ignivex_hearth_refusal` | [event_release_ignivex_hearth_refusal.json](<event_release_ignivex_hearth_refusal.json>) |
 | event_release_ignivex_kiln_flame_dance | `event_release_ignivex_kiln_flame_dance` | [event_release_ignivex_kiln_flame_dance.json](<event_release_ignivex_kiln_flame_dance.json>) |
@@ -246,6 +248,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | event_start_helvyra_first_barge_refusal | `event_start_helvyra_first_barge_refusal` | [event_start_helvyra_first_barge_refusal.json](<event_start_helvyra_first_barge_refusal.json>) |
 | event_start_helvyra_forged_seal | `event_start_helvyra_forged_seal` | [event_start_helvyra_forged_seal.json](<event_start_helvyra_forged_seal.json>) |
 | event_start_helvyra_gate_failure | `event_start_helvyra_gate_failure` | [event_start_helvyra_gate_failure.json](<event_start_helvyra_gate_failure.json>) |
+| event_start_helvyra_great_reckoning | `event_start_helvyra_great_reckoning` | [event_start_helvyra_great_reckoning.json](<event_start_helvyra_great_reckoning.json>) |
 | event_start_ignivex_boundary_probe | `event_start_ignivex_boundary_probe` | [event_start_ignivex_boundary_probe.json](<event_start_ignivex_boundary_probe.json>) |
 | event_start_ignivex_hearth_refusal | `event_start_ignivex_hearth_refusal` | [event_start_ignivex_hearth_refusal.json](<event_start_ignivex_hearth_refusal.json>) |
 | event_start_ignivex_kiln_flame_dance | `event_start_ignivex_kiln_flame_dance` | [event_start_ignivex_kiln_flame_dance.json](<event_start_ignivex_kiln_flame_dance.json>) |
@@ -354,6 +357,25 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | milestone_jobs_10 | `milestone_jobs_10` | [milestone_jobs_10.json](<milestone_jobs_10.json>) |
 | milestone_jobs_25 | `milestone_jobs_25` | [milestone_jobs_25.json](<milestone_jobs_25.json>) |
 | milestone_jobs_3 | `milestone_jobs_3` | [milestone_jobs_3.json](<milestone_jobs_3.json>) |
+| music_fallen_nina_castro | `music_fallen_nina_castro` | [music_fallen_nina_castro.json](<music_fallen_nina_castro.json>) |
+| music_fallen_release_nina_castro | `music_fallen_release_nina_castro` | [music_fallen_release_nina_castro.json](<music_fallen_release_nina_castro.json>) |
+| music_fallen_release_seris_contair | `music_fallen_release_seris_contair` | [music_fallen_release_seris_contair.json](<music_fallen_release_seris_contair.json>) |
+| music_fallen_release_zephyra_genesis | `music_fallen_release_zephyra_genesis` | [music_fallen_release_zephyra_genesis.json](<music_fallen_release_zephyra_genesis.json>) |
+| music_fallen_seris_contair | `music_fallen_seris_contair` | [music_fallen_seris_contair.json](<music_fallen_seris_contair.json>) |
+| music_fallen_zephyra_genesis | `music_fallen_zephyra_genesis` | [music_fallen_zephyra_genesis.json](<music_fallen_zephyra_genesis.json>) |
+| Nexara Combat: bout referee | `Nexara Combat: bout referee` | [Nexara Combat_ bout referee.json](<Nexara Combat_ bout referee.json>) |
+| Nexara Combat: care receipt | `Nexara Combat: care receipt` | [Nexara Combat_ care receipt.json](<Nexara Combat_ care receipt.json>) |
+| Nexara Combat: closed spar | `Nexara Combat: closed spar` | [Nexara Combat_ closed spar.json](<Nexara Combat_ closed spar.json>) |
+| Nexara Combat: downed stay down | `Nexara Combat: downed stay down` | [Nexara Combat_ downed stay down.json](<Nexara Combat_ downed stay down.json>) |
+| Nexara Combat: exchange observer | `Nexara Combat: exchange observer` | [Nexara Combat_ exchange observer.json](<Nexara Combat_ exchange observer.json>) |
+| Nexara Combat: fight director | `Nexara Combat: fight director` | [Nexara Combat_ fight director.json](<Nexara Combat_ fight director.json>) |
+| Nexara Combat: identity catalogue | `Nexara Combat: identity catalogue` | [Nexara Combat_ identity catalogue.json](<Nexara Combat_ identity catalogue.json>) |
+| Nexara Combat: opening exchange | `Nexara Combat: opening exchange` | [Nexara Combat_ opening exchange.json](<Nexara Combat_ opening exchange.json>) |
+| Nexara Combat: player states | `Nexara Combat: player states` | [Nexara Combat_ player states.json](<Nexara Combat_ player states.json>) |
+| Nexara Combat: resolve receipts | `Nexara Combat: resolve receipts` | [Nexara Combat_ resolve receipts.json](<Nexara Combat_ resolve receipts.json>) |
+| Nexara Combat: spar opponent | `Nexara Combat: spar opponent` | [Nexara Combat_ spar opponent.json](<Nexara Combat_ spar opponent.json>) |
+| Nexara Combat: supervised KO | `Nexara Combat: supervised KO` | [Nexara Combat_ supervised KO.json](<Nexara Combat_ supervised KO.json>) |
+| Nexara Combat: turning points | `Nexara Combat: turning points` | [Nexara Combat_ turning points.json](<Nexara Combat_ turning points.json>) |
 | nexara_dust_route_offer | `nexara_dust_route_offer` | [nexara_dust_route_offer.json](<nexara_dust_route_offer.json>) |
 | nexara_work_offer_01 | `nexara_work_offer_01` | [nexara_work_offer_01.json](<nexara_work_offer_01.json>) |
 | nexara_work_offer_02 | `nexara_work_offer_02` | [nexara_work_offer_02.json](<nexara_work_offer_02.json>) |
@@ -518,6 +540,78 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | npc_to_rep_varessa_volen | `npc_to_rep_varessa_volen` | [npc_to_rep_varessa_volen.json](<npc_to_rep_varessa_volen.json>) |
 | npc_to_rep_vega_castro | `npc_to_rep_vega_castro` | [npc_to_rep_vega_castro.json](<npc_to_rep_vega_castro.json>) |
 | npc_to_rep_xyren_corsair | `npc_to_rep_xyren_corsair` | [npc_to_rep_xyren_corsair.json](<npc_to_rep_xyren_corsair.json>) |
+| nx_appointment_close | `nx_appointment_close` | [nx_appointment_close.json](<nx_appointment_close.json>) |
+| nx_arena_early_pairing_note | `nx_arena_early_pairing_note` | [nx_arena_early_pairing_note.json](<nx_arena_early_pairing_note.json>) |
+| nx_arena_receipt_note | `nx_arena_receipt_note` | [nx_arena_receipt_note.json](<nx_arena_receipt_note.json>) |
+| nx_arena_roster | `nx_arena_roster` | [nx_arena_roster.json](<nx_arena_roster.json>) |
+| nx_b6_home_accept | `nx_b6_home_accept` | [nx_b6_home_accept.json](<nx_b6_home_accept.json>) |
+| nx_b6_home_allocation | `nx_b6_home_allocation` | [nx_b6_home_allocation.json](<nx_b6_home_allocation.json>) |
+| nx_b6_home_continuity | `nx_b6_home_continuity` | [nx_b6_home_continuity.json](<nx_b6_home_continuity.json>) |
+| nx_b6_home_custody | `nx_b6_home_custody` | [nx_b6_home_custody.json](<nx_b6_home_custody.json>) |
+| nx_b6_home_interior | `nx_b6_home_interior` | [nx_b6_home_interior.json](<nx_b6_home_interior.json>) |
+| nx_b6_home_offer | `nx_b6_home_offer` | [nx_b6_home_offer.json](<nx_b6_home_offer.json>) |
+| nx_b6_home_owned_readback | `nx_b6_home_owned_readback` | [nx_b6_home_owned_readback.json](<nx_b6_home_owned_readback.json>) |
+| nx_b6_home_route | `nx_b6_home_route` | [nx_b6_home_route.json](<nx_b6_home_route.json>) |
+| nx_b6_home_route_readback | `nx_b6_home_route_readback` | [nx_b6_home_route_readback.json](<nx_b6_home_route_readback.json>) |
+| nx_b6_home_route_readback_legacy | `nx_b6_home_route_readback_legacy` | [nx_b6_home_route_readback_legacy.json](<nx_b6_home_route_readback_legacy.json>) |
+| nx_b6_home_settle | `nx_b6_home_settle` | [nx_b6_home_settle.json](<nx_b6_home_settle.json>) |
+| nx_b7_wardrobe_data_00 | `nx_b7_wardrobe_data_00` | [nx_b7_wardrobe_data_00.json](<nx_b7_wardrobe_data_00.json>) |
+| nx_b7_wardrobe_data_01 | `nx_b7_wardrobe_data_01` | [nx_b7_wardrobe_data_01.json](<nx_b7_wardrobe_data_01.json>) |
+| nx_b7_wardrobe_data_02 | `nx_b7_wardrobe_data_02` | [nx_b7_wardrobe_data_02.json](<nx_b7_wardrobe_data_02.json>) |
+| nx_b7_wardrobe_data_03 | `nx_b7_wardrobe_data_03` | [nx_b7_wardrobe_data_03.json](<nx_b7_wardrobe_data_03.json>) |
+| nx_b7_wardrobe_data_04 | `nx_b7_wardrobe_data_04` | [nx_b7_wardrobe_data_04.json](<nx_b7_wardrobe_data_04.json>) |
+| nx_b7_wardrobe_data_05 | `nx_b7_wardrobe_data_05` | [nx_b7_wardrobe_data_05.json](<nx_b7_wardrobe_data_05.json>) |
+| nx_b7_wardrobe_data_06 | `nx_b7_wardrobe_data_06` | [nx_b7_wardrobe_data_06.json](<nx_b7_wardrobe_data_06.json>) |
+| nx_b7_wardrobe_data_07 | `nx_b7_wardrobe_data_07` | [nx_b7_wardrobe_data_07.json](<nx_b7_wardrobe_data_07.json>) |
+| nx_b7_wardrobe_data_08 | `nx_b7_wardrobe_data_08` | [nx_b7_wardrobe_data_08.json](<nx_b7_wardrobe_data_08.json>) |
+| nx_b7_wardrobe_data_09 | `nx_b7_wardrobe_data_09` | [nx_b7_wardrobe_data_09.json](<nx_b7_wardrobe_data_09.json>) |
+| nx_b7_wardrobe_data_10 | `nx_b7_wardrobe_data_10` | [nx_b7_wardrobe_data_10.json](<nx_b7_wardrobe_data_10.json>) |
+| nx_b7_wardrobe_data_11 | `nx_b7_wardrobe_data_11` | [nx_b7_wardrobe_data_11.json](<nx_b7_wardrobe_data_11.json>) |
+| nx_b7_wardrobe_data_12 | `nx_b7_wardrobe_data_12` | [nx_b7_wardrobe_data_12.json](<nx_b7_wardrobe_data_12.json>) |
+| nx_b7_wardrobe_data_13 | `nx_b7_wardrobe_data_13` | [nx_b7_wardrobe_data_13.json](<nx_b7_wardrobe_data_13.json>) |
+| nx_b7_wardrobe_data_14 | `nx_b7_wardrobe_data_14` | [nx_b7_wardrobe_data_14.json](<nx_b7_wardrobe_data_14.json>) |
+| nx_b7_wardrobe_emit | `nx_b7_wardrobe_emit` | [nx_b7_wardrobe_emit.json](<nx_b7_wardrobe_emit.json>) |
+| nx_b7_wardrobe_select | `nx_b7_wardrobe_select` | [nx_b7_wardrobe_select.json](<nx_b7_wardrobe_select.json>) |
+| nx_build_59_marker | `nx_build_59_marker` | [nx_build_59_marker.json](<nx_build_59_marker.json>) |
+| nx_clock_bootstrap | `nx_clock_bootstrap` | [nx_clock_bootstrap.json](<nx_clock_bootstrap.json>) |
+| nx_clock_native_sync | `nx_clock_native_sync` | [nx_clock_native_sync.json](<nx_clock_native_sync.json>) |
+| nx_clock_show | `nx_clock_show` | [nx_clock_show.json](<nx_clock_show.json>) |
+| nx_clock_travel_cities | `nx_clock_travel_cities` | [nx_clock_travel_cities.json](<nx_clock_travel_cities.json>) |
+| nx_event_appointment | `nx_event_appointment` | [nx_event_appointment.json](<nx_event_appointment.json>) |
+| nx_event_appointment_note | `nx_event_appointment_note` | [nx_event_appointment_note.json](<nx_event_appointment_note.json>) |
+| nx_event_release | `nx_event_release` | [nx_event_release.json](<nx_event_release.json>) |
+| nx_great_reckoning_directions | `nx_great_reckoning_directions` | [nx_great_reckoning_directions.json](<nx_great_reckoning_directions.json>) |
+| nx_helvyra_board_inquiry | `nx_helvyra_board_inquiry` | [nx_helvyra_board_inquiry.json](<nx_helvyra_board_inquiry.json>) |
+| nx_helvyra_reopening | `nx_helvyra_reopening` | [nx_helvyra_reopening.json](<nx_helvyra_reopening.json>) |
+| nx_intercity_arrival_1 | `nx_intercity_arrival_1` | [nx_intercity_arrival_1.json](<nx_intercity_arrival_1.json>) |
+| nx_intercity_arrival_2 | `nx_intercity_arrival_2` | [nx_intercity_arrival_2.json](<nx_intercity_arrival_2.json>) |
+| nx_intercity_arrival_3 | `nx_intercity_arrival_3` | [nx_intercity_arrival_3.json](<nx_intercity_arrival_3.json>) |
+| nx_intercity_arrival_4 | `nx_intercity_arrival_4` | [nx_intercity_arrival_4.json](<nx_intercity_arrival_4.json>) |
+| nx_intercity_arrival_5 | `nx_intercity_arrival_5` | [nx_intercity_arrival_5.json](<nx_intercity_arrival_5.json>) |
+| nx_intercity_arrival_6 | `nx_intercity_arrival_6` | [nx_intercity_arrival_6.json](<nx_intercity_arrival_6.json>) |
+| nx_intercity_arrival_7 | `nx_intercity_arrival_7` | [nx_intercity_arrival_7.json](<nx_intercity_arrival_7.json>) |
+| nx_intercity_arrival_8 | `nx_intercity_arrival_8` | [nx_intercity_arrival_8.json](<nx_intercity_arrival_8.json>) |
+| nx_intercity_arrival_9 | `nx_intercity_arrival_9` | [nx_intercity_arrival_9.json](<nx_intercity_arrival_9.json>) |
+| nx_korrvane_gate_inquiry | `nx_korrvane_gate_inquiry` | [nx_korrvane_gate_inquiry.json](<nx_korrvane_gate_inquiry.json>) |
+| nx_korrvane_gate_refusal_preview | `nx_korrvane_gate_refusal_preview` | [nx_korrvane_gate_refusal_preview.json](<nx_korrvane_gate_refusal_preview.json>) |
+| nx_qualifier_admin_note | `nx_qualifier_admin_note` | [nx_qualifier_admin_note.json](<nx_qualifier_admin_note.json>) |
+| nx_qualifier_appointment | `nx_qualifier_appointment` | [nx_qualifier_appointment.json](<nx_qualifier_appointment.json>) |
+| nx_qualifier_appointment_fallback | `nx_qualifier_appointment_fallback` | [nx_qualifier_appointment_fallback.json](<nx_qualifier_appointment_fallback.json>) |
+| nx_qualifier_booking_note | `nx_qualifier_booking_note` | [nx_qualifier_booking_note.json](<nx_qualifier_booking_note.json>) |
+| nx_qualifier_check_in | `nx_qualifier_check_in` | [nx_qualifier_check_in.json](<nx_qualifier_check_in.json>) |
+| nx_qualifier_offer_day | `nx_qualifier_offer_day` | [nx_qualifier_offer_day.json](<nx_qualifier_offer_day.json>) |
+| nx_qualifier_play_observed | `nx_qualifier_play_observed` | [nx_qualifier_play_observed.json](<nx_qualifier_play_observed.json>) |
+| nx_qualifier_release | `nx_qualifier_release` | [nx_qualifier_release.json](<nx_qualifier_release.json>) |
+| nx_qualifier_ruled_loss | `nx_qualifier_ruled_loss` | [nx_qualifier_ruled_loss.json](<nx_qualifier_ruled_loss.json>) |
+| nx_quest_close_main | `nx_quest_close_main` | [nx_quest_close_main.json](<nx_quest_close_main.json>) |
+| nx_quest_close_qualifier | `nx_quest_close_qualifier` | [nx_quest_close_qualifier.json](<nx_quest_close_qualifier.json>) |
+| nx_quest_regard_observe | `nx_quest_regard_observe` | [nx_quest_regard_observe.json](<nx_quest_regard_observe.json>) |
+| nx_quilrath_checkpoint_credentials | `nx_quilrath_checkpoint_credentials` | [nx_quilrath_checkpoint_credentials.json](<nx_quilrath_checkpoint_credentials.json>) |
+| nx_quilrath_checkpoint_issue | `nx_quilrath_checkpoint_issue` | [nx_quilrath_checkpoint_issue.json](<nx_quilrath_checkpoint_issue.json>) |
+| nx_quilrath_checkpoint_planning | `nx_quilrath_checkpoint_planning` | [nx_quilrath_checkpoint_planning.json](<nx_quilrath_checkpoint_planning.json>) |
+| nx_quilrath_checkpoint_settle | `nx_quilrath_checkpoint_settle` | [nx_quilrath_checkpoint_settle.json](<nx_quilrath_checkpoint_settle.json>) |
+| nx_reckoning_attendance | `nx_reckoning_attendance` | [nx_reckoning_attendance.json](<nx_reckoning_attendance.json>) |
+| nx_relstaris_express_rail | `nx_relstaris_express_rail` | [nx_relstaris_express_rail.json](<nx_relstaris_express_rail.json>) |
 | pulse_memory_150 | `pulse_memory_150` | [pulse_memory_150.json](<pulse_memory_150.json>) |
 | pulse_memory_220 | `pulse_memory_220` | [pulse_memory_220.json](<pulse_memory_220.json>) |
 | pulse_memory_300 | `pulse_memory_300` | [pulse_memory_300.json](<pulse_memory_300.json>) |
@@ -782,16 +876,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | school_rest_day | `school_rest_day` | [school_rest_day.json](<school_rest_day.json>) |
 | school_results_posted | `school_results_posted` | [school_results_posted.json](<school_results_posted.json>) |
 | school_term_start | `school_term_start` | [school_term_start.json](<school_term_start.json>) |
-| shop_ammunition_converter | `shop_ammunition_converter` | [shop_ammunition_converter.json](<shop_ammunition_converter.json>) |
-| shop_basic_protective_vest | `shop_basic_protective_vest` | [shop_basic_protective_vest.json](<shop_basic_protective_vest.json>) |
-| shop_dustfall_pipe_rifle | `shop_dustfall_pipe_rifle` | [shop_dustfall_pipe_rifle.json](<shop_dustfall_pipe_rifle.json>) |
-| shop_frontier_scatter_gun | `shop_frontier_scatter_gun` | [shop_frontier_scatter_gun.json](<shop_frontier_scatter_gun.json>) |
-| shop_old_hand_cannon | `shop_old_hand_cannon` | [shop_old_hand_cannon.json](<shop_old_hand_cannon.json>) |
-| shop_plasma_cartridge_pack | `shop_plasma_cartridge_pack` | [shop_plasma_cartridge_pack.json](<shop_plasma_cartridge_pack.json>) |
-| shop_protective_work_boots | `shop_protective_work_boots` | [shop_protective_work_boots.json](<shop_protective_work_boots.json>) |
-| shop_protective_work_gloves | `shop_protective_work_gloves` | [shop_protective_work_gloves.json](<shop_protective_work_gloves.json>) |
-| shop_sol_modified_sidearm | `shop_sol_modified_sidearm` | [shop_sol_modified_sidearm.json](<shop_sol_modified_sidearm.json>) |
-| shop_starian_plasma_revolver | `shop_starian_plasma_revolver` | [shop_starian_plasma_revolver.json](<shop_starian_plasma_revolver.json>) |
 | solvraxis_academy_standing_sync | `solvraxis_academy_standing_sync` | [solvraxis_academy_standing_sync.json](<solvraxis_academy_standing_sync.json>) |
 | Species health worker: Elyri | `Species health worker: Elyri` | [Species health worker_ Elyri.json](<Species health worker_ Elyri.json>) |
 | Species health worker: Human | `Species health worker: Human` | [Species health worker_ Human.json](<Species health worker_ Human.json>) |

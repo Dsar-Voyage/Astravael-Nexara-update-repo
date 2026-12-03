@@ -1,22 +1,31 @@
 {
   "Studied: Clinical Records": {
-    "name": "Studied: Clinical Records",
-    "description": "Prior study of maintaining accurate medical documentation — patient histories, treatment logs, test results, and care handoffs.\n\nUseful for continuity of care, legal compliance, research data, and ensuring nothing is lost between providers. Grants Clinical Records +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Clinical Records before the story begins — prior training in maintaining accurate medical documentation — patient histories, treatment logs, test results, and care handoffs. The +15 Clinical Records bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Clinical Records",
-        "modifier": 15
+    "id": "Studied: Clinical Records",
+    "components": {
+      "Trait": {
+        "name": "Studied: Clinical Records",
+        "description": "Prior study of maintaining accurate medical documentation — patient histories, treatment logs, test results, and care handoffs.\n\nUseful for continuity of care, legal compliance, research data, and ensuring nothing is lost between providers. Grants Clinical Records +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Clinical Records before the story begins — prior training in maintaining accurate medical documentation — patient histories, treatment logs, test results, and care handoffs. The +15 Clinical Records bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Clinical Records",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1301
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,34 +1,43 @@
 {
   "The Long Game": {
-    "name": "The Long Game",
-    "description": "Win a fight on your own timeline: absorb, wait, let the rules and the clock work, and finish only when the opponent has spent themselves. This is the Caelthorn stance at its height and may be named as such. An opponent who never overextends turns it into a draw.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "The Long Game",
+    "components": {
+      "Ability": {
+        "name": "The Long Game",
+        "description": "Win a fight on your own timeline: absorb, wait, let the rules and the clock work, and finish only when the opponent has spent themselves. This is the Caelthorn stance at its height and may be named as such. An opponent who never overextends turns it into a draw.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Caelthorn endurance stance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Concentration",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Caelthorn endurance stance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Concentration",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 755
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

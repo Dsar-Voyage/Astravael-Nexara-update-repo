@@ -1,37 +1,46 @@
 {
   "npc_to_rep_aurex_genesis": {
-    "name": "npc_to_rep_aurex_genesis",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Aurex Genesis",
-        "operator": "greaterThanOrEqual",
-        "value": 30
+    "id": "npc_to_rep_aurex_genesis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_to_rep_aurex_genesis",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Aurex Genesis",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_genesis",
+            "operator": "lessThan",
+            "value": 20
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_genesis",
+            "operator": "add",
+            "value": 5
+          },
+          {
+            "type": "story",
+            "instruction": "Aurex Genesis's positive regard for the player is becoming known within House Genesis. Their endorsement carries weight."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "rep.house_genesis",
-        "operator": "lessThan",
-        "value": 20
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 264
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_genesis",
-        "operator": "add",
-        "value": 5
-      },
-      {
-        "type": "story",
-        "instruction": "Aurex Genesis's positive regard for the player is becoming known within House Genesis. Their endorsement carries weight."
-      }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Steady Passage": {
-    "name": "Steady Passage",
-    "description": "Inscribe a stretch of floor, stair, ladder or ledge so that anyone reading the mark keeps their footing and climbs or descends with less effort than the ground would normally allow.\n\nMovement assistance is now written into a place rather than only pointing the way; the assistance is real and enough that a loaded stretcher team can take a slope they could not otherwise. The mark serves one span, wears with feet and weather, and is paid at making by its length. It does not lift, does not carry, does not help anyone who cannot see it, and offers nothing on ground that gives way.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Steady Passage",
+    "components": {
+      "Ability": {
+        "name": "Steady Passage",
+        "description": "Inscribe a stretch of floor, stair, ladder or ledge so that anyone reading the mark keeps their footing and climbs or descends with less effort than the ground would normally allow.\n\nMovement assistance is now written into a place rather than only pointing the way; the assistance is real and enough that a loaded stretcher team can take a slope they could not otherwise. The mark serves one span, wears with feet and weather, and is paid at making by its length. It does not lift, does not carry, does not help anyone who cannot see it, and offers nothing on ground that gives way.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Route Marking",
+            "amount": 20
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 20
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Route Marking",
-        "amount": 20
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 519
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

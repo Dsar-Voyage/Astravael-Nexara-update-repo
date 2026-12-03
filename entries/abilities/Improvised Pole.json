@@ -1,24 +1,33 @@
 {
   "Improvised Pole": {
-    "name": "Improvised Pole",
-    "description": "Apply the staff curriculum at full competence to any rigid length actually to hand: a pipe, a pole, a tool haft, a rail or strut torn free.\n\nThe new medium is the point; the object's real weight, balance and fragility remain. A flimsy length breaks on the first hard contact, a heavy one tires you fast, and a short one is a club, not a staff. It creates nothing; there must be an object in reach, and taking it up costs a moment in which you are unarmed.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Improvised Pole",
+    "components": {
+      "Ability": {
+        "name": "Improvised Pole",
+        "description": "Apply the staff curriculum at full competence to any rigid length actually to hand: a pipe, a pole, a tool haft, a rail or strut torn free.\n\nThe new medium is the point; the object's real weight, balance and fragility remain. A flimsy length breaks on the first hard contact, a heavy one tires you fast, and a short one is a club, not a staff. It creates nothing; there must be an object in reach, and taking it up costs a moment in which you are unarmed.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Staff Fighting",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Staff fundamentals",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Staff Fighting",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Staff fundamentals",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 565
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

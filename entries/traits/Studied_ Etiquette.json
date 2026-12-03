@@ -1,22 +1,31 @@
 {
   "Studied: Etiquette": {
-    "name": "Studied: Etiquette",
-    "description": "Prior study of understanding and following social protocols — formal address, cultural customs, proper behavior in structured settings.\n\nUseful for court appearances, formal events, cross-cultural interactions, and avoiding social offense. Grants Etiquette +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Etiquette before the story begins — prior training in understanding and following social protocols — formal address, cultural customs, proper behavior in structured settings. The +15 Etiquette bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Etiquette",
-        "modifier": 15
+    "id": "Studied: Etiquette",
+    "components": {
+      "Trait": {
+        "name": "Studied: Etiquette",
+        "description": "Prior study of understanding and following social protocols — formal address, cultural customs, proper behavior in structured settings.\n\nUseful for court appearances, formal events, cross-cultural interactions, and avoiding social offense. Grants Etiquette +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Etiquette before the story begins — prior training in understanding and following social protocols — formal address, cultural customs, proper behavior in structured settings. The +15 Etiquette bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Etiquette",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1232
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

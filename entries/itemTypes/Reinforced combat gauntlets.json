@@ -1,15 +1,24 @@
 {
   "Reinforced combat gauntlets": {
-    "name": "Reinforced combat gauntlets",
-    "description": "🟢 Uncommon · Combat-rated hand protection with rigid knuckle plates, secured wrist articulation, and palm grip surfaces. Designed for sustained weapon use under combat conditions. [ Reinforced | Restricted | Dravon garrison issue ]",
-    "category": "Armor",
-    "slot": "hands",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 30
+    "id": "Reinforced combat gauntlets",
+    "components": {
+      "ItemDefinition": {
+        "name": "Reinforced combat gauntlets",
+        "description": "🟢 Uncommon · Combat-rated hand protection with rigid knuckle plates, secured wrist articulation, and palm grip surfaces. Designed for sustained weapon use under combat conditions. [ Reinforced | Restricted | Dravon garrison issue ]",
+        "category": "Armor",
+        "slot": "hands",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 30
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 229
       }
-    ]
+    }
   }
 }

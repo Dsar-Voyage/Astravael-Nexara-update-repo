@@ -1,32 +1,40 @@
 {
   "The Paved Corridor": {
-    "x": 19,
-    "y": -7,
-    "name": "The Paved Corridor",
-    "basicInfo": "[Transit · High] Cut and fill work shows plainly along this stretch, the route benched into rock too broken to leave alone, with spoil tipped down the seaward side. The surfacing is uneven and patched over older patches. Dust rises off it behind anything moving. The benched face on the inside stands raw and unlined, shedding stone onto the shoulder after any wind. Open Ocean lies east past the spoil, and nothing worked goes down to it. The ground west toward The Outer Yards lifts quickly into harder country and offers no easy parallel line for anyone wanting to avoid the worked one.\n\nThe Paved Corridor carries freight tracks, dust and the marks of every crew that passed, none of them named. The informal distress custom holds where crews can afford it and not where they cannot.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Paved Corridor",
+    "components": {
+      "Region": {
+        "x": 19,
+        "y": -7,
+        "name": "The Paved Corridor",
+        "basicInfo": "[Transit · High] Cut and fill work shows plainly along this stretch, the route benched into rock too broken to leave alone, with spoil tipped down the seaward side. The surfacing is uneven and patched over older patches. Dust rises off it behind anything moving. The benched face on the inside stands raw and unlined, shedding stone onto the shoulder after any wind. Open Ocean lies east past the spoil, and nothing worked goes down to it. The ground west toward The Outer Yards lifts quickly into harder country and offers no easy parallel line for anyone wanting to avoid the worked one.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fcca334-83e3-496d-affe-a9522ae2e20c.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/33efd18a-f8a3-4a7b-a6a9-a4cf403013d2.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 10,
+          "max": 35
+        },
+        "factions": [
+          "House Dravon",
+          "The Unbroken Accord",
+          "The Claimants"
+        ],
+        "hiddenInfo": "The Paved Corridor carries freight tracks, dust and the marks of every crew that passed, none of them named. The informal distress custom holds where crews can afford it and not where they cannot.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 111
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 10,
-      "max": 35
-    },
-    "factions": [
-      "House Dravon",
-      "The Unbroken Accord",
-      "The Claimants"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

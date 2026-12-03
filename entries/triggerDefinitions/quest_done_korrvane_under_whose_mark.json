@@ -1,36 +1,40 @@
 {
   "quest_done_korrvane_under_whose_mark": {
-    "name": "quest_done_korrvane_under_whose_mark",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Korrvane — Under Whose Mark"
+    "id": "quest_done_korrvane_under_whose_mark",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_korrvane_under_whose_mark",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Korrvane — Under Whose Mark"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.korrvane",
+            "value": 4,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "Kael and Nira Drathen remember what was said over the finished piece and whose mark went on it. The client knows what they received. Kael's hands are what they are; Nira's standing in the Bracket Supply Market follows what the city actually saw her deliver, not a title."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 552
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 195
-      },
-      {
-        "type": "write-number",
-        "key": "city.korrvane",
-        "operator": "add",
-        "value": 4
-      },
-      {
-        "type": "story",
-        "instruction": "Kael and Nira Drathen remember what was said over the finished piece and whose mark went on it. The client knows what they received. Kael's hands are what they are; Nira's standing in the Bracket Supply Market follows what the city actually saw her deliver, not a title."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

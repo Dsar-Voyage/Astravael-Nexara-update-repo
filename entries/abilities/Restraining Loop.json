@@ -1,30 +1,39 @@
 {
   "Restraining Loop": {
-    "name": "Restraining Loop",
-    "description": "Shape a binding around an accessible nonliving practice target and maintain its defined restraint.\n\nChanneling plus inscription for the prepared C form. Resistance, field, materials and vitality matter; no guaranteed capture, ownership, coercion of beliefs or indefinite prison.\n\nLearned external magic: preserve field dependence, actual prior instruction, method, materials and Vitality costs. Prepared work pays its making cost when made; do not charge that debt twice at invocation. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Binding and containment",
-        "amount": 1
+    "id": "Restraining Loop",
+    "components": {
+      "Ability": {
+        "name": "Restraining Loop",
+        "description": "Shape a binding around an accessible nonliving practice target and maintain its defined restraint.\n\nChanneling plus inscription for the prepared C form. Resistance, field, materials and vitality matter; no guaranteed capture, ownership, coercion of beliefs or indefinite prison.\n\nLearned external magic: preserve field dependence, actual prior instruction, method, materials and Vitality costs. Prepared work pays its making cost when made; do not charge that debt twice at invocation. This is only the named starting foundation; advanced techniques remain separate. No guaranteed success, invented numeric range, free item or refill.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Binding and containment",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Binding",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Binding",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 48
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "The Living Flows": {
-    "x": 15,
-    "y": -12,
-    "name": "The Living Flows",
-    "basicInfo": "[Transit · Severe] Open lava lies in this ground, banked in slow red channels between black crusted flows that break and reseal as they cool. The light here comes entirely from below, red and moving. Ash has drifted against the upwind edges of the older flows. The crust is ridged and rope-turned across the whole field, sharp where it has broken and hollow-sounding where it is thin. Air over the channels carries the small collapse and settle of cooling rock. Nothing is built on the active ground; the nearest works are heat intakes set back on stable rock, hooded and ember-marked along their casings.\n\nOpen lava lies at The Living Flows in slow red channels between crusts that break and reseal as they cool, and the light comes from below. Nothing crosses it on foot; fliers keep height against the rising air, and nobody patrols it.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Living Flows",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -12,
+        "name": "The Living Flows",
+        "basicInfo": "[Transit · Severe] Open lava lies in this ground, banked in slow red channels between black crusted flows that break and reseal as they cool. The light here comes entirely from below, red and moving. Ash has drifted against the upwind edges of the older flows. The crust is ridged and rope-turned across the whole field, sharp where it has broken and hollow-sounding where it is thin. Air over the channels carries the small collapse and settle of cooling rock. Nothing is built on the active ground; the nearest works are heat intakes set back on stable rock, hooded and ember-marked along their casings.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/123aa913-26e4-49ec-805c-40344c0737ab.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88b92726-bdaf-4542-a0bf-3758b4a8c248.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Open lava lies at The Living Flows in slow red channels between crusts that break and reseal as they cool, and the light comes from below. Nothing crosses it on foot; fliers keep height against the rising air, and nobody patrols it.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 190
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

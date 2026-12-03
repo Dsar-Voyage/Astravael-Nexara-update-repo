@@ -1,15 +1,24 @@
 {
   "Trust Building": {
-    "name": "Trust Building",
-    "description": "Turn strangers into sources and sources into allies by conduct: keep confidences, pay debts early, tell the truth at cost, show up. Trust is slow to build and instant to lose; it cannot be demanded, it does not transfer to a stranger vouching in the trusted one's name, and one visible betrayal spends all of it.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Persuasion",
-        "amount": 20
+    "id": "Trust Building",
+    "components": {
+      "Ability": {
+        "name": "Trust Building",
+        "description": "Turn strangers into sources and sources into allies by conduct: keep confidences, pay debts early, tell the truth at cost, show up. Trust is slow to build and instant to lose; it cannot be demanded, it does not transfer to a stranger vouching in the trusted one's name, and one visible betrayal spends all of it.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Persuasion",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 670
       }
-    ]
+    }
   }
 }

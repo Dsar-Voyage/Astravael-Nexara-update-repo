@@ -1,29 +1,38 @@
 {
   "Blinding Flash": {
-    "name": "Blinding Flash",
-    "description": "Concentrate light output into a sudden, intense burst that overwhelms vision and disrupts attention. Effective against anyone relying on sight in the affected area.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Illumination and signals",
-        "amount": 1
+    "id": "Blinding Flash",
+    "components": {
+      "Ability": {
+        "name": "Blinding Flash",
+        "description": "Concentrate light output into a sudden, intense burst that overwhelms vision and disrupts attention. Effective against anyone relying on sight in the affected area.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Illumination and signals",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Lightcraft",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Lightcraft",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 266
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

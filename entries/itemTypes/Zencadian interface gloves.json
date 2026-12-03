@@ -1,20 +1,29 @@
 {
   "Zencadian interface gloves": {
-    "name": "Zencadian interface gloves",
-    "description": "🟢 Uncommon · Technical gloves designed for Zencadian system work — conductive fingertips, compatibility with standard interface surfaces, and protection that does not compromise tactile feedback. [ Basic | Uncommon | Vexorath Exchange ]",
-    "category": "Armor",
-    "slot": "hands",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 15
+    "id": "Zencadian interface gloves",
+    "components": {
+      "ItemDefinition": {
+        "name": "Zencadian interface gloves",
+        "description": "🟢 Uncommon · Technical gloves designed for Zencadian system work — conductive fingertips, compatibility with standard interface surfaces, and protection that does not compromise tactile feedback. [ Basic | Uncommon | Vexorath Exchange ]",
+        "category": "Armor",
+        "slot": "hands",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Electronics",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Electronics",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 233
       }
-    ]
+    }
   }
 }

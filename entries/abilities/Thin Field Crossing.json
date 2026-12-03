@@ -1,44 +1,53 @@
 {
   "Thin Field Crossing": {
-    "name": "Thin Field Crossing",
-    "description": "Cross a region where the field is thin, disturbed or dead — an offworld transit, a damaged installation, the wake of a large working — sustaining flight on the core's own organization when the current has nothing to hold.\n\nPinnacle scope is flight without support: a bounded crossing planned before it begins, stopped the moment the reserve runs low. Every stretch of thin field is paid from core stability and moves the user down the overuse ladder; there is no gliding to safety if the crossing was misjudged. Speed and lift are below open-field flight, no passengers are carried, and this is not a way to live in vacuum or leave the planet.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Thin Field Crossing",
+    "components": {
+      "Ability": {
+        "name": "Thin Field Crossing",
+        "description": "Cross a region where the field is thin, disturbed or dead — an offworld transit, a damaged installation, the wake of a large working — sustaining flight on the core's own organization when the current has nothing to hold.\n\nPinnacle scope is flight without support: a bounded crossing planned before it begins, stopped the moment the reserve runs low. Every stretch of thin field is paid from core stability and moves the user down the overuse ladder; there is no gliding to safety if the crossing was misjudged. Speed and lift are below open-field flight, no passengers are carried, and this is not a way to live in vacuum or leave the planet.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Fieldborne Flight",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Restraint Under Provocation",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Core Stabilization",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Current",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Fieldborne Flight",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Restraint Under Provocation",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Core Stabilization",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Current",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 444
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

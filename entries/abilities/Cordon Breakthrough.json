@@ -1,34 +1,43 @@
 {
   "Cordon Breakthrough": {
-    "name": "Cordon Breakthrough",
-    "description": "Press through a line of two or three opponents, a doorway guard or a cordon, by pressure and momentum, breaking through rather than fighting each one.\n\nThe scope grew from one opponent to a line, and the outcome is passage, not victory: you arrive on the far side winded and the line is disordered behind you. It works on two or three lightly armed or unprepared people. A braced line with shields or a locked formation stops it, a firearm in the line is still fired, and a wall of bodies deeper than three closes over you.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Cordon Breakthrough",
+    "components": {
+      "Ability": {
+        "name": "Cordon Breakthrough",
+        "description": "Press through a line of two or three opponents, a doorway guard or a cordon, by pressure and momentum, breaking through rather than fighting each one.\n\nThe scope grew from one opponent to a line, and the outcome is passage, not victory: you arrive on the far side winded and the line is disordered behind you. It works on two or three lightly armed or unprepared people. A braced line with shields or a locked formation stops it, a firearm in the line is still fired, and a wall of bodies deeper than three closes over you.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Genesis / Orvantis / Zelvaris pressure practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Strike Discipline",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Running",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Genesis / Orvantis / Zelvaris pressure practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Strike Discipline",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Running",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 587
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

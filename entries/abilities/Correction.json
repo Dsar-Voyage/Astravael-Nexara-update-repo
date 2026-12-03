@@ -1,24 +1,33 @@
 {
   "Correction": {
-    "name": "Correction",
-    "description": "After losing an exchange, adjust the one thing that lost it before the next. It fixes a mistake; it does not guarantee the next exchange.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Correction",
+    "components": {
+      "Ability": {
+        "name": "Correction",
+        "description": "After losing an exchange, adjust the one thing that lost it before the next. It fixes a mistake; it does not guarantee the next exchange.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Zelvaris method practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Zelvaris method practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 734
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

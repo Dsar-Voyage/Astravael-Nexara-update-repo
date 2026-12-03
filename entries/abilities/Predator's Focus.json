@@ -1,25 +1,34 @@
 {
   "Predator's Focus": {
-    "name": "Predator's Focus",
-    "description": "Layer auditory and olfactory data into a focused awareness state that tracks movement, position, and intent in the immediate area. Requires concentration and degrades with sensory overload.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kharai",
-        "amount": 1
+    "id": "Predator's Focus",
+    "components": {
+      "Ability": {
+        "name": "Predator's Focus",
+        "description": "Layer auditory and olfactory data into a focused awareness state that tracks movement, position, and intent in the immediate area. Requires concentration and degrades with sensory overload.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "l56vUxjw",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Listening",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Scenting",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Listening",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Scenting",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 182
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Live Check": {
-    "name": "Live Check",
-    "description": "Tell by contact whether a compatible device is holding charge, armed, running on standby or truly dead, before touching anything that could trigger it.\n\nState Glimpse read one supported operational state; this tier answers a single practical question reliably: is it live. It does not say what the device will do when triggered, what it stores or who armed it, and it gives nothing on a machine the expression is not compatible with. Shielded, sealed or deliberately masked systems can read as dead. Contact or close proximity is required, and the answer is for that moment only.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Machine-state awareness",
-        "amount": 1
+    "id": "Live Check",
+    "components": {
+      "Ability": {
+        "name": "Live Check",
+        "description": "Tell by contact whether a compatible device is holding charge, armed, running on standby or truly dead, before touching anything that could trigger it.\n\nState Glimpse read one supported operational state; this tier answers a single practical question reliably: is it live. It does not say what the device will do when triggered, what it stores or who armed it, and it gives nothing on a machine the expression is not compatible with. Shielded, sealed or deliberately masked systems can read as dead. Contact or close proximity is required, and the answer is for that moment only.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Machine-state awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 369
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

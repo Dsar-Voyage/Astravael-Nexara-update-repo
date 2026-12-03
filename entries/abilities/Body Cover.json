@@ -1,24 +1,33 @@
 {
   "Body Cover": {
-    "name": "Body Cover",
-    "description": "Cover one consenting charge with your own body against a thrown object, a blast or a burst of fire, turning so that your back and any armour you wear take it.\n\nThis is one charge, one moment; the injury to you is real and is the point. It does not reduce the harm, does not shield against anything from the side you are not turned to, and does not include heat resistance or injury transfer. If the charge moves out from behind you, the cover is gone.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Body Cover",
+    "components": {
+      "Ability": {
+        "name": "Body Cover",
+        "description": "Cover one consenting charge with your own body against a thrown object, a blast or a burst of fire, turning so that your back and any armour you wear take it.\n\nThis is one charge, one moment; the injury to you is real and is the point. It does not reduce the harm, does not shield against anything from the side you are not turned to, and does not include heat resistance or injury transfer. If the charge moves out from behind you, the cover is gone.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Volen / Caldris protective practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Volen / Caldris protective practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 599
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

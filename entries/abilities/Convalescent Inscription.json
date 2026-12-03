@@ -1,29 +1,38 @@
 {
   "Convalescent Inscription": {
-    "name": "Convalescent Inscription",
-    "description": "Inscribe a bed, cot or small ward-room so that several patients' natural recovery is supported for days without the practitioner present, banked at making.\n\nThe inscription steadies breathing, sleep and wound healing for compatible species within its bounds, and shows by a visible mark when its bank is low. It cannot perform surgery, cannot replace nursing, and helps recovery already under way rather than arresting a crisis; a patient who worsens needs a physician. Every additional bed and every day banked draws on the inscriber's Vitality, and the room fails if the field thins.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Convalescent Inscription",
+    "components": {
+      "Ability": {
+        "name": "Convalescent Inscription",
+        "description": "Inscribe a bed, cot or small ward-room so that several patients' natural recovery is supported for days without the practitioner present, banked at making.\n\nThe inscription steadies breathing, sleep and wound healing for compatible species within its bounds, and shows by a visible mark when its bank is low. It cannot perform surgery, cannot replace nursing, and helps recovery already under way rather than arresting a crisis; a patient who worsens needs a physician. Every additional bed and every day banked draws on the inscriber's Vitality, and the room fails if the field thins.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Healing",
+            "amount": 25
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Healing",
-        "amount": 25
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 516
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

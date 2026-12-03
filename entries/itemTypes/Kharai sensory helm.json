@@ -1,20 +1,29 @@
 {
   "Kharai sensory helm": {
-    "name": "Kharai sensory helm",
-    "description": "🟢 Uncommon · A protective helmet designed for Kharai biology — open-ear construction that preserves auditory discrimination, with scent channels that avoid filtering the information Kharai hearing and scenting depend on. [ Standard | Uncommon | Yalven Settled Fit ]",
-    "category": "Armor",
-    "slot": "head",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 30
+    "id": "Kharai sensory helm",
+    "components": {
+      "ItemDefinition": {
+        "name": "Kharai sensory helm",
+        "description": "🟢 Uncommon · A protective helmet designed for Kharai biology — open-ear construction that preserves auditory discrimination, with scent channels that avoid filtering the information Kharai hearing and scenting depend on. [ Standard | Uncommon | Yalven Settled Fit ]",
+        "category": "Armor",
+        "slot": "head",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Listening",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Listening",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 201
       }
-    ]
+    }
   }
 }

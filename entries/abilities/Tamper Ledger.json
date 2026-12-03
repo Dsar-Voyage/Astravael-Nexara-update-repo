@@ -1,24 +1,33 @@
 {
   "Tamper Ledger": {
-    "name": "Tamper Ledger",
-    "description": "Inscribe a keyed feature onto a working so it records each attempt to read, alter or break it, which the practitioner can read back as a sequence of touches with a rough time and method.\n\nExpert inscription writes memory into a mark, where earlier stages only verify. The ledger notes that a touch happened and how, not who; it names no one and sees no face. It fills after a handful of entries, must be read in person, and can itself be broken by a practitioner who knows it is there. The making is banked and modest, but a ledger set on another's working needs their consent or leaves evidence of trespass.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Tamper Ledger",
+    "components": {
+      "Ability": {
+        "name": "Tamper Ledger",
+        "description": "Inscribe a keyed feature onto a working so it records each attempt to read, alter or break it, which the practitioner can read back as a sequence of touches with a rough time and method.\n\nExpert inscription writes memory into a mark, where earlier stages only verify. The ledger notes that a touch happened and how, not who; it names no one and sees no face. It fills after a handful of entries, must be read in person, and can itself be broken by a practitioner who knows it is there. The making is banked and modest, but a ledger set on another's working needs their consent or leaves evidence of trespass.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Sealcraft",
+            "amount": 20
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 20
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Sealcraft",
-        "amount": 20
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 523
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

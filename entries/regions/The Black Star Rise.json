@@ -1,30 +1,38 @@
 {
   "The Black Star Rise": {
-    "x": 15,
-    "y": -6,
-    "name": "The Black Star Rise",
-    "basicInfo": "[Lv 3-92 · High] Black star-glass rises in close ranks across this ground, the towers gridded with red command-light and inlaid at their upper stages with gold status marking. The Ascendant Keep stands among them, heavier than the rest and set behind its own approaches. Elevated civic routes cross at several levels and checkpoint bridges close the gaps between. Paving underfoot is engineered to swallow footfall, so Quilrath is bright here and very quiet. That paving runs seamless from tower base to tower base, unbroken by kerb or step, and takes the red grid back off the glass. Patrol drones cross overhead without sound. Part of Quilrath.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Black Star Rise",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -6,
+        "name": "The Black Star Rise",
+        "basicInfo": "[Lv 3-92 · High] Black star-glass rises in close ranks across this ground, the towers gridded with red command-light and inlaid at their upper stages with gold status marking. The Ascendant Keep stands among them, heavier than the rest and set behind its own approaches. Elevated civic routes cross at several levels and checkpoint bridges close the gaps between. Paving underfoot is engineered to swallow footfall, so Quilrath is bright here and very quiet. That paving runs seamless from tower base to tower base, unbroken by kerb or step, and takes the red grid back off the glass. Patrol drones cross overhead without sound. Part of Quilrath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fff48fc7-131d-4340-a03d-085be1868873.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9c303bec-c24f-4aa1-898f-87491983fea3.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 92
+        },
+        "factions": [
+          "House Dravon"
+        ],
+        "hiddenInfo": "The Inner Circle is beautiful because the suffering has been pushed outward. Movement runs on Access Levels 0 through 9, and access can be lowered after a relative's bad audit, raised to bait someone into a room, or revoked mid-errand so a citizen learns their new standing at a rank gate in front of witnesses. The Red Ledger Intake Office is where the machinery shows a seam: a few citizens in its queue are holding the edge of the disappearing-records scandal that runs to Red Ledger Prime, and none of them are told. Inside the Ascendant Keep, Kaldor Dravon remains fully in command and deliberately permits the succession pressure between Sorin and Vaelen, while the Red War Room holds Ignivex pressure, Dustfall containment and the early shape of off-world routes. Nivarek observes every oath, and the next advancement trial is where someone's loyalty will be quietly lost.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 92
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 92
-    },
-    "factions": [
-      "House Dravon"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

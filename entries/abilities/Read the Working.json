@@ -1,29 +1,38 @@
 {
   "Read the Working": {
-    "name": "Read the Working",
-    "description": "Read an opposing practitioner's active workings mid-duel and fence around them. It reads workings, not minds.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Read the Working",
+    "components": {
+      "Ability": {
+        "name": "Read the Working",
+        "description": "Read an opposing practitioner's active workings mid-duel and fence around them. It reads workings, not minds.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Lantern signal fencing",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Field Awareness",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Lantern signal fencing",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Field Awareness",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 802
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "Corner Water": {
-    "x": 1,
-    "y": -20,
-    "name": "Corner Water",
-    "basicInfo": "[Transit · Moderate] Corner sea, navy-dark and heavy, its long swells passing beneath without breaking and its colour unvaried to every edge. The swell comes from a single quarter and runs out of the frame without meeting anything to turn it. There is no cloud and no coast anywhere in the frame. Light falls straight in and comes back barely at all. The horizon closes as a hard ring of slightly lighter blue, and the only difference between sky and sea is which of them is darker. Anything crossing this water is doing so to reach somewhere else, and carries the whole leg in reserve, since nothing here supports a stop.\n\nNothing marks Corner Water but swell; the crossing is made on held height and remembered bearing. A downed traveller is a rescue only if someone saw them go down.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Corner Water",
+    "components": {
+      "Region": {
+        "x": 1,
+        "y": -20,
+        "name": "Corner Water",
+        "basicInfo": "[Transit · Moderate] Corner sea, navy-dark and heavy, its long swells passing beneath without breaking and its colour unvaried to every edge. The swell comes from a single quarter and runs out of the frame without meeting anything to turn it. There is no cloud and no coast anywhere in the frame. Light falls straight in and comes back barely at all. The horizon closes as a hard ring of slightly lighter blue, and the only difference between sky and sea is which of them is darker. Anything crossing this water is doing so to reach somewhere else, and carries the whole leg in reserve, since nothing here supports a stop.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5119682e-0ac1-4cad-b008-408de02a28e6.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e3f2992c-587b-44f2-bb32-9105496c10de.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing marks Corner Water but swell; the crossing is made on held height and remembered bearing. A downed traveller is a rescue only if someone saw them go down.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 299
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

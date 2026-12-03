@@ -1,29 +1,38 @@
 {
   "Field Survey": {
-    "name": "Field Survey",
-    "description": "Survey an area for all active workings, residual inscriptions, and latent effects simultaneously, mapping the magical environment in full. Dense or layered effects can obscure each other.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Detection and inspection",
-        "amount": 1
+    "id": "Field Survey",
+    "components": {
+      "Ability": {
+        "name": "Field Survey",
+        "description": "Survey an area for all active workings, residual inscriptions, and latent effects simultaneously, mapping the magical environment in full. Dense or layered effects can obscure each other.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Detection and inspection",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Detection",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Detection",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 131
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

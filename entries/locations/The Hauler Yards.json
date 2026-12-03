@@ -1,24 +1,20 @@
 {
   "The Hauler Yards": {
-    "name": "The Hauler Yards",
-    "region": "Hauler's Row",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The road-freight terminal on Helvyra's landward approach, where overland convoys terminate and the farm belt's produce and seasonal labour enter the city. Wide hardstanding aprons, staging lanes marked in route colour-code, open sky and dust. The rhythm here is arrival-and-turnaround rather than the river's tidal patience. This is where the road meets the rest of the interchange: roads come in, and transfer runs down to Routefall Market and the Grand Waypoint, which makes the yards the city's only established contact point with its hinterland. The long low shapes of vehicles built to cross a continent stand uncoupling on the aprons, a produce transfer hall behind them smells of the belt rather than the river, and a hiring wall posts the season's work. Convoy crews come off long hauls, transfer handlers and produce factors work the lanes, and seasonal farmhands arrive for a season and leave again. Corsair route contracts govern the traffic and Common Scale grading governs the produce, while the Bank Wardens have no authority out here at all. It is a freight terminal rather than a traveller terminus, since Lunar Gates are how travellers normally arrive, but nothing about the roads forbids a person walking in on one.",
-    "hiddenInfo": "A recent convoy arrived short, and the paperwork at the Route Inspection Post balances in a way that the load itself does not. More awkwardly, cargo that should have come by river has been arriving by road, at cost, and nobody involved will say why, which points at something on the Longreach that somebody wants avoided. The Bank Wardens have no authority out here, a fact convoy crews mention often and cheerfully, so the yards run on Corsair route contracts and Common Scale grading alone. The Hiring Wall posts seasonal work from before dawn and is exactly the kind of place Pell Odran passes through without staying: he fled a bonded-labour contract and keeps moving, and that contract can follow a person into the city through a posting board as easily as through a court. Produce failure in the belt would show up here first, in grades and volumes, days before the market or any household felt it.",
-    "areas": {
-      "Convoy Aprons": {
-        "description": "Wide hardstanding where automated hauler trains uncouple after crossing a continent: long low vehicles, road dust to the roofline, crews stepping down stiff. The aprons are deafening during an uncoupling and silent between arrivals. A train that comes in with a trailer short is noticed here before anywhere else. The hardstanding is open to the sky and to the wind off the approach, marked in route colour-code and worn through along the standing lines. Uncoupling is automated and precise and still throws a great deal of dust. Between arrivals these are the emptiest large spaces in Helvyra, which crews off the river find unsettling.",
-        "paths": [
-          "Crew Rest Rooms",
-          "Route Inspection Post",
-          "Staging Lanes",
-          "The Hiring Wall"
-        ],
+    "id": "The Hauler Yards",
+    "components": {
+      "Location": {
+        "name": "The Hauler Yards",
+        "region": "Hauler's Row",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The road-freight terminal on Helvyra's landward approach, where overland convoys terminate and the farm belt's produce and seasonal labour enter the city. Wide hardstanding aprons, staging lanes marked in route colour-code, open sky and dust. The rhythm here is arrival-and-turnaround rather than the river's tidal patience. This is where the road meets the rest of the interchange: roads come in, and transfer runs down to Routefall Market and the Grand Waypoint, which makes the yards the city's only established contact point with its hinterland. The long low shapes of vehicles built to cross a continent stand uncoupling on the aprons, a produce transfer hall behind them smells of the belt rather than the river, and a hiring wall posts the season's work. Convoy crews come off long hauls, transfer handlers and produce factors work the lanes, and seasonal farmhands arrive for a season and leave again. Corsair route contracts govern the traffic and Common Scale grading governs the produce, while the Bank Wardens have no authority out here at all. It is a freight terminal rather than a traveller terminus, since Lunar Gates are how travellers normally arrive, but nothing about the roads forbids a person walking in on one.",
+        "hiddenInfo": "A recent convoy arrived short, and the paperwork at the Route Inspection Post balances in a way that the load itself does not. More awkwardly, cargo that should have come by river has been arriving by road, at cost, and nobody involved will say why, which points at something on the Longreach that somebody wants avoided. The Bank Wardens have no authority out here, a fact convoy crews mention often and cheerfully, so the yards run on Corsair route contracts and Common Scale grading alone. The Hiring Wall posts seasonal work from before dawn and is exactly the kind of place Pell Odran passes through without staying: he fled a bonded-labour contract and keeps moving, and that contract can follow a person into the city through a posting board as easily as through a court. Produce failure in the belt would show up here first, in grades and volumes, days before the market or any household felt it.",
+        "x": 148,
+        "y": 118,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f89dc354-f2d1-4d2b-ad31-31883dc691e1.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0cd13bcc-f749-49b2-afdd-cbe5020022ad.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,122 +23,20 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Convoy Aprons": true,
+          "Staging Lanes": true,
+          "Produce Transfer Hall": true,
+          "The Hiring Wall": true,
+          "Crew Rest Rooms": true,
+          "Route Inspection Post": true
         }
       },
-      "Staging Lanes": {
-        "description": "Marked lanes where uncoupled cargo waits for its onward leg, sorted by route colour-code rather than by owner. Transfer handlers work the lanes with reader gear, matching codes against contracts. Anything sitting past its window starts collecting questions, and occasionally starts collecting a different set of markings. The lanes are wide, coded by colour rather than named, and open on all sides, so a load's whole progress through them is visible from the inspection post. Handlers walk the rows in a steady rotation reading crates that mostly log themselves, and a load that changes lane without changing paperwork gets remembered later.",
-        "paths": [
-          "Convoy Aprons",
-          "Produce Transfer Hall",
-          "Route Inspection Post"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b34ef31b-fd7e-4fc8-8943-0671f6930ba1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Produce Transfer Hall": {
-        "description": "A covered hall that smells of the farm belt rather than the river: field crates, cold stores, and a Common Scale grading bench working steadily through the day's incoming. Produce factors haggle over grades while the load is still warm from the road. What passes here is on a Routefall stall by morning. The hall is cool along the store side and warm at the open doors, stacked with crates that carry their own logging and preservation seals bought at the belt end rather than in the city. Grading happens at the bench in full view, with the factor standing over it, and the smell changes with the season more sharply than anything else in Helvyra.",
-        "paths": [
-          "Route Inspection Post",
-          "Staging Lanes",
-          "The Hiring Wall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f5a26a9-ca58-404c-b9fc-d3f8a488a740.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Hiring Wall": {
-        "description": "A long posting wall of seasonal work, from harvest legs to convoy hands to transfer labour, with people waiting in front of it from before dawn. Terms are posted plainly, because contract literacy is taught in the city's schools. It is the kind of place a person passes through repeatedly without ever staying. The wall is plain and long and lit well before first light, with postings in standard form and a clerk taking names at one end. People wait in the cold in front of it with hot drinks, reading terms they can all parse, and a posting that is vague about its term is left standing while the others go.",
-        "paths": [
-          "Convoy Aprons",
-          "Crew Rest Rooms",
-          "Produce Transfer Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dea4e640-7a64-4655-adf2-6bacddd3d487.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Crew Rest Rooms": {
-        "description": "Bunk rooms, washing and a canteen for convoy crews between legs, built for turnaround rather than comfort. Long-haul crews sleep hard and talk about roads the city has never seen. Someone is always awake at the wrong hour, which makes this the best place in the yards to hear what really happened out on the route. The rooms are functional, warm and never entirely dark, with bunks in rotation, washing on a schedule and a counter open at whatever hour a train comes in. Nothing is decorated and everything is repaired. The building is half asleep at midday and fully awake in the small hours. Almost nobody in these rooms is from Helvyra, and almost nobody in them intends to stay.",
-        "paths": [
-          "Convoy Aprons",
-          "The Hiring Wall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/40903665-09f5-41f8-9062-06941370d749.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Route Inspection Post": {
-        "description": "Where inbound loads are checked against their contracts before entering the city's freight system: seals, counts, grading paperwork. Corsair route contracts give the post its authority, and the Bank Wardens have none out here, which convoy crews point out cheerfully. An inspector's query can hold a whole train on the apron. The post is a hard-sided building set where the lanes narrow, with reader gear, a seal bench and a window onto the aprons. Inspectors work a load against its contract rather than against a person, so the arguments here are brief, loud and entirely about time. A query is put to the paperwork before it is put to a crew, which the crews appreciate rather less than the post expects.",
-        "paths": [
-          "Convoy Aprons",
-          "Produce Transfer Hall",
-          "Staging Lanes"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/241af793-a1df-4b64-b220-b8fcdfe4387f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 114
       }
-    },
-    "x": 148,
-    "y": 118,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0221646c-3533-4a8b-a174-6e9195ad95cc.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

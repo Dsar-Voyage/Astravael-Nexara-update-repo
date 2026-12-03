@@ -1,0 +1,30 @@
+{
+  "nx_quilrath_checkpoint_planning": {
+    "id": "nx_quilrath_checkpoint_planning",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_quilrath_checkpoint_planning",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[\\s\\S]*"
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst input=check({type:'action-text'});\nconst action=String(Array.isArray(input)?input.at(-1)||'':input||'').trim()\n  .replace(/^(?!(?:i|we)\\b)[\\p{L}\\p{M} .'’-]{1,80}:[ \\t]+/iu,'');\n\nconst read=(type,key)=>check({type,key});\nconst num=key=>Number(read('read-number','quilrath.'+key))||0;\nconst flag=key=>read('read-boolean','quilrath.'+key)===true;\nconst day=Number(read('read-number','calendar.day'))||0;\n\nconst movement=num('night_permit')===1&&day<=num('permit_day')+10;\nconst owners=JSON.parse(storage.nxHomes||'{}').owners||{};\nconst players=Object.keys(read('player-level')||{});\nconst home=players.length===1&&owners[':'+players[0]]?.quilrath;\nconst residence=flag('outer_resident')||home?.price===null;\nconst escort=flag('outer_escort');\nconst cleared=movement||residence||flag('outer_permit')||escort;\n\nconst loc=read('party-location'),area=read('party-area');\nconst tick=Number(read('game-tick'))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst saved=storage.nxQuilrathPosition;\nconst prior=saved?.[0]===tick-1?saved.slice(1):c.tick===tick-1&&c.pos?.[0]?c.pos:[loc,area];\nconst gate=\"The Quilrath Gate\",arrival=\"The Arrival Processing\";\nconst cities=JSON.parse(storage.nxTravelCity||'{}'),q=5;\nconst inside=name=>cities[name]===q;\nconst wasInside=prior[0]===gate?read('read-string','quilrath.outer_side')!=='outside':inside(prior[0]);\nconst move=(/^(?:(?:i |we )?(?:decline|leave|thank)\\b[^.!?]*\\.\\s+)?(?:(?:i |we )?thank [^,.!?]+,\\s*then\\s+)?(?:once [^,]+, )?(?:i |we |please )?(?:label (?:my|our|the) (?:bags?|luggage|baggage), (?:take [^,.!?]+, )?and (?=board\\b))?(?:go|head|depart|cross|step|take|ride|fly|travel|return|pay|board|use|(?:keep|continue|resume|retry) (?:flying|walking|on foot|(?:the same|the|my|our) (?:flight|walk))|back away[^.!?]*?and take|(?:(?:decline|leave|thank)\\b[^.!?]*? (?:and|then) |keep (?:my|our) wings folded and )?(?:continue )?(?:walk(?:ing)?|hike|drive|sail))\\b/i.test(action)||/^(?:i |we )?(?:leave|exit)\\s+quilrath\\b/i.test(action))&&!/[?\\\"“]|\\b(?:don't|do not|might|would|tomorrow|how to)\\b/i.test(action);\nconst sneak=/^(?:i |we )?(?:try to |attempt to )?(?:sneak|slip|infiltrate)\\b/i.test(action)&&!/[?\\\"“]|\\b(?:don't|do not|might|would|tomorrow|how to)\\b/i.test(action);\nconst address=action.toLowerCase().split(/\\b(?:to|into|out of|for)\\s+/).at(-1).trim().replace(/\\s+on foot[.!]?$/,'');\nconst target=(move||sneak)&&Object.keys(cities).find(name=>address===name.toLowerCase()||\n  address.startsWith(name.toLowerCase()+',')||address.startsWith(name.toLowerCase()+'.')||\n  address.startsWith(name.toLowerCase()+' by '));\nconst namesQuilrath=inside(target)||/\\bquilrath\\b/i.test(address);\nconst border=(move||sneak)&&(wasInside?(target&&!inside(target)||/\\b(?:leave|exit|out of)\\s+quilrath\\b/i.test(action)):\n  namesQuilrath);\nconst exiting=wasInside&&move&&border;\n\nconst atGate=prior[0]===gate||loc===gate;\nif(!border&&!(atGate&&(move||sneak)&&!target)){skip=true;return;}\nconst outcome=[\"Resolve detection openly. Evasion requires a real played crossing.\",\"Approach for clearance, or pass if already at the checkpoint.\",\"Hold for clearance. Show no completed crossing or onward arrival.\"][sneak?0:cleared?1:2];\neffects.push({type:'story',instruction:String(\"QUILRATH CHECKPOINT. Use The Quilrath Gate / The Arrival Processing for lawful intercity entry and exit. Check clearance before passage. An uncleared party stays at the checkpoint or on its original side. A checkpoint clerk may verify an established credential. A sneak attempt has detection and record consequences. If evasion actually succeeds, show the risk and emit NX-QUILRATH-SNEAK: evaded on a line by itself. An attempt, plan, or detection never gets this receipt.\"+' '+outcome).slice(0,900)});\n\n})();",
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 774
+      }
+    }
+  }
+}

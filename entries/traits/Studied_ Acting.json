@@ -1,22 +1,31 @@
 {
   "Studied: Acting": {
-    "name": "Studied: Acting",
-    "description": "Prior study of portraying characters and emotions convincingly — voice modulation, body language, and staying in role under pressure.\n\nUseful for performance, undercover work, deception, diplomacy, and communicating stories. Grants Acting +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Acting before the story begins — prior training in portraying characters and emotions convincingly — voice modulation, body language, and staying in role under pressure. The +15 Acting bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Acting",
-        "modifier": 15
+    "id": "Studied: Acting",
+    "components": {
+      "Trait": {
+        "name": "Studied: Acting",
+        "description": "Prior study of portraying characters and emotions convincingly — voice modulation, body language, and staying in role under pressure.\n\nUseful for performance, undercover work, deception, diplomacy, and communicating stories. Grants Acting +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Acting before the story begins — prior training in portraying characters and emotions convincingly — voice modulation, body language, and staying in role under pressure. The +15 Acting bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Acting",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1305
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

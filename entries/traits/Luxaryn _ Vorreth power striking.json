@@ -1,29 +1,38 @@
 {
   "Luxaryn / Vorreth power striking": {
-    "name": "Luxaryn / Vorreth power striking",
-    "description": "⚔️ Heavy, committed striking: overwhelming single blows, heavy weapons and breaking a guard by force, with Luxaryn showmanship and Vorreth unpredictability.\n\nRequires Starian + Luxaryn or Vorreth background. ⚔️ Starting action: Committed Blow. 🎯 Skills: Striking +15, Blunt Weapons +10.",
-    "traitNarrativeEffects": "Actual prior training in Luxaryn / Vorreth power striking. The character ends fights with single, committed, heavy blows rather than long exchanges, with a Luxaryn flair for the crowd or a Vorreth refusal to be predictable. Every committed blow that misses leaves an opening.",
-    "unlockedBy": [
-      "Luxaryn",
-      "Vorreth"
-    ],
-    "excludedBy": [],
-    "requirements": [],
-    "abilities": [
-      "Committed Blow"
-    ],
-    "attributes": [],
-    "resources": [],
-    "skills": [
-      {
-        "skill": "Striking",
-        "modifier": 15
+    "id": "Luxaryn / Vorreth power striking",
+    "components": {
+      "Trait": {
+        "name": "Luxaryn / Vorreth power striking",
+        "description": "⚔️ Heavy, committed striking: overwhelming single blows, heavy weapons and breaking a guard by force, with Luxaryn showmanship and Vorreth unpredictability.\n\nRequires Starian + Luxaryn or Vorreth background. ⚔️ Starting action: Committed Blow. 🎯 Skills: Striking +15, Blunt Weapons +10.",
+        "traitNarrativeEffects": "Actual prior training in Luxaryn / Vorreth power striking. The character ends fights with single, committed, heavy blows rather than long exchanges, with a Luxaryn flair for the crowd or a Vorreth refusal to be predictable. Every committed blow that misses leaves an opening.",
+        "unlockedBy": [
+          "Luxaryn",
+          "Vorreth"
+        ],
+        "excludedBy": [],
+        "requirements": [],
+        "abilities": [
+          "Committed Blow"
+        ],
+        "attributes": [],
+        "resources": [],
+        "skills": [
+          {
+            "skill": "Striking",
+            "modifier": 15
+          },
+          {
+            "skill": "Blunt Weapons",
+            "modifier": 10
+          }
+        ],
+        "startingItems": []
       },
-      {
-        "skill": "Blunt Weapons",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1788
       }
-    ],
-    "startingItems": []
+    }
   }
 }

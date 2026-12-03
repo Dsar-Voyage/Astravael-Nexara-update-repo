@@ -1,20 +1,29 @@
 {
   "milestone_jobs_10": {
-    "name": "milestone_jobs_10",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "jobs.completed",
-        "operator": "equals",
-        "value": 10
+    "id": "milestone_jobs_10",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_jobs_10",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "jobs.completed",
+            "operator": "equals",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Ten completed jobs is a reputation, not a title. Somewhere the player works, someone now asks for them by name, and somewhere else someone has decided what kind of person they are. Show one of each over the next scenes, never both at once."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 636
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Ten completed jobs is a reputation, not a title. Somewhere the player works, someone now asks for them by name, and somewhere else someone has decided what kind of person they are. Show one of each over the next scenes, never both at once."
-      }
-    ]
+    }
   }
 }

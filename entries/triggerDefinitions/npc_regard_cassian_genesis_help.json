@@ -1,41 +1,50 @@
 {
   "npc_regard_cassian_genesis_help": {
-    "name": "npc_regard_cassian_genesis_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bCassian\\b"
+    "id": "npc_regard_cassian_genesis_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_cassian_genesis_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bCassian\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just done something personally meaningful for Cassian Genesis — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Cassian Genesis set — and Cassian Genesis knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Crucible Yard"
+          },
+          {
+            "type": "npc-relationship",
+            "npc": "Cassian Genesis",
+            "operator": "lessThanOrEqual",
+            "value": 78
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Cassian Genesis",
+            "operator": "add",
+            "value": 2
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just done something personally meaningful for Cassian Genesis — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Cassian Genesis set — and Cassian Genesis knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Crucible Yard"
-      },
-      {
-        "type": "npc-relationship",
-        "npc": "Cassian Genesis",
-        "operator": "lessThanOrEqual",
-        "value": 78
+      "Template": {},
+      "Order": {
+        "order": 667
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Cassian Genesis",
-        "operator": "add",
-        "value": 2
-      }
-    ]
+    }
   }
 }

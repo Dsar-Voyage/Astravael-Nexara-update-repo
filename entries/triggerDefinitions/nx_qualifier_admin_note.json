@@ -1,0 +1,40 @@
+{
+  "nx_qualifier_admin_note": {
+    "id": "nx_qualifier_admin_note",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_qualifier_admin_note",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Arena"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[\\s\\S]*"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Verify requirements normally. State them and the agreed fee; wait for separate explicit payment before debiting. Approval, booking, payment, clearance, read-backs: routine; no Major Event, XP or quest creation or progress. Offer the authored bout only if cleared and booked. Board and purse read-backs use verified native outcomes only. A slot or skipped date proves no result or payout. Preserve genuine treatment and played outcomes."
+          }
+        ],
+        "script": "(function(){\nconst actions=[].concat(check({type:'action-text'})||[]);\nconst area=check({type:'party-area'});\nconst atDesk=area==='Medic Gate'||area===\"Competitor Registration Hall\";\nconst admin=/\\b(?:admission|clear(?:ance|ed| me)|eligib(?:le|ility)|waiver|paperwork|fees?|sponsor(?:ship)?|open.entry)\\b/i;\nconst qualifier=/\\bqualifier\\b/i;\nconst verification=/\\b(?:check|confirm|verify|register|sign up|approve|approval|enter|requirements?|terms?|pay)\\b/i;\nconst care=/\\b(?:wound|injur\\w*|treat\\w*|heal\\w*|bandag\\w*|wrap|pain)\\b/i;\nconst feeContext=/\\b(?:qualifier|clearance|admission|Medic Gate)\\b[^\\n.!?]{0,100}\\b(?:fee|credits|payment)\\b/i;\nconst pay=/^(?:(?:i|we)\\s+)?(?:agree to pay|consent to pay|pay|hand over)(?:\\s+(?:it|the quoted amount|(?:\\d+(?:,\\d{3})*)\\s+credits?))?[.!]?$/i;\nconst registration=/\\b(?:register|registration|sign(?:ed|ing)?|quote|book(?:ing)?|fil(?:e|ing)|reserv(?:e|ation)|slot)\\b/i;\nconst board=/\\b(?:check|verify|read|consult|look at|ask|what|says?)\\b[^.!?]{0,90}\\b(?:board|slate|purse|appearance|payout|standings)\\b/i;\nconst recent=String(check({type:'story-text'})||'').split('\\n').filter(line=>line.trim()).slice(-3);\nif(!actions.some(action=>{\n  const input=String(action).trim().replace(/^(?!(?:i|we)\\b)[\\p{L}\\p{M} .'’-]{1,80}:[ \\t]+/iu,'');\n  const forQualifier=qualifier.test(input);\n  return (board.test(input)&&(!care.test(input)||forQualifier))||atDesk&&(\n    (admin.test(input)&&(!care.test(input)||forQualifier))||\n    (forQualifier&&verification.test(input))||\n    (area===\"Competitor Registration Hall\"&&registration.test(input)&&!care.test(input))||\n    (pay.test(input)&&recent.some(line=>feeContext.test(line))));\n}))skip=true;\n})();",
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 788
+      }
+    }
+  }
+}

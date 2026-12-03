@@ -1,29 +1,38 @@
 {
   "Barrier Withdrawal": {
-    "name": "Barrier Withdrawal",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Meridian formation drill",
-        "amount": 1
+    "id": "Barrier Withdrawal",
+    "components": {
+      "Ability": {
+        "name": "Barrier Withdrawal",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Meridian formation drill",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Pull a line of willing allies back step by step behind carried barriers without opening a gap, so that the withdrawal never becomes a rout.\n\nWhat grew is moving the line rather than holding it. It needs actual barrier equipment and allies who know to move on the call; a flanking threat, broken equipment or an ally who runs opens the gap anyway, and it is slow by design.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 852
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Pull a line of willing allies back step by step behind carried barriers without opening a gap, so that the withdrawal never becomes a rout.\n\nWhat grew is moving the line rather than holding it. It needs actual barrier equipment and allies who know to move on the call; a flanking threat, broken equipment or an ally who runs opens the gap anyway, and it is slow by design.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

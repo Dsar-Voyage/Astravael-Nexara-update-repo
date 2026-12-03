@@ -1,25 +1,34 @@
 {
   "Disciplined Guard": {
-    "name": "Disciplined Guard",
-    "description": "Use your learned defensive position and awareness of nearby allies or exits to meet an immediate threat. Coordination requires actual communication; no formation, command rank or perfect defense appears automatically. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Dravon disciplined defense",
-        "amount": 1
+    "id": "Disciplined Guard",
+    "components": {
+      "Ability": {
+        "name": "Disciplined Guard",
+        "description": "Use your learned defensive position and awareness of nearby allies or exits to meet an immediate threat. Coordination requires actual communication; no formation, command rank or perfect defense appears automatically. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Dravon disciplined defense",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 16
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

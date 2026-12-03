@@ -1,29 +1,38 @@
 {
   "Interlock Guard": {
-    "name": "Interlock Guard",
-    "description": "Interlock your guard with one consenting ally so each covers the other, without merging. It needs their consent and a planned position.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Interlock Guard",
+    "components": {
+      "Ability": {
+        "name": "Interlock Guard",
+        "description": "Interlock your guard with one consenting ally so each covers the other, without merging. It needs their consent and a planned position.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Pattern interlock defense",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Reshaping",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Pattern interlock defense",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Reshaping",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 823
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

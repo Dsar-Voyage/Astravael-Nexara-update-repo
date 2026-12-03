@@ -1,53 +1,62 @@
 {
   "quest_unlock_solvraxis_who_left_whom": {
-    "name": "quest_unlock_solvraxis_who_left_whom",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Bellovari Market District"
+    "id": "quest_unlock_solvraxis_who_left_whom",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_solvraxis_who_left_whom",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Bellovari Market District"
+          },
+          {
+            "type": "read-number",
+            "key": "city.solvraxis",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "quest-status",
+            "questId": "Solvraxis — Who Left Whom",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Viaro Bellovari",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "Viaro Bellovari has asked the player in person to carry his reunion invitation to Arissa Bellovari in Relstaris and to sit as the neutral guest."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At Starfall Market in Bellovari Market District, Viaro Bellovari can offer this work during a direct conversation: Carry Viaro Bellovari's invitation to Arissa Bellovari in person and bring the reunion to an actual sitting, or an actual refusal, at the Silver Cup Pub. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Solvraxis — Who Left Whom"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.solvraxis_who_left_whom",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.solvraxis_who_left_whom'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.solvraxis_who_left_whom'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.solvraxis_who_left_whom',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.solvraxis",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "quest-status",
-        "questId": "Solvraxis — Who Left Whom",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "Viaro Bellovari",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "Viaro Bellovari has asked the player in person to carry his reunion invitation to Arissa Bellovari in Relstaris and to sit as the neutral guest."
+      "Template": {},
+      "Order": {
+        "order": 545
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At Starfall Market in Bellovari Market District, Viaro Bellovari can offer this work during a direct conversation: Carry Viaro Bellovari's invitation to Arissa Bellovari in person and bring the reunion to an actual sitting, or an actual refusal, at the Silver Cup Pub. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Solvraxis — Who Left Whom"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.solvraxis_who_left_whom",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.solvraxis_who_left_whom'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.solvraxis_who_left_whom'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.solvraxis_who_left_whom',operator:'set',value:_d});}}}"
+    }
   }
 }

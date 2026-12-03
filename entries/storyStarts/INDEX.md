@@ -1,4 +1,4 @@
-# storyStarts: 95 entries (10.23)
+# storyStarts: 96 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -14,6 +14,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Across the River | `Across the River` | [Across the River.json](<Across the River.json>) |
 | After the Applause | `After the Applause` | [After the Applause.json](<After the Applause.json>) |
 | An Evening Worth Crossing Worlds For | `An Evening Worth Crossing Worlds For` | [An Evening Worth Crossing Worlds For.json](<An Evening Worth Crossing Worlds For.json>) |
+| An Owned Door | `An Owned Door` | [An Owned Door.json](<An Owned Door.json>) |
 | An Unscheduled Afternoon | `An Unscheduled Afternoon` | [An Unscheduled Afternoon.json](<An Unscheduled Afternoon.json>) |
 | Another Genesis at the Table | `Another Genesis at the Table` | [Another Genesis at the Table.json](<Another Genesis at the Table.json>) |
 | Another Morning in the Ashrings | `Another Morning in the Ashrings` | [Another Morning in the Ashrings.json](<Another Morning in the Ashrings.json>) |

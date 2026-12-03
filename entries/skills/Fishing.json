@@ -1,9 +1,18 @@
 {
   "Fishing": {
-    "name": "Fishing",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: reading supported aquatic conditions and using appropriate tackle to catch an organism that is actually present. Not: maintaining a cultivated aquatic system, which is Aquaculture. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Fishing",
+    "components": {
+      "Skill": {
+        "name": "Fishing",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: reading supported aquatic conditions and using appropriate tackle to catch an organism that is actually present. Not: maintaining a cultivated aquatic system, which is Aquaculture. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
   }
 }

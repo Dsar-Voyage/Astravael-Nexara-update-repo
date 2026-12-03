@@ -1,15 +1,24 @@
 {
   "Information Brokerage": {
-    "name": "Information Brokerage",
-    "description": "Keep an unwritten map of who owes whom, who knows what and who talks to whom, and spend it in fragments: the name that opens a door, the rumour that arrives a day early, the favour called in at the right hour. Every use spends trust or a source; a map not fed by fresh conversation goes stale in weeks, and it covers only the circles actually kept.",
-    "bonus": 25,
-    "cooldown": 6,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Networking",
-        "amount": 20
+    "id": "Information Brokerage",
+    "components": {
+      "Ability": {
+        "name": "Information Brokerage",
+        "description": "Keep an unwritten map of who owes whom, who knows what and who talks to whom, and spend it in fragments: the name that opens a door, the rumour that arrives a day early, the favour called in at the right hour. Every use spends trust or a source; a map not fed by fresh conversation goes stale in weeks, and it covers only the circles actually kept.",
+        "bonus": 25,
+        "cooldown": 6,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Networking",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 640
       }
-    ]
+    }
   }
 }

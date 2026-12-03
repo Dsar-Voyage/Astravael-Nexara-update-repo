@@ -1,20 +1,29 @@
 {
   "Carried Voice": {
-    "name": "Carried Voice",
-    "description": "Make the user’s actual voice carry intelligibly through a distracting environment.\n\nNo forced obedience, automatic emotional calming, telepathy or proof that a listener understood or complied. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Vocal resonance",
-        "amount": 1
+    "id": "Carried Voice",
+    "components": {
+      "Ability": {
+        "name": "Carried Voice",
+        "description": "Make the user’s actual voice carry intelligibly through a distracting environment.\n\nNo forced obedience, automatic emotional calming, telepathy or proof that a listener understood or complied. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Vocal resonance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 4
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

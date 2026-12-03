@@ -1,35 +1,44 @@
 {
   "Visual artist": {
-    "name": "Visual artist",
-    "description": "Experienced in creating visual works — drawing, painting, photography, and other image-based art forms. A practiced visual artist has developed technical skill, an artistic eye, and the patience for detailed creative work.\n\n🎯 Skills: Drawing +20, Painting +10, Photography +10. Agility +1.\nChoose the *In training* version if your character is a beginner or still learning.",
-    "traitNarrativeEffects": "This character has real experience visual arts: drawing, painting, photography, composition, and developing a personal creative practice. The listed skill bonuses (Drawing +20, Painting +10, Photography +10) and Agility +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
-    "attributes": [
-      {
-        "attribute": "agility",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Drawing",
-        "modifier": 20
+    "id": "Visual artist",
+    "components": {
+      "Trait": {
+        "name": "Visual artist",
+        "description": "Experienced in creating visual works — drawing, painting, photography, and other image-based art forms. A practiced visual artist has developed technical skill, an artistic eye, and the patience for detailed creative work.\n\n🎯 Skills: Drawing +20, Painting +10, Photography +10. Agility +1.\nChoose the *In training* version if your character is a beginner or still learning.",
+        "traitNarrativeEffects": "This character has real experience visual arts: drawing, painting, photography, composition, and developing a personal creative practice. The listed skill bonuses (Drawing +20, Painting +10, Photography +10) and Agility +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Drawing",
+            "modifier": 20
+          },
+          {
+            "skill": "Painting",
+            "modifier": 10
+          },
+          {
+            "skill": "Photography",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
       },
-      {
-        "skill": "Painting",
-        "modifier": 10
-      },
-      {
-        "skill": "Photography",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1433
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

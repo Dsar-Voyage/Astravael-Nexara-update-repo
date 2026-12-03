@@ -1,31 +1,40 @@
 {
   "Pyrothermal force": {
-    "name": "Pyrothermal force",
-    "description": "Heat is yours to give. Your affinity applies concentrated warmth through contact — heating metal for forging, warming a surface, igniting prepared material, or pushing thermal force into a target.\n\nPracticed technique: *Heat Palm* — apply deliberate heat to an exposed contacted target or workpiece.\n\nGood for: metalwork, survival, field repair, cooking, combat at touch range.",
-    "traitNarrativeEffects": "Pyrothermal force expression. The character applies deliberate concentrated heat through contact. This is thermal addition, not fire control, smoke manipulation, or heat immunity. Uncontrolled material can ignite — the user must know what they're heating. Practice grants Heat Palm and Affinity Control +10. Output scales with effort; sustained heating of large or resistant material is taxing. No ranged fire projection without separate technique, or safe heating of unknown materials.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Affinity Control",
-        "modifier": 1
+    "id": "Pyrothermal force",
+    "components": {
+      "Trait": {
+        "name": "Pyrothermal force",
+        "description": "Heat is yours to give. Your affinity applies concentrated warmth through contact — heating metal for forging, warming a surface, igniting prepared material, or pushing thermal force into a target.\n\nPracticed technique: *Heat Palm* — apply deliberate heat to an exposed contacted target or workpiece.\n\nGood for: metalwork, survival, field repair, cooking, combat at touch range.",
+        "traitNarrativeEffects": "Pyrothermal force expression. The character applies deliberate concentrated heat through contact. This is thermal addition, not fire control, smoke manipulation, or heat immunity. Uncontrolled material can ignite — the user must know what they're heating. Practice grants Heat Palm and Affinity Control +10. Output scales with effort; sustained heating of large or resistant material is taxing. No ranged fire projection without separate technique, or safe heating of unknown materials.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Affinity Control",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Heat Palm"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1494
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Heat Palm"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

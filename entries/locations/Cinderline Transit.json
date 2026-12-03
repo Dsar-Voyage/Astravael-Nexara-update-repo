@@ -1,25 +1,20 @@
 {
   "Cinderline Transit": {
-    "name": "Cinderline Transit",
-    "region": "Cinderline Junction",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The Cinderline is Ignivex's internal movement system, treated as a single citywide location: heat-resistant lanes, thermal lift platforms and controlled vent routes threaded through a city built around its own heat. It connects the districts and provides protected access to the Lunar Gate. The Cinderline is infrastructure before it is a service: lanes surfaced against sustained heat and settling ash, thermal lift platforms driven off the city's own supply, and controlled vent routes gated and signed where people pass alongside moving hot gas. It hums, it runs warm, and it carries a dry mineral smell residents associate with getting somewhere. There are no per-district stations, and the network's topology and route geometry are not published; the crews hold the real knowledge of it in their heads. A working day is commuters, freight, response crews drilling the reserved paths, gate traffic moving under watch, and controllers reading lane conditions, lift states and vent pressures off live boards. The standing worry is deliberate damage rather than wear, because Dravon pressure targets systems more often than walls. Commuters, response crews and travellers heading for the gate all share it.",
-    "hiddenInfo": "The Cinderline is also one of Ignivex's most serious exposures. Standing Dravon pressure targets systems rather than open walls, and a movement network is the obvious system to target — which is why a lane fault, a stuck lift or a vent anomaly is never treated as merely mechanical here, and why transit crews get questioned in a way that occasionally curdles into suspicion of their own colleagues. The emergency response paths serve Rava Caldris's response teams, so the network's condition is directly a civilian-survival matter: if the paths are down when a breach happens, people who could have been evacuated are not. The Line Control Room carries that weight constantly. What the city has deliberately never written down is the Cinderline's actual topology — there are no per-district stations, and the route geometry and line count are undefined even to most of the people who ride it daily. The vent paths are among the routes the Cinder Run passes through, though the Run has no fixed course.\n\nThe network's real topology is deliberately unwritten and lives in the crews' heads.",
-    "areas": {
-      "The Heat-Resistant Lanes": {
-        "description": "The network's main running lanes, surfaced in materials that shrug off sustained heat and the ash that settles on everything in this city. Traffic moves through them constantly. The running surfaces are laid in dark material that sheds ash and takes heat without softening, edged in ember-line marking so the boundary reads even in poor light. Traffic is mixed, people on foot, handcarts, loaded crews, and it sorts itself by pace without much instruction. Ash is swept off on a standing rotation, and a lane that has not been swept is the first thing riders complain about and the last thing anyone gets to. The lanes hum at a pitch riders stop noticing, and a change in that pitch will empty a crowded lane faster than any announcement.",
-        "paths": [
-          "Protected Gate Access",
-          "The Controlled Vent Routes",
-          "The Emergency Response Paths",
-          "The Line Control Room",
-          "The Thermal Lift Platforms"
-        ],
+    "id": "Cinderline Transit",
+    "components": {
+      "Location": {
+        "name": "Cinderline Transit",
+        "region": "Cinderline Junction",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The Cinderline is Ignivex's internal movement system, treated as a single citywide location: heat-resistant lanes, thermal lift platforms, and controlled vent routes threaded through a city built around its own heat. It connects the districts and provides protected access to the Lunar Gate. The Cinderline is infrastructure before it is a service: lanes surfaced against sustained heat and settling ash, thermal lift platforms driven off the city's own supply, and controlled vent routes gated and signed where people pass alongside moving hot gas. It hums, runs warm, and carries a dry mineral smell that residents associate with getting somewhere. There are no per-district stations, and the network's topology and route geometry are not published; the crews hold the real knowledge of it in their heads. A working day brings commuters, freight, response crews drilling the reserved paths, gate traffic moving under watch, and controllers reading lane conditions, lift states, and vent pressures off live boards. The standing worry is deliberate damage rather than wear, because Dravon pressure targets systems more often than walls. Commuters, response crews, and travelers heading for the gate all share it.",
+        "hiddenInfo": "The Cinderline is also one of Ignivex's most serious exposures. Standing Dravon pressure targets systems rather than open walls, and a movement network is the obvious system to target — which is why a lane fault, a stuck lift or a vent anomaly is never treated as merely mechanical here, and why transit crews get questioned in a way that occasionally curdles into suspicion of their own colleagues. The emergency response paths serve Rava Caldris's response teams, so the network's condition is directly a civilian-survival matter: if the paths are down when a breach happens, people who could have been evacuated are not. The Line Control Room carries that weight constantly. What the city has deliberately never written down is the Cinderline's actual topology — there are no per-district stations, and the route geometry and line count are undefined even to most of the people who ride it daily. The vent paths are among the routes the Cinder Run passes through, though the Run has no fixed course.\n\nThe network's real topology is deliberately unwritten and lives in the crews' heads.",
+        "x": 15,
+        "y": -15,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d9a5f168-c587-4f64-93c2-6057d47e7c57.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f3d5b00-ca07-461a-a5dc-230d34682a84.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,140 +23,21 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Heat-Resistant Lanes": true,
+          "The Thermal Lift Platforms": true,
+          "The Controlled Vent Routes": true,
+          "The Emergency Response Paths": true,
+          "Protected Gate Access": true,
+          "The Line Control Room": true,
+          "The Transit Crew Rooms": true
         }
       },
-      "The Thermal Lift Platforms": {
-        "description": "Powered lift platforms that move people and cargo between the city's levels, driven off the thermal supply. Crews load and clear them in quick cycles. The platforms are open decks with waist rails and marked loading zones, their machinery housed below and audible through the floor as a rising note. Crews call the load, clear the line and go. Cargo and people share a deck as a matter of course, which means a rider's ankles are the responsibility of whoever stacked the crates. The platforms rise smoothly and stop hard, and newcomers are easy to spot because they are the ones who forget to brace at the top.",
-        "paths": [
-          "Protected Gate Access",
-          "The Heat-Resistant Lanes",
-          "The Transit Crew Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/93ed538a-a6f9-45ef-bf74-e31f1ba849ba.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Controlled Vent Routes": {
-        "description": "Passages routed alongside the city's vent system, regulated so people can pass where hot gas also moves. Signage and gates govern access tightly. The passages are narrow, gated at both ends and marked at intervals with the route's condition and current state. Hot gas moves alongside the walkway behind grating and shielding, and the sound of it is a steady rush rather than a roar. Crews check the gates on rotation and find them propped often enough that the propping has become a recurring argument of its own. The routes run warmer than the lanes and carry a dry, mineral smell, and locals use them as a shortcut more often than the control room would like.",
-        "paths": [
-          "The Emergency Response Paths",
-          "The Heat-Resistant Lanes"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6df9e023-2fbe-4455-8f2e-53491346e0dc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Emergency Response Paths": {
-        "description": "Reserved paths kept clear for Rava Caldris's emergency response teams to cross the city fast during a breach, fire or evacuation. They are drilled regularly and never used casually. The paths are marked along their whole length and kept clear, with clearance points and equipment stations inventoried whether or not anything has been used. Drills run them at speed and without announcement while ordinary traffic is held back. Rava Caldris's crews have no patience for pride on these routes and less for obstruction, and whoever caused a blockage hears about it publicly. Finding one blocked is treated as a serious incident, because the difference it makes is measured in civilian lives.",
-        "paths": [
-          "The Controlled Vent Routes",
-          "The Heat-Resistant Lanes",
-          "The Line Control Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ffad2a5-8aa0-4c13-8d69-bcb10bf631d0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Protected Gate Access": {
-        "description": "The secured run that carries traffic between the city and the Ignivex Lunar Gate, monitored along its whole length. Arrivals move inward through it under watch. The run is enclosed and monitored, with checkpoints at intervals, heat-armored fittings and lighting that leaves nowhere unobserved. Traffic moves under the direction of the crews working it rather than at its own pace. Arrivals come inward with their business already noted at the gate and departing travellers are counted again on the way out, because Ignivex is connected but not widely open and the difference is enforced here rather than argued about. It is the one stretch of the Cinderline where being asked who a traveller is and where they are going is entirely routine.",
-        "paths": [
-          "The Heat-Resistant Lanes",
-          "The Thermal Lift Platforms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b4cb210-80d5-471e-9c0c-bcdca3724859.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Line Control Room": {
-        "description": "The network's control room, walled with live readouts of lane conditions, lift states, vent pressures and response-path status. Rotations on the desk are kept short by policy. The room is walled with live boards and kept dim enough to read them by, controller positions facing the displays and a standing space behind for whoever has come to ask about a fault. Rotations are short because attention is the job. Controllers speak in a clipped shorthand that visitors find rude and crews find efficient, and the shift handover is the longest conversation any of them have all day. Every fault that appears on these boards gets logged twice — once as a mechanical event, once as a question about whether it was one.",
-        "paths": [
-          "The Emergency Response Paths",
-          "The Heat-Resistant Lanes",
-          "The Transit Crew Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9522cdfc-7b84-4220-a490-4938b2575e58.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Transit Crew Rooms": {
-        "description": "Crew rooms where transit workers change, eat and hand over shifts, with equipment lockers and a standing kettle nobody admits to owning. Crews talk shop constantly. The rooms are cramped and comfortable in the way working rooms become, with lockers, a long bench, a heat plate and gear hung to dry above it. Crews eat here, sleep here between doubled shifts, and argue about lanes, lifts and management in roughly that order. New crew are taught the network by being walked through it, because no document matches what the people who run it actually know. They know the network's real quirks far better than any official description of it, and they trade that knowledge as a kind of currency.",
-        "paths": [
-          "The Line Control Room",
-          "The Thermal Lift Platforms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/61026e57-acdc-4f3c-8347-5e6231ee02a9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 122
       }
-    },
-    "x": 15,
-    "y": -15,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b87cf453-28b8-444a-b690-2afe3515460d.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

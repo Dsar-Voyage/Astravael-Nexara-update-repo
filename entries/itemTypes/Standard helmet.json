@@ -1,15 +1,24 @@
 {
   "Standard helmet": {
-    "name": "Standard helmet",
-    "description": "⚪ Common · A fitted protective helmet meeting baseline security and industrial specifications. Adequate impact and penetration resistance for standard threat levels. [ Standard | Common | Quilrath Equipment Row ]",
-    "category": "Armor",
-    "slot": "head",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 30
+    "id": "Standard helmet",
+    "components": {
+      "ItemDefinition": {
+        "name": "Standard helmet",
+        "description": "⚪ Common · A fitted protective helmet meeting baseline security and industrial specifications. Adequate impact and penetration resistance for standard threat levels. [ Standard | Common | Quilrath Equipment Row ]",
+        "category": "Armor",
+        "slot": "head",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 30
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 195
       }
-    ]
+    }
   }
 }

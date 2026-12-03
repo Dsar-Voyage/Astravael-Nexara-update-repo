@@ -1,34 +1,43 @@
 {
   "Armed Subject Hold": {
-    "name": "Armed Subject Hold",
-    "description": "Restrain one person holding a blade or sidearm at contact range, controlling the weapon and the person together so that the weapon leaves their hand and they are held without lasting harm to either of you.\n\nThis is the lane's answer to a weapon, and it stays nonlethal on both sides: the intended end is the weapon on the floor and the person restrained and breathing. Contact range only; a shot fired during the attempt is still a shot, and a second armed person is not covered. It is protective and consent-aware in purpose, meant for the moment a situation turns, and it releases when the threat ends. Against a powered edge a slip cuts you, not them.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Armed Subject Hold",
+    "components": {
+      "Ability": {
+        "name": "Armed Subject Hold",
+        "description": "Restrain one person holding a blade or sidearm at contact range, controlling the weapon and the person together so that the weapon leaves their hand and they are held without lasting harm to either of you.\n\nThis is the lane's answer to a weapon, and it stays nonlethal on both sides: the intended end is the weapon on the floor and the person restrained and breathing. Contact range only; a shot fired during the attempt is still a shot, and a second armed person is not covered. It is protective and consent-aware in purpose, meant for the moment a situation turns, and it releases when the threat ends. Against a powered edge a slip cuts you, not them.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Castro / Valcoro restraint practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Nonlethal Control",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Escorting",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Castro / Valcoro restraint practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Nonlethal Control",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Escorting",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 583
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Controlled Shot": {
-    "name": "Controlled Shot",
-    "description": "With an actually held and usable familiar firearm, take a deliberate shot after checking the target, line of fire and surroundings. Apply real ammunition, recoil, range, cover, authorization and consequences. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Firearm fundamentals",
-        "amount": 1
+    "id": "Controlled Shot",
+    "components": {
+      "Ability": {
+        "name": "Controlled Shot",
+        "description": "With an actually held and usable familiar firearm, take a deliberate shot after checking the target, line of fire and surroundings. Apply real ammunition, recoil, range, cover, authorization and consequences. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Firearm fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Firearms",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Inspection",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Firearms",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Inspection",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 11
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

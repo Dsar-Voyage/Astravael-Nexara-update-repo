@@ -1,24 +1,20 @@
 {
   "Glass Threshold Market": {
-    "name": "Glass Threshold Market",
-    "region": "The Glass Threshold",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 1,
-    "x": 16,
-    "y": -6,
-    "basicInfo": "The commercial transition between Quilrath's inner star-glass district and the outer composite city. Shops and services line the ground level where star-glass frontage gives way to grey composite, catering to residents who can afford more than the Numbered Streets but less than the inner city. Licensed vendors, approved service providers, and the occasional establishment that has survived three changes of regulation. Surveillance pylons line the planted strips between buildings, watching everything.",
-    "hiddenInfo": "The Glass Threshold is where Dravon's economy meets its population. The licensed businesses here pay fees that fund inner-city maintenance, and the fee schedule is calibrated to extract the maximum that each business can survive. A Kathvar-backed lending service operates behind a licensed provisions shop, offering standing-grade improvement loans at rates that keep borrowers paying for years. The surveillance pylons record everything but the footage is reviewed only when Nivarek requests it, which means most transactions here are watched but not seen.",
-    "areas": {
-      "Threshold Arcade": {
-        "description": "A covered shopping arcade running along the ground level of the last star-glass building before the composite begins. The glass frontage overhead throws refracted red command-light across the arcade floor. Shops sell regulated goods: approved clothing, personal equipment, communication devices, and provisions at controlled prices. The arcade is clean, orderly, and monitored — the transition from the inner city's polish to the outer city's function happens one shop at a time.",
-        "paths": [
-          "Threshold Plaza",
-          "Licensed Provisions Hall"
-        ],
+    "id": "Glass Threshold Market",
+    "components": {
+      "Location": {
+        "name": "Glass Threshold Market",
+        "region": "The Glass Threshold",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 1,
+        "x": 16,
+        "y": -6,
+        "basicInfo": "The Glass Threshold Market forms the commercial transition between Quilrath's inner star-glass district and the outer composite city. Shops and services line the ground level where star-glass frontage gives way to gray composite, catering to residents who can afford more than the Numbered Streets offer but less than the inner city demands. The district brings together licensed vendors, approved service providers, and the occasional establishment that has survived three changes of regulation. Along the planted strips between the buildings, surveillance pylons stand in line, watching everything.",
+        "hiddenInfo": "The Glass Threshold is the point where Dravon's economy directly meets its population. The licensed businesses operating here pay fees that fund inner-city maintenance, under a fee schedule carefully calibrated to extract the maximum amount that each business can survive paying. Behind a licensed provisions shop, a Kathvar-backed lending service operates, offering standing-grade improvement loans at rates that keep borrowers paying for years. The surveillance pylons record everything that happens, yet the footage is reviewed only when Nivarek specifically requests it—meaning that most transactions here are watched but not seen.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/27b6efc1-c29e-4b5b-9c67-eddb3577dd95.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1775cae8-10bd-4e58-835d-8d444a7c68aa.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,78 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Threshold Arcade": true,
+          "Threshold Plaza": true,
+          "Licensed Provisions Hall": true,
+          "Pylon Walk": true
         }
       },
-      "Threshold Plaza": {
-        "description": "An open plaza where the star-glass frontage ends and the planted strip begins, with benches, a public water point, and a surveillance pylon at each corner. The plaza is a crossing point between the inner and outer city — residents moving inward for work pass residents moving outward after shift. A public address system plays civic announcements at intervals. The plaza's design is deliberate: open sightlines in every direction, no blind spots, no place to gather that is not observed.",
-        "paths": [
-          "Threshold Arcade",
-          "Licensed Provisions Hall",
-          "Pylon Walk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a80c74f2-2cf5-4135-9d37-537dd8932b4c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Licensed Provisions Hall": {
-        "description": "A large provisions store where outer-city residents buy staples at regulated prices. The hall is functional — shelving units in rows, a weighing counter, a payment terminal, and a standing-grade verification scanner at the entrance that determines which price tier each customer pays. The provisions are adequate and unvaried. Behind the counter, a back room serves as the front for a Kathvar lending operation that most customers know about and the hall manager pretends not to.",
-        "paths": [
-          "Threshold Arcade",
-          "Threshold Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ca797778-05e2-46b0-a8bb-0f8e85ad3da0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Pylon Walk": {
-        "description": "A planted strip between the glass threshold and the outer composite blocks, lined with surveillance pylons at regular intervals. The plants are low, squared, and maintained by a civic crew that works on schedule. The pylons record movement, conversation proximity, and standing-grade transponder data. Walking the Pylon Walk is the fastest route between the Threshold and the Numbered Streets, and residents do it quickly, heads down, without stopping.",
-        "paths": [
-          "Threshold Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c54eb700-5916-410b-93e8-86123e365c0e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 161
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e0017a78-7104-4884-abae-d28d235f05b7.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

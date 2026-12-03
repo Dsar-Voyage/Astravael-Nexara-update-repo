@@ -1,29 +1,38 @@
 {
   "Room Sweep": {
-    "name": "Room Sweep",
-    "description": "Read residue across a whole surface or room by contact with its floor, walls and fixtures, placing where people stood, moved, waited or struggled.\n\nScope grows from an object to a scene: laying hands on the room builds a picture of who was where and what was felt in that spot, useful for reconstructing a fight, a meeting or a flight. Refinement lets the sweep be done quickly while others work the same room. It yields positions and emotional tone, not identities, words or the order of events unless a strong impression sets a clear before and after. Heavily trafficked places read as a blur, and open ground with no surfaces to touch gives nothing.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Room Sweep",
+    "components": {
+      "Ability": {
+        "name": "Room Sweep",
+        "description": "Read residue across a whole surface or room by contact with its floor, walls and fixtures, placing where people stood, moved, waited or struggled.\n\nScope grows from an object to a scene: laying hands on the room builds a picture of who was where and what was felt in that spot, useful for reconstructing a fight, a meeting or a flight. Refinement lets the sweep be done quickly while others work the same room. It yields positions and emotional tone, not identities, words or the order of events unless a strong impression sets a clear before and after. Heavily trafficked places read as a blur, and open ground with no surfaces to touch gives nothing.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Object impressions and residue",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Object impressions and residue",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 411
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

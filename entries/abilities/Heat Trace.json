@@ -1,24 +1,33 @@
 {
   "Heat Trace": {
-    "name": "Heat Trace",
-    "description": "Map and retain thermal signatures across a wider area, tracking recent contact, movement paths, and residual body heat through walls and surfaces. Resolution drops with time elapsed since the trace was laid.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Thermal mapping and retention",
-        "amount": 1
+    "id": "Heat Trace",
+    "components": {
+      "Ability": {
+        "name": "Heat Trace",
+        "description": "Map and retain thermal signatures across a wider area, tracking recent contact, movement paths, and residual body heat through walls and surfaces. Resolution drops with time elapsed since the trace was laid.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Thermal mapping and retention",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 85
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

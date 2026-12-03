@@ -1,53 +1,62 @@
 {
   "quest_unlock_corridor_names_that_hold": {
-    "name": "quest_unlock_corridor_names_that_hold",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Ashrings"
+    "id": "quest_unlock_corridor_names_that_hold",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_corridor_names_that_hold",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Ashrings"
+          },
+          {
+            "type": "read-number",
+            "key": "city.quilrath",
+            "operator": "greaterThanOrEqual",
+            "value": 3
+          },
+          {
+            "type": "quest-status",
+            "questId": "Corridor — Names That Hold",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "The Unbroken Accord",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "Edda Nhalor's cell or Rask Venn's cell has, in play and face to face, asked the player to carry or verify forged standing documents and a Binder's list for a specific household that must leave the Ashrings."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At The Prefab Rows in The Ashrings, Edda Nhalor can offer this work during a direct conversation: Carry or verify the forged standing documents and the Binder's list for the household that must leave, so that it is ready to move south with papers it can survive having read, or is told plainly that it cannot go yet. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Corridor — Names That Hold"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.corridor_names_that_hold",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.corridor_names_that_hold'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.corridor_names_that_hold'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.corridor_names_that_hold',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.quilrath",
-        "operator": "greaterThanOrEqual",
-        "value": 3
-      },
-      {
-        "type": "quest-status",
-        "questId": "Corridor — Names That Hold",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "The Unbroken Accord",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "Edda Nhalor's cell or Rask Venn's cell has, in play and face to face, asked the player to carry or verify forged standing documents and a Binder's list for a specific household that must leave the Ashrings."
+      "Template": {},
+      "Order": {
+        "order": 593
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At The Prefab Rows in The Ashrings, Edda Nhalor can offer this work during a direct conversation: Carry or verify the forged standing documents and the Binder's list for the household that must leave, so that it is ready to move south with papers it can survive having read, or is told plainly that it cannot go yet. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Corridor — Names That Hold"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.corridor_names_that_hold",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.corridor_names_that_hold'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.corridor_names_that_hold'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.corridor_names_that_hold',operator:'set',value:_d});}}}"
+    }
   }
 }

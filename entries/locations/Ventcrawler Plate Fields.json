@@ -1,24 +1,20 @@
 {
   "Ventcrawler Plate Fields": {
-    "name": "Ventcrawler Plate Fields",
-    "region": "The Crusted Vents",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 16,
-    "y": -12,
-    "basicInfo": "Active thermal ground south of Ignivex where Ventcrawlers surface to breed and bask on crusted flow fields. Ignivex smiths come here to harvest shed carapace plates for heat shielding. The ground is unstable, the air shimmers with heat, and the crawlers defend their galleries with territorial violence. Red stakes mark known burrows but the map is never current.",
-    "hiddenInfo": "The plate harvest is technically regulated by House Volen, but enforcement is sparse this far from the walls. Independent smiths and Refit Row dealers send their own crews, and the competition for prime shed plates has led to fights — between people, not crawlers. A deep gallery system connects several surface openings, and the largest crawler in the field has not been seen on the surface in two seasons, only heard.",
-    "areas": {
-      "Crusted Flow Shelf": {
-        "description": "A broad shelf of ridged black flow rock, crusted and cracked, radiating visible heat shimmer. Ventcrawler tracks — wide belly-drag marks and claw scores — cross the shelf in all directions. Shed carapace plates lie in scattered piles near gallery mouths, their edges still warm. The rock is hot enough to burn through thin boot soles after a few minutes of standing still.",
-        "paths": [
-          "Gallery Mouth Cluster",
-          "Heat Shimmer Flat"
-        ],
+    "id": "Ventcrawler Plate Fields",
+    "components": {
+      "Location": {
+        "name": "Ventcrawler Plate Fields",
+        "region": "The Crusted Vents",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 16,
+        "y": -12,
+        "basicInfo": "Active thermal ground lies south of Ignivex, where Ventcrawlers surface to breed and bask across the crusted flow fields. Ignivex smiths travel out here to harvest shed carapace plates for heat shielding, working across unstable ground where the air shimmers with constant heat and the crawlers defend their galleries with territorial violence. Red stakes mark the known burrows across the field, though the map is never current.",
+        "hiddenInfo": "The carapace plate harvest is technically regulated by House Volen, yet enforcement remains sparse this far from the walls. Independent smiths and Refit Row dealers send their own crews out to the fields, and competition for prime shed plates has led to fights — between people, not crawlers. Beneath the crusted rock, a deep gallery system connects several surface openings, and the largest crawler in the field has not been seen on the surface in two seasons, only heard shifting below.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/19b63d34-4781-40ea-817e-cc3ebf13b8bf.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b03b6cf-a5b8-444c-b29a-2f286cdcade3.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,76 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Crusted Flow Shelf": true,
+          "Gallery Mouth Cluster": true,
+          "Heat Shimmer Flat": true,
+          "Deep Gallery Descent": true
         }
       },
-      "Gallery Mouth Cluster": {
-        "description": "Three gallery openings in the crusted flow, each ringed with compacted ash and marked with red stakes. The largest opening is wide enough for a Starian to enter crouching. Warm air rises from below, carrying a mineral smell. A Ventcrawler's tail club is visible in the middle gallery — the animal is wedged across the opening, watching. Shed plates are thickest here.",
-        "paths": [
-          "Crusted Flow Shelf",
-          "Deep Gallery Descent"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e101bbc4-88c5-4440-bef8-6b6b6ce838c8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Heat Shimmer Flat": {
-        "description": "An open flat of dark stone where the heat from below makes the air dance. Ventcrawlers bask here in Highfire — low, still, plated shapes that look like rock formations until one moves. The flat offers no cover and no shade. Lava shows in narrow red lines at the southern edge where the crust is thinnest. A harvester's abandoned tool bag sits near a cracked stake.",
-        "paths": [
-          "Crusted Flow Shelf"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/46e1b286-5d7f-491e-9c25-01b4b6963525.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Deep Gallery Descent": {
-        "description": "A sloping tunnel into the Ventcrawler gallery system, the walls smooth from decades of belly-drag and warm to the touch. The air is thick with heat and mineral vapour. Bioluminescent growth on the walls gives a faint orange glow. The tunnel branches — one fork drops steeply toward a chamber where something large shifts in the dark. Shed plates line the floor like tiles.",
-        "paths": [
-          "Gallery Mouth Cluster"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b520d5e-8ca6-4410-ac4b-5da6e67a8327.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 144
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/21347ba4-1477-4ba6-9b5c-e95ed2da010a.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,22 +1,31 @@
 {
   "Studied: Loadbearing": {
-    "name": "Studied: Loadbearing",
-    "description": "Prior study of carrying heavy loads over distance — weight distribution, endurance under burden, and equipment management.\n\nUseful for hauling supplies, pack transport, freight handling, and extended carries in the field. Grants Loadbearing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Loadbearing before the story begins — prior training in carrying heavy loads over distance — weight distribution, endurance under burden, and equipment management. The +15 Loadbearing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Loadbearing",
-        "modifier": 15
+    "id": "Studied: Loadbearing",
+    "components": {
+      "Trait": {
+        "name": "Studied: Loadbearing",
+        "description": "Prior study of carrying heavy loads over distance — weight distribution, endurance under burden, and equipment management.\n\nUseful for hauling supplies, pack transport, freight handling, and extended carries in the field. Grants Loadbearing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Loadbearing before the story begins — prior training in carrying heavy loads over distance — weight distribution, endurance under burden, and equipment management. The +15 Loadbearing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Loadbearing",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1205
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

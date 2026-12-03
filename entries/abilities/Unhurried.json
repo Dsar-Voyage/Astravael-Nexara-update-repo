@@ -1,29 +1,38 @@
 {
   "Unhurried": {
-    "name": "Unhurried",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Caelthorn endurance stance",
-        "amount": 1
+    "id": "Unhurried",
+    "components": {
+      "Ability": {
+        "name": "Unhurried",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Caelthorn endurance stance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Concentration",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Keep your breathing and attention steady through a long exchange, so that pain, taunts and the crowd do not draw out an early answer.\n\nWhat grew is patience under provocation: the stance holds when the opponent stops attacking the guard and starts attacking the temper. Injury still accumulates, a stronger opponent can still break the guard, and steadiness does not make you faster or stronger.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Concentration",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 863
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Keep your breathing and attention steady through a long exchange, so that pain, taunts and the crowd do not draw out an early answer.\n\nWhat grew is patience under provocation: the stance holds when the opponent stops attacking the guard and starts attacking the temper. Injury still accumulates, a stronger opponent can still break the guard, and steadiness does not make you faster or stronger.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

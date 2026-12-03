@@ -1,47 +1,56 @@
 {
   "intro_tyra_volen_to_syla_volen": {
-    "name": "intro_tyra_volen_to_syla_volen",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Tyra Volen",
-        "operator": "greaterThanOrEqual",
-        "value": 41
+    "id": "intro_tyra_volen_to_syla_volen",
+    "components": {
+      "TriggerDefinition": {
+        "name": "intro_tyra_volen_to_syla_volen",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Tyra Volen",
+            "operator": "greaterThanOrEqual",
+            "value": 41
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.intro_tyra_volen_to_syla_volen",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Volen Compound"
+          },
+          {
+            "type": "story",
+            "query": "The player is currently interacting with or near Tyra Volen in a conversational context"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Syla Volen",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Tyra Volen mentions Syla Volen — someone the player should know. This is a genuine introduction, not a plot device."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.intro_tyra_volen_to_syla_volen",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.intro_tyra_volen_to_syla_volen",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Volen Compound"
-      },
-      {
-        "type": "story",
-        "query": "The player is currently interacting with or near Tyra Volen in a conversational context"
+      "Template": {},
+      "Order": {
+        "order": 349
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Syla Volen",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "Tyra Volen mentions Syla Volen — someone the player should know. This is a genuine introduction, not a plot device."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.intro_tyra_volen_to_syla_volen",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

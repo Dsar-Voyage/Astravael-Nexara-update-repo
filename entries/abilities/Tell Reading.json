@@ -1,24 +1,33 @@
 {
   "Tell Reading": {
-    "name": "Tell Reading",
-    "description": "Detect that a person you are speaking with is concealing something or intends something other than what they say.\n\nThe new outcome is knowing that something is off, not what it is. Trained deceivers may pass, it is not mind reading and it does not reveal content. One person at a time, in conversation you can actually see.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Tell Reading",
+    "components": {
+      "Ability": {
+        "name": "Tell Reading",
+        "description": "Detect that a person you are speaking with is concealing something or intends something other than what they say.\n\nThe new outcome is knowing that something is off, not what it is. Trained deceivers may pass, it is not mind reading and it does not reveal content. One person at a time, in conversation you can actually see.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Perception",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Social Perception",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Perception",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Social Perception",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 626
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

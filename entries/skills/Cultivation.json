@@ -1,9 +1,18 @@
 {
   "Cultivation": {
-    "name": "Cultivation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: growing and tending known crops using their established needs, seasons and available methods. Not: delivering water to the growing system, which is Irrigation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Cultivation",
+    "components": {
+      "Skill": {
+        "name": "Cultivation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: growing and tending known crops using their established needs, seasons and available methods. Not: delivering water to the growing system, which is Irrigation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
   }
 }

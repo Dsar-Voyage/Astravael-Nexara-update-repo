@@ -1,24 +1,33 @@
 {
   "Resonant Command": {
-    "name": "Resonant Command",
-    "description": "Project the voice with controlled resonance that cuts through active interference — machinery, combat noise, hostile acoustics — reaching intended targets clearly across a wide area.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Vocal resonance",
-        "amount": 1
+    "id": "Resonant Command",
+    "components": {
+      "Ability": {
+        "name": "Resonant Command",
+        "description": "Project the voice with controlled resonance that cuts through active interference — machinery, combat noise, hostile acoustics — reaching intended targets clearly across a wide area.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Vocal resonance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 90
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

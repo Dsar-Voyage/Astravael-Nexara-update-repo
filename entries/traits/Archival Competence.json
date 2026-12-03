@@ -1,29 +1,38 @@
 {
   "Archival Competence": {
-    "name": "Archival Competence",
-    "description": "🏙️ Researching records effectively. +5 Research, +5 Archiving.",
-    "traitNarrativeEffects": "Ability to locate, retrieve, and interpret records across the city's documentation systems.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Research",
-        "modifier": 5
+    "id": "Archival Competence",
+    "components": {
+      "Trait": {
+        "name": "Archival Competence",
+        "description": "🏙️ Researching records effectively. +5 Research, +5 Archiving.",
+        "traitNarrativeEffects": "Ability to locate, retrieve, and interpret records across the city's documentation systems.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Research",
+            "modifier": 5
+          },
+          {
+            "skill": "Archiving",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "skill": "Archiving",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1724
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 20
-      }
-    ]
+    }
   }
 }

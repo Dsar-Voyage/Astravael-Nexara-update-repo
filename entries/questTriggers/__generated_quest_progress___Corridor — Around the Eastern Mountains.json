@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Corridor — Around the Eastern Mountains": {
+    "id": "__generated_quest_progress__/Corridor — Around the Eastern Mountains",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Corridor — Around the Eastern Mountains",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Saevik Ruun's load has been handed over at the Handoff's Receiving Apron, or it has been abandoned on the route, seized, or brought back to the North Routehead. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Corridor — Around the Eastern Mountains"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
+  }
+}

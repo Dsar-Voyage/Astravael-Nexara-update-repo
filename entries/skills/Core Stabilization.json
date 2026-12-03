@@ -1,9 +1,18 @@
 {
   "Core Stabilization": {
-    "name": "Core Stabilization",
-    "attribute": "resolve",
-    "type": "profession",
-    "description": "Covers: performing a specifically learned Elyri stabilisation procedure with compatible support and real clinical competence. Not: operating the reservoir hardware, which is Reservoir Handling. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Core Stabilization",
+    "components": {
+      "Skill": {
+        "name": "Core Stabilization",
+        "attribute": "resolve",
+        "type": "profession",
+        "description": "Covers: performing a specifically learned Elyri stabilisation procedure with compatible support and real clinical competence. Not: operating the reservoir hardware, which is Reservoir Handling. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 101
+      }
+    }
   }
 }

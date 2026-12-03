@@ -1,29 +1,38 @@
 {
   "Model the Opponent": {
-    "name": "Model the Opponent",
-    "description": "Build a working model of one opponent's pattern mid-fight and fight to it, closing the options they rely on. A truly unpredictable opponent breaks the model.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Model the Opponent",
+    "components": {
+      "Ability": {
+        "name": "Model the Opponent",
+        "description": "Build a working model of one opponent's pattern mid-fight and fight to it, closing the options they rely on. A truly unpredictable opponent breaks the model.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Zelvaris method practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Adaptive Engagement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Zelvaris method practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Adaptive Engagement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 736
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

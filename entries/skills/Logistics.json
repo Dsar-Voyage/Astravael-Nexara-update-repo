@@ -1,9 +1,18 @@
 {
   "Logistics": {
-    "name": "Logistics",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: planning the movement of real supplies and people through available services, including routes, carriers, timing and storage. Not: planning what to pack for a journey, which is Provisioning. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Logistics",
+    "components": {
+      "Skill": {
+        "name": "Logistics",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: planning the movement of real supplies and people through available services, including routes, carriers, timing and storage. Not: planning what to pack for a journey, which is Provisioning. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 127
+      }
+    }
   }
 }

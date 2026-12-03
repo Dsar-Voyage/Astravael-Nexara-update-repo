@@ -1,30 +1,39 @@
 {
   "quilrath_audit_raised": {
-    "name": "quilrath_audit_raised",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Aa]udit|[Rr]eview|[Ss]ervice"
+    "id": "quilrath_audit_raised",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quilrath_audit_raised",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Aa]udit|[Rr]eview|[Ss]ervice"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "quilrath.grade",
+            "operator": "greaterThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "story",
+            "query": "A Standing Office audit or review of the player, or recognised civic or military service, has concluded by raising the player's Civic Standing Grade"
+          }
+        ],
+        "script": "const g=check({type:'read-number',key:'quilrath.grade'})||0;const n=Math.max(1,g-1);effects.push({type:'write-number',key:'quilrath.grade',operator:'set',value:n});effects.push({type:'write-number',key:'quilrath.marks',operator:'set',value:0});effects.push({type:'write-number',key:'quilrath.audits',operator:'add',value:1});const names=['', 'Grade 1, the Polished', 'Grade 2, Gatefolk', 'Grade 3, Grays', 'Grade 4, Half-lights', 'Grade 5, Ashfeet'];effects.push({type:'story',instruction:'The record now carries the player as '+names[n]+'. The change arrives as paperwork: a housing ring that may open, a wider radius, faster queues, a longer interval before the next audit, and a family whose own standing rises with it. If the new grade is 3 or better, curfew no longer binds them, though the ring gates still log every crossing. Neighbours notice a climb; some are glad, some remember.'});",
+        "effects": []
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "quilrath.grade",
-        "operator": "greaterThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "story",
-        "query": "A Standing Office audit or review of the player, or recognised civic or military service, has concluded by raising the player's Civic Standing Grade"
+      "Template": {},
+      "Order": {
+        "order": 473
       }
-    ],
-    "script": "const g=check({type:'read-number',key:'quilrath.grade'})||0;const n=Math.max(1,g-1);effects.push({type:'write-number',key:'quilrath.grade',operator:'set',value:n});effects.push({type:'write-number',key:'quilrath.marks',operator:'set',value:0});effects.push({type:'write-number',key:'quilrath.audits',operator:'add',value:1});const names=['', 'Grade 1, the Polished', 'Grade 2, Gatefolk', 'Grade 3, Grays', 'Grade 4, Half-lights', 'Grade 5, Ashfeet'];effects.push({type:'story',instruction:'The record now carries the player as '+names[n]+'. The change arrives as paperwork: a housing ring that may open, a wider radius, faster queues, a longer interval before the next audit, and a family whose own standing rises with it. If the new grade is 3 or better, curfew no longer binds them, though the ring gates still log every crossing. Neighbours notice a climb; some are glad, some remember.'});",
-    "effects": []
+    }
   }
 }

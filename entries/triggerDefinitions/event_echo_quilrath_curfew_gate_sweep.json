@@ -1,38 +1,23 @@
 {
   "event_echo_quilrath_curfew_gate_sweep": {
-    "name": "event_echo_quilrath_curfew_gate_sweep",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "quilrath_curfew_gate_sweep",
-        "operator": "regex",
-        "value": "completed"
+    "id": "event_echo_quilrath_curfew_gate_sweep",
+    "components": {
+      "TriggerDefinition": {
+        "name": "event_echo_quilrath_curfew_gate_sweep",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
       },
-      {
-        "type": "read-boolean",
-        "key": "event.running.quilrath_curfew_gate_sweep",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 803
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "event.active",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.running.quilrath_curfew_gate_sweep",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "story",
-        "instruction": "The Curfew Gates are up again. The family is together or it is not, the marks are recorded against whoever was late, and Mirasha Kathvar used the margin inside the rule or did not. Nothing about Quilrath's rules changed; the people who were there know what they saw."
-      }
-    ]
+    }
   }
 }

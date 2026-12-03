@@ -1,0 +1,34 @@
+{
+  "nx_arena_early_pairing_note": {
+    "id": "nx_arena_early_pairing_note",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_arena_early_pairing_note",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Arena"
+          },
+          {
+            "type": "read-number",
+            "operator": "equals",
+            "value": 2,
+            "key": "arena.stage"
+          },
+          {
+            "type": "action",
+            "query": "The player is at the actual main bracket roster declaration with the judges, or is responding to the judges who are opening the official pairing now. Exclude forecasts, spectating another entrant, casual conversation and recaps."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\n\nconst q=JSON.parse(storage.nxBracket||'{}');\nconst civil=d+(c.offset||12);\nconst cycle=Math.floor((civil-1)/10), day=(civil-1)%10+1;\nconst stage=Number(check({type:'read-number',key:'arena.stage'}))||0;\nconst round=Number(check({type:'read-number',key:'arena.round'}))||0;\nconst story=String(check({type:'story-text'})||'').replace(/<[^>]*>/g,'');\nconst qualifierVenue=at==='The Arena'&&['The Tournament Grounds','The Aerial Ring'].includes(area);\n\nconst qualifierIntake=/\\b(?:check[ -]in|call[ -]board|(?:present|show|hand over) (?:my |our |the )?(?:paid )?(?:receipt|slip|booking|appointment)|(?:let|ask) the judge (?:name|introduce))\\b/i.test(action);\nconst due=round<2?7:round<4?8:9;\nconst quest=stage===1?\"Korrvane — The Qualifier\":\"Korrvane — The Main Bracket\";\nif(at!=='The Arena'||q.cycle!==undefined&&q.cycle!==cycle||\n   (stage===1?(!qualifierVenue||q.qualifier!==d):round<0||round>=5||day>=due)||\n   !check({type:'quest-status',questId:quest,operator:'equals',value:'accepted'})){\n  skip=true;return;\n}\nif(stage===1&&qualifierIntake){\n  effects.push({type:'story',instruction:\"Check booking and gear. Name the opponent and open the floor only after an official declares the pairing; else leave matchup and first exchange pending. Stop after the opening cue and wait for the player’s first exchange. Render only player-chosen actions. At intake give no attacks, exchanges, ruling, result receipt, purse, quest step or XP.\"});\n  return;\n}\neffects.push({type:'story',instruction:\"Emit one standalone narrator receipt per newly, explicitly accepted qualifier date, and per roster declared or ruling made for the player's own bouts. Accepted qualifier dates only, actual pairings and rulings, exact names. For the five-step main bracket, freeze each of the player's opponents in order as declared and never pre-play a match or repeat a ruling. Substitute exact opponent names, Q for the qualifier or 1 through 5 for the main step, win or loss as actually ruled, and the agreed qualifier day, 1 through 6, for the 5 in NX-QUALIFIER DAY 5. One bout per step. Leave undeclared slots as -. Keep the civic clock stamp last. Formats:\\nNX-BRACKET-RESULT 1 win | Exact Opponent Name\\nNX-BRACKET-RESULT Q loss | Exact Opponent Name\\nNX-BRACKET-ROSTER One | Two | Three | Four | Five\\nNX-QUALIFIER DAY 5\"});\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 781
+      }
+    }
+  }
+}

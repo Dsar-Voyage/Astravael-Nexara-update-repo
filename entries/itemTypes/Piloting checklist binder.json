@@ -1,15 +1,24 @@
 {
   "Piloting checklist binder": {
-    "name": "Piloting checklist binder",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "🟢 Uncommon · Pre-flight, in-flight, and emergency checklists for common Nexaran aircraft types, bound in a knee-board format with a navigation-aid pocket. Covers standard civilian airframes. Military and experimental craft have their own documentation. The checklist keeps you honest; the aircraft keeps you airborne. [ Standard | Uncommon | Contair manufacturing ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Piloting",
-        "value": 1
+    "id": "Piloting checklist binder",
+    "components": {
+      "ItemDefinition": {
+        "name": "Piloting checklist binder",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "🟢 Uncommon · Pre-flight, in-flight, and emergency checklists for common Nexaran aircraft types, bound in a knee-board format with a navigation-aid pocket. Covers standard civilian airframes. Military and experimental craft have their own documentation. The checklist keeps you honest; the aircraft keeps you airborne. [ Standard | Uncommon | Contair manufacturing ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Piloting",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 299
       }
-    ]
+    }
   }
 }

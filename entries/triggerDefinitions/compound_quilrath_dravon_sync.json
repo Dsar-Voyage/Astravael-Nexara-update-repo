@@ -1,30 +1,39 @@
 {
   "compound_quilrath_dravon_sync": {
-    "name": "compound_quilrath_dravon_sync",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story",
-        "query": "The player has just gained or lost significant standing in Quilrath through compliance with or defiance of Dravon state systems — checkpoint cooperation, audit compliance, curfew observance, or visible loyalty to state authority"
+    "id": "compound_quilrath_dravon_sync",
+    "components": {
+      "TriggerDefinition": {
+        "name": "compound_quilrath_dravon_sync",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has just gained or lost significant standing in Quilrath through compliance with or defiance of Dravon state systems — checkpoint cooperation, audit compliance, curfew observance, or visible loyalty to state authority"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "quilrath"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The player's behavior in Quilrath is being reported through Dravon's surveillance systems. Their faction reputation with House Dravon should shift to match — compliance builds trust, defiance builds suspicion. This is automatic, not a choice."
+          }
+        ],
+        "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"compound_quilrath_dravon_sync\"]!==undefined&&_tk-_cd[\"compound_quilrath_dravon_sync\"]<3){skip=true;}else{_cd[\"compound_quilrath_dravon_sync\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "quilrath"
+      "Template": {},
+      "Order": {
+        "order": 171
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The player's behavior in Quilrath is being reported through Dravon's surveillance systems. Their faction reputation with House Dravon should shift to match — compliance builds trust, defiance builds suspicion. This is automatic, not a choice."
-      }
-    ],
-    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"compound_quilrath_dravon_sync\"]!==undefined&&_tk-_cd[\"compound_quilrath_dravon_sync\"]<3){skip=true;}else{_cd[\"compound_quilrath_dravon_sync\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

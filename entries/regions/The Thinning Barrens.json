@@ -1,28 +1,36 @@
 {
   "The Thinning Barrens": {
-    "x": 18,
-    "y": -19,
-    "name": "The Thinning Barrens",
-    "basicInfo": "[Transit · Moderate] Toward the southern edge of the barrens the sand thins over dark rock and the mesas drop away to low broken shelves. Scrub survives in the cracks and nowhere else. Rock at the surface is dark, fine-grained and hot to the hand through the middle of the day, and it breaks along flat bedding lines wherever it has been disturbed. Air off the water beyond Ashen Coast carries damp into the dry heat without doing much to cool it. The shelves are stepped and flat-topped, littered with loose plate that shifts when it is trodden on. Light comes back up off the pale sand lying between them.\n\nThe mesas at The Thinning Barrens hold the only shadow, and the washes between them run dry and hard. Anything lost here is found by the Claimants or by no one.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Thinning Barrens",
+    "components": {
+      "Region": {
+        "x": 18,
+        "y": -19,
+        "name": "The Thinning Barrens",
+        "basicInfo": "[Transit · Moderate] Toward the southern edge of the barrens the sand thins over dark rock and the mesas drop away to low broken shelves. Scrub survives in the cracks and nowhere else. Rock at the surface is dark, fine-grained and hot to the hand through the middle of the day, and it breaks along flat bedding lines wherever it has been disturbed. Air off the water beyond Ashen Coast carries damp into the dry heat without doing much to cool it. The shelves are stepped and flat-topped, littered with loose plate that shifts when it is trodden on. Light comes back up off the pale sand lying between them.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1dfdec43-abc3-4157-a215-9b8a11e12a3a.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/40d46a47-16b8-4863-9ee9-0d3be3c5f35a.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The mesas at The Thinning Barrens hold the only shadow, and the washes between them run dry and hard. Anything lost here is found by the Claimants or by no one.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 296
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

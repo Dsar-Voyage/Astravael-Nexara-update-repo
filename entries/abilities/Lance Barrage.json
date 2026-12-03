@@ -1,24 +1,33 @@
 {
   "Lance Barrage": {
-    "name": "Lance Barrage",
-    "description": "Generate and direct multiple coherent lance projections in rapid succession, each independently targeted within the user's field of control. Accuracy degrades with target count.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Radiant Lance",
-        "amount": 1
+    "id": "Lance Barrage",
+    "components": {
+      "Ability": {
+        "name": "Lance Barrage",
+        "description": "Generate and direct multiple coherent lance projections in rapid succession, each independently targeted within the user's field of control. Accuracy degrades with target count.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Radiant Lance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 106
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

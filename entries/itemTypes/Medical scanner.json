@@ -1,20 +1,29 @@
 {
   "Medical scanner": {
-    "name": "Medical scanner",
-    "description": "🟢 Uncommon · A portable diagnostic device that provides basic vital signs, injury indicators, and treatment guidance. Not a substitute for trained assessment; a supplement to it. [ Reinforced | Uncommon | Myralis clinic supply ]",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Diagnosis",
-        "value": 1
+    "id": "Medical scanner",
+    "components": {
+      "ItemDefinition": {
+        "name": "Medical scanner",
+        "description": "🟢 Uncommon · A portable diagnostic device that provides basic vital signs, injury indicators, and treatment guidance. Not a substitute for trained assessment; a supplement to it. [ Reinforced | Uncommon | Myralis clinic supply ]",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Diagnosis",
+            "value": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "awareness",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "awareness",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 250
       }
-    ]
+    }
   }
 }

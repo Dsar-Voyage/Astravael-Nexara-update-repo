@@ -1,33 +1,42 @@
 {
   "Archivist — In training": {
-    "name": "Archivist — In training",
-    "description": "Beginning or supervised preparation for this profession. Experienced in organizing, preserving, and retrieving stored knowledge — maintaining records, cataloging historical materials, and managing data systems.\n\n🎯 Skills: Archiving +10, History +5, Data Management +5. Intellect +1.\nFor beginners of any eligible age, including supervised teenage work.",
-    "traitNarrativeEffects": "This character is learning to become a archivist — information preservation: cataloging records, maintaining archives, historical research, and data management. The listed junior skill bonuses (Archiving +10, History +5, Data Management +5) and Intellect +1 come directly from this selection. This does NOT also grant the practiced version. Describe actual supervision, training context, and limited authority — no independent professional work, clinical procedures, or official certifications from this label alone. Overlapping training sources add their modifiers without creating XP or progression traits.",
-    "attributes": [
-      {
-        "attribute": "intellect",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Archiving",
-        "modifier": 10
+    "id": "Archivist — In training",
+    "components": {
+      "Trait": {
+        "name": "Archivist — In training",
+        "description": "Beginning or supervised preparation for this profession. Experienced in organizing, preserving, and retrieving stored knowledge — maintaining records, cataloging historical materials, and managing data systems.\n\n🎯 Skills: Archiving +10, History +5, Data Management +5. Intellect +1.\nFor beginners of any eligible age, including supervised teenage work.",
+        "traitNarrativeEffects": "This character is learning to become a archivist — information preservation: cataloging records, maintaining archives, historical research, and data management. The listed junior skill bonuses (Archiving +10, History +5, Data Management +5) and Intellect +1 come directly from this selection. This does NOT also grant the practiced version. Describe actual supervision, training context, and limited authority — no independent professional work, clinical procedures, or official certifications from this label alone. Overlapping training sources add their modifiers without creating XP or progression traits.",
+        "attributes": [
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Archiving",
+            "modifier": 10
+          },
+          {
+            "skill": "History",
+            "modifier": 5
+          },
+          {
+            "skill": "Data Management",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "History",
-        "modifier": 5
-      },
-      {
-        "skill": "Data Management",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1622
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

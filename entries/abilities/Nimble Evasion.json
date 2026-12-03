@@ -1,20 +1,29 @@
 {
   "Nimble Evasion": {
-    "name": "Nimble Evasion",
-    "description": "Use compact build and practised agility to slip through gaps, avoid strikes, and reposition in tight spaces where larger bodies cannot follow. Effective within actual physical limits.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Rivani",
-        "amount": 1
+    "id": "Nimble Evasion",
+    "components": {
+      "Ability": {
+        "name": "Nimble Evasion",
+        "description": "Use compact build and practised agility to slip through gaps, avoid strikes, and reposition in tight spaces where larger bodies cannot follow. Effective within actual physical limits.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "OZ1CqgAI",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 186
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

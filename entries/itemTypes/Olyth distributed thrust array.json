@@ -1,20 +1,29 @@
 {
   "Olyth distributed thrust array": {
-    "name": "Olyth distributed thrust array",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "description": "🟢 Uncommon · Distributed thrust points across the exoframe's surface rather than a single pack — the system compensates automatically for the Olyth wearer's shifting center of mass during reshaping. Provides controlled aerial movement, vertical repositioning, and assisted descent. Less efficient per-thruster than a concentrated pack, but the only flight module that works with a body that changes shape mid-flight. [ Olyth Adaptive Fabrication | Uncommon | Olyth-fitted ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Piloting",
-        "value": 1
+    "id": "Olyth distributed thrust array",
+    "components": {
+      "ItemDefinition": {
+        "name": "Olyth distributed thrust array",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "🟢 Uncommon · Distributed thrust points across the exoframe's surface rather than a single pack — the system compensates automatically for the Olyth wearer's shifting center of mass during reshaping. Provides controlled aerial movement, vertical repositioning, and assisted descent. Less efficient per-thruster than a concentrated pack, but the only flight module that works with a body that changes shape mid-flight. [ Olyth Adaptive Fabrication | Uncommon | Olyth-fitted ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Piloting",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Reshaping",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Reshaping",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 335
       }
-    ]
+    }
   }
 }

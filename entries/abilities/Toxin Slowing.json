@@ -1,24 +1,33 @@
 {
   "Toxin Slowing": {
-    "name": "Toxin Slowing",
-    "description": "Slow the spread of venom, poison or infection through a patient and keep their breathing and circulation supported for the hours it takes to reach an antidote or a clinic, alternating between two patients when needed.\n\nExpert channelling holds a working inside a moving body over hours rather than minutes, which is the new capacity. The toxin is slowed, not removed, and the working buys time against a known agent; an unknown agent is a guess. Tending two patients splits attention, and the cost runs into strain within hours. The working cannot revive, cannot cure and cannot be handed to another practitioner.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Toxin Slowing",
+    "components": {
+      "Ability": {
+        "name": "Toxin Slowing",
+        "description": "Slow the spread of venom, poison or infection through a patient and keep their breathing and circulation supported for the hours it takes to reach an antidote or a clinic, alternating between two patients when needed.\n\nExpert channelling holds a working inside a moving body over hours rather than minutes, which is the new capacity. The toxin is slowed, not removed, and the working buys time against a known agent; an unknown agent is a guess. Tending two patients splits attention, and the cost runs into strain within hours. The working cannot revive, cannot cure and cannot be handed to another practitioner.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Healing",
+            "amount": 20
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 20
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Healing",
-        "amount": 20
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 515
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Bearing Sense": {
-    "name": "Bearing Sense",
-    "description": "Sense the direction and rough distance to an active working that is out of sight, behind a wall, on another floor or along a street, well enough to walk to it.\n\nThe sense finds workings that are active now, not residue or dormant inscriptions, and gives no information about the working beyond that it is there and roughly how strong. Several workings in one direction blur together, and a shielded working or a thin field hides it. This finds a working, not a caster.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Bearing Sense",
+    "components": {
+      "Ability": {
+        "name": "Bearing Sense",
+        "description": "Sense the direction and rough distance to an active working that is out of sight, behind a wall, on another floor or along a street, well enough to walk to it.\n\nThe sense finds workings that are active now, not residue or dormant inscriptions, and gives no information about the working beyond that it is there and roughly how strong. Several workings in one direction blur together, and a shielded working or a thin field hides it. This finds a working, not a caster.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Field Awareness",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Field Awareness",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 548
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

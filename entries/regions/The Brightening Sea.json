@@ -1,28 +1,36 @@
 {
   "The Brightening Sea": {
-    "x": 5,
-    "y": -2,
-    "name": "The Brightening Sea",
-    "basicInfo": "[Transit · Moderate] Bright open water with only a light scatter of cloud above it, the swell running long and the crests catching sun along their upper edges. Colour deepens steadily toward the outer side of the frame as the shallower tone falls away behind. The catch of sun runs along the upper edges as a moving thread and goes out as each crest passes its peak. Nothing marks the surface. Light carries well down into the blue here and comes back cold, which is what makes the deepening read as a change of water rather than of weather. Fliers use the set of the swell as a rough check on the wind and their instruments for everything else.\n\nThe Brightening Sea is transit air over deep water, crossed rather than visited. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Brightening Sea",
+    "components": {
+      "Region": {
+        "x": 5,
+        "y": -2,
+        "name": "The Brightening Sea",
+        "basicInfo": "[Transit · Moderate] Bright open water with only a light scatter of cloud above it, the swell running long and the crests catching sun along their upper edges. Colour deepens steadily toward the outer side of the frame as the shallower tone falls away behind. The catch of sun runs along the upper edges as a moving thread and goes out as each crest passes its peak. Nothing marks the surface. Light carries well down into the blue here and comes back cold, which is what makes the deepening read as a change of water rather than of weather. Fliers use the set of the swell as a rough check on the wind and their instruments for everything else.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/64c91e25-1c74-409f-a857-b27889cc424d.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e18ebdd9-585f-4136-8569-7a6cde4c5559.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The Brightening Sea is transit air over deep water, crossed rather than visited. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 24
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

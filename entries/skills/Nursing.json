@@ -1,9 +1,18 @@
 {
   "Nursing": {
-    "name": "Nursing",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: delivering trained procedural care and treatment support within the actual authorised role, including dressings, medication, monitoring and patient handling. Not: operative procedures, which is Surgery. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Nursing",
+    "components": {
+      "Skill": {
+        "name": "Nursing",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: delivering trained procedural care and treatment support within the actual authorised role, including dressings, medication, monitoring and patient handling. Not: operative procedures, which is Surgery. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 95
+      }
+    }
   }
 }

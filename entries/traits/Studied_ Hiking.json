@@ -1,22 +1,31 @@
 {
   "Studied: Hiking": {
-    "name": "Studied: Hiking",
-    "description": "Prior study of long-distance overland travel on foot — pacing, terrain reading, and endurance management.\n\nUseful for wilderness travel, patrol routes, and extended journeys where vehicles cannot go. Grants Hiking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Hiking before the story begins — prior training in long-distance overland travel on foot — pacing, terrain reading, and endurance management. The +15 Hiking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Hiking",
-        "modifier": 15
+    "id": "Studied: Hiking",
+    "components": {
+      "Trait": {
+        "name": "Studied: Hiking",
+        "description": "Prior study of long-distance overland travel on foot — pacing, terrain reading, and endurance management.\n\nUseful for wilderness travel, patrol routes, and extended journeys where vehicles cannot go. Grants Hiking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Hiking before the story begins — prior training in long-distance overland travel on foot — pacing, terrain reading, and endurance management. The +15 Hiking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Hiking",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1200
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

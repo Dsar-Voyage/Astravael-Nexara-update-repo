@@ -1,15 +1,24 @@
 {
   "Dravon compliance rod": {
-    "name": "Dravon compliance rod",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "description": "🟢 Uncommon · A rigid striking rod with a textured grip and a weighted striking head, standard issue to Dravon enforcement personnel in Quilrath. Designed to hurt without killing, though the distinction is academic at sufficient force. Civilian possession outside Quilrath is legal but conspicuous. [ Restricted | Uncommon | Quilrath state stores ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 3
+    "id": "Dravon compliance rod",
+    "components": {
+      "ItemDefinition": {
+        "name": "Dravon compliance rod",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "🟢 Uncommon · A rigid striking rod with a textured grip and a weighted striking head, standard issue to Dravon enforcement personnel in Quilrath. Designed to hurt without killing, though the distinction is academic at sufficient force. Civilian possession outside Quilrath is legal but conspicuous. [ Restricted | Uncommon | Quilrath state stores ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 307
       }
-    ]
+    }
   }
 }

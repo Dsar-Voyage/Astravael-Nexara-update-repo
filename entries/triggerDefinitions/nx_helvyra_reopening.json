@@ -1,0 +1,45 @@
+{
+  "nx_helvyra_reopening": {
+    "id": "nx_helvyra_reopening",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_helvyra_reopening",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": ".*"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Barge Quays"
+          },
+          {
+            "type": "read-number",
+            "operator": "equals",
+            "value": 0,
+            "key": "calendar.season_index"
+          },
+          {
+            "type": "read-number",
+            "operator": "equals",
+            "value": 0,
+            "key": "nx.civic.reopening"
+          },
+          {
+            "type": "story",
+            "query": "The local crews and the gathering actually declare that the high river has just reopened for spring at the Barge Quays; this is First Barge, not a routine arrival or a proposed date."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nif(Number(check({type:'read-number',key:'nx.civic.reopening'}))>0){skip=true;return;}\neffects.push(\n {type:'write-number',key:'nx.civic.reopening',operator:'set',value:d+1},\n {type:'story',instruction:\"Record Brightrise at The Barge Quays. The high river actually reopens; normal shipments are separate. Only the current local observation; no fixed day, invitation or news.\"}\n);\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
+      }
+    }
+  }
+}

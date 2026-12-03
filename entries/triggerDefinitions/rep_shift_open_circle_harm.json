@@ -1,35 +1,44 @@
 {
   "rep_shift_open_circle_harm": {
-    "name": "rep_shift_open_circle_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "Open Circle|the Circle"
+    "id": "rep_shift_open_circle_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_shift_open_circle_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "Open Circle|the Circle"
+          },
+          {
+            "type": "story",
+            "query": "The player has just taken an action that meaningfully harms the Open Circle — exploiting diplomatic channels, weaponizing shared information, or deliberately escalating faction conflicts"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.open_circle",
+            "operator": "subtract",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "instruction": "The Open Circle has noticed the player's actions against them. Members of The Open Circle should react with appropriate coolness — not sudden hostility, but the recognition that this person is not on their side."
+          }
+        ],
+        "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_open_circle_harm\"]!==undefined&&_tk-_cd[\"rep_shift_open_circle_harm\"]<3){skip=true;}else{_cd[\"rep_shift_open_circle_harm\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "story",
-        "query": "The player has just taken an action that meaningfully harms the Open Circle — exploiting diplomatic channels, weaponizing shared information, or deliberately escalating faction conflicts"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 102
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.open_circle",
-        "operator": "subtract",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "The Open Circle has noticed the player's actions against them. Members of The Open Circle should react with appropriate coolness — not sudden hostility, but the recognition that this person is not on their side."
-      }
-    ],
-    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_open_circle_harm\"]!==undefined&&_tk-_cd[\"rep_shift_open_circle_harm\"]<3){skip=true;}else{_cd[\"rep_shift_open_circle_harm\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

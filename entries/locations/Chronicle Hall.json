@@ -1,24 +1,20 @@
 {
   "Chronicle Hall": {
-    "name": "Chronicle Hall",
-    "region": "The Outer Shell",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Chronicle Hall holds Vexorath's survival memory, engineering history, public education and civic identity, and it is reflective, precise and proud without boasting. The building is quieter than the rest of the city and lit the way the rest of the city is lit, restrained and internal, pale structural frames over charcoal recesses with the cobalt guidance lines running softer here than they do on a working floor. Contair preserves failed designs as carefully as successful ones, because failure is evidence rather than shame, and the Hall is where that principle becomes a public institution rather than a working habit. Galleries, archives, a teaching court and a memorial share the same building. This is historical and cultural rather than a military archive, and not every archive space is a hidden conspiracy: one holding inside it is restricted and the rest of the Hall is openly public, which is the ordinary shape of a civic institution rather than evidence of anything. The city's own line runs underneath all of it, that nothing fails the same way twice, and the Hall is the proof that somebody wrote down why. Residents bring visitors here when they want to explain why Vexorath is the way it is.",
-    "hiddenInfo": "This is a historical and cultural institution rather than a military archive, and nine of its ten spaces are openly public. The one restricted holding is the Restricted Dravon Archive, and restriction there is consistent with Contair's ordinary classification of technology by risk, reproducibility, political consequence and maintenance burden — Dravon material is all four. Restricted is not secret, and this is not a conspiracy vault; the Hall's public function survives it intact. It is distinct from the Outer Shell's Dravon Attack Archive, with no relationship between them asserted, and the permanent Contair bar on Dravon is not softened. The Hall's standing brief covers drone evolution, failed systems, personhood disputes and the history of constructs created in response to attacks — which of its ten areas holds which is not established. The Chronicle's own entry for Vexorath's first recorded assault reads simply as not named, and no attacker, date or battle name has been invented to fill it.",
-    "areas": {
-      "First Assault Gallery": {
-        "description": "The earliest recorded assault on Vexorath, kept as a public gallery rather than buried. The room is plainly arranged and unheroic, exhibits set at reading height under restrained light, with no attempt to stage a battle out of what is fundamentally an account of a failure and its repair. For centuries Contair was treated as a desirable target by houses assuming technical brilliance could not compensate for limited population. Which assault, when and by whom is not established; the conflict record's entry for it reads as not named, and the gallery does not pretend otherwise. Visitors expecting a story with a villain in it find instead a very careful account of what did not hold, and residents seem to prefer it that way.",
-        "paths": [
-          "Failed Design Archive",
-          "Memorial Repair Bench",
-          "Public Lesson Court",
-          "Survivor Testimony Chamber"
-        ],
+    "id": "Chronicle Hall",
+    "components": {
+      "Location": {
+        "name": "Chronicle Hall",
+        "region": "The Outer Shell",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Chronicle Hall holds Vexorath's survival memory, engineering history, public education, and civic identity, carrying a tone that is reflective, precise, and proud without boasting. The building is quieter than the rest of the city while sharing Vexorath's restrained internal lighting. Pale structural frames rise over charcoal recesses, and the cobalt guidance lines run softer here than they do on a working floor. Contair preserves failed designs as carefully as successful ones because failure is treated as evidence rather than shame, and the Hall is where that working habit becomes a public institution. Galleries, archives, a teaching court, and a memorial share the same structure. This is a historical and cultural institution rather than a military archive, and not every archive space hides a conspiracy. One holding inside it is restricted while the rest of the Hall stands openly public, which is the ordinary shape of a civic institution rather than evidence of anything hidden. The city's own line runs underneath all of it—that nothing fails the same way twice—and the Hall is the visible proof that somebody wrote down why. Residents bring visitors here when they want to explain why Vexorath is the way it is.",
+        "hiddenInfo": "This is a historical and cultural institution rather than a military archive, and nine of its ten spaces stand openly public. The single restricted holding is the Restricted Dravon Archive, and restriction there aligns with Contair's ordinary classification of technology by risk, reproducibility, political consequence, and maintenance burden—criteria on which Dravon material meets all four. Restricted does not mean secret, and this is not a conspiracy vault; the Hall's public function survives beside it intact. It remains distinct from the Outer Shell's Dravon Attack Archive, with no relationship between them asserted, and the permanent Contair bar on Dravon is not softened here. The Hall's standing brief covers drone evolution, failed systems, personhood disputes, and the history of constructs created in response to attacks, though which of its ten areas holds which subject is not established. The Chronicle's own entry for Vexorath's first recorded assault reads simply as not named, and no attacker, date, or battle name has been invented to fill that record.",
+        "x": 65,
+        "y": -172,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/200b85f8-f556-4f3d-b36e-f994c579a227.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8b1f3b2-f480-4561-940c-58029171362c.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,204 +23,24 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "First Assault Gallery": true,
+          "Failed Design Archive": true,
+          "Breakthrough Record Hall": true,
+          "Survivor Testimony Chamber": true,
+          "Construct Evolution Walk": true,
+          "Lunar Gate History Wing": true,
+          "Lumina Reach Foundation Display": true,
+          "Public Lesson Court": true,
+          "Restricted Dravon Archive": true,
+          "Memorial Repair Bench": true
         }
       },
-      "Failed Design Archive": {
-        "description": "An archive of failed designs, preserved as carefully as the successful ones, because failure is evidence rather than shame. The holdings are shelved and terminalled in a quiet reading space with worktables, ordered by whatever the Hall orders them by and not arranged to flatter anyone. Vexorath's conflict history is itself recorded as a failure-analysis series held by this Hall, though which area holds it is not established. Distinct from the Learning Annex's teaching library, with no shared collection or transfer between them. Holdings, arrangement, access and whether living designers' failures are included are all unstated, which makes the last of those an interesting question to ask a Contair out loud.",
-        "paths": [
-          "Breakthrough Record Hall",
-          "First Assault Gallery",
-          "Public Lesson Court",
-          "Restricted Dravon Archive"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/09f27e3b-6342-44cc-a46f-c35139521c37.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Breakthrough Record Hall": {
-        "description": "A hall recording Contair breakthroughs, carefully. Rezulith perfected the modern Lunar Gate standard, but the planetary network itself is generations of Contair engineering, and the Hall's own tonal instruction is proud without boasting. The room is spare rather than triumphal, exhibits spaced under restrained light with the attribution set out in full rather than reduced to a name. Vexorath must never become a setting that exists only to showcase one person, and the attribution here is handled with that in mind. What is displayed, who curates it and how credit is apportioned are unestablished, and no specific breakthrough is assigned to this hall. The effect is a room that is quietly certain of itself and declines to raise its voice.",
-        "paths": [
-          "Construct Evolution Walk",
-          "Failed Design Archive",
-          "Public Lesson Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c6601bc5-52c6-4db9-b76a-755d07ffd36c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Survivor Testimony Chamber": {
-        "description": "A chamber for survivor testimony, the part of a historical institution that holds people rather than systems or designs. It is small and low-lit, seating that adjusts, nothing on the walls competing for attention, and a quiet that is structural rather than requested. Whose testimony, in what form, whether it is recorded or heard live, whether it is public and whether consent governs access are all unestablished. No account is invented here, and no link to Myralis or the Continuum is asserted. What the chamber establishes by existing is that a House which files its failures as evidence also decided that some of the record could not be kept as engineering, and built a different kind of room for it.",
-        "paths": [
-          "First Assault Gallery",
-          "Memorial Repair Bench",
-          "Restricted Dravon Archive"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a740837-7c56-4b23-87d6-e1077c9484f4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Construct Evolution Walk": {
-        "description": "How Contair's constructs developed, laid out as a walk: drone labour became drone security, surface defences led to orbital defences. The walk is linear and unhurried, exhibits at intervals under restrained light, arranged so that the chain of decisions is readable rather than dramatic. The Hall's brief covers drone evolution, failed systems and personhood disputes, though nothing specific is assigned to this walk. Only the current four class names appear, Mote, Ward, Aegis and Echo, and how far back it reaches, which earlier constructs are shown and whether retired units are displayed physically are unstated. The walk makes the city's whole argument in miniature: nothing here was designed from ambition, and everything was designed from a previous problem.",
-        "paths": [
-          "Breakthrough Record Hall",
-          "Lumina Reach Foundation Display",
-          "Public Lesson Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10a87f05-4ddf-4ac3-a7dd-0e5446adf2d4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lunar Gate History Wing": {
-        "description": "The history of the Lunar Gates, exhibited in the city that builds and maintains them. The wing is broad and evenly lit, with the exhibits arranged around the engineering rather than around the politics, which does not stop the politics from showing. The network's weight is visible from every angle: Relstaris's Grand Hub remains dependent on Contair engineering, Quilrath's single gate survives only as legacy Contair infrastructure, and the Helvyra Gate Compact carries Rezulith's signature beside Torvex Corsair's. The modern standard is Rezulith's perfection of generations of Contair work. This wing establishes no destination list for Vexorath's own Gate, and whether any gate technology is displayed at all is unrecorded.",
-        "paths": [
-          "Lumina Reach Foundation Display",
-          "Public Lesson Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d90bd831-92a0-4afe-8e11-b9619a33c6aa.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lumina Reach Foundation Display": {
-        "description": "The station's founding, exhibited on the surface. Lumina Reach ended the era in which attacking Vexorath could be treated as a conventional territorial campaign, and its completion coincided with the end of the Second Dravon Conflict. The display is restrained, arranged around the decision rather than around the spectacle, and it does not attempt to stand in for the thing it describes. It sits in a city where reaching the actual station is never casual; access there follows legitimate purpose and operational responsibility, no standing tour exists, and curiosity alone creates no access up there. What is shown, whether construction records are public and what share of residents ever visit orbit are all unestablished.",
-        "paths": [
-          "Construct Evolution Walk",
-          "Lunar Gate History Wing",
-          "Public Lesson Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d90f8d78-4077-4299-86f2-154204f935bf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Lesson Court": {
-        "description": "Where the Hall teaches, with historical attack records sitting openly in the city's curriculum. The court is a modular open space with seating that adjusts and room to gather around whatever is being explained, lit plainly and built for talking rather than for reverence. It is distinct from the Learning Annex's explanation stage, two separate education spaces in two different locations, with no relationship and no exclusivity claimed for either. Who teaches here, whether school visits are scheduled and whether visitors may attend is unstated. What the court is for is straightforward and slightly unusual: teaching a city's children exactly how their city was attacked, and what was rebuilt afterwards.",
-        "paths": [
-          "Breakthrough Record Hall",
-          "Construct Evolution Walk",
-          "Failed Design Archive",
-          "First Assault Gallery",
-          "Lumina Reach Foundation Display",
-          "Lunar Gate History Wing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d565df41-392a-4a32-a7bf-aebd84caf38d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Restricted Dravon Archive": {
-        "description": "The Hall's restricted Dravon holdings, restricted because Dravon material scores on every Contair classification axis: risk, reproducibility, political consequence, maintenance burden. The entrance is unremarkable, a closed face in a public building, with no theatre made of it in either direction. Restricted is not secret and this is not a conspiracy vault; nine other areas of a public institution surround it, and the Hall's public function runs first. Who may access it, on what authority, and whether Dravon knows it exists, is unrecorded. The permanent Contair bar is not softened by anything held here, and the worry that gives the archive its edge runs the other way, toward Dravon-derived material turning up somewhere it should not.",
-        "paths": [
-          "Failed Design Archive",
-          "Survivor Testimony Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8de56f11-5871-4df6-8792-927858bbcc1d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Memorial Repair Bench": {
-        "description": "A memorial whose name puts remembrance and Vexorath's repair-centred language in the same phrase, standing on a history of loss turned into structure. It is plain and unornamented in the city's own materials, sited where people can stop at it without making an occasion of stopping. Who it memorialises, whether anyone repairs anything at it, whether any ritual attaches to it, and whether it is one bench or a form the city repeats are all deliberately unanswered, as is what mourning looks like in Vexorath at all. No inscription is recorded. What is certain is the phrasing, which a House that turns every failure into the next design would not have chosen by accident.",
-        "paths": [
-          "First Assault Gallery",
-          "Survivor Testimony Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d73ae4e-7908-4c75-9f61-cc3e90a9d978.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 107
       }
-    },
-    "x": 65,
-    "y": -172,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf4b29f5-7c3b-4b30-9438-36ad860a95d7.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

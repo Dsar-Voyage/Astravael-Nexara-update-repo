@@ -1,37 +1,46 @@
 {
   "city_loss_vexorath": {
-    "name": "city_loss_vexorath",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "value": 1,
-        "operator": "greaterThanOrEqual"
+    "id": "city_loss_vexorath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "city_loss_vexorath",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "value": 1,
+            "operator": "greaterThanOrEqual"
+          },
+          {
+            "type": "story",
+            "query": "The player has just breached security protocols, entered restricted areas without clearance, undermined citadel authority, aided enemies of Vexorath, or compromised its defenses"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "vexorath"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.vexorath",
+            "operator": "subtract",
+            "value": 5
+          }
+        ],
+        "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Civic Systems Level|Cloud-Bank Air|The Eastward Face|The Gate Approach|Vexorath High Air');if(!_rx.test(_r)){skip=true;}else{}if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"city_loss_vexorath\"]!==undefined&&_tk-_cd[\"city_loss_vexorath\"]<3){skip=true;}else{_cd[\"city_loss_vexorath\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "story",
-        "query": "The player has just breached security protocols, entered restricted areas without clearance, undermined citadel authority, aided enemies of Vexorath, or compromised its defenses"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "vexorath"
+      "Template": {},
+      "Order": {
+        "order": 180
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "city.vexorath",
-        "operator": "subtract",
-        "value": 5
-      }
-    ],
-    "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Civic Systems Level|Cloud-Bank Air|The Eastward Face|The Gate Approach|Vexorath High Air');if(!_rx.test(_r)){skip=true;}else{}if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"city_loss_vexorath\"]!==undefined&&_tk-_cd[\"city_loss_vexorath\"]<3){skip=true;}else{_cd[\"city_loss_vexorath\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

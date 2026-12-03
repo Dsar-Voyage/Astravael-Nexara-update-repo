@@ -1,28 +1,37 @@
 {
   "Studied: Field Dressing": {
-    "name": "Studied: Field Dressing",
-    "description": "Prior study of processing harvested game in the field — skinning, butchering, preserving meat, and managing waste safely.\n\nUseful for converting hunted animals into usable food and materials while maintaining hygiene. Grants Field Dressing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Field Dressing before the story begins — prior training in processing harvested game in the field — skinning, butchering, preserving meat, and managing waste safely. The +15 Field Dressing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Field Dressing",
-        "modifier": 15
+    "id": "Studied: Field Dressing",
+    "components": {
+      "Trait": {
+        "name": "Studied: Field Dressing",
+        "description": "Prior study of processing harvested game in the field — skinning, butchering, preserving meat, and managing waste safely.\n\nUseful for converting hunted animals into usable food and materials while maintaining hygiene. Grants Field Dressing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Field Dressing before the story begins — prior training in processing harvested game in the field — skinning, butchering, preserving meat, and managing waste safely. The +15 Field Dressing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Field Dressing",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Starian — Nexara",
+          "Starian",
+          "Kharai — Terra, Terran lineage",
+          "Rivani — Terra, Terran lineage"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1219
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Starian — Nexara",
-      "Starian",
-      "Kharai — Terra, Terran lineage",
-      "Rivani — Terra, Terran lineage"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

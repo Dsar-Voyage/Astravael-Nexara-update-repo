@@ -1,26 +1,35 @@
 {
   "betray_caivan_castro": {
-    "name": "betray_caivan_castro",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Caivan Castro",
-        "operator": "lessThanOrEqual",
-        "value": -31
-      }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_castro",
-        "operator": "subtract",
-        "value": 10
+    "id": "betray_caivan_castro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "betray_caivan_castro",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Caivan Castro",
+            "operator": "lessThanOrEqual",
+            "value": -31
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_castro",
+            "operator": "subtract",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "instruction": "Word of the player's treatment of Caivan Castro is spreading through House Castro. Doors are closing."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "instruction": "Word of the player's treatment of Caivan Castro is spreading through House Castro. Doors are closing."
+      "Template": {},
+      "Order": {
+        "order": 303
       }
-    ]
+    }
   }
 }

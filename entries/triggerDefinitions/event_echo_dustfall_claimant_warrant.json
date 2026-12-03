@@ -1,38 +1,23 @@
 {
   "event_echo_dustfall_claimant_warrant": {
-    "name": "event_echo_dustfall_claimant_warrant",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "dustfall_claimant_warrant",
-        "operator": "regex",
-        "value": "completed"
+    "id": "event_echo_dustfall_claimant_warrant",
+    "components": {
+      "TriggerDefinition": {
+        "name": "event_echo_dustfall_claimant_warrant",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
       },
-      {
-        "type": "read-boolean",
-        "key": "event.running.dustfall_claimant_warrant",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 796
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "event.active",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.running.dustfall_claimant_warrant",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "story",
-        "instruction": "The warrant was refused, executed or quietly let lapse, and Dustfall remembers which and who stood where. Ravik Rusk's standing moved with it; the Claimants keep their own list. No warrant gained force here that it did not have before."
-      }
-    ]
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Affinity training vest": {
-    "name": "Affinity training vest",
-    "description": "🟢 Uncommon · A torso protector constructed from field-compatible materials that avoid interfering with controlled affinity expression. Modest armour; the value is in what it does not block. [ Training | Uncommon | Academy issue ]",
-    "category": "Armor",
-    "slot": "body",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 35
+    "id": "Affinity training vest",
+    "components": {
+      "ItemDefinition": {
+        "name": "Affinity training vest",
+        "description": "🟢 Uncommon · A torso protector constructed from field-compatible materials that avoid interfering with controlled affinity expression. Modest armour; the value is in what it does not block. [ Training | Uncommon | Academy issue ]",
+        "category": "Armor",
+        "slot": "body",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 35
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 210
       }
-    ]
+    }
   }
 }

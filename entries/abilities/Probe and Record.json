@@ -1,29 +1,38 @@
 {
   "Probe and Record": {
-    "name": "Probe and Record",
-    "description": "Spend the first exchanges of a fight testing one opponent's guard, reach and timing, and carry what you learned into the next exchange. It learns only what the opponent actually shows.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Probe and Record",
+    "components": {
+      "Ability": {
+        "name": "Probe and Record",
+        "description": "Spend the first exchanges of a fight testing one opponent's guard, reach and timing, and carry what you learned into the next exchange. It learns only what the opponent actually shows.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Zelvaris method practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Zelvaris method practice",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 733
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

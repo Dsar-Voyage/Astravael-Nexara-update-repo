@@ -1,24 +1,33 @@
 {
   "Return Trace": {
-    "name": "Return Trace",
-    "description": "Set a mark at a spot and later invoke it from anywhere within the same district to feel the direction back to it as a steady pull.\n\nWhat grew is the mark's readability at distance: earlier marks are read only where they stand. The pull is direction only, not distance, and offers no route around walls, water or hostile ground; it fades over days and dies in a thin field. The practitioner must have set the mark in person, can hold only one live mark at a time, and gains no speed from it.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Return Trace",
+    "components": {
+      "Ability": {
+        "name": "Return Trace",
+        "description": "Set a mark at a spot and later invoke it from anywhere within the same district to feel the direction back to it as a steady pull.\n\nWhat grew is the mark's readability at distance: earlier marks are read only where they stand. The pull is direction only, not distance, and offers no route around walls, water or hostile ground; it fades over days and dies in a thin field. The practitioner must have set the mark in person, can hold only one live mark at a time, and gains no speed from it.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Route Marking",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Route Marking",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 518
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

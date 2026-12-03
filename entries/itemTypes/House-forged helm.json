@@ -1,20 +1,29 @@
 {
   "House-forged helm": {
-    "name": "House-forged helm",
-    "description": "🔵 Rare · A protective helmet manufactured to house garrison specifications — impact-rated liner, reinforced shell, and a profile that identifies the wearer’s affiliation at a glance. [ Reinforced | Named-maker | Yalven Settled Fit ]",
-    "category": "Armor",
-    "slot": "head",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 50
+    "id": "House-forged helm",
+    "components": {
+      "ItemDefinition": {
+        "name": "House-forged helm",
+        "description": "🔵 Rare · A protective helmet manufactured to house garrison specifications — impact-rated liner, reinforced shell, and a profile that identifies the wearer’s affiliation at a glance. [ Reinforced | Named-maker | Yalven Settled Fit ]",
+        "category": "Armor",
+        "slot": "head",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 50
+          },
+          {
+            "type": "attribute",
+            "variable": "resolve",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "resolve",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 197
       }
-    ]
+    }
   }
 }

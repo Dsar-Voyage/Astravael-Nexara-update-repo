@@ -1,24 +1,20 @@
 {
   "Lunar Gate Yard": {
-    "name": "Lunar Gate Yard",
-    "region": "The Gate Apron",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Lunar Gate Yard holds Dustfall's connection to the wider world: a patched, dust-scored gate with confirmed links to Relstaris, Ignivex and Helvyra. The yard around it is open plated ground bounded by salvaged structures and old stone footings, scoured by wind off the desert, with the gate's own light washing across everything when it cycles and hard daylight doing the rest when it does not. It works intermittently and is kept running by local improvisation rather than by any operator: Contair maintains no permanent presence, no one person is the official gatekeeper, and repair is a standing negotiation between local expertise, rare contracted visits and whatever components can be obtained. The gate moves travellers with personal effects and bounded accompanied consignments; ordinary commercial stock remains logistics traffic handled elsewhere, and the handling strip beside the platform does not change that. Nobody checks documents, which arrivals notice immediately. Arrivals, departures and the settlement's quiet anxiety about isolation all collect on its platforms, along with people waiting on somebody who was due back and has not come through yet.",
-    "hiddenInfo": "Contair maintains no permanent presence here and no one person is the official gatekeeper, which means gate repair is a standing negotiation between Halvora Orvantis's expertise, Tiva Nhalor's smaller work, Sura Venn's tracking knowledge, rare contracted technicians and whatever components Veyra Corsair can obtain. The missing Corsair shipment included gate components, and if the failed part is not locally replaceable the gate will begin degrading in a way nobody here can arrest. That raises the question no one calls a vote: whether Dustfall should deliberately close the gate for a period under Dravon pressure, isolating itself to stay unmonitored. Respected locals, gangs, households and crews would all have to live with the decision and none of them can make it. The Unregistered Arrival Bench exists because people arrive who cannot be recorded anywhere, and the settlement has chosen not to build a process that would make them recordable. The Cargo Transfer Strip handles luggage, handoffs and mode transfers only; it establishes no bulk-freight Gate service, and attempts to treat it as one are refused.",
-    "areas": {
-      "Main Lunar Gate": {
-        "description": "The gate structure itself, its plating scoured pale by decades of wind-driven dust and patched in a dozen visibly different materials. It stands over the yard with the mismatched repairs plainly legible: alien metal against salvaged plate against something cut from an entirely different machine, each seam the record of a different technician and a different shortage. When it cycles, the light changes across the whole yard, the air moves, and everybody on the platform stops talking for a moment without meaning to. Between cycles it is simply a large old structure people walk past on their way somewhere else. When it does not cycle, people stand and look at it as though that has ever helped.",
-        "paths": [
-          "Patched Stabilizer Ring",
-          "Arrival Platform",
-          "Local Repair Console",
-          "Emergency Shutdown Lever"
-        ],
+    "id": "Lunar Gate Yard",
+    "components": {
+      "Location": {
+        "name": "Lunar Gate Yard",
+        "region": "The Gate Apron",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Lunar Gate Yard holds Dustfall's connection to the wider world: a patched, dust-scored gate with confirmed links to Relstaris, Ignivex, and Helvyra. Around it lies open plated ground bounded by salvaged structures and old stone footings, scoured by wind coming off the desert. When the gate cycles, its own light washes across everything in the yard; when it does not, hard daylight does the rest. The gate works only intermittently, kept running through local improvisation rather than by any operator. Contair maintains no permanent presence here, no single person serves as the official gatekeeper, and gate repair is a standing negotiation between local expertise, rare contracted visits, and whatever components can be obtained. The gate moves travelers with their personal effects and bounded accompanied consignments; ordinary commercial stock remains logistics traffic handled elsewhere, and the handling strip beside the platform does not change that boundary. Nobody checks documents, a fact arrivals notice immediately. Arrivals, departures, and the settlement's quiet anxiety over isolation all collect on these platforms, alongside people waiting for someone who was due back and has yet to come through.",
+        "hiddenInfo": "Contair maintains no permanent presence here and no one person is the official gatekeeper, which means gate repair is a standing negotiation between Halvora Orvantis's expertise, Tiva Nhalor's smaller work, Sura Venn's tracking knowledge, rare contracted technicians, and whatever components Veyra Corsair can obtain. The missing Corsair shipment included gate components, and if the failed part is not locally replaceable, the gate will begin degrading in a way nobody here can arrest. That raises the question no one calls to a vote: whether Dustfall should deliberately close the gate for a period under Dravon pressure, isolating itself to stay unmonitored. Respected locals, gangs, households, and crews would all have to live with the decision, and none of them can make it. The Unregistered Arrival Bench exists because people arrive who cannot be recorded anywhere, and the settlement has chosen not to build a process that would make them recordable. The Cargo Transfer Strip handles luggage, handoffs, and mode transfers only; it establishes no bulk-freight Gate service, and attempts to treat it as one are refused.",
+        "x": -32,
+        "y": -138,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8fc12ac2-aac4-4ce7-9437-af4d39b7cb48.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/916f646b-f898-407b-afb8-cda4bda1294b.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,181 +23,23 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Main Lunar Gate": true,
+          "Patched Stabilizer Ring": true,
+          "Arrival Platform": true,
+          "Local Repair Console": true,
+          "Unregistered Arrival Bench": true,
+          "Cargo Transfer Strip": true,
+          "Emergency Shutdown Lever": true,
+          "Old Contair Service Alcove": true,
+          "Gate Component Lockup": true
         }
       },
-      "Patched Stabilizer Ring": {
-        "description": "The stabiliser assembly, rebuilt in sections by successive technicians with whatever was compatible at the time. The ring carries its own history in materials and finish, and the access walkway around it is worn smooth on the side people actually use. Its tolerances are documented only in Halvora's head and one shared file, which is a known and unresolved problem that gets raised whenever she is ill. Checks are done by hand and by feel as much as by instrument, because the assembly no longer matches anything a manual would describe. A fault here is the difference between an intermittent gate and no gate, which is why the ring is checked before every scheduled cycle.",
-        "paths": [
-          "Main Lunar Gate",
-          "Local Repair Console",
-          "Emergency Shutdown Lever"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a1a700e7-ec04-4c06-b1d2-8a16371e3a86.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Arrival Platform": {
-        "description": "A broad plated platform where travellers step through and take their first look at Dustfall, usually while recalibrating their expectations. It is open to the sky, swept daily and never clean, with benches along one edge and a water point that is not charged for. Personal effects and bounded accompanied consignments come through with them, carried or slung rather than handled by any service. Arrivals range from crews returning to families come to collect somebody to travellers who intended to stay one night. Nobody checks documents, and the absence of a checkpoint is the first thing most arrivals notice.",
-        "paths": [
-          "Main Lunar Gate",
-          "Unregistered Arrival Bench",
-          "Cargo Transfer Strip",
-          "Old Contair Service Alcove"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ac67e15f-b076-4439-ac03-492ca25df82d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Local Repair Console": {
-        "description": "A modified Contair console, rehoused twice, from which the gate's cycles, faults and improvised workarounds are managed. The housing is welded plate with the original panel set into it at a slightly wrong angle, and the display carries local annotations stuck to its frame in three different hands. Its interface is half original and half locally written, and the locally written half is documented nowhere except in use. Whoever is working it draws a small audience whenever the gate is behaving badly. Anyone competent to use it is recognised in Dustfall as holding a kind of standing, without that ever being made official.",
-        "paths": [
-          "Main Lunar Gate",
-          "Patched Stabilizer Ring",
-          "Gate Component Lockup",
-          "Old Contair Service Alcove"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa3a2bc6-50a0-4bfd-bdc5-25fb3b5d46ef.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Unregistered Arrival Bench": {
-        "description": "A plain bench off the platform for people who arrive without documentation, without a destination or without anyone expecting them. It is welded salvage under a shade panel, set far enough from the platform edge to be out of the traffic and close enough to be seen from it. There is water and there is shade and there is no process; the settlement has chosen not to build one that would make these arrivals recordable. People sit here with children asleep across their knees, or alone with a single bag, sometimes for hours. Volunteers drift over when someone has been sitting there too long, which is as formal as the arrangement gets.",
-        "paths": [
-          "Arrival Platform",
-          "Cargo Transfer Strip"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/106877c1-fa55-47d9-b6eb-78b26b51b58b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Cargo Transfer Strip": {
-        "description": "A handling strip beside the platform for luggage, inspection, secure handoff and transfers between transport modes. It is a run of hard standing with sling frames, a weighing plate and shade enough for people to wait under while a handover is worked out, with the dust swept off it several times a day because a load set down in drift comes up filthy. Carriers meet passengers here and loads change hands under the strip lighting, with terms agreed face to face and condition checked before anything is signed off. A traveller with a mobility aid or an accompanied consignment is handled here rather than on the platform. It is not a freight gate service and Dustfall's operators enforce that distinction more strictly than any regulation would.",
-        "paths": [
-          "Arrival Platform",
-          "Unregistered Arrival Bench",
-          "Gate Component Lockup"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c4d76874-ba46-4422-aa62-045f4b849edd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Shutdown Lever": {
-        "description": "A physical isolation lever in a marked housing, deliberately mechanical, deliberately ugly and deliberately reachable. The housing is painted a colour nothing else in the yard is painted, mounted at a height a child could reach and fitted with a cover that takes two hands and no tools. It exists because a console can fail in ways a lever cannot, and because the people who built it did not trust any single operator to be present when it mattered. It is tested by inspection rather than by use, and the inspection is one of the few pieces of gate maintenance nobody argues about funding. Pulling it has consequences for everyone mid-transit, which is painted on the housing in three languages.",
-        "paths": [
-          "Main Lunar Gate",
-          "Patched Stabilizer Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3ff751f-e693-4053-965b-7b1ed805c0ef.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Old Contair Service Alcove": {
-        "description": "A disused service alcove from when Contair technicians visited regularly, still fitted with mounting points and a dead diagnostic feed. It is a recess in the yard's old stonework, roofed and shaded, noticeably cooler than anywhere else out here, with brackets on the walls holding nothing and a bench surface long since repurposed for whatever needed putting down. It is now storage, shelter and an occasional meeting spot, and in the worst of the daylight it fills with people who have twenty minutes to spare and no better idea. Children treat it as a place to hide. The faded service schedule on the wall lists visits that stopped long before most current residents arrived.",
-        "paths": [
-          "Arrival Platform",
-          "Local Repair Console"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/486129ed-6a08-4cce-bbc2-37d2ea7f253c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Gate Component Lockup": {
-        "description": "A secured store for the stabiliser parts and calibration modules the gate consumes, holding far less than anyone is comfortable with. It is a plated room with a good lock, shelved and labelled, its contents counted against a list that several people keep independently because nobody entirely trusts a single count. Withdrawals are recorded and argued over, and a part taken out for a repair that then fails becomes a settlement argument rather than a technical one. None of this hardware has a local manufacturer. During the current shortage the lockup has become the most closely watched cupboard in the settlement.",
-        "paths": [
-          "Local Repair Console",
-          "Cargo Transfer Strip"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3852581-c38b-4a85-8c4b-718753ff6bc7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 6
       }
-    },
-    "x": -32,
-    "y": -138,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/04c22902-1d03-467e-95ae-2cb82225c997.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

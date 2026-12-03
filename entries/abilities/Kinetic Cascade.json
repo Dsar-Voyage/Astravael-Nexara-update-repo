@@ -1,24 +1,33 @@
 {
   "Kinetic Cascade": {
-    "name": "Kinetic Cascade",
-    "description": "Store, layer, and release kinetic energy in a controlled cascade that multiplies impact beyond what a single strike could deliver. Each release costs what was stored; the body is the capacitor.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic reinforcement and release",
-        "amount": 1
+    "id": "Kinetic Cascade",
+    "components": {
+      "Ability": {
+        "name": "Kinetic Cascade",
+        "description": "Store, layer, and release kinetic energy in a controlled cascade that multiplies impact beyond what a single strike could deliver. Each release costs what was stored; the body is the capacitor.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic reinforcement and release",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 212
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

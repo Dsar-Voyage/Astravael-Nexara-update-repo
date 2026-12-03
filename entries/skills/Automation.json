@@ -1,9 +1,18 @@
 {
   "Automation": {
-    "name": "Automation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: configuring a supported system to execute a defined repeatable process, including triggers, sequences, limits and monitoring. Not: designing the mechanism it drives, which is Robotics. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Automation",
+    "components": {
+      "Skill": {
+        "name": "Automation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: configuring a supported system to execute a defined repeatable process, including triggers, sequences, limits and monitoring. Not: designing the mechanism it drives, which is Robotics. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 87
+      }
+    }
   }
 }

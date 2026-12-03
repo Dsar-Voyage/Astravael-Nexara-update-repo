@@ -1,38 +1,23 @@
 {
   "event_echo_quilrath_edge_strike_reprisal": {
-    "name": "event_echo_quilrath_edge_strike_reprisal",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "quilrath_edge_strike_reprisal",
-        "operator": "regex",
-        "value": "completed"
+    "id": "event_echo_quilrath_edge_strike_reprisal",
+    "components": {
+      "TriggerDefinition": {
+        "name": "event_echo_quilrath_edge_strike_reprisal",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
       },
-      {
-        "type": "read-boolean",
-        "key": "event.running.quilrath_edge_strike_reprisal",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 804
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "event.active",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-boolean",
-        "key": "event.running.quilrath_edge_strike_reprisal",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "story",
-        "instruction": "The reprisal list stands and the Archive families on it live with it. Ferrik Nivarek's office rebuilds its files. The Accord's two wings are still arguing about the strike and will not reconcile; whatever the player did placed them, in someone's file, on a side."
-      }
-    ]
+    }
   }
 }

@@ -1,25 +1,20 @@
 {
   "The Camp Belt": {
-    "name": "The Camp Belt",
-    "region": "The Camp Line",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "Ring 4: relocation blocks and work camps for classified conquered-house populations, built as camp construction rather than city construction. The distinction is visible in everything: prefabricated blocks set in rows on prepared ground, service runs above the surface rather than buried, perimeter before amenity, and nothing built to outlast the arrangement it serves. Grade 5 Ashfeet live on restricted labor, ration allotments and movement by work order only, fed by the Labor Transit Systems Office in the Balrath compound. The day begins at a muster and ends when a crew is released; between those two points a resident's location is a matter of record rather than of choice. Healthcare is thin and family life is conducted under classification. Classification is Nivarek's, the transit system is Balrath's, and the work orders, allotments and clinic coordination are processed by Kathvar staff, so no single authority is present to appeal to. Crews formed by assignment often stay together for years and become something like neighbours. Meals are cooked, children are taught what their parents can teach them, and old work rhythms carry songs older than the camps. The conditions are uniform; the people living in them are not, and nothing here reads as a single mood.",
-    "hiddenInfo": "No single House governs the ring and none is invented: classification is Nivarek's, the labor transit system is Balrath's, and ordinary paperwork and service routing are Kathvar's — which means a family can be crushed by three separate offices, none of which considers itself responsible. Nor does the ring carry one collective mood; residents are not uniformly exhausted, resigned or rebellious, and the procedurally dystopian rule applies here as everywhere. Maru Sorn keeps the old survey route-songs alive as work rhythms, and the Archive knows every verse is a map; lately the verses are reaching them incomplete, because someone in the camps is editing them. Varda Olm refused promotion to keep her posting and treats beyond her ration allotment, leaving the Standing Office to decide what that makes her. The Erased are not a camp population — erasure is removal from the records, not a lower rung, and the people here are still on the ladder.",
-    "areas": {
-      "The Relocation Blocks": {
-        "description": "Housing blocks built as camp construction rather than city construction, holding classified conquered-house families under assignment. The blocks run in rows on prepared ground, service lines carried above the roofline, entrances numbered rather than named, and the ground between them compacted hard by use. The units are small, identical and recorded. Occupancy is assigned and changes without consultation when a work order changes. Family life continues inside them anyway: meals, arguments, and children learning the difference between a visit and a transfer. Households make what they can of the space, and the small alterations that appear - a hung cloth, a shelf, a step swept clean - are the only way one unit is told from another from the outside.",
-        "paths": [
-          "The Work Camps",
-          "The Labor Transit Intake",
-          "The Camp Infirmary",
-          "The Ration Allotment Post",
-          "The Work-Order Muster"
-        ],
+    "id": "The Camp Belt",
+    "components": {
+      "Location": {
+        "name": "The Camp Belt",
+        "region": "The Camp Line",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "Ring 4: relocation blocks and work camps hold classified conquered-house populations, built as camp construction rather than city construction. The distinction is visible in everything: prefabricated blocks are set in rows on prepared ground, service runs above the surface rather than buried, perimeter before amenity, and nothing is built to outlast the arrangement it serves. Grade 5 Ashfeet live on restricted labor, ration allotments, and movement by work order only, fed by the Labor Transit Systems Office in the Balrath compound. The day begins at a muster and ends when a crew is released; between those two points a resident's location is a matter of record rather than of choice. Healthcare is thin and family life is conducted under classification. Classification is Nivarek's, the transit system is Balrath's, and the work orders, allotments, and clinic coordination are processed by Kathvar staff, so no single authority is present to appeal to. Crews formed by assignment often stay together for years and become something like neighbors. Meals are cooked, children are taught what their parents can teach them, and old work rhythms carry songs older than the camps. The conditions are uniform; the people living in them are not, and nothing here reads as a single mood.",
+        "hiddenInfo": "No single House governs the ring, and none is invented: classification is Nivarek's, the labor transit system is Balrath's, and ordinary paperwork and service routing are Kathvar's — an arrangement that allows a family to be crushed by three separate offices, none of which considers itself accountable. Nor does the ring carry a single collective mood; its residents are not uniformly exhausted, resigned, or rebellious, and the procedurally dystopian rule applies here as everywhere else. Maru Sorn keeps the old survey route-songs alive as shared work rhythms. While the Archive knows every verse is a map, those verses have lately been reaching them incomplete because someone inside the camps is editing the lines. Varda Olm refused promotion to keep her posting and treats patients beyond her ration allotment, leaving the Standing Office to decide what that makes her. Meanwhile, the Erased are not a camp population at all — erasure means removal from the records entirely, not a lower rung, and the people living here are still on the ladder.",
+        "x": -162,
+        "y": 175,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/248281ed-2adf-45cb-abcf-d73b330d5f4f.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/318d8ab2-a467-408e-b66e-4e0c5344fc1f.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,138 +23,21 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "The Relocation Blocks": true,
+          "The Work Camps": true,
+          "The Labor Transit Intake": true,
+          "The Camp Infirmary": true,
+          "The Ration Allotment Post": true,
+          "The Work-Order Muster": true,
+          "The Camp Perimeter": true
         }
       },
-      "The Work Camps": {
-        "description": "Camps where restricted labor is carried out under quota and supervision, with movement governed entirely by work order. The working ground is open and functional, marked out by task, with supervisors' positions raised enough to see the whole of it and a tally board where the quota is posted at the start of the shift. Crews form by assignment rather than choice and often stay together for years. That length of time makes them something more than crews: people know each other's families, cover a bad hour, and train the newcomers without being asked to. Old survey route-songs set the rhythm of a shift, and no supervisor has ever thought to ask what they are. The verses run long and the crews know where each one turns.",
-        "paths": [
-          "The Relocation Blocks",
-          "The Work-Order Muster",
-          "The Camp Perimeter"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/29c96477-2fe5-4a05-ac1c-2a21c4fda63a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Labor Transit Intake": {
-        "description": "The receiving end of Balrath's labor transit system: arrival platforms, manifest checks and assignment processing. The platforms are bare and functional, with a marshalling area beside them and a processing line under a long canopy, and the whole space is built for moving people through rather than holding them. Families learn their classification and their destination in the same few minutes. Names are read from a manifest, checked against a record, and answered with a block number and a work order. Belongings are carried, not stored. The transit crews work fast, because the schedule was written somewhere that has never seen this platform. When a run is finished the platforms are empty within minutes and stay that way until the next one.",
-        "paths": [
-          "The Relocation Blocks",
-          "The Camp Perimeter"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/99c5bad6-cdc2-4507-85f0-97af1dd0889a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Camp Infirmary": {
-        "description": "The ring's medical room, running on ration allotments and the stubbornness of its physicians. It is one room with a treatment bay, a few beds behind a screen, a locked supply cabinet and a desk where everything is written down. Supplies decide treatment more often than diagnosis does, and the staff improvise constantly, substituting, rationing and deciding which of two people needs the last of something more. Anyone treated beyond their allotment becomes a small entry in a record that someone else will interpret later. The physicians write those entries anyway. Patients arrive after a shift rather than during one, because an hour missed is an hour that has to be explained, and the busiest part of the day is the one after the crews are released.",
-        "paths": [
-          "The Relocation Blocks",
-          "The Ration Allotment Post"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1438dd2-e0bb-4107-92ba-f0f95d9183ce.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Ration Allotment Post": {
-        "description": "The distribution point where food and supply allotments are issued against classification records. It is a counter under a canopy with a scale, a terminal and shelved stock behind, and a queue rail running out across open ground. The measure is exact and the calculation is never explained. Records are read, the allotment is weighed out, and the entry is closed. People arrive early, collect quietly, and share afterward in ways the post does not record and does not entirely fail to notice. The clerks work to the figures they are given and have no discretion to adjust them. Queue order is kept by the people in it rather than by anyone at the counter, and it holds because everyone has to come back tomorrow.",
-        "paths": [
-          "The Relocation Blocks",
-          "The Camp Infirmary"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d7ff752c-313d-429b-881b-7e64dd8fc42d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Work-Order Muster": {
-        "description": "The assembly yard where crews form at shift call and work orders are read against names. It is an open expanse of compacted ground with a raised reading position at one end and painted crew marks on the surface, and there is nothing in it to stand under. Reassignments are announced with no preamble, and a changed order can separate a household by morning. Names are called, crews close up, and the yard empties in the order the orders were read. The yard is loud for ten minutes and then completely empty for the rest of the day. The painted marks are repainted when they wear, and the paint is the one thing on the ground that is maintained to a schedule.",
-        "paths": [
-          "The Relocation Blocks",
-          "The Work Camps"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e76c4a27-37da-4d5c-b838-b5ca61bb3e4b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Camp Perimeter": {
-        "description": "The outer boundary of the camp ring: barriers, patrol tracks and monitored crossings that turn movement by work order into a physical fact. The crossings are gated and staffed, the patrol track runs worn and unsurfaced alongside the barrier line, and monitoring posts stand where the ground gives the best view rather than at regular intervals. Its form varies considerably along its length, and no stretch of it is a reliable guide to the next. Crews pass out and back through the same crossings on the same orders, and the checks at shift end are slower than the ones at shift start. What does not vary is that leaving requires a document, and documents are issued somewhere else entirely.",
-        "paths": [
-          "The Work Camps",
-          "The Labor Transit Intake"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8015d35e-99b5-4bae-ad3d-b003d70683ec.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 45
       }
-    },
-    "x": -162,
-    "y": 175,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/85c7a263-d6ef-459a-9118-4f631d0c2f03.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

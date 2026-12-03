@@ -1,24 +1,20 @@
 {
   "The Relstaris Core": {
-    "name": "The Relstaris Core",
-    "region": "Corelight Crown",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Relstaris Core is the vast ancient energy system housed beneath the Citadel that powers the capital. It is machinery, not a throne or a source of personal power, and most residents know it simply as the light beneath the city and the reason control of the Citadel matters. Only specialists understand its full architecture, and only a small number of authorised staff ever stand inside it. Its energy carries city lighting, vertical transit, civic infrastructure, water and utility distribution, emergency barriers, Citadel systems and the visible Corelight threaded through the streets above. The system is not a single build: ancient star-metal chambers hold control platforms from several past governments, old conduits still run live inside newer casing, and current Republic fittings are bolted to surfaces shaped for equipment nobody now uses. The light down here is the same light the city reads as a clock, and its rise and fall with demand, routing and maintenance is planned and watched from these floors rather than merely observed. Nothing about the Core is free to the districts it serves, since utilities carry local costs, and the routing choices made here decide which neighbourhoods feel a shortage first. Crews work in short rotations, carry their own logs, and treat every unlabelled branch as older than the record that should describe it.",
-    "hiddenInfo": "Access is the whole politics of this place. Entry is controlled through the Citadel's descent and verified again at the Coreward Threshold, so the engineers who keep the city lit answer to a security chain rather than to the Republic floor, and the Core Systems Coordination Office above them has influence over demand but no authority over the machine. Routing decisions made on the Core Control Platform determine which districts feel a shortage first, and those decisions have repeatedly been leaned on for political reasons that never appear in the routing log. The Historical Holder Stations and Deep Power Conduits predate every current house: sections of the old architecture still respond to inputs modern systems no longer document, and maintenance crews maintain informal knowledge the official schematics do not carry. The Transition Verification Chamber exists because a contest outcome above means nothing until functional control is confirmed down here, which makes this the actual point where a change of government becomes real.",
-    "areas": {
-      "Coreward Threshold": {
-        "description": "The final authorised staging area before direct Core systems: equipment checks, suit calibration, authority verification and a last chance to turn back. Crews assemble here in silence more often than not. The blue light bleeding through the inner door is already bright enough to read by. The staging bay is newer fitting inside an ancient antechamber, its lockers and calibration frames bolted into stone cut for something long since removed. Verification is done by two staff independently, and anyone whose authority does not resolve is turned back without argument or explanation. Crews log equipment out and back, and a tool that does not return closes the threshold until it is found. A bench along the wall carries the worn hollows of generations of people sitting to fasten their boots.",
-        "paths": [
-          "Core Maintenance Access",
-          "Holder Access Station",
-          "Primary Power Chamber",
-          "Transition Verification Chamber"
-        ],
+    "id": "The Relstaris Core",
+    "components": {
+      "Location": {
+        "name": "The Relstaris Core",
+        "region": "Corelight Crown",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Relstaris Core is the vast, ancient energy system housed beneath the Citadel that powers the capital and its central grid. It is machinery—neither a throne nor a source of personal power—and most residents know it simply as the light beneath the city and the reason control of the Citadel matters. Only specialists understand its full architecture, and only a small roster of authorized staff ever stand inside its chambers. Its output drives city lighting, vertical transit, civic infrastructure, water and utility distribution, emergency barriers, Citadel systems, and the visible Corelight threaded through the streets above. The facility is not a single build: ancient star-metal chambers hold control platforms from several past governments, old conduits still run live inside newer casing, and current Republic fittings are bolted to surfaces shaped for equipment nobody now uses. The light down here is the same glow the city above reads as a clock, and its rise and fall with demand, routing, and maintenance is actively planned and watched from these floors rather than merely observed. Nothing about the Core is free to the districts it serves, since utilities carry local costs, and the routing choices made on these decks decide which neighborhoods feel a shortage first. Crews work in short rotations, carry their own logs, and treat every unlabeled branch as older than the record meant to describe it.",
+        "hiddenInfo": "Access is the whole politics of this place. Entry is controlled through the Citadel's descent and verified again at the Coreward Threshold, so the engineers who keep the city lit answer to a security chain rather than to the Republic floor, and the Core Systems Coordination Office above them has influence over demand but no authority over the machine. Routing decisions made on the Core Control Platform determine which districts feel a shortage first, and those decisions have repeatedly been leaned on for political reasons that never appear in the routing log. The Historical Holder Stations and Deep Power Conduits predate every current house: sections of the old architecture still respond to inputs modern systems no longer document, and maintenance crews maintain informal knowledge the official schematics do not carry. The Transition Verification Chamber exists because a contest outcome above means nothing until functional control is confirmed down here, which makes this the actual point where a change of government becomes real.",
+        "x": -5,
+        "y": -80,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a7293f3a-1bbc-4748-9fc8-c907209653ad.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad1133f2-d57d-41cf-8939-631ef1b3f3ba.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,248 +23,26 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Coreward Threshold": true,
+          "Primary Power Chamber": true,
+          "Core Control Platform": true,
+          "Energy Routing Gallery": true,
+          "Stabilization Floor": true,
+          "Core Maintenance Access": true,
+          "Emergency Shutdown Ring": true,
+          "Historical Holder Stations": true,
+          "Deep Power Conduits": true,
+          "Restricted Core Center": true,
+          "Holder Access Station": true,
+          "Transition Verification Chamber": true
         }
       },
-      "Primary Power Chamber": {
-        "description": "An immense chamber containing the visible Core structure and main energy output, its scale hard to judge because the far wall is lost in glare. Sound arrives as a low continuous pressure rather than noise. Standing on the entry platform, the Citadel above stops feeling like the important building. The chamber shell is ancient star-metal, and the walkways strung across it belong to three later periods, each bracketed onto fixings made for something else. The light flares and settles as the city draws on it, so the chamber brightens when the work period opens and eases through the maintenance window. Entry is limited to crews with a task, and nobody works the floor alone. Handrails along the entry platform have been replaced in a newer alloy that does not match the walkway it serves.",
-        "paths": [
-          "Core Control Platform",
-          "Coreward Threshold",
-          "Energy Routing Gallery",
-          "Restricted Core Center",
-          "Stabilization Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f91dc0b7-e62e-4c32-a6a7-44b5b6db6335.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Core Control Platform": {
-        "description": "The operational deck used to route, regulate and monitor the city grid, a curved bank of controls facing the Core with district loads displayed in live columns. Two operators are required for any routing change. What happens here is felt in ordinary kitchens across Relstaris within the minute. The deck is current equipment set into an older platform frame, and the cable runs beneath it use conduit channels cut for a system long replaced. Operators hold to a posted priority order, refuse informal requests from district offices, and record every change with both names against it. Maintenance windows are declared from this deck, which is why the city's light thins on a schedule rather than at random. A printed priority list taped beside the main column has been amended by hand more than once.",
-        "paths": [
-          "Emergency Shutdown Ring",
-          "Energy Routing Gallery",
-          "Historical Holder Stations",
-          "Primary Power Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eabc2ef4-6790-4b82-af34-9e20e1aa5768.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Energy Routing Gallery": {
-        "description": "A long gallery tracking distribution toward the major city sections, its wall a schematic of Relstaris rendered in moving light. Technicians walk its length reading balance rather than numbers. A section dimming here means a district somewhere above is about to start filing complaints. The gallery is a narrow older corridor with the schematic wall built across one side, its far side still showing the original channel mouths where conduits once entered. Technicians pace the length on a fixed round and hand over by walking it together at shift change. Requests to favour one district over another arrive constantly and are referred upward rather than answered here. One section of the schematic has been rebuilt in a slightly different colour and nobody has matched it.",
-        "paths": [
-          "Core Control Platform",
-          "Deep Power Conduits",
-          "Primary Power Chamber",
-          "Stabilization Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9f09c213-e67f-40f4-b2f5-42d2c8aa8c67.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Stabilization Floor": {
-        "description": "The technical floor of systems that prevent dangerous fluctuation, crowded with damping assemblies that run warm and are inspected constantly. Alarms are set conservatively and treated seriously. Engineers here judge the Core's mood by vibration through the deck plating before any display confirms it. The assemblies stand in rows on an old floor that was levelled and relevelled around them, and the oldest units sit on mounts cut for a different frame entirely. The air is warm and dry and carries the faint smell of hot metal that never entirely clears. Crews work in short rotations for heat exposure and sign off each other's inspections rather than their own. A hand-written chart of which assembly runs hottest hangs where the shift supervisor can see it.",
-        "paths": [
-          "Core Maintenance Access",
-          "Emergency Shutdown Ring",
-          "Energy Routing Gallery",
-          "Primary Power Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/43e8aa8a-cb69-45e4-8839-eb3080c7cb7f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Core Maintenance Access": {
-        "description": "Specialist service platforms and protected machinery routes threading between the Core's outer assemblies, narrow, well lit and physically demanding to work. Crews rotate on short shifts for heat and exposure limits. Most of the system's real knowledge lives with the people who work this route daily. The platforms are later work bolted to ancient housings, and the newer grating stops short in places where the original structure will take no more fixings. Light comes off the assemblies themselves and shifts with load, so the route is brightest exactly when it is least comfortable to work. Access is refused to anyone without a current qualification, including senior staff who let theirs lapse. A chalked note at one junction warns about a step that is not where the plan says it is.",
-        "paths": [
-          "Coreward Threshold",
-          "Deep Power Conduits",
-          "Historical Holder Stations",
-          "Stabilization Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/77cc8326-9516-4cc7-afbc-dbb56628d647.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Shutdown Ring": {
-        "description": "A ring of hardened stations able to compartmentalise sections of the grid during catastrophic fault, each requiring physical action rather than remote command. The procedure is rehearsed and the consequences are understood. Using it saves the Core and darkens whole districts, and both facts are printed on the station covers. The stations are set into an ancient ring corridor, their modern mechanisms seated in the mountings of whatever served the same purpose before them. Their lighting runs independently of the grid they can cut, so the ring holds one steady level while everything else moves. Drills run unannounced, and a station found obstructed is reported the same shift. The covers are scratched around their edges from being opened and closed by gloved hands.",
-        "paths": [
-          "Core Control Platform",
-          "Stabilization Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b586f1e3-1237-4585-bd7a-377e3086ffe2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Historical Holder Stations": {
-        "description": "Earlier control platforms preserved from previous governments, their interfaces incompatible with modern practice but still physically connected to the system. Custodians maintain them as record and as fallback. Every so often one of them registers activity that the current control platform did not initiate. The stations stand in a row along an old gallery, each in the style of its era, so the line runs from heavy defensive casing through ornate trade-era panels to plainer later work. Custodians clean and test them without modernising them, and a repair that would change an interface is refused. Historians visit by arrangement and are not permitted to operate anything. One station carries a brass-cased switch that has been labelled and relabelled by three different hands.",
-        "paths": [
-          "Core Control Platform",
-          "Core Maintenance Access",
-          "Deep Power Conduits",
-          "Restricted Core Center"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d796b0f7-03c4-422a-ba70-ecff8c9b022d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Deep Power Conduits": {
-        "description": "Ancient channels carrying energy down into the city's foundations, older than any house record and built to tolerances nobody has since had to meet. The walls are warm and the light moves along them like current in water. Survey teams still find branches that are not on any schematic. The channels have been tapped repeatedly, later casings clamped over original openings and modern cabling threaded through cuts made for something else. Light here is unmediated and moves with the city's demand, brightening and thinning in slow waves along the wall. Survey work is scheduled, escorted and logged, and crews are forbidden to open an unrecorded branch on their own authority. A set of cut marks near one junction was clearly made by tools the current inventory does not contain.",
-        "paths": [
-          "Core Maintenance Access",
-          "Energy Routing Gallery",
-          "Historical Holder Stations"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a60eb07b-9a45-4cf3-a555-7cde8aff8b73.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Restricted Core Center": {
-        "description": "The most protected portion of the system, reachable only under exceptional authority and never by a single person alone. Entry is logged at the Citadel and at the threshold. Those who have been inside describe it less as a room than as standing in the middle of the reason the city exists. The enclosure is original fabric, almost untouched, with later reinforcement standing clear of it rather than fixed into it. The light inside comes from the system and is strong enough that crews work in shielded visors regardless of task. Authority is granted case by case, expires with the task, and is refused far more often than it is given. The floor immediately inside the seal is worn in a narrow arc where people stop before going further.",
-        "paths": [
-          "Historical Holder Stations",
-          "Holder Access Station",
-          "Primary Power Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15be1a58-cbc2-41bb-869c-151c741af320.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Holder Access Station": {
-        "description": "The recognised operational position used by the current Core Holder, symbolic because of the control it exercises rather than any change it works on the person standing there. It is plain, precisely positioned and continuously monitored. Its authority is procedural, which is exactly what makes it worth contesting. The station is a small newer platform seated on an ancient mounting older than every government that has used it. Its light comes off the Core directly and moves with the city's load, so the position is never evenly lit twice. Verification staff attend, record the sequence, and refuse operation to anyone not recognised as holder. A plain rail around the platform has been polished bright by a small number of hands over a long time.",
-        "paths": [
-          "Coreward Threshold",
-          "Restricted Core Center",
-          "Transition Verification Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/30ff280e-479f-4970-ab5a-d58754d41439.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Transition Verification Chamber": {
-        "description": "The chamber used to confirm that a new holder has secured functional control after a successful contest, with independent verification staff and recorded sequence testing. Nothing about a transition is final until this room signs it. Its records are among the most consequential documents the city produces. The chamber is old work refitted for the purpose, its recording equipment on brackets that carried earlier verification gear. The light is deliberately fixed and independent of the grid, so that nothing in the test can be read off the room itself. Verification staff hold no house affiliation on duty and will restart a sequence over one ambiguous reading. A cabinet of superseded verification protocols is kept here rather than archived, and it is not a short shelf.",
-        "paths": [
-          "Coreward Threshold",
-          "Holder Access Station"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a1f67416-99e5-4513-8004-6d64fce7cc3f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 50
       }
-    },
-    "x": -5,
-    "y": -80,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cb7cff93-e2e8-4d93-8290-94873254c10f.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

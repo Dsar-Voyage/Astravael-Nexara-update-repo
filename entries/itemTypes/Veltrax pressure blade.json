@@ -1,20 +1,29 @@
 {
   "Veltrax pressure blade": {
-    "name": "Veltrax pressure blade",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "description": "🔵 Rare · A live sword built for the Veltrax pressure style — heavier forward balance for committed exchanges, pursuit cuts and rhythm-breaking entries. House Veltrax marks their blades with a red forward-pointing mark inside a broken circle. The style demands aggression and physical conditioning; the blade punishes hesitation. Acquisition through House Veltrax channels or secondhand from a verified source. Carrying a Veltrax-marked blade implies willingness to accept a challenge. [ Reinforced | Named-maker | House Veltrax ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 6
+    "id": "Veltrax pressure blade",
+    "components": {
+      "ItemDefinition": {
+        "name": "Veltrax pressure blade",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "🔵 Rare · A live sword built for the Veltrax pressure style — heavier forward balance for committed exchanges, pursuit cuts and rhythm-breaking entries. House Veltrax marks their blades with a red forward-pointing mark inside a broken circle. The style demands aggression and physical conditioning; the blade punishes hesitation. Acquisition through House Veltrax channels or secondhand from a verified source. Carrying a Veltrax-marked blade implies willingness to accept a challenge. [ Reinforced | Named-maker | House Veltrax ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 6
+          },
+          {
+            "type": "attribute",
+            "variable": "strength",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "strength",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 110
       }
-    ]
+    }
   }
 }

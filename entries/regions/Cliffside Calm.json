@@ -1,28 +1,36 @@
 {
   "Cliffside Calm": {
-    "x": 9,
-    "y": -16,
-    "name": "Cliffside Calm",
-    "basicInfo": "[Transit · Low] Cliffed green ground stands to the west, and the water runs bright up to its foot and breaks there in a white line visible from well out. Out from that edge the channel is evenly blue and calm-reading. Wind is lighter through this stretch than further up the strait, and fliers use the easy air to gain height before committing eastward over open water. That western ground is the Verdant Coast, dark stone standing over water that does not brighten under it. The white line at its foot marks where surf enters the fissures in the face and comes back out, and it holds the same position through any weather.\n\nCliffside Calm holds standing water in its hollows and no soil worth the name. The route inland is whatever the rock allows.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Cliffside Calm",
+    "components": {
+      "Region": {
+        "x": 9,
+        "y": -16,
+        "name": "Cliffside Calm",
+        "basicInfo": "[Transit · Low] Cliffed green ground stands to the west, and the water runs bright up to its foot and breaks there in a white line visible from well out. Out from that edge the channel is evenly blue and calm-reading. Wind is lighter through this stretch than further up the strait, and fliers use the easy air to gain height before committing eastward over open water. That western ground is the Verdant Coast, dark stone standing over water that does not brighten under it. The white line at its foot marks where surf enters the fissures in the face and comes back out, and it holds the same position through any weather.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7453c5bf-1a25-45fd-83be-73a7a68deb39.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4ae2447-5d76-42ac-a206-43b7a1bde87d.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Cliffside Calm holds standing water in its hollows and no soil worth the name. The route inland is whatever the rock allows.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 351
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

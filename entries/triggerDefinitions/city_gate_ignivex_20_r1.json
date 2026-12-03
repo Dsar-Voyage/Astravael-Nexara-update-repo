@@ -1,36 +1,45 @@
 {
   "city_gate_ignivex_20_r1": {
-    "name": "city_gate_ignivex_20_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "city_gate_ignivex_20_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "city_gate_ignivex_20_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.ignivex",
+            "operator": "lessThan",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Ignivex that would require Forge apprentice access-level standing"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "ignivex"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The forge masters give you a flat look — observation platforms are one thing, but the working floors require proven skill and established trust. Come back when someone here can vouch for your hands."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Emberward|The\\ Forgelight|Caldris\\ Stoneworks|The\\ Pale\\ Yards|The\\ Wellhead\\ Fields|The\\ Cooling\\ Terrace|Ashglass\\ Row|Cinderline\\ Junction|The\\ Hearth\\ Rows|Kiln\\ Slope|The\\ Stepped\\ Benches|Ash\\ Gully\\ Country|The\\ Basalt\\ Curtain|The\\ Cooling\\ Terraces|The\\ Wall\\ Routes|The\\ Firebreak\\ Wall|The\\ Close\\ Stacks|The\\ Copper\\ Fringe|The\\ Dustward\\ Works)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "read-number",
-        "key": "city.ignivex",
-        "operator": "lessThan",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Ignivex that would require Forge apprentice access-level standing"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "ignivex"
+      "Template": {},
+      "Order": {
+        "order": 489
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The forge masters give you a flat look — observation platforms are one thing, but the working floors require proven skill and established trust. Come back when someone here can vouch for your hands."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Emberward|The\\ Forgelight|Caldris\\ Stoneworks|The\\ Pale\\ Yards|The\\ Wellhead\\ Fields|The\\ Cooling\\ Terrace|Ashglass\\ Row|Cinderline\\ Junction|The\\ Hearth\\ Rows|Kiln\\ Slope|The\\ Stepped\\ Benches|Ash\\ Gully\\ Country|The\\ Basalt\\ Curtain|The\\ Cooling\\ Terraces|The\\ Wall\\ Routes|The\\ Firebreak\\ Wall|The\\ Close\\ Stacks|The\\ Copper\\ Fringe|The\\ Dustward\\ Works)$').test(_rg)){skip=true;}"
+    }
   }
 }

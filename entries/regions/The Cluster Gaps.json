@@ -1,28 +1,36 @@
 {
   "The Cluster Gaps": {
-    "x": 13,
-    "y": -18,
-    "name": "The Cluster Gaps",
-    "basicInfo": "[Transit · Moderate] More sand than structure here, the built ground broken into separate clusters with wide dusty gaps between them. Each cluster does the same things: modules stacked around a swept yard, a collector array on the roofs, a shaded strip where the walls come close enough together to hold shade at midday. Rooftop walkways connect what they can and stop where they cannot. Tracks between clusters are worn into the crust rather than made, and fliers use the roofs as landing ground by habit. The gaps carry nothing but wind and blown grit, and voices from one cluster do not reach the next. Part of Dustfall.\n\nNothing on The Cluster Gaps is a destination; travel here arrives at the nearest named site of Dustfall. No one governs it, and the crews who live here defend it.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Cluster Gaps",
+    "components": {
+      "Region": {
+        "x": 13,
+        "y": -18,
+        "name": "The Cluster Gaps",
+        "basicInfo": "[Transit · Moderate] More sand than structure here, the built ground broken into separate clusters with wide dusty gaps between them. Each cluster does the same things: modules stacked around a swept yard, a collector array on the roofs, a shaded strip where the walls come close enough together to hold shade at midday. Rooftop walkways connect what they can and stop where they cannot. Tracks between clusters are worn into the crust rather than made, and fliers use the roofs as landing ground by habit. The gaps carry nothing but wind and blown grit, and voices from one cluster do not reach the next. Part of Dustfall.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c657ef5-db23-424d-96ea-5bd5297a7fd8.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3950ab07-3309-42f3-9251-d8877e55ce04.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 5,
+          "max": 33
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing on The Cluster Gaps is a destination; travel here arrives at the nearest named site of Dustfall. No one governs it, and the crews who live here defend it.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 361
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 5,
-      "max": 33
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

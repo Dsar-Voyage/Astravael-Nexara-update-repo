@@ -1,24 +1,33 @@
 {
   "Tension Map": {
-    "name": "Tension Map",
-    "description": "Read the emotional temperature of a whole room or gathering at once, sensing where fear, anger or despair are clustering and who is closest to acting on it.\n\nPerception grows from one person to a space: the user gets a working sense of the crowd's state and its hot spots, useful for choosing where to stand, whom to speak to first and when a situation is about to turn. It reads intensity and rough character, not thoughts, plans, names or the reason behind a feeling, and a practised mask or a very still person can read as calm. Larger gatherings blur into an overall tone; very crowded, noisy spaces cost more effort and give less.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Tension Map",
+    "components": {
+      "Ability": {
+        "name": "Tension Map",
+        "description": "Read the emotional temperature of a whole room or gathering at once, sensing where fear, anger or despair are clustering and who is closest to acting on it.\n\nPerception grows from one person to a space: the user gets a working sense of the crowd's state and its hot spots, useful for choosing where to stand, whom to speak to first and when a situation is about to turn. It reads intensity and rough character, not thoughts, plans, names or the reason behind a feeling, and a practised mask or a very still person can read as calm. Larger gatherings blur into an overall tone; very crowded, noisy spaces cost more effort and give less.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Emotional perception and regulation",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Emotional perception and regulation",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 406
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

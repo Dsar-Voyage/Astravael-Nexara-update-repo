@@ -1,48 +1,57 @@
 {
   "Sol frontier kit practice": {
-    "name": "Sol frontier kit practice",
-    "description": "⚔️ Sol and frontier practice: guns for distance, a sword for close and quiet work, armor chosen because it works, and protecting the people behind you.\n\nRequires Starian + Sol background. ⚔️ Starting action: Draw What Works. 🎯 Skills: Firearms +15, Swordsmanship +10. 🎒 Starts with: Starian plasma revolver, Plasma cartridge pack, Frontier salvage blade.",
-    "traitNarrativeEffects": "Actual prior training in Sol frontier practice. The character fights with the whole kit and no pride about it: a gun for distance, a blade for close and quiet work, cover and armor because they work. The honour rule is to protect the people behind you. It relies on actually carried weapons; unarmed and without cover it is ordinary.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Firearms",
-        "modifier": 15
+    "id": "Sol frontier kit practice",
+    "components": {
+      "Trait": {
+        "name": "Sol frontier kit practice",
+        "description": "⚔️ Sol and frontier practice: guns for distance, a sword for close and quiet work, armor chosen because it works, and protecting the people behind you.\n\nRequires Starian + Sol background. ⚔️ Starting action: Draw What Works. 🎯 Skills: Firearms +15, Swordsmanship +10. 🎒 Starts with: Starian plasma revolver, Plasma cartridge pack, Frontier salvage blade.",
+        "traitNarrativeEffects": "Actual prior training in Sol frontier practice. The character fights with the whole kit and no pride about it: a gun for distance, a blade for close and quiet work, cover and armor because they work. The honour rule is to protect the people behind you. It relies on actually carried weapons; unarmed and without cover it is ordinary.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Firearms",
+            "modifier": 15
+          },
+          {
+            "skill": "Swordsmanship",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Draw What Works"
+        ],
+        "startingItems": [
+          {
+            "item": "Starian plasma revolver",
+            "quantity": 1
+          },
+          {
+            "item": "Plasma cartridge pack",
+            "quantity": 1
+          },
+          {
+            "item": "Frontier salvage blade",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [
+          "Sol"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
       },
-      {
-        "skill": "Swordsmanship",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1794
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Draw What Works"
-    ],
-    "startingItems": [
-      {
-        "item": "Starian plasma revolver",
-        "quantity": 1
-      },
-      {
-        "item": "Plasma cartridge pack",
-        "quantity": 1
-      },
-      {
-        "item": "Frontier salvage blade",
-        "quantity": 1
-      }
-    ],
-    "unlockedBy": [
-      "Sol"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

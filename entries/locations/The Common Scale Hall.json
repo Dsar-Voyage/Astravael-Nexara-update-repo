@@ -1,23 +1,20 @@
 {
   "The Common Scale Hall": {
-    "name": "The Common Scale Hall",
-    "region": "Forgeworks Ground",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 1,
-    "basicInfo": "Helvyra's standards body: weights, measures, cargo grading and the certification behind every honest transaction. Deliberately unimpressive from outside and immaculate within, it stands on the west bank between the Ledger District and the Forge Rows and under no house at all. The most boring and most powerful honest work in the city happens here. Its position is a statement in itself, at the working quarters' centre of gravity rather than beside any house, adjoining neither, with a public entrance at street level that anyone may walk through. Inside, calibration rooms are held at fixed conditions, the reference standards themselves sit under seal, and a public grading floor lets anyone watch their own cargo assessed. Days run to grading, calibration, seal issue and hearings on standards questions, all of it slow, exact and unglamorous. The Hall certifies for the Waypoint, the Market, the Quays, the Hauler Yards and the Forgeworks without preference among them. It is staffed by minor-house and independent arbiters and never by Corsairs, and that independence is exactly what makes the Corsair network trustworthy. Its seal is the most forged object on Nexara, a fact the building treats as an operating condition rather than an insult.",
-    "hiddenInfo": "A forged Common Scale seal is circulating on premium cargo, and Verel Ondin is the senior arbiter tracing it, which means comparing register entries in the Records Vault against consignments that should not exist. The trail runs toward Oren Varriko's impossibly perfect bond across the district, and canon leaves open whether one forger made both. The Hall's independence is structurally load-bearing for the entire city: it stands under no house, is staffed by minor-house and independent arbiters and never by Corsairs, and its neutrality is exactly what makes the Corsair network trustworthy. That makes an arbiter under pressure the most dangerous thing that could happen here, and pressure is being applied. Tampering with a Sealed Reference would be worse still and almost undetectable from outside, since everything downstream would simply agree with the corrupted standard. Certification can also be withheld, entirely lawfully, at a moment that ruins someone.",
-    "areas": {
-      "Public Grading Floor": {
-        "description": "An open floor where anyone may watch their own cargo assessed, with graded benches, reference instruments and a posted result. Merchants arrive braced for an argument and find a procedure instead. A grading that goes badly here can end a season, and it is delivered in the same flat voice as one that goes well. The floor is plainly lit and ringed with a rail so a person may stand and watch without being in the way, and the reference instruments are set where they can be seen working. Results are posted as they are reached, in the same plain form for a barge family's consignment as for a house's.",
-        "paths": [
-          "Arbiters' Chambers",
-          "Calibration Rooms",
-          "Seal Issue Office"
-        ],
+    "id": "The Common Scale Hall",
+    "components": {
+      "Location": {
+        "name": "The Common Scale Hall",
+        "region": "Forgeworks Ground",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 1,
+        "basicInfo": "This is Helvyra's standards body: weights, measures, cargo grading, and the certification behind every honest transaction. Deliberately unimpressive from outside and immaculate within, it stands on the west bank between the Ledger District and the Forge Rows and under no house at all. The most boring and most powerful honest work in the city happens here. Its position is a statement in itself, at the working quarters' center of gravity rather than beside any house, adjoining neither, with a public entrance at street level that anyone may walk through. Inside, calibration rooms are held at fixed conditions, the reference standards themselves sit under seal, and a public grading floor lets anyone watch their own cargo assessed. Days run to grading, calibration, seal issue, and hearings on standards questions, all of it slow, exact, and unglamorous. The Hall certifies for the Waypoint, the Market, the Quays, the Hauler Yards, and the Forgeworks without preference among them. It is staffed by minor-house and independent arbiters and never by Corsairs, and that independence is exactly what makes the Corsair network trustworthy. Its seal is the most forged object on Nexara, a fact the building treats as an operating condition rather than an insult.",
+        "hiddenInfo": "A forged Common Scale seal is circulating on premium cargo, and Verel Ondin is the senior arbiter tracing it, which means comparing register entries in the Records Vault against consignments that should not exist. The trail runs toward Oren Varriko's impossibly perfect bond across the district, and canon leaves open whether one forger made both. The Hall's independence is structurally load-bearing for the entire city: it stands under no house, is staffed by minor-house and independent arbiters and never by Corsairs, and its neutrality is exactly what makes the Corsair network trustworthy. That makes an arbiter under pressure the most dangerous thing that could happen here, and pressure is being applied. Tampering with a Sealed Reference would be worse still and almost undetectable from outside, since everything downstream would simply agree with the corrupted standard. Certification can also be withheld, entirely lawfully, at a moment that ruins someone.",
+        "x": -103,
+        "y": 148,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/189c9735-737a-4227-9071-11b92ea6da91.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d859163a-f1b2-404b-becc-31bf1c5cc663.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -26,121 +23,20 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Public Grading Floor": true,
+          "Calibration Rooms": true,
+          "The Sealed References": true,
+          "Seal Issue Office": true,
+          "Arbiters' Chambers": true,
+          "Records Vault": true
         }
       },
-      "Calibration Rooms": {
-        "description": "Rooms held at fixed conditions where instruments from across the city are brought back to true. Access is scheduled, entry is logged, and the door seals behind whoever entered. The work is slow and repetitive and is the single reason a weight in Helvyra means the same thing as a weight anywhere else on the continent. The rooms are small, sealed and unremarkable, with instruments waiting in racks and a technician working through them one at a time, and the air inside is noticeably still. Everything brought here goes back out carrying a record of what it was before and what it is now. Nobody asks to watch this work, which makes it the only part of the Hall's business the public has never wanted to see.",
-        "paths": [
-          "Public Grading Floor",
-          "Records Vault",
-          "The Sealed References"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6c3df1c9-dea1-4925-89f9-f1a5bced3827.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Sealed References": {
-        "description": "The reference standards themselves, under seal in a controlled chamber almost nobody enters: two signatures and a witness to open. Everything the city trusts rests on these objects being exactly what they have always been, which is a sentence the Hall's staff can say without a trace of irony. The chamber is small, plain and controlled, its access corridor kept clear, and the objects inside are unremarkable to look at and impossible to replace. Openings are scheduled long in advance and attended, and the staff describe the arrangement without drama while observing it absolutely. Everything downstream of this chamber would simply agree with a corrupted standard, which is the whole reason for the schedule and the witness.",
-        "paths": [
-          "Calibration Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f825a00a-1a43-45db-9aa5-a970dbaf676e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Seal Issue Office": {
-        "description": "Where certification seals are issued, numbered and recorded against the cargo they cover. The Common Scale seal is the most forged object on Nexara and this office knows it. Issue procedure has been tightened twice this year, and the clerks now check the register before, during and after an issue. It is a counter, a register and a sealing bench, staffed by people who have read every forgery report the Hall has ever put out. A seal is numbered against a specific consignment rather than a merchant, and a request that cannot be matched to a grading is refused however urgent the shipment. A seal means nothing once separated from the cargo it was written for, and the clerks explain that to somebody at the counter most days.",
-        "paths": [
-          "Arbiters' Chambers",
-          "Public Grading Floor",
-          "Records Vault"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/14b1f065-46f6-4193-8768-cb06797ab461.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Arbiters' Chambers": {
-        "description": "Working rooms for the minor-house and independent arbiters who staff the Hall, deliberately plain and deliberately not grand. Standards disputes are heard here rather than in any courtroom. An arbiter under pressure has nowhere to hide in a building whose entire value is that it cannot be leaned on. The chambers are a short row of plain rooms with desks, reference shelves and doors opening onto a public corridor rather than a private one. Arbiters are approachable and unhurried and will explain a finding to anybody who asks. None of them is a Corsair, by rule, and the rule is stated aloud often.",
-        "paths": [
-          "Public Grading Floor",
-          "Records Vault",
-          "Seal Issue Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ca84e030-c4e9-4f10-9ae8-44f3fb33b0fc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Records Vault": {
-        "description": "Sealed storage for grading records, calibration histories and seal registers reaching back further than most houses' own archives. Retrieval is by request and logged. Anyone tracing a forged seal ends up in this room eventually, comparing a register entry against a piece of cargo that should not exist at all. The vault is climate-held, indexed and larger inside than the building's frontage suggests, with retrieval handled by a clerk at a desk rather than by open access. It is quiet enough that a clerk's footsteps are the loudest thing in it, and every retrieval carries the name of whoever asked.",
-        "paths": [
-          "Arbiters' Chambers",
-          "Calibration Rooms",
-          "Seal Issue Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6cfaf787-a85b-4d3a-a607-a9b01cf7e9a5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 117
       }
-    },
-    "x": -103,
-    "y": 148,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a8073a8-4dcb-4524-a2b4-a2d7c6f6d6c0.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

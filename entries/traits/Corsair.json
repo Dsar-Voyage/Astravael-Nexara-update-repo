@@ -1,51 +1,60 @@
 {
   "Corsair": {
-    "name": "Corsair",
-    "description": "Helvyra. A commerce and logistics House known for trade, mobility and adaptive blade work. Corsair runs much of Nexara's trade network and maintains a respected swordsmanship tradition. Non-political by preference, focused on commerce and craft.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Agility, +1 Charisma, +5 Swordsmanship.",
-    "traitNarrativeEffects": "House Corsair formative training emphasises trade awareness, physical adaptability and blade discipline. The character is comfortable in commercial environments, reads deals and routes instinctively, and carries Corsair's adaptive approach — adjust to the situation rather than force it. Present trade opportunities, navigation challenges and social situations where charm matters. Explicit alternatives: charisma; Navigation => [Creator culture] Corsair / charisma / K024; charisma; Bargaining => [Creator culture] Corsair / charisma / K029; awareness; Swordsmanship => [Creator culture] Corsair / awareness / K151; awareness; Navigation => [Creator culture] Corsair / awareness / K024; awareness; Bargaining => [Creator culture] Corsair / awareness / K029. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "agility",
-        "modifier": 1
+    "id": "Corsair",
+    "components": {
+      "Trait": {
+        "name": "Corsair",
+        "description": "Helvyra. A commerce and logistics House known for trade, mobility and adaptive blade work. Corsair runs much of Nexara's trade network and maintains a respected swordsmanship tradition. Non-political by preference, focused on commerce and craft.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Agility, +1 Charisma, +5 Swordsmanship.",
+        "traitNarrativeEffects": "House Corsair formative training emphasises trade awareness, physical adaptability and blade discipline. The character is comfortable in commercial environments, reads deals and routes instinctively, and carries Corsair's adaptive approach — adjust to the situation rather than force it. Present trade opportunities, navigation challenges and social situations where charm matters. Explicit alternatives: charisma; Navigation => [Creator culture] Corsair / charisma / K024; charisma; Bargaining => [Creator culture] Corsair / charisma / K029; awareness; Swordsmanship => [Creator culture] Corsair / awareness / K151; awareness; Navigation => [Creator culture] Corsair / awareness / K024; awareness; Bargaining => [Creator culture] Corsair / awareness / K029. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 1
+          },
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Swordsmanship",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "charisma",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 671
       }
-    ],
-    "skills": [
-      {
-        "skill": "Swordsmanship",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

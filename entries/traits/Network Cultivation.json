@@ -1,29 +1,38 @@
 {
   "Network Cultivation": {
-    "name": "Network Cultivation",
-    "description": "💬 Building useful contacts. +5 Persuasion, +5 Networking.",
-    "traitNarrativeEffects": "Practiced habit of building and maintaining a network of reliable contacts across institutions and districts.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Persuasion",
-        "modifier": 5
+    "id": "Network Cultivation",
+    "components": {
+      "Trait": {
+        "name": "Network Cultivation",
+        "description": "💬 Building useful contacts. +5 Persuasion, +5 Networking.",
+        "traitNarrativeEffects": "Practiced habit of building and maintaining a network of reliable contacts across institutions and districts.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Persuasion",
+            "modifier": 5
+          },
+          {
+            "skill": "Networking",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "skill": "Networking",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1718
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 30
-      }
-    ]
+    }
   }
 }

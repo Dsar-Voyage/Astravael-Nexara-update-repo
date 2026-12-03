@@ -1,34 +1,43 @@
 {
   "Gatefall Rules": {
-    "name": "Gatefall Rules",
-    "description": "Fight a whole crowded scrap on your terms, using every object, corner and bystander-free gap the place offers. This is dockside brawling at its height and may be named as such. On open, empty ground it has nothing to work with.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Gatefall Rules",
+    "components": {
+      "Ability": {
+        "name": "Gatefall Rules",
+        "description": "Fight a whole crowded scrap on your terms, using every object, corner and bystander-free gap the place offers. This is dockside brawling at its height and may be named as such. On open, empty ground it has nothing to work with.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Xeon dockside brawling",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Throwing",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Xeon dockside brawling",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Throwing",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 809
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Starian flight boots": {
-    "name": "Starian flight boots",
-    "description": "🟢 Uncommon · Lightweight footwear designed for Starian aerial use — streamlined profile, secure fit that handles landing impact, and a sole that grips on the transition from flight to ground. [ Standard | Uncommon | Korrvane ]",
-    "category": "Armor",
-    "slot": "feet",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 20
+    "id": "Starian flight boots",
+    "components": {
+      "ItemDefinition": {
+        "name": "Starian flight boots",
+        "description": "🟢 Uncommon · Lightweight footwear designed for Starian aerial use — streamlined profile, secure fit that handles landing impact, and a sole that grips on the transition from flight to ground. [ Standard | Uncommon | Korrvane ]",
+        "category": "Armor",
+        "slot": "feet",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 20
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 226
       }
-    ]
+    }
   }
 }

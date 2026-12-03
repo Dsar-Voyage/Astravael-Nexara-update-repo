@@ -1,15 +1,24 @@
 {
   "Field Medicine": {
-    "name": "Field Medicine",
-    "description": "Stabilise a casualty where they fell: stop the bleed, splint, clean, dose, keep them warm and breathing until real care arrives. It is first response, not treatment; internal injury, deep burns and poisoning are beyond it, and every field measure is a bridge to a clinic, not a substitute.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "First Aid",
-        "amount": 20
+    "id": "Field Medicine",
+    "components": {
+      "Ability": {
+        "name": "Field Medicine",
+        "description": "Stabilise a casualty where they fell: stop the bleed, splint, clean, dose, keep them warm and breathing until real care arrives. It is first response, not treatment; internal injury, deep burns and poisoning are beyond it, and every field measure is a bridge to a clinic, not a substitute.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "First Aid",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 701
       }
-    ]
+    }
   }
 }

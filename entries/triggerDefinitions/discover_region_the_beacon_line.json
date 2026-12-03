@@ -1,37 +1,46 @@
 {
   "discover_region_the_beacon_line": {
-    "name": "discover_region_the_beacon_line",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-region",
-        "operator": "equals",
-        "value": "The Beacon Line"
+    "id": "discover_region_the_beacon_line",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_region_the_beacon_line",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-region",
+            "operator": "equals",
+            "value": "The Beacon Line"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.discover_region_the_beacon_line",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "The Beacon Line",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "The player has entered The Beacon Line for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Dustfall."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.discover_region_the_beacon_line",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_region_the_beacon_line",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 204
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "The Beacon Line",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has entered The Beacon Line for the first time. Describe the initial impression — what they see, hear, and feel as they arrive in this part of Dustfall."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_region_the_beacon_line",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

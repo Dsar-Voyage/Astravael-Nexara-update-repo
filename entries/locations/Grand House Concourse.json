@@ -1,24 +1,20 @@
 {
   "Grand House Concourse": {
-    "name": "Grand House Concourse",
-    "region": "The House Precincts",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The Grand House Concourse is the shared ground linking the six major-house compounds and connecting them to the wider Hundred Houses Quarter. No house may permanently close it or move unrestricted forces across it, a rule maintained by the Republic and enforced at clearly marked boundaries. It is impressive, competitive and culturally diverse, and every ceremony held on it is also an argument about precedence. The Concourse itself is older than most of the frontages on it, laid on ancient star-metal foundations with reused energy conduits running beneath the processional and surfacing at inspection covers set into the paving. The compounds facing it were each finished to their own house's taste, so the street runs through six incompatible palettes and six kinds of stonework within a short walk, and the shared paving between them is deliberately plain so that nothing in it can be claimed. Corelight reaches the Concourse through the paving and the boundary markings and shifts with city routing, brightening as the work period opens and dropping through the maintenance window, which is why ceremonies are scheduled around it. Everything on the shared ground costs somebody something: pitches, bookings, guest accommodation and ceremonial allocations are all charged and all contested, and the review office that settles those arguments is busier than any ceremonial hall here.",
-    "hiddenInfo": "Neutrality here is maintained by constant administrative effort. The Shared Ground Review Office currently handles a steady flow of attempts to claim, restrict or quietly alter civic property: a boundary marker moved by two metres, a residence walk annexed by a security cordon, a rotunda booking that excludes a rival by scheduling. Historical Claim Markers are the most sensitive objects on the Concourse because several record compound boundaries that have since changed, and more than one house would prefer those markers reinterpreted. Delegation arrivals at the Representative Arrival Court are choreographed so that rival houses do not meet, and the ceremony coordinator's timetable is treated as confidential for good reason. Minor houses use the Minor-House Passage precisely because it requires no major-house permission, and pressure to narrow, reroute or close it during major events is a recurring dispute that the Republic keeps refusing. Neutral security staff answer to the Concourse, not to any compound, and are constantly courted.",
-    "areas": {
-      "Major-House Processional": {
-        "description": "The formal route used for delegations and public ceremonies, a broad paved way running between the compound frontages with sightlines to each. Ceremonial order along it is negotiated in advance and remembered afterward. On ordinary days it is simply the fastest way to walk across the district. The paving is old work relaid in sections, the seams running across the route rather than along it so the surface changes colour underfoot. Light rises through the seams with the strength of the city routing, brightest at the turn of the work period. Concourse wardens keep the route clear of stalls and move compound staff back behind their own boundaries when a ceremony forms. A set of fixing sockets down the centre is used for ceremonial staging and is capped the rest of the time.",
-        "paths": [
-          "Historical Claim Markers",
-          "Neutral Reception Court",
-          "Public Cultural Rotunda",
-          "Representative Arrival Court"
-        ],
+    "id": "Grand House Concourse",
+    "components": {
+      "Location": {
+        "name": "Grand House Concourse",
+        "region": "The House Precincts",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The Grand House Concourse serves as the shared ground linking the six major-house compounds and connecting them to the wider Hundred Houses Quarter. Under a rule maintained by the Republic and enforced at clearly marked boundaries, no house may permanently close the avenue or move unrestricted forces across it. The space is impressive, fiercely competitive, and culturally diverse, and every ceremony held here doubles as an argument over precedence. The Concourse itself is older than most of the frontages facing it, laid upon ancient star-metal foundations with reused energy conduits that run beneath the processional way and surface at inspection covers set into the paving. Because each compound was finished to its own house's taste, a short walk passes through six incompatible palettes and six distinct styles of stonework, while the shared paving between them remains deliberately plain so that nothing in it can be claimed. Corelight rises through the paving and boundary markings in time with the city's routing, brightening as the work period opens and dropping low through the maintenance window. Ceremonies are scheduled around those shifts in the light. Everything on this shared ground costs somebody something. Pitches, bookings, guest accommodations, and ceremonial allocations are all charged for and all contested, making the review office that settles those disputes busier than any ceremonial hall on the avenue.",
+        "hiddenInfo": "Neutrality here is maintained by constant administrative effort. The Shared Ground Review Office currently handles a steady flow of attempts to claim, restrict, or quietly alter civic property: a boundary marker moved by two meters, a residence walk annexed by a security cordon, or a rotunda booking that excludes a rival by scheduling. Historical Claim Markers are the most sensitive objects on the Concourse because several record compound boundaries that have since changed, and more than one house would prefer those markers reinterpreted. Delegation arrivals at the Representative Arrival Court are choreographed so that rival houses do not meet, and the ceremony coordinator's timetable is treated as confidential for good reason. Minor houses use the Minor-House Passage precisely because it requires no major-house permission, and pressure to narrow, reroute, or close it during major events is a recurring dispute that the Republic keeps refusing. Neutral security staff answer to the Concourse, not to any compound, and are constantly courted.",
+        "x": -38,
+        "y": -180,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/233accd7-a796-42fd-86e8-c0e3868d6b9c.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/458d11e8-607e-4c79-8f09-934a05f75e47.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,242 +23,26 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Major-House Processional": true,
+          "Neutral Reception Court": true,
+          "Public House Gallery": true,
+          "Formal Petition Steps": true,
+          "Shared Negotiation Rooms": true,
+          "House Security Boundaries": true,
+          "Delegation Residence Walk": true,
+          "Historical Claim Markers": true,
+          "Public Cultural Rotunda": true,
+          "Representative Arrival Court": true,
+          "Minor-House Passage": true,
+          "Shared Ground Review Office": true
         }
       },
-      "Neutral Reception Court": {
-        "description": "A shared arrival and meeting space with no house symbols permitted, furnished plainly and maintained by the Republic. Parties who will not enter each other's compounds meet here instead. The court's studied blandness is the most expensive kind of design decision in the district. The court is newer construction on an older platform whose original edge mouldings were left in place, since removing them would have meant choosing a replacement style. Its lighting is even, colourless and held at one level regardless of what the grid is doing elsewhere. Bookings are made through the Republic, refused to anyone wanting exclusive use for a day, and logged publicly. The seating is identical on every side of the room, down to the wear on the arms, which the staff maintain on purpose.",
-        "paths": [
-          "Formal Petition Steps",
-          "Major-House Processional",
-          "Public House Gallery",
-          "Shared Negotiation Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/07c28bbc-a751-43e1-b7ab-2297afed25f6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public House Gallery": {
-        "description": "Rotating exhibitions in which each house explains its culture, history and current work to the public, curated to a shared standard that nobody is fully happy with. Attendance is free and steady. Residents treat the gallery as entertainment and delegates treat it as a scoreboard. The gallery is a long older hall with six equal bays fitted into it, and the bays are identical in size and lighting because any difference would be read as a ranking. Each house dresses its bay in its own materials and colours, so the hall runs through six schemes that clash comfortably. Curators hold houses to the shared standard, refuse late changes, and rotate the bay order on a published cycle. A visitors' comment board beside the exit is emptied daily and is never less than full.",
-        "paths": [
-          "Delegation Residence Walk",
-          "Neutral Reception Court",
-          "Public Cultural Rotunda"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/48b2625b-e353-4e19-889d-1015b157afe2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Formal Petition Steps": {
-        "description": "Steps where citizens may publicly address house representatives, with a registrar recording who spoke and to whom. Delegations are expected to receive petitions even when they intend to do nothing. Being refused here in public is often more useful to a petitioner than being politely heard inside. The steps are old stone with newer treads let into the worn centre, and the join between them is the line most petitioners stand on. Light rises from the paving at their foot and strengthens through the day, which is why the busiest addresses happen late. The registrar takes names, refuses anonymous addresses and will not record a petition made on another person's behalf without their filing. An old iron rail along one side is polished bright where people grip it while waiting to be called.",
-        "paths": [
-          "Minor-House Passage",
-          "Neutral Reception Court",
-          "Shared Ground Review Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a4d704f-347e-47aa-b693-665f5146b09c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Shared Negotiation Rooms": {
-        "description": "Neutral meeting chambers maintained by the Republic, swept for recording devices and booked through a shared registry. Houses use them when a venue would otherwise be a concession. The rooms are comfortable, identical and deliberately devoid of anything that could be read as an advantage. The block is newer building inside an older shell, and the shell's heavy window frames were kept while everything behind them was replaced. Lighting inside is fixed and identical room to room, insulated from the shifts that mark the hour outside so that no session can be hurried by the light. Booking is charged at a flat rate to every house, and the registry refuses a booking held in another party's name. Each room holds the same plain table, the same six chairs and the same jug, replaced as a set.",
-        "paths": [
-          "Neutral Reception Court",
-          "Shared Ground Review Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f432b9c-a567-48aa-ac74-3ba75d00906f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "House Security Boundaries": {
-        "description": "Clearly marked limits between private compounds and shared ground, set into the paving as lit lines with sensor posts at intervals. Compound security stops at the line; Concourse security patrols beyond it. Most boundary disputes in Relstaris are arguments about a few metres of this marking. The lines are cut into paving of several ages, and in places they cross older inlays that marked something else and were never lifted. The marking light comes off the civic grid and dims during maintenance windows, which is when disputes about exact position tend to be raised. Review officers inspect the posts on a schedule, refuse compound requests to move a post for convenience, and log every refusal. One post carries a repair plate fitted by a house and later replaced by the Republic.",
-        "paths": [
-          "Delegation Residence Walk",
-          "Historical Claim Markers",
-          "Representative Arrival Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5d91e5ec-eab0-4822-87ac-58afb495b5fc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Delegation Residence Walk": {
-        "description": "A quiet residential row of guest houses and visiting-staff accommodation, tenanted by delegations from every house and several cities. Neighbours are rivals and behave accordingly. The walk is where junior aides make friendships their superiors would find inconvenient. The houses along it were built at different times and let separately, so the row runs through mismatched frontages, some restored and some plainly patched, on a shared older foundation. The street lighting is ordinary civic work and follows the city's routing, which means the walk goes quiet and dim at the same hour every day. Accommodation is let at rates that strain a small delegation's budget and are barely noticed by a large one. A shared side yard holds a drying line that nobody will admit to using.",
-        "paths": [
-          "House Security Boundaries",
-          "Minor-House Passage",
-          "Public House Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10f7056c-3e63-481c-8d15-a7b46df900c0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Historical Claim Markers": {
-        "description": "Visible stone and light markers recording former compound boundaries and contested expansions, maintained as record rather than as current law. Several contradict the lines now in use. Houses that benefited from the changes prefer visitors to read the markers quickly and move on. The markers are of every material the district has used, ancient cut stone beside later metal plates and current lit inlays, and none has been brought into a common style. Their light is low and steady, on a separate supply from the boundary marking so the two cannot be confused. Custodians maintain them without correcting them, and refuse requests to remove a marker that a current occupant finds inconvenient. One marker stands inside a planted bed that has grown around it without being cut back.",
-        "paths": [
-          "House Security Boundaries",
-          "Major-House Processional"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/21e5b420-eacd-4a2e-8890-c28e8ebb3af7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Cultural Rotunda": {
-        "description": "A domed open venue for performances, ceremonies and public house events, allocated by rota with capacity limits enforced. Its acoustics flatter singers and expose speakers. Booking disputes over the rotunda occupy more of the review office's time than any structural matter. The dome is a trade-era expansion set on much older footings, its ornamented ribs restored while the platform beneath them was replaced entirely. Light enters through the dome glazing and moves with the city routing, which performers work around by scheduling to the brighter part of the evening. Slots are charged for, capacity is counted at the doors, and an event that overruns is closed rather than extended. A repaired section of the floor rings differently underfoot and singers know exactly where it is.",
-        "paths": [
-          "Major-House Processional",
-          "Public House Gallery",
-          "Representative Arrival Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e35c48e8-0727-402d-993d-d35115d81255.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Representative Arrival Court": {
-        "description": "A controlled arrival space for high-level house figures, with screened approach lanes and staged waiting bays that keep rival delegations from meeting. Coordinators run it to the minute. A delay of five minutes here has more than once been read across the district as a deliberate insult. The court is later construction on an old landing platform, and the original setdown markings are still visible under the current lane paint in low light. The bays are lit separately so that no delegation can judge another's arrival by the light, a refinement added after complaints. Coordinators refuse unscheduled arrivals, hold lanes for emergency use, and will not disclose another delegation's timing to anyone who asks. A bay screen that sticks halfway has been on the repair list all cycle.",
-        "paths": [
-          "House Security Boundaries",
-          "Major-House Processional",
-          "Public Cultural Rotunda"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d197ed35-e55f-487a-b58c-ca0eaef0db96.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Minor-House Passage": {
-        "description": "A route connecting smaller housefronts to the Concourse without requiring any major-house permission, narrow but properly built and lit to the same civic standard. Minor-house staff use it constantly. Attempts to close it during major ceremonies are refused on record every time they are made. The passage runs between two compound walls of different ages, its paving laid later than either and its lighting brackets fixed into both. Its light follows the same routing as the main Concourse, which was itself argued over when the passage was fitted out. Wardens patrol it on the same round as the shared ground and move on anyone attempting to gate it. A hand-lettered notice at the Concourse end states the passage's standing and is replaced whenever it is defaced.",
-        "paths": [
-          "Delegation Residence Walk",
-          "Formal Petition Steps",
-          "Shared Ground Review Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4981a8f2-b0e9-474f-9707-2502ee161945.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Shared Ground Review Office": {
-        "description": "The administrative office handling disputes over attempts to claim, restrict or alter neutral civic property, staffed by shared-ground specialists with authority to order a boundary restored. Its filings are public. Officers here are polite, unimpressed by titles, and quietly among the most powerful people in the district. The office is plain newer fitting inside an older gatehouse, the original heavy door frame kept with a modern counter across it. Complaints are taken in writing, scheduled by filing order rather than by house, and answered on public record. Officers refuse to discuss an open matter with anyone but the parties, delegates included. A wall map of the shared ground carries so many corrections that a fresh copy is printed each cycle and immediately marked up again.",
-        "paths": [
-          "Formal Petition Steps",
-          "Minor-House Passage",
-          "Shared Negotiation Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ee30640-96f4-4262-906c-4f1644efb28e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 54
       }
-    },
-    "x": -38,
-    "y": -180,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ba9bfc1e-dd7d-467e-ac99-3f856bc19638.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

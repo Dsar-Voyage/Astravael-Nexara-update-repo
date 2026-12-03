@@ -9,6 +9,218 @@ fix that ships gets an entry here.
 
 ---
 
+## 11.30 — The November Update (published 2026-11-30, publish 22)
+
+**Repository layout change:** Voyage moved every world to engine v38 on 2026-12-02, and the published world now reads
+in that layout, so this release is written from it. `world/` holds the v38 world (`initialGameState.entities`), and each
+record section in `sections/` and `entries/` is keyed by entity id (usually the record's name; an 8-character id where
+the name collides with another record type, for example The Open Circle or the species traits). Areas, quests, quest
+triggers, events and arcs are now their own sections (`areas`, `quests`, `questTriggers`, `narrativeEvents`, `arcs`);
+the old `parties.*` sections are gone. The machine list in [`releases/11.30.changes.md`](releases/11.30.changes.md) compares
+against 10.23 by record name.
+
+The biggest update since Nexara launched: a world that keeps time, events that arrive on the calendar, homes you can own, a full combat overhaul, 1,182 situational portraits, and new prose for every named character, location and area. It's everything since the 10.23 publish, including the October 27 tune-up that never went out on its own.
+
+🖼️ **New world cover: Lantern Night.** Nina, Zephyra and Seris at the Convergence Festival, with a few familiar faces in the crowd.
+
+🛠️ **Nexara is now part of our maintenance program.** Comments, requests and feedback on the world will be read and addressed much faster from here on. Every fix that ships gets its own entry in this list. Send **/feedback** in game on the turn where something went wrong, or leave a comment on the world.
+
+⚠️ **Start a new game for this one.** Almost every system changed, so an old save can't pick all of it up (see "Keeping an old save" at the end).
+
+💾 Public update repo (every changed file, per-entry lists, update guide): <https://github.com/Dsar-Voyage/Astravael-Nexara-update-repo>
+
+### 🕰️ 1. The civic clock: time that actually passes
+
+Nexara now keeps one civic clock, and the story follows it.
+
+- **Every turn ends with the civic dateline** (day and exact minute), copied from the saved clock. The game no longer loses track of the day, and an old date in the conversation can't override the current one. The top header follows the Nexara calendar.
+- **Story starts open at an exact minute.** The opening scene states its date and time, and the clock starts there.
+- **Talking takes minutes, and work and waiting take as long as they would.** A shift moves the clock by the shift's length. A wait moves it by the wait's length.
+- **Travel takes the time its mode takes, on the turn you travel:**
+  - 🌙 **Lunar Gates:** instant. Passage is free: inquiring, queueing, refusal and crossing never charge a fare.
+  - **Flight, powered lifts and lanes, and express rail:** about 15 minutes per leg inside a city.
+  - **Walking:** about 60 minutes per leg inside a city.
+  - **Overland between cities:** 60 minutes by hauler or flight, 90 on foot. These are provisional numbers.
+- **Interrupted trips keep the minutes you actually spent.** If you're stopped partway, the clock moves only by the time you spent. If you set off again for the same place, only the remaining time is added on arrival. Retries count however you phrase them: "I keep flying", a nod and then a walk, a thank-you and then a flight, backing away and taking another route.
+- **Standing still doesn't move the clock.** Asking a question at a counter or saying "I stay right here" keeps the saved minute.
+- **Sleep:**
+  - A full night rolls the day over and wakes you at the stated morning minute.
+  - Interrupted sleep counts only the time actually slept.
+  - Skipping time while awake isn't counted as sleep.
+- **Skips are only skips.** Skipping time never grants pay, items, XP or quest progress by itself, and several elapsed days need an explicit time cut.
+- **Appointments stop the clock.** A booked slot (a qualifier, a hearing, an event) becomes an appointment, and a skip stops when it comes due instead of running past it and inventing the result.
+
+
+### 📅 2. World events on the timeline
+
+- **All 36 world events were rewritten as numbered beats.** Each one opens where it's staged, with the people who are actually there, and ends through the clock and its own release trigger, no longer by a turn counter.
+- 🆕 **New event: The Great Reckoning (Helvyra).** It falls in the year-end window and runs as named hearings at the Grand Waypoint and Cargo Exchange.
+  - You have to actually attend and take part.
+  - Turning down a private offer doesn't end it.
+  - It closes once the year's disposition is filed.
+  - The Route Board Gallery points you to it during its window, and signed account corrections are recorded once.
+- **Helvyra's spring reopening** happens once, as a dated civic event.
+- **The Forged Seal:**
+  - If a lot is invalidated before it has been graded, the event moves to an impound review rather than ending.
+  - It closes when the authorized grader posts the corrected final grade.
+  - A comparator finding alone doesn't close it.
+
+### 🏟️ 3. Korrvane Arena: the qualifier and the bracket
+
+- **The qualifier is a real booking:** the offer, consent to the fee, the paid booking, check-in at the Hall, then the bout. Approval, clearance and the fee read as routine paperwork, and nothing is charged until you agree to pay.
+- **Results come from the bout itself.** Wins, judged yields, surrenders and split judge-and-official rulings are all recognized, and a loss is recorded once and closes the quest.
+- **The fee stays paid after a loss** (no refund).
+- **Paperwork earns no XP.** Booking, paying and checking in no longer count as major events or quest milestones.
+- **Arena Night Crew** starts only when you ask for work and someone actually offers you the job.
+- **The Genesis Ladder** has its own progress trigger. The old qualifier progress trigger was removed because the new qualifier triggers replace it.
+- **New:** an Arena roster, an early-pairing note and a receipt note keep the bracket's records straight.
+
+### ⚔️ 4. Combat overhaul
+
+A full combat layer built for Nexara. Every authored NPC level, health value, tier, modifier and ability is unchanged.
+
+- **Fight director:**
+  - Shows the opponent's real decision, the terrain and airspace in rotating shots.
+  - Keeps quiet turns quiet.
+  - The fight window opens on actual combat or a real health drop, and holds three turns of grace at the same place.
+- **Turning points for 58 authored fighters**, with at most two notes per fight:
+  - **Pressed** at 60% health.
+  - **Last Stand** at 30%.
+  - **Down** at zero.
+  - The 58 cover Arena contenders, security officers, mercenary escorts, Ark Genesis, Darkstar Castro, Kaldor Dravon, Raynor Sol and Rux Corsair.
+- **Player states:**
+  - **Hurt** at 40% health, with reminders every three turns.
+  - **Critical** at 15%.
+  - Real down-and-back behavior.
+  - No automatic recovery.
+- **Downed fighters stay down.** An opponent at zero doesn't get back up on the next turn.
+- **Spars and refereed bouts:**
+  - A supervised spar needs consent from both sides.
+  - Light contact and scoring touches are judged as such.
+  - A referee's binding stop ends the bout for both records.
+  - Real strikes go to the engine's own attack resolution.
+- **Care after a fight:** medics and care halls give a receipt for the treatment you agreed to (a compression wrap, one qualified treatment), with no invented extras.
+- **Companions at 0 health** are held out of the death flow.
+- 🆕 **New technique, Technique Development:** drill a technique you're already eligible for until you perform it in full. Once you've discovered it, an ability point unlocks it. Arena trainees have it.
+
+
+### 🏠 5. Homes you can own
+
+- **Buy a permanent home in seven cities.** It's a one-time price of about 100 ordinary shifts, with no rent, no mortgage and no debt:
+
+  - Relstaris: 7,000 Credits
+  - Solvraxis: 6,800 Credits
+  - Korrvane: 7,200 Credits
+  - Helvyra: 7,000 Credits
+  - Vexorath: 8,500 Credits
+  - Ignivex: 6,500 Credits
+  - Dustfall: 6,000 Credits
+
+- **Quilrath isn't for sale.** The city assigns housing by Standing, at zero Credits, and a housing assignment grants no Access, Grade or curfew clearance.
+- **Eight new Player Home areas**, one per city, each set inside that city's housing district.
+- **How a purchase works:**
+  1. Ask the housing clerk (or factor) what a home costs. You get the exact price first.
+  2. You consent.
+  3. One exact debit leaves your wallet and the purchase is registered.
+  4. You receive one **Home key** and one **Home deed** (in Quilrath, a **Housing allocation**).
+  - If you can't afford it, the clerk tells you the real reason.
+  - If you refuse, nothing is charged.
+  - There are no duplicate keys or deeds.
+  - Ask about your home later and the read-back shows what you hold and your current Credits.
+- 🆕 **New story start, An Owned Door:** you begin in a home you already own, in one of the eight cities, with 120 Credits and your key and deed. The opening scene matches whichever city you land in.
+
+### 🧭 6. Travel and cities
+
+- **Korrvane:**
+  - "Take the public lift" (or the free public lift) is recognized and lands you where you asked.
+  - Area-first and city-qualified destinations ("... in Korrvane City") resolve to the right place.
+  - The Lunar Gate tells you which destinations you're registered for. A refusal is stated plainly, and you stay where you are.
+  - Boarding a named hauler or a Waypoint is handled as overland travel, not as a gate crossing.
+- **Relstaris:** the express rail goes to the City Transit Exchange.
+- **Helvyra:** the Lunar Gate Hub's departures board answers with its five destinations, and the queue keeps you at the hub until you board.
+- 🚧 **Quilrath is hard to get into and out of:**
+  - Every crossing is processed at the outer checkpoint.
+  - Credentials decide lawful passage.
+  - Trying to sneak through leaves an incident record.
+- **Intercity arrivals land at the place you asked for,** not only in the city.
+- **Weather:**
+  - Weather scripts run only for the city you're in, so there's no double weather and they're lighter on the game.
+  - A city's weather note appears once per season when you arrive.
+- **The Random start** lands at one of the eight city arrival hubs.
+
+### 🎨 7. Portraits that change with the moment
+
+- **1,182 new portraits for 238 named characters**, drawn in the world's art style. Examples:
+  - Everyday.
+  - Eating.
+  - Formal.
+  - Working at their trade.
+  - Crisis.
+  - Their affinity or power in use.
+  - A fighting stance and combat gear.
+  - Character-specific ones such as teaching, observing a spar, council and operations.
+- **The portrait swaps on its own** when the story puts a character in that situation. It holds for about a turn, then goes back to Everyday. Up to ten characters can swap at once.
+- **Looks reset reliably:** a character who leaves the scene goes back to Everyday.
+- **Watching a drill isn't sparring,** and teaching or desk and counter work counts as working.
+- **Every hand was reviewed,** and the failing looks were redrawn and checked again. One look, Marcon Valcoro's combat attire, isn't in yet. He keeps his Everyday portrait there.
+
+
+### 📜 8. New prose for the whole cast and map
+
+- **All 379 named characters, 164 locations and their areas have new text:** basic info, hidden info, personality and area descriptions. It's 2,648 fields in all, every one checked against canon before it went in. Where a rewrite didn't pass its check, the original text stayed.
+- **Canon fixes:**
+  - Torbek Karn has one amber eye and one green, matching his portrait.
+  - Tavren Halessin's sense for fire trends is public knowledge.
+  - Paul Thovex and Rezulith Contair are partners, not married.
+- **All 400 regions** get their hidden info back (an older fix had moved it into basic info).
+
+### 🎯 9. Quests, pay and the narrator
+
+- **Fewer generated quests:**
+  - Only real multi-step goals become quests.
+  - Errands and paperwork don't, and they no longer pay out major-event XP.
+  - Write Your Own and quiet openings don't open on a generated quest card. They follow your premise and keep unrelated jobs in the background.
+- **Quest pay is fixed per quest** and stated in each quest's brief, and the narrator pays it on completion. Pay has to be verified before it lands.
+- **The ten trigger-run shops were removed** (weapons, ammunition, vests, boots, gloves). They could charge you and hand over an item a second time alongside the game's own trading. Buying goes back to the game's own trading.
+- **The Relstaris Civic Desk** offers work only when you ask for it and someone actually offers it.
+- **Narrator rules were condensed and sharpened** across story, action, NPC and start instructions.
+- **Ten traits now fit the 1,000 characters the narrator reads:** six species traits (Elyri, Kharai and its Terra and Xeon lineages, Olyth, Rivani, Zencadian), Arena trainee and two titles. Their wording was tightened to fit.
+
+### 🎵 10. Music
+
+- "Distraught" plays while a close companion (Nina, Seris or Zephyra) is down, and stops once they recover.
+
+### ⚙️ 11. Platform
+
+- The world is on Voyage's current format (compatibility revision 24), with the platform's new item-tier, combat-XP and ability-tier settings filled in.
+
+### 💾 Sections changed (for save and remix updaters)
+
+- `triggerDefinitions`: 94 new (clock, travel, events, qualifier, combat, homes, portraits, Quilrath checkpoint), 10 removed (trigger shops), 194 changed (events, quests, rhythm, Arena, weather, gates, calendar).
+- `npcs`: All 379: new prose.
+- `locations`: 161 with new prose; 8 new Player Home areas.
+- `regions`: All 400: hidden info restored.
+- `parties.narrativeEvents`: New: The Great Reckoning. All 36 rewritten as beats.
+- `parties.quests`: 57 with fixed pay and updated briefs.
+- `parties.questTriggers`: New: The Genesis Ladder. Removed: The Qualifier. Changed: Fighting Your Way In.
+- `storyStarts`: New: An Owned Door. Changed: the three academy first days, Random, Write Your Own.
+- `itemTypes`: 18 new: home keys, deeds, the Quilrath allocation, the occupancy record.
+- `abilities`: New: Technique Development.
+- `traits`: 10 condensed (species, Arena trainee, two titles).
+- `aiInstructions`: 8 tasks: story, action, start, NPC intents, NPC updates, new NPCs, learned abilities, items.
+- `attributeSettings`, `combatSettings`, `itemSettings`, `storySettings`, `successLevelSettings`, `characterCreationSettings`, `characterArchetypes`: Platform settings and quest-generation guidance.
+
+### 🧳 Keeping an old save
+
+A new game is strongly recommended. If you keep an old save:
+- The clock, travel, combat, homes and portraits need their triggers **in order**. Copy them from `entries/triggerDefinitions/` in the order `entries/triggerDefinitions/INDEX.md` gives, along with the matching `aiInstructions`.
+- Events already in progress in your save won't pick up the new beats.
+- NPC prose can be updated field by field (guide: <https://github.com/Dsar-Voyage/Astravael-Nexara-update-repo/blob/main/UPDATE_GUIDE.md>).
+
+🙏 Thank you for playing Nexara. If something feels off, tell us: that's what the maintenance program is for 💙 💬
+
+---
+
 ## 10.23 — Baseline (published 2026-10-23, publish 21)
 
 This repository was rebuilt in the same layout as our other public update repositories: one file per section, one

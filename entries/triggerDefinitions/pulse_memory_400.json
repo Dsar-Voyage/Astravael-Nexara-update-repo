@@ -1,19 +1,28 @@
 {
   "pulse_memory_400": {
-    "name": "pulse_memory_400",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "equals",
-        "value": 400
+    "id": "pulse_memory_400",
+    "components": {
+      "TriggerDefinition": {
+        "name": "pulse_memory_400",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "equals",
+            "value": 400
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "A memory beat: someone the player helped or refused has moved on with their life in a way that fits what happened, and it shows without being announced. The world kept score; do not tally it aloud."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 632
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "A memory beat: someone the player helped or refused has moved on with their life in a way that fits what happened, and it shows without being announced. The world kept score; do not tally it aloud."
-      }
-    ]
+    }
   }
 }

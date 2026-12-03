@@ -1,32 +1,41 @@
 {
   "gate_route_relstaris_to_vexorath": {
-    "name": "gate_route_relstaris_to_vexorath",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "gate.relstaris",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "gate_route_relstaris_to_vexorath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gate_route_relstaris_to_vexorath",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "gate.relstaris",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "gate.vexorath",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "route.relstaris_vexorath",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "A new Lunar Gate route is now available: Relstaris ↔ Vexorath. The player has visited both gates and can now fast travel between these cities when at either gate location."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "gate.vexorath",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 396
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "route.relstaris_vexorath",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "A new Lunar Gate route is now available: Relstaris ↔ Vexorath. The player has visited both gates and can now fast travel between these cities when at either gate location."
-      }
-    ]
+    }
   }
 }

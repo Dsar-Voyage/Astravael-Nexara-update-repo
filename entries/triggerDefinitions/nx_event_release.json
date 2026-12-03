@@ -1,0 +1,24 @@
+{
+  "nx_event_release": {
+    "id": "nx_event_release",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_event_release",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\nconst current=ledger.current;\nif(!current){skip=true;return;}\nconst ids=[\"weekly_final\",\"genesis_ladder_attempt\",\"relstaris_friendly_challenge\",\"relstaris_academy_prodigy\",\"relstaris_hollow_ring_clean_exit\",\"solvraxis_peace_line_blade\",\"helvyra_forged_seal\",\"helvyra_first_barge_refusal\",\"vexorath_ward_refusal\",\"ignivex_smoke_court_after_the_raid\",\"ignivex_kiln_flame_dance\",\"quilrath_curfew_gate_sweep\",\"quilrath_edge_strike_reprisal\",\"dustfall_claimant_warrant\",\"dustfall_longburn_route_hazard\",\"corridor_chorus_warning\",\"korrvane_ladder_dispute\",\"korrvane_commerce_theft\",\"korrvane_training_clash\",\"solvraxis_archive_breach\",\"solvraxis_corsair_ambush\",\"vexorath_fabrication_defect\",\"vexorath_exchange_dispute\",\"dustfall_cargo_mystery\",\"dustfall_long_shot_debt\",\"dustfall_perimeter_contact\",\"quilrath_standing_audit\",\"quilrath_ashrings_enforcement\",\"korrvane_flight_emergency\",\"korrvane_recovery_tension\",\"ignivex_boundary_probe\",\"ignivex_hearth_refusal\",\"relstaris_feast_hall_incident\",\"solvraxis_petition_clash\",\"vexorath_design_claim\",\"helvyra_gate_failure\",\"helvyra_great_reckoning\"], st=status(current.id);\nconst left=at!==current.location||current.window==='reckoning'&&area!==current.area;\nconst decline=current.window==='reckoning'\n  ? /^(?:(?:i|we)\\s+)?(?:decline|leave|withdraw from|can(?:not|'t) attend)\\s+(?:the |this )?(?:great reckoning|(?:annual )?hearing|(?:annual )?account call|event)\\b/i.test(action)\n  : /^(?:(?:i|we)\\s+)?(?:decline|withdraw|leave the event|can(?:not|'t) attend)\\b/i.test(action);\nconst followup=current.sealFollowup;\nconst age=t-(followup??current.startedAt??current.tick);\nconst rulingWindow={\"helvyra_great_reckoning\":13,\"helvyra_forged_seal\":12}[current.id]??2;\nconst reason=decline?'declined':left?'departed':\n  followup!=null?(age>rulingWindow?'unverified':''):\n  st==='completed'&&age>rulingWindow?'unverified':\n  st==='stopped'&&age>2?'stopped':\n  st==='inactive'&&age>=3?'start-failed':d>current.day+1?'expired':'';\nif(!reason){skip=true;return;}\nif(reason!=='start-failed')ledger.done[current.id]={key:current.key,outcome:reason,day:d,tick:t};\nif(reason!=='start-failed'&&ledger.appointment?.id===current.id)delete ledger.appointment;\nledger.current=null;ledger.settledTick=t;\nif(st==='active')ledger.awaiting=current.id;\nstorage.nxEvents=JSON.stringify(ledger);\neffects.push(\n  {type:'write-boolean',key:'event.active',operator:'set',value:ids.some(id=>id!==current.id&&status(id)==='active')},\n  {type:'write-boolean',key:'event.running.'+current.id,operator:'set',value:false},\n  {type:'story',instruction:\"Only the unresolved opportunity closes; preserve injury and actual consequences. No invented participation, outcome, charges, prizes or person relocation.\"}\n);\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 852
+      }
+    }
+  }
+}

@@ -1,9 +1,18 @@
 {
   "Painting": {
-    "name": "Painting",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: building a visual work through practiced pigment or equivalent surface application, including colour mixing, layering, brushwork and finish. Not: line and mark work, which is Drawing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Painting",
+    "components": {
+      "Skill": {
+        "name": "Painting",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: building a visual work through practiced pigment or equivalent surface application, including colour mixing, layering, brushwork and finish. Not: line and mark work, which is Drawing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 106
+      }
+    }
   }
 }

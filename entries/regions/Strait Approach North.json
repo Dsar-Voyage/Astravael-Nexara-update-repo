@@ -1,28 +1,36 @@
 {
   "Strait Approach North": {
-    "x": 8,
-    "y": -4,
-    "name": "Strait Approach North",
-    "basicInfo": "[Transit · Moderate] Approaching the pale water of the Radiant Strait from the northwest, the sea still runs the deeper open blue, swell low and regular under a nearly clear sky. Light strengthens eastward where the shallower colour begins. The paler colour shows first as a brightening along the eastern edge rather than as a line. The Verdant Coast lies south beyond the frame. Swell carries through from the open side without shortening and the surface stays smooth between crests. This water carries more crossing traffic than the open sea further out, and the air over it is seldom empty.\n\nNothing marks Strait Approach North but swell; the crossing is made on held height and remembered bearing. A downed traveller is a rescue only if someone saw them go down.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Strait Approach North",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -4,
+        "name": "Strait Approach North",
+        "basicInfo": "[Transit · Moderate] Approaching the pale water of the Radiant Strait from the northwest, the sea still runs the deeper open blue, swell low and regular under a nearly clear sky. Light strengthens eastward where the shallower colour begins. The paler colour shows first as a brightening along the eastern edge rather than as a line. The Verdant Coast lies south beyond the frame. Swell carries through from the open side without shortening and the surface stays smooth between crests. This water carries more crossing traffic than the open sea further out, and the air over it is seldom empty.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d81bc876-5c16-44ad-a629-ea4de59b35c1.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3e6e52b9-d98a-4105-b721-4471e0a983df.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing marks Strait Approach North but swell; the crossing is made on held height and remembered bearing. A downed traveller is a rescue only if someone saw them go down.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 63
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

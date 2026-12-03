@@ -1,24 +1,33 @@
 {
   "Gravitational Command": {
-    "name": "Gravitational Command",
-    "description": "Command gravitational vectors across the immediate area—redirecting falls, pinning movement, altering trajectory. The body mediates every vector; sustained command exhausts proportionally.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Gravity and vectors",
-        "amount": 1
+    "id": "Gravitational Command",
+    "components": {
+      "Ability": {
+        "name": "Gravitational Command",
+        "description": "Command gravitational vectors across the immediate area—redirecting falls, pinning movement, altering trajectory. The body mediates every vector; sustained command exhausts proportionally.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Gravity and vectors",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 206
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

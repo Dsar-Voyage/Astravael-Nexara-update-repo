@@ -1,42 +1,46 @@
 {
   "quest_done_trade_a_consignment_for_the_ashglass_canopies": {
-    "name": "quest_done_trade_a_consignment_for_the_ashglass_canopies",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Trade — A Consignment for the Ashglass Canopies"
+    "id": "quest_done_trade_a_consignment_for_the_ashglass_canopies",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_trade_a_consignment_for_the_ashglass_canopies",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Trade — A Consignment for the Ashglass Canopies"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.helvyra",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_corsair",
+            "value": 2,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The buyer's acknowledgment is on the Caelrix record and the going rate is paid on it. Ignivex has a new face on its gate record and Ashglass has a courier it might use again. A case that was held or opened is remembered by the Waypoint far longer than by the buyer. Nothing about who holds the Corsair Trade Post has been settled."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 614
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 300
-      },
-      {
-        "type": "write-number",
-        "key": "city.helvyra",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_corsair",
-        "operator": "add",
-        "value": 2
-      },
-      {
-        "type": "story",
-        "instruction": "The buyer's acknowledgment is on the Caelrix record and the going rate is paid on it. Ignivex has a new face on its gate record and Ashglass has a courier it might use again. A case that was held or opened is remembered by the Waypoint far longer than by the buyer. Nothing about who holds the Corsair Trade Post has been settled."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

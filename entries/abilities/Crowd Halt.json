@@ -1,24 +1,33 @@
 {
   "Crowd Halt": {
-    "name": "Crowd Halt",
-    "description": "Stop a moving crowd or the front of a mob with voice and bearing alone, buying a pause in which others can act.\n\nThe halt holds only as long as the practitioner keeps the crowd's attention and gives it somewhere to look; it does not disperse, persuade or command, and a crowd already fighting or already fleeing does not stop. It works on people who can see and hear the practitioner and who have some reason to hesitate; it does nothing to someone who has already decided.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Crowd Halt",
+    "components": {
+      "Ability": {
+        "name": "Crowd Halt",
+        "description": "Stop a moving crowd or the front of a mob with voice and bearing alone, buying a pause in which others can act.\n\nThe halt holds only as long as the practitioner keeps the crowd's attention and gives it somewhere to look; it does not disperse, persuade or command, and a crowd already fighting or already fleeing does not stop. It works on people who can see and hear the practitioner and who have some reason to hesitate; it does nothing to someone who has already decided.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Leadership",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Authority Projection",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Leadership",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Authority Projection",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 532
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

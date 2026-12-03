@@ -1,35 +1,44 @@
 {
   "Survey assistant": {
-    "name": "Survey assistant",
-    "description": "Experienced in field survey work — mapping terrain, recording environmental data, inspecting sites, and supporting geographic research. A practiced survey assistant works outdoors in remote or unfamiliar areas with methodical precision.\n\n🎯 Skills: Field Survey +20, Navigation +10, Inspection +10. Awareness +1.\nChoose the *In training* version if your character is a beginner or still learning.",
-    "traitNarrativeEffects": "This character has real experience field work: terrain survey, site inspection, environmental data collection, and geographic navigation. The listed skill bonuses (Field Survey +20, Navigation +10, Inspection +10) and Awareness +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
-    "attributes": [
-      {
-        "attribute": "awareness",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Field Survey",
-        "modifier": 20
+    "id": "Survey assistant",
+    "components": {
+      "Trait": {
+        "name": "Survey assistant",
+        "description": "Experienced in field survey work — mapping terrain, recording environmental data, inspecting sites, and supporting geographic research. A practiced survey assistant works outdoors in remote or unfamiliar areas with methodical precision.\n\n🎯 Skills: Field Survey +20, Navigation +10, Inspection +10. Awareness +1.\nChoose the *In training* version if your character is a beginner or still learning.",
+        "traitNarrativeEffects": "This character has real experience field work: terrain survey, site inspection, environmental data collection, and geographic navigation. The listed skill bonuses (Field Survey +20, Navigation +10, Inspection +10) and Awareness +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
+        "attributes": [
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Z-XGZn73",
+            "modifier": 20
+          },
+          {
+            "skill": "Navigation",
+            "modifier": 10
+          },
+          {
+            "skill": "Inspection",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
       },
-      {
-        "skill": "Navigation",
-        "modifier": 10
-      },
-      {
-        "skill": "Inspection",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1438
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

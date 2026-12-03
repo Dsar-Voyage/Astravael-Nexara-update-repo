@@ -1,24 +1,20 @@
 {
   "Balrath Bastion Barracks": {
-    "name": "Balrath Bastion Barracks",
-    "region": "Bastion Hard",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "House Balrath makes conquest physical. The compound - Balrath Barracks to most, the Gate-House to outsiders - builds and maintains the walls, gates, drones, transit locks and issued equipment that let Dravon control who moves through Quilrath. Armored machine halls, red-lit gate machinery, drone racks and heavy transit lifts run loud beneath a disciplined surface. The halls are stacked and connected by black alloy walkways, the repair bays seal for testing, and the maintenance pits below the floor line are open working spaces rather than hidden ones. Shifts change on a horn and the crews move in formation until they reach their stations. Engineers, wall technicians, gate operators, drone-line supervisors, quartermasters and rapid-response troops all work the same site and rarely mix outside their own halls. Gold-coded command lines run along the walls to mark authority and route, and the equipment depots issue nothing without a name attached. Above the upper tiers are the aerial patrol launch slots, which fire off at intervals all day. It is a working industrial compound first, and its discipline is visible in how quickly a mess is cleared rather than in how little mess is made.",
-    "hiddenInfo": "Everything that makes the city a cage is manufactured here, which means everything that makes it a cage can be reached here. Gate lockdowns, rank-gate behaviour and surveillance pylon coverage are all set from the Inner Wall Control Yards, and a single sabotage in the Gateworks changes what the Inner Compliance Gate will accept. The Labor Transit Systems Office is the uncomfortable one: it moves classified conquered-house populations out to the Camp Belt, and the engineers who route those transports know exactly what their work supplies. Lurani Balrath has begun asking about it. The Prototype Gate Lab exists because Dravon wants Lunar Gates of its own and cannot build them without Contair; Namar Balrath's admiration for the technology he is supposed to replace shades into illegal study of captured equipment, and the lab does not add a gate or change the city's one Relstaris link. Border Infrastructure Command's corridor plans are third-conflict preparation, not contingency.",
-    "areas": {
-      "Balrath Gateworks": {
-        "description": "The main engineering hall for Quilrath's gates, walls and access-control systems, full of red-lit gate machinery and heavy transit lifts. The hall runs tall, with gantries at two levels, test frames standing in the open floor and lifts hauling assemblies up through it continuously. Lockdown protocols are written and tested here, and repairs after unrest run around the clock. A test cycle is called, the frame drives a barrier through its full travel, and the whole hall hears it. Crews work in rotation with supervisors tracking faults on boards at the hall's end. The noise is constant, and the crews have learned to shout everything twice. Hand signals cover the rest, and a newcomer is taught them before being taught anything else.",
-        "paths": [
-          "Inner Wall Control Yards",
-          "Drone Assembly Tiers",
-          "Military Equipment Depots",
-          "Prototype Gate Lab"
-        ],
+    "id": "Balrath Bastion Barracks",
+    "components": {
+      "Location": {
+        "name": "Balrath Bastion Barracks",
+        "region": "Bastion Hard",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "House Balrath makes conquest physical. Known as Balrath Barracks to most and the Gate-House to outsiders, this is first and foremost a working industrial compound. It builds and maintains the walls, gates, drones, transit locks, and issued equipment that let Dravon control who moves through Quilrath. Armored machine halls, red-lit gate machinery, drone racks, and heavy transit lifts run loud beneath a surface of strict discipline. The halls sit stacked one above another and linked by black alloy walkways. The repair bays seal tight for testing, while the maintenance pits below the floor line stand open as active working spaces in plain view. Shifts change at the blast of a horn, and crews march in formation until they reach their stations. Engineers, wall technicians, gate operators, drone-line supervisors, quartermasters, and rapid-response troops all share the site yet rarely mix outside their own halls. Along the walls, gold-coded command lines mark both route and authority, while the equipment depots refuse to issue a single piece of gear without a name attached. Above the upper tiers, aerial patrol launch slots fire off at intervals throughout the day. The compound's discipline shows less in how little mess the work makes than in how quickly a mess is cleared away.",
+        "hiddenInfo": "Because everything that makes the city a cage is manufactured here, everything that makes it a cage can be reached from here. Gate lockdowns, rank-gate behavior, and surveillance pylon coverage are all set from the Inner Wall Control Yards, and a single act of sabotage in the Gateworks alters what the Inner Compliance Gate will accept. The Labor Transit Systems Office handles the uncomfortable business of moving classified conquered-house populations out to the Camp Belt. The engineers who route those transports know exactly what their work supplies, and Lurani Balrath has begun asking questions about it. The Prototype Gate Lab exists because Dravon wants Lunar Gates of its own but cannot build them without Contair. Namar Balrath's admiration for the technology he is supposed to replace shades into the illegal study of captured equipment, though the lab neither adds a new gate nor alters the city's single Relstaris link. Border Infrastructure Command's corridor plans are preparation for a third conflict. Calling them contingency plans would misstate their purpose.",
+        "x": 3,
+        "y": 20,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9c241076-fdec-4a9f-bdb6-94d3e7e8f2f0.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/906ef270-46b6-490c-8e23-08da96f8652d.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,141 +23,21 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Balrath Gateworks": true,
+          "Inner Wall Control Yards": true,
+          "Drone Assembly Tiers": true,
+          "Military Equipment Depots": true,
+          "Border Infrastructure Command": true,
+          "Labor Transit Systems Office": true,
+          "Prototype Gate Lab": true
         }
       },
-      "Inner Wall Control Yards": {
-        "description": "The control center for inner walls, automated barriers, surveillance pylons and rank-gate systems, banked with wall-control stations and live district feeds. The stations face a wall of feeds in fixed grid order, each operator holding a set of sectors, and the room is kept dim so the displays read. A citywide lockdown begins as one confirmed instruction at one of these desks. Drone response launches from the slots overhead within seconds of it. Ordinary shifts are hours of watching nothing change, punctuated by barrier faults, a pylon losing a feed, or a rank gate reporting a reader error that someone has to go out and touch. Confirmations are spoken aloud and repeated back. The chairs are worn through at the armrests.",
-        "paths": [
-          "Balrath Gateworks",
-          "Drone Assembly Tiers",
-          "Border Infrastructure Command"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a0a83e9d-93f8-4647-b0f5-71b7b33f9df2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Drone Assembly Tiers": {
-        "description": "Stacked production and maintenance tiers turning out Dravon state drones: reliable, intimidating, ugly and completely standardized. The tiers run one above another with racks of frames along the outer wall, assembly benches down the middle and test cages at the end of each line where a finished unit is put through its paces before it is signed off. Shifts run against quotas under supervisors who count failures. Parts arrive in numbered crates and every unit leaves with the same profile as the one before it. Balrath engineers compare the output to Contair's elegance in private and defend it loudly in public. The scrap bins at the line ends are emptied twice a shift, and nobody on the floor is told where the contents go.",
-        "paths": [
-          "Balrath Gateworks",
-          "Inner Wall Control Yards",
-          "Military Equipment Depots"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d6d5bee-abd8-4dc5-bb1c-0452c96919d0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Military Equipment Depots": {
-        "description": "Storage and inspection halls for issued armor, weapons, field kits, gate hardware and rapid-response equipment, racked in numbered aisles under gold-coded command lines. The aisles run long and identical, the racking is heavy, and an inspection bench sits at the head of each run where kit is checked, logged and either passed back or pulled. Quartermasters check every item out against a name. Nothing leaves on a promise, and an item returned damaged generates a report before it generates a replacement. Dravon does not win through brilliance here; it wins through scale, and the aisles prove it. The end of one aisle carries a board of outstanding returns, and the names on it stay up until the items come back.",
-        "paths": [
-          "Balrath Gateworks",
-          "Drone Assembly Tiers",
-          "Labor Transit Systems Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c36bf2e9-2f25-41d4-814c-001a824852cd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Border Infrastructure Command": {
-        "description": "The strategic engineering office for Ignivex pressure, Dustfall containment and the old Contair invasion scars, its walls carrying siege corridor plans and border maps. It is a working office rather than a command chamber: plan tables at standing height, map surfaces that can be marked and cleared, and engineers arguing over a corridor profile with the drawings between them. The planning assumes a third conflict rather than fearing one. Projects here are measured in seasons of construction and are revised constantly as the frontier situation changes. It is also where the reasons Dravon has not moved on Dustfall directly are written down. The oldest drawings in the room are the Contair scar surveys, and they are consulted more often than anyone here says aloud.",
-        "paths": [
-          "Inner Wall Control Yards",
-          "Labor Transit Systems Office",
-          "Prototype Gate Lab"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b1c78b5-fe44-42c0-8f02-8864f4d1f771.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Labor Transit Systems Office": {
-        "description": "A restricted infrastructure office routing outer-city labor movement, conquered-family transport and work-camp logistics. It is a quiet room of scheduling stations, well away from the machine halls, with the whole system rendered as flows and timings on the wall displays. Transit schedules scroll past as abstract load figures on the wall displays. Staff work to clearing times and reroute around delays, and the work is genuinely difficult in the way any large scheduling problem is difficult. Engineers here can trace exactly how inner comfort is supplied by outer control, and some have started doing that arithmetic. The figures are held at a level of abstraction that makes the arithmetic possible only if somebody chooses to do it, and most of the time nobody does.",
-        "paths": [
-          "Military Equipment Depots",
-          "Border Infrastructure Command"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/43083834-1cce-4efe-8060-448c81ab0835.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Prototype Gate Lab": {
-        "description": "A smaller experimental lab where Balrath tries to improve gate and access systems without Contair equipment. It is one room of test rigs behind a sealed bay door, with containment around the working frame and instrumentation banked along the wall to catch what happens in the fraction of a second that matters. Test rigs fail loudly and expensively; the successes are incremental and heavily reported. A working session is mostly waiting, then a burst of noise, then hours of reading what the instruments caught. Captured technology occasionally appears on the benches, and no paperwork explains where it came from. Nobody in the lab asks about it, and the pieces are gone again within a few days.",
-        "paths": [
-          "Balrath Gateworks",
-          "Border Infrastructure Command"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f118ee39-40af-4492-8128-6a19386e0bb8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 42
       }
-    },
-    "x": 3,
-    "y": 20,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/af23b32b-c6ce-4242-b91b-9924e8e2d9b6.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

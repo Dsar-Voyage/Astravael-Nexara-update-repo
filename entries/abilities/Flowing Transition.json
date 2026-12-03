@@ -1,29 +1,38 @@
 {
   "Flowing Transition": {
-    "name": "Flowing Transition",
-    "description": "Chain defensive and offensive blade movements into a continuous flow, adapting in real time without resetting stance between actions. Sustained flow drains stamina; pauses are earned, not free.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Corsair adaptive blade practice",
-        "amount": 1
+    "id": "Flowing Transition",
+    "components": {
+      "Ability": {
+        "name": "Flowing Transition",
+        "description": "Chain defensive and offensive blade movements into a continuous flow, adapting in real time without resetting stance between actions. Sustained flow drains stamina; pauses are earned, not free.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Corsair adaptive blade practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 122
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

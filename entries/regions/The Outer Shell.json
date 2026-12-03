@@ -1,30 +1,38 @@
 {
   "The Outer Shell": {
-    "x": 14,
-    "y": -2,
-    "name": "The Outer Shell",
-    "basicInfo": "[Lv 4-10 · Moderate] Structure thins to almost nothing along this edge. The upper works of the Fabrication Yards and the pale flank of the Chronicle Hall hold the inner side, and past them the rock simply ends in air. The Outer Shell shows its layering there — old breach repairs left standing as ribs of newer material over older, none of it disguised. The decking underfoot is curved plate with drainage channels cut across it, gritty with dust lifted off the bare rock. Landing ledges are cut narrow and marked in cobalt. Walkers keep to the inner side where there is handrail; fliers come in along the face rather than over the rim. Part of Vexorath.\n\nThe woken layer is holding its state, and the crawl-network survey Rezulith ordered has a completion date the layer may not wait for.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Outer Shell",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -2,
+        "name": "The Outer Shell",
+        "basicInfo": "[Lv 4-10 · Moderate] Structure thins to almost nothing along this edge. The upper works of the Fabrication Yards and the pale flank of the Chronicle Hall hold the inner side, and past them the rock simply ends in air. The Outer Shell shows its layering there — old breach repairs left standing as ribs of newer material over older, none of it disguised. The decking underfoot is curved plate with drainage channels cut across it, gritty with dust lifted off the bare rock. Landing ledges are cut narrow and marked in cobalt. Walkers keep to the inner side where there is handrail; fliers come in along the face rather than over the rim. Part of Vexorath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/118f7472-9423-4f50-871a-99ce96698399.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/54ed74b3-d460-47ba-9120-02a7145692f3.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 4,
+          "max": 10
+        },
+        "factions": [
+          "House Contair"
+        ],
+        "hiddenInfo": "An old Shell layer has activated for a threat category nobody now remembers creating, and Vexorath is not a constant battlefield, so the alarm is the story: a false classification, hidden damage, a forgotten system or old embedded technology carries the same weight as an invasion would. The repair crawl network is the natural place to find something where nothing should be, and whether it is human-accessible, drone-only or mixed is deliberately unstated. Final authority sits with Rezulith. The Dravon Attack Archive is embedded in the structure that absorbed the assaults and is distinct from Chronicle Hall's Restricted Dravon Archive, and the Chronicle's entry for the city's first recorded assault reads simply as not named. The woken layer is holding its state, and the crawl-network survey Rezulith ordered has a completion date the layer may not wait for.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 32
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 4,
-      "max": 10
-    },
-    "factions": [
-      "House Contair"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

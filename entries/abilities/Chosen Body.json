@@ -1,34 +1,43 @@
 {
   "Chosen Body": {
-    "name": "Chosen Body",
-    "description": "Fight with everything your augmented body can actually do, at its limit and in full control. This is the Vanguard practice at its height and may be named as such. The body is what you made it, no more.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Chosen Body",
+    "components": {
+      "Ability": {
+        "name": "Chosen Body",
+        "description": "Fight with everything your augmented body can actually do, at its limit and in full control. This is the Vanguard practice at its height and may be named as such. The body is what you made it, no more.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Vanguard breach practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Strike Discipline",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Augmentation",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Vanguard breach practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Strike Discipline",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Augmentation",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 797
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

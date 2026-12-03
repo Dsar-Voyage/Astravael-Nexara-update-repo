@@ -1,9 +1,18 @@
 {
   "Networking": {
-    "name": "Networking",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: configuring and diagnosing supported communications networks and links, including relays, slates, routing and coverage gaps. Not: defending a system against intrusion, which is Cybersecurity. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Networking",
+    "components": {
+      "Skill": {
+        "name": "Networking",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: configuring and diagnosing supported communications networks and links, including relays, slates, routing and coverage gaps. Not: defending a system against intrusion, which is Cybersecurity. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 80
+      }
+    }
   }
 }

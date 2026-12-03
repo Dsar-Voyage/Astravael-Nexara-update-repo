@@ -1,28 +1,36 @@
 {
   "The Long Surf": {
-    "x": 3,
-    "y": -6,
-    "name": "The Long Surf",
-    "basicInfo": "[Transit · Low] Broken stone edges the water on the landward side, wet and dark where the swell washes over it and grey above that. The rest is open blue. Trees begin close behind the rock and run inland without much of a transition, so a walker leaving the surf is under canopy almost at once and out of the wind with it. Those trees are the outer edge of Luminous Forest, which holds the ground both east and south of the stone. Water left on the rock by each set drains back through one gap and makes a sucking noise well out of time with the surf.\n\nThe shore at The Long Surf is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. A stranded hull or a lost load washes up here before anyone reports it missing.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Long Surf",
+    "components": {
+      "Region": {
+        "x": 3,
+        "y": -6,
+        "name": "The Long Surf",
+        "basicInfo": "[Transit · Low] Broken stone edges the water on the landward side, wet and dark where the swell washes over it and grey above that. The rest is open blue. Trees begin close behind the rock and run inland without much of a transition, so a walker leaving the surf is under canopy almost at once and out of the wind with it. Those trees are the outer edge of Luminous Forest, which holds the ground both east and south of the stone. Water left on the rock by each set drains back through one gap and makes a sucking noise well out of time with the surf.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45449602-a397-4fc6-9aa6-6729f01ed34d.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/486c94fc-0abb-457a-b1f5-77173da0cb0f.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The shore at The Long Surf is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. A stranded hull or a lost load washes up here before anyone reports it missing.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 331
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Shelved Input": {
-    "name": "Shelved Input",
-    "description": "Wall off a single distracting input — a pain, a fear, an alarm, a heckler — into a held partition so the primary task keeps its full attention.\n\nPartitioning turns inward on distraction: the input is still there and still felt, but it stops pulling at the working thread for as long as steady effort holds the wall. It shelves one thing at a time, does not remove pain or fear, does not stop a real injury from worsening while ignored, and collapses when the primary task itself becomes overwhelming.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Shelved Input",
+    "components": {
+      "Ability": {
+        "name": "Shelved Input",
+        "description": "Wall off a single distracting input — a pain, a fear, an alarm, a heckler — into a held partition so the primary task keeps its full attention.\n\nPartitioning turns inward on distraction: the input is still there and still felt, but it stops pulling at the working thread for as long as steady effort holds the wall. It shelves one thing at a time, does not remove pain or fear, does not stop a real injury from worsening while ignored, and collapses when the primary task itself becomes overwhelming.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Cognitive partitioning and conceptual links",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Cognitive partitioning and conceptual links",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 421
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

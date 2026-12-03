@@ -1,51 +1,60 @@
 {
   "Volen": {
-    "name": "Volen",
-    "description": "Ignivex. A geothermal fortress-city House built around endurance, intensity and territorial independence. Volen values family loyalty, direct expression and refusal to submit to Dravon. No hereditary fire ability is granted — heat resistance comes from environment, not biology.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Endurance, +1 Resolve, +5 Thermal Systems.",
-    "traitNarrativeEffects": "House Volen formative training emphasises endurance in extreme conditions, loyalty to community and stubborn independence. The character is accustomed to heat, industrial environments and the siege mentality of a city that refuses to kneel. Present situations where endurance and stubbornness are tested, and moments where territorial pride is both strength and vulnerability. Explicit alternatives: resolve; Blocking => [Creator culture] Volen / resolve / K159; resolve; Leadership => [Creator culture] Volen / resolve / K032; presence; Thermal Systems => [Creator culture] Volen / presence / K073; presence; Blocking => [Creator culture] Volen / presence / K159; presence; Leadership => [Creator culture] Volen / presence / K032. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "endurance",
-        "modifier": 1
+    "id": "Volen",
+    "components": {
+      "Trait": {
+        "name": "Volen",
+        "description": "Ignivex. A geothermal fortress-city House built around endurance, intensity and territorial independence. Volen values family loyalty, direct expression and refusal to submit to Dravon. No hereditary fire ability is granted — heat resistance comes from environment, not biology.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Endurance, +1 Resolve, +5 Thermal Systems.",
+        "traitNarrativeEffects": "House Volen formative training emphasises endurance in extreme conditions, loyalty to community and stubborn independence. The character is accustomed to heat, industrial environments and the siege mentality of a city that refuses to kneel. Present situations where endurance and stubbornness are tested, and moments where territorial pride is both strength and vulnerability. Explicit alternatives: resolve; Blocking => [Creator culture] Volen / resolve / K159; resolve; Leadership => [Creator culture] Volen / resolve / K032; presence; Thermal Systems => [Creator culture] Volen / presence / K073; presence; Blocking => [Creator culture] Volen / presence / K159; presence; Leadership => [Creator culture] Volen / presence / K032. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "endurance",
+            "modifier": 1
+          },
+          {
+            "attribute": "resolve",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Thermal Systems",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "resolve",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 672
       }
-    ],
-    "skills": [
-      {
-        "skill": "Thermal Systems",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

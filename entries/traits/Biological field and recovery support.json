@@ -1,31 +1,40 @@
 {
   "Biological field and recovery support": {
-    "name": "Biological field and recovery support",
-    "description": "Your touch helps people heal. Your affinity supports biological recovery in compatible injuries under careful contact — accelerating natural repair, stabilizing a wound, or supporting a body through trauma.\n\nPracticed technique: *Recovery Contact* — apply regenerative support to a known compatible injury under deliberate contact.\n\nGood for: field medicine, trauma care, long-term recovery, veterinary work, rescue.",
-    "traitNarrativeEffects": "Biological field and recovery support expression. The character supports biological regeneration through deliberate contact with compatible injuries. This does not automatically add diagnostic sensing — the character must know what they're treating. Incompatible species biology, unknown injuries, or severed tissue beyond regeneration range are genuine limits. Practice grants Recovery Contact and Affinity Control +10. Sustained recovery support is physically draining; triage matters.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Affinity Control",
-        "modifier": 1
+    "id": "Biological field and recovery support",
+    "components": {
+      "Trait": {
+        "name": "Biological field and recovery support",
+        "description": "Your touch helps people heal. Your affinity supports biological recovery in compatible injuries under careful contact — accelerating natural repair, stabilizing a wound, or supporting a body through trauma.\n\nPracticed technique: *Recovery Contact* — apply regenerative support to a known compatible injury under deliberate contact.\n\nGood for: field medicine, trauma care, long-term recovery, veterinary work, rescue.",
+        "traitNarrativeEffects": "Biological field and recovery support expression. The character supports biological regeneration through deliberate contact with compatible injuries. This does not automatically add diagnostic sensing — the character must know what they're treating. Incompatible species biology, unknown injuries, or severed tissue beyond regeneration range are genuine limits. Practice grants Recovery Contact and Affinity Control +10. Sustained recovery support is physically draining; triage matters.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Affinity Control",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Recovery Contact"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1518
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Recovery Contact"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

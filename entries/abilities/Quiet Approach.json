@@ -1,24 +1,33 @@
 {
   "Quiet Approach": {
-    "name": "Quiet Approach",
-    "description": "Close on a target without being noticed across ground you can actually use.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Quiet Approach",
+    "components": {
+      "Ability": {
+        "name": "Quiet Approach",
+        "description": "Close on a target without being noticed across ground you can actually use.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Stealth",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Thovex / Yalven ambush practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Stealth",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Thovex / Yalven ambush practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 776
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

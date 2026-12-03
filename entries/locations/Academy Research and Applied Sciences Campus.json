@@ -1,25 +1,20 @@
 {
   "Academy Research and Applied Sciences Campus": {
-    "name": "Academy Research and Applied Sciences Campus",
-    "region": "Academy Quarter",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Academy's research campus, where Contair-trained engineers, Myralis medical specialists, independent scholars, house-funded programmes and visiting Helvyran magical researchers work along the same corridors. Its institutes cover applied systems, affinity theory, medicine, materials and Core systems history. The tone is intellectual, competitive, experimental and heavily regulated. The buildings are pale composite and green-tinted star-glass set on star-metal frames, connected by covered walks and stacked so that a laboratory sits above a workshop and below an office, with old conduit runs left in place along the ceilings and quietly reused to carry instrument power. Nothing is one colour: each institute has repainted its own frontage over the decades and nobody has ever made them agree. Corelight enters through the green glass as a cool wash and shifts on the city's routing, which the campus reads as its clock, with the deepest instrument work scheduled into the low maintenance window when the supply is steadiest. An ordinary day is bookings, refusals and paperwork: test slots, review filings, subject consents, verification queues. Funding is visible everywhere, since sponsors are named on the bays they pay for, and equipment, materials and chamber time all cost money that somebody has to have raised.\n\nWork on offer here: Study — Readings from the Flooded Foundation (ask Nexis Contair).",
-    "hiddenInfo": "Regulation here is not decoration. The Ethics and Risk Review Court can stop a project outright, and the Contair Verification Annex can refuse a modification no matter who funded it — a refusal currently sitting between a house sponsor and a team that thought approval was a formality. Suppression is the campus's recurring problem: a house is pressing to bury a result that embarrasses it, and a junior scholar's discovery is being reframed in a sponsor's publications as the sponsor's own. The Comparative Magic and Affinity Institute has become unexpectedly political, because a magical method solved a problem that affinity-based work had failed at for two cycles, and the professional resentment is real. A project shelved as a failure years ago has turned out to be commercially valuable, and more than one party has been reading the Failed Project Archive with new interest. A medical ethics dispute involving synthetic-person review is open in the Ethics Court, and an old Core systems theory recovered on this campus contradicts the version of Relstaris history the Republic teaches.",
-    "areas": {
-      "Applied Systems Institute": {
-        "description": "Civic technology, infrastructure, tools and practical engineering, worked out in open bays full of half-assembled transit components and conduit sections. Teams here fix things the city actually uses. Their prototypes tend to end up in a Maker's Reach yard long before they end up in a paper. The bays are high and unglamorous, floored in scarred composite with gantries overhead and cable runs taped down where somebody promised to route them properly. Work here is done to a request from a civic office rather than to a research question, which shapes everything about the schedule. The institute's own lighting is patched off a reused conduit line that fails politely once a cycle, an irony nobody on the floor finds funny any more.",
-        "paths": [
-          "Prototype Testing Chamber",
-          "Materials Science Hall",
-          "Gate Systems Classroom",
-          "Independent Research Offices",
-          "Core Systems Theory Wing"
-        ],
+    "id": "Academy Research and Applied Sciences Campus",
+    "components": {
+      "Location": {
+        "name": "Academy Research and Applied Sciences Campus",
+        "region": "Academy Quarter",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Academy's research campus brings Contair-trained engineers, Myralis medical specialists, independent scholars, house-funded programs, and visiting Helvyran magical researchers together along the same corridors. Its institutes cover applied systems, affinity theory, medicine, materials, and Core systems history. The tone is intellectual, competitive, experimental, and heavily regulated. The buildings are pale composite and green-tinted star-glass set on star-metal frames, connected by covered walks and stacked so that a laboratory sits above a workshop and below an office, with old conduit runs left in place along the ceilings and quietly reused to carry instrument power. Nothing is one color: each institute has repainted its own frontage over the decades, and nobody has ever made them agree. Corelight enters through the green glass as a cool wash and shifts on the city's routing, which the campus reads as its clock, with the deepest instrument work scheduled into the low maintenance window when the supply is steadiest. An ordinary day is bookings, refusals, and paperwork: test slots, review filings, subject consents, and verification queues. Funding is visible everywhere, since sponsors are named on the bays they pay for, and equipment, materials, and chamber time all cost money that somebody has to have raised.\n\nWork on offer here: Study — Readings from the Flooded Foundation (ask Nexis Contair).",
+        "hiddenInfo": "Regulation here is far from decorative. The Ethics and Risk Review Court can stop a project outright, and the Contair Verification Annex can refuse a modification no matter who funded it—a refusal currently sitting between a house sponsor and a team that assumed approval would be a formality. Suppression remains the campus's recurring problem: one house is pressing to bury a result that embarrasses it, while a junior scholar's discovery is being reframed in a sponsor's publications as the sponsor's own achievement. Meanwhile, the Comparative Magic and Affinity Institute has turned unexpectedly political because a magical method solved a problem where affinity-based work had failed for two full cycles, and the professional resentment is real. A project shelved as a failure years ago has also proven commercially valuable, and more than one party has been reading the Failed Project Archive with renewed interest. Beyond that, a medical ethics dispute involving synthetic-person review currently sits open before the Ethics Court, and an old Core systems theory recovered on this campus directly contradicts the version of Relstaris history taught by the Republic.",
+        "x": 23,
+        "y": 110,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d49d57ab-0fed-4bba-8767-4a57df6245ac.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ea849ab-b610-4587-a49f-9d333c9a1948.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,335 +23,30 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Applied Systems Institute": true,
+          "Affinity Theory Laboratories": true,
+          "Comparative Magic and Affinity Institute": true,
+          "Open Circle Visiting Research Studio": true,
+          "Medical Research Institute": true,
+          "Materials Science Hall": true,
+          "Gate Systems Classroom": true,
+          "Core Systems Theory Wing": true,
+          "Independent Research Offices": true,
+          "House-Funded Project Gallery": true,
+          "Ethics and Risk Review Court": true,
+          "Prototype Testing Chamber": true,
+          "Research Publishing House": true,
+          "Failed Project Archive": true,
+          "Contair Verification Annex": true,
+          "Myralis Clinical Partnership Floor": true
         }
       },
-      "Affinity Theory Laboratories": {
-        "description": "Instrumented rooms studying how Starian biological ability expresses itself, where it fails, and what training can and cannot change. Volunteers are measured rather than tested to exhaustion. Results from these labs quietly underwrite half the teaching on the combat campus. The rooms are small and heavily monitored, walls padded and instrumented, each with an observation station behind glass and a consent notice posted at the door in plain language. Volunteers are recruited, briefed and paid, and may stop a session at any point without explanation. Every protocol passes the ethics court before a single measurement is taken. The labs keep a log of withdrawn sessions alongside the completed ones, on the principle that a refusal is data too, and that log is read more often than anyone admits.",
-        "paths": [
-          "Comparative Magic and Affinity Institute",
-          "Medical Research Institute",
-          "Ethics and Risk Review Court",
-          "Independent Research Offices"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ff5a630-17e3-46a4-a417-06e55f18efd7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Comparative Magic and Affinity Institute": {
-        "description": "Study of how learned or external magical practice differs from innate Starian affinity, governed by strict rules against treating the two as interchangeable. Its seminars draw sceptics as reliably as students. Conflating the two in a paper here is a professional error nobody lets the author forget. The institute occupies a restored upper floor with a run of small seminar rooms, its shielded practice space partitioned off and fed from a separate supply. Visiting practitioners are hosted rather than employed, and the terms of what they will demonstrate are agreed in advance. The corridor board carries the institute's founding distinction printed at the top of every notice, which visitors find pedantic and the staff consider the entire point.",
-        "paths": [
-          "Affinity Theory Laboratories",
-          "Open Circle Visiting Research Studio",
-          "Ethics and Risk Review Court",
-          "Research Publishing House"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f3efb3d-22a9-4406-8224-f3e34ead543e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Open Circle Visiting Research Studio": {
-        "description": "A studio kept for temporary Helvyran faculty and cross-institution projects, arranged for practical magical problem-solving rather than theory. Visiting researchers rotate through on short terms. Their working notes leave with them, which is a standing frustration for the institute next door. The studio is one large room with movable benches, good light and almost no fixed equipment, deliberately arranged so each arriving team can lay it out their own way. Terms are short and the room is stripped and reset between them. Access is by invitation and the visiting party sets the working hours, which rarely match the campus routine. A shelf by the door holds the things successive occupants have left behind, none of it labelled, all of it kept in case somebody comes back for it.",
-        "paths": [
-          "Comparative Magic and Affinity Institute",
-          "Independent Research Offices",
-          "Prototype Testing Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/da3e29c0-1c14-4717-8a2f-d8996ef9d4c9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Medical Research Institute": {
-        "description": "Recovery, long-term health, trauma and public medicine, studied in wards and simulation suites rather than lecture halls. Work here feeds directly into city clinics. Researchers argue with clinicians constantly about how fast a finding should become a treatment. The institute is quiet and warm, floored in seamless pale composite, its simulation suites built to resemble real clinic rooms down to the awkward corners. Patient material is handled under rules that are posted, audited and enforced without exception. Study places are limited and applications are competitive. The corridor between the wards and the offices has a bench where clinicians wait to speak to researchers, and the researchers have learned that anyone sitting on it has already tried to resolve the matter by message.",
-        "paths": [
-          "Affinity Theory Laboratories",
-          "Myralis Clinical Partnership Floor",
-          "Ethics and Risk Review Court",
-          "Research Publishing House"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/58100b55-3f47-4286-964f-f56d5dead5e9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Materials Science Hall": {
-        "description": "Volen thermal materials, Korrvane impact structures, star-metal and advanced construction tested under load in a hall built to survive its own experiments. The floor shakes on a schedule. Fabricators from Maker's Reach come in to see whether a material will behave outside a laboratory. The hall is a single tall volume of exposed star-metal frame with test rigs bolted into a reinforced deck, sample racks along one wall and a viewing walk behind heavy glazing. Test slots are booked, charged and posted so that anyone working nearby knows when the noise is coming. Samples are supplied by the sponsor and destroyed by the test. The far wall carries a display of fracture faces, mounted and labelled, that instructors use for teaching and visiting buyers use to argue about quality.",
-        "paths": [
-          "Applied Systems Institute",
-          "Prototype Testing Chamber",
-          "House-Funded Project Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/87214c1a-a200-42c4-8942-01d92d84e00c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Gate Systems Classroom": {
-        "description": "Contair-approved instruction in Lunar Gate principles, taught with working models and redacted schematics that stop short of protected designs. Students who want more are told exactly where the line is. Several graduates of this room now work the maintenance annex at the Grand Lunar Gate Hub. The classroom is small, panelled and windowless, with the models set on a central bench and the schematics displayed only while the class is in session. Materials do not leave the room and are counted back at the end of every block. Enrollment is limited and approved individually, and the approval takes longer than students expect. A Contair standards notice is fixed beside the door, worn at the corners from being tapped by instructors making the same point year after year.",
-        "paths": [
-          "Applied Systems Institute",
-          "Contair Verification Annex",
-          "Core Systems Theory Wing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c98d6880-44fc-4b9b-875d-95d8b5c2a4de.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Core Systems Theory Wing": {
-        "description": "Academic study of Relstaris power distribution and the systems left by earlier custodial eras, conducted from records rather than access to the Core itself. Old schematics are reconstructed here from fragments. The wing's conclusions occasionally embarrass the official civic history. The wing is housed in the campus's oldest structure, a Genesis foundation with later floors dropped into it, and the reading rooms are lined with drawers of plans that have been copied, corrected and recopied by successive hands. Scholars here work slowly, since the evidence is fragmentary and the corrections matter. A reused conduit runs visibly through the main room, dead for generations, and is the most photographed object on the campus.",
-        "paths": [
-          "Applied Systems Institute",
-          "Gate Systems Classroom",
-          "Failed Project Archive",
-          "Independent Research Offices"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0926890d-38db-475a-9892-70a6981478e4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Independent Research Offices": {
-        "description": "Small rented offices for two-person teams, visiting scholars and professional specialists who answer to no institute director. Doors are labelled in handwriting. The best work and the least accountable work on the campus both come out of this corridor. The offices are narrow, cheap and always let, arranged along a single corridor with a shared kitchen at one end and a shared instrument room at the other, both maintained by whoever complains loudest. Rent is charged by the term and rises with the campus's reputation, which prices out exactly the people the corridor is meant to serve. Occupants pay separately for chamber time, publication and verification. The corridor board is a tangle of collaboration notices, equipment for sale and one very old advertisement nobody will take down.",
-        "paths": [
-          "Applied Systems Institute",
-          "Affinity Theory Laboratories",
-          "Open Circle Visiting Research Studio",
-          "Core Systems Theory Wing",
-          "Research Publishing House"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d61e2d60-b374-440a-8a0d-94d531a89aef.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "House-Funded Project Gallery": {
-        "description": "Research sponsored by major and minor houses, displayed openly with the funder named on every bay — a transparency rule the campus fought for and the houses accepted reluctantly. Recruiters walk it weekly. So do rivals, counting how much money a house is spending and on what. The gallery is a broad lit hall with bays along both sides, each fitted out by its sponsor, so the frontages range from plain panel to polished star-glass and the contrast is the first thing a visitor reads. Bay tenure runs by the cycle and is renewed or withdrawn in public. Researchers staff their own bays on posted hours and are expected to answer questions from anyone. A small plate at the entrance records the rule itself and the year the faculty council carried it.",
-        "paths": [
-          "Materials Science Hall",
-          "Ethics and Risk Review Court",
-          "Research Publishing House",
-          "Contair Verification Annex"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3aa61b82-f38b-4372-8e38-0406a6a8da5e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ethics and Risk Review Court": {
-        "description": "Review of research subjects, civic danger, synthetic-person questions and anything that could injure people outside the laboratory. The court can halt a project regardless of its funding. Its hearings are open, and the gallery is usually full of the researchers waiting to be next. The court sits in a plain room with a long table, a witness chair and public benches, deliberately unlike the ceremonial chambers elsewhere in the Academy. Filings are made in advance and circulated; a project that arrives unfiled is not heard. Decisions are posted with reasons attached, which is the part that makes them useful to everybody else. The bench outside is long, worn and known for the particular quiet of people rehearsing an answer they have already given twice.",
-        "paths": [
-          "Affinity Theory Laboratories",
-          "Comparative Magic and Affinity Institute",
-          "Medical Research Institute",
-          "House-Funded Project Gallery",
-          "Prototype Testing Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ef12311-2613-4c84-ae87-d5957106dacb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Prototype Testing Chamber": {
-        "description": "A hardened chamber for controlled evaluation of experimental devices, monitored from behind shielding and cleared after every run. Test slots are booked months out and traded like currency. The chamber's failure log is the most honest document on the campus. The chamber itself is a windowless box of layered shielding with a single heavy door, its interior surfaces replaced rather than repaired, entered only when the control station releases it. Every run requires an ethics filing, a safety officer and a fee that small teams feel keenly. Runs are timed and overruns are charged. The control station keeps a handwritten board of the current booking order beside the official one, because the official one has been wrong at least once and nobody has forgotten it.",
-        "paths": [
-          "Applied Systems Institute",
-          "Open Circle Visiting Research Studio",
-          "Materials Science Hall",
-          "Ethics and Risk Review Court",
-          "Failed Project Archive"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/843197db-f41d-435c-8276-72df8c028241.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Research Publishing House": {
-        "description": "Formal publication, peer dispute and the slow manufacture of academic reputation, run from editorial rooms where authorship order is fought over harder than results. Papers are posted publicly on release. So are the corrections, which some authors consider unnecessarily cruel. The house occupies a quiet upper floor of small offices and one long production room, its walls hung with proofs in various stages of argument. Submissions are queued, reviewed by named editors and charged a handling fee that sponsors usually cover and independents usually do not. Disputes over credit are heard here first and escalate only when that fails. A framed retraction notice hangs by the editor's door, its subject long retired, kept as a reminder of what the process is for.",
-        "paths": [
-          "Comparative Magic and Affinity Institute",
-          "Medical Research Institute",
-          "Independent Research Offices",
-          "House-Funded Project Gallery",
-          "Failed Project Archive"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/941f904e-2a7d-4b17-8066-450e949c1d15.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Failed Project Archive": {
-        "description": "A deliberately public archive preserving useful failure instead of hiding it: dead prototypes, abandoned lines of inquiry and the notes explaining why. Students are sent here in their first term. Lately other people have been reading it too, and not for the lessons. The archive is a long low room of open shelving and open crates, with the objects out where they can be handled and the notes filed beside them in plain boxes. Nothing is restricted, nothing is catalogued as well as it should be, and the finding aid is a series of handwritten cards that successive archivists have not agreed on. Access is free to anyone the gate admits, and requests are signed for at the desk. The dust on the older crates makes it obvious which shelves have recently had attention.",
-        "paths": [
-          "Core Systems Theory Wing",
-          "Prototype Testing Chamber",
-          "Research Publishing House"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aae52ceb-2eee-4fdb-a57d-1d3c92b9f8f4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Contair Verification Annex": {
-        "description": "Technical review of any claim involving Contair systems, staffed by Contair-standard examiners with the authority to refuse. A rejection here kills a product across the capital's legal market. The waiting room has a reputation for very quiet, very expensive arguments. The annex is a separate block with its own entrance, its own records and a counter rather than an office door, finished in plain grey with none of the campus's sponsor branding anywhere in it. Submissions are logged, charged and examined in order. Examiners are rotated so that no maker deals with the same one twice in succession. The waiting room has hard seating, a water point and a posted notice stating that the outcome will be issued in writing and will not be discussed at the counter.",
-        "paths": [
-          "Gate Systems Classroom",
-          "House-Funded Project Gallery",
-          "Myralis Clinical Partnership Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e34482a5-95b3-4364-a1eb-d439e7dbccda.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Myralis Clinical Partnership Floor": {
-        "description": "A shared floor linking Academy research to the Myralis Capitol Clinic and the Myralis Continuum, where clinicians and researchers hold joint review of live cases. Patient material never leaves the floor. Clinical urgency and academic caution collide here on a weekly schedule. The floor is built to clinic standard rather than laboratory standard, quiet and warm, with review rooms around a central station and a controlled door at each end. Attendance is by named permission and the list is checked. The clinic's standards govern everything done here, and the Academy's convenience does not override them. Case reviews run long and end abruptly when a clinician is called away, which happens often enough that the researchers have learned to put their questions first.",
-        "paths": [
-          "Medical Research Institute",
-          "Contair Verification Annex"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad07ec3b-c973-4c21-a066-7a5fc2eb29a6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 63
       }
-    },
-    "x": 23,
-    "y": 110,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5198056-7bd4-49fc-876f-9b1da148faef.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

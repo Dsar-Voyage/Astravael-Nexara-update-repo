@@ -1,24 +1,20 @@
 {
   "Bare Shoulder Pass": {
-    "name": "Bare Shoulder Pass",
-    "region": "The Bare Shoulders",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 12,
-    "y": -7,
-    "basicInfo": "A mountain pass through the bare grey shoulders east of Quilrath, where Ridgewing territory overlaps the route between the highland settlements and the coast. The pass is the fastest path through the ridge but crosses the Ridgewing pair's nesting band. Ground travellers are ignored; fliers are challenged. Route crews mark the territory boundaries with warning posts that the wind tears down every Longburn.",
-    "hiddenInfo": "A Ridgewing pair has nested on the lee face above the pass for six seasons. The female is larger than average and her warning stoops have come closer to contact each year. A Quilrath flight instructor uses this pass as a final exam — students who can navigate the territory without triggering a stoop graduate. Students who cannot descend on foot. The pair produced a chick this Brightrise, and the male's territorial range has expanded to cover the eastern approach.",
-    "areas": {
-      "Western Approach": {
-        "description": "A trail of grey fractured rock climbing through blunt shoulders of bare stone, the wind funnelling through gaps between the rock formations. A warning post — tilted, repainted three times — marks the lower boundary of Ridgewing territory: 'ACTIVE PAIR — GROUND TRANSIT ONLY — NO FLIGHT IN PASS'. The trail is steep but walkable. Above, the sky is watched.",
-        "paths": [
-          "Pass Summit",
-          "Sheltered Notch"
-        ],
+    "id": "Bare Shoulder Pass",
+    "components": {
+      "Location": {
+        "name": "Bare Shoulder Pass",
+        "region": "The Bare Shoulders",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 12,
+        "y": -7,
+        "basicInfo": "This mountain pass cuts through the bare gray shoulders east of Quilrath, where Ridgewing territory overlaps the route between the highland settlements and the coast. It is the fastest path through the ridge, but crosses the Ridgewing pair's nesting band. Ground travelers are ignored; fliers are challenged. Route crews mark the territory boundaries with warning posts that the wind tears down every Longburn.",
+        "hiddenInfo": "A resident Ridgewing pair has nested on the lee face above the pass for six seasons. The female is larger than average, and her territorial warning stoops have come closer to physical contact with each passing year. A Quilrath flight instructor uses the pass as a final exam: students who navigate the territory without triggering a stoop graduate, while those who fail descend on foot. The pair produced a chick this Brightrise, and the male's territorial range has expanded to cover the eastern approach.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45de7972-bd60-493f-af62-71362bbb42de.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ca5bf44-8aa2-4094-949e-7a8d22333d0f.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,76 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Western Approach": true,
+          "Pass Summit": true,
+          "Sheltered Notch": true,
+          "Eastern Descent": true
         }
       },
-      "Pass Summit": {
-        "description": "The highest point of the pass, a narrow saddle between two bare shoulders with a drop on both sides. Wind is constant and strong. The sky is open and the Ridgewing nest is visible on the lee face of the northern shoulder — a mass of branch-like material and mineral plating wedged into a crevice. The female is usually visible, a large grey shape on the nest edge. Flight here triggers immediate response.",
-        "paths": [
-          "Western Approach",
-          "Eastern Descent"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5d1a74b9-902e-45ee-b170-0f809b00010e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Sheltered Notch": {
-        "description": "A notch in the rock below the pass summit, sheltered from the wind and invisible from above. Large enough for three people to wait. Travellers caught by weather or waiting for a Ridgewing to settle use this notch. Scratched messages cover the inner walls — route advice, warnings about the pair's mood this season, a crude drawing of the female with measurements.",
-        "paths": [
-          "Western Approach"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a801df26-8e35-49bb-b562-31d4663692ce.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Eastern Descent": {
-        "description": "The eastern side of the pass descends in a series of rock steps toward the lower country. The trail is exposed to the sky for the first two hundred metres — the danger zone. A Ridgewing pellet accumulation at the first step marks the edge of the male's patrol range. Below the pellet line, the trail drops between rock walls and the sky narrows to a strip. Safe ground.",
-        "paths": [
-          "Pass Summit"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8552f5e9-4c32-478b-8a9a-8a7397af3f8a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 152
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c731566-f3d9-4c19-ac6f-578aa071687f.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

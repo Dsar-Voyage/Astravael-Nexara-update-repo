@@ -1,31 +1,40 @@
 {
   "Neural stress sensitivity": {
-    "name": "Neural stress sensitivity",
-    "description": "You sense the weight on someone's mind. Your affinity perceives neural strain during close interactions — exhaustion, cognitive overload, deception under pressure, or the effort of concealment.\n\nPracticed technique: *Strain Sense* — perceive neural strain during an actual close interaction.\n\nGood for: interrogation, medical assessment, counseling, security screening, crisis management.",
-    "traitNarrativeEffects": "Neural stress sensitivity expression. The character perceives neural strain through their bounded expression during close interaction. No mind reading, memory editing, mental domination, or access to private thoughts. This senses strain — not content. A person under pressure reads clearly; a relaxed person gives little. Practice grants Strain Sense and Affinity Control +10. Distance, shielding, or the subject's own composure can reduce clarity.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Affinity Control",
-        "modifier": 1
+    "id": "Neural stress sensitivity",
+    "components": {
+      "Trait": {
+        "name": "Neural stress sensitivity",
+        "description": "You sense the weight on someone's mind. Your affinity perceives neural strain during close interactions — exhaustion, cognitive overload, deception under pressure, or the effort of concealment.\n\nPracticed technique: *Strain Sense* — perceive neural strain during an actual close interaction.\n\nGood for: interrogation, medical assessment, counseling, security screening, crisis management.",
+        "traitNarrativeEffects": "Neural stress sensitivity expression. The character perceives neural strain through their bounded expression during close interaction. No mind reading, memory editing, mental domination, or access to private thoughts. This senses strain — not content. A person under pressure reads clearly; a relaxed person gives little. Practice grants Strain Sense and Affinity Control +10. Distance, shielding, or the subject's own composure can reduce clarity.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Affinity Control",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Strain Sense"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1519
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Strain Sense"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

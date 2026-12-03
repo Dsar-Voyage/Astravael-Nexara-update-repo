@@ -1,28 +1,36 @@
 {
   "The Grey Cleft": {
-    "x": 17,
-    "y": -3,
-    "name": "The Grey Cleft",
-    "basicInfo": "[Transit · Low] Stone lies underfoot everywhere, grey shading to white where the light strikes it, cut through by narrow clefts that keep old snow long after the exposed rock is clear. The air is thin and dry, and wind changes direction against the faces without warning. The Grey Cleft occupies the ground to the west; southward the slope closes into forest, which is where the bare country ends. That forest southward is Highland Forest, dark and closing over the last of the open stone. The clefts run one way across the face, narrow enough to step over and deep enough to turn an ankle in. Part of Vexorath.\n\nCross The Grey Cleft to reach Vexorath's real districts; it holds only what the city overflows. Approach lanes are marked in cobalt; off them is rock and air.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Grey Cleft",
+    "components": {
+      "Region": {
+        "x": 17,
+        "y": -3,
+        "name": "The Grey Cleft",
+        "basicInfo": "[Transit · Low] Stone lies underfoot everywhere, grey shading to white where the light strikes it, cut through by narrow clefts that keep old snow long after the exposed rock is clear. The air is thin and dry, and wind changes direction against the faces without warning. The Grey Cleft occupies the ground to the west; southward the slope closes into forest, which is where the bare country ends. That forest southward is Highland Forest, dark and closing over the last of the open stone. The clefts run one way across the face, narrow enough to step over and deep enough to turn an ankle in. Part of Vexorath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/53e2f536-2802-4950-91d9-1ce7219c4a72.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/306b84ba-8508-443e-a46f-9cef414ecfc9.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 4,
+          "max": 28
+        },
+        "factions": [],
+        "hiddenInfo": "Cross The Grey Cleft to reach Vexorath's real districts; it holds only what the city overflows. Approach lanes are marked in cobalt; off them is rock and air.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 52
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 4,
-      "max": 28
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

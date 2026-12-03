@@ -1,29 +1,38 @@
 {
   "Corridor Hold": {
-    "name": "Corridor Hold",
-    "description": "Hold a doorway or corridor against several attackers with the staff, reading which of them will commit and meeting only that one while the reach denies the rest.\n\nWith Defensive Reading the read is trustworthy against about three attackers at a chokepoint no wider than the staff's span. It fails on open ground, when anyone flanks through another way in, or against thrown objects and shots that pass over the staff. The hold lasts as long as your arms and breath do, which is minutes rather than an hour.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Corridor Hold",
+    "components": {
+      "Ability": {
+        "name": "Corridor Hold",
+        "description": "Hold a doorway or corridor against several attackers with the staff, reading which of them will commit and meeting only that one while the reach denies the rest.\n\nWith Defensive Reading the read is trustworthy against about three attackers at a chokepoint no wider than the staff's span. It fails on open ground, when anyone flanks through another way in, or against thrown objects and shots that pass over the staff. The hold lasts as long as your arms and breath do, which is minutes rather than an hour.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Staff Fighting",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Staff fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Defensive Reading",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Staff Fighting",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Staff fundamentals",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Defensive Reading",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 566
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

@@ -1,25 +1,20 @@
 {
   "Myralis Capitol Clinic": {
-    "name": "Myralis Capitol Clinic",
-    "region": "Hundred Houses",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Myralis Capitol Clinic is the most respected neutral specialist medical institution in Relstaris, following the clinical standards of the Myralis Continuum in Vexorath while serving residents of every house, including Dravon. It covers trauma, recovery, prosthetics, neural medicine, clinical ethics and Core-holder monitoring, and its authority comes from trust and consent rather than political alignment. Its halls are calm, technically advanced and deliberately unaffiliated. The building is finished in pale green and white star-glass with the light kept soft and even, and the older structure it occupies has been restored rather than replaced, so ancient star-metal framing runs through wards fitted out to current clinical specification and a decommissioned conduit run carries cabling along a corridor that was built for something else entirely. No house symbol appears anywhere inside. The Clinic works to clinical time rather than to the Corelight, staffed continuously through every shift and every maintenance window, though the intake hall fills predictably as the city's working intensity ends. Care is charged, and the arrangements made for patients who cannot meet the cost are handled where the queue cannot hear them. The corridors are quiet, the floors are clean, and somebody is always waiting.",
-    "hiddenInfo": "The Clinic's neutrality is under constant, polite pressure. Houses attempt to shape diagnoses, sponsors and employers try to adjust health records, and the Medical Records Integrity Office spends most of its time refusing people who are certain they are entitled. The Core Holder Health Suite monitors the current holder without any authority over the Core itself, a distinction that matters enormously whenever rumours about the holder's health begin circulating. Ethics cases are accumulating in the Synthetic and Biological Interface Review around prosthetics, dependency and consent, and the Clinical Ethics Court is hearing disputes the Academy would prefer stayed internal after an injury scandal in its training programme. The Unlicensed Practice Liaison quietly brings underworld patients and practitioners toward safe care without automatic punishment, which works and which the Public Protection District has never formally endorsed. Records held here could also prove that a public defeat involved sabotage.",
-    "areas": {
-      "Public Intake Hall": {
-        "description": "The Clinic's main entrance and triage floor, assessing everyone who arrives regardless of house, record or ability to pay immediately. Staff move quickly and speak plainly. Nobody is asked for a lineage before they are asked what is wrong. The hall is wide and low-lit, with an assessment counter, seating that fills from the doors inward and treatment bays screened along one side. Arrivals are seen by condition and not by order, which is explained to the room repeatedly and resented anyway. Billing is handled after assessment and never before it. The written notice at the counter stating that no patient is refused assessment has been reprinted in larger type at least once, and staff still point to it several times a shift.",
-        "paths": [
-          "Cross-House Trauma Center",
-          "Family Waiting Commons",
-          "Low Relstaris Outreach Clinic",
-          "Medical Records Integrity Office",
-          "Unlicensed Practice Liaison"
-        ],
+    "id": "Myralis Capitol Clinic",
+    "components": {
+      "Location": {
+        "name": "Myralis Capitol Clinic",
+        "region": "Hundred Houses",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Myralis Capitol Clinic stands as the most respected neutral specialist medical institution in Relstaris, following the clinical standards of the Myralis Continuum in Vexorath while serving residents of every house, including Dravon. It covers trauma, recovery, prosthetics, neural medicine, clinical ethics, and Core-holder monitoring, drawing its authority from trust and consent rather than political alignment. Its halls remain calm, technically advanced, and deliberately unaffiliated, with no house symbol appearing anywhere inside. The building is finished in pale green and white star-glass, and the interior light is kept soft and even. Because the older structure it occupies was restored rather than replaced, ancient star-metal framing runs through wards fitted to current clinical specifications, and a decommissioned conduit run carries cabling along a corridor originally built for something else entirely. Rather than following the Corelight, the facility works to clinical time, staffed continuously through every shift and maintenance window, though the intake hall fills predictably as the city's working intensity ends. Care is charged, and financial arrangements for patients who cannot meet the cost are handled discreetly where the waiting queue cannot overhear. The corridors stay quiet, the floors are clean, and somebody is always waiting.",
+        "hiddenInfo": "The Clinic's neutrality remains under constant, polite pressure from outside interests. Houses attempt to shape diagnoses, sponsors and employers try to adjust health records, and the Medical Records Integrity Office spends most of its time refusing people who are certain of their own entitlement. Meanwhile, the Core Holder Health Suite monitors the current holder without holding any authority over the Core itself—a distinction that matters enormously whenever rumors about the holder's health begin circulating. Ethics cases are accumulating in the Synthetic and Biological Interface Review around prosthetics, dependency, and consent, while the Clinical Ethics Court hears disputes that the Academy would prefer stayed internal following an injury scandal in its training program. The Unlicensed Practice Liaison quietly guides underworld patients and practitioners toward safe care without automatic punishment, an approach that works in practice even though the Public Protection District has never formally endorsed it. Records held here could also prove that a public defeat involved sabotage.",
+        "x": 65,
+        "y": -8,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b6d31a2-dc87-4451-b59d-87803b31e1af.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8162015f-a5a2-4db7-8548-6fe740441ffc.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,344 +23,31 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Public Intake Hall": true,
+          "Cross-House Trauma Center": true,
+          "Core Holder Health Suite": true,
+          "Academy Recovery Wing": true,
+          "Prosthetics and Adaptation Institute": true,
+          "Continuum Transfer Liaison": true,
+          "Synthetic and Biological Interface Review": true,
+          "Clinical Ethics Court": true,
+          "Neutral Medical Arbitration Rooms": true,
+          "Public Recovery Gardens": true,
+          "Emergency Flight Intake": true,
+          "Low Relstaris Outreach Clinic": true,
+          "Confidential Care Floor": true,
+          "Medical Records Integrity Office": true,
+          "Disaster Treatment Hall": true,
+          "Unlicensed Practice Liaison": true,
+          "Family Waiting Commons": true
         }
       },
-      "Cross-House Trauma Center": {
-        "description": "Major injury treatment conducted without political separation, so rival-house patients are stabilised in adjacent bays as a matter of course. Surgical suites run continuously. The unit's standing rule is that house security waits outside and does not negotiate about it. The floor is bright, hard-surfaced and arranged for movement, with the bays open to a central working aisle and the suites beyond a controlled threshold. Equipment is standardised to Continuum specification and checked between cases. Staff work in mixed teams by roster rather than by lineage. The rule about security is stated at the threshold by whoever is senior on the floor, in the same words every time, and it has been stated to delegations from every major house.",
-        "paths": [
-          "Academy Recovery Wing",
-          "Confidential Care Floor",
-          "Disaster Treatment Hall",
-          "Emergency Flight Intake",
-          "Family Waiting Commons",
-          "Public Intake Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/858e7d69-99ab-46fa-bd03-0f87303a82c2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Core Holder Health Suite": {
-        "description": "A dedicated monitoring facility for the current Core holder, equipped for continuous assessment and rapid intervention. Access is tightly limited. The suite observes the holder's health and has no authority over the Core, a boundary written into its charter. The suite is small, self-contained and quieter than anywhere else in the building, with its own approach, its own records handling and a standing clinical team rather than a rotation. Equipment is maintained under a separate contract and tested on a schedule that does not vary. The charter is displayed inside the suite rather than outside it. Nothing observed in this room is released, confirmed or denied, which becomes considerably harder to sustain whenever rumours about the holder begin moving through the capital.",
-        "paths": [
-          "Confidential Care Floor",
-          "Continuum Transfer Liaison"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9bb063e-e178-4ea3-8d4b-11e9369fc3bf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Academy Recovery Wing": {
-        "description": "Long-term rehabilitation for student injury, overtraining and affinity strain, coordinated with Academy instructors. Recovery schedules are enforced against student impatience. A worrying share of admissions here involve training nobody has officially authorised. The wing is built for stays rather than visits, with rehabilitation floors, assessment rooms and seating for families, finished warmer than the clinical areas around it. Instructors attend by appointment and are told what the schedule permits rather than consulted about it. Costs fall on families, sponsors or the Academy depending on the case, and the difference matters. Clinicians record the training history behind every admission, accurately, whatever the student has been advised to say.",
-        "paths": [
-          "Cross-House Trauma Center",
-          "Prosthetics and Adaptation Institute",
-          "Public Recovery Gardens"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/950fd331-ab98-4783-bfdf-4cfc897725db.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Prosthetics and Adaptation Institute": {
-        "description": "Recovery technology, artificial organs, mobility support and the long adjustment that follows them, with fitting bays and a workshop floor. Patients test devices in a realistic mock-up street. The Institute treats adaptation as a life, not a procedure. The workshop is a working fabrication space with benches, tooling and components racked in order, noisier than the rest of the Clinic and open to the patients whose devices are being made in it. The mock-up street includes uneven surfacing, a transit step, a market stall counter and a stair, because those are the things patients report going wrong. Fitting is charged, and the adjustment appointments that follow are charged separately, which the Institute states plainly at the first consultation.",
-        "paths": [
-          "Academy Recovery Wing",
-          "Public Recovery Gardens",
-          "Synthetic and Biological Interface Review"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9baff3c-bf0a-42d9-8eed-d7d348ff3efe.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Continuum Transfer Liaison": {
-        "description": "Coordinates high-risk cases, specialist consultation and patient movement with the Myralis Continuum in Vexorath. Transfers are arranged around gate scheduling. The liaison's judgement about when a case exceeds capitol capability is rarely contested twice. The office is small and permanently in use, with communication equipment, case files in transit and a board tracking who is waiting on what. Transfers depend on gate clearance, safe transport and receiving capacity, and any of the three can stop one. Consultations run in both directions. The liaison's working principle is that moving a patient is itself a clinical intervention, and the argument that follows from it is the one they have most often with families in a hurry.",
-        "paths": [
-          "Core Holder Health Suite",
-          "Emergency Flight Intake",
-          "Neutral Medical Arbitration Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b9d3db6-16f4-4ae8-867a-48985af8291c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Synthetic and Biological Interface Review": {
-        "description": "Clinical ethics work on prosthetics, artificial systems, identity, dependency and consent, conducted by mixed panels including patients. Cases are slow and heavily documented. The questions it handles have no settled answers anywhere on Nexara. The review sits in plain rooms with a table, a recording clerk and seating arranged so that the patient members are not placed apart from the clinicians. Cases are read into the record in full before discussion. Documentation is exhaustive because the panels expect to be read by people facing the same question later. The caseload is growing, and the panels have begun keeping a separate record of the questions they could not answer at all, which is now the more closely read of the two.",
-        "paths": [
-          "Clinical Ethics Court",
-          "Prosthetics and Adaptation Institute"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/536da4d4-ea6c-40b1-84e9-048a829d5686.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Clinical Ethics Court": {
-        "description": "Hears disputed treatment, consent, experimental care and attempts by houses to influence clinical decisions. Proceedings are recorded and partly public. Its rulings are binding within Myralis practice and have shaped medical conduct across the capital. The court sits in a formal room with a raised panel position, a table for the parties and a public gallery that is opened for the parts of a hearing that can be heard openly. Parties may bring advocates. The record of a closed session is sealed to the panel and the parties alone. Rulings are published with the clinical reasoning intact, which is why they are cited by practitioners who have no obligation whatsoever to follow them.",
-        "paths": [
-          "Medical Records Integrity Office",
-          "Neutral Medical Arbitration Rooms",
-          "Synthetic and Biological Interface Review"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b3efb106-4ca4-4f36-a2d0-4883731c219e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Neutral Medical Arbitration Rooms": {
-        "description": "Where conflicting medical claims and professional reviews are settled between practitioners, houses and insurers. Panels are drawn from outside the parties involved. Both sides accept the process because the alternative is the Republic Forum. The rooms are functional and deliberately unimpressive, with a table, a display for records and no seating that confers standing on anyone. Panels are appointed case by case and the appointments are disclosed to both parties beforehand. Sessions are charged to the parties and the fees are shared. Findings are written, reasoned and final within the process, and the standing observation of the arbitrators is that most of what reaches them is a dispute about money wearing a dispute about medicine.",
-        "paths": [
-          "Clinical Ethics Court",
-          "Continuum Transfer Liaison"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5167bba8-d449-45f4-9a99-9bb4e196b1d1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Recovery Gardens": {
-        "description": "Planted grounds for rehabilitation walking, physical therapy and quiet family time, with graded paths and sheltered seating. Patients set their own pace. It is the one part of the Clinic where nobody is being assessed. The paths are laid at deliberately varied gradients with handrails on the steeper runs and rest points at intervals that therapists chose rather than gardeners. Planting is dense, low and maintained by Clinic staff. Entry costs nothing and is open to families whether or not they are visiting a patient. The unwritten arrangement is that clinicians walking the gardens do not stop to look at how a patient is moving, and the patients who have noticed them not looking appreciate it.",
-        "paths": [
-          "Academy Recovery Wing",
-          "Family Waiting Commons",
-          "Prosthetics and Adaptation Institute"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6546de13-8251-46ff-9f88-585175e7984c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Flight Intake": {
-        "description": "A direct aerial arrival platform for critical patients, feeding straight into trauma without passing through the public hall. Crews hand over on the deck. Priority here is determined by condition alone and the Clinic publishes that it is. The deck is open, marked out for approach and lit hard, with a covered threshold leading directly onto the trauma floor and equipment staged at the doors. Crews from civic response, house services and independent operators all land here on the same terms. Handover is verbal, fast and recorded. The published priority statement exists because it has been tested, and the Clinic's account of the occasions on which it was tested is part of the same public document.",
-        "paths": [
-          "Continuum Transfer Liaison",
-          "Cross-House Trauma Center",
-          "Disaster Treatment Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b09e71b0-b204-4833-ab05-1238b54eab8f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Low Relstaris Outreach Clinic": {
-        "description": "The base for staff and resources sent into underfunded districts, running rotations into the lower city's own clinic. Supplies are packed here and carried out daily. Outreach staff are the Clinic's clearest statement about who its medicine is for. The base is a working room of shelving, packing benches and transport cases, with a rota board that is the most argued-over object in the department. Supplies come out of the Clinic's own budget and the volume is never enough. Staff rotate through on top of their ordinary duties. The coordinator's standing difficulty is that the outreach keeps a lower-city clinic open without changing anything about why it needs keeping open, and the department says so in every review.",
-        "paths": [
-          "Disaster Treatment Hall",
-          "Public Intake Hall",
-          "Unlicensed Practice Liaison"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ac7933a-7bbf-417c-9b6e-a8684c95e6b5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Confidential Care Floor": {
-        "description": "Protected treatment for politically sensitive patients, with restricted access and separately secured records. Presence here is not disclosed. The floor exists because the alternative is patients who need care choosing an unlicensed room instead. The floor is reached by a controlled approach and is otherwise an ordinary clinical ward, which patients arriving in fear find reassuring and their households find inadequate. Records are held under a separate system audited by the records office. Staff are assigned rather than rotated. The Clinic will not confirm that a named person is on the floor to any enquirer, including a house, including a representative, and including, on at least one occasion, a family.",
-        "paths": [
-          "Core Holder Health Suite",
-          "Cross-House Trauma Center",
-          "Medical Records Integrity Office",
-          "Unlicensed Practice Liaison"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e2c25f27-2d9f-4c3f-8d72-76aabceb206f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Medical Records Integrity Office": {
-        "description": "Prevents houses, sponsors and employers from altering or extracting health records, maintaining audited files that cannot be quietly edited. Requests to amend arrive constantly. Its refusals are the main reason the Clinic's neutrality is believed. The office is small, closed and equipped with records systems that log every access alongside the name and standing of whoever made it. Amendments require a clinical reason recorded by the clinician responsible. Requests arrive politely, in writing, from people who are entirely certain of their entitlement, and are refused in a standard form that has not been softened in years. The audit trail is available to the ethics court and to nobody else.",
-        "paths": [
-          "Clinical Ethics Court",
-          "Confidential Care Floor",
-          "Public Intake Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/34e04bce-8549-4cd8-a19f-f679ea72f137.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Disaster Treatment Hall": {
-        "description": "A large hall kept equipped and empty, activated during citywide emergencies for mass casualty care. Drills run through it regularly. Its readiness is coordinated directly with the Public Protection District's disaster centre. The hall is a bare floor marked out in treatment positions, with supplies sealed in bays along the walls, power and water runs terminated at every position and lighting kept at a low holding level. Nothing is stored in it that would have to be moved. Drills bring in staff from across the Clinic and from civic response, and the hall is at its noisiest when nothing is wrong. The stock in the sealed bays is rotated on schedule and the rotation is the department's least popular standing duty.",
-        "paths": [
-          "Cross-House Trauma Center",
-          "Emergency Flight Intake",
-          "Low Relstaris Outreach Clinic"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c3046e7-490c-4079-83d5-b2ba6bd86dd3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Unlicensed Practice Liaison": {
-        "description": "Encourages patients and practitioners from underground medicine toward safe care without automatic punishment, on the principle that a treated patient matters more than a prosecution. Conversations are confidential. It is the Clinic's most pragmatic and most legally awkward service. The liaison works from a plain room with its own entrance away from the intake hall, furnished for conversation rather than examination. Nothing said in it is recorded unless the patient asks for it to be. Practitioners come in for supplies, for advice and occasionally to hand over a case they cannot manage. The service has no formal endorsement from the Public Protection District, a silence that both institutions have found it convenient not to disturb.",
-        "paths": [
-          "Confidential Care Floor",
-          "Low Relstaris Outreach Clinic",
-          "Public Intake Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/38aac6f8-d142-41b7-879c-68305e60890d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Family Waiting Commons": {
-        "description": "A shared waiting space where political rivals sit within a few seats of one another because injury ignores house boundaries. Refreshment and information are provided without charge. Staff have seen more genuine cross-house civility in this room than anywhere in the capital. The commons is broad, softly lit and furnished in clusters rather than rows, with a counter offering water and something hot and a staffed information point that gives the same answer to everyone. Nothing in the room is allocated by standing. Families wait for hours and the room accumulates coats, bags and sleeping children. The counter is restocked through the night, and the person doing it is generally the one who notices first when somebody has been waiting alone too long.",
-        "paths": [
-          "Cross-House Trauma Center",
-          "Public Intake Hall",
-          "Public Recovery Gardens"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ed248de-83cb-43c6-adfb-927e8d7f8158.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 87
       }
-    },
-    "x": 65,
-    "y": -8,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c3ca304-fc6e-40d0-8109-6aa20cc8aa5b.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

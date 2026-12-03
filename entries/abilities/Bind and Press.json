@@ -1,29 +1,38 @@
 {
   "Bind and Press": {
-    "name": "Bind and Press",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Common blade fundamentals",
-        "amount": 1
+    "id": "Bind and Press",
+    "components": {
+      "Ability": {
+        "name": "Bind and Press",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Common blade fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Catch one opponent's blade in a bind and keep it there, pressing their line closed while you step to a better angle for the next action.\n\nWhat grew is control of their weapon rather than only your own. It works blade against blade with your familiar weapon actually in hand; a stronger opponent can still force the bind open, a second attacker or a firearm is untouched by it, and it grants no House technique.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 843
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Catch one opponent's blade in a bind and keep it there, pressing their line closed while you step to a better angle for the next action.\n\nWhat grew is control of their weapon rather than only your own. It works blade against blade with your familiar weapon actually in hand; a stronger opponent can still force the bind open, a second attacker or a firearm is untouched by it, and it grants no House technique.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

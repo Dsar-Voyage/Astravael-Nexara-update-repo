@@ -1,24 +1,33 @@
 {
   "Inscribed Edge": {
-    "name": "Inscribed Edge",
-    "description": "Fight with a blade carrying a prepared inscription for one clear effect you actually inscribed. It needs the preparation and the field; in a thin field it fades.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Inscribed Edge",
+    "components": {
+      "Ability": {
+        "name": "Inscribed Edge",
+        "description": "Fight with a blade carrying a prepared inscription for one clear effect you actually inscribed. It needs the preparation and the field; in a thin field it fades.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Lantern signal fencing",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Lantern signal fencing",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 801
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

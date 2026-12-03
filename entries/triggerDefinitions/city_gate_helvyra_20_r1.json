@@ -1,36 +1,45 @@
 {
   "city_gate_helvyra_20_r1": {
-    "name": "city_gate_helvyra_20_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "city_gate_helvyra_20_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "city_gate_helvyra_20_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.helvyra",
+            "operator": "lessThan",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Helvyra that would require Market trader-level standing"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "helvyra"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The dock guards wave you back — market floors and warehouse districts require trader credentials. Helvyra runs on commerce, and commerce runs on established trust."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Waypoint\\ Sprawl|The\\ Cold\\ Steps|Hauler\\'s\\ Row|Forgeworks\\ Ground|The\\ Ledger\\ Terraces|Skyhook\\ Clearing|The\\ Barge\\ Terrace|Barge\\ Country)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "read-number",
-        "key": "city.helvyra",
-        "operator": "lessThan",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Helvyra that would require Market trader-level standing"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "helvyra"
+      "Template": {},
+      "Order": {
+        "order": 487
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The dock guards wave you back — market floors and warehouse districts require trader credentials. Helvyra runs on commerce, and commerce runs on established trust."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Waypoint\\ Sprawl|The\\ Cold\\ Steps|Hauler\\'s\\ Row|Forgeworks\\ Ground|The\\ Ledger\\ Terraces|Skyhook\\ Clearing|The\\ Barge\\ Terrace|Barge\\ Country)$').test(_rg)){skip=true;}"
+    }
   }
 }

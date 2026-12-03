@@ -1,30 +1,38 @@
 {
   "Ashglass Row": {
-    "x": 17,
-    "y": -14,
-    "name": "Ashglass Row",
-    "basicInfo": "[Lv 22-28 · Low] Market building fills much of this cell, Ashglass Market laid out in roofed rows of dark stone and glazed panel, the lanes between them narrow and the stalls built in rather than pitched. Heat from beneath vents at the row ends and the lanes stay warm. Red lighting is fixed high on the roof frames. Lane floors are stone worn to a shine down the middle and gritted along the sides, and the glazing overhead is soot-filmed enough to soften what light comes through it. Sound in the lanes is close and unbroken. Part of Ignivex.\n\nSabotage suspicion from the Red Forges lands here too, since a failed piece is often blamed on materials bought in these rows, and a dispute the Dispute Bench cannot settle becomes the kind of grievance that reaches Selyra Volen's Smoke Court; merchants use that as leverage before anyone files. With the heat waivers and spice rankings due, the market is about to fill with exactly the people who trade in what they overheard.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Ashglass Row",
+    "components": {
+      "Region": {
+        "x": 17,
+        "y": -14,
+        "name": "Ashglass Row",
+        "basicInfo": "[Lv 22-28 · Low] Market building fills much of this cell, Ashglass Market laid out in roofed rows of dark stone and glazed panel, the lanes between them narrow and the stalls built in rather than pitched. Heat from beneath vents at the row ends and the lanes stay warm. Red lighting is fixed high on the roof frames. Lane floors are stone worn to a shine down the middle and gritted along the sides, and the glazing overhead is soot-filmed enough to soften what light comes through it. Sound in the lanes is close and unbroken. Part of Ignivex.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/23830549-81d8-497a-ab53-4bf8918eaa45.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/baa431f3-d8aa-438d-b710-340bb876da6a.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 22,
+          "max": 28
+        },
+        "factions": [
+          "House Volen"
+        ],
+        "hiddenInfo": "Ashglass Market runs on merchants and trade families, but the established Corsair trade presence is the thing everyone has an opinion about and nobody can pin down: which house or crew holds the post, what it carries, how its goods reach a city under standing Dravon pressure, and what arrangement it keeps with House Volen. That uncertainty makes the Rumor Tables the fastest information exchange in Ignivex. Sabotage suspicion from the Red Forges lands here too, since a failed piece is often blamed on materials bought in these rows, and a dispute the Dispute Bench cannot settle becomes the kind of grievance that reaches Selyra Volen's Smoke Court; merchants use that as leverage before anyone files. With the heat waivers and spice rankings due, the market is about to fill with exactly the people who trade in what they overheard.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 221
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 22,
-      "max": 28
-    },
-    "factions": [
-      "House Volen"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

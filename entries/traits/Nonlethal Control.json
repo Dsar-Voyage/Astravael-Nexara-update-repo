@@ -1,29 +1,38 @@
 {
   "Nonlethal Control": {
-    "name": "Nonlethal Control",
-    "description": "🎯 Subduing without killing. +5 Grappling, +5 Escorting.",
-    "traitNarrativeEffects": "Discipline to end a fight through restraint rather than destruction, maintaining control while minimizing harm.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Grappling",
-        "modifier": 5
+    "id": "Nonlethal Control",
+    "components": {
+      "Trait": {
+        "name": "Nonlethal Control",
+        "description": "🎯 Subduing without killing. +5 Grappling, +5 Escorting.",
+        "traitNarrativeEffects": "Discipline to end a fight through restraint rather than destruction, maintaining control while minimizing harm.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Grappling",
+            "modifier": 5
+          },
+          {
+            "skill": "Escorting",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 50
+          }
+        ]
       },
-      {
-        "skill": "Escorting",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1714
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 50
-      }
-    ]
+    }
   }
 }

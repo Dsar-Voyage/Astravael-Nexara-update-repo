@@ -1,9 +1,18 @@
 {
   "Blunt Weapons": {
-    "name": "Blunt Weapons",
-    "attribute": "strength",
-    "type": "combat",
-    "description": "Covers: a trained impact-weapon class such as hammers, batons and mallets, without ignoring armour or material limits. Not: pole weapons, which is Staff Fighting. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Blunt Weapons",
+    "components": {
+      "Skill": {
+        "name": "Blunt Weapons",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Covers: a trained impact-weapon class such as hammers, batons and mallets, without ignoring armour or material limits. Not: pole weapons, which is Staff Fighting. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 147
+      }
+    }
   }
 }

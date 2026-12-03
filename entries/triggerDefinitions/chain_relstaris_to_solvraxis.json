@@ -1,30 +1,39 @@
 {
   "chain_relstaris_to_solvraxis": {
-    "name": "chain_relstaris_to_solvraxis",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Relstaris — A Shift at the Civic Desk"
+    "id": "chain_relstaris_to_solvraxis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "chain_relstaris_to_solvraxis",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Relstaris — A Shift at the Civic Desk"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Solvraxis — The Misfiled Box",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Solvraxis — The Misfiled Box"
+          },
+          {
+            "type": "story",
+            "instruction": "The player's work in Relstaris has reached academic ears. Solvraxis researchers have heard of a capable individual looking for work — the archives could use that kind of help."
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Solvraxis — The Misfiled Box",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 367
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Solvraxis — The Misfiled Box"
-      },
-      {
-        "type": "story",
-        "instruction": "The player's work in Relstaris has reached academic ears. Solvraxis researchers have heard of a capable individual looking for work — the archives could use that kind of help."
-      }
-    ]
+    }
   }
 }

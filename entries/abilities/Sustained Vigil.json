@@ -1,29 +1,38 @@
 {
   "Sustained Vigil": {
-    "name": "Sustained Vigil",
-    "description": "Keep restorative contact on one critical patient continuously across hours — through transport, surgery or a night in the field — holding failing systems going.\n\nMaster scope is duration on a single patient: circulation, breathing and core support kept steady for as long as the user's own core holds out, with the user doing nothing else. The vigil is not treatment; the wound, poison or fracture remains and someone with the right skill must address it. Every stretch advances the user's fatigue and overuse ladder, and when the user's core falters the support ends at once. No confirmed-death reversal and no substitute for actual clinical care.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Sustained Vigil",
+    "components": {
+      "Ability": {
+        "name": "Sustained Vigil",
+        "description": "Keep restorative contact on one critical patient continuously across hours — through transport, surgery or a night in the field — holding failing systems going.\n\nMaster scope is duration on a single patient: circulation, breathing and core support kept steady for as long as the user's own core holds out, with the user doing nothing else. The vigil is not treatment; the wound, poison or fracture remains and someone with the right skill must address it. Every stretch advances the user's fatigue and overuse ladder, and when the user's core falters the support ends at once. No confirmed-death reversal and no substitute for actual clinical care.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Living Restoration",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Living Restoration",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 451
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

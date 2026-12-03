@@ -1,29 +1,38 @@
 {
   "Ward Trap": {
-    "name": "Ward Trap",
-    "description": "Inscribe a ward that activates on specific trigger conditions—proximity, identity, or magical signature—delivering a defensive response to the intruder. Complexity limited by preparation time.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Wards and protection",
-        "amount": 1
+    "id": "Ward Trap",
+    "components": {
+      "Ability": {
+        "name": "Ward Trap",
+        "description": "Inscribe a ward that activates on specific trigger conditions—proximity, identity, or magical signature—delivering a defensive response to the intruder. Complexity limited by preparation time.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Wards and protection",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Warding",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Warding",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 269
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

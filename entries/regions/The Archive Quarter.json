@@ -1,31 +1,39 @@
 {
   "The Archive Quarter": {
-    "x": 5,
-    "y": -8,
-    "name": "The Archive Quarter",
-    "basicInfo": "[Lv 3-17 · Low] Quieter ground, half of it public garden and open lawn, with pale terraces standing in loose groups instead of continuous frontage. Ravello Archive House carries the weight of it, dark star-glass over white stone, and blue-violet light comes up along the paths as the avenues dim. The paths are cut stone laid flush into turf, edged rather than kerbed, bending around planting instead of through it. The loudest thing on this ground is water moving in the shallow pools. Luminous Forest is left standing on three sides. Part of Solvraxis.\n\nA request now on the benches names a line that Nessa found and the catalogue denies, and Maereth will have to notice it or refuse it in writing.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Archive Quarter",
+    "components": {
+      "Region": {
+        "x": 5,
+        "y": -8,
+        "name": "The Archive Quarter",
+        "basicInfo": "[Lv 3-17 · Low] Quieter ground, half of it public garden and open lawn, with pale terraces standing in loose groups instead of continuous frontage. Ravello Archive House carries the weight of it, dark star-glass over white stone, and blue-violet light comes up along the paths as the avenues dim. The paths are cut stone laid flush into turf, edged rather than kerbed, bending around planting instead of through it. The loudest thing on this ground is water moving in the shallow pools. Luminous Forest is left standing on three sides. Part of Solvraxis.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c6e16389-d774-49a2-85fd-1452cae20beb.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e9db6275-42ee-4382-8020-ef28dd6692a1.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 17
+        },
+        "factions": [
+          "House Castro",
+          "House Ravello"
+        ],
+        "hiddenInfo": "Ravello's position is that peace depends on accurate memory, which makes an archive a civic power, and that power is contested quietly. Families ask for lines to be removed, records turn up altered, and Maereth Ravello answers every question with a document and every document with a caution while Eloria Ravello argues permanently that access rather than preservation is what memory is for. Nessa Ravello keeps finding material the catalogue says does not exist, and Maereth keeps declining to notice how often the difficult requests reach her desk. Below the public floors the Sealed Record Vaults hold old house agreements nobody will itemise; what was altered, who sealed it and who may open it go unanswered. A request now on the benches names a line that Nessa found and the catalogue denies, and Maereth will have to notice it or refuse it in writing.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 375
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 17
-    },
-    "factions": [
-      "House Castro",
-      "House Ravello"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

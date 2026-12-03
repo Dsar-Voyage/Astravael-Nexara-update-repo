@@ -1,36 +1,40 @@
 {
   "quest_done_ignivex_a_civilian_forge_shift": {
-    "name": "quest_done_ignivex_a_civilian_forge_shift",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Ignivex — Keep the Fires Lit"
+    "id": "quest_done_ignivex_a_civilian_forge_shift",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_ignivex_a_civilian_forge_shift",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Ignivex — Keep the Fires Lit"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.ignivex",
+            "value": 12,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "A full forge shift completed. The guild masters nod — a civilian who can hold their own on the floor earns standing through sweat, not politics."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 362
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 160
-      },
-      {
-        "type": "write-number",
-        "key": "city.ignivex",
-        "operator": "add",
-        "value": 12
-      },
-      {
-        "type": "story",
-        "instruction": "A full forge shift completed. The guild masters nod — a civilian who can hold their own on the floor earns standing through sweat, not politics."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

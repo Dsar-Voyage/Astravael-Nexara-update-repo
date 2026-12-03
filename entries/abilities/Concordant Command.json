@@ -1,24 +1,33 @@
 {
   "Concordant Command": {
-    "name": "Concordant Command",
-    "description": "Channel willing concordance into a sustained operational state that amplifies the combined capability of every participant. The surge scales with the number and commitment of willing contributors.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Concordant Surge",
-        "amount": 1
+    "id": "Concordant Command",
+    "components": {
+      "Ability": {
+        "name": "Concordant Command",
+        "description": "Channel willing concordance into a sustained operational state that amplifies the combined capability of every participant. The surge scales with the number and commitment of willing contributors.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Concordant Surge",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 241
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

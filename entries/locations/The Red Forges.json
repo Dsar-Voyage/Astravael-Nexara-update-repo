@@ -1,25 +1,20 @@
 {
   "The Red Forges": {
-    "name": "The Red Forges",
-    "region": "The Forgelight",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Red Forges is Ignivex's forge and craft district, and it is culturally prestigious rather than merely industrial. Metalwork houses, thermal crafting lines and heat-channel machinery run advanced thermal engineering at district scale, turning out shaped weapons, treated armor and fine craft work. The district is built around its heat rather than merely subjected to it: heat-channel machinery runs beneath and through the workshops, thermal crafting lines hold temperatures no hand can judge, and the metalwork houses stand tall-roofed under extraction hoods and shielding. Basalt-black walls carry copper-bronze bracing, the light is the working light of open metal, and the noise is constant and layered. An ordinary day is masters, journeymen and apprentices sharing floors by rotation, masters taking on apprentices by word and handshake, buyers arriving for commissions, and rare material released only on a master's say-so. Local fitting, thermal craft and armor treatment happen here, which is what gives Ignivex's standardized sets their working identity. The district's standing tension is that when a piece fails nobody can prove whether it was rivalry, a Dravon hand or plain bad work, and all three get said aloud. Guild standing, apprenticeships and family workshops set the social order here.\n\nWork on offer here: Ignivex — Keep the Fires Lit; Ignivex — The Remade Commission (ask Tavren Halessin).",
-    "hiddenInfo": "When a piece fails in the Red Forges, nobody can tell immediately whether the cause was a rival, a Dravon agent or simply bad work — and all three accusations get made, often the same day. That ambiguity is the district's live tension: standing Dravon pressure targets systems rather than open walls, so sabotage is a real possibility, but so is wounded pride looking for somewhere to land. The Rivalry Yard is where those arguments surface publicly; the Rare Materials Store is where they get expensive. Inside the Halessin workshop the same pattern runs in miniature. Maeron, Nessa and Tavren Halessin make window panes for the trade and take one commission at a time for pride, and a ruined commission is being quietly remade after hours. All three hold competing private theories about whose fault the ruin was, and none of them has said theirs aloud — which is the only reason the family is still working smoothly.",
-    "areas": {
-      "Metalwork Houses": {
-        "description": "The district's core workshops, tall-roofed halls where metal is worked at scale under extraction hoods and heat shielding. Masters, journeymen and apprentices share the floor by rotation. The halls run high and open, roofed for extraction, furnaces banked along one side and working floors laid in heat-rated stone that stays warm through the night. Overhead rigging carries pieces too heavy to lift by hand. Water, salt and somewhere to sit are kept at every entrance, because heat adaptation is not immunity and the houses gave up pretending otherwise a long time ago. The noise is constant and layered, and craftspeople here read a piece's readiness by colour and sound long before an instrument confirms it.",
-        "paths": [
-          "Armor Treatment Baths",
-          "The Artisan Guild Halls",
-          "The Heat-Channel Machinery",
-          "Thermal Crafting Lines",
-          "Weapon Shaping Floors"
-        ],
+    "id": "The Red Forges",
+    "components": {
+      "Location": {
+        "name": "The Red Forges",
+        "region": "The Forgelight",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Red Forges is Ignivex's forge and craft district, and it is culturally prestigious rather than merely industrial. Metalwork houses, thermal crafting lines and heat-channel machinery run advanced thermal engineering at district scale, turning out shaped weapons, treated armor and fine craft work. The district is built around its heat rather than merely subjected to it: heat-channel machinery runs beneath and through the workshops, thermal crafting lines hold temperatures no hand can judge, and the metalwork houses stand tall-roofed under extraction hoods and shielding. Basalt-black walls carry copper-bronze bracing, the light is the working light of open metal, and the noise is constant and layered. An ordinary day is masters, journeymen and apprentices sharing floors by rotation, masters taking on apprentices by word and handshake, buyers arriving for commissions, and rare material released only on a master's say-so. Local fitting, thermal craft and armor treatment happen here, which is what gives Ignivex's standardized sets their working identity. The district's standing tension is that when a piece fails nobody can prove whether it was rivalry, a Dravon hand or plain bad work, and all three get said aloud. Guild standing, apprenticeships and family workshops set the social order here.\n\nWork on offer here: Ignivex — Keep the Fires Lit; Ignivex — The Remade Commission (ask Tavren Halessin).",
+        "hiddenInfo": "When a piece fails in the Red Forges, nobody can tell immediately whether the cause was a rival, a Dravon agent or simply bad work — and all three accusations get made, often the same day. That ambiguity is the district's live tension: standing Dravon pressure targets systems rather than open walls, so sabotage is a real possibility, but so is wounded pride looking for somewhere to land. The Rivalry Yard is where those arguments surface publicly; the Rare Materials Store is where they get expensive. Inside the Halessin workshop the same pattern runs in miniature. Maeron, Nessa and Tavren Halessin make window panes for the trade and take one commission at a time for pride, and a ruined commission is being quietly remade after hours. All three hold competing private theories about whose fault the ruin was, and none of them has said theirs aloud — which is the only reason the family is still working smoothly.",
+        "x": -28,
+        "y": 186,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a93d92c-222d-4262-a29c-d27e87244fcc.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d5bc822d-65a3-4fd1-9141-fc49c41b6a5d.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,216 +23,25 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Metalwork Houses": true,
+          "Thermal Crafting Lines": true,
+          "The Heat-Channel Machinery": true,
+          "The Artisan Guild Halls": true,
+          "Weapon Shaping Floors": true,
+          "Armor Treatment Baths": true,
+          "Family-Run Workshops": true,
+          "The Apprentice Benches": true,
+          "The Rare Materials Store": true,
+          "The Halessin Workshop": true,
+          "The Rivalry Yard": true
         }
       },
-      "Thermal Crafting Lines": {
-        "description": "Engineered production lines that hold precise temperatures across a whole run, used for work that cannot tolerate variation. Operators watch readouts as closely as they watch the metal. The lines are enclosed runs with instrumented stages, fed from the district's heat channels and monitored from standing positions along their length where operators watch the readouts and the metal in the same glance. Nothing on a line is hurried and nothing is left unattended. A stoppage is logged with the name of whoever called it, which makes calling one a small act of courage for an operator still building standing. A line that drifts even slightly is shut down immediately, because in this district a flawed batch is never allowed to be only a technical problem.",
-        "paths": [
-          "Family-Run Workshops",
-          "Metalwork Houses",
-          "The Heat-Channel Machinery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/65c39c34-b320-4024-9ca3-9ab7f21891cb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Heat-Channel Machinery": {
-        "description": "The machinery that routes and regulates working heat through the district — channels, regulators and transfer assemblies threaded under and through the workshops. Engineers service it constantly. The assemblies run under the workshop floors and up through the walls in copper-bronze runs, with valves, regulators and transfer housings reachable from maintenance gratings that people cross a dozen times a shift without looking down. Engineers service them in rotation and keep their own separate log. The machinery is local work, locally maintained, and the district says so often enough that visitors notice the emphasis. Standing on the maintenance gratings, the throb of the channels comes up through the soles of the boots before it is audible.",
-        "paths": [
-          "Metalwork Houses",
-          "Thermal Crafting Lines"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b005526-6f14-4f6a-9d16-a8c3bf52df63.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Artisan Guild Halls": {
-        "description": "The guild halls where craft standing is recorded, apprenticeships are registered and masters argue over standards. Commissions are brokered here as well as judged. The halls are formal in a plain way, long tables, record walls, bronze-framed boards listing registered apprentices and open commissions, and the doors stay open to the district's noise rather than shutting it out. Masters attend because absence is read as a position. Rulings are posted where anyone can read them, and the crowd that gathers around a contested one is larger than the crowd that sat through the hearing. A guild ruling on whether a failed piece was bad work or bad luck carries real weight, which is why the arguments in these halls are rarely calm.",
-        "paths": [
-          "Metalwork Houses",
-          "The Rare Materials Store",
-          "The Rivalry Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe3fe21b-6996-47a8-b6ef-8076d11c9919.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Weapon Shaping Floors": {
-        "description": "Open floors dedicated to shaping weapons, with anchored forms, shaping presses and quench assemblies set in the stone. The work is methodical and unhurried. The floors are anchored heavily, forms set into the stone, shaping presses standing in line and quench assemblies plumbed straight into the district's supply. The work is done by pairs and small teams who have worked together long enough not to need to speak. Pieces are tested before they leave, and a smith who declines to test in front of a buyer has effectively withdrawn the commission. Ignivex weaponry is expected to survive being used badly, and a smith who cannot explain their tolerances does not get a second commission.",
-        "paths": [
-          "Metalwork Houses",
-          "The Apprentice Benches",
-          "The Rivalry Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/80970b23-f873-431e-bad1-f0807912cd77.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Armor Treatment Baths": {
-        "description": "Treatment baths where armor is heat-cycled and finished, sunk into a shielded floor and worked with long bronze rigging. Pieces come out darkened and hard. The air above them shimmers even by this district's standards, and the floor around each one is kept clear and dry as a matter of standing discipline. Treatment runs in cycles that cannot be interrupted, so crews work in shifts and hand over mid-process. Ignivex's standardized sets come through here for fitting and finishing, and local treatment is what gives equipment obtained from Contair its Ignivex working identity. The chemical smell carries further than the heat does, and armorers claim they can tell a good batch by that smell alone.",
-        "paths": [
-          "Metalwork Houses",
-          "The Rare Materials Store"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88060149-36f8-4523-a9ab-0613b14a78bd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Family-Run Workshops": {
-        "description": "The district's smaller family shops, each with its own furnace, bench line and household living space behind or above the work floor. Skills pass down inside these walls. Each shop is a single working room with the household's rooms adjoining it, furnace at one end, bench line down the side, and a door onto the lane that stands open whenever work is on. Children grow up on the floor and are given real tasks early. Meals happen at the bench as often as at a table, and a household's entire standing rests on work that leaves by that one door. Custody of a family's technique matters more here than guild rank, and a workshop losing its last trained child is a quiet local tragedy.",
-        "paths": [
-          "The Apprentice Benches",
-          "The Halessin Workshop",
-          "Thermal Crafting Lines"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/043b1046-cdf6-4d82-b38a-e32d8edc7d7d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Apprentice Benches": {
-        "description": "Long shared benches where apprentices do repetitive work under supervision until their hands stop arguing with them. Failures are kept and displayed. The benches run long and shared under plain light, the day's repetitive work set out in quantity: forms to be matched, fittings to be finished, the same joint made again until the hands stop arguing. Supervisors walk the line and say very little. Water is compulsory and taken at a called interval, which is one of the few rules in this district nobody treats as negotiable. Being allowed to take a bench nearest the working floor is the district's first real promotion, and everyone at the benches knows the order exactly.",
-        "paths": [
-          "Family-Run Workshops",
-          "Weapon Shaping Floors"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c0ab3cc1-a285-4157-b036-e7e4f833ef6a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Rare Materials Store": {
-        "description": "A secured store holding rare and difficult materials, issued against guild authorisation and logged on release. Buyers wait while a request is checked. The store is a secured room with a counter, a logbook and shelving behind a grille, kept cooler than the workshops so that what it holds behaves predictably. Requests are made in writing against guild authorisation and checked before anything crosses the counter. The keeper releases by weight and signature and does not care whose commission is waiting, which makes this simultaneously the most orderly and the most resented room in the district. When a commission fails, the first argument is almost always about what came out of this store and who signed for it.",
-        "paths": [
-          "Armor Treatment Baths",
-          "The Artisan Guild Halls"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e72aa41f-e70d-477d-bcb5-f61339a75a26.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Halessin Workshop": {
-        "description": "The Halessin glasswright shop: window panes for the trade by day, one pride commission at a time on the side. Maeron, Nessa and Tavren work it as a family. The shop is small and scrupulously clean, panes racked by size, the working bench set under the best light and a kiln line at the back running off the district's heat supply. Trade work pays for the room; the pride commission sits under cloth whenever there are customers in it. Maeron, Nessa and Tavren speak to one another in a shorthand nobody else in the lane can follow. A ruined commission is being quietly remade after hours, and the three of them keep three competing theories about whose fault the ruin was, none of them spoken.",
-        "paths": [
-          "Family-Run Workshops"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3ceaacb8-c28c-4baf-bc16-dde589b2fcbd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Rivalry Yard": {
-        "description": "An open yard between the larger workshops where competing craftspeople settle standing in public — comparisons, accusations and the occasional formal wager over quality. Work gets carried out and laid side by side. The yard is open, hard-floored and deliberately public, with benches and a set of trestles anyone may claim for laying work out. Comparisons are made piece against piece in the open rather than by argument alone. The district treats this as legitimate and even useful, and the guild halls quietly prefer a rivalry settled out here to one that arrives on their tables. A sabotage accusation made in this yard is heard by the whole district within the hour.",
-        "paths": [
-          "The Artisan Guild Halls",
-          "Weapon Shaping Floors"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/48504f5e-0531-4ad5-89f7-9f16e8a76100.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 22
       }
-    },
-    "x": -28,
-    "y": 186,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ac21e06c-4352-4a9e-b5da-00e9de610398.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

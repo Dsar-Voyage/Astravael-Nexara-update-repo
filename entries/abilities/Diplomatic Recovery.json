@@ -1,24 +1,33 @@
 {
   "Diplomatic Recovery": {
-    "name": "Diplomatic Recovery",
-    "description": "Recover a deteriorating negotiation through composure and reframing, finding new ground when the original position has collapsed. Cannot create willingness where none exists.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Diplomatic Bearing",
-        "amount": 1
+    "id": "Diplomatic Recovery",
+    "components": {
+      "Ability": {
+        "name": "Diplomatic Recovery",
+        "description": "Recover a deteriorating negotiation through composure and reframing, finding new ground when the original position has collapsed. Cannot create willingness where none exists.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Diplomatic Bearing",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Diplomacy",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Diplomacy",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 164
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

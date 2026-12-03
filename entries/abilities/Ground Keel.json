@@ -1,39 +1,48 @@
 {
   "Ground Keel": {
-    "name": "Ground Keel",
-    "description": "Become the fixed point for a whole platform, moored craft, gantry or floor section, anchoring it against sliding, tipping or lift by holding its density to the user's own rooted body.\n\nThe growth is duration and scale, not force: the anchoring is held steadily over minutes, through the user's own movement across the structure and through pain, without the hard release that disorients below. The user must stand on solid ground or a surface bearing onto it; nothing is kept from falling out of the air, and what the ground cannot support cannot be saved. Sustaining it drains stamina continuously; dropping it early lets everything move at once.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Density anchoring",
-        "amount": 1
+    "id": "Ground Keel",
+    "components": {
+      "Ability": {
+        "name": "Ground Keel",
+        "description": "Become the fixed point for a whole platform, moored craft, gantry or floor section, anchoring it against sliding, tipping or lift by holding its density to the user's own rooted body.\n\nThe growth is duration and scale, not force: the anchoring is held steadily over minutes, through the user's own movement across the structure and through pain, without the hard release that disorients below. The user must stand on solid ground or a surface bearing onto it; nothing is kept from falling out of the air, and what the ground cannot support cannot be saved. Sustaining it drains stamina continuously; dropping it early lets everything move at once.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Density anchoring",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Loadbearing",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "characterLevel",
-        "amount": 12
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Loadbearing",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 340
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

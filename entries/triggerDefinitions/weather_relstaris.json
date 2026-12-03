@@ -1,15 +1,30 @@
 {
   "weather_relstaris": {
-    "name": "weather_relstaris",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "weather_relstaris",
+    "components": {
+      "TriggerDefinition": {
+        "name": "weather_relstaris",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "relstaris"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "script": "const R=[\"Forum Heights\",\"Corelight Crown\",\"The House Precincts\",\"Hundred Houses\",\"Academy Quarter\",\"The Grand Approach\",\"Starfall Quarter\",\"Scrub-Thinned Rise\",\"The Corelight Approach\",\"The Deep Shade\"];\nconst cities=JSON.parse(storage.nxTravelCity||'{}'),regions=storage.nxTravelRegions||{},labels=storage.nxTravelLabels||{};\nconst cityOf=(loc,area)=>cities[loc]??(regions[area]||labels[String(loc).toLowerCase()]||regions[check({type:'party-region'})]||0);\nconst at=check({type:'party-location'}),ar=check({type:'party-area'});\nconst here=cityOf(at,ar),rg=String(check({type:'party-region'})||'');\nif(here?here!==labels[\"relstaris\"]:R.indexOf(rg)<0){skip=true;}else{const s=check({type:'read-number',key:'calendar.season_index'})||0;const band=[0, 1, 1, 2, 2, 3, 3, 0];const B=['Relstaris, the capitol in silver-white star-glass under the Corelight: light is half the weather here, the Corelight\\'s brightness shifting with demand and routing, gold over the Crown and violet in Low Relstaris. Green seasons bring mild days, rain that beads on star-glass and runs to the Grand Approach, and forest air along the Starfall Quarter\\'s eastern edge.','Relstaris in the heat: bright glass throwing light back, warm evenings on the Forum\\'s paving, the Academy\\'s courts hot by midday, and the deep districts under the Grand Approach cooler and dimmer than the surface. Summer rain comes in bursts that clear the plazas and leave the star-glass steaming; the Deep Shade stays dry and airless.','Relstaris cooling: crisp days, the Corelight seeming brighter as the sky dims, evening lamps in the Hundred Houses, fog in Low Relstaris that the Corelight cannot reach. Rain more often, longer, turning the Grand Approach slick; transit rings busier as fliers choose the covered routes.','Relstaris cold seasons: frost on the Forum, snow that settles on the House compounds and is cleared from the Concourse, the Corelight the warmest-looking thing in the city and the Citadel lit from inside against grey. Severe-weather transit runs; Low Relstaris is coldest of all and the clinics know it.'];const L=['Brightrise: the year\\'s renewal, light at its fullest, mornings fresh and afternoons warm.','Highfire: early summer at peak activity, long bright days, heat building through the afternoon.','Longburn: late summer, the hardest heat, short tempers, dust and glare, storms when they come.','Ashfall: cooling, the first cold mornings, clear sharp light, the year\\'s efforts being weighed.','Dimcycle: early winter, the light dimming, shorter days, interiors and lamps mattering more.','Deephold: midwinter, coldest and darkest, wind with teeth, cities turned inward.','Ironbreak: late winter, the thaw beginning, wet ground, cold nights and hopeful days.','Greenward: the turn before spring, routes reopening, green returning where anything grows.'];var _ws=(storage.weatherSeason&&typeof storage.weatherSeason==='object')?storage.weatherSeason:{};if(_ws['relstaris']===s){skip=true;}else{_ws['relstaris']=s;storage.weatherSeason=_ws;effects.push({type:'story',instruction:String('Weather note (relstaris). '+L[s]+' '+B[band[s]]+' Carry this forward as texture; do not announce it.').slice(0,900)});}}",
+        "effects": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 535
       }
-    ],
-    "script": "const R=[\"Forum Heights\",\"Corelight Crown\",\"The House Precincts\",\"Hundred Houses\",\"Academy Quarter\",\"The Grand Approach\",\"Starfall Quarter\",\"Scrub-Thinned Rise\",\"The Corelight Approach\",\"The Deep Shade\"];const rg=String(check({type:'party-region'})||'');if(R.indexOf(rg)<0){skip=true;}else{const s=check({type:'read-number',key:'calendar.season_index'})||0;const band=[0, 1, 1, 2, 2, 3, 3, 0];const B=['Relstaris, the capitol in silver-white star-glass under the Corelight: light is half the weather here, the Corelight\\'s brightness shifting with demand and routing, gold over the Crown and violet in Low Relstaris. Green seasons bring mild days, rain that beads on star-glass and runs to the Grand Approach, and forest air along the Starfall Quarter\\'s eastern edge.','Relstaris in the heat: bright glass throwing light back, warm evenings on the Forum\\'s paving, the Academy\\'s courts hot by midday, and the deep districts under the Grand Approach cooler and dimmer than the surface. Summer rain comes in bursts that clear the plazas and leave the star-glass steaming; the Deep Shade stays dry and airless.','Relstaris cooling: crisp days, the Corelight seeming brighter as the sky dims, evening lamps in the Hundred Houses, fog in Low Relstaris that the Corelight cannot reach. Rain more often, longer, turning the Grand Approach slick; transit rings busier as fliers choose the covered routes.','Relstaris cold seasons: frost on the Forum, snow that settles on the House compounds and is cleared from the Concourse, the Corelight the warmest-looking thing in the city and the Citadel lit from inside against grey. Severe-weather transit runs; Low Relstaris is coldest of all and the clinics know it.'];const L=['Brightrise: the year\\'s renewal, light at its fullest, mornings fresh and afternoons warm.','Highfire: early summer at peak activity, long bright days, heat building through the afternoon.','Longburn: late summer, the hardest heat, short tempers, dust and glare, storms when they come.','Ashfall: cooling, the first cold mornings, clear sharp light, the year\\'s efforts being weighed.','Dimcycle: early winter, the light dimming, shorter days, interiors and lamps mattering more.','Deephold: midwinter, coldest and darkest, wind with teeth, cities turned inward.','Ironbreak: late winter, the thaw beginning, wet ground, cold nights and hopeful days.','Greenward: the turn before spring, routes reopening, green returning where anything grows.'];var _ws=(storage.weatherSeason&&typeof storage.weatherSeason==='object')?storage.weatherSeason:{};if(_ws['relstaris']===s){skip=true;}else{_ws['relstaris']=s;storage.weatherSeason=_ws;effects.push({type:'story',instruction:'Weather note (relstaris). '+L[s]+' '+B[band[s]]+' Carry this forward as texture; do not announce it.'});}}",
-    "effects": []
+    }
   }
 }

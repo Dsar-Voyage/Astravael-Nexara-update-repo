@@ -1,29 +1,38 @@
 {
   "Mentorship Practice": {
-    "name": "Mentorship Practice",
-    "description": "⚡ Teaching others effectively. +5 Teaching, +5 Perception.",
-    "traitNarrativeEffects": "Practiced ability to identify what someone is doing wrong and communicate the correction clearly.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Teaching",
-        "modifier": 5
+    "id": "Mentorship Practice",
+    "components": {
+      "Trait": {
+        "name": "Mentorship Practice",
+        "description": "⚡ Teaching others effectively. +5 Teaching, +5 Perception.",
+        "traitNarrativeEffects": "Practiced ability to identify what someone is doing wrong and communicate the correction clearly.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Teaching",
+            "modifier": 5
+          },
+          {
+            "skill": "Perception",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "skill": "Perception",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1730
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 20
-      }
-    ]
+    }
   }
 }

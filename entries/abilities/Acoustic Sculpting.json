@@ -1,24 +1,33 @@
 {
   "Acoustic Sculpting": {
-    "name": "Acoustic Sculpting",
-    "description": "Shape the acoustic environment within a larger area, selectively amplifying, dampening, or redirecting sound sources. Cannot create sound from nothing; works only with what is already present.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Sound separation and absorption",
-        "amount": 1
+    "id": "Acoustic Sculpting",
+    "components": {
+      "Ability": {
+        "name": "Acoustic Sculpting",
+        "description": "Shape the acoustic environment within a larger area, selectively amplifying, dampening, or redirecting sound sources. Cannot create sound from nothing; works only with what is already present.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Sound separation and absorption",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 93
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

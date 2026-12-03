@@ -1,22 +1,31 @@
 {
   "Studied: Tracking": {
-    "name": "Studied: Tracking",
-    "description": "Prior study of following trails left by people or animals — reading footprints, broken vegetation, and environmental disturbance.\n\nUseful for finding missing persons, pursuing targets, understanding who passed through an area and when. Grants Tracking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Tracking before the story begins — prior training in following trails left by people or animals — reading footprints, broken vegetation, and environmental disturbance. The +15 Tracking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Tracking",
-        "modifier": 15
+    "id": "Studied: Tracking",
+    "components": {
+      "Trait": {
+        "name": "Studied: Tracking",
+        "description": "Prior study of following trails left by people or animals — reading footprints, broken vegetation, and environmental disturbance.\n\nUseful for finding missing persons, pursuing targets, understanding who passed through an area and when. Grants Tracking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Tracking before the story begins — prior training in following trails left by people or animals — reading footprints, broken vegetation, and environmental disturbance. The +15 Tracking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Tracking",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1211
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

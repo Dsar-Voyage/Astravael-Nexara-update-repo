@@ -1,24 +1,33 @@
 {
   "Choose the Ground": {
-    "name": "Choose the Ground",
-    "description": "Pick and prepare the place where a fight will happen before it does. It needs time and access to the ground in advance.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Choose the Ground",
+    "components": {
+      "Ability": {
+        "name": "Choose the Ground",
+        "description": "Pick and prepare the place where a fight will happen before it does. It needs time and access to the ground in advance.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Stealth",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Thovex / Yalven ambush practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Stealth",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Thovex / Yalven ambush practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 777
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

@@ -1,32 +1,41 @@
 {
   "rep_stage_house_dravon_cold": {
-    "name": "rep_stage_house_dravon_cold",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.house_dravon",
-        "operator": "lessThanOrEqual",
-        "value": -30
+    "id": "rep_stage_house_dravon_cold",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_stage_house_dravon_cold",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.house_dravon",
+            "operator": "lessThanOrEqual",
+            "value": -30
+          },
+          {
+            "type": "read-number",
+            "key": "rep_stage.house_dravon_cold",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep_stage.house_dravon_cold",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "The player's reputation with House Dravon has dropped into hostile territory. House Dravon members are now guarded, withhold information, refuse favors, and may actively work against the player's interests."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "rep_stage.house_dravon_cold",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 110
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep_stage.house_dravon_cold",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The player's reputation with House Dravon has dropped into hostile territory. House Dravon members are now guarded, withhold information, refuse favors, and may actively work against the player's interests."
-      }
-    ]
+    }
   }
 }

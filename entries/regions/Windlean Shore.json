@@ -1,28 +1,36 @@
 {
   "Windlean Shore": {
-    "x": 2,
-    "y": -11,
-    "name": "Windlean Shore",
-    "basicInfo": "[Transit · Low] Wind is the constant here, coming off the water and bending everything that grows above the shoreline into the same lean. Rock and a little sand make the margin; beyond it the swell runs mid-blue with white working through it. Growth holds in pockets where the stone gives shelter, and those pockets are the only broken ground on an otherwise clean strip. Open Ocean lies west past the swell, and inland to the east the cover thickens into Luminous Forest. Sand gathers in a long tail behind every stone standing above the strip, all the tails pointing the same way, which makes the run of the wind legible from the air without anything moving.\n\nWindlean Shore is a margin rather than a place: salt, rock and the swell working at both. The route inland is whatever the rock allows.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Windlean Shore",
+    "components": {
+      "Region": {
+        "x": 2,
+        "y": -11,
+        "name": "Windlean Shore",
+        "basicInfo": "[Transit · Low] Wind is the constant here, coming off the water and bending everything that grows above the shoreline into the same lean. Rock and a little sand make the margin; beyond it the swell runs mid-blue with white working through it. Growth holds in pockets where the stone gives shelter, and those pockets are the only broken ground on an otherwise clean strip. Open Ocean lies west past the swell, and inland to the east the cover thickens into Luminous Forest. Sand gathers in a long tail behind every stone standing above the strip, all the tails pointing the same way, which makes the run of the wind legible from the air without anything moving.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b5c993ae-0e69-41a3-8b48-815224d276f9.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e6dc7ba9-8202-4d2f-b886-ab9587745221.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Windlean Shore is a margin rather than a place: salt, rock and the swell working at both. The route inland is whatever the rock allows.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 162
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

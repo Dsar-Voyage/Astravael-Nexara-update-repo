@@ -1,28 +1,36 @@
 {
   "Dustlight Shallows": {
-    "x": 20,
-    "y": -18,
-    "name": "Dustlight Shallows",
-    "basicInfo": "[Transit · Moderate] Against the dry western edge where the Dust Barrens meet the water, the sea runs mid-blue and veined with broken white, its colour dulled by the pale ground beside it. The pale ground throws its own light onto the nearer water and takes the depth out of the colour there. Swell comes in short and steep. The sky is clear and the air off the land dry and hot. Short steep crests break early and often, and the white lies in small crossing pieces rather than in runs. Fliers working down this side stay out from the shore, where the air is steadier and cooler.\n\nNothing marks Dustlight Shallows but swell; the crossing is made on held height and remembered bearing. Wildlife under the surface is possible and rarely seen; bandits do not work water this open.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Dustlight Shallows",
+    "components": {
+      "Region": {
+        "x": 20,
+        "y": -18,
+        "name": "Dustlight Shallows",
+        "basicInfo": "[Transit · Moderate] Against the dry western edge where the Dust Barrens meet the water, the sea runs mid-blue and veined with broken white, its colour dulled by the pale ground beside it. The pale ground throws its own light onto the nearer water and takes the depth out of the colour there. Swell comes in short and steep. The sky is clear and the air off the land dry and hot. Short steep crests break early and often, and the white lies in small crossing pieces rather than in runs. Fliers working down this side stay out from the shore, where the air is steadier and cooler.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1c62de5-8f95-43d5-804c-fdbd08ca7f1d.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/31e83097-9f7c-40e8-b612-1b62d2c5e5f6.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing marks Dustlight Shallows but swell; the crossing is made on held height and remembered bearing. Wildlife under the surface is possible and rarely seen; bandits do not work water this open.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 283
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

@@ -1,47 +1,56 @@
 {
   "npc_gate_tolvir_nash": {
-    "name": "npc_gate_tolvir_nash",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Barge Quays"
+    "id": "npc_gate_tolvir_nash",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_tolvir_nash",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Barge Quays"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_tolvir_nash",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.helvyra",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at The Barge Quays where they could plausibly encounter Tolvir Nash — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Tolvir Nash",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Tolvir Nash. Introduce them properly: appearance, manner, what makes them distinctive. Tolvir Nash treats the player as a stranger who has earned enough standing in Helvyra to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_tolvir_nash",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_tolvir_nash",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.helvyra",
-        "operator": "greaterThanOrEqual",
-        "value": 15
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at The Barge Quays where they could plausibly encounter Tolvir Nash — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 254
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Tolvir Nash",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Tolvir Nash. Introduce them properly: appearance, manner, what makes them distinctive. Tolvir Nash treats the player as a stranger who has earned enough standing in Helvyra to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_tolvir_nash",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

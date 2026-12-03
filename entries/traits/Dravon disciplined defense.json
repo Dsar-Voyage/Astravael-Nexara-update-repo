@@ -1,38 +1,47 @@
 {
   "Dravon disciplined defense": {
-    "name": "Dravon disciplined defense",
-    "description": "defensive position and tactical awareness from Dravon instruction. You maintain a disciplined guard, use terrain and awareness of nearby allies or exits to manage threats.\n\nRequires Starian + Dravon background (or actual Dravon instruction for Nivarek/Balrath/Kathvar). ⚔️ Starting action: Disciplined Guard. 🎯 Skills: Blocking +15, Tactics +10.",
-    "traitNarrativeEffects": "Actual prior training in Dravon disciplined defense. The character maintains a learned defensive position, uses terrain features and tracks nearby allies or exits to manage an immediate threat. The style emphasises patience, position and coordinated awareness over individual aggression. They block, redirect and wait for a controlled opening rather than pressing the attack. This is the public shape of Dravon Redline: the formation is the weapon.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Blocking",
-        "modifier": 15
+    "id": "Dravon disciplined defense",
+    "components": {
+      "Trait": {
+        "name": "Dravon disciplined defense",
+        "description": "defensive position and tactical awareness from Dravon instruction. You maintain a disciplined guard, use terrain and awareness of nearby allies or exits to manage threats.\n\nRequires Starian + Dravon background (or actual Dravon instruction for Nivarek/Balrath/Kathvar). ⚔️ Starting action: Disciplined Guard. 🎯 Skills: Blocking +15, Tactics +10.",
+        "traitNarrativeEffects": "Actual prior training in Dravon disciplined defense. The character maintains a learned defensive position, uses terrain features and tracks nearby allies or exits to manage an immediate threat. The style emphasises patience, position and coordinated awareness over individual aggression. They block, redirect and wait for a controlled opening rather than pressing the attack. This is the public shape of Dravon Redline: the formation is the weapon.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Blocking",
+            "modifier": 15
+          },
+          {
+            "skill": "Tactics",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Disciplined Guard"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Dravon",
+          "Nivarek",
+          "Balrath",
+          "Kathvar"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
       },
-      {
-        "skill": "Tactics",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 844
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Disciplined Guard"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Dravon",
-      "Nivarek",
-      "Balrath",
-      "Kathvar"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

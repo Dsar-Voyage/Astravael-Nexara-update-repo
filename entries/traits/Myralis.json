@@ -1,51 +1,60 @@
 {
   "Myralis": {
-    "name": "Myralis",
-    "description": "a medical lineage defined by the belief that survival is not the same as recovery. Specialises in trauma medicine, emergency response, neural recovery, prosthetics and long-term rehabilitation. Independent and humane; no clinical license is granted by this trait.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Awareness, +5 First Aid.",
-    "traitNarrativeEffects": "House Myralis formative training emphasises medical awareness, patient care and the discipline of working under pressure without shortcuts. The character notices injuries, understands recovery timelines and treats care as a long-term commitment. Present medical situations, triage decisions and moments where care requires patience and precision, not heroics. Explicit alternatives: awareness; Clinical Records => [Creator culture] Myralis / awareness / K105; awareness; Nursing => [Creator culture] Myralis / awareness / K100; agility; First Aid => [Creator culture] Myralis / agility / K096; agility; Clinical Records => [Creator culture] Myralis / agility / K105; agility; Nursing => [Creator culture] Myralis / agility / K100. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "intellect",
-        "modifier": 1
+    "id": "Myralis",
+    "components": {
+      "Trait": {
+        "name": "Myralis",
+        "description": "a medical lineage defined by the belief that survival is not the same as recovery. Specialises in trauma medicine, emergency response, neural recovery, prosthetics and long-term rehabilitation. Independent and humane; no clinical license is granted by this trait.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Awareness, +5 First Aid.",
+        "traitNarrativeEffects": "House Myralis formative training emphasises medical awareness, patient care and the discipline of working under pressure without shortcuts. The character notices injuries, understands recovery timelines and treats care as a long-term commitment. Present medical situations, triage decisions and moments where care requires patience and precision, not heroics. Explicit alternatives: awareness; Clinical Records => [Creator culture] Myralis / awareness / K105; awareness; Nursing => [Creator culture] Myralis / awareness / K100; agility; First Aid => [Creator culture] Myralis / agility / K096; agility; Clinical Records => [Creator culture] Myralis / agility / K105; agility; Nursing => [Creator culture] Myralis / agility / K100. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          },
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "First Aid",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "awareness",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 684
       }
-    ],
-    "skills": [
-      {
-        "skill": "First Aid",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

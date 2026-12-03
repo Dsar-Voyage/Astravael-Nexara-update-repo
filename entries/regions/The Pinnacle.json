@@ -1,30 +1,38 @@
 {
   "The Pinnacle": {
-    "x": 15,
-    "y": -1,
-    "name": "The Pinnacle",
-    "basicInfo": "[Lv 11-23 · High] Thin air and open sky take almost the whole of this ground. The massif's bare summit stands at the lower edge of it, and the light of the surface-to-orbit link rises off the peak in a single vertical line bright enough to be the first thing seen from any direction. Lumina Reach holds that summit ground, white frame and charcoal recess worked tight against the rock. Cloud passes below the highest structures. What surface exists runs to bare grey stone and narrow cobalt-marked decking, cold and scoured clean, with wind against the structure the only thing to hear. Part of Vexorath.\n\nLumina Reach is neither closed nor public: access follows legitimate purpose and operational responsibility rather than surname or standing, being Contair bypasses nothing, curiosity creates no access, and House Dravon's permanent denial remains controlling. Authorised visits and docking decisions sit with Solanis Contair or with station systems under him and do not routinely climb to Rezulith. The Orbital Defense Ring, the Command Gallery, the Deep-Space Sensor Hall and the Emergency Isolation Sector stay restricted absent a justified purpose. Known Space routes remain deliberately undeveloped, and that is the problem on Solanis's console: he has found a deep-space traffic pattern that does not match known routes, it has repeated, and the station is the one place on Nexara where an arrival is an event with a border behind it. The next pass of the pattern is predicted.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Pinnacle",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -1,
+        "name": "The Pinnacle",
+        "basicInfo": "[Lv 11-23 · High] Thin air and open sky take almost the whole of this ground. The massif's bare summit stands at the lower edge of it, and the light of the surface-to-orbit link rises off the peak in a single vertical line bright enough to be the first thing seen from any direction. Lumina Reach holds that summit ground, white frame and charcoal recess worked tight against the rock. Cloud passes below the highest structures. What surface exists runs to bare grey stone and narrow cobalt-marked decking, cold and scoured clean, with wind against the structure the only thing to hear. Part of Vexorath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b804d19-9c4c-49f5-baac-74c988098b85.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eea2d340-0102-4e2f-a311-f8584dd170f9.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 11,
+          "max": 23
+        },
+        "factions": [
+          "House Contair"
+        ],
+        "hiddenInfo": "Lumina Reach is neither closed nor public: access follows legitimate purpose and operational responsibility rather than surname or standing, being Contair bypasses nothing, curiosity creates no access, and House Dravon's permanent denial remains controlling. Authorised visits and docking decisions sit with Solanis Contair or with station systems under him and do not routinely climb to Rezulith. The Orbital Defense Ring, the Command Gallery, the Deep-Space Sensor Hall and the Emergency Isolation Sector stay restricted absent a justified purpose. Known Space routes remain deliberately undeveloped, and that is the problem on Solanis's console: he has found a deep-space traffic pattern that does not match known routes, it has repeated, and the station is the one place on Nexara where an arrival is an event with a border behind it. The next pass of the pattern is predicted.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 14
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 11,
-      "max": 23
-    },
-    "factions": [
-      "House Contair"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

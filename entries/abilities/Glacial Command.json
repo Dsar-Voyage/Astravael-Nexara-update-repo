@@ -1,24 +1,33 @@
 {
   "Glacial Command": {
-    "name": "Glacial Command",
-    "description": "Draw heat from the immediate area with enough control and range to freeze surfaces, create barriers of solid ice, and drop ambient temperature to dangerous levels. The thermal debt accumulates.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Cryothermal expression",
-        "amount": 1
+    "id": "Glacial Command",
+    "components": {
+      "Ability": {
+        "name": "Glacial Command",
+        "description": "Draw heat from the immediate area with enough control and range to freeze surfaces, create barriers of solid ice, and drop ambient temperature to dangerous levels. The thermal debt accumulates.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Cryothermal expression",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 215
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

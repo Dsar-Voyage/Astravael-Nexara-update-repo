@@ -1,35 +1,44 @@
 {
   "npc_regard_sorin_dravon_harm": {
-    "name": "npc_regard_sorin_dravon_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bSorin\\b"
+    "id": "npc_regard_sorin_dravon_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_sorin_dravon_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bSorin\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just wronged Sorin Dravon — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Sorin Dravon knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Ascendant Keep"
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Sorin Dravon",
+            "operator": "subtract",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just wronged Sorin Dravon — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Sorin Dravon knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Ascendant Keep"
+      "Template": {},
+      "Order": {
+        "order": 706
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Sorin Dravon",
-        "operator": "subtract",
-        "value": 3
-      }
-    ]
+    }
   }
 }

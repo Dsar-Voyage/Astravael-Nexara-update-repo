@@ -1,51 +1,60 @@
 {
   "General Starian": {
-    "name": "General Starian",
-    "description": "a broad Starian civic background on Nexara without specifying a particular House. You grew up Starian in a general civic context — familiar with House culture in general but not formally shaped by any one House's specific traditions.\n\nThis does not secretly assign a House. Culture, upbringing and affiliation are separate choices.\n\n📊 Default bonuses: +1 Charisma, +1 Awareness, +5 Mediation.",
-    "traitNarrativeEffects": "General Starian civic background. The character is familiar with Nexaran House culture in general — they know the major Houses, recognise their signs and understand the social dynamics — without carrying any one House's specific training or values. Present situations where broad cultural knowledge helps, and where not belonging to a House is both freedom and a gap in identity.",
-    "attributes": [
-      {
-        "attribute": "charisma",
-        "modifier": 1
+    "id": "General Starian",
+    "components": {
+      "Trait": {
+        "name": "General Starian",
+        "description": "a broad Starian civic background on Nexara without specifying a particular House. You grew up Starian in a general civic context — familiar with House culture in general but not formally shaped by any one House's specific traditions.\n\nThis does not secretly assign a House. Culture, upbringing and affiliation are separate choices.\n\n📊 Default bonuses: +1 Charisma, +1 Awareness, +5 Mediation.",
+        "traitNarrativeEffects": "General Starian civic background. The character is familiar with Nexaran House culture in general — they know the major Houses, recognise their signs and understand the social dynamics — without carrying any one House's specific training or values. Present situations where broad cultural knowledge helps, and where not belonging to a House is both freedom and a gap in identity.",
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          },
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Mediation",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "awareness",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 1532
       }
-    ],
-    "skills": [
-      {
-        "skill": "Mediation",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

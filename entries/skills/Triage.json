@@ -1,9 +1,18 @@
 {
   "Triage": {
-    "name": "Triage",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: prioritising immediate care needs among several casualties from available observations without diagnosing every condition. Not: identifying the underlying condition, which is Diagnosis. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Triage",
+    "components": {
+      "Skill": {
+        "name": "Triage",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: prioritising immediate care needs among several casualties from available observations without diagnosing every condition. Not: identifying the underlying condition, which is Diagnosis. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 92
+      }
+    }
   }
 }

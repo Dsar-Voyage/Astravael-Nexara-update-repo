@@ -1,36 +1,45 @@
 {
   "quilrath_permit_issued": {
-    "name": "quilrath_permit_issued",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Pp]ermit"
+    "id": "quilrath_permit_issued",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quilrath_permit_issued",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Pp]ermit"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "quilrath.grade",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "A Kathvar clerk at a Permit Desk has issued the player a movement, work or visit permit whose hours extend past curfew, printed as a distance and a set of hours"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "quilrath"
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}else{const d=check({type:'read-number',key:'calendar.day'})||0;effects.push({type:'write-number',key:'quilrath.night_permit',operator:'set',value:1});effects.push({type:'write-number',key:'quilrath.permit_day',operator:'set',value:d});effects.push({type:'story',instruction:'The permit is real and narrow: a distance and a set of hours, checked against the record, granted for this tenday. It covers the curfew gates on its route and nothing else; every use is logged; it can be narrowed or refused next time. The clerk followed rules written elsewhere and did not decide anything about the player\\'s standing.'});}",
+        "effects": []
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "quilrath.grade",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "query": "A Kathvar clerk at a Permit Desk has issued the player a movement, work or visit permit whose hours extend past curfew, printed as a distance and a set of hours"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "quilrath"
+      "Template": {},
+      "Order": {
+        "order": 476
       }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}else{const d=check({type:'read-number',key:'calendar.day'})||0;effects.push({type:'write-number',key:'quilrath.night_permit',operator:'set',value:1});effects.push({type:'write-number',key:'quilrath.permit_day',operator:'set',value:d});effects.push({type:'story',instruction:'The permit is real and narrow: a distance and a set of hours, checked against the record, granted for this tenday. It covers the curfew gates on its route and nothing else; every use is logged; it can be narrowed or refused next time. The clerk followed rules written elsewhere and did not decide anything about the player\\'s standing.'});}",
-    "effects": []
+    }
   }
 }

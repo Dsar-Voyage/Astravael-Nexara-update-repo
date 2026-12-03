@@ -1,9 +1,18 @@
 {
   "Command": {
-    "name": "Command",
-    "attribute": "presence",
-    "type": "combat",
-    "description": "Covers: coordinating an actual group's agreed tactical actions without guaranteeing compliance, including orders, signals, formation and regrouping. Not: inspiring people to join, which is Leadership. Primary Attribute: Presence.",
-    "startingItems": []
+    "id": "Command",
+    "components": {
+      "Skill": {
+        "name": "Command",
+        "attribute": "presence",
+        "type": "combat",
+        "description": "Covers: coordinating an actual group's agreed tactical actions without guaranteeing compliance, including orders, signals, formation and regrouping. Not: inspiring people to join, which is Leadership. Primary Attribute: Presence.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 156
+      }
+    }
   }
 }

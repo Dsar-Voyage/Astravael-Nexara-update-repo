@@ -1,28 +1,36 @@
 {
   "Gritfall Ridges": {
-    "x": 12,
-    "y": -6,
-    "name": "Gritfall Ridges",
-    "basicInfo": "[Transit · High] Unsnowed ridges of dark rock stand in close ranks here, crests bare and flanks streaked with grit that has slid into every gully. Nothing softens the outline. Wind comes through the saddles in steady pushes and drops ash-fine dust into the lee of each spur. The rock is fractured into blocks that ring under a boot and slide where grit has worked beneath them. Sound carries between the ridges and dies in the gullies. Footing on the spines is sound where the stone is unbroken and treacherous where weather has loosened it, so height is gained by reading which shoulder holds.\n\nNothing grows at Gritfall Ridges; the ground takes heat in and gives it back after dark. Cover here shelters danger as readily as travellers; Starian bandits use it, given story evidence.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Gritfall Ridges",
+    "components": {
+      "Region": {
+        "x": 12,
+        "y": -6,
+        "name": "Gritfall Ridges",
+        "basicInfo": "[Transit · High] Unsnowed ridges of dark rock stand in close ranks here, crests bare and flanks streaked with grit that has slid into every gully. Nothing softens the outline. Wind comes through the saddles in steady pushes and drops ash-fine dust into the lee of each spur. The rock is fractured into blocks that ring under a boot and slide where grit has worked beneath them. Sound carries between the ridges and dies in the gullies. Footing on the spines is sound where the stone is unbroken and treacherous where weather has loosened it, so height is gained by reading which shoulder holds.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c294965b-1399-4706-91b0-ccd7e703fa2a.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7e0b332a-c586-43da-91b9-05a52d22be6c.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing grows at Gritfall Ridges; the ground takes heat in and gives it back after dark. Cover here shelters danger as readily as travellers; Starian bandits use it, given story evidence.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 371
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

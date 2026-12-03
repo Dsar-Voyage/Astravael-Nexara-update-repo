@@ -1,24 +1,33 @@
 {
   "Sleepless March": {
-    "name": "Sleepless March",
-    "description": "Function through a full day and night and into the following day without sleep, moving, working and making decisions, before the body finally forces rest.\n\nJudgement slips before the body fails, and the practitioner should know that their own reads become unreliable toward the end. The march does not remove the need for sleep; it defers it, and the debt is paid in a long recovery afterward. A wound, cold or hunger shortens it, and nothing carried on the march is carried for free.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Sleepless March",
+    "components": {
+      "Ability": {
+        "name": "Sleepless March",
+        "description": "Function through a full day and night and into the following day without sleep, moving, working and making decisions, before the body finally forces rest.\n\nJudgement slips before the body fails, and the practitioner should know that their own reads become unreliable toward the end. The march does not remove the need for sleep; it defers it, and the debt is paid in a long recovery afterward. A wound, cold or hunger shortens it, and nothing carried on the march is carried for free.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Running",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Running",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 547
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

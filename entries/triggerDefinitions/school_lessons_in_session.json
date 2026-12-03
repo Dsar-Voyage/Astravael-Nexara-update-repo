@@ -1,35 +1,44 @@
 {
   "school_lessons_in_session": {
-    "name": "school_lessons_in_session",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Ll]esson|\\b[Cc]lass(es|room)?\\b|[Ss]chool|[Aa]cademy|[Ll]ecture|[Ss]tudent|[Tt]utor"
+    "id": "school_lessons_in_session",
+    "components": {
+      "TriggerDefinition": {
+        "name": "school_lessons_in_session",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Ll]esson|\\b[Cc]lass(es|room)?\\b|[Ss]chool|[Aa]cademy|[Ll]ecture|[Ss]tudent|[Tt]utor"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.day_of_tenday",
+            "operator": "lessThanOrEqual",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "query": "The player is at a school, academy, training annex, lecture or lesson while classes are in session, or is deciding whether to attend one"
+          }
+        ],
+        "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}",
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "A working day on the Republic-standard tenday: lessons are in session. Place the scene in the right block by the actual time of day. Morning — lectures and theory in the halls and rotundas. Midday — supervised practice: affinity control chambers, flight courts and lanes, movement and defense courts, forge and workshop benches. Afternoon — laboratories, archives, apprentice bays, clinical rounds, field exercises. Evening — libraries, study circles, house societies and tutoring. Name the actual subject and the instructor's real discipline; use the location's own rooms. Attendance is noted: a registered student or apprentice who is elsewhere is missed by someone. Children's schools keep the same rhythm with shorter blocks. Do not invent clock times, grades or a universal curriculum; a class is a specific room, a specific teacher and a specific task."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "calendar.day_of_tenday",
-        "operator": "lessThanOrEqual",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "query": "The player is at a school, academy, training annex, lecture or lesson while classes are in session, or is deciding whether to attend one"
+      "Template": {},
+      "Order": {
+        "order": 434
       }
-    ],
-    "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}",
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "A working day on the Republic-standard tenday: lessons are in session. Place the scene in the right block by the actual time of day. Morning — lectures and theory in the halls and rotundas. Midday — supervised practice: affinity control chambers, flight courts and lanes, movement and defense courts, forge and workshop benches. Afternoon — laboratories, archives, apprentice bays, clinical rounds, field exercises. Evening — libraries, study circles, house societies and tutoring. Name the actual subject and the instructor's real discipline; use the location's own rooms. Attendance is noted: a registered student or apprentice who is elsewhere is missed by someone. Children's schools keep the same rhythm with shorter blocks. Do not invent clock times, grades or a universal curriculum; a class is a specific room, a specific teacher and a specific task."
-      }
-    ]
+    }
   }
 }

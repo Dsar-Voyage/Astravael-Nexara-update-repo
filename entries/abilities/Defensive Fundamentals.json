@@ -1,15 +1,24 @@
 {
   "Defensive Fundamentals": {
-    "name": "Defensive Fundamentals",
-    "description": "Trained, unglamorous defence: guard up, feet under, meet or redirect what can be seen, protect the head and the hands, disengage when the ground stops being yours. It keeps an ordinary person alive against an ordinary attacker; it does not win fights, and it fails against numbers, weapons the guard was not trained for, or an opponent who is simply better.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 20
+    "id": "Defensive Fundamentals",
+    "components": {
+      "Ability": {
+        "name": "Defensive Fundamentals",
+        "description": "Trained, unglamorous defence: guard up, feet under, meet or redirect what can be seen, protect the head and the hands, disengage when the ground stops being yours. It keeps an ordinary person alive against an ordinary attacker; it does not win fights, and it fails against numbers, weapons the guard was not trained for, or an opponent who is simply better.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 710
       }
-    ]
+    }
   }
 }

@@ -1,0 +1,22 @@
+{
+  "health": {
+    "id": "health",
+    "components": {
+      "Resource": {
+        "name": "health",
+        "initialValue": 100,
+        "maxValue": 100,
+        "rechargeRate": 0,
+        "restRechargeMultiplier": 0.25,
+        "color": "#ef4444",
+        "gainPerLevel": 4,
+        "isHealth": true,
+        "usageInstructions": "### Health\nInjury capacity. Base 100 plus species: Starian +125, Human +20, Kharai +20, Rivani +10, Olyth +30, Zencadian +0, Elyri +40; Chorus keeps its host's.\n### Deduct only for a resolved injury\n- Minor wound: 5-15% of maximum\n- Serious wound: 15-35% of maximum (a clean plasma, energy or heavy-caliber hit to an unarmored body)\n- Near-fatal: down to 1-10% of maximum\n### Do not deduct when\n- An existing wound or pain is described again\n- The character is unconscious, carried or stabilized\n- Growth raises the maximum (no refill)\n### Recovery\nNo per-turn regeneration; a full rest restores a quarter of the maximum, and treatment, doctors and suitable healing magic add to that through actual care. Nothing reverses confirmed death. Growth per level: Starian 9, Human/Kharai 5, Rivani/Zencadian 4, Olyth 6, Elyri 7, plus the engine's five-level milestone.\n### Thresholds\nDefeat allows withdrawal, surrender, rescue or capture; arena defeat is nonlethal; never narrate death then call it hospitalization."
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  }
+}

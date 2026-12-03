@@ -1,31 +1,40 @@
 {
   "Orbital momentum": {
-    "name": "Orbital momentum",
-    "description": "Moving objects have a natural arc, and you can feel it — then bend it. Your affinity lets you curve the path of objects already in motion around your position, guiding a thrown tool, redirecting a projectile, or sweeping debris out of the way.\n\nPracticed technique: *Guided Arc* — curve the course of a moving loose object around you.\n\nGood for: ranged combat, deflection, dynamic problem-solving in the field.",
-    "traitNarrativeEffects": "Orbital momentum expression. The character curves the trajectory of objects already in motion near them. Motion must be established first — this does not create matter, launch objects from rest, or supply unlimited orbiting weapons. Effective range is personal proximity, not remote battlefield control. Effort, stamina, and bodily limits apply. Practice grants Guided Arc and Affinity Control +10. The expression reflects the individual — two orbital users redirect differently based on instinct and training.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Affinity Control",
-        "modifier": 1
+    "id": "Orbital momentum",
+    "components": {
+      "Trait": {
+        "name": "Orbital momentum",
+        "description": "Moving objects have a natural arc, and you can feel it — then bend it. Your affinity lets you curve the path of objects already in motion around your position, guiding a thrown tool, redirecting a projectile, or sweeping debris out of the way.\n\nPracticed technique: *Guided Arc* — curve the course of a moving loose object around you.\n\nGood for: ranged combat, deflection, dynamic problem-solving in the field.",
+        "traitNarrativeEffects": "Orbital momentum expression. The character curves the trajectory of objects already in motion near them. Motion must be established first — this does not create matter, launch objects from rest, or supply unlimited orbiting weapons. Effective range is personal proximity, not remote battlefield control. Effort, stamina, and bodily limits apply. Practice grants Guided Arc and Affinity Control +10. The expression reflects the individual — two orbital users redirect differently based on instinct and training.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Affinity Control",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Guided Arc"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1488
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Guided Arc"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

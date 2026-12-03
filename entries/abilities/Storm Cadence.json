@@ -1,29 +1,38 @@
 {
   "Storm Cadence": {
-    "name": "Storm Cadence",
-    "description": "Take up the Genesis tradition's storm-like forward pressure: a sustained rhythm of strikes and steps that denies one opponent any moment to reset, breaking their guard by tempo rather than force.\n\nThis is the protected form of the pressure style and may be named as such. With Strike Discipline every strike in the rhythm is placed rather than thrown, so the cadence does not blow itself out early. It lasts while breath lasts, a few exchanges, and works on one opponent; a disciplined defender who yields ground without breaking turns it into a chase, and a weapon in their hand is met by the rhythm, not removed by it. When it stops you are spent.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Storm Cadence",
+    "components": {
+      "Ability": {
+        "name": "Storm Cadence",
+        "description": "Take up the Genesis tradition's storm-like forward pressure: a sustained rhythm of strikes and steps that denies one opponent any moment to reset, breaking their guard by tempo rather than force.\n\nThis is the protected form of the pressure style and may be named as such. With Strike Discipline every strike in the rhythm is placed rather than thrown, so the cadence does not blow itself out early. It lasts while breath lasts, a few exchanges, and works on one opponent; a disciplined defender who yields ground without breaking turns it into a chase, and a weapon in their hand is met by the rhythm, not removed by it. When it stops you are spent.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Genesis / Orvantis / Zelvaris pressure practice",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Strike Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Genesis / Orvantis / Zelvaris pressure practice",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Strike Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 586
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

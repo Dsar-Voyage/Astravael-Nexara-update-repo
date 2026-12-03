@@ -1,20 +1,29 @@
 {
   "Castro restraint blade": {
-    "name": "Castro restraint blade",
-    "description": "🔵 Rare · A sword designed for the Castro and Valcoro restraint tradition — shorter blade, weighted pommel, and a guard that facilitates controlled holds. Purpose-built for subduing rather than killing. [ Standard | Named-maker | House Castro ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 4
+    "id": "Castro restraint blade",
+    "components": {
+      "ItemDefinition": {
+        "name": "Castro restraint blade",
+        "description": "🔵 Rare · A sword designed for the Castro and Valcoro restraint tradition — shorter blade, weighted pommel, and a guard that facilitates controlled holds. Purpose-built for subduing rather than killing. [ Standard | Named-maker | House Castro ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "Escorting",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Escorting",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 152
       }
-    ]
+    }
   }
 }

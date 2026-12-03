@@ -1,4 +1,4 @@
-# regions: 400 entries (10.23)
+# regions: 400 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -185,8 +185,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Black Water | `The Black Water` | [The Black Water.json](<The Black Water.json>) |
 | The Bleached Ground | `The Bleached Ground` | [The Bleached Ground.json](<The Bleached Ground.json>) |
 | The Bleached Plates | `The Bleached Plates` | [The Bleached Plates.json](<The Bleached Plates.json>) |
-| The Boundary Line | `The Boundary Line` | [The Boundary Line.json](<The Boundary Line.json>) |
-| The Bridged Blocks | `The Bridged Blocks` | [The Bridged Blocks.json](<The Bridged Blocks.json>) |
+| The Boundary Line | `TruYUg0X` | [TruYUg0X.json](<TruYUg0X.json>) |
+| The Bridged Blocks | `IqfJp7bF` | [IqfJp7bF.json](<IqfJp7bF.json>) |
 | The Bright Offing | `The Bright Offing` | [The Bright Offing.json](<The Bright Offing.json>) |
 | The Bright Passage | `The Bright Passage` | [The Bright Passage.json](<The Bright Passage.json>) |
 | The Bright Sand | `The Bright Sand` | [The Bright Sand.json](<The Bright Sand.json>) |
@@ -213,13 +213,13 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Corelight Approach | `The Corelight Approach` | [The Corelight Approach.json](<The Corelight Approach.json>) |
 | The Crossroads Clearing | `The Crossroads Clearing` | [The Crossroads Clearing.json](<The Crossroads Clearing.json>) |
 | The Crusted Vents | `The Crusted Vents` | [The Crusted Vents.json](<The Crusted Vents.json>) |
-| The Curfew Corridors | `The Curfew Corridors` | [The Curfew Corridors.json](<The Curfew Corridors.json>) |
+| The Curfew Corridors | `WXZolOXs` | [WXZolOXs.json](<WXZolOXs.json>) |
 | The Dark Bight | `The Dark Bight` | [The Dark Bight.json](<The Dark Bight.json>) |
 | The Dark Sheets | `The Dark Sheets` | [The Dark Sheets.json](<The Dark Sheets.json>) |
 | The Dark Swells | `The Dark Swells` | [The Dark Swells.json](<The Dark Swells.json>) |
 | The Dark Terraces | `The Dark Terraces` | [The Dark Terraces.json](<The Dark Terraces.json>) |
 | The Dark Turn | `The Dark Turn` | [The Dark Turn.json](<The Dark Turn.json>) |
-| The Darkened Rows | `The Darkened Rows` | [The Darkened Rows.json](<The Darkened Rows.json>) |
+| The Darkened Rows | `fZwFk8Ug` | [fZwFk8Ug.json](<fZwFk8Ug.json>) |
 | The Darkening Run | `The Darkening Run` | [The Darkening Run.json](<The Darkening Run.json>) |
 | The Darkfall | `The Darkfall` | [The Darkfall.json](<The Darkfall.json>) |
 | The Deep Channel | `The Deep Channel` | [The Deep Channel.json](<The Deep Channel.json>) |
@@ -235,7 +235,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Easing Swell | `The Easing Swell` | [The Easing Swell.json](<The Easing Swell.json>) |
 | The Eastern Rim | `The Eastern Rim` | [The Eastern Rim.json](<The Eastern Rim.json>) |
 | The Eastward Face | `The Eastward Face` | [The Eastward Face.json](<The Eastward Face.json>) |
-| The Emberward | `The Emberward` | [The Emberward.json](<The Emberward.json>) |
+| The Emberward | `QhIjIZm1` | [QhIjIZm1.json](<QhIjIZm1.json>) |
 | The Empty Blue | `The Empty Blue` | [The Empty Blue.json](<The Empty Blue.json>) |
 | The Enclosed Dark | `The Enclosed Dark` | [The Enclosed Dark.json](<The Enclosed Dark.json>) |
 | The Faded Blocks | `The Faded Blocks` | [The Faded Blocks.json](<The Faded Blocks.json>) |
@@ -255,7 +255,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Glass Threshold | `The Glass Threshold` | [The Glass Threshold.json](<The Glass Threshold.json>) |
 | The Glittering Chop | `The Glittering Chop` | [The Glittering Chop.json](<The Glittering Chop.json>) |
 | The Grand Approach | `The Grand Approach` | [The Grand Approach.json](<The Grand Approach.json>) |
-| The Gray Rings | `The Gray Rings` | [The Gray Rings.json](<The Gray Rings.json>) |
+| The Gray Rings | `GDYnyTPk` | [GDYnyTPk.json](<GDYnyTPk.json>) |
 | The Green Shallows | `The Green Shallows` | [The Green Shallows.json](<The Green Shallows.json>) |
 | The Green Shore Channel | `The Green Shore Channel` | [The Green Shore Channel.json](<The Green Shore Channel.json>) |
 | The Grey Banks | `The Grey Banks` | [The Grey Banks.json](<The Grey Banks.json>) |
@@ -265,7 +265,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Greyed Swells | `The Greyed Swells` | [The Greyed Swells.json](<The Greyed Swells.json>) |
 | The Grit Drift | `The Grit Drift` | [The Grit Drift.json](<The Grit Drift.json>) |
 | The Guyed Stacks | `The Guyed Stacks` | [The Guyed Stacks.json](<The Guyed Stacks.json>) |
-| The Hearth Rows | `The Hearth Rows` | [The Hearth Rows.json](<The Hearth Rows.json>) |
+| The Hearth Rows | `o6OtkGiE` | [o6OtkGiE.json](<o6OtkGiE.json>) |
 | The Heavy Surf | `The Heavy Surf` | [The Heavy Surf.json](<The Heavy Surf.json>) |
 | The Hollow Crust | `The Hollow Crust` | [The Hollow Crust.json](<The Hollow Crust.json>) |
 | The House Precincts | `The House Precincts` | [The House Precincts.json](<The House Precincts.json>) |
@@ -288,7 +288,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Mixed Flats | `The Mixed Flats` | [The Mixed Flats.json](<The Mixed Flats.json>) |
 | The Narrows | `The Narrows` | [The Narrows.json](<The Narrows.json>) |
 | The Narrows Turn | `The Narrows Turn` | [The Narrows Turn.json](<The Narrows Turn.json>) |
-| The Numbered Streets | `The Numbered Streets` | [The Numbered Streets.json](<The Numbered Streets.json>) |
+| The Numbered Streets | `gTKLrPB1` | [gTKLrPB1.json](<gTKLrPB1.json>) |
 | The Offshore Run | `The Offshore Run` | [The Offshore Run.json](<The Offshore Run.json>) |
 | The Open Desert Floor | `The Open Desert Floor` | [The Open Desert Floor.json](<The Open Desert Floor.json>) |
 | The Open Field | `The Open Field` | [The Open Field.json](<The Open Field.json>) |
@@ -299,18 +299,18 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Outer Blockworks | `The Outer Blockworks` | [The Outer Blockworks.json](<The Outer Blockworks.json>) |
 | The Outer Scatter | `The Outer Scatter` | [The Outer Scatter.json](<The Outer Scatter.json>) |
 | The Outer Shell | `The Outer Shell` | [The Outer Shell.json](<The Outer Shell.json>) |
-| The Outer Yards | `The Outer Yards` | [The Outer Yards.json](<The Outer Yards.json>) |
+| The Outer Yards | `Ld26zdum` | [Ld26zdum.json](<Ld26zdum.json>) |
 | The Painted Blue | `The Painted Blue` | [The Painted Blue.json](<The Painted Blue.json>) |
 | The Pale Root Floor | `The Pale Root Floor` | [The Pale Root Floor.json](<The Pale Root Floor.json>) |
 | The Pale Shore Water | `The Pale Shore Water` | [The Pale Shore Water.json](<The Pale Shore Water.json>) |
 | The Pale Yards | `The Pale Yards` | [The Pale Yards.json](<The Pale Yards.json>) |
 | The Paling Water | `The Paling Water` | [The Paling Water.json](<The Paling Water.json>) |
-| The Patrol Runs | `The Patrol Runs` | [The Patrol Runs.json](<The Patrol Runs.json>) |
+| The Patrol Runs | `YmIb4UOm` | [YmIb4UOm.json](<YmIb4UOm.json>) |
 | The Paved Corridor | `The Paved Corridor` | [The Paved Corridor.json](<The Paved Corridor.json>) |
 | The Pinnacle | `The Pinnacle` | [The Pinnacle.json](<The Pinnacle.json>) |
 | The Pocket Sea | `The Pocket Sea` | [The Pocket Sea.json](<The Pocket Sea.json>) |
 | The Quiet Blue | `The Quiet Blue` | [The Quiet Blue.json](<The Quiet Blue.json>) |
-| The Recovery Baths | `The Recovery Baths` | [The Recovery Baths.json](<The Recovery Baths.json>) |
+| The Recovery Baths | `kY2UoIFG` | [kY2UoIFG.json](<kY2UoIFG.json>) |
 | The Redgrit Stretch | `The Redgrit Stretch` | [The Redgrit Stretch.json](<The Redgrit Stretch.json>) |
 | The Residential Tier | `The Residential Tier` | [The Residential Tier.json](<The Residential Tier.json>) |
 | The Ribbed Lanes | `The Ribbed Lanes` | [The Ribbed Lanes.json](<The Ribbed Lanes.json>) |

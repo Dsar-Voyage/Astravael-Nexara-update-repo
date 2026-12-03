@@ -1,25 +1,20 @@
 {
   "Veltrax Redcourt District": {
-    "name": "Veltrax Redcourt District",
-    "region": "Forgeworks Ground",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "House Veltrax's martial district on the west bank, angular and red-toned and forward-driving, with training lanes built long and direct and courtyards built to encourage public challenge. Challenges are taken in the open and escort contracts are negotiated on the premises. It is loud by design, and it wants an audience. It stands near but deliberately not directly beside Rux's school across the water, reached by ferry and by bridge, and the crossing itself is socially loaded in both directions. Nothing here is curved or decorative: red-toned stone, hard floors, straight lanes, and galleries built so that work can be watched from above. It is not lawless. The district is formal, proud and competitive, with procedure around every challenge and a written record of every result posted where clients can read it. Days run to aggressive open training, challenges answered in front of whoever is standing there, and escort contracts drafted and priced on the premises. House Veltrax operates all of it. Contracts tie back through the Grand Waypoint across the river, and injuries beyond what the district treats itself go up to Bankside Care Hall, where they are logged beside the other school's.\n\nWork on offer here: Helvyra — The Escort Proof (ask Sava Veltrax).",
-    "hiddenInfo": "Daxor Veltrax is working a forensic question that pairs exactly with Meya Orlin's unexplained injury pattern across the river, and the raw material is sitting in this district's own Recovery Room log. Neither bank has formally compared notes, because doing so would mean admitting the wounds did not come from either school. The House Veltrax Office is drafting escort commissions, and at least one of them is a provocation wearing a contract's clothes: the client wants a route walked, visibly, past people who will read it correctly. Contracts here tie back through the Grand Waypoint, so a Veltrax escalation becomes a Corsair scheduling problem within a day. The Pressure Hall is where students are trained to fail and keep going, and it is also where a proportion of them privately decide they want out of the house entirely, which is a harder thing to do in a district built to be watched. Arvessa, Kaelen, Mireth and Sava all hold positions that a defection would embarrass.",
-    "areas": {
-      "Veltrax Redcourt": {
-        "description": "The district's namesake court, red-toned stone stepped down to a hard floor and built so a crowd can see everything from every side. It is the address that gives the whole quarter its reputation. Empty it looks theatrical; full it is simply the most direct place in Helvyra to establish who is better. The stone is worked in flat planes and hard angles, and the floor takes a beating and shows it. The court is lit for visibility rather than atmosphere, and sound comes back off the steps, so a bout sounds larger from the seats than it does from the floor. Nothing in it is comfortable, which is part of the argument the district makes about itself.",
-        "paths": [
-          "House Veltrax Office",
-          "Instructor Gallery",
-          "Public Challenge Floor",
-          "Red Practice Lanes",
-          "Trophy Wall"
-        ],
+    "id": "Veltrax Redcourt District",
+    "components": {
+      "Location": {
+        "name": "Veltrax Redcourt District",
+        "region": "Forgeworks Ground",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "House Veltrax's martial district on the west bank, angular and red-toned and forward-driving, with training lanes built long and direct and courtyards built to encourage public challenge. Challenges are taken in the open and escort contracts are negotiated on the premises. It is loud by design, and it wants an audience. It stands near but deliberately not directly beside Rux's school across the water, reached by ferry and by bridge, and the crossing itself is socially loaded in both directions. Nothing here is curved or decorative: red-toned stone, hard floors, straight lanes, and galleries built so that work can be watched from above. It is not lawless. The district is formal, proud and competitive, with procedure around every challenge and a written record of every result posted where clients can read it. Days run to aggressive open training, challenges answered in front of whoever is standing there, and escort contracts drafted and priced on the premises. House Veltrax operates all of it. Contracts tie back through the Grand Waypoint across the river, and injuries beyond what the district treats itself go up to Bankside Care Hall, where they are logged beside the other school's.\n\nWork on offer here: Helvyra — The Escort Proof (ask Sava Veltrax).",
+        "hiddenInfo": "Daxor Veltrax is working through a forensic question that pairs exactly with Meya Orlin's unexplained injury pattern across the river, and the raw material for it is sitting in this district's own Recovery Room log. Neither bank has formally compared notes, because doing so would mean admitting that the wounds did not come from either school. Meanwhile, the House Veltrax Office is drafting escort commissions, and at least one of them is a provocation wearing a contract's clothes: the client wants a route walked, visibly, past people who will read the demonstration correctly. Because escort contracts here tie back through the Grand Waypoint, a Veltrax escalation becomes a Corsair scheduling problem within a day. The Pressure Hall is where students are trained to fail and keep going, and it is also where a proportion of them privately decide they want out of the house entirely—a much harder choice to act on in a district built to be watched. Arvessa, Kaelen, Mireth, and Sava all hold positions that a defection would embarrass.",
+        "x": 8,
+        "y": 8,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0cdeac76-0e2d-47a0-b125-d33e80ba6271.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ec52d965-dc10-460b-af71-f2b78bb09501.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,203 +23,24 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Veltrax Redcourt": true,
+          "Public Challenge Floor": true,
+          "Red Practice Lanes": true,
+          "Instructor Gallery": true,
+          "Student Sparring Yard": true,
+          "Blade Maintenance Room": true,
+          "House Veltrax Office": true,
+          "Recovery Room": true,
+          "Trophy Wall": true,
+          "The Pressure Hall": true
         }
       },
-      "Public Challenge Floor": {
-        "description": "An open floor where challenges are issued and answered in front of whoever happens to be standing there. Terms are stated aloud and refusals are permitted, and remembered. Veltrax argues that daylight keeps the practice honest; the argument from across the river is that daylight is what makes people accept. It is open on the district side, so a challenge issued here is heard by whoever is passing as well as by whoever came deliberately. Terms are recorded by a house clerk before anything begins and both parties are made to restate them. The floor is plain, hard, and marked only at its boundary.",
-        "paths": [
-          "Blade Maintenance Room",
-          "Trophy Wall",
-          "Veltrax Redcourt"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/818ba22f-f6c6-4a12-a72b-d51fbff0b62d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Red Practice Lanes": {
-        "description": "Long straight lanes for drilling advance and pressure, marked in house red, with nothing curved or decorative anywhere in them. Students run the lanes until the movement is automatic. The sound of a full session carries across the water, which is not an accident of the acoustics. The lanes run the length of the training house in parallel, lit from above and floored to take repeated impact, with the house red laid into the marking rather than painted over it. Instructors call the rhythm and nobody counts aloud. Students finish a session soaked and say so loudly, which is also part of the training.",
-        "paths": [
-          "Instructor Gallery",
-          "Student Sparring Yard",
-          "The Pressure Hall",
-          "Veltrax Redcourt"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cce54061-cef8-4e16-8538-0693f452be99.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Instructor Gallery": {
-        "description": "A raised gallery from which instructors watch the lanes and the court together, calling corrections down without stopping the work. Assignments and gradings are decided here in full view of the students being graded. Standing in the gallery is itself a rank, and everyone below knows exactly who is standing. The gallery runs along one side at height, railed and open, with a bench, a record station and a clear line down every lane at once. Instructors stay up there for entire sessions and come down rarely. A correction called from the rail is heard by the whole floor, which is the method rather than an accident.",
-        "paths": [
-          "House Veltrax Office",
-          "Red Practice Lanes",
-          "The Pressure Hall",
-          "Veltrax Redcourt"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1b28956-7cea-4876-9c5f-c5b397e98489.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Student Sparring Yard": {
-        "description": "An enclosed yard where students spar outside formal challenge: rougher, less watched, and more honest about what a student cannot yet do. Kit is scuffed, tempers are shorter, and instructors intervene later than they would in the lanes. Most of the district's real friendships begin in this yard. The yard is walled on three sides, open to the sky and floored in hardstanding repaired more often than resurfaced. Gear is borrowed, mismatched and mended. Bouts start without ceremony, stop when somebody says so, and are refought immediately, and the noise is nothing like the court's. Instructors watch from the wall and let a bad habit run one exchange longer than they ever would out in the lanes.",
-        "paths": [
-          "Blade Maintenance Room",
-          "Recovery Room",
-          "Red Practice Lanes"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8348ba2e-d817-4e37-ac88-3ef526f287d1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Blade Maintenance Room": {
-        "description": "Benches, edge gear and modification stands where blades are kept to standard, much of the equipment ordered from the Yalven Forgeworks up the bank. A weapon is inspected and logged before any formal challenge. Gear that fails inspection is pulled, and whose it was becomes a small public fact within the hour. It is a working shop rather than a display room, with benches down both walls, test frames and racked stock waiting for adjustment. Work the district cannot do goes up the bank and comes back with its adjustment record attached. The inspection log by the door is the most consulted document in the quarter.",
-        "paths": [
-          "Public Challenge Floor",
-          "Recovery Room",
-          "Student Sparring Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/512a0750-d052-422f-898d-81cdc0bd08bf.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "House Veltrax Office": {
-        "description": "The house's business room, where escort contracts are drafted, clients received and rates argued down. The contract file is the district's real spine and ties through to the Grand Waypoint across the river. Some commissions are escort work; some are escort work in the way a provocation is a scheduling matter. The office is formal and red-toned and built to receive clients rather than students, with a table for terms, a wall of completed contracts and nothing on display that is not a result. Rates are argued down and then written up exactly, and a client who reaches this room has been assessed by three people on the way in.",
-        "paths": [
-          "Instructor Gallery",
-          "Veltrax Redcourt"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/104269b1-ffb2-4a52-a9d1-e297e7a67817.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Recovery Room": {
-        "description": "A treatment room for what the lanes and the court produce, staffed to handle everything short of what needs Bankside. Ice, binding, and a physician's standing argument with the instructors about training volume. The injuries logged here are the raw material for a forensic question nobody has answered yet. The room is small, clean and well equipped for its purpose, with treatment benches, a cold store and bindings restocked daily because they are used daily. Students arrive on their own feet or are walked in, and the physician will send one across the water without discussion when the log says so.",
-        "paths": [
-          "Blade Maintenance Room",
-          "Student Sparring Yard",
-          "The Pressure Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbed19a1-f169-4273-9a0b-00c01c37ee21.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Trophy Wall": {
-        "description": "A wall of results: challenge outcomes, gradings and completed contracts, displayed with the frankness of a business advertising its record. Losses are posted too, which the district treats as proof the wins are real. Students check their own line on it considerably more often than any of them will admit. It is a long wall of posted results in the district's own plain lettering, updated after every challenge and every completed contract, set where clients walk past it rather than where students do. Old entries are never removed. Prospective clients read it as a price list and students read it as a ranking.",
-        "paths": [
-          "Public Challenge Floor",
-          "Veltrax Redcourt"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5035ac38-6d66-4f76-85a2-4478a5af3e4d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Pressure Hall": {
-        "description": "A closed hall for the school's hardest work, where students are trained under sustained assault to fail and keep going. Deliberately unpleasant, and deliberately not public. Coming out of it is when a Redcourt student stops being a beginner, and it is also when a few of them decide they want out. The hall is low and lit hard, with no gallery, no seating and no way for anyone outside to see in. Sessions run until the instructors stop them. Nothing about the room is comfortable or meant to be, and students coming out are met at the door and walked either to the recovery room or back to the yard.",
-        "paths": [
-          "Instructor Gallery",
-          "Recovery Room",
-          "Red Practice Lanes"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee47989c-de74-4542-a8c2-20da445b4ee3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 14
       }
-    },
-    "x": 8,
-    "y": 8,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/03de7901-db5c-4cb9-9cef-701f0942d09f.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

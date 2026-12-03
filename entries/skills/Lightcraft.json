@@ -1,9 +1,18 @@
 {
   "Lightcraft": {
-    "name": "Lightcraft",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: controlling learned external illumination or signal workings without acquiring them from the skill label. Not: heat and cold workings, which is Thermal Magic. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Lightcraft",
+    "components": {
+      "Skill": {
+        "name": "Lightcraft",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: controlling learned external illumination or signal workings without acquiring them from the skill label. Not: heat and cold workings, which is Thermal Magic. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 170
+      }
+    }
   }
 }

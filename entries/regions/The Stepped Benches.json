@@ -1,28 +1,36 @@
 {
   "The Stepped Benches": {
-    "x": 15,
-    "y": -11,
-    "name": "The Stepped Benches",
-    "basicInfo": "[Transit · Moderate] Stepped benches of old lava climb gently southward here, each ending in a low face and starting again beyond it. Ash sits on the treads and slides off the risers. The rock is grey on top and black where it has broken. Tread surfaces run wide, level and gritty, and the faces between them are low enough to step up without a hand. Wind travels along the benches rather than across them and keeps the ash moving in one direction. Part of Ignivex.\n\nThe Stepped Benches is service ground for Ignivex, crossed daily and rarely mentioned. Dravon raids have hit ground like this before.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Stepped Benches",
+    "components": {
+      "Region": {
+        "x": 15,
+        "y": -11,
+        "name": "The Stepped Benches",
+        "basicInfo": "[Transit · Moderate] Stepped benches of old lava climb gently southward here, each ending in a low face and starting again beyond it. Ash sits on the treads and slides off the risers. The rock is grey on top and black where it has broken. Tread surfaces run wide, level and gritty, and the faces between them are low enough to step up without a hand. Wind travels along the benches rather than across them and keeps the ash moving in one direction. Part of Ignivex.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a9d1313f-3c47-4797-a627-973ee326ce2b.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/917a50c7-38b9-4c2a-b895-b73e336371a7.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 4,
+          "max": 54
+        },
+        "factions": [],
+        "hiddenInfo": "The Stepped Benches is service ground for Ignivex, crossed daily and rarely mentioned. Dravon raids have hit ground like this before.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 173
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 4,
-      "max": 54
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

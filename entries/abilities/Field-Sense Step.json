@@ -1,25 +1,34 @@
 {
   "Field-Sense Step": {
-    "name": "Field-Sense Step",
-    "description": "Read a shift in the ambient field as a body moves, and step before the blow lands. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Elyri responsive flow",
-        "amount": 1
+    "id": "Field-Sense Step",
+    "components": {
+      "Ability": {
+        "name": "Field-Sense Step",
+        "description": "Read a shift in the ambient field as a body moves, and step before the blow lands. Starting trained action only. Resolve against the actual scene and relevant skills; no bonus stacking, new power, item or automatic success.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Elyri responsive flow",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 834
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

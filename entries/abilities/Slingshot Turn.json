@@ -1,39 +1,48 @@
 {
   "Slingshot Turn": {
-    "name": "Slingshot Turn",
-    "description": "Treat your own flying body as the orbiting mass around a fixed anchor, a pillar, a mast, a hovering companion, to whip through a turn or reversal far tighter than wing and muscle alone allow.\n\nThe anchor must be solid and within a short reach of flight; misjudging it throws you off line rather than around it. The turn is a single arc, not sustained circling, and it delivers you at the speed you brought, with all of that impact if you meet something. Repeated turns in quick succession bring vertigo, nausea and the strain of the expression working on your own mass.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Slingshot Turn",
+    "components": {
+      "Ability": {
+        "name": "Slingshot Turn",
+        "description": "Treat your own flying body as the orbiting mass around a fixed anchor, a pillar, a mast, a hovering companion, to whip through a turn or reversal far tighter than wing and muscle alone allow.\n\nThe anchor must be solid and within a short reach of flight; misjudging it throws you off line rather than around it. The turn is a single arc, not sustained circling, and it delivers you at the speed you brought, with all of that impact if you meet something. Repeated turns in quick succession bring vertigo, nausea and the strain of the expression working on your own mass.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Orbital momentum",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Battlefield Composure",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Orbital momentum",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Battlefield Composure",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 296
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

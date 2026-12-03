@@ -1,22 +1,31 @@
 {
   "Studied: Metalworking": {
-    "name": "Studied: Metalworking",
-    "description": "Prior study of shaping metal through heating, hammering, bending, and casting — from raw stock to finished components.\n\nUseful for tool making, weapon repair, structural fabrication, and creating metal parts and fittings. Grants Metalworking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Metalworking before the story begins — prior training in shaping metal through heating, hammering, bending, and casting — from raw stock to finished components. The +15 Metalworking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Metalworking",
-        "modifier": 15
+    "id": "Studied: Metalworking",
+    "components": {
+      "Trait": {
+        "name": "Studied: Metalworking",
+        "description": "Prior study of shaping metal through heating, hammering, bending, and casting — from raw stock to finished components.\n\nUseful for tool making, weapon repair, structural fabrication, and creating metal parts and fittings. Grants Metalworking +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Metalworking before the story begins — prior training in shaping metal through heating, hammering, bending, and casting — from raw stock to finished components. The +15 Metalworking bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Metalworking",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1253
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

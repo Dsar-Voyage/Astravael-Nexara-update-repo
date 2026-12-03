@@ -1,26 +1,20 @@
 {
   "The Hollow Ring": {
-    "name": "The Hollow Ring",
-    "region": "The Grand Approach",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Hollow Ring is a secretive illegal combat and training district built for fighters and spectators who want results official institutions will not permit. It does not replace Korrvane tournament culture, the Academy or the Open Circuit; it offers money, secrecy, forbidden conditions, unlicensed technique and a faster route to a reputation, or to destroying someone else's. Its locations are not advertised and admission runs through people already inside who are willing to vouch. The district occupies inherited structure rather than anything built for it: heavy old halls with star-metal ribbing overhead, security corridors from a former administration used exactly as they were intended, and later partition work thrown up in whatever material was to hand. Almost everything is dark, and the light is concentrated hard onto the floors where money is being made, so the district reads as black and white with a red spill from the betting boards. Nothing here follows the Corelight except by inversion; matches are timed to the maintenance windows, when crews are occupied and the city above is at its least attentive. Entry, gear, treatment and information are all paid for, and the most expensive thing on offer is leaving.",
-    "hiddenInfo": "The Ring runs on debt and on reputation, and it manufactures both. The Debt Fight Queue is full of people fighting because they owe the wrong person, and the Match-Fixing Office turns those obligations into outcomes that are sold before the fight begins. Fixing here does not stay here: results have already distorted at least one official competition, and a house reputation was damaged this season by cheating arranged three levels away from anyone who could be named. The Recruitment Balcony is where criminal organisations, private security firms and major-house intermediaries do their scouting, which is how an Academy prodigy ends up fighting under a second name. Hidden Viewing Rooms hold spectators who cannot be recognised, including at least one public protector. And the Clean Exit Program is real but rationed: fighters can leave, if they are valuable enough and willing to pay what leaving costs.",
-    "areas": {
-      "Main Illegal Ring": {
-        "description": "The primary combat floor, a sunken ring under harsh lighting with standing room packed to the walls and no medical requirement before a match. Rules are announced fight by fight. The noise at the decisive moment carries further through the structure than the organisers would like. The floor sits below the standing level in what was plainly built as something else, and the surfacing has been replaced often enough that the patches are a record of the district's worst nights. Heat and noise build with the crowd and there is no ventilation worth the name. Admission is charged at the door and paid in advance. The announcement of conditions is made from the floor itself, and a fighter hearing a rule they did not expect has the length of that announcement to decide.",
-        "paths": [
-          "Aerial Cage Volume",
-          "Betting Gallery",
-          "Emergency Escape Route",
-          "Fighter Holding Rooms",
-          "Hidden Viewing Rooms",
-          "Recruitment Balcony"
-        ],
+    "id": "The Hollow Ring",
+    "components": {
+      "Location": {
+        "name": "The Hollow Ring",
+        "region": "The Grand Approach",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Hollow Ring is a secretive, illegal combat and training district built for fighters and spectators seeking results that official institutions will not permit. Rather than replacing Korrvane tournament culture, the Academy, or the Open Circuit, it offers money, secrecy, forbidden match conditions, unlicensed technique, and a faster route to building a reputation—or destroying someone else's. Its locations are never advertised, and admission runs strictly through insiders willing to vouch for a newcomer. The district occupies inherited structure rather than purpose-built arenas: heavy old halls with star-metal ribbing overhead, security corridors from a former administration still used exactly as intended, and later partitions thrown up from whatever material was at hand. Almost the entire space lies in shadow, with hard light concentrated directly onto the combat floors where money is being made, so the district reads in stark black and white beneath a red spill from the betting boards. Nothing here follows the Corelight except by inversion; matches are timed to the maintenance windows, when crews are occupied and the city above is at its least attentive. Entry, gear, medical treatment, and information are all paid for, and the most expensive thing on offer is leaving.",
+        "hiddenInfo": "The Ring runs on debt and on reputation, and it manufactures both. The Debt Fight Queue is full of people fighting because they owe the wrong person, and the Match-Fixing Office turns those obligations into outcomes that are sold before the fight begins. Fixing here does not stay here: results have already distorted at least one official competition, and a house reputation was damaged this season by cheating arranged three levels away from anyone who could be named. The Recruitment Balcony is where criminal organizations, private security firms, and major-house intermediaries do their scouting, which is how an Academy prodigy ends up fighting under a second name. Hidden Viewing Rooms hold spectators who cannot be recognized, including at least one public protector. And the Clean Exit Program is real but rationed: fighters can leave, if they are valuable enough and willing to pay what leaving costs.",
+        "x": 143,
+        "y": -18,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8811f47-d44e-4c0b-8d23-d51e24361914.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9872f6b8-b8e8-4265-9523-76857ad82a43.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -29,301 +23,29 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Main Illegal Ring": true,
+          "Aerial Cage Volume": true,
+          "Fighter Holding Rooms": true,
+          "Unlicensed Recovery Clinic": true,
+          "Betting Gallery": true,
+          "Private Challenge Chamber": true,
+          "Recruitment Balcony": true,
+          "Equipment Lockers": true,
+          "Hidden Viewing Rooms": true,
+          "Match-Fixing Office": true,
+          "Emergency Escape Route": true,
+          "Ruin Board": true,
+          "Second Name Desk": true,
+          "Debt Fight Queue": true,
+          "Clean Exit Program": true
         }
       },
-      "Aerial Cage Volume": {
-        "description": "A restricted vertical match space enclosed in field barriers, where flight combat continues past every limit the Academy imposes. Falls are part of the format. Fighters who make their name here are rarely permitted to compete legally afterwards. The volume is a tall shaft of inherited structure with the barriers generated across its open faces and the audience on galleries at several levels. The equipment producing the barriers is maintained by one technician and everybody knows it. Air moves badly at the top. Because falls are expected rather than prevented, the floor of the shaft is prepared for them, and the preparation is the single most honest piece of engineering in the district.",
-        "paths": [
-          "Equipment Lockers",
-          "Main Illegal Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d66395a9-b244-4a39-bc45-4daae6b7350b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Fighter Holding Rooms": {
-        "description": "Preparation cells where fighters wait alone with a medic, a handler and whoever has come to apply pressure. Contracts get amended in these rooms. What is agreed between the door and the floor decides more matches than technique does. The cells are small, bare and lined in old panel, with a bench, a water point and a door that is watched from outside. Sound from the floor comes through the wall as a rhythm rather than as words. Medics do what they can in the time allowed and are paid by the organisers rather than by the fighter. The handler's job is to have the fighter on the floor at the called time, and every other consideration in the room is subordinate to that.",
-        "paths": [
-          "Debt Fight Queue",
-          "Equipment Lockers",
-          "Main Illegal Ring",
-          "Second Name Desk",
-          "Unlicensed Recovery Clinic"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d3235ac-2b96-4d58-a580-1bbe58958b7f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Unlicensed Recovery Clinic": {
-        "description": "A treatment room that keeps fighters functional without asking how the injuries happened or recording that they did. Equipment is scavenged and the practitioners are genuinely skilled. Its standing referral to Myralis outreach is used more often than the Ring's operators know. The room is clean in a way the rest of the district is not, with the working surfaces scrubbed and the scavenged equipment kept in better order than its origins suggest. Treatment is charged and deducted from a fighter's purse before they see it. Practitioners work fast because the queue between matches does not wait. The referral is given quietly, in a form a patient can use somewhere else, and nothing about it appears in the room afterwards.",
-        "paths": [
-          "Emergency Escape Route",
-          "Fighter Holding Rooms",
-          "Ruin Board"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f17adcb8-923f-4087-990c-50939728ab7b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Betting Gallery": {
-        "description": "Tiered viewing with public odds boards, private books and credit extended far too easily to people already losing. Odds move on information, not performance. A sudden shift in the gallery is the clearest signal in the district that a match has been arranged. The gallery is stepped, crowded and lit by the boards themselves, which throw a red wash across the faces watching them. Public books take stakes at the rail and private books work the upper steps. Credit is offered readily and settled without flexibility. The board operators have a practised gesture for suspending a market, and the sound the gallery makes when they use it is recognisable from the far side of the district.",
-        "paths": [
-          "Debt Fight Queue",
-          "Main Illegal Ring",
-          "Match-Fixing Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f9a2ac7d-1580-4600-a9c9-23ebef2302d8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Private Challenge Chamber": {
-        "description": "A closed room for personal grudges and discreet matches with no audience beyond the parties and their seconds. Terms are set in advance and honoured. It is the one part of the Ring that operates closer to formal challenge tradition than to spectacle. The chamber is plain, evenly lit and sized for the match rather than for a crowd, with a marked floor and nothing on the walls. Use is booked and paid for, and the fee is high because the room's value is that nothing about it is sold to anyone. Seconds hold the terms and hold each party to them. The district's operators do not take a position on what is settled in here, which is precisely why it is used.",
-        "paths": [
-          "Equipment Lockers",
-          "Recruitment Balcony"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/50e0428d-6102-413d-9cdd-b20754a18a40.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Recruitment Balcony": {
-        "description": "An overlooking gallery where criminal organisations, private security firms and major-house intermediaries watch for usable talent. Offers are made before a fighter has left the floor. Nobody on this balcony introduces themselves by the name they use in daylight. The balcony runs above the standing room with its own stair and is furnished for people who intend to stay for several matches. Drinks are served and nothing is charged, because the cost of the balcony is carried by the people who benefit from it. Watchers take notes in forms that mean nothing to anyone else. An approach made from here is made through an intermediary, and the fighter frequently never learns who was actually asking.",
-        "paths": [
-          "Main Illegal Ring",
-          "Match-Fixing Office",
-          "Private Challenge Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b00269b6-e9f7-4a07-88cb-bf535c14c3dd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Equipment Lockers": {
-        "description": "Storage for legal and prohibited gear, sorted by who is permitted to know it exists. Some of it would end an Academy career on sight. The locker attendant's real function is deciding which fighter gets which enhancement on a given night. The room is racked floor to ceiling with cases and cages, catalogued in a system the attendant carries in their head. The front racks hold ordinary training gear and the back ones do not. Gear is signed out against a fighter's purse and returned before they leave the district. Fighters ask for particular equipment and are given what the attendant decides, and the argument that follows is always lost by the fighter.",
-        "paths": [
-          "Aerial Cage Volume",
-          "Fighter Holding Rooms",
-          "Private Challenge Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ad35c9f-cf13-444b-8c74-891620968c68.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Hidden Viewing Rooms": {
-        "description": "Screened boxes for wealthy spectators and political figures who require anonymity, with separate access and no line of sight from the floor. Service is silent. What the boxes pay for is the certainty that nobody below will ever be able to name them. The boxes are set into the old structure above the ring, reached by a corridor that does not connect to the public approach, each one closed and screened so that the occupants cannot see one another either. Attendants enter only when called. The fee is the largest single source of income the district has. The screening is checked before every event by the same person who checks the barriers, which tells anyone paying attention what the operators consider critical.",
-        "paths": [
-          "Main Illegal Ring",
-          "Match-Fixing Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a62f02dd-56dc-4db8-8334-a690c65d55c4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Match-Fixing Office": {
-        "description": "Where outcomes are arranged through bribes, threats and manufactured narratives, and reputations are built or destroyed to order. The ledgers are kept in a code that changes monthly. It is the most profitable room in the district and the most dangerous to enter uninvited. The office is small, well furnished and set behind two doors, and it is the only room in the Ring with a proper desk. Arrangements are discussed in terms that would be unremarkable in a legitimate business. Payment moves before the match and settlement afterwards. Nothing arranged here stays inside the district, and the people who work the room are entirely aware of how far the results travel.",
-        "paths": [
-          "Betting Gallery",
-          "Hidden Viewing Rooms",
-          "Recruitment Balcony"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4ecbd694-cb6e-42aa-89c3-6febb13ad592.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Escape Route": {
-        "description": "A cleared exit path used during raids, betrayals and matches that exceed their agreed limits, kept unobstructed as a condition of the Ring's continued operation. Routes tie into the Deepways at more than one point. Everyone employed here is drilled on it. The route runs through service width corridors and down into inherited structure, marked by fittings that read as ordinary maintenance signage to anyone who does not know better. It is checked before every event and anything left standing in it is removed without discussion. Fighters are shown it once. The condition is enforced by the operators against their own staff more harshly than any other rule in the district.",
-        "paths": [
-          "Clean Exit Program",
-          "Main Illegal Ring",
-          "Unlicensed Recovery Clinic"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71fd814e-540e-4679-89e3-ae81f5a78b2a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ruin Board": {
-        "description": "A wall recording fighters whose public careers collapsed after Ring involvement, maintained as both a memorial and a warning. Names are added without ceremony. Some fighters visit it before their first match and go through with it anyway. The board is a stretch of old wall near the approach to the holding rooms, lit by a single fitting, the names cut or written directly onto the surface in whatever hand was available at the time. Nothing is dated and nothing is explained. Names are never removed, including the ones belonging to people who are still alive and working elsewhere. Fighters stopping in front of it are left alone, which is the closest thing to courtesy the district maintains.",
-        "paths": [
-          "Debt Fight Queue",
-          "Second Name Desk",
-          "Unlicensed Recovery Clinic"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41ba3226-3cbd-4dd0-99e0-a367816d7e72.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Second Name Desk": {
-        "description": "Where fighters obtain aliases, concealed identities and the paperwork to keep a legal career separate from an illegal one. The work is good enough to survive casual checking. Every prodigy fighting here has stood at this desk first. The desk is set in a side room with a screen, a working unit and a chair on the applicant's side, and the whole transaction takes less time than a fighter expects. Names are chosen by the fighter and vetted by the desk against names already in use. The fee is charged once and the maintenance of the identity is charged again. The desk keeps a record of which legal name sits behind which second name, and that record is the most valuable object in the district.",
-        "paths": [
-          "Clean Exit Program",
-          "Fighter Holding Rooms",
-          "Ruin Board"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b0748ac2-7bf4-48fb-804a-e3bd0ec1208d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Debt Fight Queue": {
-        "description": "A waiting area for people fighting because they owe someone who prefers repayment in matches. The queue is orderly and quiet. Nobody in it chose the opponent, the conditions or the night, and the holders of those debts are not present. The area is a corridor with a bench along one wall and a handler at the end of it calling names off a list. People wait in ordinary clothes with their gear in a bag. Some have fought here many times and some have never fought anywhere. Conversation is sparse and practical, mostly about how many matches a particular obligation is understood to be worth, a figure that several people in the queue have discovered is not fixed.",
-        "paths": [
-          "Betting Gallery",
-          "Fighter Holding Rooms",
-          "Ruin Board"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c11003f9-f05f-47e8-9552-38fe21565d1f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Clean Exit Program": {
-        "description": "A rare arrangement that helps a valuable fighter leave the Ring with their identity and health intact, at a cost set by the people they are leaving. Terms are enforced rather than negotiated. It works, and it is offered to almost no one. The arrangement is handled in an office no different from the ones where fights are bought, by the same people, in the same tone. Terms cover what is paid, what is surrendered and what the fighter agrees never to be able to say. Compliance is verified afterwards for as long as the operators consider necessary. The programme's existence is what makes the rest of the district survivable to think about, which is a service the operators understand they are providing.",
-        "paths": [
-          "Emergency Escape Route",
-          "Second Name Desk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ff2caba2-342c-47d1-a79a-f13b11bb7f94.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 83
       }
-    },
-    "x": 143,
-    "y": -18,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1656139a-a1a8-4421-b29f-381b02566dab.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

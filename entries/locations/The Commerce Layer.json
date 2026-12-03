@@ -1,23 +1,20 @@
 {
   "The Commerce Layer": {
-    "name": "The Commerce Layer",
-    "region": "The Arena Bowl",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The Commerce Layer runs through Korrvane's middle elevation as a dense band of trade and social life. Shops stack vertically, vendors clamp their stalls to platform edges, and goods move through both foot traffic and flight lanes at once. It is where the city shops, drinks, prepares for brackets, trades with Corsairs and argues about matches long after they end. Layered stone-and-storm-metal terraces carry the shopfronts, suspended bridges cross between them, and the whole band is strung with banners, awnings and delivery lines that move continuously in the wind. Couriers work the layer hard, dropping to counter height and lifting away without landing, while lifts and ramps bring up everyone arriving from the Lower Grounds with cargo or without flight. The rhythm follows the bracket: supply stalls swell before a major week, food routes fill when the Arena empties, and the bars stay loud until the arguments have been settled or abandoned. Away from that rhythm it is simply where people buy training clothes, replace a broken tool, eat between shifts and complain about the price of everything. Deliveries are refused politely when a manifest looks wrong, and everyone along the rail hears about it before the day is out.",
-    "hiddenInfo": "Information is the layer's most valuable commodity and the least regulated. The Public Rumor Rail moves news faster than official notices, which makes it useful to commentators, vendors and anyone who needs a story circulating before the judges rule. The Gray Area is Caelthorn's bar: the drinks are excellent, the prices fair, and the staff know more than they should, which is precisely the service being sold. Across the layer The Ascent carries the opposite crowd, Zelvaris fighters and technical regulars locked in a running argument over whether Caelthorn should remain tournament-eligible at all. Betting rumors, blackmail leverage and bracket-week price manipulation all pass through here before they reach anywhere that keeps records. The Corsair post rotates cargo that nobody inventories publicly, and the Bracket Supply Market's expansion before a major bracket is a reliable early indicator of how large the crowd expects the event to be. Luxaryn's grip on the food route is relational rather than legal, and it holds because breaking it would cost more relationships than it would gain.",
-    "areas": {
-      "The Ascent": {
-        "description": "A heavy, worn bar favored by Zelvaris fighters and serious combat regulars, built into a rising stack of platform decks. Technical arguments run constantly and loudly, most of them about form and measurement. The furniture is bolted down, the stairs between decks are narrow enough to bottleneck an argument, and the walls carry old impact marks that the owners have never bothered to finish over. Analysis slates are propped on tables between drinks, a disputed sequence gets replayed with hand signals across the room, and anyone who cannot support a claim with something measured is told so immediately. The primary unresolved debate is whether Caelthorn should remain tournament-eligible, and it has been unresolved for years.",
-        "paths": [
-          "Platform Vendor Rows",
-          "The Gray Area",
-          "Public Rumor Rail"
-        ],
+    "id": "The Commerce Layer",
+    "components": {
+      "Location": {
+        "name": "The Commerce Layer",
+        "region": "The Arena Bowl",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The Commerce Layer runs through Korrvane's middle elevation as a dense, loud band of trade and social life. Shops stack vertically along layered stone-and-storm-metal terraces, vendors clamp their stalls directly to platform edges, and goods move through both foot traffic and open flight lanes at once. Suspended bridges cross between the terraces, while the whole vertical stretch is strung with banners, awnings, and delivery lines that move continuously in the high wind. Couriers work the layer hard, dropping to counter height and lifting away without landing, while lifts and ramps bring up everyone arriving from the Lower Grounds with heavy cargo or without personal flight. It is where the city shops, drinks, prepares for brackets, trades with Corsairs, and argues about matches long after they end. The commercial rhythm follows the tournament bracket: supply stalls swell before a major week, food routes fill as soon as the Arena empties, and the bars stay loud until the arguments have been settled or abandoned. Away from that rhythm, it is simply where residents buy training clothes, replace a broken tool, eat between shifts, and complain about the price of everything. Deliveries are refused politely when a manifest looks wrong, and everyone along the rail hears about it before the day is out.",
+        "hiddenInfo": "Information is the layer's most valuable commodity and the least regulated. The Public Rumor Rail moves news faster than official notices, which makes it useful to commentators, vendors, and anyone who needs a story circulating before the judges rule. The Gray Area is Caelthorn's bar: the drinks are excellent, the prices fair, and the staff know more than they should, which is precisely the service being sold. Across the layer, The Ascent draws the opposite crowd: Zelvaris fighters and technical regulars locked in a running argument over whether Caelthorn should remain tournament-eligible at all. Betting rumors, blackmail leverage, and bracket-week price manipulation all pass through here before they reach anywhere that keeps records. The Corsair post rotates cargo that nobody inventories publicly, and the Bracket Supply Market's expansion before a major bracket is a reliable early indicator of how large the crowd expects the event to be. Luxaryn's grip on the food route is relational rather than legal, and it holds because breaking it would cost more relationships than it would gain.",
+        "x": 130,
+        "y": 108,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7216611e-4392-4d74-a786-ad138c3d7000.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1d620f3-6587-43ad-bb99-4bd95bee4838.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -26,165 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Ascent": true,
+          "The Gray Area": true,
+          "Short Shock Express": true,
+          "Platform Vendor Rows": true,
+          "Bracket Supply Market": true,
+          "Mid-Layer Food Flight": true,
+          "Second Landing": true,
+          "Public Rumor Rail": true
         }
       },
-      "The Gray Area": {
-        "description": "Caelthorn's suspiciously comfortable bar, where the drinks are excellent, the prices are fair and the staff know a great deal more than they should. Nothing about the place is technically wrong, which is exactly what unsettles first-time visitors. The seating is arranged in small separated groups, the lighting is warm, the noise never rises past conversational, and there is always a free table when someone useful arrives. Staff remember an order from a single previous visit and mention it pleasantly, and a guest who arrives angry is seated somewhere the anger will not carry. Nothing is written down anywhere a customer can see. Regulars arrive knowing they are paying in conversation as much as coin.",
-        "paths": [
-          "The Ascent",
-          "Platform Vendor Rows",
-          "Public Rumor Rail"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe6ba337-7edd-4739-b30d-4b10167d6c2a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Short Shock Express": {
-        "description": "A Corsair trading post dealing components, supplies, travel goods and rotating cargo of uncertain provenance. A sign near the entrance reads: Xyren Corsair — so short he had to have his ship custom built so he could reach the controls. The shop is a narrow storefront with stock crowded to the ceiling and a counter that leaves just enough room to turn around, and the cargo behind it changes with whatever came through the gate lockers this week. Travelers come for replacement parts, repair crews come for fittings nobody else stocks, and both get the same shrug about what will be available next time. The local operator did not place it and has been asked not to remove it.",
-        "paths": [
-          "Platform Vendor Rows",
-          "Bracket Supply Market"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c3a693d5-9185-43a4-b78b-325af4e4071a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Platform Vendor Rows": {
-        "description": "Stacked commercial terraces selling training clothes, house banners, recovery goods, food, tools and ordinary civilian supplies. Stalls hang off the platform edges on reinforced brackets, and deliveries arrive by flight as often as by lift. Awnings snap all day in the wind and are re-tied several times before evening, the brackets are inspected on a schedule nobody trusts entirely, and the walkways between the rows are just wide enough for two people and a cargo frame. Families shop here for school clothes and replacement cookware with as much attention as anyone buying wraps for a bracket. The rows are the layer's spine; almost every route through the district touches them.",
-        "paths": [
-          "The Ascent",
-          "The Gray Area",
-          "Short Shock Express",
-          "Bracket Supply Market",
-          "Mid-Layer Food Flight",
-          "Public Rumor Rail"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e37e23e8-7bc9-416c-afa5-2fd8e896289b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Bracket Supply Market": {
-        "description": "A tournament-focused market that swells in the days before a major bracket and contracts again afterward. It carries legal wraps, approved protective gear, house tokens, spectator supplies and analysis slates, with sellers who can quote the current equipment rules from memory. Temporary stalls clamp onto the permanent frames and come off again once the bracket closes, leaving bare mounting points along the deck. Sellers will refuse a sale outright if the item would not survive inspection at registration, partly from professional pride and partly because the complaint comes back to them. How far it expands tells the city how big the week will be.",
-        "paths": [
-          "Platform Vendor Rows",
-          "Short Shock Express",
-          "Mid-Layer Food Flight"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe737625-280a-4522-9027-5ca0be453c2e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Mid-Layer Food Flight": {
-        "description": "A continuous route of fixed stalls and hovering food carts threading the middle elevation, busy from early work traffic through to the post-match crowds. Luxaryn influence is strongest along this stretch, expressed through vendor relationships rather than ownership. Smoke and steam pull sideways off the stalls in the wind, the fixed counters have standing rails worn pale at elbow height, and the hovering carts hold station in a marked band so they never obstruct a live lane. Regulars order without speaking, shift workers eat at hours the rest of the city considers wrong, and families collect food to carry home rather than eat at the rail. The carts drift with the queue and reposition without ever quite stopping service.",
-        "paths": [
-          "Platform Vendor Rows",
-          "Bracket Supply Market",
-          "Second Landing",
-          "Public Rumor Rail"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c4ecb191-b843-4902-9cdf-6868df0ebf5e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Second Landing": {
-        "description": "A fixed café stall with attached seating on the food route, with a sheltered serving bay, a standing rail, a short seated counter, shared tables and a clear collection point. Seating faces inward so passing fliers do not take over the conversation, and there are places to rest bags and shopping. A baffle on the windward side keeps the cups where they are put, the shared tables get colonized by the same neighborhood groups at the same hours, and the collection point is marked plainly enough that nobody has to ask. Deliveries arrive at the back of the bay rather than across the seating, which is the kind of decision regulars notice and never mention. Its owner wants a dependable neighborhood café, not a landmark.",
-        "paths": [
-          "Mid-Layer Food Flight"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/32747d83-d60f-4135-badb-9366191b59a4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Rumor Rail": {
-        "description": "A long balcony where spectators, vendors, commentators and off-duty officials gather with a view over the layer below. Information moves faster along this rail than through any official notice, and everyone present knows it. The rail is storm-metal, polished bright by forearms along its whole length, with the drop on one side and a run of stalls on the other that exist mostly to serve people who came to talk. Betting lines, injury reports, seeding complaints and house gossip all pass along it in the same tone, and a claim gets challenged within minutes by someone who was actually present. A story that starts here is usually citywide before the judges have finished deliberating.",
-        "paths": [
-          "The Ascent",
-          "The Gray Area",
-          "Platform Vendor Rows",
-          "Mid-Layer Food Flight"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ef2a68c-64e4-4163-82d8-3ae4c72d018e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 28
       }
-    },
-    "x": 130,
-    "y": 108,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/50df99a4-385a-4e49-9cb6-765f12ad1104.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

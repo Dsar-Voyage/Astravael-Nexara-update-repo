@@ -1,24 +1,33 @@
 {
   "Working Perception": {
-    "name": "Working Perception",
-    "description": "Perceive an active magical working or residual inscription without specialized tools, identifying its approximate nature, strength, and age. Details require closer examination.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Field Awareness",
-        "amount": 1
+    "id": "Working Perception",
+    "components": {
+      "Ability": {
+        "name": "Working Perception",
+        "description": "Perceive an active magical working or residual inscription without specialized tools, identifying its approximate nature, strength, and age. Details require closer examination.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Field Awareness",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 166
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

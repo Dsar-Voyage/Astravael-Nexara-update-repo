@@ -1,15 +1,24 @@
 {
   "Protective trousers": {
-    "name": "Protective trousers",
-    "description": "⚪ Common · Reinforced trousers with knee and shin padding for general work and light physical activity. Basic lower-body protection against scrapes, impacts, and minor hazards. [ Basic | Common | Relstaris Grand Market ]",
-    "category": "Armor",
-    "slot": "legs",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 15
+    "id": "Protective trousers",
+    "components": {
+      "ItemDefinition": {
+        "name": "Protective trousers",
+        "description": "⚪ Common · Reinforced trousers with knee and shin padding for general work and light physical activity. Basic lower-body protection against scrapes, impacts, and minor hazards. [ Basic | Common | Relstaris Grand Market ]",
+        "category": "Armor",
+        "slot": "legs",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 15
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 214
       }
-    ]
+    }
   }
 }

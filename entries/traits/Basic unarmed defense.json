@@ -1,26 +1,35 @@
 {
   "Basic unarmed defense": {
-    "name": "Basic unarmed defense",
-    "description": "personal or civic self-defence instruction. You have learned a basic fighting stance, how to maintain distance and a measured defensive response to protect yourself when threatened.\n\nAvailable to all species with learned bodily practice. ⚔️ Starting action: Guarded Defense. 🎯 Skills: Striking +15, Dodging +10.",
-    "traitNarrativeEffects": "Actual prior training in basic unarmed defense. The character can adopt a learned defensive stance, maintain distance from a threat and execute a measured defensive movement. Their training is defensive — they protect themselves and create space to withdraw, not to dominate. Against an armed opponent or a more skilled fighter, their best option is still to disengage. The training is physical habit, not theoretical knowledge — it works under stress but has clear limits.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Striking",
-        "modifier": 15
+    "id": "Basic unarmed defense",
+    "components": {
+      "Trait": {
+        "name": "Basic unarmed defense",
+        "description": "personal or civic self-defence instruction. You have learned a basic fighting stance, how to maintain distance and a measured defensive response to protect yourself when threatened.\n\nAvailable to all species with learned bodily practice. ⚔️ Starting action: Guarded Defense. 🎯 Skills: Striking +15, Dodging +10.",
+        "traitNarrativeEffects": "Actual prior training in basic unarmed defense. The character can adopt a learned defensive stance, maintain distance from a threat and execute a measured defensive movement. Their training is defensive — they protect themselves and create space to withdraw, not to dominate. Against an armed opponent or a more skilled fighter, their best option is still to disengage. The training is physical habit, not theoretical knowledge — it works under stress but has clear limits.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Striking",
+            "modifier": 15
+          },
+          {
+            "skill": "Dodging",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Guarded Defense"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Dodging",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 836
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Guarded Defense"
-    ],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

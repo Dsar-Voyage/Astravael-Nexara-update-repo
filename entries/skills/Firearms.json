@@ -1,9 +1,18 @@
 {
   "Firearms": {
-    "name": "Firearms",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: aiming and operating an actually learned firearm class with real ammunition and handling limits, including stance, aim, reload and malfunction handling. Not: bows and tension-launchers, which is Archery. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Firearms",
+    "components": {
+      "Skill": {
+        "name": "Firearms",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: aiming and operating an actually learned firearm class with real ammunition and handling limits, including stance, aim, reload and malfunction handling. Not: bows and tension-launchers, which is Archery. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 149
+      }
+    }
   }
 }

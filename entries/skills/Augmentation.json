@@ -1,9 +1,18 @@
 {
   "Augmentation": {
-    "name": "Augmentation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: calibrating or maintaining known augmentation functions within the operator's actual engineering remit. Not: fitting assistive devices to a patient, which is Prosthetics. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Augmentation",
+    "components": {
+      "Skill": {
+        "name": "Augmentation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: calibrating or maintaining known augmentation functions within the operator's actual engineering remit. Not: fitting assistive devices to a patient, which is Prosthetics. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 88
+      }
+    }
   }
 }

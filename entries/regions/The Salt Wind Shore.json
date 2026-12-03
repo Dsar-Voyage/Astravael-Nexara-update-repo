@@ -1,28 +1,36 @@
 {
   "The Salt Wind Shore": {
-    "x": 18,
-    "y": -20,
-    "name": "The Salt Wind Shore",
-    "basicInfo": "[Transit · Low] Weathered black stone runs along the water, rounded where the surf reaches it and sharp everywhere above, with open sea beginning on the eastern side. Land holds the larger part of this cell and carries nothing living on it. The wind is constant and salted, and the rock stays wet across a broad band because the spray carries well inland of the surf. The Dust Barrens stand inland to the north, and the sea beginning east is Open Ocean. The line between the rounded stone and the sharp above it runs level along the whole shore, and it marks the reach of the water better than anything else here.\n\nThe Salt Wind Shore is a margin rather than a place: salt, rock and the swell working at both. The route inland is whatever the rock allows.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Salt Wind Shore",
+    "components": {
+      "Region": {
+        "x": 18,
+        "y": -20,
+        "name": "The Salt Wind Shore",
+        "basicInfo": "[Transit · Low] Weathered black stone runs along the water, rounded where the surf reaches it and sharp everywhere above, with open sea beginning on the eastern side. Land holds the larger part of this cell and carries nothing living on it. The wind is constant and salted, and the rock stays wet across a broad band because the spray carries well inland of the surf. The Dust Barrens stand inland to the north, and the sea beginning east is Open Ocean. The line between the rounded stone and the sharp above it runs level along the whole shore, and it marks the reach of the water better than anything else here.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ea2f071d-a038-44c2-b9e1-38eca768af77.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf74f7a9-eb56-48ef-987f-117c01e61a64.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The Salt Wind Shore is a margin rather than a place: salt, rock and the swell working at both. The route inland is whatever the rock allows.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 316
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

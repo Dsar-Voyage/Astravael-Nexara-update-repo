@@ -1,24 +1,33 @@
 {
   "Neutral Carrier": {
-    "name": "Neutral Carrier",
-    "description": "Carry messages and offers between Houses as a recognised neutral, accepted by each side as a channel that will not be shot at, searched or detained while carrying.\n\nThe standing is earned in play and lost in a moment by visible partiality or a leaked message; it protects the carrier while carrying, not their friends or their politics. Houses that recognise no neutral are not bound, and a carrier can still be refused. The message is delivered as given, not improved.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Neutral Carrier",
+    "components": {
+      "Ability": {
+        "name": "Neutral Carrier",
+        "description": "Carry messages and offers between Houses as a recognised neutral, accepted by each side as a channel that will not be shot at, searched or detained while carrying.\n\nThe standing is earned in play and lost in a moment by visible partiality or a leaked message; it protects the carrier while carrying, not their friends or their politics. Houses that recognise no neutral are not bound, and a carrier can still be refused. The message is delivered as given, not improved.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Etiquette",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "House Fluency",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Etiquette",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "House Fluency",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 553
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

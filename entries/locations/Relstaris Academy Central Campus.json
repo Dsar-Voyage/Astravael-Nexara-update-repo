@@ -1,28 +1,20 @@
 {
   "Relstaris Academy Central Campus": {
-    "name": "Relstaris Academy Central Campus",
-    "region": "Academy Quarter",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The administrative and ceremonial heart of Relstaris Academy, the most prestigious school on Nexara, where admissions, faculty government, public lectures and graduation all happen. Students from every recognized house and from independent or disputed backgrounds cross its forum between the specialized campuses. It is grand, crowded, culturally mixed and openly competitive. The campus is built in pale stone and reflective star-glass over older star-metal, and it wears its custodial eras openly: a Genesis foundation beneath the forum, narrow Dravon security corridors behind the record floors, Corsair balconies added to halls that never wanted them, later Castro restoration through the ceremonial rooms and current Republic use stamped across the paperwork. Corelight carries through the glass and sets the working day, brightening for the teaching hours and dropping to a low amber through the maintenance window when the library retrieval lines are serviced. On an ordinary day clerks, ushers, examiners, instructors, society officers and a great many students move through the same few doors, and the queues are the real architecture. Nothing here is free: tuition, examination fees, transcript copies and society charters all cost money, and the offices that reduce those costs have the longest benches outside them.",
-    "hiddenInfo": "The Academy is chartered under the Republic but is not run as an office of the Citadel, and Central Campus is where that independence is defended and quietly eroded. Every major house works the building: sponsorship offers routed through Admissions, donations arriving at Alumni Hall with expectations attached, house societies escalating a cultural argument into a disciplinary matter. No house controls the place, which is exactly why the pressure never stops. Right now a celebrated legacy applicant is being outscored by an unknown examinee with no sponsor, and the review of that result has already left the Admissions Court for the Faculty Council. A separate cheating finding has ended a prodigy's reputation in a single afternoon and the appeal is turning political, since the student's house is prepared to argue Republic interference. The Dravon Student Rights Desk is the campus's rawest nerve: half the student body believes it launders a hostile house's influence, the other half has watched what happens to Dravon students without it. Student petitions against Republic oversight are running weekly on the steps, and administrators are being careful not to be photographed near them.",
-    "areas": {
-      "Academy Grand Forum": {
-        "description": "A vast open ring of pale stone and star-glass at the centre of the campus, ringed by tiered standing galleries. Convocations, major lectures, debates and announcements fill it, and between them it is simply the fastest way to cross the Academy. At dusk the Corelight lays long blue bands across the floor. The ring is laid over an older star-metal band that the restoration left exposed, and the paving inside it has been polished into shallow channels by generations of the same diagonal shortcut. Fast flight is not permitted across the open span, so students land at the rim and walk, which keeps the outer galleries crowded with people waiting for someone. The announcement boards are read twice a day by people who have learned not to trust the summaries.",
-        "paths": [
-          "Central Administration Hall",
-          "Public Lecture Rotunda",
-          "Student Petition Steps",
-          "Graduation Terrace",
-          "House Society Gallery",
-          "Public Achievement Gallery",
-          "Academy Library",
-          "Honors Chamber"
-        ],
+    "id": "Relstaris Academy Central Campus",
+    "components": {
+      "Location": {
+        "name": "Relstaris Academy Central Campus",
+        "region": "Academy Quarter",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The administrative and ceremonial heart of Relstaris Academy, the most prestigious school on Nexara, is where admissions, faculty government, public lectures, and graduation all take place. Students from every recognized house and from independent or disputed backgrounds cross its forum on their way between the specialized campuses. The campus is grand, crowded, culturally mixed, and openly competitive. Built in pale stone and reflective star-glass over older star-metal, the campus wears its custodial eras openly: a Genesis foundation lies beneath the forum, narrow Dravon security corridors run behind the record floors, Corsair balconies were added to halls that never wanted them, later Castro restoration shapes the ceremonial rooms, and current Republic use is stamped across the paperwork. Corelight carries through the glass and sets the working day, brightening for the teaching hours and dropping to a low amber during the maintenance window when the library retrieval lines are serviced. On an ordinary day, clerks, ushers, examiners, instructors, society officers, and a great many students crowd through the same few doors, leaving the queues as the real architecture. Nothing here is free: tuition, examination fees, transcript copies, and society charters all cost money, and the offices that reduce those costs have the longest benches outside them.",
+        "hiddenInfo": "The Academy is chartered under the Republic rather than run as an office of the Citadel, and Central Campus is where that institutional independence is both defended and quietly eroded. Every major house works the building: sponsorship offers are routed through Admissions, donations arrive at Alumni Hall with expectations attached, and house societies can turn a cultural argument into a disciplinary matter. No house controls the place, which is precisely why the pressure never stops. Right now, an unknown examinee without a sponsor is outscoring a celebrated legacy applicant, and the review of that result has already left the Admissions Court for the Faculty Council. A separate cheating finding has ended a prodigy's reputation in a single afternoon, and the appeal is turning political because the student's house is prepared to argue Republic interference. Meanwhile, the Dravon Student Rights Desk remains the campus's rawest nerve: half the student body believes it launders a hostile house's influence, while the other half has watched what happens to Dravon students without it. Outside, student petitions against Republic oversight run weekly on the steps, and administrators take great care not to be photographed near them.",
+        "x": 175,
+        "y": 132,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d86b772-1f73-4384-9b24-896edd3dfc90.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c4a1743-1846-4b4b-acb1-c0cbdbfff1c1.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -31,311 +23,29 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Academy Grand Forum": true,
+          "Central Administration Hall": true,
+          "Admissions Court": true,
+          "House Society Gallery": true,
+          "Public Lecture Rotunda": true,
+          "Academy Library": true,
+          "Faculty Council Hall": true,
+          "Honors Chamber": true,
+          "Disciplinary Review Court": true,
+          "Student Petition Steps": true,
+          "Graduation Terrace": true,
+          "Alumni Hall": true,
+          "Independent Student Office": true,
+          "Dravon Student Rights Desk": true,
+          "Public Achievement Gallery": true
         }
       },
-      "Central Administration Hall": {
-        "description": "Enrollment, records, scheduling, faculty appointments and the Academy's institutional operations run from a many-floored hall of quiet desks and drifting index displays. Students queue for transcripts while instructors argue teaching loads two floors up. The staff are unfailingly polite and almost impossible to hurry. The hall is built deep rather than tall, galleries stacked around a narrow light well so the Corelight reaches the lower floors only as a pale wash and the desk lamps stay lit through the working period. Every counter charges for something: a sealed record, a schedule change, a late enrollment, a replacement identification. Clerks know which forms fail review and will say so if asked directly, which is advice most students discover only in their second cycle.",
-        "paths": [
-          "Academy Grand Forum",
-          "Admissions Court",
-          "Faculty Council Hall",
-          "Disciplinary Review Court",
-          "Independent Student Office",
-          "Alumni Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/68ee7c50-4e5d-4f3c-ba31-c02673088356.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Admissions Court": {
-        "description": "Examination floors, interview alcoves and sponsorship review rooms arranged around a waiting court where applicants from every city sit shoulder to shoulder. Direct examinations, transfers, competitive placements and appeals are all decided here. The room smells of nerves and of the cheap tea ushers carry through by the tray. The court is deliberately plain, grey stone and clear glass with none of the ceremonial star-metal used elsewhere, so that a sponsored applicant and an unsponsored one sit in the same light. Applicants may enter by examination, sponsorship, civic scholarship, professional recommendation, competitive placement, transfer or exceptional public achievement, and the desks that process each path are visibly different lengths.",
-        "paths": [
-          "Central Administration Hall",
-          "Independent Student Office",
-          "Public Achievement Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/93aeda70-1cc1-47db-89ae-9c84347ec48b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "House Society Gallery": {
-        "description": "Registered house societies, cultural clubs and cross-house organizations each hold a bay along a curved gallery, banners and recruitment boards competing for the eye. Membership drives, feast nights and arguments over who may claim a tradition all start here, and a few of them finish in the review court. The gallery curves for its whole length beneath a run of Corsair balconies, and the bays under them are the ones everyone wants because the acoustics carry a speaker further. Societies pay for their own hangings, their own refreshments and the cleaning after a feast night, which quietly sorts the funded from the unfunded. A permanent notice at the entrance lists the organizations whose registrations are currently suspended.",
-        "paths": [
-          "Academy Grand Forum",
-          "Student Petition Steps",
-          "Dravon Student Rights Desk",
-          "Alumni Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0e43968b-9634-43e8-8b82-4beea8e19f26.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Lecture Rotunda": {
-        "description": "A domed hall open to anyone in the city, where famous instructors lecture to students, working professionals and curious residents in the same seats. Subjects run from Core systems theory to market law to comparative cuisine. A good lecture fills the standing wall three deep, and nobody checks credentials at the door. The dome is old star-glass, rebuilt more than once, and the sound carries well enough that latecomers on the stairs can follow without entering. Seating is free and unreserved; residents who attend regularly arrive long before the hour and hold places for friends still crossing the city. Schedules are posted a cycle ahead and change without notice when an instructor travels, which is the most common complaint the ushers hear.",
-        "paths": [
-          "Academy Grand Forum",
-          "Academy Library",
-          "Public Achievement Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dca7dff6-f2f9-413c-9c1c-c0aa9f208dd7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Academy Library": {
-        "description": "The largest general educational library in Nexara: reading floors stacked around a central well, retrieval systems threading volumes and record crystals down to the desks on request. Researchers, panicking students and retired scholars share it without acknowledging one another. Late in a term the quiet takes on real weight. The retrieval lines run through conduit housings left from an older power scheme, and their soft mechanical travel is the loudest sound in the building. Reading floors are ranked by quiet: the upper ones require silence, the lower ones tolerate group work, and the arrangement is enforced by other readers rather than by staff. Borrowing is free to members and charged to outside readers, admitted on a day pass from the entrance desk.",
-        "paths": [
-          "Academy Grand Forum",
-          "Public Lecture Rotunda",
-          "Faculty Council Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d899e41e-346e-4c6d-b6d7-50b2dfed4153.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Faculty Council Hall": {
-        "description": "A tiered chamber where the Academy's internal academic government meets over curriculum, appointments, standards and the endless question of house influence. Sessions are formal and frequently sharp. Instructors who lose a vote here have a long tradition of returning to their classrooms and teaching exactly as before. The chamber is dark panelled star-metal under a single high band of star-glass, so the Corelight enters as one narrow line that crosses the floor during a long session and tells everyone present how long they have been arguing. Seats are assigned by school rather than by seniority, which keeps rival faculties adjacent. The Academy is chartered under the Republic and is not an office of the Citadel, and this council says so whenever anyone forgets it.",
-        "paths": [
-          "Central Administration Hall",
-          "Academy Library",
-          "Disciplinary Review Court",
-          "Honors Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82081674-98c8-47fe-b387-4951d74a1013.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Honors Chamber": {
-        "description": "A restrained hall of dark star-metal and focused light used for the awards and recognitions that make reputations. A name spoken here follows a graduate for decades. Families watch from a narrow gallery, and the ceremony is kept short enough that nobody forgets the single moment it exists to create. There is no seating on the floor itself, only a standing space and a lectern, and the walls carry no decoration beyond the plates of previous recognitions, set flush and easy to miss. The light is drawn down to a single pool by shutters worked from the gallery. Admission is by invitation and strictly counted, which is why relatives who travelled from another city sometimes watch from the Grand Forum instead.",
-        "paths": [
-          "Academy Grand Forum",
-          "Faculty Council Hall",
-          "Graduation Terrace",
-          "Public Achievement Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1940c30f-83ce-4ddf-bae3-d47c70099ef0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Disciplinary Review Court": {
-        "description": "Academic misconduct, cheating, violent incidents and appeals are heard in a plain court with a witness bench and a recording ring. Proceedings are closed; outcomes are posted publicly the same day. Careers have ended in this room in under an hour, and the corridor outside is where families wait to hear it. The room is small for its purpose, lit evenly so that no seat is favoured, and the recording ring is set into the floor rather than hidden, a fact everyone present is told at the start. Students may bring an advocate; the Academy supplies one only to those who ask, and few know to ask. The posting board outside carries outcomes only, never reasons, and is read by more people than any other board on campus.",
-        "paths": [
-          "Central Administration Hall",
-          "Faculty Council Hall",
-          "Student Petition Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/30529c10-022e-40dd-a0e6-b544ecebd769.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Student Petition Steps": {
-        "description": "Broad public steps facing the Grand Forum where students protest, petition, campaign for clubs and shout down one another's politics. Speaking here requires no permission, only nerve. The Academy leaves the steps deliberately unpoliced and pays extremely close attention to everything said on them. The stone is worn hollow at the centre of each tread, and the lower courses are older than the hall behind them, patched in a different colour where one administration cut a doorway and a later one closed it. Signatures are collected on portable boards at the foot of the steps, and petitions are carried up to the administration hall by hand because nobody trusts a filing that cannot be witnessed. At the evening shift of the Corelight the steps fill with students eating.",
-        "paths": [
-          "Academy Grand Forum",
-          "House Society Gallery",
-          "Disciplinary Review Court",
-          "Independent Student Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/488c2b13-ab56-40e5-944f-918f32b38bd9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Graduation Terrace": {
-        "description": "An open terrace set above the campus with the capital's skyline behind it, used for planetwide graduation ceremonies and the family gatherings that swamp it afterward. On ceremony days the flight lanes overhead close and relatives arrive from every city, some of them meeting each other for the first time. The terrace is paved in pale stone behind a low star-glass parapet, and the Corsair balconies stepping down from it are pressed into service as overflow standing for families who could not secure a place. Catering, portraits and the hire of formal dress are all sold on the approach at ceremony-day rates that families complain about for years afterward. Between ceremonies it is an ordinary crossing used by students taking the high route between halls.",
-        "paths": [
-          "Academy Grand Forum",
-          "Honors Chamber",
-          "Alumni Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fca5dc0e-823f-4b3b-81f2-4f32bbb50ac7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Alumni Hall": {
-        "description": "Comfortable rooms and a donor gallery where graduates return to recruit, fund, reminisce and revive rivalries thirty years stale. Sponsorships get arranged over drinks and legacy influence is exercised without anyone naming it. Current students are invited in carefully chosen numbers. The hall is furnished far better than the teaching floors, in warm wood and deep colour, and its donor plates are renewed often enough that the older names have migrated to a side corridor. Meetings are booked through a single secretary whose diary is the most contested document in the building. Invitation lists for recruitment evenings are drawn up here rather than by the schools, which is the whole mechanism of the place.",
-        "paths": [
-          "Central Administration Hall",
-          "House Society Gallery",
-          "Graduation Terrace"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69e24ea9-20f5-4c2e-bd5d-3d32dc64e3b8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Independent Student Office": {
-        "description": "A modest suite supporting students who arrive without strong house sponsorship: funding appeals, housing help, advocacy and practical advice nobody else volunteers. Its staff are overworked and blunt. The waiting bench outside is where many unsponsored students first hear that they are not, in fact, an exception. The suite is three small rooms off a service corridor, lit from a borrowed conduit line that flickers through the maintenance window and has been on the repair list for two cycles. Appointments are short and stacked. The office can arrange an emergency housing referral, argue a fee deferral and stand beside a student in a review hearing, and it says plainly what it cannot do, which is find money that does not exist.",
-        "paths": [
-          "Central Administration Hall",
-          "Admissions Court",
-          "Student Petition Steps",
-          "Dravon Student Rights Desk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/00bb5b62-c255-4952-bf70-72d36e50fc6c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Dravon Student Rights Desk": {
-        "description": "A small and openly controversial office created to separate an individual student's rights from their house's politics. Dravon students bring complaints of harassment and exclusion here; others resent that it exists at all. Its public notices are torn down often enough that replacements are kept in a drawer. The desk occupies a single room with a frosted panel instead of a window, chosen so that nobody entering can be identified from the gallery outside. One officer staffs it, with a clerk who handles the paperwork and the complaints made about the office itself. Cases are logged, referred and occasionally escalated to the review court; most concern housing, society membership and the same handful of repeated incidents.",
-        "paths": [
-          "House Society Gallery",
-          "Independent Student Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c157a31-4285-40d1-a09e-03b39bf83cf4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Achievement Gallery": {
-        "description": "A long gallery celebrating academic, civic, artistic, culinary, technical and physical accomplishment side by side, deliberately refusing to place combat above the rest. Displays rotate each term and are drawn from every campus. Students argue endlessly about who was left out and why. The gallery runs the length of a restored Corsair balcony, glazed along one side so the Corelight crosses the cases through the day and the lamps come up as it drops toward the evening. Cases hold real work: a repaired civic component, a bound thesis, a costume, a match record, all labelled in the same size of type. Entry is free and the gallery is open to the city, so school parties and visiting families use it as often as students do.",
-        "paths": [
-          "Academy Grand Forum",
-          "Admissions Court",
-          "Public Lecture Rotunda",
-          "Honors Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/efcfe3c3-ca39-4963-9409-a9a01508c36f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 61
       }
-    },
-    "x": 175,
-    "y": 132,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/78418fd3-5281-4283-abea-529cf1ad9c2e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

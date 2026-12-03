@@ -1,29 +1,38 @@
 {
   "bounty_board_quilrath": {
-    "name": "bounty_board_quilrath",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "event.active",
-        "operator": "equals",
-        "value": false
+    "id": "bounty_board_quilrath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bounty_board_quilrath",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "event.active",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Quilrath"
+          },
+          {
+            "type": "action",
+            "query": "The player reads, browses or asks about the official postings and wanted notices on The Victory Walk"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Quilrath's Victory Walk displays official wanted notices — not creature bounties but persons. Generate a wanted-person bounty appropriate to Quilrath's authoritarian grading system: a fugitive who fled a grade demotion, someone who evaded a curfew audit, a suspected Accord operative, a person whose Standing review was flagged, or a figure wanted for undermining civic compliance. The posting is formal Dravon-administered language: subject description, last known location, offence classification, grade status, a reward in Nexaran Credits the poster sets from the local price anchors for the danger and work, not from the player's level, and the compliance office to report to. Quilrath bounties are political — the target may not deserve what Quilrath wants to do to them. The player can take the bounty, warn the target, or ignore it."
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Quilrath"
-      },
-      {
-        "type": "action",
-        "query": "The player reads, browses or asks about the official postings and wanted notices on The Victory Walk"
+      "Template": {},
+      "Order": {
+        "order": 646
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Quilrath's Victory Walk displays official wanted notices — not creature bounties but persons. Generate a wanted-person bounty appropriate to Quilrath's authoritarian grading system: a fugitive who fled a grade demotion, someone who evaded a curfew audit, a suspected Accord operative, a person whose Standing review was flagged, or a figure wanted for undermining civic compliance. The posting is formal Dravon-administered language: subject description, last known location, offence classification, grade status, a reward in Nexaran Credits the poster sets from the local price anchors for the danger and work, not from the player's level, and the compliance office to report to. Quilrath bounties are political — the target may not deserve what Quilrath wants to do to them. The player can take the bounty, warn the target, or ignore it."
-      }
-    ]
+    }
   }
 }

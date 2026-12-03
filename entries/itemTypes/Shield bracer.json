@@ -1,15 +1,24 @@
 {
   "Shield bracer": {
-    "name": "Shield bracer",
-    "description": "⚪ Common · A forearm-mounted rigid panel that provides localized blocking surface for unarmed combatants and light-weapon users. Not a full shield; a point defence for the trained. [ Standard | Common | Fight-Day Market, Korrvane ]",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 20
+    "id": "Shield bracer",
+    "components": {
+      "ItemDefinition": {
+        "name": "Shield bracer",
+        "description": "⚪ Common · A forearm-mounted rigid panel that provides localized blocking surface for unarmed combatants and light-weapon users. Not a full shield; a point defence for the trained. [ Standard | Common | Fight-Day Market, Korrvane ]",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 242
       }
-    ]
+    }
   }
 }

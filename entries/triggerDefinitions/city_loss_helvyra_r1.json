@@ -1,37 +1,46 @@
 {
   "city_loss_helvyra_r1": {
-    "name": "city_loss_helvyra_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "city_loss_helvyra_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "city_loss_helvyra_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player has just cheated a merchant, damaged trade goods, disrupted barge operations, broken a trade agreement, or undermined Helvyra's commercial reputation"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "helvyra"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.helvyra",
+            "operator": "subtract",
+            "value": 5
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Waypoint\\ Sprawl|The\\ Cold\\ Steps|Hauler\\'s\\ Row|Forgeworks\\ Ground|The\\ Ledger\\ Terraces|Skyhook\\ Clearing|The\\ Barge\\ Terrace|Barge\\ Country)$').test(_rg)){skip=true;}if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"city_loss_helvyra_r1\"]!==undefined&&_tk-_cd[\"city_loss_helvyra_r1\"]<3){skip=true;}else{_cd[\"city_loss_helvyra_r1\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "story",
-        "query": "The player has just cheated a merchant, damaged trade goods, disrupted barge operations, broken a trade agreement, or undermined Helvyra's commercial reputation"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "helvyra"
+      "Template": {},
+      "Order": {
+        "order": 496
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "city.helvyra",
-        "operator": "subtract",
-        "value": 5
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Waypoint\\ Sprawl|The\\ Cold\\ Steps|Hauler\\'s\\ Row|Forgeworks\\ Ground|The\\ Ledger\\ Terraces|Skyhook\\ Clearing|The\\ Barge\\ Terrace|Barge\\ Country)$').test(_rg)){skip=true;}if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"city_loss_helvyra_r1\"]!==undefined&&_tk-_cd[\"city_loss_helvyra_r1\"]<3){skip=true;}else{_cd[\"city_loss_helvyra_r1\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

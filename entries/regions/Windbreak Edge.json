@@ -1,28 +1,36 @@
 {
   "Windbreak Edge": {
-    "x": 4,
-    "y": -15,
-    "name": "Windbreak Edge",
-    "basicInfo": "[Transit · Low] Cut and surfaced ground takes as much of this cell as the trees do, with roads running up toward Windbreak Edgewest and cleared lots beside them. Water shows south and west past the last of the cover. The remaining forest stands in windbreaks and steep-sided patches where the ground was too broken to work. Glow is scarce over the open ground and concentrated in those patches, which after dusk read as pale islands in worked country. Verdant Coast holds the water south and west past the last of the cover. The roads are surfaced and cambered and hold their line across the cleared ground, while the tracks into the steep-sided patches are worn and narrow.\n\nUnder the canopy at Windbreak Edge the going is tracks and roots, and the glow-growth on wet stone does the lighting after dusk. The canopy gives no landing; the clearings decide the route.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Windbreak Edge",
+    "components": {
+      "Region": {
+        "x": 4,
+        "y": -15,
+        "name": "Windbreak Edge",
+        "basicInfo": "[Transit · Low] Cut and surfaced ground takes as much of this cell as the trees do, with roads running up toward Windbreak Edgewest and cleared lots beside them. Water shows south and west past the last of the cover. The remaining forest stands in windbreaks and steep-sided patches where the ground was too broken to work. Glow is scarce over the open ground and concentrated in those patches, which after dusk read as pale islands in worked country. Verdant Coast holds the water south and west past the last of the cover. The roads are surfaced and cambered and hold their line across the cleared ground, while the tracks into the steep-sided patches are worn and narrow.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82774ffd-163b-4d93-bdba-13cb06834303.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f62b3035-ee76-4cf7-a2b4-0457b8a29622.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "Under the canopy at Windbreak Edge the going is tracks and roots, and the glow-growth on wet stone does the lighting after dusk. The canopy gives no landing; the clearings decide the route.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 227
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

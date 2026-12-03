@@ -1,47 +1,56 @@
 {
   "intro_valerius_genesis_to_ark_genesis": {
-    "name": "intro_valerius_genesis_to_ark_genesis",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Valerius Genesis",
-        "operator": "greaterThanOrEqual",
-        "value": 41
+    "id": "intro_valerius_genesis_to_ark_genesis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "intro_valerius_genesis_to_ark_genesis",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Valerius Genesis",
+            "operator": "greaterThanOrEqual",
+            "value": 41
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.intro_valerius_genesis_to_ark_genesis",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Public Protection District"
+          },
+          {
+            "type": "story",
+            "query": "The player is currently interacting with or near Valerius Genesis in a conversational context"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Ark Genesis",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Valerius Genesis mentions Ark Genesis — someone the player should know. This is a genuine introduction, not a plot device."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.intro_valerius_genesis_to_ark_genesis",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.intro_valerius_genesis_to_ark_genesis",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Public Protection District"
-      },
-      {
-        "type": "story",
-        "query": "The player is currently interacting with or near Valerius Genesis in a conversational context"
+      "Template": {},
+      "Order": {
+        "order": 342
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Ark Genesis",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "Valerius Genesis mentions Ark Genesis — someone the player should know. This is a genuine introduction, not a plot device."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.intro_valerius_genesis_to_ark_genesis",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

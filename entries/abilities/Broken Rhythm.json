@@ -1,29 +1,38 @@
 {
   "Broken Rhythm": {
-    "name": "Broken Rhythm",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Genesis / Orvantis / Zelvaris pressure practice",
-        "amount": 1
+    "id": "Broken Rhythm",
+    "components": {
+      "Ability": {
+        "name": "Broken Rhythm",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Genesis / Orvantis / Zelvaris pressure practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "Running",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Change the tempo of your pressure without warning, so that one opponent who has settled into your rhythm meets a step and a strike they did not time.\n\nWhat grew is control of tempo rather than force. It works on one opponent who has started to read you; one who never settles gives it nothing to break, and every change of pace costs breath you will want later in the bout.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "Running",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 846
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Change the tempo of your pressure without warning, so that one opponent who has settled into your rhythm meets a step and a strike they did not time.\n\nWhat grew is control of tempo rather than force. It works on one opponent who has started to read you; one who never settles gives it nothing to break, and every change of pace costs breath you will want later in the bout.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

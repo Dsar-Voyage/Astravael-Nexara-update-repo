@@ -1,36 +1,45 @@
 {
   "city_gate_solvraxis_50": {
-    "name": "city_gate_solvraxis_50",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "value": 1,
-        "operator": "greaterThanOrEqual"
+    "id": "city_gate_solvraxis_50",
+    "components": {
+      "TriggerDefinition": {
+        "name": "city_gate_solvraxis_50",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "value": 1,
+            "operator": "greaterThanOrEqual"
+          },
+          {
+            "type": "read-number",
+            "key": "city.solvraxis",
+            "operator": "lessThan",
+            "value": 50
+          },
+          {
+            "type": "story",
+            "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Solvraxis that would require Researcher access-level standing"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "solvraxis"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Your student credentials give you access to most collections, but the restricted archives and research facilities require researcher standing — peer-reviewed contribution to Solvraxis's knowledge base."
+          }
+        ],
+        "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Castro Heights|Glowroot Deep|The Academy Sprawl|The Forest Gate|The Low Shelf|The Worked Clearing');if(!_rx.test(_r)){skip=true;}else{}"
       },
-      {
-        "type": "read-number",
-        "key": "city.solvraxis",
-        "operator": "lessThan",
-        "value": 50
-      },
-      {
-        "type": "story",
-        "query": "The player is attempting to access restricted areas, request sensitive services, or engage with high-status individuals in Solvraxis that would require Researcher access-level standing"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "solvraxis"
+      "Template": {},
+      "Order": {
+        "order": 186
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Your student credentials give you access to most collections, but the restricted archives and research facilities require researcher standing — peer-reviewed contribution to Solvraxis's knowledge base."
-      }
-    ],
-    "script": "const _r=String(check({type:'party-region'})||'');const _rx=new RegExp('Castro Heights|Glowroot Deep|The Academy Sprawl|The Forest Gate|The Low Shelf|The Worked Clearing');if(!_rx.test(_r)){skip=true;}else{}"
+    }
   }
 }

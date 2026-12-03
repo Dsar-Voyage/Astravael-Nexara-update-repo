@@ -1,24 +1,33 @@
 {
   "Favour Call": {
-    "name": "Favour Call",
-    "description": "Call in a specific favour from an established contact to obtain an introduction, a door or a piece of information that is not for sale.\n\nThe contact must exist in play and the favour must be one they could plausibly grant; the price is the relationship, which is spent or strained by the call. One favour per call, and a contact who is frightened, absent or compromised cannot deliver. This does not create contacts or make anyone act against their own interest.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Favour Call",
+    "components": {
+      "Ability": {
+        "name": "Favour Call",
+        "description": "Call in a specific favour from an established contact to obtain an introduction, a door or a piece of information that is not for sale.\n\nThe contact must exist in play and the favour must be one they could plausibly grant; the price is the relationship, which is spent or strained by the call. One favour per call, and a contact who is frightened, absent or compromised cannot deliver. This does not create contacts or make anyone act against their own interest.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Persuasion",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Network Cultivation",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Persuasion",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Network Cultivation",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 609
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

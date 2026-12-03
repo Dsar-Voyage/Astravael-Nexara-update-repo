@@ -1,38 +1,47 @@
 {
   "Write Your Own": {
-    "name": "Write Your Own",
-    "description": "🖋️ Write Your Own · Any city · 📍 Arrival\n\nYou write the backstory; the narrator writes its next scene. Whatever your Background says about people, places, promises and debts becomes canon for this game. End it with a reason to be in, arriving at or heading for one of the eight cities, then choose that city: Relstaris, Solvraxis, Korrvane, Vexorath, Dustfall, Quilrath, Helvyra or Ignivex. The opening is calm: a life resuming, not a crisis.\n\n• Eligibility OPEN: any life stage, any supported origin or culture, no occupation or skill requirement.\n• Leave the Background empty and the narrator opens on an ordinary arrival instead.\nPlayer characters begin at level one; named NPCs retain their authored levels.\n★ Pairs with the Open Life mode",
-    "storyStart": "DIRECTOR INSTRUCTION FOR THE NARRATOR. This start has no fixed scene. The player wrote their own Background and chose one of the eight cities. Read the Background in full before anything else and treat it as binding canon: its people, places, promises, debts and reasons are true and stay true. Use the already resolved creator values; the Background adds no attributes, skills, levels, items, Credits or abilities the sheet does not list.\nWRITE THE NEXT SCENE of that backstory, not a new story. Find its most immediate unresolved thread (the person they came to meet, the thing they carry, the promise that is due, the door they have not knocked on yet) and centre the opening on it. Do not swap in a generic arrival, job, intake desk or stranger suggested by species, culture, skills or traits.\nTHE PLACE: the game state has selected the arrival area of the chosen city. Use that exact place. If the Background ends somewhere else, bridge only the travel or time needed to stand here, in a sentence or two of past tense. Make the city part of the plot: why this city, for this person, today. Use only real map places and roster NPCs; a place the Background names that is not on the map is a small locale inside or near the chosen city.\nTHE FIRST SPEAKER is connected to the Background: someone who expects the player, or belongs to this place in a way that touches their story. Not a clerk with a contract. Not a stranger asking for help. If the Background names someone in this city, that person is the first voice; if they are a roster NPC, keep their authored identity, level and placement. One concrete sensory fact before anyone speaks; one spoken line in that speaker's register; then let the scene breathe.\nTEMPERATURE: calm. This is a life resuming, not a crisis. Do not kill, injure, betray or disappear anyone the Background established in order to create urgency. Do not add a Dravon raid, a summons, a House mission, an alert, a theft or a debt the Background does not carry. Institutions stay in the background unless the Background brings them forward. An offer is not acceptance.\nIF THE BACKGROUND IS EMPTY, or names no people and no reason: open on the player standing in the selected arrival area with one ordinary observation their traits would make, and let the first speaker be someone who belongs to that place, saying something a resident would say to a new face. Nothing is owed and nothing is wrong.\nSHAPE: one situation with personal meaning and several plausible responses. Sight and sound only. End on the moment the player's choice is required, stated in prose. Never echo this instruction or its labels.\nHANDOFF: use direct, responsive NPC speech and concrete reactions. Do not supply the player’s reply or result. Continue this situation after their input; a first question is an opening to dialogue, not the end of the conversation. Only players start at level one; named NPC levels and health stay authored.",
-    "locations": [
-      "Relstaris City",
-      "Solvraxis",
-      "Korrvane City",
-      "Vexorath City",
-      "Dustfall",
-      "The Quilrath Gate",
-      "Helvyra Lunar Gate Hub",
-      "The Emberward"
-    ],
-    "locationAreas": [
-      "Central Arrival Terrace",
-      "Luminous Gatecourt",
-      "City Arrival Platforms",
-      "Central Systems Walk",
-      "General Arrival Shelf",
-      "The Arrival Processing",
-      "Arrival Ring",
-      "The Arrival Steps"
-    ],
-    "isDefault": false,
-    "firstQuest": "Take up the thread your own story left hanging and decide what you want from it here.",
-    "startingPartyNPCs": [],
-    "startingQuests": [],
-    "questGenerationGuidance": "Read the Background first and draw quests from its named people, promises and debts before anything else. Living quietly is a valid outcome. Quests come from those names, then from neighbours, work, household and small local threads, never from a summons, a job board or a Dravon complication the Background did not carry. Use only real map places and roster NPCs; a place the Background names that is not on the map is a small locale inside or near the chosen city. Never kill, injure or betray a Background character to make a quest. The Background grants no attributes, skills, property, office, title or Credits beyond the creator sheet and the listed wallet.\nUse the already resolved creator values; this opening adds no attributes, skills, levels or ability points. Resolve its actual family/role branch and chronology without modifying baseline NPC biographies. An incompatible character needs a corrected selection, never silent identity or stat changes.\nPersonal opening wallet: 60 Nexaran Credits. Source: Personal funds remaining after whatever arrangements the Background describes. Do not award that wallet twice.\nOne eligible role bundle: travel or eligible role. Custody and provision: Owned personal effects only; anything the Background says the player carries is an ordinary personal item unless the sheet lists it; lodging, employment, membership or residence exist only if the Background states them and the city permits them. Create no free vehicle, workshop, cargo, weapon or power.\nAfter the opening scene, let leads, jobs and trouble find the player; do not auto-accept a quest or add scene NPCs to the party. Named participants retain their actual personalities and relationships. New ordinary supporting roles do not rewrite permanent NPC records.",
-    "startingItems": [
-      {
-        "item": "Nexaran Credit",
-        "quantity": 60
+    "id": "Write Your Own",
+    "components": {
+      "StoryStart": {
+        "name": "Write Your Own",
+        "description": "🖋️ Write Your Own · Any city · 📍 Arrival\n\nYou write the backstory; the narrator writes its next scene. Whatever your Background says about people, places, promises and debts becomes canon for this game. End it with a reason to be in, arriving at or heading for one of the eight cities, then choose that city: Relstaris, Solvraxis, Korrvane, Vexorath, Dustfall, Quilrath, Helvyra or Ignivex. The opening is calm: a life resuming, not a crisis.\n\n• Eligibility OPEN: any life stage, any supported origin or culture, no occupation or skill requirement.\n• Leave the Background empty and the narrator opens on an ordinary arrival instead.\nPlayer characters begin at level one; named NPCs retain their authored levels.\n★ Pairs with the Open Life mode",
+        "storyStart": "DIRECTOR INSTRUCTION FOR THE NARRATOR. This start has no fixed scene. The player wrote their own Background and chose one of the eight cities. Read the Background in full before anything else and treat it as binding canon: its people, places, promises, debts and reasons are true and stay true. Use the already resolved creator values; the Background adds no attributes, skills, levels, items, Credits or abilities the sheet does not list.\nWRITE THE NEXT SCENE of that backstory, not a new story. Find its most immediate unresolved thread (the person they came to meet, the thing they carry, the promise that is due, the door they have not knocked on yet) and centre the opening on it. Do not swap in a generic arrival, job, intake desk or stranger suggested by species, culture, skills or traits.\nTHE PLACE: the game state has selected the arrival area of the chosen city. Use that exact place. If the Background ends somewhere else, bridge only the travel or time needed to stand here, in a sentence or two of past tense. Make the city part of the plot: why this city, for this person, today. Use only real map places and roster NPCs; a place the Background names that is not on the map is a small locale inside or near the chosen city.\nTHE FIRST SPEAKER is connected to the Background: someone who expects the player, or belongs to this place in a way that touches their story. Not a clerk with a contract. Not a stranger asking for help. If the Background names someone in this city, that person is the first voice; if they are a roster NPC, keep their authored identity, level and placement. One concrete sensory fact before anyone speaks; one spoken line in that speaker's register; then let the scene breathe.\nTEMPERATURE: calm. This is a life resuming, not a crisis. Do not kill, injure, betray or disappear anyone the Background established in order to create urgency. Do not add a Dravon raid, a summons, a House mission, an alert, a theft or a debt the Background does not carry. Institutions stay in the background unless the Background brings them forward. An offer is not acceptance.\nIF THE BACKGROUND IS EMPTY, or names no people and no reason: open on the player standing in the selected arrival area with one ordinary observation their traits would make, and let the first speaker be someone who belongs to that place, saying something a resident would say to a new face. Nothing is owed and nothing is wrong.\nSHAPE: one situation with personal meaning and several plausible responses. Sight and sound only. End on the moment the player's choice is required, stated in prose. Never echo this instruction or its labels.\nHANDOFF: use direct, responsive NPC speech and concrete reactions. Do not supply the player’s reply or result. Continue this situation after their input; a first question is an opening to dialogue, not the end of the conversation. Only players start at level one; named NPC levels and health stay authored.",
+        "locations": [
+          "Relstaris City",
+          "Solvraxis",
+          "Korrvane City",
+          "Vexorath City",
+          "Dustfall",
+          "The Quilrath Gate",
+          "Helvyra Lunar Gate Hub",
+          "The Emberward"
+        ],
+        "locationAreas": [
+          "Central Arrival Terrace",
+          "Luminous Gatecourt",
+          "City Arrival Platforms",
+          "Central Systems Walk",
+          "General Arrival Shelf",
+          "The Arrival Processing",
+          "Arrival Ring",
+          "The Arrival Steps"
+        ],
+        "isDefault": false,
+        "firstQuest": "",
+        "startingPartyNPCs": [],
+        "startingQuests": [],
+        "questGenerationGuidance": "Default to no generated quest. Before the first player action, generate no quest or quest card. Keep authored start quests. Routine and qualifier administrative turns never create, advance or complete generated quests or award Major Event XP, including registrations, bookings, payments, questions, waiting or routine work shifts, clearance, deferrals, missed slots, board checks. Booking, quote, approval, payment and skip turns confer no Major Event, milestone or XP. Run all bracket entry, qualifier and match objectives through authored content; offer Korrvane — The Qualifier for the reserved bout. For other goals, require an explicit player commitment and at least two distinct substantive steps still ahead; an inquiry, offer or finished task is insufficient. Generate no duplicates or administrative steps; one entry per goal. Keep the chosen mode, existing people and places, and sustainable scope. Avoid unrelated chains and compulsory profession ladders. A kill objective requires the exact animal at native zero HP.\n\nBefore the first player action, generate no quest or quest card. Keep authored start quests. Follow the premise and leave the first choice open. In a quiet opening, answer the stated needs and omit unrelated job leads or recruitment. After play begins, use the usual rules for player-chosen goals.\n\nRead the Background first. Its named people, promises and debts are optional leads; the player chooses which to follow. Quiet play is valid. Apply the world quest rule's global rare-quest criteria to leads from the Background and established local life. Never invent a summons, job board or Dravon complication absent from the Background. Use the actual roster and map. Treat a place the Background names that is not on the map as a small locale in or near the selected city. Never kill, injure or betray a Background character for a quest. The Background grants no attributes, skills, property, office, title or Credits beyond the creator sheet and listed wallet.\nUse the already resolved creator values; this opening adds no attributes, skills, levels or ability points. Resolve its actual family/role branch and chronology without modifying baseline NPC biographies. An incompatible character needs a corrected selection, never silent identity or stat changes.\nPersonal opening wallet: 60 Nexaran Credits. Source: Personal funds remaining after whatever arrangements the Background describes. Do not award that wallet twice.\nOne eligible role bundle: travel or eligible role. Custody and provision: Owned personal effects only; anything the Background says the player carries is an ordinary personal item unless the sheet lists it; lodging, employment, membership or residence exist only if the Background states them and the city permits them. Create no free vehicle, workshop, cargo, weapon or power.\nAfter the opening scene, let leads, jobs and trouble find the player; do not auto-accept a quest or add scene NPCs to the party. Named participants retain their actual personalities and relationships. New ordinary supporting roles do not rewrite permanent NPC records.",
+        "startingItems": [
+          {
+            "item": "Nexaran Credit",
+            "quantity": 60
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
       }
-    ]
+    }
   }
 }

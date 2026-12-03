@@ -1,24 +1,20 @@
 {
   "Ashpan Coastal Flats": {
-    "name": "Ashpan Coastal Flats",
-    "region": "Ashpan Flats",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 12,
-    "y": -14,
-    "basicInfo": "Low black ground running toward the coast, flat enough to walk and rough enough to turn an ankle. Tideclaws come up from the shore at night and Glassmidge swarms rise before storms. The flats sit between the volcanic waste inland and the coast, exposed to both the desert wind and the salt air. Salvage crews cross the flats to reach coastal wreck sites but avoid camping here.",
-    "hiddenInfo": "A dead Derelict Cargo Lifter sits on the flats, its chassis half-sunk into the ash pan. The lifter has been stripped of its cargo but the power core is still warm — Glassmidges cluster on it at night and Dustrunners investigate it at dusk. A salvage crew has tagged the hull for recovery but has not returned. Tideclaw tracks lead from the coast to the hull and back.",
-    "areas": {
-      "Ash Pan Crossing": {
-        "description": "Flat black ground stretching in every direction, the surface broken into irregular plates by thermal cycling. Ash fills the cracks between plates in pale lines. The ground radiates heat in daylight and cools fast after dark. Tracks are easy to read here — every passage leaves prints in the ash between the plates. The coast is a dark line to the south; the volcanic waste rises to the north.",
-        "paths": [
-          "Dead Lifter Hull",
-          "Shore Approach"
-        ],
+    "id": "Ashpan Coastal Flats",
+    "components": {
+      "Location": {
+        "name": "Ashpan Coastal Flats",
+        "region": "Ashpan Flats",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 12,
+        "y": -14,
+        "basicInfo": "Low black ground stretches toward the coast, flat enough to walk across yet broken and rough enough to turn an unwary ankle. Tideclaws come up from the shoreline after dark, and Glassmidge swarms rise before oncoming storms. Caught between the volcanic waste inland and the coast, the expanse lies exposed to both the desert wind and the salt air. Salvage crews cross these flats to reach coastal wreck sites, though they avoid making camp here.",
+        "hiddenInfo": "A dead Derelict Cargo Lifter rests out on the flats, its chassis half-sunk into the ash pan. The machine has already been stripped of its cargo, yet its power core remains stubbornly warm. Glassmidges cluster on the core at night, and Dustrunners come to investigate it at dusk. A salvage crew has tagged the hull for recovery, though the crew has yet to return. Tideclaw tracks trail up from the coast to the hull and back again.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a512488c-1563-4a1e-9da6-0924d15dc5ea.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e43a33d1-e3c6-408b-89a5-5ae0fd989813.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,57 +23,17 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Ash Pan Crossing": true,
+          "Dead Lifter Hull": true,
+          "Shore Approach": true
         }
       },
-      "Dead Lifter Hull": {
-        "description": "A Derelict Cargo Lifter's chassis, half-sunk in the ash pan at a slight tilt, its cargo clamps empty and its hull panels buckled. The power core hums faintly — not dead, not functional, leaking enough energy to draw Glassmidges after dark. A salvage tag is wired to the forward strut. Dustrunner claw marks score the lower hull where the pack has tested the seams for cargo residue.",
-        "paths": [
-          "Ash Pan Crossing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8fd80654-c737-4a45-952d-99e6d02efd10.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Shore Approach": {
-        "description": "The ash pan thins to bare black rock at the coast, the transition marked by salt crusting and Tideclaw tracks — sideways drag marks and claw scores heading inland from the tide line. The rock is slick with spray. At low tide, a gravel beach is visible below the rock shelf. At high tide, the water reaches the rock edge and the Tideclaws come up.",
-        "paths": [
-          "Ash Pan Crossing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/85ac686e-de7e-4a0e-a227-0544b4ad1406.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 151
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7df0ccdb-09c8-4a0b-93a4-6813fe93d6b8.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

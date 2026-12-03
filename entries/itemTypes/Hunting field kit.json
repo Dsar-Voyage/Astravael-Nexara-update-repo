@@ -1,15 +1,24 @@
 {
   "Hunting field kit": {
-    "name": "Hunting field kit",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · Scent-masking compounds, game calls, a compact blind sheet, and a field-dressing roll for hunting common Nexaran game species. Legal hunting requires appropriate permits in most jurisdictions. Dustfall and frontier territories are less particular. [ Standard | Common | Grit and Supply ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Hunting",
-        "value": 1
+    "id": "Hunting field kit",
+    "components": {
+      "ItemDefinition": {
+        "name": "Hunting field kit",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · Scent-masking compounds, game calls, a compact blind sheet, and a field-dressing roll for hunting common Nexaran game species. Legal hunting requires appropriate permits in most jurisdictions. Dustfall and frontier territories are less particular. [ Standard | Common | Grit and Supply ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Hunting",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 278
       }
-    ]
+    }
   }
 }

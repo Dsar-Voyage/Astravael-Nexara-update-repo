@@ -1,29 +1,38 @@
 {
   "Battlefield Composure": {
-    "name": "Battlefield Composure",
-    "description": "🎯 Composure under combat pressure. +5 Tactics, +5 Perception.",
-    "traitNarrativeEffects": "Trained ability to remain calm, observe, and decide under immediate physical threat.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Tactics",
-        "modifier": 5
+    "id": "Battlefield Composure",
+    "components": {
+      "Trait": {
+        "name": "Battlefield Composure",
+        "description": "🎯 Composure under combat pressure. +5 Tactics, +5 Perception.",
+        "traitNarrativeEffects": "Trained ability to remain calm, observe, and decide under immediate physical threat.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Tactics",
+            "modifier": 5
+          },
+          {
+            "skill": "Perception",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "skill": "Perception",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1706
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 30
-      }
-    ]
+    }
   }
 }

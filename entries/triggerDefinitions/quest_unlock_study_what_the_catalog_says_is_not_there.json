@@ -1,53 +1,62 @@
 {
   "quest_unlock_study_what_the_catalog_says_is_not_there": {
-    "name": "quest_unlock_study_what_the_catalog_says_is_not_there",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Ravello Archive House"
+    "id": "quest_unlock_study_what_the_catalog_says_is_not_there",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_study_what_the_catalog_says_is_not_there",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ravello Archive House"
+          },
+          {
+            "type": "read-number",
+            "key": "city.solvraxis",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Study — The Agreement Nobody Can Find",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "House Ravello",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "Nessa Ravello has, in play and to the player's face, shown a lineage reference to a document the catalog says does not exist and asked the player to trace it with her."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At Genealogy Display Hall in Ravello Archive House, Nessa Ravello can offer this work during a direct conversation: Trace Nessa Ravello's reference through the Lineage Records Alcove, the Record Integrity Station and, if Maereth Ravello permits it, the Sealed Record Vaults, and bring Maereth a finding she will enter in the archive or refuse. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Study — The Agreement Nobody Can Find"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.study_what_the_catalog_says_is_not_there",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.study_what_the_catalog_says_is_not_there'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.study_what_the_catalog_says_is_not_there'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.study_what_the_catalog_says_is_not_there',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.solvraxis",
-        "operator": "greaterThanOrEqual",
-        "value": 15
-      },
-      {
-        "type": "quest-status",
-        "questId": "Study — The Agreement Nobody Can Find",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "House Ravello",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "Nessa Ravello has, in play and to the player's face, shown a lineage reference to a document the catalog says does not exist and asked the player to trace it with her."
+      "Template": {},
+      "Order": {
+        "order": 621
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At Genealogy Display Hall in Ravello Archive House, Nessa Ravello can offer this work during a direct conversation: Trace Nessa Ravello's reference through the Lineage Records Alcove, the Record Integrity Station and, if Maereth Ravello permits it, the Sealed Record Vaults, and bring Maereth a finding she will enter in the archive or refuse. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Study — The Agreement Nobody Can Find"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.study_what_the_catalog_says_is_not_there",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.study_what_the_catalog_says_is_not_there'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.study_what_the_catalog_says_is_not_there'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.study_what_the_catalog_says_is_not_there',operator:'set',value:_d});}}}"
+    }
   }
 }

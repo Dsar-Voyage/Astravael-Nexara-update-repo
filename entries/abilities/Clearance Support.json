@@ -1,29 +1,38 @@
 {
   "Clearance Support": {
-    "name": "Clearance Support",
-    "description": "Support a patient's own clearing of a toxin, venom or infection, keeping failing organs working while the body does the removal.\n\nScope moves from wounds to whole-body burden: the user sustains kidney, liver and immune effort through a poisoning or a septic crisis under continuous contact. Refinement lets the support be maintained while moving a patient or splitting attention across a small number of them. It is not an antidote, does not identify what the toxin is, cannot clear what the body has no way to clear, and a dose beyond the body's survivable range still kills. The user's own body carries a proportional share of the strain.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Clearance Support",
+    "components": {
+      "Ability": {
+        "name": "Clearance Support",
+        "description": "Support a patient's own clearing of a toxin, venom or infection, keeping failing organs working while the body does the removal.\n\nScope moves from wounds to whole-body burden: the user sustains kidney, liver and immune effort through a poisoning or a septic crisis under continuous contact. Refinement lets the support be maintained while moving a patient or splitting attention across a small number of them. It is not an antidote, does not identify what the toxin is, cannot clear what the body has no way to clear, and a dose beyond the body's survivable range still kills. The user's own body carries a proportional share of the strain.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Biological field and recovery support",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Biological field and recovery support",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 415
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

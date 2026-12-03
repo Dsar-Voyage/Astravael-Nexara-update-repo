@@ -1,31 +1,40 @@
 {
   "Air currents and pressure": {
-    "name": "Air currents and pressure",
-    "description": "You move the air itself — driving currents, clearing sightlines, pushing loose objects, or creating a meaningful gust where you need one. Your affinity works with the air that's actually there.\n\nPracticed technique: *Crosscurrent* — drive an air current to clear a sightline or push a loose object.\n\nGood for: ventilation, visibility, ranged deflection, crowd situations, environmental hazards.",
-    "traitNarrativeEffects": "Air currents and pressure expression. The character drives actual air currents for clearing, pushing, and environmental control. Affected air must exist — no vacuum creation, weather sovereignty, or guaranteed stopping power against every target. Wind in enclosed spaces behaves differently than outdoors. Practice grants Crosscurrent and Affinity Control +10. Effort and stamina apply; sustained gale-force output depletes the user quickly.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Affinity Control",
-        "modifier": 1
+    "id": "Air currents and pressure",
+    "components": {
+      "Trait": {
+        "name": "Air currents and pressure",
+        "description": "You move the air itself — driving currents, clearing sightlines, pushing loose objects, or creating a meaningful gust where you need one. Your affinity works with the air that's actually there.\n\nPracticed technique: *Crosscurrent* — drive an air current to clear a sightline or push a loose object.\n\nGood for: ventilation, visibility, ranged deflection, crowd situations, environmental hazards.",
+        "traitNarrativeEffects": "Air currents and pressure expression. The character drives actual air currents for clearing, pushing, and environmental control. Affected air must exist — no vacuum creation, weather sovereignty, or guaranteed stopping power against every target. Wind in enclosed spaces behaves differently than outdoors. Practice grants Crosscurrent and Affinity Control +10. Effort and stamina apply; sustained gale-force output depletes the user quickly.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Affinity Control",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Crosscurrent"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1495
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Crosscurrent"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

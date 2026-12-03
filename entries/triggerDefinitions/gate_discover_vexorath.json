@@ -1,43 +1,52 @@
 {
   "gate_discover_vexorath": {
-    "name": "gate_discover_vexorath",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Vexorath Gate District"
+    "id": "gate_discover_vexorath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gate_discover_vexorath",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Vexorath Gate District"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.gate_discover_vexorath",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Vexorath Gate District",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "gate.vexorath",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "The player has discovered Vexorath Gate District in Vexorath. Vexorath Gate District — every normal non-Contair arrival enters through here. Visitor processing, diagnostics, and cargo transfer under strict Contair standards. The architecture is precision applied to throughput. Genesis security presence is constant. This gate is now available as a fast travel point."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.gate_discover_vexorath",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.gate_discover_vexorath",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 382
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Vexorath Gate District",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "write-number",
-        "key": "gate.vexorath",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The player has discovered Vexorath Gate District in Vexorath. Vexorath Gate District — every normal non-Contair arrival enters through here. Visitor processing, diagnostics, and cargo transfer under strict Contair standards. The architecture is precision applied to throughput. Genesis security presence is constant. This gate is now available as a fast travel point."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.gate_discover_vexorath",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

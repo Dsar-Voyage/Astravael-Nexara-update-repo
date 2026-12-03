@@ -17,15 +17,17 @@ much faster now, and every fix that ships is published here with its change list
 | [`CHANGES.md`](CHANGES.md) | **Start here.** One entry per published update: what changed, why, and which files to copy. |
 | [`SECTIONS.md`](SECTIONS.md) | Every section with its category, size, entry count and whether it changed in the latest update. |
 | [`sections/`](sections/) | One file per section: the exact value of that section. |
-| [`entries/`](entries/) | The big sections split into one file per entry, each folder with an `INDEX.md` (entry name → file). |
+| [`entries/`](entries/) | The big sections split into one file per entry (`{"<id>": <entity>}`), each folder with an `INDEX.md` (entry name → id → file). |
 | [`world/Astravael_Nexara.json`](world/Astravael_Nexara.json) | The complete world document (`data.world`), as published. |
 | [`world/Astravael_Nexara.studio.json`](world/Astravael_Nexara.studio.json) | `initialGameState` only, the editor's world JSON. |
 | [`releases/`](releases/) | Per release: `<release>.changes.md` (machine list of changed sections and entries) and `<release>.hashes.json`. |
 | [`MANIFEST.json`](MANIFEST.json) | Current release, schema version and file hashes. |
 
-The files use Voyage's current layout: triggers are in `triggerDefinitions`, and quests, quest triggers, arcs and
-narrative events are inside `parties` (the files `parties.quests`, `parties.questTriggers`, `parties.arcs`,
-`parties.narrativeEvents`).
+The files use Voyage's current layout, engine v38 (since 2026-12-02): the world keeps every record as an entity in
+`initialGameState.entities`, and each record section here (`npcs`, `locations`, `areas`, `triggerDefinitions`,
+`quests`, `questTriggers`, `narrativeEvents`, `arcs` ...) holds those entities keyed by id. An id is usually the
+record's name; it is an 8-character id where the name collides with another record type. Releases up to 10.23 used
+the older layout (`parties.quests` and so on); they are in this repository's git history.
 
 ## Updating your own save or remix
 

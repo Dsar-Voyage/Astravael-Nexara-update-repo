@@ -1,38 +1,47 @@
 {
   "rep_ripple_claimants_to_bent_halo_50": {
-    "name": "rep_ripple_claimants_to_bent_halo_50",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.claimants",
-        "operator": "greaterThanOrEqual",
-        "value": 50
+    "id": "rep_ripple_claimants_to_bent_halo_50",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_ripple_claimants_to_bent_halo_50",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.claimants",
+            "operator": "greaterThanOrEqual",
+            "value": 50
+          },
+          {
+            "type": "read-number",
+            "key": "ripple.claimants_to_bent_halo_50",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "ripple.claimants_to_bent_halo_50",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.bent_halo",
+            "operator": "subtract",
+            "value": 5
+          },
+          {
+            "type": "story",
+            "instruction": "The Claimants' bounty operations cut into Halo territory. The player's significant standing with The Claimants is costing them ground with The Bent Halo. This should color interactions with The Bent Halo members — not dramatically, but perceptibly."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "ripple.claimants_to_bent_halo_50",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 163
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "ripple.claimants_to_bent_halo_50",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.bent_halo",
-        "operator": "subtract",
-        "value": 5
-      },
-      {
-        "type": "story",
-        "instruction": "The Claimants' bounty operations cut into Halo territory. The player's significant standing with The Claimants is costing them ground with The Bent Halo. This should color interactions with The Bent Halo members — not dramatically, but perceptibly."
-      }
-    ]
+    }
   }
 }

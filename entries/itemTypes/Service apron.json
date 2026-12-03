@@ -1,15 +1,24 @@
 {
   "Service apron": {
-    "name": "Service apron",
-    "category": "Tool",
-    "description": "⚪ Common · An anatomy-compatible portable work apron with practical empty pockets. It is ordinary service clothing without armor protection. Fit the actual species, body and chosen specialty. Civilian personal equipment only: no skill, power, permit, privileged access, unlimited supply or premium capability. Preserve actual condition and custody. [ Basic | Common | Relstaris Grand Market ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Hospitality",
-        "value": 1
+    "id": "Service apron",
+    "components": {
+      "ItemDefinition": {
+        "name": "Service apron",
+        "category": "Tool",
+        "description": "⚪ Common · An anatomy-compatible portable work apron with practical empty pockets. It is ordinary service clothing without armor protection. Fit the actual species, body and chosen specialty. Civilian personal equipment only: no skill, power, permit, privileged access, unlimited supply or premium capability. Preserve actual condition and custody. [ Basic | Common | Relstaris Grand Market ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Hospitality",
+            "value": 1
+          }
+        ],
+        "slot": "Carried gear"
+      },
+      "Template": {},
+      "Order": {
+        "order": 98
       }
-    ],
-    "slot": "Carried gear"
+    }
   }
 }

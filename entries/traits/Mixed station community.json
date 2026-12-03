@@ -1,43 +1,52 @@
 {
   "Mixed station community": {
-    "name": "Mixed station community",
-    "description": "you grew up on a mixed-species orbital or surface station on Xeon, part of a close-knit community dependent on shared infrastructure and cooperation across species lines.\n\nNo station is invented. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Intellect, +5 Inspection.",
-    "traitNarrativeEffects": "Mixed station community formative background means growing up in a contained, multi-species environment. The character understands shared infrastructure, inspects systems by habit and is comfortable with close-quarters cooperation across species. Present situations involving station life, system maintenance and cross-species community dynamics. Explicit alternatives: intellect; Logistics => [Creator culture] Mixed station community / intellect / K133; intellect; Hospitality => [Creator culture] Mixed station community / intellect / K043; charisma; Inspection => [Creator culture] Mixed station community / charisma / K077; charisma; Logistics => [Creator culture] Mixed station community / charisma / K133; charisma; Hospitality => [Creator culture] Mixed station community / charisma / K043. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "awareness",
-        "modifier": 1
+    "id": "Mixed station community",
+    "components": {
+      "Trait": {
+        "name": "Mixed station community",
+        "description": "you grew up on a mixed-species orbital or surface station on Xeon, part of a close-knit community dependent on shared infrastructure and cooperation across species lines.\n\nNo station is invented. This is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Intellect, +5 Inspection.",
+        "traitNarrativeEffects": "Mixed station community formative background means growing up in a contained, multi-species environment. The character understands shared infrastructure, inspects systems by habit and is comfortable with close-quarters cooperation across species. Present situations involving station life, system maintenance and cross-species community dynamics. Explicit alternatives: intellect; Logistics => [Creator culture] Mixed station community / intellect / K133; intellect; Hospitality => [Creator culture] Mixed station community / intellect / K043; charisma; Inspection => [Creator culture] Mixed station community / charisma / K077; charisma; Logistics => [Creator culture] Mixed station community / charisma / K133; charisma; Hospitality => [Creator culture] Mixed station community / charisma / K043. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          },
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Inspection",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — orbital/station"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Human — Terra",
+          "Human — Xeon",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "intellect",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 710
       }
-    ],
-    "skills": [
-      {
-        "skill": "Inspection",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — orbital/station"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Human — Terra",
-      "Human — Xeon",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys"
-    ],
-    "requirements": []
+    }
   }
 }

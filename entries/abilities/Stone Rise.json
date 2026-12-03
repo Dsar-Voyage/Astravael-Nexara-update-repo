@@ -1,20 +1,29 @@
 {
   "Stone Rise": {
-    "name": "Stone Rise",
-    "description": "Raise a contacted patch of loose or continuous workable stone into a simple obstruction or foothold.\n\nThis track selects stone displacement. Magma, heat and every other Tacitus effect are not bundled in; material, support and collateral effects are real. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Geo-volcanic expression",
-        "amount": 1
+    "id": "Stone Rise",
+    "components": {
+      "Ability": {
+        "name": "Stone Rise",
+        "description": "Raise a contacted patch of loose or continuous workable stone into a simple obstruction or foothold.\n\nThis track selects stone displacement. Magma, heat and every other Tacitus effect are not bundled in; material, support and collateral effects are real. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Geo-volcanic expression",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 58
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

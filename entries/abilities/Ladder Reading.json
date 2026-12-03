@@ -1,24 +1,33 @@
 {
   "Ladder Reading": {
-    "name": "Ladder Reading",
-    "description": "Read where another Elyri stands on the overuse ladder — dimmed eyes, flicker, weakness, the first transparency — by sight and field sense, and read your own state honestly.\n\nPracticed scope is diagnosis by Elyri biology: the reading is of visible and field-sensed signs, so a cloaked or distant Elyri cannot be read, and it tells the rung, not the cause. It grants no treatment and no ability to steady anyone. Reading your own rung is easier than admitting it; the ability gives the truth, not the will to stop.\n\n[species baseline refined by training]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Ladder Reading",
+    "components": {
+      "Ability": {
+        "name": "Ladder Reading",
+        "description": "Read where another Elyri stands on the overuse ladder — dimmed eyes, flicker, weakness, the first transparency — by sight and field sense, and read your own state honestly.\n\nPracticed scope is diagnosis by Elyri biology: the reading is of visible and field-sensed signs, so a cloaked or distant Elyri cannot be read, and it tells the rung, not the cause. It grants no treatment and no ability to steady anyone. Reading your own rung is easier than admitting it; the ability gives the truth, not the will to stop.\n\n[species baseline refined by training]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "qZBV7Nph",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Elyri",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 483
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

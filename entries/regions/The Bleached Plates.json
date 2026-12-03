@@ -1,28 +1,36 @@
 {
   "The Bleached Plates": {
-    "x": 16,
-    "y": -10,
-    "name": "The Bleached Plates",
-    "basicInfo": "[Transit · High] Wide bleached plates of stone lie edge to edge here, their joints packed with grey dust, the whole surface throwing back a hard uniform light. Heat shimmer sits over it from mid-morning onward. There is no shade of any kind and no relief in the shape of the ground. The plates are level enough to run a wheel across and dished very slightly, so the dust in the joints stays where it settles. A flier comes down anywhere on them without trouble and gains nothing by it.\n\nThe fissures and tubes of The Bleached Plates give real shade and real drops, and cut across any line of travel. Nothing here is patrolled, maintained or mapped.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Bleached Plates",
+    "components": {
+      "Region": {
+        "x": 16,
+        "y": -10,
+        "name": "The Bleached Plates",
+        "basicInfo": "[Transit · High] Wide bleached plates of stone lie edge to edge here, their joints packed with grey dust, the whole surface throwing back a hard uniform light. Heat shimmer sits over it from mid-morning onward. There is no shade of any kind and no relief in the shape of the ground. The plates are level enough to run a wheel across and dished very slightly, so the dust in the joints stays where it settles. A flier comes down anywhere on them without trouble and gains nothing by it.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f290126e-064b-4fb7-b2c8-a1dfc5e3d4b9.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/23d6f6a4-64f1-494c-a221-7084106e199a.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The fissures and tubes of The Bleached Plates give real shade and real drops, and cut across any line of travel. Nothing here is patrolled, maintained or mapped.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 156
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

@@ -1,5 +1,24 @@
 # Updating your save or remix
 
+> **Engine v38 (since 2026-12-02).** Voyage now stores worlds and saves as *entities*: every record (NPC, location,
+> area, trigger, quest, event ...) is one entity `{"id", "components": {"<Type>": {...}}}`. Releases from 11.30 on are
+> written in that layout: each entry file is `{"<id>": <entity>}`, keyed the way the world keys it. What we know about
+> v38 saves so far (from updating our own saves on 2026-11-28):
+>
+> - In the State Editor the sections are `entities.*`. Running triggers are `entities.Trigger`, keyed by an
+>   8-character id with the trigger under `components.Trigger`; the world's definitions are
+>   `entities.triggerDefinitions`, keyed by name. Each party lists its running triggers in run order under
+>   `entities.parties → <party> → components.Party.triggers`.
+> - A **new** record you add to a save needs an unused 8-character id (letters and digits), never a name key.
+> - Typed location references in a save are **location ids** (party-location conditions, npc-placement and
+>   party-location effects). Area names and script text stay names.
+> - **Game → Advanced → "Auto-update world settings"** refreshes world content (traits, NPC and location text and
+>   similar) when the save loads, but **not** triggers or events.
+>
+> For an update that changes many triggers, **starting a new game is by far the safest choice.** The step-by-step
+> below was written for the older layout; the same idea (back up, copy only what changed, review, save, reload)
+> still applies.
+
 This procedure was tested 2026-11-11 on the same Voyage engine with a running save: a fixed trigger was copied from
 the matching public repository into the save with the in-game State Editor, the save was reloaded, and on the next turn the
 game's Logs showed the trigger's "effect applied". A whole section (`aiInstructions`) was also pasted to check

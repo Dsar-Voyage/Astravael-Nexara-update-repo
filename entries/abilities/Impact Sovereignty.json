@@ -1,24 +1,33 @@
 {
   "Impact Sovereignty": {
-    "name": "Impact Sovereignty",
-    "description": "Absorb and redistribute impact energy at a scale that handles structural-grade forces—explosions, collisions, falling debris. The absorbed energy must be dissipated; holding it is dangerous.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Impact absorption",
-        "amount": 1
+    "id": "Impact Sovereignty",
+    "components": {
+      "Ability": {
+        "name": "Impact Sovereignty",
+        "description": "Absorb and redistribute impact energy at a scale that handles structural-grade forces—explosions, collisions, falling debris. The absorbed energy must be dissipated; holding it is dangerous.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Impact absorption",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 211
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Route Memory": {
-    "name": "Route Memory",
-    "description": "Navigate efficiently through complex or unfamiliar urban environments by retaining spatial layout from a single pass. Changes since the last visit are not accounted for.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Urban Orientation",
-        "amount": 1
+    "id": "Route Memory",
+    "components": {
+      "Ability": {
+        "name": "Route Memory",
+        "description": "Navigate efficiently through complex or unfamiliar urban environments by retaining spatial layout from a single pass. Changes since the last visit are not accounted for.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Urban Orientation",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Navigation",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 5
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Navigation",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 156
       }
-    ],
-    "bonus": 15,
-    "cooldown": 4
+    }
   }
 }

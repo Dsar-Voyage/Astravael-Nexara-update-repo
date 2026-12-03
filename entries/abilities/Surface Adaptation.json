@@ -1,20 +1,29 @@
 {
   "Surface Adaptation": {
-    "name": "Surface Adaptation",
-    "description": "Shift surface texture, colour, and apparent composition within the core pattern’s range. The change is controlled and deliberate, not instantaneous disguise—close inspection under good conditions reveals the reshaping.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Olyth",
-        "amount": 1
+    "id": "Surface Adaptation",
+    "components": {
+      "Ability": {
+        "name": "Surface Adaptation",
+        "description": "Shift surface texture, colour, and apparent composition within the core pattern’s range. The change is controlled and deliberate, not instantaneous disguise—close inspection under good conditions reveals the reshaping.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "zwlIrWWV",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Reshaping",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Reshaping",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 190
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

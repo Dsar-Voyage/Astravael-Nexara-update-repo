@@ -1,37 +1,46 @@
 {
   "discover_location_corsair_compound": {
-    "name": "discover_location_corsair_compound",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Corsair Compound"
+    "id": "discover_location_corsair_compound",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_corsair_compound",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "Corsair Compound",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found Corsair Compound for the first time. The Corsair Compound is one of the busiest houses on the Concourse, because almost every major Relstaris institution depends on movement, cargo, visitors or commercial negotiation. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_corsair_compound",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "Corsair Compound",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_corsair_compound",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_corsair_compound",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 740
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Corsair Compound",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found Corsair Compound for the first time. The Corsair Compound is one of the busiest houses on the Concourse, because almost every major Relstaris institution depends on movement, cargo, visitors or commercial negotiation. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_corsair_compound",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

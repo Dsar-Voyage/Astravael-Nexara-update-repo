@@ -1,22 +1,20 @@
 {
   "Lunar Gate District": {
-    "name": "Lunar Gate District",
-    "region": "The Forest Gate",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Solvraxis's arrival district: three Lunar Gate platforms serving Relstaris, Korrvane and Helvyra, an orientation hall, a calm waiting court and a peace line where weapons are screened. The platforms sit under white stone and dark star-glass with silver-blue light, generously spaced, and nothing about the district is built to hurry anyone through it. Arrivals step off a Gate, clear a screening line run as hospitality rather than inspection, and are oriented before they go further: city customs, what is socially expected, and the weapons law explained as civic trust. Anyone who would rather not take unfamiliar aerial lanes is pointed toward the Public Transit Rings, which is an ordinary suggestion rather than a concession. House Orvessa keeps a reception desk here and houses guests at its own guesthouse, so a newcomer is met by the same family at both ends. Traffic is steady rather than heavy: Solvraxis is connected without ever having become a thoroughfare, and it uses the network carefully. Sensitive movement is handled quietly at the district's far end. Clean, selective and unhurried, watchful without feeling oppressive. Most visitors form their impression of the whole city here, in about twenty minutes.",
-    "hiddenInfo": "Solvraxis connects to three cities and no more, which is a standing choice about what the city wants arriving. The district's work is largely social: arrivals are taught the weapons law as civic trust rather than confiscation before anyone has a chance to test it, and after orientation newcomers are pointed at the Public Transit Rings rather than sent straight into unfamiliar aerial lanes. That leaves Restricted Transit Control as the quiet end of the operation, where an arrival needing Castro or Valcoro representation is handled and where Dravon pressure at the city edge is absorbed before it becomes visible anywhere else. What makes a transit restricted, who authorises it and what the procedure involves are not posted and not explained. Secondary pressure accumulates here too: suspicious arrivals, visitors probing the weapon-free law for a loophole, cargo spillover that pulls Darian Bellovari down from the market, and Genesis students off the Korrvane platform who read Castro restraint as weakness and are corrected about it very politely.",
-    "areas": {
-      "Relstaris Gate Platform": {
-        "description": "The platform serving Relstaris, the capital connection and the most consequential civic business the district handles. It is a clean open platform under high light, with boarding space, seating set back from the arch and staff positions where they can be found without being conspicuous. Darkstar Castro resides at the Relstaris Citadel as Core Holder, which gives this arch a political weight the staff never mention aloud. Official parties, civic correspondence and ordinary travellers all use it, and the staff make no visible distinction between them. Departures are called calmly, and nobody is hurried onto a Gate. Anyone who misses a departure is simply put on the next one, which happens often enough that the procedure is entirely routine.",
-        "paths": [
-          "Gate Security Peace Line",
-          "Korrvane Gate Platform"
-        ],
+    "id": "Lunar Gate District",
+    "components": {
+      "Location": {
+        "name": "Lunar Gate District",
+        "region": "The Forest Gate",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Solvraxis's arrival district: three Lunar Gate platforms serving Relstaris, Korrvane and Helvyra, an orientation hall, a calm waiting court and a peace line where weapons are screened. The platforms sit under white stone and dark star-glass with silver-blue light, generously spaced, and nothing about the district is built to hurry anyone through it. Arrivals step off a Gate, clear a screening line run as hospitality rather than inspection, and are oriented before they go further: city customs, what is socially expected, and the weapons law explained as civic trust. Anyone who would rather not take unfamiliar aerial lanes is pointed toward the Public Transit Rings, which is an ordinary suggestion rather than a concession. House Orvessa keeps a reception desk here and houses guests at its own guesthouse, so a newcomer is met by the same family at both ends. Traffic is steady rather than heavy: Solvraxis is connected without ever having become a thoroughfare, and it uses the network carefully. Sensitive movement is handled quietly at the district's far end. Clean, selective and unhurried, watchful without feeling oppressive. Most visitors form their impression of the whole city here, in about twenty minutes.",
+        "hiddenInfo": "Solvraxis connects to three cities and no more, a standing choice about what the city wants arriving. Most of the district's work is social. Arrivals are taught the weapons law as a matter of civic trust rather than confiscation before anyone has a chance to test it, and once orientation finishes, newcomers are directed toward the Public Transit Rings rather than sent straight out into unfamiliar aerial lanes. That leaves Restricted Transit Control to serve as the quiet end of the operation, where an arrival requiring Castro or Valcoro representation is handled and where Dravon pressure reaching the city edge is absorbed before it becomes visible anywhere else. What makes a particular transit restricted, who authorizes it, and what the handling procedure actually involves are neither posted nor explained. Secondary pressure accumulates here as well, from suspicious arrivals, visitors probing the weapon-free law for a loophole, cargo spillover that pulls Darian Bellovari down from the market, and Genesis students stepping off the Korrvane platform who misread Castro restraint as weakness and are corrected about it very politely.",
+        "x": 100,
+        "y": 245,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e68fc276-5d6a-4cca-b0f3-070157bcb6f1.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f6680259-e592-4ab2-a3ed-3a69b3ae93f3.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -25,160 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Relstaris Gate Platform": true,
+          "Korrvane Gate Platform": true,
+          "Helvyra Gate Platform": true,
+          "Arrival Orientation Hall": true,
+          "Visitor Waiting Court": true,
+          "Gate Security Peace Line": true,
+          "Orvessa Guest Reception Desk": true,
+          "Restricted Transit Control": true
         }
       },
-      "Korrvane Gate Platform": {
-        "description": "The Korrvane platform, where House Genesis arrivals step into a city that outlaws weapons. The platform itself is identical in build and light to the others, and the difference is entirely in who comes through it. The contrast does most of the work by itself: a culture built on public proving meeting one that considers proving largely unnecessary. Arrivals expecting to be challenged are instead greeted and offered directions, which lands differently on different people. Orientation staff are practised at explaining the difference without it sounding like a correction, and they do it several times a day. The prohibition applies to a blade bought anywhere else, and saying so politely at the start saves a longer conversation at the screening line.",
-        "paths": [
-          "Gate Security Peace Line",
-          "Relstaris Gate Platform",
-          "Helvyra Gate Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/37c13ef3-062a-4283-9b28-a837a1ccd4f4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Helvyra Gate Platform": {
-        "description": "The Helvyra platform, connecting Solvraxis to the movement and trade hub it uses carefully and selectively. It handles more freight interest than the other platforms and still does not feel like a freight platform: the same pale stone, the same unhurried spacing, goods handled in their own area away from the arriving passengers. Much of what the city does not make itself arrives through here or through Corsair routes. Merchants and couriers are regulars and are known to the staff by sight. Traffic is steady rather than heavy, because Solvraxis is connected without ever having become a thoroughfare. Travellers arriving from a busier city usually notice the quiet before they notice anything else about the district.",
-        "paths": [
-          "Gate Security Peace Line",
-          "Korrvane Gate Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/28e6eac7-c336-4ca6-bd13-500f85eb748e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Arrival Orientation Hall": {
-        "description": "Where visitors are oriented before they go further: city customs, what is socially expected, and the weapons law explained as civic trust rather than confiscation. The hall is bright and open with seating in groups, staff who come to people rather than waiting to be approached, and displays that answer the ordinary questions so that staff time goes to the unusual ones. Guesthouse orientation cards are handed out here. The explanation is short, friendly and entirely unapologetic, and it covers what to do with something that cannot be brought in. Newcomers who would rather not take unfamiliar aerial lanes are pointed toward the Public Transit Rings instead, which is offered as a convenience and taken as one.",
-        "paths": [
-          "Gate Security Peace Line",
-          "Visitor Waiting Court",
-          "Orvessa Guest Reception Desk",
-          "Restricted Transit Control"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ebfb22a-e532-4683-b57d-c9f9ce240be4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Visitor Waiting Court": {
-        "description": "A calm court with seating, water and clear sightlines, where visitors wait for orientation, for someone meeting them, or for a question to be resolved. The seating is comfortable and spread out, the sightlines mean anyone looking for a particular face can find it from the entrance, and there is nothing anywhere that counts down or hurries a queue along. The waiting is not engineered to pressure anyone, which arrivals from harder cities find disorienting for about ten minutes and restful for the rest of it. Staff pass through, answer what they are asked and move on. Children use the open middle of the court, and nobody suggests that they should not.",
-        "paths": [
-          "Arrival Orientation Hall",
-          "Orvessa Guest Reception Desk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7219d368-79df-48d8-98cd-967ba45f4ea0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Gate Security Peace Line": {
-        "description": "The screening line, run as a peace-line check in the Valcoro manner: courteous, unhurried, and closer to hospitality than to inspection. The line is short, the staff stand on the same side of it as the people they are screening, and the check is explained while it is happening. Weapons are screened because the city is weapon-free by civic trust and the line exists to keep that true. Someone carrying a blade bought elsewhere is told so plainly and helped to make arrangements, without being treated as a problem. Nobody working it is armed, and nothing about it is staged to intimidate. The whole exchange usually takes less time than the explanation that accompanies it.",
-        "paths": [
-          "Relstaris Gate Platform",
-          "Korrvane Gate Platform",
-          "Helvyra Gate Platform",
-          "Arrival Orientation Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b5fd3564-6177-4784-abc6-3ad3b4b4d0b3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Orvessa Guest Reception Desk": {
-        "description": "House Orvessa's desk in the arrivals district, where Calessa Orvessa meets guests as they clear orientation. It is a plain staffed desk with chairs beside it rather than in front of it, placed where people arriving from orientation will pass it without having to look for it. Names checked, rooms arranged, a first conversation that is genuinely a welcome rather than a formality. Guests are asked what they need rather than told what is available, and the answer usually includes something practical about the next day. The House receives visitors here and houses them at its Lunar Gate Guesthouse, with the same family at both ends. A guest who arrives with nothing arranged is still sorted out before they leave the desk.",
-        "paths": [
-          "Arrival Orientation Hall",
-          "Visitor Waiting Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/005cd125-fe92-47e9-9fc5-6cd1c75d4ffd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Restricted Transit Control": {
-        "description": "The quiet end of the district, where sensitive movement is handled away from the public platforms. It is a plain working space, deliberately unremarkable, with no signage suggesting what it is for and no view of it from the arrival areas. Castro or Valcoro representatives appear when an arrival needs them, and Dravon pressure reaching the city edge is dealt with here first. Whatever happens here happens calmly and at conversational volume, which is the district's standard for everything else as well. What makes a transit restricted, and who authorises it, is posted nowhere. Staff elsewhere in the district know it exists and know not to speculate about it in front of visitors.",
-        "paths": [
-          "Arrival Orientation Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d444f8b0-a295-401e-bf87-13b8ba2cba47.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 95
       }
-    },
-    "x": 100,
-    "y": 245,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c125e3ea-9c9a-4d4a-a451-b60ad7948a97.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

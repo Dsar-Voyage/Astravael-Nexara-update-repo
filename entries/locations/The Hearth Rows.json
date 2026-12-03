@@ -1,22 +1,20 @@
 {
   "The Hearth Rows": {
-    "name": "The Hearth Rows",
-    "region": "The Hearth Rows",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The Hearth Rows are Ignivex's residential districts: housing built around communal heat cores, with shared courtyards, neighborhood fire markers and emergency shelters close at hand. This is everyday life under standing pressure — family kitchens, shared heat, children underfoot, and civic defense traditions carried at neighborhood level. The rows are built close and stepped, housing gathered around communal heat cores that are regulated and maintained as common property, with shared courtyards between the blocks, marked heat-safe routes threading through them and reinforced shelters never far from any door. The walls are dark stone, doors stand open for the air, and each block carries a fire marker at its corner with a small maintained flame identifying the row and its muster point. Ordinary life is loud and communal: kitchens opening toward the courts, cooking heat drawn off the shared core, children underfoot on the paving. Alerts interrupt all of it and drills rehearse the interruption, and then the rows go back to what they were doing, because the meals, the repairs and the festival work are what the defending is for. Hospitality arrives faster than a visitor expects, and privacy does not exist at all. Lysa Caldris coordinates the civilian-defense side of it.",
-    "hiddenInfo": "Ordinary domestic life here runs on the assumption that the city will be attacked again. Lysa Caldris's work — neighborhood defense shelters, emergency supply caches, heat-safe routes and civilian alert drills — is woven into the calendar alongside meals and school, and families who treat the drills casually get spoken to by their neighbours rather than by any official. That produces its own friction: households argue over stored supplies, over which children are trusted with shelter keys, and over whether readiness has tipped into fear. The Rows also sit downstream of every other district's tensions. A forge rivalry, a market grudge or a Crucible Yard humiliation comes home at the end of the shift and is aired on the Row Step, and a dispute that outgrows the Step becomes the kind that reaches the Smoke Court. Caldris Wallworks connects here, so the district that builds the shelters is the same one the residents already know by name.",
-    "areas": {
-      "The Communal Heat Cores": {
-        "description": "Shared heat cores sit at the centre of each housing cluster, regulated and maintained as common property. Households draw cooking and living heat from them. Each core stands enclosed at the centre of its cluster, plated and vented, with access panels only the maintenance rotation opens and a hum that carries through the walls of every house drawing from it. Feeds run out from there to kitchens and living spaces. Households take their turn on the checking roster, and a family that skips theirs hears about it at the Row Step rather than from anyone official. Core maintenance days are neighborhood events by default, because everyone's evening meal depends on the same assembly working properly.",
-        "paths": [
-          "The Family Kitchens",
-          "The Shared Courtyards"
-        ],
+    "id": "The Hearth Rows",
+    "components": {
+      "Location": {
+        "name": "The Hearth Rows",
+        "region": "o6OtkGiE",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The Hearth Rows are Ignivex's residential districts: housing built around communal heat cores, with shared courtyards, neighborhood fire markers and emergency shelters close at hand. This is everyday life under standing pressure — family kitchens, shared heat, children underfoot, and civic defense traditions carried at neighborhood level. The rows are built close and stepped, housing gathered around communal heat cores that are regulated and maintained as common property, with shared courtyards between the blocks, marked heat-safe routes threading through them and reinforced shelters never far from any door. The walls are dark stone, doors stand open for the air, and each block carries a fire marker at its corner with a small maintained flame identifying the row and its muster point. Ordinary life is loud and communal: kitchens opening toward the courts, cooking heat drawn off the shared core, children underfoot on the paving. Alerts interrupt all of it and drills rehearse the interruption, and then the rows go back to what they were doing, because the meals, the repairs and the festival work are what the defending is for. Hospitality arrives faster than a visitor expects, and privacy does not exist at all. Lysa Caldris coordinates the civilian-defense side of it.",
+        "hiddenInfo": "Ordinary domestic life here runs on the assumption that the city will be attacked again. Lysa Caldris's work — neighborhood defense shelters, emergency supply caches, heat-safe routes and civilian alert drills — is woven into the calendar alongside meals and school, and families who treat the drills casually get spoken to by their neighbors rather than by any official. That produces its own friction: households argue over stored supplies, over which children are trusted with shelter keys, and over whether readiness has tipped into fear. The Rows also sit downstream of every other district's tensions. A forge rivalry, a market grudge or a Crucible Yard humiliation comes home at the end of the shift and is aired on the Row Step, and a dispute that outgrows the Row Step becomes the kind that reaches the Smoke Court. Caldris Wallworks connects here, so the district that builds the shelters is the same one the residents already know by name.",
+        "x": 88,
+        "y": 177,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4df265d9-7eb5-419e-8670-082695e5faf2.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a64d97b-f1bf-4101-80f5-26387fcbbd4b.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -25,200 +23,25 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Communal Heat Cores": true,
+          "The Family Kitchens": true,
+          "The Shared Courtyards": true,
+          "The Emergency Shelters": true,
+          "The Fire Markers": true,
+          "The Drill Yard": true,
+          "The Supply Caches": true,
+          "The Heat-Safe Routes": true,
+          "The Row Step": true,
+          "The Low Flame": true,
+          "Player Home — Ignivex": true
         }
       },
-      "The Family Kitchens": {
-        "description": "Household kitchens built directly off the shared heat supply, opening toward the courts rather than away from them. Cooking is social and loud. Kitchens run along the courtyard side of each house, open-fronted, the heat feed built into the counter and cookware hung where it can be reached without looking. Doors stay open through the evening. Meals are cooked in quantity on the assumption that somebody else's children will be eating, and the geothermal cooking methods that alarm outsiders are simply how a household gets a meal onto the table. Ignivex families argue over seasoning as seriously as over politics, and the smell of a neighbour's meal is a standing invitation nobody bothers to formalise.",
-        "paths": [
-          "The Communal Heat Cores",
-          "The Shared Courtyards"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ab437ff-4a6f-4c00-9abf-36933a6076c4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Shared Courtyards": {
-        "description": "Enclosed courts between the housing blocks, shaded and paved, where children play, neighbours sit and household life spills outdoors. Everything communal happens here. The courts are paved and screened overhead, furnished with whatever the households have put there: benches, drying lines, a worn patch of play surface, stored crates that are supposed to be moved and never are. The light is warm and controlled. The same court holds a musician's evening session, a drill muster and a long argument about the crates, sometimes in the same week. They are also where a household's business stops being private, which residents accept as the price of the arrangement.",
-        "paths": [
-          "The Communal Heat Cores",
-          "The Family Kitchens",
-          "The Fire Markers",
-          "The Heat-Safe Routes",
-          "The Low Flame",
-          "The Row Step"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d88983b9-bbc1-4d29-a2be-28aba7eab604.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Emergency Shelters": {
-        "description": "Reinforced neighborhood shelters stocked and maintained under Lysa Caldris's civilian-defense coordination, with heat-sealed doors and marked capacities. Families know their assigned shelter by heart. The shelters are built into the blocks themselves, heat-sealed, stocked and signed with ember-line guidance running to the doors from every direction a resident might come from. Wardens check stock and seals on rotation under Lysa Caldris's coordination. Places are assigned by household rather than taken by whoever arrives first, and a family that turns up at the wrong door during a drill is corrected on the spot and does not forget it. Children are taught the route before they are taught to read the signs on it.",
-        "paths": [
-          "The Heat-Safe Routes",
-          "The Supply Caches"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad5be21f-e1ef-4c11-9275-315221a6904f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Fire Markers": {
-        "description": "Neighborhood fire markers stand at the corners of each row, carrying small maintained flames that identify a block and its muster point. They are both practical and traditional. Each marker is a worked stand of dark metal at a row's corner, carrying a small regulated flame and the marks that identify the block, and the nearest households keep the housing clean and the feed clear. Children are shown their own marker before they can reliably find their way home without it. Neighbouring rows notice one another's markers, compare them silently, and say nothing until one goes dark. A marker allowed to go dark is a genuine embarrassment to the households responsible for it.",
-        "paths": [
-          "The Drill Yard",
-          "The Row Step",
-          "The Shared Courtyards"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2abd6008-07d8-40da-bbfc-f4226346bbfd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Drill Yard": {
-        "description": "An open yard used for civilian alert drills — muster, headcount, route practice and shelter timing. Drills run on a schedule and unannounced. The yard is open and plainly surfaced, muster lines marked into the paving and a warden's position at one end, sited so that every row it serves can reach it without crossing a blocked route. Headcounts are called by household. The timing is recorded and read back afterwards, which is the part residents grumble about and the part that has occasionally saved a row. Residents grumble about them constantly and still turn out, because enough of them remember a raid where the drill was the reason a row emptied in time.",
-        "paths": [
-          "The Fire Markers",
-          "The Heat-Safe Routes",
-          "The Supply Caches"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ecfadac-ea7d-4cd9-97a6-1a1e8b6144f2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Supply Caches": {
-        "description": "Secured emergency caches of water, food, treatment kit and heat-safe gear, distributed through the rows and checked on rotation. Stock is logged openly. The lockers themselves are hardened and sealed, set where a household can reach one without crossing open ground, and marked so that anyone can tell at a glance which is which. The checking rotation is public and the list hangs where it can be read. Holding a cache key is a household honour and a household burden at once, which is exactly why it gets argued over. Who gets to hold a cache key is a small but persistent source of neighborhood politics, argued out at the Row Step like everything else.",
-        "paths": [
-          "The Drill Yard",
-          "The Emergency Shelters"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a3412fc-24fa-4d08-890b-e3e7b32e9dba.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Heat-Safe Routes": {
-        "description": "Marked routes through the rows that stay passable when heat conditions spike, kept clear of obstruction by neighborhood agreement. They link housing to shelters and out to the wider city. The routes are marked into the paving and along the walls with ember-line guidance, kept wide enough for a crowd moving quickly and for a stretcher coming the other way. Neighbourhood agreement rather than any posted authority is what keeps them clear. Residents shift stored goods off them without being asked when conditions spike, and the ones who do not are shifted for, by neighbours who do not ask either. Blocking one with stored goods is the fastest way to make enemies of an entire block.",
-        "paths": [
-          "The Drill Yard",
-          "The Emergency Shelters",
-          "The Shared Courtyards"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2557c84-9869-4bb3-89e7-f07002980c8f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Row Step": {
-        "description": "The communal step at the head of each row where neighbours settle disagreements in front of whoever is sitting out that evening. Most local grievances end here. It is broad stone, shaded and worn smooth, with room for a dozen people and no formality at all about who may sit on it. Whoever is present says what they think, and being right in front of witnesses counts for more than being right later on. Food usually appears partway through, which residents insist is coincidence and which reliably shortens the argument. The ones that do not become the kind of dispute that reaches the Smoke Court, and the Step usually knows which is which first.",
-        "paths": [
-          "The Fire Markers",
-          "The Shared Courtyards"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf0301d3-0bba-4f7e-9964-a430507fa7a3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Low Flame": {
-        "description": "An evening social venue held in the Shared Courtyards on an agreed neighborhood tenancy: a small music floor, courtyard seating, a drink-and-snack counter and a quieter side room. An unnamed civilian host books local musicians for advertised sessions. The venue takes over a court by agreement on advertised evenings, its raised floor set against a wall and the tables arranged so that the through-routes stay clear. Sessions are announced ahead and end at an agreed hour, because the people living around the court have shifts in the morning. Families come early and leave before the later sets. Light is warm and controlled, and the heat-safe routes stay open throughout.",
-        "paths": [
-          "The Shared Courtyards"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e13e5e8e-8a6f-4912-883e-9011579dea9b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 123
       }
-    },
-    "x": 88,
-    "y": 177,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4efc939b-cccd-4bcf-8de5-88bc0e0be9a0.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

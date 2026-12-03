@@ -1,15 +1,24 @@
 {
   "Clinic Triage": {
-    "name": "Clinic Triage",
-    "description": "Sort and treat the injured by what will kill them first, with a clinic's tools: airway, haemorrhage, shock, burns, fractures, the surgery that cannot wait. Decisions are made in seconds and some are wrong; the method saves the most, not everyone, and it needs hands, light, water and supplies that a raid can take away.",
-    "bonus": 25,
-    "cooldown": 6,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Triage",
-        "amount": 25
+    "id": "Clinic Triage",
+    "components": {
+      "Ability": {
+        "name": "Clinic Triage",
+        "description": "Sort and treat the injured by what will kill them first, with a clinic's tools: airway, haemorrhage, shock, burns, fractures, the surgery that cannot wait. Decisions are made in seconds and some are wrong; the method saves the most, not everyone, and it needs hands, light, water and supplies that a raid can take away.",
+        "bonus": 25,
+        "cooldown": 6,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Triage",
+            "amount": 25
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 658
       }
-    ]
+    }
   }
 }

@@ -1,29 +1,39 @@
 {
   "gate_restrict_quilrath_dravon": {
-    "name": "gate_restrict_quilrath_dravon",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Quilrath Gate"
+    "id": "gate_restrict_quilrath_dravon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gate_restrict_quilrath_dravon",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Quilrath Gate"
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_dravon",
+            "operator": "lessThan",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "query": "The player is attempting to use the Lunar Gate at The Quilrath Gate but may face restriction from House Dravon"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The Quilrath Gate is Dravon territory. Without at least basic standing with House Dravon, the security detail turns travelers away at the staging area. Compliance first, travel second."
+          }
+        ],
+        "script": "(function(){\nconst read=(type,key)=>check({type,key});\nconst num=key=>Number(read('read-number','quilrath.'+key))||0;\nconst flag=key=>read('read-boolean','quilrath.'+key)===true;\nconst day=Number(read('read-number','calendar.day'))||0;\n\nconst movement=num('night_permit')===1&&day<=num('permit_day')+10;\nconst owners=JSON.parse(storage.nxHomes||'{}').owners||{};\nconst players=Object.keys(read('player-level')||{});\nconst home=players.length===1&&owners[':'+players[0]]?.quilrath;\nconst residence=flag('outer_resident')||home?.price===null;\nconst escort=flag('outer_escort');\nconst cleared=movement||residence||flag('outer_permit')||escort;\nif(cleared)skip=true;})();"
       },
-      {
-        "type": "read-number",
-        "key": "rep.house_dravon",
-        "operator": "lessThan",
-        "value": 10
-      },
-      {
-        "type": "story",
-        "query": "The player is attempting to use the Lunar Gate at The Quilrath Gate but may face restriction from House Dravon"
+      "Template": {},
+      "Order": {
+        "order": 405
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The Quilrath Gate is Dravon territory. Without at least basic standing with House Dravon, the security detail turns travelers away at the staging area. Compliance first, travel second."
-      }
-    ]
+    }
   }
 }

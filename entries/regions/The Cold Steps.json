@@ -1,30 +1,38 @@
 {
   "The Cold Steps": {
-    "x": 5,
-    "y": -14,
-    "name": "The Cold Steps",
-    "basicInfo": "[Lv 3-10 · Low] Stone stairways drop level after level toward the water, the terraces narrow and stacked, Riverrow's frontages built right out to the lip of the fall. Cold-store doors along the Cold Pour District breathe chilled air into the lanes and keep their thresholds wet; below the paving the Underbank runs lit passages beneath the working levels. Lantern amber does most of the lighting once the light goes. The steps are worn hollow in their middles and run with meltwater where the cold stores stand open, so footing changes from dry to slick within a stride. Barge traffic moves below in both directions and the crane towers track it. Part of Helvyra.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Cold Steps",
+    "components": {
+      "Region": {
+        "x": 5,
+        "y": -14,
+        "name": "The Cold Steps",
+        "basicInfo": "[Lv 3-10 · Low] Stone stairways drop level after level toward the water, the terraces narrow and stacked, Riverrow's frontages built right out to the lip of the fall. Cold-store doors along the Cold Pour District breathe chilled air into the lanes and keep their thresholds wet; below the paving the Underbank runs lit passages beneath the working levels. Lantern amber does most of the lighting once the light goes. The steps are worn hollow in their middles and run with meltwater where the cold stores stand open, so footing changes from dry to slick within a stride. Barge traffic moves below in both directions and the crane towers track it. Part of Helvyra.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dd032f7a-36b6-4f83-8b05-fb0a2c961dcf.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c7dda12-d828-4275-9ba2-6e7ddaa2f781.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 10
+        },
+        "factions": [
+          "House Corsair"
+        ],
+        "hiddenInfo": "Tam Vessic keeps a ledger of who climbed the terraces and who simply stopped appearing, and three recent Underbank tenants are in the second column: gone within a month, rent paid in advance, rooms untouched. Paid-forward rent means whoever arranged it expected them not to need the rooms, which is not the same as tenants who ran, and the Shared Wash House already knows more than the ledger. In the Long Pour's cellar Essim Corle holds a Quilrath vintage nobody will admit importing, the thread-end of a smuggling line the Dravon Disconnection says cannot exist, and Xyren Corsair drinks regularly in the one district where conversations go unrecorded. The Bank Wardens hold only the water edge; the rooms above are nobody's to investigate until someone insists.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 342
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 10
-    },
-    "factions": [
-      "House Corsair"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

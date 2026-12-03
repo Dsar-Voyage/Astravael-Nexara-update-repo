@@ -1,33 +1,42 @@
 {
   "arena_ladder_recorded": {
-    "name": "arena_ladder_recorded",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "arena_ladder_recorded",
+    "components": {
+      "TriggerDefinition": {
+        "name": "arena_ladder_recorded",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-boolean",
+            "operator": "equals",
+            "value": true,
+            "key": "nx.arena.ladder_resolved"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "[Title] Genesis Ladder Challenger"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "[Title] Genesis Ladder Challenger",
+            "target": "satisfyingPlayers"
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "narrative-event-status",
-        "eventId": "genesis_ladder_attempt",
-        "operator": "equals",
-        "value": "completed"
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "[Title] Genesis Ladder Challenger"
+      "Template": {},
+      "Order": {
+        "order": 452
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "[Title] Genesis Ladder Challenger",
-        "target": "satisfyingPlayers"
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

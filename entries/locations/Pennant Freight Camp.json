@@ -1,24 +1,20 @@
 {
   "Pennant Freight Camp": {
-    "name": "Pennant Freight Camp",
-    "region": "Worn Freight Ground",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 18,
-    "y": -9,
-    "basicInfo": "A hidden camp in the freight country where the Black Pennant stages raids on corridor convoys. Worn pale rock and scattered freight debris provide cover for modular shelters rigged from salvaged cargo panels. The camp moves every few weeks, but the freight ground's maze of abandoned pallets and broken hauler chassis always offers another site.",
-    "hiddenInfo": "The Pennant uses this camp as a forward base for intercepting Dravon supply convoys heading south along the corridor. Rhex Vaereth's lieutenants rotate crews through on a cycle timed to convoy schedules leaked by a Dravon logistics clerk who believes they are selling to the Unbroken Accord. The camp's real purpose is restitution raids — reclaiming what House Vaereth lost.",
-    "areas": {
-      "Freight Debris Field": {
-        "description": "A spread of abandoned cargo pallets, broken hauler chassis, and twisted freight racking lying across worn pale rock. The debris provides concealment and improvised fortification. Lookouts perch on a tilted hauler frame with a sightline down the corridor approach. Dustrunner tracks circle the debris field at night.",
-        "paths": [
-          "Hidden Shelter Row",
-          "Ambush Corridor"
-        ],
+    "id": "Pennant Freight Camp",
+    "components": {
+      "Location": {
+        "name": "Pennant Freight Camp",
+        "region": "Worn Freight Ground",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 18,
+        "y": -9,
+        "basicInfo": "A hidden camp in the freight country where the Black Pennant stages raids on corridor convoys. Together, the worn pale rock and scattered freight debris provide cover for modular shelters rigged from salvaged cargo panels. The camp relocates every few weeks, yet the freight ground's maze of abandoned pallets and broken hauler chassis always offers another viable site.",
+        "hiddenInfo": "The Pennant uses this camp as a forward base for intercepting Dravon supply convoys heading south along the corridor. Rhex Vaereth's lieutenants rotate crews through on a cycle timed to convoy schedules leaked by a Dravon logistics clerk who believes they are selling to the Unbroken Accord. Behind the raids lies the camp's real purpose: restitution raids aimed at reclaiming what House Vaereth lost.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/094377a9-b807-48d9-8b27-be15134e6f1e.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7de85084-9cfc-4d11-b33c-137325b39894.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,76 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Freight Debris Field": true,
+          "Hidden Shelter Row": true,
+          "Ambush Corridor": true,
+          "Supply Cache": true
         }
       },
-      "Hidden Shelter Row": {
-        "description": "Three modular shelters assembled from salvaged cargo panels, set in the shadow of a freight stack where they read as more debris from the air. Inside: bunks, a water cache, a weapons locker, and a comms unit tuned to corridor traffic. Pennant crew marks are scratched into the inner panels — the displaced-house crest of Vaereth, crossed out and redrawn as the Pennant.",
-        "paths": [
-          "Freight Debris Field",
-          "Supply Cache"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f69c4981-0dec-4683-992c-047a06e6e7e9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ambush Corridor": {
-        "description": "A narrow channel between two rows of stacked freight debris, positioned where the corridor route bends around a shoulder of dark rock. Cargo nets strung between debris walls can be dropped to block a hauler. Firing positions are cut into the freight stacks on both sides. The ground is scattered with shattered composite from previous intercepts.",
-        "paths": [
-          "Freight Debris Field"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1bff6dd4-876f-4634-a274-459c2d592cd8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Supply Cache": {
-        "description": "A sealed cargo container half-buried in pale grit behind the shelter row, its locking mechanism replaced with a Pennant cipher lock. Inside: intercepted supplies — ration packs, medical kits, thermal wraps, and crates of drone parts stripped of Dravon tracking tags. A ledger records what was taken and what was distributed to the displaced communities in Dustfall.",
-        "paths": [
-          "Hidden Shelter Row"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9186fb6-5d4a-43ce-a3ef-58f7ba7c2789.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 140
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ecfbb8c3-ab6e-42de-9730-d83a5fff1265.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

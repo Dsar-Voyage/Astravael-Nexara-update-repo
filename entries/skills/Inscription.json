@@ -1,9 +1,18 @@
 {
   "Inscription": {
-    "name": "Inscription",
-    "attribute": "intellect",
-    "type": "magic",
-    "description": "Covers: preparing a known working in compatible media while paying the making cost, including media choice, marking, stabilising and decay planning. Not: activating a prepared working, which is Invocation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Inscription",
+    "components": {
+      "Skill": {
+        "name": "Inscription",
+        "attribute": "intellect",
+        "type": "magic",
+        "description": "Covers: preparing a known working in compatible media while paying the making cost, including media choice, marking, stabilising and decay planning. Not: activating a prepared working, which is Invocation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 166
+      }
+    }
   }
 }

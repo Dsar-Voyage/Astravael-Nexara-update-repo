@@ -1,37 +1,46 @@
 {
   "discover_transit_deepways": {
-    "name": "discover_transit_deepways",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Deepways"
+    "id": "discover_transit_deepways",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_transit_deepways",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Deepways"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.discover_transit_deepways",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "The Deepways",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "The player has discovered The Deepways in Relstaris. The Deepways — a hidden transit network older than the modern district map, made of abandoned transport corridors, maintenance passages, and forgotten infrastructure tunnels beneath Relstaris. Not official, not on any map, but known to those who pay attention."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.discover_transit_deepways",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_transit_deepways",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 429
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "The Deepways",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has discovered The Deepways in Relstaris. The Deepways — a hidden transit network older than the modern district map, made of abandoned transport corridors, maintenance passages, and forgotten infrastructure tunnels beneath Relstaris. Not official, not on any map, but known to those who pay attention."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_transit_deepways",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

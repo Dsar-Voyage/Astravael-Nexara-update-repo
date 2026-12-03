@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Trade — Parts That Can Take the Heat": {
+    "id": "__generated_quest_progress__/Trade — Parts That Can Take the Heat",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Trade — Parts That Can Take the Heat",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has delivered Halvora Orvantis's crate, clean of any Dravon Component Bin part, into the hands of the ordering workshop in the Red Forges, and the workshop has checked it on its bench. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Trade — Parts That Can Take the Heat"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  }
+}

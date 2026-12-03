@@ -1,36 +1,45 @@
 {
   "school_term_start": {
-    "name": "school_term_start",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "school_term_start",
+    "components": {
+      "TriggerDefinition": {
+        "name": "school_term_start",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.season_index",
+            "operator": "equals",
+            "value": 0
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.tenday",
+            "operator": "equals",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player is at a school, academy, arrival hall or student district"
+          }
+        ],
+        "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}",
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "First tenday of Brightrise — term start across the Republic. The Academy Arrival Hall and every student district are in intake chaos: enrolment queues at the Central Administration Hall, cohort lists posted, housing directions, sponsorship letters checked at the Admissions Court, families waiting, transfers and appeals. New students are lost and loud; returning ones claim rooms and societies. Apprentice bays take their new intake the same tenday. Instructors are setting first lessons, not teaching them yet. A character who arrives now can enrol, be placed, be refused or be sponsored; nothing is guaranteed by turning up."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "calendar.season_index",
-        "operator": "equals",
-        "value": 0
-      },
-      {
-        "type": "read-number",
-        "key": "calendar.tenday",
-        "operator": "equals",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "query": "The player is at a school, academy, arrival hall or student district"
+      "Template": {},
+      "Order": {
+        "order": 437
       }
-    ],
-    "script": "const _l=String(check({type:'party-location'})||'');const _a=String(check({type:'party-area'})||'');if(!(new RegExp(\"Relstaris Academy Central Campus|Academy Affinity and Combat Campus|Academy Research and Applied Sciences Campus|Academy Civic, Cultural, and Professional Campus|Academy Residential City|Academy Commons|Valcoro Academy|Orvessa Welfare District|Learning and Development Annex|Residential District|Aevon Quarter|Korrvane City|The Open Circle|Rux Corsair's Sword School|Riverrow|Low Relstaris|Mixed-House Residential Wards|South Arrival Ward|Civic Commons|Grand Lunar Gate Hub|Fabrication Yards|The Red Forges|Dustfall Residential Rows|South Service Terraces\").test(_l)||new RegExp('School|Academy|Lecture|Learning|Apprentice|Training Hall|Flight Yard|Schoolroom|Classroom|Lesson|Study|Library|Examination|Admissions|Graduation|Arrival Hall|Student').test(_a))){skip=true;}",
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "First tenday of Brightrise — term start across the Republic. The Academy Arrival Hall and every student district are in intake chaos: enrolment queues at the Central Administration Hall, cohort lists posted, housing directions, sponsorship letters checked at the Admissions Court, families waiting, transfers and appeals. New students are lost and loud; returning ones claim rooms and societies. Apprentice bays take their new intake the same tenday. Instructors are setting first lessons, not teaching them yet. A character who arrives now can enrol, be placed, be refused or be sponsored; nothing is guaranteed by turning up."
-      }
-    ]
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Starian aerial lance": {
-    "name": "Starian aerial lance",
-    "description": "🟢 Uncommon · A lightweight lance designed for Starian aerial combat — weighted for stability in flight, with a grip that accommodates aerial angles and a shaft that survives impact at flight speed. [ Reinforced | Uncommon | Korrvane ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 6
+    "id": "Starian aerial lance",
+    "components": {
+      "ItemDefinition": {
+        "name": "Starian aerial lance",
+        "description": "🟢 Uncommon · A lightweight lance designed for Starian aerial combat — weighted for stability in flight, with a grip that accommodates aerial angles and a shaft that survives impact at flight speed. [ Reinforced | Uncommon | Korrvane ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 6
+          },
+          {
+            "type": "skill",
+            "variable": "g9l2uPdk",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Starian Flight",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 190
       }
-    ]
+    }
   }
 }

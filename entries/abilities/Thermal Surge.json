@@ -1,24 +1,33 @@
 {
   "Thermal Surge": {
-    "name": "Thermal Surge",
-    "description": "Channel concentrated thermal output across a larger surface area, sustaining higher temperatures than contact-level expression achieves. Extended use drains the user; ambient materials determine how far heat travels.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Pyrothermal force",
-        "amount": 1
+    "id": "Thermal Surge",
+    "components": {
+      "Ability": {
+        "name": "Thermal Surge",
+        "description": "Channel concentrated thermal output across a larger surface area, sustaining higher temperatures than contact-level expression achieves. Extended use drains the user; ambient materials determine how far heat travels.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pyrothermal force",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 79
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

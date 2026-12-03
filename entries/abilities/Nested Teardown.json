@@ -1,29 +1,38 @@
 {
   "Nested Teardown": {
-    "name": "Nested Teardown",
-    "description": "Work down through the nested, layered workings of a large inscribed installation — seal on ward on binding — over an extended session, dismantling each layer in safe order without triggering what the layers hold.\n\nMaster scope is method across hours: reading dependency between layers, severing the outermost first, resting while the core recovers a rung, and stopping when the next layer's hazard is beyond containment. The user cannot fight or protect anyone while dismantling, and a layer misjudged releases what it contained. Not a machine shutdown, not erasure of anyone's affinity, and no way past a working whose stored energy has nowhere safe to go.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Nested Teardown",
+    "components": {
+      "Ability": {
+        "name": "Nested Teardown",
+        "description": "Work down through the nested, layered workings of a large inscribed installation — seal on ward on binding — over an extended session, dismantling each layer in safe order without triggering what the layers hold.\n\nMaster scope is method across hours: reading dependency between layers, severing the outermost first, resting while the core recovers a rung, and stopping when the next layer's hazard is beyond containment. The user cannot fight or protect anyone while dismantling, and a layer misjudged releases what it contained. Not a machine shutdown, not erasure of anyone's affinity, and no way past a working whose stored energy has nowhere safe to go.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Resonance Severance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "bW5-Y0bP",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Resonance Severance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Endurance Conditioning",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 459
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

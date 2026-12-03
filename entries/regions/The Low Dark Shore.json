@@ -1,28 +1,36 @@
 {
   "The Low Dark Shore": {
-    "x": 1,
-    "y": -13,
-    "name": "The Low Dark Shore",
-    "basicInfo": "[Transit · Low] Half water and half low dark shore, the division running through this ground without much to mark it: no cliff, no stand of trees, only stone that goes under the swell and comes back out of it. Light is flat here. Nothing grows worth the name, and a flier who sets down finds ground that is firm but wet through, useful as a stopping place and little else. Open Ocean lies both north and south of this stretch, so the shore reads as a dark interruption in a long run of water. Under the flat light the wet stone gives back no colour at all and the whole cell reads in greys, which makes the waterline hard to place from any height until a set moves across it.\n\nThe Low Dark Shore holds standing water in its hollows and no soil worth the name. A stranded hull or a lost load washes up here before anyone reports it missing.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Low Dark Shore",
+    "components": {
+      "Region": {
+        "x": 1,
+        "y": -13,
+        "name": "The Low Dark Shore",
+        "basicInfo": "[Transit · Low] Half water and half low dark shore, the division running through this ground without much to mark it: no cliff, no stand of trees, only stone that goes under the swell and comes back out of it. Light is flat here. Nothing grows worth the name, and a flier who sets down finds ground that is firm but wet through, useful as a stopping place and little else. Open Ocean lies both north and south of this stretch, so the shore reads as a dark interruption in a long run of water. Under the flat light the wet stone gives back no colour at all and the whole cell reads in greys, which makes the waterline hard to place from any height until a set moves across it.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c676520-a600-4310-8f36-b13d94ec9548.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bebbd79d-253f-479f-91c3-7ca48351abeb.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 8,
+          "max": 30
+        },
+        "factions": [],
+        "hiddenInfo": "The Low Dark Shore holds standing water in its hollows and no soil worth the name. A stranded hull or a lost load washes up here before anyone reports it missing.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 338
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 8,
-      "max": 30
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

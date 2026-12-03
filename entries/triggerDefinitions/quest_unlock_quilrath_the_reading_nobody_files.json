@@ -1,53 +1,62 @@
 {
   "quest_unlock_quilrath_the_reading_nobody_files": {
-    "name": "quest_unlock_quilrath_the_reading_nobody_files",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Quilrath Gate"
+    "id": "quest_unlock_quilrath_the_reading_nobody_files",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_quilrath_the_reading_nobody_files",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Quilrath Gate"
+          },
+          {
+            "type": "read-number",
+            "key": "city.quilrath",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Quilrath — The Gate's Last Failure",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Pelna Ostrek",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "Pelna Ostrek has told the player in person what her readings at the Engineer Stations say about the gate and asked for help verifying them and deciding the inspection report."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At Quilrath Gate Yard in The Quilrath Gate, Pelna Ostrek can offer this work during a direct conversation: Verify Pelna Ostrek's gate readings and see the inspection report filed, withheld or amended as a recorded entry in the gate's inspection log. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Quilrath — The Gate's Last Failure"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.quilrath_the_reading_nobody_files",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.quilrath_the_reading_nobody_files'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.quilrath_the_reading_nobody_files'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.quilrath_the_reading_nobody_files',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.quilrath",
-        "operator": "greaterThanOrEqual",
-        "value": 15
-      },
-      {
-        "type": "quest-status",
-        "questId": "Quilrath — The Gate's Last Failure",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "Pelna Ostrek",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "Pelna Ostrek has told the player in person what her readings at the Engineer Stations say about the gate and asked for help verifying them and deciding the inspection report."
+      "Template": {},
+      "Order": {
+        "order": 577
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At Quilrath Gate Yard in The Quilrath Gate, Pelna Ostrek can offer this work during a direct conversation: Verify Pelna Ostrek's gate readings and see the inspection report filed, withheld or amended as a recorded entry in the gate's inspection log. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Quilrath — The Gate's Last Failure"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.quilrath_the_reading_nobody_files",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.quilrath_the_reading_nobody_files'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.quilrath_the_reading_nobody_files'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.quilrath_the_reading_nobody_files',operator:'set',value:_d});}}}"
+    }
   }
 }

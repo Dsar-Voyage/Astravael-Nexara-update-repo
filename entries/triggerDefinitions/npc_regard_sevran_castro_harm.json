@@ -1,35 +1,44 @@
 {
   "npc_regard_sevran_castro_harm": {
-    "name": "npc_regard_sevran_castro_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bSevran\\b"
+    "id": "npc_regard_sevran_castro_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_sevran_castro_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bSevran\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just wronged Sevran Castro — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Sevran Castro knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Castro Citadel"
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Sevran Castro",
+            "operator": "subtract",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just wronged Sevran Castro — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Sevran Castro knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Castro Citadel"
+      "Template": {},
+      "Order": {
+        "order": 702
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Sevran Castro",
-        "operator": "subtract",
-        "value": 3
-      }
-    ]
+    }
   }
 }

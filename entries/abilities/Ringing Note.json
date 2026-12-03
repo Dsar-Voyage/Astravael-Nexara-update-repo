@@ -1,24 +1,33 @@
 {
   "Ringing Note": {
-    "name": "Ringing Note",
-    "description": "Find and hold the note that makes a nearby object resonate, setting a pane, panel, wire or hollow humming to locate it, rattle a latch loose or test whether a wall is solid.\n\nResonance turns outward onto materials: the voice sweeps within its natural range until something answers, then holds the tone to make the object vibrate visibly or audibly. It works on light, taut or hollow things at close range; thick structure, dense metal and anything heavier than a hand can shake do not respond. Small fragile items may crack, which is the extent of the harm; there is no shattering of walls or armour, no beam and no effect on living bodies beyond discomfort.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Ringing Note",
+    "components": {
+      "Ability": {
+        "name": "Ringing Note",
+        "description": "Find and hold the note that makes a nearby object resonate, setting a pane, panel, wire or hollow humming to locate it, rattle a latch loose or test whether a wall is solid.\n\nResonance turns outward onto materials: the voice sweeps within its natural range until something answers, then holds the tone to make the object vibrate visibly or audibly. It works on light, taut or hollow things at close range; thick structure, dense metal and anything heavier than a hand can shake do not respond. Small fragile items may crack, which is the extent of the harm; there is no shattering of walls or armour, no beam and no effect on living bodies beyond discomfort.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Vocal resonance",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Vocal resonance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 402
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

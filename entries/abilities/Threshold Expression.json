@@ -1,24 +1,33 @@
 {
   "Threshold Expression": {
-    "name": "Threshold Expression",
-    "description": "Express a personal affinity at the lowest intensity it can hold, enough to act but too faint for most onlookers or a casual sensing to notice.\n\nRefinement here is restraint: the practitioner keeps the expression inside its own medium at a whisper for as long as concentration lasts. The effect is correspondingly small, and a trained sensor, close attention or a strong field response can still catch it. Nothing new is expressed; the expression is quieter, not different, and holding a whisper under provocation is its own strain.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Threshold Expression",
+    "components": {
+      "Ability": {
+        "name": "Threshold Expression",
+        "description": "Express a personal affinity at the lowest intensity it can hold, enough to act but too faint for most onlookers or a casual sensing to notice.\n\nRefinement here is restraint: the practitioner keeps the expression inside its own medium at a whisper for as long as concentration lasts. The effect is correspondingly small, and a trained sensor, close attention or a strong field response can still catch it. Nothing new is expressed; the expression is quieter, not different, and holding a whisper under provocation is its own strain.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 528
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

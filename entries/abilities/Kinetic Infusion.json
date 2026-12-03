@@ -1,24 +1,33 @@
 {
   "Kinetic Infusion": {
-    "name": "Kinetic Infusion",
-    "description": "Infuse kinetic energy into an object or ally through direct contact, boosting their next physical action. The transfer is one-way and the boost is temporary.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic reinforcement and release",
-        "amount": 1
+    "id": "Kinetic Infusion",
+    "components": {
+      "Ability": {
+        "name": "Kinetic Infusion",
+        "description": "Infuse kinetic energy into an object or ally through direct contact, boosting their next physical action. The transfer is one-way and the boost is temporary.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic reinforcement and release",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 244
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

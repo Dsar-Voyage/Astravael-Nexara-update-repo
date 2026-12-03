@@ -1,35 +1,44 @@
 {
   "npc_regard_rhex_vaereth_harm": {
-    "name": "npc_regard_rhex_vaereth_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bRhex\\b"
+    "id": "npc_regard_rhex_vaereth_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_rhex_vaereth_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bRhex\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just wronged Rhex Vaereth — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Rhex Vaereth knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Dustfall Residential Rows"
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Rhex Vaereth",
+            "operator": "subtract",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just wronged Rhex Vaereth — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Rhex Vaereth knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Dustfall Residential Rows"
+      "Template": {},
+      "Order": {
+        "order": 698
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Rhex Vaereth",
-        "operator": "subtract",
-        "value": 3
-      }
-    ]
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "Glare Flats": {
-    "x": 17,
-    "y": -11,
-    "name": "Glare Flats",
-    "basicInfo": "[Transit · High] Light grey stone, bleached and blasted smooth, covers this ground in wide plates with narrow dust-filled joints between them. Glare off it is severe through the middle of the day. The dust in the joints is pale, fine and packed hard enough to walk on without noticing it. The surface is sound and fast to walk, which makes it tempting, and it offers absolutely nothing to get behind. The plates are polished enough to take a print only where dust has gathered, and the joints are the only broken ground for a long way in any direction. Sound crosses the whole of it unobstructed.\n\nNothing grows at Glare Flats; the ground takes heat in and gives it back after dark. Nothing here is patrolled, maintained or mapped.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Glare Flats",
+    "components": {
+      "Region": {
+        "x": 17,
+        "y": -11,
+        "name": "Glare Flats",
+        "basicInfo": "[Transit · High] Light grey stone, bleached and blasted smooth, covers this ground in wide plates with narrow dust-filled joints between them. Glare off it is severe through the middle of the day. The dust in the joints is pale, fine and packed hard enough to walk on without noticing it. The surface is sound and fast to walk, which makes it tempting, and it offers absolutely nothing to get behind. The plates are polished enough to take a print only where dust has gathered, and the joints are the only broken ground for a long way in any direction. Sound crosses the whole of it unobstructed.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf93bd86-e00c-4112-99b2-1c52a2930ecc.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/25bb817f-f226-4275-9143-d84e1c546be3.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing grows at Glare Flats; the ground takes heat in and gives it back after dark. Nothing here is patrolled, maintained or mapped.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 175
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

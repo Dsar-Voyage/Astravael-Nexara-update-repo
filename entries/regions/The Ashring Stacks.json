@@ -1,32 +1,40 @@
 {
   "The Ashring Stacks": {
-    "x": 13,
-    "y": -7,
-    "name": "The Ashring Stacks",
-    "basicInfo": "[Lv 2-51 · High] Density increases sharply here, with prefab housing stacked three and four units high and patched across every face in mismatched panel. Part of The Ashrings stands on this ground, its through-routes narrow and gated at the ends. Work-order boards are fixed beside the stair heads. The routes are floored in worn composite with the bedding showing through along the centre lines, and the stacks are tied together by external stair and bolted landing. Rock of the Ashen Peaks stands directly west, and the last row of units backs onto it without a road between. Part of Quilrath.\n\nMirasha Kathvar works the permit desks that process what has already been decided; Rask Venn and Edda Nhalor are on the boards. The next strike brings the next audits.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Ashring Stacks",
+    "components": {
+      "Region": {
+        "x": 13,
+        "y": -7,
+        "name": "The Ashring Stacks",
+        "basicInfo": "[Lv 2-51 · High] Density increases sharply here, with prefab housing stacked three and four units high and patched across every face in mismatched panel. Part of The Ashrings stands on this ground, its through-routes narrow and gated at the ends. Work-order boards are fixed beside the stair heads. The routes are floored in worn composite with the bedding showing through along the centre lines, and the stacks are tied together by external stair and bolted landing. Rock of the Ashen Peaks stands directly west, and the last row of units backs onto it without a road between. Part of Quilrath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a5f892a6-3852-46c5-be0f-370d4e5b7870.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c114b3ce-175a-43af-91c8-f75458d28439.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 2,
+          "max": 51
+        },
+        "factions": [
+          "House Dravon",
+          "The Unbroken Accord",
+          "House Kathvar"
+        ],
+        "hiddenInfo": "The Ashrings' defining fact is a gap: surveillance is total at the ring gates and threadbare in the deep rows, because the regime watches movement between rings far more closely than life inside them. Audits weigh family association, so a relative's fall drags a whole household into review; Sedran Vaereth is raising two children under exactly that pressure, furious at Dravon and at the Dustfall cousins whose gang name makes every Vaereth audit worse. When the Accord's Edge wing strikes a Standing Office or a checkpoint, the reprisal audits land here within days, on Archive families as often as anyone. Mirasha Kathvar works the permit desks that process what has already been decided; Rask Venn and Edda Nhalor are on the boards. The Deep Shelves cell is somewhere in Quilrath and nobody has placed it. The next strike brings the next audits.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 108
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 2,
-      "max": 51
-    },
-    "factions": [
-      "House Dravon",
-      "The Unbroken Accord",
-      "House Kathvar"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

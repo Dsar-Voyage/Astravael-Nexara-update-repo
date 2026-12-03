@@ -1,29 +1,38 @@
 {
   "Closing Strike": {
-    "name": "Closing Strike",
-    "description": "Close distance explosively on a retreating opponent, arriving with a committed blade before they can reset guard. If the target does not retreat, the closing overextends into their prepared defense.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Veltrax pursuit blade practice",
-        "amount": 1
+    "id": "Closing Strike",
+    "components": {
+      "Ability": {
+        "name": "Closing Strike",
+        "description": "Close distance explosively on a retreating opponent, arriving with a committed blade before they can reset guard. If the target does not retreat, the closing overextends into their prepared defense.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Veltrax pursuit blade practice",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Running",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Running",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 123
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

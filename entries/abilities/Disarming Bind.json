@@ -1,34 +1,43 @@
 {
   "Disarming Bind": {
-    "name": "Disarming Bind",
-    "description": "Bind an armed opponent's weapon with the staff and strip it from their hands, whether a blade, a baton or a short firearm held at contact range.\n\nThis takes one weapon from one opponent who has extended or committed; a weapon kept back is not reachable. A firearm at range is unaffected. Against an energised or cutting edge the bind is a gamble: a staff the weapon can cut through is lost, and the weapon is not. The opponent is disarmed, not disabled, and may still fight bare-handed.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Disarming Bind",
+    "components": {
+      "Ability": {
+        "name": "Disarming Bind",
+        "description": "Bind an armed opponent's weapon with the staff and strip it from their hands, whether a blade, a baton or a short firearm held at contact range.\n\nThis takes one weapon from one opponent who has extended or committed; a weapon kept back is not reachable. A firearm at range is unaffected. Against an energised or cutting edge the bind is a gamble: a staff the weapon can cut through is lost, and the weapon is not. The opponent is disarmed, not disabled, and may still fight bare-handed.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Staff Fighting",
+            "amount": 30
+          },
+          {
+            "type": "trait",
+            "variable": "Staff fundamentals",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Defensive Reading",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Staff Fighting",
-        "amount": 30
-      },
-      {
-        "type": "trait",
-        "variable": "Staff fundamentals",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Defensive Reading",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 567
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

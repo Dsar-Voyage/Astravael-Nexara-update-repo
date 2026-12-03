@@ -1,43 +1,52 @@
 {
   "Meridian League": {
-    "name": "Meridian League",
-    "description": "a Terran great accord of research nations, industrial powers and infrastructure builders. The Meridian League built half of Terra's orbit and leads its technological development. Their answer to how humanity should live: *by what can be built and proven*.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Agility, +5 Research.",
-    "traitNarrativeEffects": "Meridian League formative background means growing up in a research-oriented, technology-focused society. The character values evidence, engineering and measurable progress. They are comfortable with complex systems, structured inquiry and the assumption that problems have buildable solutions. Present research opportunities and technical challenges. Explicit alternatives: agility; Diagnostics => [Creator culture] Meridian League / agility / K076; agility; Structural Design => [Creator culture] Meridian League / agility / K063; awareness; Research => [Creator culture] Meridian League / awareness / K119; awareness; Diagnostics => [Creator culture] Meridian League / awareness / K076; awareness; Structural Design => [Creator culture] Meridian League / awareness / K063. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "intellect",
-        "modifier": 1
+    "id": "Meridian League",
+    "components": {
+      "Trait": {
+        "name": "Meridian League",
+        "description": "a Terran great accord of research nations, industrial powers and infrastructure builders. The Meridian League built half of Terra's orbit and leads its technological development. Their answer to how humanity should live: *by what can be built and proven*.\n\nThis is your formative background, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Intellect, +1 Agility, +5 Research.",
+        "traitNarrativeEffects": "Meridian League formative background means growing up in a research-oriented, technology-focused society. The character values evidence, engineering and measurable progress. They are comfortable with complex systems, structured inquiry and the assumption that problems have buildable solutions. Present research opportunities and technical challenges. Explicit alternatives: agility; Diagnostics => [Creator culture] Meridian League / agility / K076; agility; Structural Design => [Creator culture] Meridian League / agility / K063; awareness; Research => [Creator culture] Meridian League / awareness / K119; awareness; Diagnostics => [Creator culture] Meridian League / awareness / K076; awareness; Structural Design => [Creator culture] Meridian League / awareness / K063. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          },
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Research",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Rivani — Terra, Terran lineage",
+          "Olyth — Terra"
+        ],
+        "excludedBy": [
+          "Starian — Nexara",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "agility",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 701
       }
-    ],
-    "skills": [
-      {
-        "skill": "Research",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Rivani — Terra, Terran lineage",
-      "Olyth — Terra"
-    ],
-    "excludedBy": [
-      "Starian — Nexara",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys"
-    ],
-    "requirements": []
+    }
   }
 }

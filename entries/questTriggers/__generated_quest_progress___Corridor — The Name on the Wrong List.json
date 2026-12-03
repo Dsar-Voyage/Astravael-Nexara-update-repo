@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Corridor — The Name on the Wrong List": {
+    "id": "__generated_quest_progress__/Corridor — The Name on the Wrong List",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Corridor — The Name on the Wrong List",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The household is placed in the Rows, hidden, moved on or taken, and the player has told Cadi Selm, a Handoff receiving worker or Edda Nhalor's cell in person what was learned about the name that did not match. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Corridor — The Name on the Wrong List"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
+      }
+    }
+  }
+}

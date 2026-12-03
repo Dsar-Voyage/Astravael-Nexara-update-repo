@@ -1,33 +1,41 @@
 {
   "Hummock Waste": {
-    "x": 18,
-    "y": -12,
-    "name": "Hummock Waste",
-    "basicInfo": "[Transit · High] Dull black rock, hummocked and cracked, fills this ground between the worked corridor eastward and the rising volcanic country on the other sides. Ash lies in the cracks and blows out of them in gusts. The cracks are narrow, deep and irregular, and they take a boot toe often enough to slow a crossing. Heat off the surface is steady from morning on. The hummocks are low, close-set and rounded, so a walker steps up and down continually without gaining anything by it. Little on this ground stands high enough to break a sightline.\n\nThe route at Hummock Waste is a line rather than a road, and it is shared by everyone who will not use the gates. Approaching Quilrath the danger turns to paperwork; leaving it the danger turns to thirst.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Hummock Waste",
+    "components": {
+      "Region": {
+        "x": 18,
+        "y": -12,
+        "name": "Hummock Waste",
+        "basicInfo": "[Transit · High] Dull black rock, hummocked and cracked, fills this ground between the worked corridor eastward and the rising volcanic country on the other sides. Ash lies in the cracks and blows out of them in gusts. The cracks are narrow, deep and irregular, and they take a boot toe often enough to slow a crossing. Heat off the surface is steady from morning on. The hummocks are low, close-set and rounded, so a walker steps up and down continually without gaining anything by it. Little on this ground stands high enough to break a sightline.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9db54d78-a016-417b-a922-ffa274dc5eae.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/98c3e405-7595-42bc-b117-16cf938eee7a.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 10,
+          "max": 35
+        },
+        "factions": [
+          "The Bent Halo",
+          "The Unbroken Accord",
+          "The Claimants",
+          "The Last Line Company"
+        ],
+        "hiddenInfo": "The route at Hummock Waste is a line rather than a road, and it is shared by everyone who will not use the gates. Approaching Quilrath the danger turns to paperwork; leaving it the danger turns to thirst.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 381
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 10,
-      "max": 35
-    },
-    "factions": [
-      "The Bent Halo",
-      "The Unbroken Accord",
-      "The Claimants",
-      "The Last Line Company"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Compatible diagnostic leads": {
-    "name": "Compatible diagnostic leads",
-    "category": "Tool",
-    "description": "⚪ Common · One finite set of ordinary leads and fittings compatible with the selected civilian diagnostic reader and actual work equipment. Fit the actual species, body and chosen specialty. Civilian personal equipment only: no skill, power, permit, privileged access, unlimited supply or premium capability. Preserve actual condition and custody. [ Basic | Common | Toolwright Gallery ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Electronics",
-        "value": 1
+    "id": "Compatible diagnostic leads",
+    "components": {
+      "ItemDefinition": {
+        "name": "Compatible diagnostic leads",
+        "category": "Tool",
+        "description": "⚪ Common · One finite set of ordinary leads and fittings compatible with the selected civilian diagnostic reader and actual work equipment. Fit the actual species, body and chosen specialty. Civilian personal equipment only: no skill, power, permit, privileged access, unlimited supply or premium capability. Preserve actual condition and custody. [ Basic | Common | Toolwright Gallery ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Electronics",
+            "value": 1
+          }
+        ],
+        "slot": "Carried gear"
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
       }
-    ],
-    "slot": "Carried gear"
+    }
   }
 }

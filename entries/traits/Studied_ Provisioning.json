@@ -1,22 +1,31 @@
 {
   "Studied: Provisioning": {
-    "name": "Studied: Provisioning",
-    "description": "Prior study of stocking and managing supplies for journeys or operations — calculating needs, sourcing goods, and packing efficiently.\n\nUseful for expedition planning, ship supply, field operations, and ensuring groups have what they need before departing. Grants Provisioning +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Provisioning before the story begins — prior training in stocking and managing supplies for journeys or operations — calculating needs, sourcing goods, and packing efficiently. The +15 Provisioning bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Provisioning",
-        "modifier": 15
+    "id": "Studied: Provisioning",
+    "components": {
+      "Trait": {
+        "name": "Studied: Provisioning",
+        "description": "Prior study of stocking and managing supplies for journeys or operations — calculating needs, sourcing goods, and packing efficiently.\n\nUseful for expedition planning, ship supply, field operations, and ensuring groups have what they need before departing. Grants Provisioning +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Provisioning before the story begins — prior training in stocking and managing supplies for journeys or operations — calculating needs, sourcing goods, and packing efficiently. The +15 Provisioning bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Provisioning",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1341
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

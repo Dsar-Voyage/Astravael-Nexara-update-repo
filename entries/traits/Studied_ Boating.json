@@ -1,31 +1,40 @@
 {
   "Studied: Boating": {
-    "name": "Studied: Boating",
-    "description": "Prior study of operating watercraft — navigation on water, current management, docking, and handling boats in varied conditions.\n\nUseful for water transport, fishing operations, coastal patrol, and crossing bodies of water. Grants Boating +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Boating before the story begins — prior training in operating watercraft — navigation on water, current management, docking, and handling boats in varied conditions. The +15 Boating bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Boating",
-        "modifier": 15
+    "id": "Studied: Boating",
+    "components": {
+      "Trait": {
+        "name": "Studied: Boating",
+        "description": "Prior study of operating watercraft — navigation on water, current management, docking, and handling boats in varied conditions.\n\nUseful for water transport, fishing operations, coastal patrol, and crossing bodies of water. Grants Boating +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Boating before the story begins — prior training in operating watercraft — navigation on water, current management, docking, and handling boats in varied conditions. The +15 Boating bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Boating",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Starian — Nexara",
+          "Starian",
+          "Kharai — Terra, Terran lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1337
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Starian — Nexara",
-      "Starian",
-      "Kharai — Terra, Terran lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

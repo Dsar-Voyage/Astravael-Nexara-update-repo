@@ -1,26 +1,35 @@
 {
   "betray_tavra_korrin": {
-    "name": "betray_tavra_korrin",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Tavra Korrin",
-        "operator": "lessThanOrEqual",
-        "value": -31
-      }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.last_line_company",
-        "operator": "subtract",
-        "value": 10
+    "id": "betray_tavra_korrin",
+    "components": {
+      "TriggerDefinition": {
+        "name": "betray_tavra_korrin",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Tavra Korrin",
+            "operator": "lessThanOrEqual",
+            "value": -31
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.last_line_company",
+            "operator": "subtract",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "instruction": "Word of the player's treatment of Tavra Korrin is spreading through The Last Line Company. Doors are closing."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "instruction": "Word of the player's treatment of Tavra Korrin is spreading through The Last Line Company. Doors are closing."
+      "Template": {},
+      "Order": {
+        "order": 315
       }
-    ]
+    }
   }
 }

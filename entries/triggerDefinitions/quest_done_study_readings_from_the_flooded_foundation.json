@@ -1,42 +1,46 @@
 {
   "quest_done_study_readings_from_the_flooded_foundation": {
-    "name": "quest_done_study_readings_from_the_flooded_foundation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Study — Readings from the Flooded Foundation"
+    "id": "quest_done_study_readings_from_the_flooded_foundation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_study_readings_from_the_flooded_foundation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Study — Readings from the Flooded Foundation"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.relstaris",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.relstaris_academy",
+            "value": 2,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The data is in the Applied Systems Institute under the terms Low Relstaris set, or the study is back on Nexis Contair's desk with the refusals written down, which the Ethics and Risk Review Court counts as a result. Dessa Sol knows one more Academy face who asked first. Nothing has been repaired and nothing has been promised. The Academy knows the player can be sent to Low Relstaris without a scholarship badge getting a door shut."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 624
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 300
-      },
-      {
-        "type": "write-number",
-        "key": "city.relstaris",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.relstaris_academy",
-        "operator": "add",
-        "value": 2
-      },
-      {
-        "type": "story",
-        "instruction": "The data is in the Applied Systems Institute under the terms Low Relstaris set, or the study is back on Nexis Contair's desk with the refusals written down, which the Ethics and Risk Review Court counts as a result. Dessa Sol knows one more Academy face who asked first. Nothing has been repaired and nothing has been promised. The Academy knows the player can be sent to Low Relstaris without a scholarship badge getting a door shut."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

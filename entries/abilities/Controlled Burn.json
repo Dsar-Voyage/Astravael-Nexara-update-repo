@@ -1,24 +1,33 @@
 {
   "Controlled Burn": {
-    "name": "Controlled Burn",
-    "description": "Sustain thermal output at a precise level—hot enough to weld, warm enough to cauterise, steady enough to light a corridor without fire hazard. Control, not power.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Pyrothermal force",
-        "amount": 1
+    "id": "Controlled Burn",
+    "components": {
+      "Ability": {
+        "name": "Controlled Burn",
+        "description": "Sustain thermal output at a precise level—hot enough to weld, warm enough to cauterise, steady enough to light a corridor without fire hazard. Control, not power.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pyrothermal force",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 245
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

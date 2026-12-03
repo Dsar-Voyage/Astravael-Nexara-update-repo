@@ -1,29 +1,38 @@
 {
   "Blaze Drill": {
-    "name": "Blaze Drill",
-    "description": "Fight in the small, disciplined Blaze manner with trained companions, each covering another. It needs the companions and the discipline.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Blaze Drill",
+    "components": {
+      "Ability": {
+        "name": "Blaze Drill",
+        "description": "Fight in the small, disciplined Blaze manner with trained companions, each covering another. It needs the companions and the discipline.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Elyri responsive flow",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Adaptive Engagement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Elyri responsive flow",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Adaptive Engagement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 838
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

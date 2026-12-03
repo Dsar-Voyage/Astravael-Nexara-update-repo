@@ -1,29 +1,38 @@
 {
   "Cargo Cover": {
-    "name": "Cargo Cover",
-    "description": "Put crates, carts or freight between you and one opponent, then strike around it. It needs real clutter, and the cover can be knocked over.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Cargo Cover",
+    "components": {
+      "Ability": {
+        "name": "Cargo Cover",
+        "description": "Put crates, carts or freight between you and one opponent, then strike around it. It needs real clutter, and the cover can be knocked over.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Xeon dockside brawling",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Throwing",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Xeon dockside brawling",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Throwing",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 805
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

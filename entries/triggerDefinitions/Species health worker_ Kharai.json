@@ -1,30 +1,39 @@
 {
   "Species health worker: Kharai": {
-    "name": "Species health worker: Kharai",
-    "scope": "player",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Kharai"
+    "id": "Species health worker: Kharai",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Species health worker: Kharai",
+        "scope": "player",
+        "effects": [],
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "value": "l56vUxjw",
+            "operator": "contains"
+          },
+          {
+            "type": "player-level",
+            "value": 0,
+            "operator": "greaterThanOrEqual"
+          },
+          {
+            "type": "player-level",
+            "value": 0,
+            "operator": "lessThanOrEqual"
+          },
+          {
+            "type": "action-text",
+            "value": "[\\s\\S]*",
+            "operator": "regex"
+          }
+        ]
       },
-      {
-        "type": "player-level",
-        "operator": "greaterThanOrEqual",
-        "value": 0
-      },
-      {
-        "type": "player-level",
-        "operator": "lessThanOrEqual",
-        "value": 0
-      },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[\\s\\S]*"
+      "Template": {},
+      "Order": {
+        "order": 760
       }
-    ],
-    "effects": []
+    }
   }
 }

@@ -1,35 +1,44 @@
 {
   "Network technician": {
-    "name": "Network technician",
-    "description": "Experienced in building and maintaining communication networks — configuring connections, monitoring traffic, securing access points, and diagnosing outages. A practiced network technician keeps information flowing between systems.\n\n🎯 Skills: Networking +20, Cybersecurity +10, Diagnostics +10. Intellect +1.\nChoose the *In training* version if your character is a beginner or still learning.",
-    "traitNarrativeEffects": "This character has real experience communications infrastructure: network configuration, security monitoring, traffic diagnostics, and access management. The listed skill bonuses (Networking +20, Cybersecurity +10, Diagnostics +10) and Intellect +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
-    "attributes": [
-      {
-        "attribute": "intellect",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Networking",
-        "modifier": 20
+    "id": "Network technician",
+    "components": {
+      "Trait": {
+        "name": "Network technician",
+        "description": "Experienced in building and maintaining communication networks — configuring connections, monitoring traffic, securing access points, and diagnosing outages. A practiced network technician keeps information flowing between systems.\n\n🎯 Skills: Networking +20, Cybersecurity +10, Diagnostics +10. Intellect +1.\nChoose the *In training* version if your character is a beginner or still learning.",
+        "traitNarrativeEffects": "This character has real experience communications infrastructure: network configuration, security monitoring, traffic diagnostics, and access management. The listed skill bonuses (Networking +20, Cybersecurity +10, Diagnostics +10) and Intellect +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
+        "attributes": [
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Networking",
+            "modifier": 20
+          },
+          {
+            "skill": "Cybersecurity",
+            "modifier": 10
+          },
+          {
+            "skill": "Diagnostics",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
       },
-      {
-        "skill": "Cybersecurity",
-        "modifier": 10
-      },
-      {
-        "skill": "Diagnostics",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1425
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Targeted Severance": {
-    "name": "Targeted Severance",
-    "description": "Apply severance to a single specific connection with enough precision to break one working, one bond, or one active expression without affecting anything else in the field.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Resonance Severance",
-        "amount": 1
+    "id": "Targeted Severance",
+    "components": {
+      "Ability": {
+        "name": "Targeted Severance",
+        "description": "Apply severance to a single specific connection with enough precision to break one working, one bond, or one active expression without affecting anything else in the field.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Resonance Severance",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 2
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 2
+      "Template": {},
+      "Order": {
+        "order": 256
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

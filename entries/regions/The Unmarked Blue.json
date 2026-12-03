@@ -1,28 +1,36 @@
 {
   "The Unmarked Blue": {
-    "x": 2,
-    "y": -6,
-    "name": "The Unmarked Blue",
-    "basicInfo": "[Transit · Moderate] Nothing interrupts the water here: bright blue to the edge of sight, lifting and settling in swells that take the light and shed it again. No rock, no bar, no standing line of surf. A flier crossing picks one heading and holds it, because the green shore lies out of sight and there is nothing nearer to correct against. Open Ocean holds the whole of the northern and western sides, and the water carries through into it with no change a flier could see or feel. In light air the surface takes on long slick bands that lie across the swell and smooth it briefly.\n\nOpen water with no landing under The Unmarked Blue: a flier who loses a heading here has only the sun to correct it. Weather arrives from the open quarter with little warning and no shelter.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Unmarked Blue",
+    "components": {
+      "Region": {
+        "x": 2,
+        "y": -6,
+        "name": "The Unmarked Blue",
+        "basicInfo": "[Transit · Moderate] Nothing interrupts the water here: bright blue to the edge of sight, lifting and settling in swells that take the light and shed it again. No rock, no bar, no standing line of surf. A flier crossing picks one heading and holds it, because the green shore lies out of sight and there is nothing nearer to correct against. Open Ocean holds the whole of the northern and western sides, and the water carries through into it with no change a flier could see or feel. In light air the surface takes on long slick bands that lie across the swell and smooth it briefly.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e98789d8-62d9-4e7e-9235-d01f93f77dfa.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a5ebdddb-66f6-4adf-90ea-9e642e41164b.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Open water with no landing under The Unmarked Blue: a flier who loses a heading here has only the sun to correct it. Weather arrives from the open quarter with little warning and no shelter.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 87
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

@@ -1,45 +1,54 @@
 {
   "Illumination and signals": {
-    "name": "Illumination and signals",
-    "description": "you have prior instruction in creating and controlling light through magical workings. You can produce a steady held light, shape visible signals and perceive magical fields.\n\nOne starting discipline; advanced techniques are earned through play. ⚔️ Starting technique: Held Lamp. 🎯 Skills: Lightcraft +10, Field Perception +5, Channeling +10.",
-    "traitNarrativeEffects": "Prior supported instruction in Illumination and signals. The character can produce and sustain magical light, shape it into simple signals and perceive nearby magical fields. All workings require field dependence (a workable magical environment), actual prior instruction and metabolic cost. Advanced techniques — brighter light, shaped projections, diagnostic illumination — are earned through practice and teaching, not granted at creation.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Lightcraft",
-        "modifier": 10
+    "id": "Illumination and signals",
+    "components": {
+      "Trait": {
+        "name": "Illumination and signals",
+        "description": "you have prior instruction in creating and controlling light through magical workings. You can produce a steady held light, shape visible signals and perceive magical fields.\n\nOne starting discipline; advanced techniques are earned through play. ⚔️ Starting technique: Held Lamp. 🎯 Skills: Lightcraft +10, Field Perception +5, Channeling +10.",
+        "traitNarrativeEffects": "Prior supported instruction in Illumination and signals. The character can produce and sustain magical light, shape it into simple signals and perceive nearby magical fields. All workings require field dependence (a workable magical environment), actual prior instruction and metabolic cost. Advanced techniques — brighter light, shaped projections, diagnostic illumination — are earned through practice and teaching, not granted at creation.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Lightcraft",
+            "modifier": 10
+          },
+          {
+            "skill": "Field Perception",
+            "modifier": 5
+          },
+          {
+            "skill": "Channeling",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Held Lamp"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Corsair",
+          "Sol",
+          "Varriko",
+          "Veltrax",
+          "Unexpressed",
+          "Weak expression",
+          "Hidden expression",
+          "Undecided expression"
+        ],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Field Perception",
-        "modifier": 5
-      },
-      {
-        "skill": "Channeling",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 825
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Held Lamp"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Corsair",
-      "Sol",
-      "Varriko",
-      "Veltrax",
-      "Unexpressed",
-      "Weak expression",
-      "Hidden expression",
-      "Undecided expression"
-    ],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

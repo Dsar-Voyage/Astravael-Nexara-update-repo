@@ -1,51 +1,60 @@
 {
   "Veyth": {
-    "name": "Veyth",
-    "description": "Solvraxis, independent minor House (not Castro-derived). A small, faded House of notaries, record-keepers and appraisers. Distinct from House Vey. Veyth maintains valuation records and authentication services.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Intellect, +5 Appraisal.",
-    "traitNarrativeEffects": "House Veyth formative training emphasises careful valuation, record-keeping and authentication. The character knows how to assess the worth of goods, verify documents and maintain meticulous records. Present situations involving appraisal, verification and the quiet authority that comes from knowing what things are actually worth. Explicit alternatives: intellect; Archiving => [Creator culture] Veyth / intellect / K129; intellect; Contracting => [Creator culture] Veyth / intellect / K138; charisma; Appraisal => [Creator culture] Veyth / charisma / K130; charisma; Archiving => [Creator culture] Veyth / charisma / K129; charisma; Contracting => [Creator culture] Veyth / charisma / K138. At most one, before floor settlement.",
-    "attributes": [
-      {
-        "attribute": "awareness",
-        "modifier": 1
+    "id": "Veyth",
+    "components": {
+      "Trait": {
+        "name": "Veyth",
+        "description": "Solvraxis, independent minor House (not Castro-derived). A small, faded House of notaries, record-keepers and appraisers. Distinct from House Vey. Veyth maintains valuation records and authentication services.\n\nThis is your formative House, not your current affiliation. No automatic rank, employment or private access.\n\n📊 Default bonuses: +1 Awareness, +1 Intellect, +5 Appraisal.",
+        "traitNarrativeEffects": "House Veyth formative training emphasises careful valuation, record-keeping and authentication. The character knows how to assess the worth of goods, verify documents and maintain meticulous records. Present situations involving appraisal, verification and the quiet authority that comes from knowing what things are actually worth. Explicit alternatives: intellect; Archiving => [Creator culture] Veyth / intellect / K129; intellect; Contracting => [Creator culture] Veyth / intellect / K138; charisma; Appraisal => [Creator culture] Veyth / charisma / K130; charisma; Archiving => [Creator culture] Veyth / charisma / K129; charisma; Contracting => [Creator culture] Veyth / charisma / K138. At most one, before floor settlement.",
+        "attributes": [
+          {
+            "attribute": "awareness",
+            "modifier": 1
+          },
+          {
+            "attribute": "intellect",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Appraisal",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian — Nexara",
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Olyth — Terra",
+          "Olyth — Xeon",
+          "Zencadian — Vigil",
+          "Elyri — Aethrys",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph",
+          "Starian — Xeon"
+        ],
+        "requirements": []
       },
-      {
-        "attribute": "intellect",
-        "modifier": 1
+      "Template": {},
+      "Order": {
+        "order": 677
       }
-    ],
-    "skills": [
-      {
-        "skill": "Appraisal",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian — Nexara",
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Olyth — Terra",
-      "Olyth — Xeon",
-      "Zencadian — Vigil",
-      "Elyri — Aethrys",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri",
-      "Starian — Xeon"
-    ],
-    "requirements": []
+    }
   }
 }

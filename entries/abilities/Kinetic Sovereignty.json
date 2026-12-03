@@ -1,24 +1,33 @@
 {
   "Kinetic Sovereignty": {
-    "name": "Kinetic Sovereignty",
-    "description": "Simultaneously redirect, absorb, and release kinetic force across multiple vectors in the immediate environment, controlling the movement of everything within reach. Exhausting at sustained use; the body pays for what the expression commands.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Kinetic barriers",
-        "amount": 1
+    "id": "Kinetic Sovereignty",
+    "components": {
+      "Ability": {
+        "name": "Kinetic Sovereignty",
+        "description": "Simultaneously redirect, absorb, and release kinetic force across multiple vectors in the immediate environment, controlling the movement of everything within reach. Exhausting at sustained use; the body pays for what the expression commands.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Kinetic barriers",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 136
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

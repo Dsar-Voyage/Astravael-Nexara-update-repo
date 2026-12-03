@@ -1,52 +1,61 @@
 {
   "quest_unlock_house_dravon_processed_like_anyone_else": {
-    "name": "quest_unlock_house_dravon_processed_like_anyone_else",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Ascendant Keep"
+    "id": "quest_unlock_house_dravon_processed_like_anyone_else",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_house_dravon_processed_like_anyone_else",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Ascendant Keep"
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_dravon",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          },
+          {
+            "type": "quest-status",
+            "questId": "House Dravon — Walk the Gates Unknown",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "query": "Orvane Dravon has, in play and to the player's face, described a mismatch between the Inner Compliance Gate's record and another Dravon record and asked the player to be processed as an ordinary visitor and report exactly what happens."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At The Red War Room in The Ascendant Keep, Orvane Dravon can offer this work during a direct conversation: Pass the Inner Compliance Gate and the Rank Gates as an ordinary processed visitor without telling anyone it is an audit, and report every step of the processing to Orvane Dravon at the Ascendant Keep. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "House Dravon — Walk the Gates Unknown"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.house_dravon_processed_like_anyone_else",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.house_dravon_processed_like_anyone_else'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.house_dravon_processed_like_anyone_else'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.house_dravon_processed_like_anyone_else',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "rep.house_dravon",
-        "operator": "greaterThanOrEqual",
-        "value": 30
-      },
-      {
-        "type": "quest-status",
-        "questId": "House Dravon — Walk the Gates Unknown",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThan",
-        "value": 0
-      },
-      {
-        "type": "story",
-        "query": "Orvane Dravon has, in play and to the player's face, described a mismatch between the Inner Compliance Gate's record and another Dravon record and asked the player to be processed as an ordinary visitor and report exactly what happens."
+      "Template": {},
+      "Order": {
+        "order": 603
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At The Red War Room in The Ascendant Keep, Orvane Dravon can offer this work during a direct conversation: Pass the Inner Compliance Gate and the Rank Gates as an ordinary processed visitor without telling anyone it is an audit, and report every step of the processing to Orvane Dravon at the Ascendant Keep. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "House Dravon — Walk the Gates Unknown"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.house_dravon_processed_like_anyone_else",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.house_dravon_processed_like_anyone_else'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.house_dravon_processed_like_anyone_else'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.house_dravon_processed_like_anyone_else',operator:'set',value:_d});}}}"
+    }
   }
 }

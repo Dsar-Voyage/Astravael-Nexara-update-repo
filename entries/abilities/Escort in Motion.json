@@ -1,24 +1,33 @@
 {
   "Escort in Motion": {
-    "name": "Escort in Motion",
-    "description": "Keep one charge covered while both of you move at a walk or a jog through a crowd or a hostile street, repositioning yourself around them as threats change side.\n\nWhat grew is coverage in motion. It covers one charge well; a second is covered thinly and a third not at all. It does not command anyone else, does not clear the crowd, and a threat from above is met only if you have seen it. The charge must keep moving with you.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Escort in Motion",
+    "components": {
+      "Ability": {
+        "name": "Escort in Motion",
+        "description": "Keep one charge covered while both of you move at a walk or a jog through a crowd or a hostile street, repositioning yourself around them as threats change side.\n\nWhat grew is coverage in motion. It covers one charge well; a second is covered thinly and a third not at all. It does not command anyone else, does not clear the crowd, and a threat from above is met only if you have seen it. The charge must keep moving with you.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Blocking",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Volen / Caldris protective practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Blocking",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Volen / Caldris protective practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 600
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

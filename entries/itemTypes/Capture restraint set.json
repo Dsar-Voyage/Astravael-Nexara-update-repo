@@ -1,15 +1,24 @@
 {
   "Capture restraint set": {
-    "name": "Capture restraint set",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · Restraint equipment for securing an uncooperative person or creature: binding cuffs, limb restraints, and a portable frame. Used by bounty hunters, security personnel, and law enforcement. Carrying restraint equipment in most cities is legal for licensed contractors; unlicensed possession draws official attention. Restraining someone without legal authority is a crime regardless of equipment. [ Standard | Restricted | Quilrath Equipment Row ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "value": 1
+    "id": "Capture restraint set",
+    "components": {
+      "ItemDefinition": {
+        "name": "Capture restraint set",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · Restraint equipment for securing an uncooperative person or creature: binding cuffs, limb restraints, and a portable frame. Used by bounty hunters, security personnel, and law enforcement. Carrying restraint equipment in most cities is legal for licensed contractors; unlicensed possession draws official attention. Restraining someone without legal authority is a crime regardless of equipment. [ Standard | Restricted | Quilrath Equipment Row ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 136
       }
-    ]
+    }
   }
 }

@@ -1,25 +1,20 @@
 {
   "The Boundary Line": {
-    "name": "The Boundary Line",
-    "region": "The Boundary Line",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 1,
-    "x": 16,
-    "y": -8,
-    "basicInfo": "The outermost edge of Quilrath's built ground, where patched housing stops at a made road that follows the boundary without crossing it. Beyond the road: open volcanic rock, scattered scrub, and the beginning of the waste. Gates stand across the lane ends — some functional, some permanently open, some closed and forgotten. People who live on the Boundary Line are the last residents before the frontier, and they know it. Everything here faces inward, toward the city that barely acknowledges it.",
-    "hiddenInfo": "The boundary road was never intended as a residential edge — it was a patrol route that housing grew up against. Dravon has no official plan for the Boundary Line because it does not officially exist as a district; the census records it as 'outer perimeter residential overspill'. Residents who need services travel inward to the Numbered Streets or the Gray Rings. An informal path through the boundary gates leads to a cache of supplies maintained by the Unbroken Accord for people who need to leave Quilrath without using a gate.",
-    "areas": {
-      "Boundary Road": {
-        "description": "A hard-surfaced road running along the edge of Quilrath's built ground, wide enough for a patrol vehicle and kept clear by regulation. On one side: the backs of the outermost housing blocks, their panels facing inward and their blank rear walls marking the city's edge. On the other side: open dark rock, sparse scrub, and the waste. Patrol vehicles pass at irregular intervals. Between patrols, the road belongs to the residents who use it as a walk, a market strip, and a meeting ground.",
-        "paths": [
-          "Lane End Gate",
-          "Edge Housing Block",
-          "Boundary Market"
-        ],
+    "id": "The Boundary Line",
+    "components": {
+      "Location": {
+        "name": "The Boundary Line",
+        "region": "TruYUg0X",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 1,
+        "x": 16,
+        "y": -8,
+        "basicInfo": "Along the outermost edge of Quilrath's built ground, patched housing stops at a made road that follows the boundary without crossing it. Beyond the road lie open volcanic rock, scattered scrub, and the beginning of the waste. Gates stand across the lane ends — some functional, some permanently open, some closed and forgotten. People who live on the Boundary Line are the last residents before the frontier, and they know it. Everything here faces inward, toward the city that barely acknowledges it.",
+        "hiddenInfo": "The boundary road was never intended as a residential edge — it was a patrol route that housing grew up against. Dravon has no official plan for the Boundary Line because it does not officially exist as a district; the census records it as 'outer perimeter residential overspill'. Residents who need services travel inward to the Numbered Streets or the Gray Rings. An informal path through the boundary gates leads to a cache of supplies maintained by the Unbroken Accord for people who need to leave Quilrath without using a gate.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/63b32ed5-ba25-4976-80a5-3a8541512084.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f87a81e3-2845-4be6-b1d7-e43e02417ffb.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,96 +23,19 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Boundary Road": true,
+          "Lane End Gate": true,
+          "Edge Housing Block": true,
+          "Boundary Market": true,
+          "Rooftop Lookout": true
         }
       },
-      "Lane End Gate": {
-        "description": "One of several gates set across the lane ends where residential streets meet the boundary road. This one is functional — a simple barrier arm and a scanner pylon, operated by a mechanism that responds to patrol override codes. The gate is closed at curfew and open during the day, though 'open' means 'unblocked' rather than 'unwatched'. Residents pass through it to reach the boundary road; non-residents are logged and questioned.",
-        "paths": [
-          "Boundary Road",
-          "Edge Housing Block"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/da307836-d18d-4a9d-b4ee-b00820137c1e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Edge Housing Block": {
-        "description": "The last housing block before the boundary road — three storeys of patched composite, the panels a patchwork of repairs spanning a decade. Ground-floor units face the lane; upper-floor units face the waste through narrow windows that residents have covered, curtained, or sealed depending on their relationship with the view. The block's interior corridor is dim and smells of cooking and damp composite. Community life happens in the corridor because the units are small.",
-        "paths": [
-          "Lane End Gate",
-          "Boundary Road",
-          "Rooftop Lookout"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/98a23d54-4d3c-4a96-821c-cefd1eef121f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Boundary Market": {
-        "description": "An informal market strip along the boundary road where residents trade provisions, secondhand goods, and services that the inner city does not provide at prices the boundary can afford. Stalls are ground cloths and folded tables. Trade is in standing-credits and barter. A food vendor sells grilled protein from a cart that moves along the road with the sun. The market operates during daylight hours and vanishes at curfew — nothing left but scuff marks on the road surface.",
-        "paths": [
-          "Boundary Road"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0469bb61-7809-4dc6-af10-9be0b23a1621.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Rooftop Lookout": {
-        "description": "The flat roof of the edge housing block, accessed by a maintenance ladder that residents have fitted with better rungs. The roof gives a view over the boundary road to the waste in one direction and over the rooftops of Quilrath in the other. On a clear day, the star-glass towers of the inner city catch the light. Residents come up here for the air, for the view, and for conversations they do not want overheard. A salvaged chair and a water flask are permanently stationed by the waste-side parapet.",
-        "paths": [
-          "Edge Housing Block"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d532c87b-b8ca-4561-8e00-fe5cba5c1001.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 158
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/07fdaa21-1d67-4c3b-a9b5-4deed5917226.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

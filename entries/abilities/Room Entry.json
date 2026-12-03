@@ -1,24 +1,33 @@
 {
   "Room Entry": {
-    "name": "Room Entry",
-    "description": "Clear one room of immediate threats with trained allies, each taking a side. Bystanders and unknown exits remain real hazards.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Room Entry",
+    "components": {
+      "Ability": {
+        "name": "Room Entry",
+        "description": "Clear one room of immediate threats with trained allies, each taking a side. Bystanders and unknown exits remain real hazards.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Vanguard breach practice",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Vanguard breach practice",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 795
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

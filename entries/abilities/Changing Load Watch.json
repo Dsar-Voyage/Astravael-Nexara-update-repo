@@ -1,39 +1,48 @@
 {
   "Changing Load Watch": {
-    "name": "Changing Load Watch",
-    "description": "Hold continuous integrity awareness over a large structure while its loads change, under fire, flood, storm or crowd, moving through it and calling failures as they begin.\n\nMaterial Sovereignty assessed a wide area; this keeps that assessment live while the situation moves, through the user's own movement across the structure and through injury. The user can say which section is failing, which is next and where safe ground is at any moment. It is awareness, not support: nothing is held up by watching it, and intervention still requires contact. The structure must be within the expression's reach, and the watch narrows as the user tires.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Material stress and integrity",
-        "amount": 1
+    "id": "Changing Load Watch",
+    "components": {
+      "Ability": {
+        "name": "Changing Load Watch",
+        "description": "Hold continuous integrity awareness over a large structure while its loads change, under fire, flood, storm or crowd, moving through it and calling failures as they begin.\n\nMaterial Sovereignty assessed a wide area; this keeps that assessment live while the situation moves, through the user's own movement across the structure and through injury. The user can say which section is failing, which is next and where safe ground is at any moment. It is awareness, not support: nothing is held up by watching it, and intervention still requires contact. The structure must be within the expression's reach, and the watch narrows as the user tires.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Material stress and integrity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 30
+          },
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Professional Standard",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Structural Design",
+            "amount": 25
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 30
-      },
-      {
-        "type": "characterLevel",
-        "amount": 12
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Professional Standard",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Structural Design",
-        "amount": 25
+      "Template": {},
+      "Order": {
+        "order": 384
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

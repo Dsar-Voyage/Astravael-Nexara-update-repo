@@ -1,42 +1,46 @@
 {
   "quest_done_ignivex_the_displacement_count": {
-    "name": "quest_done_ignivex_the_displacement_count",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Ignivex — Rows After the Raid"
+    "id": "quest_done_ignivex_the_displacement_count",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_ignivex_the_displacement_count",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Ignivex — Rows After the Raid"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.ignivex",
+            "operator": "add",
+            "value": 5
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_volen",
+            "value": 2,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "The Casualty Record Chambers hold the count as Ilvara entered it, with any annotations, and both Caldris shelters and Volen halls act on those numbers. Ilvara and Lysa remember who went door to door. Vennik remembers whether the player gave him the numbers early. The city's argument about surrender is unchanged and the count belongs to no side."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 572
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 260
-      },
-      {
-        "type": "write-number",
-        "key": "city.ignivex",
-        "operator": "add",
-        "value": 5
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_volen",
-        "operator": "add",
-        "value": 2
-      },
-      {
-        "type": "story",
-        "instruction": "The Casualty Record Chambers hold the count as Ilvara entered it, with any annotations, and both Caldris shelters and Volen halls act on those numbers. Ilvara and Lysa remember who went door to door. Vennik remembers whether the player gave him the numbers early. The city's argument about surrender is unchanged and the count belongs to no side."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

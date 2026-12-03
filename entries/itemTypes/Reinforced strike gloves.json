@@ -1,20 +1,29 @@
 {
   "Reinforced strike gloves": {
-    "name": "Reinforced strike gloves",
-    "description": "⚪ Common · Combat-rated powered gloves with improved force amplification and impact distribution. A step above industrial standard; designed for sustained close-quarters use. [ Standard | Common | Yalven Forgeworks ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 5
+    "id": "Reinforced strike gloves",
+    "components": {
+      "ItemDefinition": {
+        "name": "Reinforced strike gloves",
+        "description": "⚪ Common · Combat-rated powered gloves with improved force amplification and impact distribution. A step above industrial standard; designed for sustained close-quarters use. [ Standard | Common | Yalven Forgeworks ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Assisted Gloves",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Assisted Gloves",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 184
       }
-    ]
+    }
   }
 }

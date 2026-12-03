@@ -1,29 +1,38 @@
 {
   "Sentinel Inscription": {
-    "name": "Sentinel Inscription",
-    "description": "Inscribe a standing detector on a threshold, corridor or vault that records the discipline and rough strength of every working that passes or acts nearby, for the inscriber to read back later.\n\nThe record is written into the mark itself and costs its bank at making; a busy doorway fills the mark in days, a quiet vault in weeks. The sentinel notes workings, not people: it cannot name a passer, cannot record speech, and does not sound an alarm unless paired with a ward. It is scraped away like any inscription and reads nothing in a thin field; a working made to pass detectors may pass it.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Sentinel Inscription",
+    "components": {
+      "Ability": {
+        "name": "Sentinel Inscription",
+        "description": "Inscribe a standing detector on a threshold, corridor or vault that records the discipline and rough strength of every working that passes or acts nearby, for the inscriber to read back later.\n\nThe record is written into the mark itself and costs its bank at making; a busy doorway fills the mark in days, a quiet vault in weeks. The sentinel notes workings, not people: it cannot name a passer, cannot record speech, and does not sound an alarm unless paired with a ward. It is scraped away like any inscription and reads nothing in a thin field; a working made to pass detectors may pass it.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Arcane Detection",
+            "amount": 25
+          },
+          {
+            "type": "skill",
+            "variable": "Inscription",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Arcane Detection",
-        "amount": 25
-      },
-      {
-        "type": "skill",
-        "variable": "Inscription",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 508
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

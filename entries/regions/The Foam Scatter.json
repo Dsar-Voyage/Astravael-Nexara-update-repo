@@ -1,28 +1,36 @@
 {
   "The Foam Scatter": {
-    "x": 8,
-    "y": -3,
-    "name": "The Foam Scatter",
-    "basicInfo": "[Transit · Moderate] Everything in the frame is water: a light clear blue worked into small crests with foam scattered thinly across them. No coast, no cloud of consequence, no change in the surface from one side to the other. The crests are short and rise without order, and the foam sits in isolated flecks rather than in lines. The light is high and flat. Light goes into the clear blue and comes back from well down, giving the colour a lit quality even under a flat sky. Fliers get no help and no hindrance, and the real hazard is losing track of how much of the span is already behind.\n\nThe colour of The Foam Scatter says nothing about what lies beneath, and nothing here will catch a tired flier. A downed traveller is a rescue only if someone saw them go down.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Foam Scatter",
+    "components": {
+      "Region": {
+        "x": 8,
+        "y": -3,
+        "name": "The Foam Scatter",
+        "basicInfo": "[Transit · Moderate] Everything in the frame is water: a light clear blue worked into small crests with foam scattered thinly across them. No coast, no cloud of consequence, no change in the surface from one side to the other. The crests are short and rise without order, and the foam sits in isolated flecks rather than in lines. The light is high and flat. Light goes into the clear blue and comes back from well down, giving the colour a lit quality even under a flat sky. Fliers get no help and no hindrance, and the real hazard is losing track of how much of the span is already behind.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/958c644d-3efc-4909-acae-505693480d4d.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d834f78a-159e-4cb9-8d1e-252aba72e7ce.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "The colour of The Foam Scatter says nothing about what lies beneath, and nothing here will catch a tired flier. A downed traveller is a rescue only if someone saw them go down.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 45
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

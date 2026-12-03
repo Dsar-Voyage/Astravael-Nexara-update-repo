@@ -1,53 +1,62 @@
 {
   "quest_unlock_trade_a_consignment_for_the_ashglass_canopies": {
-    "name": "quest_unlock_trade_a_consignment_for_the_ashglass_canopies",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Grand Waypoint"
+    "id": "quest_unlock_trade_a_consignment_for_the_ashglass_canopies",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_trade_a_consignment_for_the_ashglass_canopies",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Grand Waypoint"
+          },
+          {
+            "type": "read-number",
+            "key": "city.helvyra",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Trade — A Consignment for the Ashglass Canopies",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Raxen Caelrix",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "Raxen Caelrix or Vessa Caelrix has, in play and to the player's face, described a specific sealed courier consignment for a buyer at Ashglass Market in Ignivex and asked whether the player will carry it."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At Courier Dispatch in The Grand Waypoint, Raxen Caelrix can offer this work during a direct conversation: Carry Raxen Caelrix's sealed consignment from Courier Dispatch through Relstaris to the Corsair Trade Post at Ashglass Market and obtain the actual buyer's acknowledgment, then close the consignment record with Raxen or Vessa Caelrix. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Trade — A Consignment for the Ashglass Canopies"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.trade_a_consignment_for_the_ashglass_canopies",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.trade_a_consignment_for_the_ashglass_canopies'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.trade_a_consignment_for_the_ashglass_canopies'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.trade_a_consignment_for_the_ashglass_canopies',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "read-number",
-        "key": "city.helvyra",
-        "operator": "greaterThanOrEqual",
-        "value": 15
-      },
-      {
-        "type": "quest-status",
-        "questId": "Trade — A Consignment for the Ashglass Canopies",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "known-entity",
-        "entity": "Raxen Caelrix",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "story",
-        "query": "Raxen Caelrix or Vessa Caelrix has, in play and to the player's face, described a specific sealed courier consignment for a buyer at Ashglass Market in Ignivex and asked whether the player will carry it."
+      "Template": {},
+      "Order": {
+        "order": 613
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At Courier Dispatch in The Grand Waypoint, Raxen Caelrix can offer this work during a direct conversation: Carry Raxen Caelrix's sealed consignment from Courier Dispatch through Relstaris to the Corsair Trade Post at Ashglass Market and obtain the actual buyer's acknowledgment, then close the consignment record with Raxen or Vessa Caelrix. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Trade — A Consignment for the Ashglass Canopies"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.trade_a_consignment_for_the_ashglass_canopies",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.trade_a_consignment_for_the_ashglass_canopies'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.trade_a_consignment_for_the_ashglass_canopies'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.trade_a_consignment_for_the_ashglass_canopies',operator:'set',value:_d});}}}"
+    }
   }
 }

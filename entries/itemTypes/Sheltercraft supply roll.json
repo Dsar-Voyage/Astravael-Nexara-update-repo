@@ -1,15 +1,24 @@
 {
   "Sheltercraft supply roll": {
-    "name": "Sheltercraft supply roll",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · A compact bundle of tarp material, cordage, stakes, and a pole-lashing guide for constructing temporary field shelters. Covers basic lean-tos, wind breaks, and rain covers. Permanent construction requires carpentry. Test knots under load before relying on them. [ Standard | Common | Grit and Supply ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Sheltercraft",
-        "value": 1
+    "id": "Sheltercraft supply roll",
+    "components": {
+      "ItemDefinition": {
+        "name": "Sheltercraft supply roll",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · A compact bundle of tarp material, cordage, stakes, and a pole-lashing guide for constructing temporary field shelters. Covers basic lean-tos, wind breaks, and rain covers. Permanent construction requires carpentry. Test knots under load before relying on them. [ Standard | Common | Grit and Supply ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Sheltercraft",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 288
       }
-    ]
+    }
   }
 }

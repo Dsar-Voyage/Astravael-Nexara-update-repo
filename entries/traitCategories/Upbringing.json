@@ -1,21 +1,30 @@
 {
   "Upbringing": {
-    "name": "Upbringing",
-    "maxSelections": 1,
-    "traits": [
-      "Civic neighborhood",
-      "Workshop household",
-      "Service household",
-      "Academic household",
-      "Trade and port household",
-      "Agrarian household",
-      "Remote settlement",
-      "Performance household",
-      "Caregiving household",
-      "Competitive household",
-      "Displaced household",
-      "Technical habitat household"
-    ],
-    "description": "🏠 Choose the circumstances that shaped you.\n\nDefault bonuses are shown."
+    "id": "Upbringing",
+    "components": {
+      "TraitCategory": {
+        "name": "Upbringing",
+        "maxSelections": 1,
+        "traits": [
+          "Civic neighborhood",
+          "Workshop household",
+          "Service household",
+          "Academic household",
+          "Trade and port household",
+          "Agrarian household",
+          "Remote settlement",
+          "Performance household",
+          "Caregiving household",
+          "Competitive household",
+          "Displaced household",
+          "Technical habitat household"
+        ],
+        "description": "🏠 Choose the circumstances that shaped you.\n\nDefault bonuses are shown."
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
   }
 }

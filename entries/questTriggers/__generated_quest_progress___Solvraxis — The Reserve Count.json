@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Solvraxis — The Reserve Count": {
+    "id": "__generated_quest_progress__/Solvraxis — The Reserve Count",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Solvraxis — The Reserve Count",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The emergency reserves have been reconciled and Renzo Orvessa has entered the certified count, or the recorded shortfall, in the welfare ledger. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Solvraxis — The Reserve Count"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 53
+      }
+    }
+  }
+}

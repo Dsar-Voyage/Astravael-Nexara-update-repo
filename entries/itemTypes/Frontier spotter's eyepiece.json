@@ -1,20 +1,29 @@
 {
   "Frontier spotter's eyepiece": {
-    "name": "Frontier spotter's eyepiece",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "description": "⚪ Common · A monocular magnification eyepiece with a head-mount clip, used by scouts, hunters, and frontier lookouts for long-range observation. Adjustable focus and a basic rangefinding reticle. One eye magnified, one eye ambient; takes practice to use without headaches. [ Standard | Common | Grit and Supply ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Tracking",
-        "value": 1
+    "id": "Frontier spotter's eyepiece",
+    "components": {
+      "ItemDefinition": {
+        "name": "Frontier spotter's eyepiece",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "⚪ Common · A monocular magnification eyepiece with a head-mount clip, used by scouts, hunters, and frontier lookouts for long-range observation. Adjustable focus and a basic rangefinding reticle. One eye magnified, one eye ambient; takes practice to use without headaches. [ Standard | Common | Grit and Supply ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Tracking",
+            "value": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "awareness",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "attribute",
-        "variable": "awareness",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 324
       }
-    ]
+    }
   }
 }

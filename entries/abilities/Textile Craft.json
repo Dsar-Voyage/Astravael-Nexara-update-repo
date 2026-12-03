@@ -1,15 +1,24 @@
 {
   "Textile Craft": {
-    "name": "Textile Craft",
-    "description": "Cut, fit, dye, weave and repair cloth and leather for working bodies of every build, and make garments outlast their price. Limited by cloth, dye and time; it does not make armour of fabric, and colour and fit are only as true as the stock allows.",
-    "bonus": 20,
-    "cooldown": 5,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Tailoring",
-        "amount": 15
+    "id": "Textile Craft",
+    "components": {
+      "Ability": {
+        "name": "Textile Craft",
+        "description": "Cut, fit, dye, weave and repair cloth and leather for working bodies of every build, and make garments outlast their price. Limited by cloth, dye and time; it does not make armour of fabric, and colour and fit are only as true as the stock allows.",
+        "bonus": 20,
+        "cooldown": 5,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Tailoring",
+            "amount": 15
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 669
       }
-    ]
+    }
   }
 }

@@ -1,38 +1,47 @@
 {
   "rep_ripple_bent_halo_to_claimants_30": {
-    "name": "rep_ripple_bent_halo_to_claimants_30",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "rep.bent_halo",
-        "operator": "greaterThanOrEqual",
-        "value": 30
+    "id": "rep_ripple_bent_halo_to_claimants_30",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_ripple_bent_halo_to_claimants_30",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "rep.bent_halo",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          },
+          {
+            "type": "read-number",
+            "key": "ripple.bent_halo_to_claimants_30",
+            "operator": "lessThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "ripple.bent_halo_to_claimants_30",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.claimants",
+            "operator": "subtract",
+            "value": 3
+          },
+          {
+            "type": "story",
+            "instruction": "The Halo's smuggling network draws Claimant attention. The player's growing influence with The Bent Halo is costing them ground with The Claimants. This should color interactions with The Claimants members — not dramatically, but perceptibly."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "ripple.bent_halo_to_claimants_30",
-        "operator": "lessThan",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 159
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "ripple.bent_halo_to_claimants_30",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.claimants",
-        "operator": "subtract",
-        "value": 3
-      },
-      {
-        "type": "story",
-        "instruction": "The Halo's smuggling network draws Claimant attention. The player's growing influence with The Bent Halo is costing them ground with The Claimants. This should color interactions with The Claimants members — not dramatically, but perceptibly."
-      }
-    ]
+    }
   }
 }

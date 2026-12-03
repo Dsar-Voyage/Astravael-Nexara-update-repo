@@ -1,34 +1,42 @@
 {
   "The Grand Approach": {
-    "x": 7,
-    "y": -11,
-    "name": "The Grand Approach",
-    "basicInfo": "[Lv 3-64 · Moderate] Light drops away in this part of the city. Low Relstaris runs beneath and between the bright construction, lit violet and dull gold off old conduits still carrying current, and the Deepways go down again under that. The Vein Market and Relstaris Grand Market fill covered ground with noise and colour, while the Grand Lunar Gate Hub and South Arrival Ward take arrivals continuously. The Hollow Ring and Forgotten House Ward sit in the unlit gaps. The floor underfoot changes without warning from paving to open metal grating to bare star-metal worn smooth by traffic. Part of Relstaris.\n\nRestricted Movement Control at the Grand Lunar Gate Hub is managing a closure it has not publicly explained, the Dustfall platform has degraded again on far-side component shortages, and Academy Arrival Hall lists a student who never reached the housing desk; Mira Contair has an open calibration fault on a platform still scheduled. A landlord consolidation is moving through Low Relstaris, and the relay will either work or be found before the season turns.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Grand Approach",
+    "components": {
+      "Region": {
+        "x": 7,
+        "y": -11,
+        "name": "The Grand Approach",
+        "basicInfo": "[Lv 3-64 · Moderate] Light drops away in this part of the city. Low Relstaris runs beneath and between the bright construction, lit violet and dull gold off old conduits still carrying current, and the Deepways go down again under that. The Vein Market and Relstaris Grand Market fill covered ground with noise and colour, while the Grand Lunar Gate Hub and South Arrival Ward take arrivals continuously. The Hollow Ring and Forgotten House Ward sit in the unlit gaps. The floor underfoot changes without warning from paving to open metal grating to bare star-metal worn smooth by traffic. Part of Relstaris.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bfab6f65-9b6f-4e2d-9c43-4ff01d1c57e8.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf050135-832a-4a03-b5bf-97f278d31f75.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 64
+        },
+        "factions": [
+          "Starian Republic",
+          "House Bellovari",
+          "House Orvessa",
+          "House Contair",
+          "House Varriko"
+        ],
+        "hiddenInfo": "Restricted Movement Control at the Grand Lunar Gate Hub is managing a closure it has not publicly explained, the Dustfall platform has degraded again on far-side component shortages, and Academy Arrival Hall lists a student who never reached the housing desk; Mira Contair has an open calibration fault on a platform still scheduled. Beneath it all, someone in the Deepways is running an Illegal Gate Relay Room, attempting to redirect or imitate transit infrastructure, a Contair-grade problem no Contair engineer has been asked to look at, while Talik Nox sells competing incomplete charts that send two groups into the same hall. In the Hollow Ring, Kelvan Orvantis's match-fixing has already distorted an official competition. A landlord consolidation is moving through Low Relstaris, and the relay will either work or be found before the season turns.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 166
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 64
-    },
-    "factions": [
-      "Starian Republic",
-      "House Bellovari",
-      "House Orvessa",
-      "House Contair",
-      "House Varriko"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

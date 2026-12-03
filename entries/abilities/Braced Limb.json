@@ -1,24 +1,33 @@
 {
   "Braced Limb": {
-    "name": "Braced Limb",
-    "description": "Thicken and stiffen one limb or body region — drawing mass from elsewhere in the body — to take a load, absorb a blow or wedge a gap for as long as the brace is needed.\n\nPracticed scope is one region at a time within conserved mass: the braced limb gains what the rest of the body gives up, so the Olyth is thinner and weaker elsewhere while it holds. It does not add mass, copy another species' bone or make the body immune; a blow beyond the brace still injures. Holding a brace tires quickly, and the body needs recovery before another extensive reshaping.\n\n[species baseline refined by training]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Braced Limb",
+    "components": {
+      "Ability": {
+        "name": "Braced Limb",
+        "description": "Thicken and stiffen one limb or body region — drawing mass from elsewhere in the body — to take a load, absorb a blow or wedge a gap for as long as the brace is needed.\n\nPracticed scope is one region at a time within conserved mass: the braced limb gains what the rest of the body gives up, so the Olyth is thinner and weaker elsewhere while it holds. It does not add mass, copy another species' bone or make the body immune; a blow beyond the brace still injures. Holding a brace tires quickly, and the body needs recovery before another extensive reshaping.\n\n[species baseline refined by training]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Reshaping",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "zwlIrWWV",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Reshaping",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Olyth",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 477
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

@@ -1,30 +1,38 @@
 {
   "Skyhook Clearing": {
-    "x": 7,
-    "y": -13,
-    "name": "Skyhook Clearing",
-    "basicInfo": "[Lv 4-28 · Moderate] Green ground takes over from built ground across most of this cell, cropped and cut by service roads rather than left wild, with Luminous Forest standing close on three sides. The Skyhook Docks occupy the cleared middle — tall smart-cable towers, open cargo aprons, loads travelling in slow arcs between them — and the Helvyra Lunar Gate Hub sits behind its own plating and hard-standing beyond. Amber work lighting runs the aprons after dusk. The service roads are laid in rolled grit that darkens where it is watered against dust, and the aprons take a load set down anywhere on them. Part of Helvyra.\n\nThe next inspection cycle will ask him what he found.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Skyhook Clearing",
+    "components": {
+      "Region": {
+        "x": 7,
+        "y": -13,
+        "name": "Skyhook Clearing",
+        "basicInfo": "[Lv 4-28 · Moderate] Green ground takes over from built ground across most of this cell, cropped and cut by service roads rather than left wild, with Luminous Forest standing close on three sides. The Skyhook Docks occupy the cleared middle — tall smart-cable towers, open cargo aprons, loads travelling in slow arcs between them — and the Helvyra Lunar Gate Hub sits behind its own plating and hard-standing beyond. Amber work lighting runs the aprons after dusk. The service roads are laid in rolled grit that darkens where it is watered against dust, and the aprons take a load set down anywhere on them. Part of Helvyra.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6c961450-a303-4b40-a9ec-ca8812412aaa.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/760868bb-e500-44ed-8062-19e264fc5609.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 4,
+          "max": 28
+        },
+        "factions": [
+          "House Corsair"
+        ],
+        "hiddenInfo": "Petch Immar refuses to certify a hook he would not stand under, and his last refusal has not been overruled despite the schedule pressure behind it. A recent rigging failure was not what the incident report describes: the discrepancy sits between the Counterweight House's load calculation and what was actually lifted, and cargo has been diverted mid-transfer on the cable runs at least once, which needs cooperation at both ends. At the Helvyra Lunar Gate Hub, Ondrel Vask's manifest archive has a gap: a traveller whose papers passed every Compact check and whom nobody at either end remembers. He has not reported it, because reporting hands the matter to the Contair inspection post, and the last inspection found an irregularity that was Contair's own fault. The next inspection cycle will ask him what he found.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 382
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 4,
-      "max": 28
-    },
-    "factions": [
-      "House Corsair"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

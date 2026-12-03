@@ -1,47 +1,56 @@
 {
   "npc_gate_lucan_castro": {
-    "name": "npc_gate_lucan_castro",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Castro Compound"
+    "id": "npc_gate_lucan_castro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_lucan_castro",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Castro Compound"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_lucan_castro",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.solvraxis",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at Castro Compound where they could plausibly encounter Lucan Castro — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Lucan Castro",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Lucan Castro of House Castro. Introduce them properly: appearance, manner, what makes them distinctive. Lucan Castro treats the player as a stranger who has earned enough standing in Solvraxis to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_lucan_castro",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_lucan_castro",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.solvraxis",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at Castro Compound where they could plausibly encounter Lucan Castro — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 220
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Lucan Castro",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Lucan Castro of House Castro. Introduce them properly: appearance, manner, what makes them distinctive. Lucan Castro treats the player as a stranger who has earned enough standing in Solvraxis to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_lucan_castro",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

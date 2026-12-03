@@ -1,24 +1,33 @@
 {
   "Two-Line Fence": {
-    "name": "Two-Line Fence",
-    "description": "Hold off two blade-armed opponents by managing lines so that only one of them can engage at any moment.\n\nThe scope grew from one opponent to two, and it works while you keep moving; standing still lets them coordinate. Three opponents overwhelm it, a thrown object or a shot passes through it, and it produces no counter of its own. Fatigue is real, so it is a way to reach a wall, a door or help, not a way to win alone.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Two-Line Fence",
+    "components": {
+      "Ability": {
+        "name": "Two-Line Fence",
+        "description": "Hold off two blade-armed opponents by managing lines so that only one of them can engage at any moment.\n\nThe scope grew from one opponent to two, and it works while you keep moving; standing still lets them coordinate. Three opponents overwhelm it, a thrown object or a shot passes through it, and it produces no counter of its own. Fatigue is real, so it is a way to reach a wall, a door or help, not a way to win alone.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Swordsmanship",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Common blade fundamentals",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Swordsmanship",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Common blade fundamentals",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 569
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

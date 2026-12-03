@@ -1,24 +1,33 @@
 {
   "Tectonic Authority": {
-    "name": "Tectonic Authority",
-    "description": "Command stone and volcanic material at structural scale—raise barriers, open passages, redirect flow. The expression moves what exists; it does not create material or sustain changes without attention.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Geo-volcanic expression",
-        "amount": 1
+    "id": "Tectonic Authority",
+    "components": {
+      "Ability": {
+        "name": "Tectonic Authority",
+        "description": "Command stone and volcanic material at structural scale—raise barriers, open passages, redirect flow. The expression moves what exists; it does not create material or sustain changes without attention.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Geo-volcanic expression",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 214
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

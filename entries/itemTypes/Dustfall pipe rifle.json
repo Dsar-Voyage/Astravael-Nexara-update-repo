@@ -1,15 +1,24 @@
 {
   "Dustfall pipe rifle": {
-    "name": "Dustfall pipe rifle",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "description": "🟢 Uncommon · A frontier-manufactured single-shot rifle assembled from salvaged pipe stock and machined breech components. Accuracy varies with build quality. Common in Dustfall where factory weapons are expensive and ammunition formats are inconsistent. Inspect bore and breech seal before every firing session. Damage type: heavy-ballistic (large caliber; pierces Starian skin). [ Frontier | Uncommon | Refit Row salvage ]",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 18
+    "id": "Dustfall pipe rifle",
+    "components": {
+      "ItemDefinition": {
+        "name": "Dustfall pipe rifle",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "🟢 Uncommon · A frontier-manufactured single-shot rifle assembled from salvaged pipe stock and machined breech components. Accuracy varies with build quality. Common in Dustfall where factory weapons are expensive and ammunition formats are inconsistent. Inspect bore and breech seal before every firing session. Damage type: heavy-ballistic (large caliber; pierces Starian skin). [ Frontier | Uncommon | Refit Row salvage ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 18
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 303
       }
-    ]
+    }
   }
 }

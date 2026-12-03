@@ -1,31 +1,39 @@
 {
   "Frontier Edge": {
-    "x": 12,
-    "y": -17,
-    "name": "Frontier Edge",
-    "basicInfo": "[Lv 10-16 · Low] Half made ground and half open desert: modules and old stone walling hold the eastern side, while bare sand runs west toward Ashen Coast with nothing on it. The Frontier Care House keeps the largest roof here, reinforced glass set into a patched alien-metal frame, rooftop collectors angled across the whole span. A water station stands at the corner of its yard with a queue line painted onto the dirt. Wind moves dust through all of it and nobody sweeps twice. The walling is old stone to knee height and salvaged plate above, and the lanes between are floored in packed dirt that powders underfoot. Part of Dustfall.\n\nThe Frontier Care House is rationing in front of the people it rations. Consumables are the shortage, not skill, and the staff are making explicit decisions about limited medicine while the Corsair shipment stays missing. Patients keep arriving with restraint damage they have not explained and pursuers behind them, forcing the house's oldest conflict, gang loyalty against patient protection, into the treatment rooms. Stock will run out before any replacement lands, and the first refusal that becomes a standoff at the door will decide what the house is.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Frontier Edge",
+    "components": {
+      "Region": {
+        "x": 12,
+        "y": -17,
+        "name": "Frontier Edge",
+        "basicInfo": "[Lv 10-16 · Low] Half made ground and half open desert: modules and old stone walling hold the eastern side, while bare sand runs west toward Ashen Coast with nothing on it. The Frontier Care House keeps the largest roof here, reinforced glass set into a patched alien-metal frame, rooftop collectors angled across the whole span. A water station stands at the corner of its yard with a queue line painted onto the dirt. Wind moves dust through all of it and nobody sweeps twice. The walling is old stone to knee height and salvaged plate above, and the lanes between are floored in packed dirt that powders underfoot. Part of Dustfall.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cb8db732-1ec5-44da-ad01-ceef6a1cc124.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ad3a69a-1c24-471f-9708-5d4f6d8ef9b0.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 10,
+          "max": 16
+        },
+        "factions": [
+          "The Black Pennant",
+          "The Last Line Company"
+        ],
+        "hiddenInfo": "The Frontier Care House is rationing in front of the people it rations. Consumables are the shortage, not skill, and the staff are making explicit decisions about limited medicine while the Corsair shipment stays missing. Eyla Marris works the wards while living inside the Black Pennant's compound, and Maela Drin covers what the Last Line Company can spare; neither arrangement is written down and both would collapse under a hard look. Patients keep arriving with restraint damage they have not explained and pursuers behind them, forcing the house's oldest conflict, gang loyalty against patient protection, into the treatment rooms. Treating someone does not oblige the staff to surrender them, and refusing carries costs the building cannot absorb. Stock will run out before any replacement lands, and the first refusal that becomes a standoff at the door will decide what the house is.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 356
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 10,
-      "max": 16
-    },
-    "factions": [
-      "The Black Pennant",
-      "The Last Line Company"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

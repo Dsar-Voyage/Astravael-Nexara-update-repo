@@ -1,29 +1,38 @@
 {
   "Seized Works": {
-    "name": "Seized Works",
-    "description": "Draw heat from a running mechanism, an engine, a weapon's action, a door drive, a drone's rotor, until its lubricant gels and its moving parts seize.\n\nThe mechanism must be within reach or a short distance and exposed enough for the draw to reach its working parts; sealed or heated systems resist, and large machines take long enough to seize that the operator will notice. The seizure lasts until the parts warm again, causes no lasting damage by itself and does nothing to a person holding the machine.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 10
+    "id": "Seized Works",
+    "components": {
+      "Ability": {
+        "name": "Seized Works",
+        "description": "Draw heat from a running mechanism, an engine, a weapon's action, a door drive, a drone's rotor, until its lubricant gels and its moving parts seize.\n\nThe mechanism must be within reach or a short distance and exposed enough for the draw to reach its working parts; sealed or heated systems resist, and large machines take long enough to seize that the operator will notice. The seizure lasts until the parts warm again, causes no lasting damage by itself and does nothing to a person holding the machine.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Cryothermal expression",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Cryothermal expression",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 315
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }

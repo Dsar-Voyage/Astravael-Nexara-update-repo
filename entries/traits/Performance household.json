@@ -1,38 +1,47 @@
 {
   "Performance household": {
-    "name": "Performance household",
-    "description": "you grew up with music, rehearsal and shared performance as household routine. You actually learned an instrument and participated in planning and staging events.\n\nThis is your raised background, separate from any professional performance career. You are comfortable on stage, understand rehearsal discipline and know how to coordinate a group effort.\n\n📊 Default bonuses: +1 Presence; +5 Musicianship, +5 Event Planning.",
-    "traitNarrativeEffects": "The character grew up performing. They are comfortable being watched, can project their voice, and understand timing, cues and the flow of an audience's attention. They know at least one instrument or performance discipline well enough to practice independently. Group coordination — setting up a space, managing a programme, adjusting to a live audience — comes naturally. They read a crowd's mood and energy.",
-    "attributes": [
-      {
-        "attribute": "presence",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Musicianship",
-        "modifier": 5
+    "id": "Performance household",
+    "components": {
+      "Trait": {
+        "name": "Performance household",
+        "description": "you grew up with music, rehearsal and shared performance as household routine. You actually learned an instrument and participated in planning and staging events.\n\nThis is your raised background, separate from any professional performance career. You are comfortable on stage, understand rehearsal discipline and know how to coordinate a group effort.\n\n📊 Default bonuses: +1 Presence; +5 Musicianship, +5 Event Planning.",
+        "traitNarrativeEffects": "The character grew up performing. They are comfortable being watched, can project their voice, and understand timing, cues and the flow of an audience's attention. They know at least one instrument or performance discipline well enough to practice independently. Group coordination — setting up a space, managing a programme, adjusting to a live audience — comes naturally. They read a crowd's mood and energy.",
+        "attributes": [
+          {
+            "attribute": "presence",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Musicianship",
+            "modifier": 5
+          },
+          {
+            "skill": "Event Planning",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Human — Xeon",
+          "Human — orbital/station",
+          "Starian — Nexara",
+          "Starian",
+          "Rivani — Terra, Terran lineage",
+          "Rivani — Xeon, Xeon lineage",
+          "Elyri — Aethrys"
+        ],
+        "excludedBy": [],
+        "requirements": []
       },
-      {
-        "skill": "Event Planning",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1400
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Human — Xeon",
-      "Human — orbital/station",
-      "Starian — Nexara",
-      "Starian",
-      "Rivani — Terra, Terran lineage",
-      "Rivani — Xeon, Xeon lineage",
-      "Elyri — Aethrys"
-    ],
-    "excludedBy": [],
-    "requirements": []
+    }
   }
 }

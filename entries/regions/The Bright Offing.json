@@ -1,28 +1,36 @@
 {
   "The Bright Offing": {
-    "x": 9,
-    "y": -6,
-    "name": "The Bright Offing",
-    "basicInfo": "[Transit · Moderate] Open water, evenly bright, moving in swells that arrive without fixed rhythm and pass on. The surface gives back so much light at midday that the horizon softens and the far shore goes uncertain. Ground lies only to the west, a dark forested line seen edge-on, and a flier wanting to come down commits to reaching it rather than looking for anything nearer. That line is Luminous Forest, and nothing else stands above the water in any other direction. Radiant Strait begins north and east of here, brighter again and shallower in its reading, so the water changes character twice inside a single crossing.\n\nNothing marks The Bright Offing but swell; the crossing is made on held height and remembered bearing. Nothing here needs story evidence except the weather.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Bright Offing",
+    "components": {
+      "Region": {
+        "x": 9,
+        "y": -6,
+        "name": "The Bright Offing",
+        "basicInfo": "[Transit · Moderate] Open water, evenly bright, moving in swells that arrive without fixed rhythm and pass on. The surface gives back so much light at midday that the horizon softens and the far shore goes uncertain. Ground lies only to the west, a dark forested line seen edge-on, and a flier wanting to come down commits to reaching it rather than looking for anything nearer. That line is Luminous Forest, and nothing else stands above the water in any other direction. Radiant Strait begins north and east of here, brighter again and shallower in its reading, so the water changes character twice inside a single crossing.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/408643a3-e07f-49ab-875c-f01eba69ffce.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ce4ed7b-b66a-4eb5-8e42-8408e17f29bf.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing marks The Bright Offing but swell; the crossing is made on held height and remembered bearing. Nothing here needs story evidence except the weather.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 333
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

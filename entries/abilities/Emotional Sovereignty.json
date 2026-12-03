@@ -1,24 +1,33 @@
 {
   "Emotional Sovereignty": {
-    "name": "Emotional Sovereignty",
-    "description": "Perceive and influence the emotional state of individuals in the immediate area with enough precision to calm panic, destabilise composure, or detect deception through emotional signature. Influence is not control.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Emotional perception and regulation",
-        "amount": 1
+    "id": "Emotional Sovereignty",
+    "components": {
+      "Ability": {
+        "name": "Emotional Sovereignty",
+        "description": "Perceive and influence the emotional state of individuals in the immediate area with enough precision to calm panic, destabilise composure, or detect deception through emotional signature. Influence is not control.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Emotional perception and regulation",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 229
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

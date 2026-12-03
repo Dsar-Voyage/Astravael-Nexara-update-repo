@@ -1,123 +1,41 @@
 {
   "Deepcanopy Hunting Ground": {
-    "name": "Deepcanopy Hunting Ground",
-    "region": "Roadcut Forest",
-    "complexityType": "wilderness",
-    "detailType": "detailed",
-    "radius": 8,
-    "x": 0,
-    "y": 0,
-    "basicInfo": "A stretch of old-growth Nexaran forest where the canopy closes overhead and filtered light reaches the floor in shifting columns. Game trails cross between root buttresses and fallen trunks, and territorial Ridgewing calls echo from the upper branches.",
-    "hiddenInfo": "Trailhound packs hunt here in coordinated sweeps. Ridgewing nesting pairs defend canopy territory aggressively during Highfire. Fieldmoth swarms concentrate near fungal deadfall after rain. The Frontier Care House occasionally sends patrols to clear predator pressure from nearby route corridors.",
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f476ddd2-038e-4242-a612-df0d2d5d7090.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Deepcanopy Hunting Ground",
+    "components": {
+      "Location": {
+        "name": "Deepcanopy Hunting Ground",
+        "region": "Roadcut Forest",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "radius": 8,
+        "x": 0,
+        "y": 0,
+        "basicInfo": "A stretch of old-growth Nexaran forest where the canopy closes overhead and filtered light reaches the forest floor in shifting columns. Game trails cross between the root buttresses and fallen trunks, while the territorial calls of Ridgewing birds echo from the upper branches.",
+        "hiddenInfo": "Trailhound packs hunt through these woods in coordinated sweeps, and Ridgewing nesting pairs defend their canopy territory aggressively during Highfire. After rain falls, Fieldmoth swarms gather thickly near fungal deadfall. The Frontier Care House occasionally sends out patrols to clear predator pressure from the nearby route corridors.",
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9c91c33-da85-4172-8a24-18dbbccde6c5.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Canopy Break Clearing": true,
+          "Root-Buttress Trail": true,
+          "Ridgewing Nesting Stand": true,
+          "Stream Crossing": true,
+          "Fallen Trunk Ridge": true
         }
+      },
+      "Order": {
+        "order": 128
       }
-    },
-    "areas": {
-      "Canopy Break Clearing": {
-        "description": "A gap in the overhead canopy where a massive trunk fell and opened the forest floor to direct light. Scrub growth and ground-cover fungi carpet the exposed soil, attracting grazing fauna and the predators that follow them. Good sightlines in all directions for the clearing's width.",
-        "paths": [
-          "Root-Buttress Trail",
-          "Fallen Trunk Ridge"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/012f980a-9331-4398-a6b9-6aa943a4e7b6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Root-Buttress Trail": {
-        "description": "A narrow game trail threading between massive root buttresses, worn smooth by repeated animal passage. The canopy is dense here and visibility drops to a few metres. Sound carries unpredictably — calls echo off the trunks and make direction hard to judge.",
-        "paths": [
-          "Canopy Break Clearing",
-          "Ridgewing Nesting Stand",
-          "Stream Crossing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b6625d0-9837-46e4-8dae-b0f412448a54.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ridgewing Nesting Stand": {
-        "description": "A cluster of tall straight trunks where Ridgewing pairs have established nesting territory in the upper branches. Territorial markers — stripped bark, scattered feather-scale debris and whitewash — are visible from ground level. The birds react to movement below.",
-        "paths": [
-          "Root-Buttress Trail"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a74c9f1a-e528-469e-9105-2d8a61fb81fc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Stream Crossing": {
-        "description": "A shallow Nexaran forest stream where game trails converge at a natural ford. The water runs clear over dark stone and attracts drinking fauna at dawn and dusk. Tracks of multiple species mark the soft banks on either side.",
-        "paths": [
-          "Root-Buttress Trail",
-          "Fallen Trunk Ridge"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb82ca6c-a7ad-4a3b-9bc4-ffeca0c79838.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Fallen Trunk Ridge": {
-        "description": "A massive fallen trunk, half-buried and colonised by bracket fungi, forms a natural elevated ridge overlooking the surrounding forest floor. A useful vantage point for observing animal movement below, and a sheltered rest position against the trunk's lee side.",
-        "paths": [
-          "Canopy Break Clearing",
-          "Stream Crossing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/60764042-6769-4fc7-ba13-33af8dca882d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

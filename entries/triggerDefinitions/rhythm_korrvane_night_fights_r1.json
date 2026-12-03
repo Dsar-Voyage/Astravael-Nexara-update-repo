@@ -1,40 +1,44 @@
 {
   "rhythm_korrvane_night_fights_r1": {
-    "name": "rhythm_korrvane_night_fights_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Nn]ight|[Mm]idnight|[Dd]usk|[Ee]vening|[Ss]tars|[Dd]arkness"
+    "id": "rhythm_korrvane_night_fights_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rhythm_korrvane_night_fights_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Nn]ight|[Mm]idnight|[Dd]usk|[Ee]vening|[Ss]tars|[Dd]arkness"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "It is nighttime in Korrvane and the player is near the arena, the lower grounds or the after-match commons"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "korrvane"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Below the official brackets, unsanctioned night fights run in converted storage bays and cleared loading docks on the Lower Grounds: no judges, no guaranteed medics, looser conditions, real money changing hands, and people whose names appear in no record. Korrvane permits structured conflict, not uncontrolled harm; the City Watch Perches intervene when civilians are endangered or a fight spills into lanes, and a result here earns nothing on the Victory Wall and can cost a sanctioned entry if it surfaces at registration."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "query": "It is nighttime in Korrvane and the player is near the arena, the lower grounds or the after-match commons"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "korrvane"
+      "Template": {},
+      "Order": {
+        "order": 522
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Below the official brackets, unsanctioned night fights run in converted storage bays and cleared loading docks on the Lower Grounds: no judges, no guaranteed medics, looser conditions, real money changing hands, and people whose names appear in no record. Korrvane permits structured conflict, not uncontrolled harm; the City Watch Perches intervene when civilians are endangered or a fight spills into lanes, and a result here earns nothing on the Victory Wall and can cost a sanctioned entry if it surfaces at registration."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
+    }
   }
 }

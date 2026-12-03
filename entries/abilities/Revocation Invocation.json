@@ -1,34 +1,43 @@
 {
   "Revocation Invocation": {
-    "name": "Revocation Invocation",
-    "description": "Invoke a prepared master key to void every authentication the practitioner issued within one system at once, or to lock a compromised working so that no stamp, including their own, will open it until re-issued.\n\nPaid at making and fired in a moment, the revocation reaches every mark the key was written across, wherever it is; it is the answer to a stolen stamp or a broken chain. It voids only the practitioner's own issuance, cannot revoke another's, and cannot repair or re-issue what it locks; re-issue is done by hand, one working at a time. One key, one system, and in a thin field some marks may not hear it.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Revocation Invocation",
+    "components": {
+      "Ability": {
+        "name": "Revocation Invocation",
+        "description": "Invoke a prepared master key to void every authentication the practitioner issued within one system at once, or to lock a compromised working so that no stamp, including their own, will open it until re-issued.\n\nPaid at making and fired in a moment, the revocation reaches every mark the key was written across, wherever it is; it is the answer to a stolen stamp or a broken chain. It voids only the practitioner's own issuance, cannot revoke another's, and cannot repair or re-issue what it locks; re-issue is done by hand, one working at a time. One key, one system, and in a thin field some marks may not hear it.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Sealcraft",
+            "amount": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Invocation",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Working Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Sealcraft",
-        "amount": 30
-      },
-      {
-        "type": "skill",
-        "variable": "Invocation",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Working Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 525
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

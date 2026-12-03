@@ -1,24 +1,33 @@
 {
   "Limb Cinch": {
-    "name": "Limb Cinch",
-    "description": "Cinch a binding around the limbs of a living subject who is thrashing, panicked or lightly resisting, an injured person or a frightened animal, or lock an object such as a door, a wheel or a lever in place.\n\nWorking on the living is what grew; the practitioner holds only what a strong pair of hands could hold, and holds it only while channelling. Determined resistance breaks it, and the cost rises with every moment of struggle. It restrains bodies, never intentions: a bound person can still speak, think and shout. No binding at range, no multiple subjects, no hold left running after the practitioner walks away.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Limb Cinch",
+    "components": {
+      "Ability": {
+        "name": "Limb Cinch",
+        "description": "Cinch a binding around the limbs of a living subject who is thrashing, panicked or lightly resisting, an injured person or a frightened animal, or lock an object such as a door, a wheel or a lever in place.\n\nWorking on the living is what grew; the practitioner holds only what a strong pair of hands could hold, and holds it only while channelling. Determined resistance breaks it, and the cost rises with every moment of struggle. It restrains bodies, never intentions: a bound person can still speak, think and shout. No binding at range, no multiple subjects, no hold left running after the practitioner walks away.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Binding",
+            "amount": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Binding",
-        "amount": 5
-      },
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 502
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

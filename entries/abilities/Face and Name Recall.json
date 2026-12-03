@@ -1,15 +1,24 @@
 {
   "Face and Name Recall": {
-    "name": "Face and Name Recall",
-    "description": "Keep name, trade, family and temperament attached to every face that passes regularly, and pick a stranger out of a familiar crowd by gait alone. Recall is for people actually met or watched; it does not extend to reputations, and a deliberate disguise or long absence can defeat it.",
-    "bonus": 15,
-    "cooldown": 4,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Perception",
-        "amount": 10
+    "id": "Face and Name Recall",
+    "components": {
+      "Ability": {
+        "name": "Face and Name Recall",
+        "description": "Keep name, trade, family and temperament attached to every face that passes regularly, and pick a stranger out of a familiar crowd by gait alone. Recall is for people actually met or watched; it does not extend to reputations, and a deliberate disguise or long absence can defeat it.",
+        "bonus": 15,
+        "cooldown": 4,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Perception",
+            "amount": 10
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 652
       }
-    ]
+    }
   }
 }

@@ -1,22 +1,20 @@
 {
   "Helvyra Lunar Gate Hub": {
-    "name": "Helvyra Lunar Gate Hub",
-    "region": "Skyhook Clearing",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Helvyra's Lunar Gate terminus on the highest ring above the terraces, open to the sky with the gate frames set around its inner face and inspection lanes threaded between them. Gates move travellers here, not freight, which is deliberate: Lunar Gates move people, Waypoints move the economy and the Longreach moves the bulk, and the three systems interlock without replacing one another. It is the cleanest and most formal space in a city that is otherwise proudly untidy. The ring sits at the top of the High Hooks, reached by flight or by the terrace lifts, and the approach alone tells an arrival what kind of city this is, since the whole stepped interchange lies below it with the skyhooks turning at eye level. The Helvyra Gate Compact governs the hub: the hub master runs scheduling and compliance while Contair inspection teams work on Compact authority, and the friction between them is permanent, polite and load-bearing. Travellers, house representatives, students arriving for the schools or the Circle and newcomers seeing Helvyra for the first time all come through here. The destination list is exact and closed, and the Dustfall link runs on that settlement's old patched gate and is scheduled around its failures.",
-    "hiddenInfo": "Ondrel Vask's manifest archive is complete and has a gap in it: a traveller whose documentation passed every Compact check and whom nobody at either end of the link remembers. He has not reported it, because reporting it hands the matter to the Contair inspection post, and a recent Compact inspection turned up an irregularity that is Contair's own fault and that both sides need never said aloud. The politeness between hub staff and inspectors is real and load-bearing. The Dustfall link runs on that settlement's old patched gate and is scheduled around its failures, so people get stranded here on the concourse with nowhere to be and a great deal of time to talk. The destination list is closed: Relstaris, Solvraxis, Korrvane, Vexorath and Dustfall, never Quilrath, and no direct Ignivex link at all. Anything that arrives claiming another origin is a problem the hub is not equipped to admit exists.",
-    "areas": {
-      "Arrival Ring": {
-        "description": "The inner face of the high ring, gate frames set around it and inspection lanes threaded between them. Arrivals step out into open sky and a view of the terraced city below, which is deliberate: Helvyra introduces itself from above before anyone reaches street level. Staff watch the step-through rather than the traveller. The surfacing underfoot is pale composite kept genuinely clean, unusual in this city, and the only colour on it is the lane marking. Travellers come out into wind and open air with the river a long way down, and an arrival who simply stops walking is stepped around rather than hurried, because the first look costs the hub nothing.",
-        "paths": [
-          "Compact Inspection Lanes",
-          "Traveller Orientation Deck"
-        ],
+    "id": "Helvyra Lunar Gate Hub",
+    "components": {
+      "Location": {
+        "name": "Helvyra Lunar Gate Hub",
+        "region": "Skyhook Clearing",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Helvyra's Lunar Gate terminus occupies the highest ring above the terraces, open to the sky with gate frames set around its inner face and inspection lanes threaded between them. In a city otherwise proudly untidy, it is the cleanest and most formal space. The ring crowns the High Hooks, reached by flight or the terrace lifts, and the approach alone shows anyone arriving what kind of city this is. The entire stepped interchange drops away below while the skyhooks turn at eye level. Gates move travelers here rather than freight, and that division of labor is deliberate. Lunar Gates move people, Waypoints move the economy, and the Longreach moves the bulk, with all three systems interlocking without replacing one another. The Helvyra Gate Compact governs the hub. The hub master manages scheduling and compliance while Contair inspection teams operate on Compact authority. The friction between the two sides is permanent, polite, and load-bearing. Travelers, house representatives, students arriving for the schools or the Circle, and newcomers seeing Helvyra for the first time all come through this ring. Its destination list is exact and closed, and the Dustfall link relies on that settlement's old, patched gate, forcing the link's schedule to bend around its failures.",
+        "hiddenInfo": "Ondrel Vask's manifest archive is complete and has a gap in it: a traveler whose documentation passed every Compact check and whom nobody at either end of the link remembers. He has not reported it, because reporting it hands the matter to the Contair inspection post, and a recent Compact inspection turned up an irregularity that is Contair's own fault and that both sides need never said aloud. The politeness between hub staff and inspectors is real and load-bearing. The Dustfall link runs on that settlement's old, patched gate and is scheduled around its failures, so people get stranded here on the concourse with nowhere to be and a great deal of time to talk. The destination list is closed: Relstaris, Solvraxis, Korrvane, Vexorath, and Dustfall, never Quilrath, and no direct Ignivex link at all. Anything that arrives claiming another origin is a problem the hub is not equipped to admit exists.",
+        "x": -17,
+        "y": 103,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5b9b8a2-53f5-49d9-9529-3a424c1f1b0d.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6aa718b5-6889-408e-86b0-63c60bb650cd.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -25,122 +23,20 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Arrival Ring": true,
+          "Departure Concourse": true,
+          "Compact Inspection Lanes": true,
+          "Hub Scheduling Office": true,
+          "Contair Inspection Post": true,
+          "Traveller Orientation Deck": true
         }
       },
-      "Departure Concourse": {
-        "description": "Ordered lanes, live schedule boards, and a calm no other Helvyran space bothers with. Departures for Relstaris, Solvraxis, Korrvane, Vexorath and Dustfall are called in sequence, and the Dustfall lane is rescheduled more often than the rest combined. Nobody argues here, which visiting Helvyrans find unnatural. The lanes are marked, ordered and queued without anyone shouting, and the boards refresh on the same dawn cycle as the rest of the city while behaving nothing like the boards down on the terraces. Personal effects, mobility aids and bounded traveller-accompanied consignments go through with their owners; anything beyond that is freight, which the staff explain several times a day.",
-        "paths": [
-          "Compact Inspection Lanes",
-          "Hub Scheduling Office",
-          "Traveller Orientation Deck"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45e4b20e-a408-417d-bc3e-b0ed086aa079.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Compact Inspection Lanes": {
-        "description": "Narrow controlled lanes where manifests, permits and persons are checked under Helvyra Gate Compact authority. The work is polite, thorough, and slow enough to be felt. A clean pass is logged; an unclean one goes to the scheduling office rather than the Contair post, and that distinction matters to everyone involved. The lanes are narrow by design, walled to shoulder height, with reader gear at the head of each and a bench at the side for anyone asked to wait. Inspectors work through a manifest at the same unhurried pace whoever is standing in front of them, which is the point of the procedure and the reason it is resented.",
-        "paths": [
-          "Arrival Ring",
-          "Contair Inspection Post",
-          "Departure Concourse",
-          "Hub Scheduling Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/187ac578-047e-4687-810e-f03525d906e0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Hub Scheduling Office": {
-        "description": "Ondrel Vask's office, walled in live scheduling displays and dominated by the permanent problem of a patched gate at the far end of the Dustfall link. Compliance records, rescheduling, and the diplomacy of telling an inspection team no. The manifest archive here is complete and has one gap nobody can explain. The room is glazed toward the ring so the schedule can be checked against what is actually happening at the frames, and the displays run at a density nobody outside the hub could read. Rescheduling is continuous rather than exceptional, and telling a team that a lane cannot be held is a daily conversation conducted entirely in courtesies.",
-        "paths": [
-          "Compact Inspection Lanes",
-          "Contair Inspection Post",
-          "Departure Concourse"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f2da73a-259f-444c-93ff-342c88558ed3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Contair Inspection Post": {
-        "description": "House Contair's own post, operating on Compact authority rather than Helvyran invitation, with its own equipment and its own reporting line. Relations with hub staff are permanently and precisely polite. What Contair finds is Contair's to report, which is the arrangement that occasionally becomes very awkward indeed. It is a compact, self-contained set of rooms with its own entrance off the concourse, its own reader gear and its own storage, and nothing inside it is Helvyran. Staff from the two sides pass each other constantly and greet each other every time. What the post holds, it holds on its own authority.",
-        "paths": [
-          "Compact Inspection Lanes",
-          "Hub Scheduling Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d0c0f5c6-44d9-477f-a881-fb50e06b60cd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Traveller Orientation Deck": {
-        "description": "An open deck where newcomers get the city explained before they descend: terraces, route-boards, the Waypoint taboo, which crossings need a ferry. Students arriving for the schools or the Circle are met here. The view does most of the work, and the briefing mostly stops people doing something expensive in their first hour. The deck is open on the city side with a rail, a bench and a single large display of the terraces, the board conventions and the crossings. Briefings are given aloud to whoever is standing there rather than one at a time, and for most arrivals it is the first Helvyran conversation they have.",
-        "paths": [
-          "Arrival Ring",
-          "Departure Concourse"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e0429254-0c2e-4451-86c0-63332e88c6e5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 112
       }
-    },
-    "x": -17,
-    "y": 103,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71f7b24d-8459-461b-8b44-f9870da677bb.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,25 +1,20 @@
 {
   "Low Relstaris": {
-    "name": "Low Relstaris",
-    "region": "The Grand Approach",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "Low Relstaris is the lower-city residential hub that exists beneath and between the celebrated districts: older foundations, dense affordable housing, utility corridors and neighbourhoods the capital rarely films. Most residents are ordinary people living in the cheaper, older part of the largest city on Nexara, and they run their own schools, markets, clinics and festivals. It is worn and overlooked, and the people who live here are not apologetic about either. The district is built into and around what earlier governments left: ancient star-metal supports carry whole blocks of newer housing, old energy conduits run through kitchens and stairwells because it was cheaper to build around them than to remove them, and the star-glass here is thick, scratched and rarely replaced. Nothing matches. Panels are patched in whatever colour was available, so a single frontage can carry four, and the district reads as mixed rather than poor from any distance. Corelight arrives second-hand, cut by the structures above, and residents read the work and maintenance shifts off it like everyone else in the city while paying for power and water at ordinary cost. The stairwells are loud, the repairs are local, and a stranger walking through is noticed and placed within a block.",
-    "hiddenInfo": "Low Relstaris is the district where civic neglect becomes visible first. Drainage and utility failures along the Flooded Foundation Walk have been reported for cycles without funded repair, the clinic operates past its capacity on outreach staffing borrowed from the Myralis Capitol Clinic, and the schools run on local effort rather than allocation. A landlord consolidation is currently moving through the Lower Residential Rows, and the Rent Defense Rooms are organising against a displacement that would clear several blocks at once. The harder problem is competition for legitimacy: criminal protection offers faster help than the city does, and the Community Protection Office has to keep proving it is the better option without the funding to guarantee it. Officials arrive after a crisis becomes visible from above, which residents note every time. The Deepways surface somewhere in this district, and everyone local knows roughly where.",
-    "areas": {
-      "Lower Residential Rows": {
-        "description": "Dense family housing stacked into converted older structures, with shared stairwells, patched façades and laundry lines strung between flight wells. Generations live within a few doors of one another. The rows are noisy, close and defended fiercely by the people who grew up in them. The conversions are obvious once looked at: doorways cut into what were plainly service walls, floors added inside rooms built to a much larger scale, and star-metal framing left bare where the cladding was never finished. Rent is the cheapest in the capital and still a serious monthly problem for most households. Stair landings serve as porches, workshops and negotiation space. A repair one household pays for tends to benefit three, which is the arrangement the rows run on and argue about constantly.",
-        "paths": [
-          "Community Market",
-          "Lower Flight Wells",
-          "Lower Schools",
-          "Old Conduit Housing",
-          "Rent Defense Rooms"
-        ],
+    "id": "Low Relstaris",
+    "components": {
+      "Location": {
+        "name": "Low Relstaris",
+        "region": "The Grand Approach",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "Low Relstaris is the lower-city residential hub built beneath and between the capital's celebrated districts, holding older foundations, dense affordable housing, utility corridors, and neighborhoods the capital rarely films. Most residents are ordinary people living in the cheaper, older part of the largest city on Nexara, running their own schools, markets, clinics, and festivals. The district is worn and overlooked, and the people who live here are unapologetic about both. The district is built into and around whatever earlier governments left behind. Ancient star-metal supports carry whole blocks of newer housing, old energy conduits run through kitchens and stairwells because building around them was cheaper than removing them, and the thick, scratched star-glass is rarely replaced. Nothing matches. Panels are patched in whatever color was available at the time, so a single frontage can carry four colors at once. From any distance the district reads as mixed rather than poor. Corelight arrives second-hand, cut by the structures overhead, yet residents read their work and maintenance shifts off that light like everyone else in the city while paying ordinary rates for power and water. The stairwells are loud, the repairs are local, and a stranger walking through is noticed and placed within a single block.",
+        "hiddenInfo": "Low Relstaris is the district where civic neglect becomes visible first. Drainage and utility failures along the Flooded Foundation Walk have been reported for cycles without funded repair, the local clinic operates past its capacity on outreach staffing borrowed from the Myralis Capitol Clinic, and the schools run on local effort rather than allocation. A landlord consolidation is currently moving through the Lower Residential Rows, while the Rent Defense Rooms organize against a displacement that would clear several blocks at once. The harder problem is a competition for legitimacy. Criminal protection offers faster help than the city does, forcing the Community Protection Office to keep proving it is the better option without the funding to guarantee it. Officials arrive after a crisis becomes visible from above, a pattern residents note every time. The Deepways surface somewhere in this district, and everyone who lives here knows roughly where they surface.",
+        "x": -30,
+        "y": -79,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/13ccf384-6a83-44c3-88c9-be7fe8326620.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/311efac9-62ab-4ded-afc9-e52d985ede7d.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,283 +23,28 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Lower Residential Rows": true,
+          "Old Conduit Housing": true,
+          "Community Market": true,
+          "Public Repair Court": true,
+          "Underfunded Clinic": true,
+          "Lower Schools": true,
+          "Worker Gathering Hall": true,
+          "Shared Kitchens": true,
+          "Flooded Foundation Walk": true,
+          "Community Protection Office": true,
+          "Lower Flight Wells": true,
+          "Rent Defense Rooms": true,
+          "Neighborhood Festival Court": true,
+          "The Upper View": true
         }
       },
-      "Old Conduit Housing": {
-        "description": "Apartments built around disused or rerouted city infrastructure, where a bedroom wall may be a decommissioned power channel. Rent is low and the layouts are strange. Residents know which conduits are genuinely dead and which are only supposed to be. Rooms bend around channel runs, ceilings drop without warning and some flats are reached through what was once an access hatch. The star-metal of the conduits is warm in places and cold in others, and every household knows which of its own walls is which. Landlords let the oddest layouts cheapest. The building custom is that a resident who finds a live channel reports it to the neighbours before the owner, because the neighbours will act on it first.",
-        "paths": [
-          "Flooded Foundation Walk",
-          "Lower Residential Rows",
-          "Public Repair Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b456e2a-84b6-4751-aff1-9b268971a7ca.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Community Market": {
-        "description": "Food, clothing, repairs and services traded from permanent stalls under a patched canopy, with prices set by people who know their customers. News moves faster here than through any civic feed. Nothing in it is fashionable and almost all of it is cheaper than the upper city. The canopy is a long assembly of mismatched panels over a paved run, and the light under it is uneven and warm where it comes through the coloured sections. Stalls are held by the same families for years and passed on rather than sold. Credit is extended by memory and settled the same way. A stallholder who overcharges a neighbour hears about it from three other stallholders before the end of the day.",
-        "paths": [
-          "Lower Residential Rows",
-          "Neighborhood Festival Court",
-          "Public Repair Court",
-          "Shared Kitchens",
-          "Underfunded Clinic",
-          "Worker Gathering Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3341c413-ab34-4151-8203-9f5405a90c93.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Public Repair Court": {
-        "description": "A shared yard of tools, benches and fabrication equipment maintained collectively for household and building repairs. Skills get taught while work is being done. What the city will not send a crew for, the court fixes on a weekend. The yard is open-sided, floored in worn surfacing and lined with racked tools that are signed out on a board and generally returned. Equipment is bought collectively and repaired more often than replaced. Anyone may use it and everyone is expected to clean up. The court's running argument is about who is allowed to take the heavier fabrication equipment off site, a dispute that has been settled several times and has never stayed settled.",
-        "paths": [
-          "Community Market",
-          "Old Conduit Housing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c3b5ff46-d42a-401a-bf4a-ca8b5af2f6c7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Underfunded Clinic": {
-        "description": "Legitimate medical care operating permanently beyond its resources, with a waiting room that fills before opening. Staff are competent, exhausted and short of almost everything. Myralis outreach staff rotate through, which keeps the doors open and does not solve the problem. The clinic occupies a converted frontage with a plain intake desk, a long bench, treatment rooms behind a curtain wall and a back room where supplies are counted more carefully than anyone would like. Care is charged at rates the district can nominally meet, and the arrangements made for households that cannot are handled quietly at the desk. Triage is honest and the wait is long. The notice about the referral process has been amended by hand twice and is still out of date.",
-        "paths": [
-          "Community Market",
-          "Community Protection Office",
-          "Shared Kitchens"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a7249e1a-9814-42b3-954b-28b70e822c16.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lower Schools": {
-        "description": "Public education with fewer resources than any Academy-adjacent institution and a strong local identity that teachers defend openly. Classes are large and equipment is old. Graduates who reach the Academy are named on a board in the entrance hall. The buildings are older structures adapted room by room, with high ceilings, hard floors and environmental systems that work unevenly along a corridor. Teachers buy materials out of their own pay and say so. Families contribute what they can and the school is careful about how it asks. The board in the entrance hall is polished, added to rarely and read by every parent who walks past it, and nobody in the district treats it as a small thing.",
-        "paths": [
-          "Lower Residential Rows",
-          "Shared Kitchens"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3a86eab-501c-40ed-923b-d599eff2b40c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Worker Gathering Hall": {
-        "description": "A large plain hall used for meetings, celebrations, disputes and mutual aid, booked continuously and rarely empty. Chairs get rearranged several times a day. Decisions made here reach the whole district faster than any official notice would. The hall is a single high room with a raised end, plain walls and a floor that has been resurfaced in patches, and its acoustics are poor in a way that forces people to stand up and speak clearly. Booking is free to residents and charged to anyone from outside. A meeting, a naming and a rent organising session can share the same afternoon. The keys are held by a rota of residents, and the handover happens in the doorway with the next booking already waiting.",
-        "paths": [
-          "Community Market",
-          "Community Protection Office",
-          "Neighborhood Festival Court",
-          "Rent Defense Rooms"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/27580c02-491f-4fb1-b71e-fbe6deeb9c93.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Shared Kitchens": {
-        "description": "Communal cooking and food-support spaces where households pool ingredients and cook in rotation. Nobody is asked to explain why they came. Portions go out to residents who cannot attend, carried by whoever is walking that way. The kitchens are long rooms of scrubbed surfaces, mismatched equipment and heat units that are serviced by the repair court rather than by any contractor. Ingredients come from the community market at prices the stallholders adjust without discussing it. Rotas are posted and mostly kept. The rule that nobody is asked anything is enforced by the people who run the room rather than written down, and a visitor who asks anyway is answered by somebody changing the subject.",
-        "paths": [
-          "Community Market",
-          "Lower Schools",
-          "Underfunded Clinic"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ddc7b3f-cdbc-4749-bf40-dd3879985489.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Flooded Foundation Walk": {
-        "description": "A low corridor where drainage and utility failure have left standing water against original city foundations. Boards and raised walkways cross the worst of it. Residents have reported it for cycles; the repair has been scheduled and deferred more times than anyone has counted. The foundations here are ancient star-metal, cut on a scale nothing above them matches, and the water sits dark against them and does not drain. The corridor is cold, echoing and lit by whatever fittings residents have run down to it. The boards are maintained locally and remade whenever they rot through. A copy of the most recent deferral notice is pinned at the entrance, and somebody has written the date of the previous one beside it.",
-        "paths": [
-          "Lower Flight Wells",
-          "Old Conduit Housing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b809457-573d-443c-b25e-53cef809ed25.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Community Protection Office": {
-        "description": "A local safety office working alongside, and sometimes instead of, city protection, staffed largely by residents. Response is fast because the responders live here. Its authority is informal, which is both its strength and the reason it can be pushed aside. The office is a converted shopfront with a desk, a wall of contact rotas and a back room used for conversations that should not happen at the counter. Volunteers work shifts around their actual jobs. Training comes partly from the city's public emergency programme and partly from experience. The coordinator's standing difficulty is that criminal protection in the district promises help faster than the office can guarantee it, and everyone in the room knows the comparison is being made.",
-        "paths": [
-          "Lower Flight Wells",
-          "Underfunded Clinic",
-          "Worker Gathering Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/433843c9-5df4-4642-8786-80719f895a4e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lower Flight Wells": {
-        "description": "Vertical shafts cut through dense older construction, used as flight routes between levels where no lift exists. Lighting is uneven and the updrafts are unpredictable. Local children learn them early and outsiders misjudge them badly. The shafts are irregular, walled in mismatched construction from several eras, and hung with lines, cabling and the occasional improvised platform at a level somebody needed one. Air moves through them from the conduit runs below, which is where the updrafts come from. Nothing about them is maintained as flight infrastructure because officially they are not flight infrastructure. The marks scratched at each landing level are the district's own wayfinding and correspond to no published map.",
-        "paths": [
-          "Community Protection Office",
-          "Flooded Foundation Walk",
-          "Lower Residential Rows",
-          "The Upper View"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3de9153-cf76-43c2-a8ea-0ad2099c9de3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Rent Defense Rooms": {
-        "description": "Offices where residents organise against displacement, predatory ownership and quiet reclassification of their buildings. Records, tenancy documents and case histories fill the walls. The work is slow, legalistic and has stopped at least two clearances outright. The rooms are cramped and papered with filings, with a long table where cases are read aloud and a locked cabinet holding originals. Advocates work unpaid or nearly so, and the copying alone is a real expense. Residents arrive with notices they do not understand and leave with a date, a form and someone who will come with them. The wall carries a map of the district marked with buildings under pressure, and the marks are added to more often than they are removed.",
-        "paths": [
-          "Lower Residential Rows",
-          "Worker Gathering Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4dfea6d1-f956-40eb-af2c-47d6977aa70a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Neighborhood Festival Court": {
-        "description": "A paved court for local celebrations that city media never cover, decorated by whoever is hosting that season. Food comes from the shared kitchens and music from whoever owns equipment. It is the district at its best and it is never filmed. The court is plain paving between residential blocks, with power taps at two corners and hanging points that have been used so often the fixings have been replaced twice. Decoration is improvised and reused. Nothing is ticketed and contributions are collected in a tin that circulates. Children take the middle of the court and are not moved out of it for the performers, which visitors from other districts find disorganised and nobody local intends to change.",
-        "paths": [
-          "Community Market",
-          "The Upper View",
-          "Worker Gathering Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/006052f7-9234-439f-93e1-eb11034f0cd3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Upper View": {
-        "description": "A narrow public terrace at the district's edge where residents can see the prosperous city built above them, lit by Corelight they pay for and do not receive. Benches face outward. People come to think, argue or simply look, and nobody asks which. The terrace is a strip of paving behind a star-metal rail, worn bright along its top edge, with the structures of the upper city rising directly across from it. The light changes across the view as the Corelight shifts through its routing, which is the whole reason people time their visits. It costs nothing to stand here. The benches are old, repaired by the repair court, and the far one is understood to belong to whoever reached it first and needs it most.",
-        "paths": [
-          "Lower Flight Wells",
-          "Neighborhood Festival Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ff55f22-b960-4171-8140-d1790cbd0c24.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 80
       }
-    },
-    "x": -30,
-    "y": -79,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/22379be2-b135-4b28-8a09-68cbf54a85f3.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

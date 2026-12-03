@@ -1,22 +1,31 @@
 {
   "Studied: Grappling": {
-    "name": "Studied: Grappling",
-    "description": "Prior study of controlling opponents through holds, locks, throws, and ground positioning — leverage, body mechanics, and submission technique.\n\nUseful for restraining targets, close combat, law enforcement, and situations where lethal force is not appropriate. Grants Grappling +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Grappling before the story begins — prior training in controlling opponents through holds, locks, throws, and ground positioning — leverage, body mechanics, and submission technique. The +15 Grappling bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Grappling",
-        "modifier": 15
+    "id": "Studied: Grappling",
+    "components": {
+      "Trait": {
+        "name": "Studied: Grappling",
+        "description": "Prior study of controlling opponents through holds, locks, throws, and ground positioning — leverage, body mechanics, and submission technique.\n\nUseful for restraining targets, close combat, law enforcement, and situations where lethal force is not appropriate. Grants Grappling +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Grappling before the story begins — prior training in controlling opponents through holds, locks, throws, and ground positioning — leverage, body mechanics, and submission technique. The +15 Grappling bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Grappling",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1346
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

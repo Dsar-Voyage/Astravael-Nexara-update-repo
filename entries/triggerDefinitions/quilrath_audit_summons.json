@@ -1,27 +1,36 @@
 {
   "quilrath_audit_summons": {
-    "name": "quilrath_audit_summons",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "quilrath_audit_summons",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quilrath_audit_summons",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "quilrath.grade",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "quilrath.marks",
+            "operator": "greaterThanOrEqual",
+            "value": 3
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}else{const m=check({type:'read-number',key:'quilrath.marks'})||0;if(storage.summonsAt===m){skip=true;}else{storage.summonsAt=m;effects.push({type:'story',instruction:'The record has accumulated enough entries — late arrivals at closed gates, movement outside the permitted radius, a logged argument with an operator — that a Standing review is now scheduled. A summons reaches the player through the work-order boards or a Kathvar clerk: a date, a Standing Office, a list of the entries to be weighed, and a note that family association will be considered. Nothing is decided yet; the audit decides. Let the people around them react to the word audit.'});}}",
+        "effects": []
       },
-      {
-        "type": "read-number",
-        "key": "quilrath.grade",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "quilrath.marks",
-        "operator": "greaterThanOrEqual",
-        "value": 3
+      "Template": {},
+      "Order": {
+        "order": 471
       }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if([\"The Black Star Rise\", \"Gateward Compound\", \"Bastion Hard\", \"The Outer Blockworks\", \"The Bridged Blocks\", \"The Gray Rings\", \"Terrace Row\", \"Dustward Edge\", \"The Curfew Corridors\", \"The Glass Rise\", \"The Glass Threshold\", \"The Numbered Streets\", \"The Scrub Margin\", \"The Ashring Stacks\", \"The Darkened Rows\", \"The Outer Yards\", \"The Patrol Runs\", \"The Camp Line\", \"The Faded Blocks\", \"Southreach Edge\", \"The Boundary Line\"].indexOf(_rg)<0){skip=true;}else{const m=check({type:'read-number',key:'quilrath.marks'})||0;if(storage.summonsAt===m){skip=true;}else{storage.summonsAt=m;effects.push({type:'story',instruction:'The record has accumulated enough entries — late arrivals at closed gates, movement outside the permitted radius, a logged argument with an operator — that a Standing review is now scheduled. A summons reaches the player through the work-order boards or a Kathvar clerk: a date, a Standing Office, a list of the entries to be weighed, and a note that family association will be considered. Nothing is decided yet; the audit decides. Let the people around them react to the word audit.'});}}",
-    "effects": []
+    }
   }
 }

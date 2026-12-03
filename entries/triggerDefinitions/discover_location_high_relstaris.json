@@ -1,37 +1,46 @@
 {
   "discover_location_high_relstaris": {
-    "name": "discover_location_high_relstaris",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "High Relstaris"
+    "id": "discover_location_high_relstaris",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_high_relstaris",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "High Relstaris",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found High Relstaris for the first time. High Relstaris is the elevated district crossing above several sections of the capital, holding the highest public flight routes, observatories, communications terraces, gardens and landing decks. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_high_relstaris",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "High Relstaris",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_high_relstaris",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_high_relstaris",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 736
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "High Relstaris",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found High Relstaris for the first time. High Relstaris is the elevated district crossing above several sections of the capital, holding the highest public flight routes, observatories, communications terraces, gardens and landing decks. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_high_relstaris",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

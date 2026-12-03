@@ -1,37 +1,46 @@
 {
   "npc_to_rep_vaelen_dravon": {
-    "name": "npc_to_rep_vaelen_dravon",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Vaelen Dravon",
-        "operator": "greaterThanOrEqual",
-        "value": 30
+    "id": "npc_to_rep_vaelen_dravon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_to_rep_vaelen_dravon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Vaelen Dravon",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_dravon",
+            "operator": "lessThan",
+            "value": 20
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_dravon",
+            "operator": "add",
+            "value": 5
+          },
+          {
+            "type": "story",
+            "instruction": "Vaelen Dravon's positive regard for the player is becoming known within House Dravon. Their endorsement carries weight."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "rep.house_dravon",
-        "operator": "lessThan",
-        "value": 20
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 297
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_dravon",
-        "operator": "add",
-        "value": 5
-      },
-      {
-        "type": "story",
-        "instruction": "Vaelen Dravon's positive regard for the player is becoming known within House Dravon. Their endorsement carries weight."
-      }
-    ]
+    }
   }
 }

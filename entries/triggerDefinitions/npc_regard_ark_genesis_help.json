@@ -1,41 +1,50 @@
 {
   "npc_regard_ark_genesis_help": {
-    "name": "npc_regard_ark_genesis_help",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bArk\\b"
+    "id": "npc_regard_ark_genesis_help",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_ark_genesis_help",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bArk\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just done something personally meaningful for Ark Genesis — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Ark Genesis set — and Ark Genesis knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Genesis Compound"
+          },
+          {
+            "type": "npc-relationship",
+            "npc": "Ark Genesis",
+            "operator": "lessThanOrEqual",
+            "value": 78
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Ark Genesis",
+            "operator": "add",
+            "value": 2
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just done something personally meaningful for Ark Genesis — real help at a cost, a kept promise, a defence of them or of something they value, a genuine personal disclosure that cost something to share, or clearly respecting a boundary Ark Genesis set — and Ark Genesis knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Genesis Compound"
-      },
-      {
-        "type": "npc-relationship",
-        "npc": "Ark Genesis",
-        "operator": "lessThanOrEqual",
-        "value": 78
+      "Template": {},
+      "Order": {
+        "order": 659
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Ark Genesis",
-        "operator": "add",
-        "value": 2
-      }
-    ]
+    }
   }
 }

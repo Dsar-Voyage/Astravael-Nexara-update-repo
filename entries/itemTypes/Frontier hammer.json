@@ -1,20 +1,29 @@
 {
   "Frontier hammer": {
-    "name": "Frontier hammer",
-    "description": "🟢 Uncommon · A heavy-headed hammer common among frontier workers and settlers who need a tool that doubles as personal protection. Simple, durable, and effective at close range. [ Frontier | Common | Grit and Supply ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 5
+    "id": "Frontier hammer",
+    "components": {
+      "ItemDefinition": {
+        "name": "Frontier hammer",
+        "description": "🟢 Uncommon · A heavy-headed hammer common among frontier workers and settlers who need a tool that doubles as personal protection. Simple, durable, and effective at close range. [ Frontier | Common | Grit and Supply ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "Blunt Weapons",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Blunt Weapons",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 174
       }
-    ]
+    }
   }
 }

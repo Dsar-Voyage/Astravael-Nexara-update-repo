@@ -1,28 +1,36 @@
 {
   "Cloud Shadow Sea": {
-    "x": 1,
-    "y": -19,
-    "name": "Cloud Shadow Sea",
-    "basicInfo": "[Transit · Moderate] Scattered cloud throws moving shadow across pale working water, the surface broken into short crests with foam between them. The cloud pieces are small and numerous, and their shadows cross the water faster than the swell beneath them. Colour shifts constantly between grey and a washed blue as the light comes and goes. The swell follows no single direction. Light reaching a sea this pale is returned at once and adds no depth to the colour. Fliers hold height for the lift in the sunlit gaps and accept the sink where the cloud shadow lies over the sea.\n\nCloud Shadow Sea offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Cloud Shadow Sea",
+    "components": {
+      "Region": {
+        "x": 1,
+        "y": -19,
+        "name": "Cloud Shadow Sea",
+        "basicInfo": "[Transit · Moderate] Scattered cloud throws moving shadow across pale working water, the surface broken into short crests with foam between them. The cloud pieces are small and numerous, and their shadows cross the water faster than the swell beneath them. Colour shifts constantly between grey and a washed blue as the light comes and goes. The swell follows no single direction. Light reaching a sea this pale is returned at once and adds no depth to the colour. Fliers hold height for the lift in the sunlit gaps and accept the sink where the cloud shadow lies over the sea.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0f8de77a-9e90-4cff-bed6-49d0ec6bb8ad.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/83daece7-34cd-4ac8-bf2d-caa5673e2423.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Cloud Shadow Sea offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 284
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

@@ -1,41 +1,50 @@
 {
   "festival_korrvane_night_tournament_r1": {
-    "name": "festival_korrvane_night_tournament_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "festival_korrvane_night_tournament_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "festival_korrvane_night_tournament_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "city.korrvane",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player has heard about or been invited to an exclusive unsanctioned fight night in Korrvane — invitation-only, held after official hours, outside the judges' conditions"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "korrvane"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "An invitation to the unsanctioned night circuit: reinforced chambers off the Lower Grounds that appear on no city map, conditions set by whoever holds the purse rather than the judges, no medic gate, and a crowd of house representatives who should not be there, information brokers and people without public names. Attendance needs standing; participating needs more. Nothing that happens here is a sanctioned result, everything that happens here is remembered by someone, and a fighter caught between this circuit and the Weekly Bracket will be asked about it at the Registration Hall."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "read-number",
-        "key": "city.korrvane",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "query": "The player has heard about or been invited to an exclusive unsanctioned fight night in Korrvane — invitation-only, held after official hours, outside the judges' conditions"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "korrvane"
+      "Template": {},
+      "Order": {
+        "order": 506
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "An invitation to the unsanctioned night circuit: reinforced chambers off the Lower Grounds that appear on no city map, conditions set by whoever holds the purse rather than the judges, no medic gate, and a crowd of house representatives who should not be there, information brokers and people without public names. Attendance needs standing; participating needs more. Nothing that happens here is a sanctioned result, everything that happens here is remembered by someone, and a fighter caught between this circuit and the Weekly Bracket will be asked about it at the Registration Hall."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
+    }
   }
 }

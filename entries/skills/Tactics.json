@@ -1,9 +1,18 @@
 {
   "Tactics": {
-    "name": "Tactics",
-    "attribute": "intellect",
-    "type": "combat",
-    "description": "Covers: evaluating immediate conflict options using available information and actual participant capabilities, including positioning, timing, cover and when to disengage. Not: issuing the orders, which is Command. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Tactics",
+    "components": {
+      "Skill": {
+        "name": "Tactics",
+        "attribute": "intellect",
+        "type": "combat",
+        "description": "Covers: evaluating immediate conflict options using available information and actual participant capabilities, including positioning, timing, cover and when to disengage. Not: issuing the orders, which is Command. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 155
+      }
+    }
   }
 }

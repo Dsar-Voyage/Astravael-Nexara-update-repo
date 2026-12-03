@@ -1,35 +1,44 @@
 {
   "Grower": {
-    "name": "Grower",
-    "description": "Experienced in cultivating crops and managing growing operations — soil preparation, planting cycles, water management, and harvest preservation. A practiced grower can sustain food production through seasonal changes and resource constraints.\n\n🎯 Skills: Cultivation +20, Irrigation +10, Food Preservation +10. Endurance +1.\nChoose the *In training* version if your character is a beginner or still learning.",
-    "traitNarrativeEffects": "This character has real experience agricultural work: crop cultivation, irrigation management, seasonal planning, and food preservation for storage. The listed skill bonuses (Cultivation +20, Irrigation +10, Food Preservation +10) and Endurance +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
-    "attributes": [
-      {
-        "attribute": "endurance",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Cultivation",
-        "modifier": 20
+    "id": "Grower",
+    "components": {
+      "Trait": {
+        "name": "Grower",
+        "description": "Experienced in cultivating crops and managing growing operations — soil preparation, planting cycles, water management, and harvest preservation. A practiced grower can sustain food production through seasonal changes and resource constraints.\n\n🎯 Skills: Cultivation +20, Irrigation +10, Food Preservation +10. Endurance +1.\nChoose the *In training* version if your character is a beginner or still learning.",
+        "traitNarrativeEffects": "This character has real experience agricultural work: crop cultivation, irrigation management, seasonal planning, and food preservation for storage. The listed skill bonuses (Cultivation +20, Irrigation +10, Food Preservation +10) and Endurance +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
+        "attributes": [
+          {
+            "attribute": "endurance",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Cultivation",
+            "modifier": 20
+          },
+          {
+            "skill": "Irrigation",
+            "modifier": 10
+          },
+          {
+            "skill": "Food Preservation",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
       },
-      {
-        "skill": "Irrigation",
-        "modifier": 10
-      },
-      {
-        "skill": "Food Preservation",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1412
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

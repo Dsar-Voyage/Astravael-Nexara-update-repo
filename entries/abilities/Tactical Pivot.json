@@ -1,24 +1,33 @@
 {
   "Tactical Pivot": {
-    "name": "Tactical Pivot",
-    "description": "Change strategy mid-engagement, repositioning and redirecting effort to exploit a newly identified advantage. The pivot itself creates a moment of vulnerability that a prepared opponent can exploit.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Adaptive Engagement",
-        "amount": 1
+    "id": "Tactical Pivot",
+    "components": {
+      "Ability": {
+        "name": "Tactical Pivot",
+        "description": "Change strategy mid-engagement, repositioning and redirecting effort to exploit a newly identified advantage. The pivot itself creates a moment of vulnerability that a prepared opponent can exploit.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Adaptive Engagement",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Tactics",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Tactics",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 168
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

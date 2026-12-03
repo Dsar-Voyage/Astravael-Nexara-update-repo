@@ -1,22 +1,20 @@
 {
   "Fabrication Yards": {
-    "name": "Fabrication Yards",
-    "region": "The Outer Shell",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "The Yards are loud, exact, productive and physically impressive: materials, manufacturing, construction, apprenticeship and public contracts under one enormous roofline. White structural frames carry the span, charcoal recesses run behind the working faces, cobalt guidance lines mark out where it is sensible to walk, and the repair channels stay open here as everywhere else, because a place that builds the city's replacement parts does not hide its own. They make housing parts, medical equipment, gate assemblies, environmental tools, civilian devices and replacement infrastructure alongside drones and defence systems, and that order matters: this is not a weapons factory, and no part of it is run as one. Drexan Contair controls quality review, and a prototype may be brilliant and still fail here, because a design must survive mass production, ordinary maintenance, material substitution and long-term use, and must be repairable locally and understandable to an ordinary user. Apprentices work on real output rather than exercises. The noise is constant and unresented, the schedule is not treated as negotiable, and the single most common sentence spoken on the floor is some version of the observation that the thing worked perfectly in the model.",
-    "hiddenInfo": "Drexan's standard is the thing that actually runs this place: a design must survive mass production, ordinary maintenance, material substitution and long-term use, and it must be repairable locally and understandable to ordinary users. Rejecting a celebrated prototype as impossible to maintain is squarely Drexan's to do, and Contair culture backs the judgement — failure is evidence, not shame. The Yards are emphatically not a weapons factory, and reading them as one misses what the civilian lines exist for. Two standing constraints sit over output: Contair does not sell every invention, classifying technology by risk, reproducibility, political consequence and maintenance burden, and House Dravon receives no support at all, without exception. Where that classification is actually applied is not established, and no approval step is placed at the shipment platform. In the reclamation wing the uncomfortable question is whether retired drones pass through it — canon does not say, and treats no disposal as automatic.",
-    "areas": {
-      "Raw Material Intake": {
-        "description": "The Yards' raw-material intake, serving the location's stated materials purpose. It is a working face of the building rather than a room, open framing, hard surfaces, guidance lines laid where the traffic goes, with lifting equipment overhead and nothing dressed up. What arrives, from where, in what volume, how it is stored and whether anything is inspected on the way in is not established, and no intake procedure is described anywhere. The city's material relationships with Corsair and Ignivex are city-level facts and nothing is routed through this bay by name. The noise starts here. Workers who spend their shifts further in can tell from the sound at this end roughly how the rest of the day is going to go.",
-        "paths": [
-          "Alloy Processing Floor",
-          "Reclamation and Recycling Wing"
-        ],
+    "id": "Fabrication Yards",
+    "components": {
+      "Location": {
+        "name": "Fabrication Yards",
+        "region": "The Outer Shell",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "The Yards are loud, exact, productive, and physically impressive, bringing materials, manufacturing, construction, apprenticeship, and public contracts together under one enormous roofline. White structural frames carry the overhead span while charcoal recesses run behind the working faces, and cobalt guidance lines mark out where it is sensible to walk across the floor. As everywhere else, the repair channels stay open, because a facility that builds the city's replacement parts does not hide its own repair channels. The floor produces housing parts, medical equipment, gate assemblies, environmental tools, civilian devices, and replacement infrastructure alongside drones and defense systems—and that order matters. This is not a weapons factory, and no part of it is run as one. Drexan Contair controls quality review, and even a brilliant prototype can fail here. Every design must survive mass production, ordinary maintenance, material substitution, and long-term use while remaining locally repairable and understandable to an ordinary user. Apprentices train on real output rather than exercises. The constant noise goes unresented, the production schedule is treated as nonnegotiable, and the single most common sentence spoken on the floor is some variation of the observation that the thing worked perfectly in the model.",
+        "hiddenInfo": "Drexan's standard is the thing that actually runs this place: a design must survive mass production, ordinary maintenance, material substitution, and long-term use, and it must be repairable locally and understandable to ordinary users. Rejecting a celebrated prototype as impossible to maintain is squarely Drexan's to do, and Contair culture backs the judgment — failure is evidence, not shame. The Yards are emphatically not a weapons factory, and reading them as one misses what the civilian lines exist for. Two standing constraints sit over output: Contair does not sell every invention, classifying technology by risk, reproducibility, political consequence, and maintenance burden, and House Dravon receives no support at all, without exception. Where that classification is actually applied is not established, and no approval step is placed at the shipment platform. In the reclamation wing, the uncomfortable question is whether retired drones pass through it — canon does not say, and treats no disposal as automatic.",
+        "x": 233,
+        "y": -145,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d339c11b-450c-4d10-be57-942a9e6cff63.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/270c7d67-401c-4860-9cac-df49f1bf6a70.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -25,191 +23,23 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Raw Material Intake": true,
+          "Alloy Processing Floor": true,
+          "Civilian Fabrication Lines": true,
+          "Drone Component Assembly": true,
+          "Structural Print Hall": true,
+          "Quality Failure Court": true,
+          "Fabrication Apprentice Bays": true,
+          "Shipment Release Platform": true,
+          "Reclamation and Recycling Wing": true
         }
       },
-      "Alloy Processing Floor": {
-        "description": "An alloy-processing floor carrying the location's own tone: loud, exact, productive, physically impressive. It runs under high white framing with the working equipment left visible and the light restrained everywhere except where the work itself provides it, and the floor is marked but not fenced, because the people who work it know where the lines are. The alloys themselves, the processes, the equipment and the hazards are all undescribed, and no metallurgy or heat-resistance claim is made. What a visitor gets standing at the rail is heat, sound, and the sense that the schedule is not negotiable. Conversation happens in the gaps, at volume, and is mostly about the next thing rather than the current one.",
-        "paths": [
-          "Fabrication Apprentice Bays",
-          "Civilian Fabrication Lines",
-          "Drone Component Assembly",
-          "Raw Material Intake",
-          "Structural Print Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d1c8cfab-516b-4439-a971-a3d16a42b209.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Civilian Fabrication Lines": {
-        "description": "The lines that make what people actually live with: housing parts, environmental tools, civilian devices, replacement infrastructure. They run long and evenly lit, less violent than the alloy floor and more relentless, with public worktables at the ends where output is checked by hand before it goes anywhere. They are the guard against reading Vexorath as a military manufacturer, and the answer to Drexan's standing question about whether a thing can be repaired locally and understood by an ordinary user. Line count, output volume, lead times and the product list beyond those categories are unstated. The lines also make medical equipment and gate assemblies, which is a reminder that the Yards' ordinary work is other people's ordinary life.",
-        "paths": [
-          "Alloy Processing Floor",
-          "Fabrication Apprentice Bays",
-          "Drone Component Assembly",
-          "Quality Failure Court",
-          "Shipment Release Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/240ccbe3-f71b-4ab7-b9a7-b2c509d68077.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Drone Component Assembly": {
-        "description": "Assembly of components for the drone population, components, not finished units, and canon says nothing about where units are completed. The bays are precise and comparatively quiet, close work under good light, with parts moving in trays rather than on cranes. The classes served are the current four: Mote-Class Utility, Ward-Class Security, Aegis-Class Alpha, Echo-Class Omega. Contair historically lacked the population to defend, build, maintain and operate its territory through biological labour alone; this is the answer to that, made in pieces. Which components, for which classes and at what rate are unestablished, and no capability or specification is described. The work is unremarkable to the people doing it, which is itself the point.",
-        "paths": [
-          "Alloy Processing Floor",
-          "Civilian Fabrication Lines",
-          "Quality Failure Court",
-          "Shipment Release Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e8f8415-a687-4b7e-a84b-0b56ea0425e9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Structural Print Hall": {
-        "description": "Large-scale structural printing for the buildings, barriers and infrastructure a self-repairing city consumes. The hall is the tallest volume in the Yards, framed white and mostly empty air, with the printing equipment working at the centre of a space kept clear around it and the light thrown by the process rather than fixed overhead. Structural components repair themselves during normal business, which is only possible because this hall keeps producing the parts that do it. The printing technology, its scale limits, its materials and its speed are all deliberately undescribed. Standing under a component that is still being made is the closest the Yards come to spectacle, and nobody employed here treats it as one.",
-        "paths": [
-          "Alloy Processing Floor",
-          "Quality Failure Court",
-          "Shipment Release Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f670f35c-7d10-405f-9304-16dfe16bc6dc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quality Failure Court": {
-        "description": "Drexan Contair's room, and Drexan's canonical setting: a fractured component in one hand, the other pointing at the failure line. The court is plain and well lit, a working surface at its centre with room for people to stand around it, and the failed object placed where everyone can see the same crack at the same time. A design must survive mass production, ordinary maintenance, material substitution and long-term use, and this is where it fails to. Failure is evidence rather than shame here, which does not make the verdict any gentler, and a celebrated prototype is exactly the kind of thing that gets rejected as impossible to maintain. Procedure, who else sits, and whether a rejection can be appealed are unstated.",
-        "paths": [
-          "Fabrication Apprentice Bays",
-          "Civilian Fabrication Lines",
-          "Drone Component Assembly",
-          "Reclamation and Recycling Wing",
-          "Structural Print Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3ae8806-228a-4541-b076-0f72923f58c9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Fabrication Apprentice Bays": {
-        "description": "Bays where apprentices work on real output inside a production location, under Drexan's quality regime rather than a classroom's. They sit within the working noise rather than apart from it, open-fronted, each with its own light, its own bench and its own accumulation of parts that have not yet passed. The Learning and Development Annex holds bays of the identical name; no progression, pipeline or adjacency between them is asserted and neither was renamed. Whether apprentice output actually ships is not established, and neither is bay count, supervision or what an apprentice is permitted to build. What is certain is the standard applied, which is the same standard applied to everything else in the building.",
-        "paths": [
-          "Alloy Processing Floor",
-          "Civilian Fabrication Lines",
-          "Quality Failure Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b7df6b1e-b503-478c-9cea-68aa3d877225.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Shipment Release Platform": {
-        "description": "The platform where finished work leaves the Yards. It is a hard open edge of the building with lifting frames, guidance lines and the traffic discipline of a place where things are heavy and scheduled. One rule is absolute and citywide: House Dravon receives no support. Beyond that, Contair classifies technology by risk, reproducibility, political consequence and maintenance burden, but where that classification gets applied is not established, and no review or approval step is sited on this platform. Who authorises anything, what ships and whether release can be stopped are all unrecorded. The platform is the quietest part of the Yards that is not resting, because by the time something reaches it the arguing has already happened somewhere else.",
-        "paths": [
-          "Civilian Fabrication Lines",
-          "Drone Component Assembly",
-          "Reclamation and Recycling Wing",
-          "Structural Print Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d4daa859-9dc5-47ac-9a1c-b3d2e14c3c79.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Reclamation and Recycling Wing": {
-        "description": "The reclamation and recycling wing, consistent with a House that treats maintenance, redundancy and revision as values rather than overheads. It is a sorted, methodical space, less loud than the production floors, where things arrive broken and are taken apart with the same care they were built with. What is reclaimed, from where, at what recovery rate and what cannot be recycled is unstated. Whether retired drones pass through here is the question nobody answers, and nothing treats any disposal as automatic; the city keeps personhood review live wherever identity development is possible, and no relationship between this wing and that review is established. The wing is where the Yards' own failures come back to be read.",
-        "paths": [
-          "Quality Failure Court",
-          "Raw Material Intake",
-          "Shipment Release Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82acec26-8b28-4828-95cf-d47a96ca9905.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 102
       }
-    },
-    "x": 233,
-    "y": -145,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/611d2390-357b-46b9-a89f-14434c0bef95.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

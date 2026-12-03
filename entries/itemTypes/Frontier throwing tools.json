@@ -1,15 +1,24 @@
 {
   "Frontier throwing tools": {
-    "name": "Frontier throwing tools",
-    "description": "🟢 Uncommon · Weighted objects — bolts, slugs, and shaped scrap — selected and carried specifically for throwing. Common among frontier residents who cannot afford dedicated weapons. [ Frontier | Common | Refit Row salvage ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 3
+    "id": "Frontier throwing tools",
+    "components": {
+      "ItemDefinition": {
+        "name": "Frontier throwing tools",
+        "description": "🟢 Uncommon · Weighted objects — bolts, slugs, and shaped scrap — selected and carried specifically for throwing. Common among frontier residents who cannot afford dedicated weapons. [ Frontier | Common | Refit Row salvage ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 177
       }
-    ]
+    }
   }
 }

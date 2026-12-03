@@ -1,35 +1,44 @@
 {
   "rep_shift_house_genesis_harm": {
-    "name": "rep_shift_house_genesis_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "Genesis"
+    "id": "rep_shift_house_genesis_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rep_shift_house_genesis_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "Genesis"
+          },
+          {
+            "type": "story",
+            "query": "The player has just taken an action that meaningfully harms House Genesis — cheating in competition, undermining their fighters, or dishonoring Korrvane's martial traditions"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_genesis",
+            "operator": "subtract",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "instruction": "House Genesis has noticed the player's actions against them. Members of House Genesis should react with appropriate coolness — not sudden hostility, but the recognition that this person is not on their side."
+          }
+        ],
+        "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_house_genesis_harm\"]!==undefined&&_tk-_cd[\"rep_shift_house_genesis_harm\"]<3){skip=true;}else{_cd[\"rep_shift_house_genesis_harm\"]=_tk;storage.cooldown=_cd;}}"
       },
-      {
-        "type": "story",
-        "query": "The player has just taken an action that meaningfully harms House Genesis — cheating in competition, undermining their fighters, or dishonoring Korrvane's martial traditions"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 74
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_genesis",
-        "operator": "subtract",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "instruction": "House Genesis has noticed the player's actions against them. Members of House Genesis should react with appropriate coolness — not sudden hostility, but the recognition that this person is not on their side."
-      }
-    ],
-    "script": "if(!skip){const _tk=Number(check({type:'game-tick'}))||0;const _cd=(storage.cooldown&&typeof storage.cooldown==='object')?storage.cooldown:{};if(_cd[\"rep_shift_house_genesis_harm\"]!==undefined&&_tk-_cd[\"rep_shift_house_genesis_harm\"]<3){skip=true;}else{_cd[\"rep_shift_house_genesis_harm\"]=_tk;storage.cooldown=_cd;}}"
+    }
   }
 }

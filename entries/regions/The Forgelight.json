@@ -1,31 +1,39 @@
 {
   "The Forgelight": {
-    "x": 14,
-    "y": -13,
-    "name": "The Forgelight",
-    "basicInfo": "[Lv 3-69 · Moderate] Forge work dominates here. The Red Forges stand in long halls with roof vents open along their ridges, and The Crucible Yard lies alongside as hard standing scored by heat and stacked with cooled stock. Light is muted red and comes as much from the open hall mouths as from the fittings. Sound is continuous. The yard surface is stone plated where stock is set down, scaled dark and swept into ridges at its margins, and the hall floors run out to meet it at the same level. Air over the yard moves upward and carries grit with it. Part of Ignivex.\n\nIn the Halessin workshop the same pattern runs in miniature: Maeron, Nessa and Tavren Halessin are quietly remaking a ruined commission after hours, each holding a private theory of whose fault the ruin was, and the family works smoothly only because none has said theirs aloud. The delivery date has not moved.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Forgelight",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -13,
+        "name": "The Forgelight",
+        "basicInfo": "[Lv 3-69 · Moderate] Forge work dominates here. The Red Forges stand in long halls with roof vents open along their ridges, and The Crucible Yard lies alongside as hard standing scored by heat and stacked with cooled stock. Light is muted red and comes as much from the open hall mouths as from the fittings. Sound is continuous. The yard surface is stone plated where stock is set down, scaled dark and swept into ridges at its margins, and the hall floors run out to meet it at the same level. Air over the yard moves upward and carries grit with it. Part of Ignivex.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b03dcf80-d3f2-4ad6-a1ef-d45d93c81a02.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf5d01d4-2a58-46f3-ae8c-c551522d5b86.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 69
+        },
+        "factions": [
+          "House Volen",
+          "House Genesis"
+        ],
+        "hiddenInfo": "When a piece fails in the Red Forges nobody can say at once whether the cause was a rival, a Dravon agent or bad work, and all three accusations get made the same day. In the Halessin workshop the same pattern runs in miniature: Maeron, Nessa and Tavren Halessin are quietly remaking a ruined commission after hours, each holding a private theory of whose fault the ruin was, and the family works smoothly only because none has said theirs aloud. The delivery date has not moved. Across the yard, Kaivor Volen's raw surges outrun his control and the Restraint Trials exist for students like him; Maeryn Volen will fail a trainee for winning badly, and Cassian Genesis is watching how Ignivex trains people to keep moving after they are hit. Tessan Caldris trains beside the Volen students and wants to be seen, which is its own hazard on floors held this hot.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 204
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 69
-    },
-    "factions": [
-      "House Volen",
-      "House Genesis"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

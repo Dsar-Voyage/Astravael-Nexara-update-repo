@@ -1,42 +1,46 @@
 {
   "quest_done_vexorath_the_other_architecture": {
-    "name": "quest_done_vexorath_the_other_architecture",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Vexorath — The Other Architecture"
+    "id": "quest_done_vexorath_the_other_architecture",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_vexorath_the_other_architecture",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Vexorath — The Other Architecture"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.vexorath",
+            "operator": "add",
+            "value": 5
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_contair",
+            "value": 4,
+            "operator": "add"
+          },
+          {
+            "type": "story",
+            "instruction": "Rezulith and Seris Contair remember what each conceded and what each refused on the fabrication floor, and the system stands as the review left it. Lumina Minor remembers who explained her work accurately. Paul Thovex keeps the peace he kept. The household argument about method is not over; it has one settled instance."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 564
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 195
-      },
-      {
-        "type": "write-number",
-        "key": "city.vexorath",
-        "operator": "add",
-        "value": 5
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_contair",
-        "operator": "add",
-        "value": 4
-      },
-      {
-        "type": "story",
-        "instruction": "Rezulith and Seris Contair remember what each conceded and what each refused on the fabrication floor, and the system stands as the review left it. Lumina Minor remembers who explained her work accurately. Paul Thovex keeps the peace he kept. The household argument about method is not over; it has one settled instance."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

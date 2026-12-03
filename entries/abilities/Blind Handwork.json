@@ -1,24 +1,33 @@
 {
   "Blind Handwork": {
-    "name": "Blind Handwork",
-    "description": "Perform fine manual work by touch alone — inside a housing, under a panel, in darkness or smoke — reading parts, fasteners and connections through the fingers.\n\nPracticed scope is hands without eyes: the Rivani identifies and manipulates what the fingers can actually reach and distinguish, on a task the character already knows how to do. Unknown mechanisms are still unknown; touch gives shape, not understanding. Sharp edges, heat and live current injure the hands doing the reading, and light-frame strength still limits what can be forced or lifted while working blind.\n\n[species baseline refined by training]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Blind Handwork",
+    "components": {
+      "Ability": {
+        "name": "Blind Handwork",
+        "description": "Perform fine manual work by touch alone — inside a housing, under a panel, in darkness or smoke — reading parts, fasteners and connections through the fingers.\n\nPracticed scope is hands without eyes: the Rivani identifies and manipulates what the fingers can actually reach and distinguish, on a task the character already knows how to do. Unknown mechanisms are still unknown; touch gives shape, not understanding. Sharp edges, heat and live current injure the hands doing the reading, and light-frame strength still limits what can be forced or lifted while working blind.\n\n[species baseline refined by training]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Fine Handling",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "OZ1CqgAI",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Fine Handling",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Rivani",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 474
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

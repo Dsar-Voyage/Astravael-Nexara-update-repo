@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Korrvane — The Main Bracket": {
+    "id": "__generated_quest_progress__/Korrvane — The Main Bracket",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Korrvane — The Main Bracket",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's main bracket run ended in a ruled loss, a medical or judges' stoppage, or victory in the weekly final. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Korrvane — The Main Bracket"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
+      }
+    }
+  }
+}

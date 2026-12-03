@@ -1,15 +1,24 @@
 {
   "Starian Flight": {
-    "name": "Starian Flight",
-    "description": "Fly using ordinary Starian biology: take off, hover, travel through open air and land within your actual health, load, stamina, space and proficiency. Every healthy Starian has this capability, including affinityless and unpracticed Starians. It does not require magic, wings, a device, an affinity, a skill purchase or a dramatic awakening. Training improves handling and endurance; it does not grant permission to fly. Injury and real limitations can impair use; carrying someone requires safe handling and adequate capacity. Ordinary local takeoffs and landings are routine, not shocking or evidence of exceptional power.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Starian",
-        "amount": 1
+    "id": "Starian Flight",
+    "components": {
+      "Ability": {
+        "name": "Starian Flight",
+        "description": "Fly using ordinary Starian biology: take off, hover, travel through open air and land within your actual health, load, stamina, space and proficiency. Every healthy Starian has this capability, including affinityless and unpracticed Starians. It does not require magic, wings, a device, an affinity, a skill purchase or a dramatic awakening. Training improves handling and endurance; it does not grant permission to fly. Injury and real limitations can impair use; carrying someone requires safe handling and adequate capacity. Ordinary local takeoffs and landings are routine, not shocking or evidence of exceptional power.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Starian",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 0
+      },
+      "Template": {},
+      "Order": {
+        "order": 55
       }
-    ],
-    "bonus": 10,
-    "cooldown": 0
+    }
   }
 }

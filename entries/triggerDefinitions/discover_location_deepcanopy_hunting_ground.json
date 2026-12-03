@@ -1,37 +1,46 @@
 {
   "discover_location_deepcanopy_hunting_ground": {
-    "name": "discover_location_deepcanopy_hunting_ground",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Deepcanopy Hunting Ground"
+    "id": "discover_location_deepcanopy_hunting_ground",
+    "components": {
+      "TriggerDefinition": {
+        "name": "discover_location_deepcanopy_hunting_ground",
+        "effects": [
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "Deepcanopy Hunting Ground",
+            "operator": "set"
+          },
+          {
+            "type": "story",
+            "instruction": "The player has found Deepcanopy Hunting Ground for the first time. A stretch of old-growth Nexaran forest where the canopy closes overhead and filtered light reaches the floor in shifting columns. Describe the first impression as they arrive."
+          },
+          {
+            "key": "seen.discover_location_deepcanopy_hunting_ground",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "value": "Deepcanopy Hunting Ground",
+            "operator": "equals"
+          },
+          {
+            "key": "seen.discover_location_deepcanopy_hunting_ground",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.discover_location_deepcanopy_hunting_ground",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 752
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Deepcanopy Hunting Ground",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "The player has found Deepcanopy Hunting Ground for the first time. A stretch of old-growth Nexaran forest where the canopy closes overhead and filtered light reaches the floor in shifting columns. Describe the first impression as they arrive."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.discover_location_deepcanopy_hunting_ground",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

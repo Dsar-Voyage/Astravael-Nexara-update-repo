@@ -1,24 +1,33 @@
 {
   "Weave and Stabilize": {
-    "name": "Weave and Stabilize",
-    "description": "Keep one injured person stable with your hands while evading the attacks that come at you both. Real treatment still needs real supplies and time.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Weave and Stabilize",
+    "components": {
+      "Ability": {
+        "name": "Weave and Stabilize",
+        "description": "Keep one injured person stable with your hands while evading the attacks that come at you both. Real treatment still needs real supplies and time.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Myralis / Meravil evasive weave",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Myralis / Meravil evasive weave",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 759
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

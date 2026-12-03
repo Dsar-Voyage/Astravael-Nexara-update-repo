@@ -1,24 +1,33 @@
 {
   "Settled Pocket": {
-    "name": "Settled Pocket",
-    "description": "Settle a small area of disturbed field around one workspace so that field-sensitive people and instruments inside it can work without the surrounding noise.\n\nPracticed scope is a still pocket around the user, roughly the width of a working table, held while the user stays. It quiets ambient resonance; it does not stop an active working from entering, shield against attack or supply anything to anyone. Moving or being jostled breaks it, and a disturbance larger than the pocket simply overruns it. Conditions inside remain the actual conditions of the place, minus the noise.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Settled Pocket",
+    "components": {
+      "Ability": {
+        "name": "Settled Pocket",
+        "description": "Settle a small area of disturbed field around one workspace so that field-sensitive people and instruments inside it can work without the surrounding noise.\n\nPracticed scope is a still pocket around the user, roughly the width of a working table, held while the user stays. It quiets ambient resonance; it does not stop an active working from entering, shield against attack or supply anything to anyone. Moving or being jostled breaks it, and a disturbance larger than the pocket simply overruns it. Conditions inside remain the actual conditions of the place, minus the noise.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Harmonic Domain",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Harmonic Domain",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 453
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

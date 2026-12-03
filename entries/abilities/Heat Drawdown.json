@@ -1,24 +1,33 @@
 {
   "Heat Drawdown": {
-    "name": "Heat Drawdown",
-    "description": "Draw heat out of a volume rather than into it, chilling a room, freezing a puddle into footing or pulling the heat from a small fire until it dies, and dump that heat into a sink the practitioner names, such as a stone floor or open water.\n\nCooling is the new application: earlier stages only add heat. The sink is real and must be reachable; a bad sink scalds the practitioner's own hands or cooks the surroundings. Volume and speed set the price, and a fire the size of a burning vehicle is the edge of what one practitioner can pull before strain becomes injury. No weather, no frost at range, no freezing of a living body.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Heat Drawdown",
+    "components": {
+      "Ability": {
+        "name": "Heat Drawdown",
+        "description": "Draw heat out of a volume rather than into it, chilling a room, freezing a puddle into footing or pulling the heat from a small fire until it dies, and dump that heat into a sink the practitioner names, such as a stone floor or open water.\n\nCooling is the new application: earlier stages only add heat. The sink is real and must be reachable; a bad sink scalds the practitioner's own hands or cooks the surroundings. Volume and speed set the price, and a fire the size of a burning vehicle is the edge of what one practitioner can pull before strain becomes injury. No weather, no frost at range, no freezing of a living body.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Thermal Magic",
+            "amount": 20
+          },
+          {
+            "type": "skill",
+            "variable": "Channeling",
+            "amount": 20
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Thermal Magic",
-        "amount": 20
-      },
-      {
-        "type": "skill",
-        "variable": "Channeling",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 491
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

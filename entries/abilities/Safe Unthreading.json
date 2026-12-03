@@ -1,24 +1,33 @@
 {
   "Safe Unthreading": {
-    "name": "Safe Unthreading",
-    "description": "Loosen an exposed working instead of breaking it, so it fails slowly and bleeds off its stored energy rather than releasing it all at once.\n\nPracticed scope is one small working, degraded gradually, from within reach: a lock, a lamp, a minor barrier. The user reads which strand carries the charge and lets it down gently, leaving a working that fades rather than one that snaps. It cannot stop a working that is already discharging, cannot touch a large installation, and does not sever affinity or embodied effects at all. A misread strand releases what it held, which is the hazard the unthreading exists to avoid.\n\n[Elyri embodied action]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Safe Unthreading",
+    "components": {
+      "Ability": {
+        "name": "Safe Unthreading",
+        "description": "Loosen an exposed working instead of breaking it, so it fails slowly and bleeds off its stored energy rather than releasing it all at once.\n\nPracticed scope is one small working, degraded gradually, from within reach: a lock, a lamp, a minor barrier. The user reads which strand carries the charge and lets it down gently, leaving a working that fades rather than one that snaps. It cannot stop a working that is already discharging, cannot touch a large installation, and does not sever affinity or embodied effects at all. A misread strand releases what it held, which is the hazard the unthreading exists to avoid.\n\n[Elyri embodied action]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 5
+          },
+          {
+            "type": "trait",
+            "variable": "Resonance Severance",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 5
-      },
-      {
-        "type": "trait",
-        "variable": "Resonance Severance",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 457
       }
-    ],
-    "bonus": 10,
-    "cooldown": 4
+    }
   }
 }

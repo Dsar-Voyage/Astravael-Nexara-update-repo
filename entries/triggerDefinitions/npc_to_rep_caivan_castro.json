@@ -1,37 +1,46 @@
 {
   "npc_to_rep_caivan_castro": {
-    "name": "npc_to_rep_caivan_castro",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Caivan Castro",
-        "operator": "greaterThanOrEqual",
-        "value": 30
+    "id": "npc_to_rep_caivan_castro",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_to_rep_caivan_castro",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Caivan Castro",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          },
+          {
+            "type": "read-number",
+            "key": "rep.house_castro",
+            "operator": "lessThan",
+            "value": 20
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_castro",
+            "operator": "add",
+            "value": 5
+          },
+          {
+            "type": "story",
+            "instruction": "Caivan Castro's positive regard for the player is becoming known within House Castro. Their endorsement carries weight."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "rep.house_castro",
-        "operator": "lessThan",
-        "value": 20
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 266
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_castro",
-        "operator": "add",
-        "value": 5
-      },
-      {
-        "type": "story",
-        "instruction": "Caivan Castro's positive regard for the player is becoming known within House Castro. Their endorsement carries weight."
-      }
-    ]
+    }
   }
 }

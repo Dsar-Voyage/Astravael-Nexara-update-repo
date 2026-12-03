@@ -1,33 +1,41 @@
 {
   "Rockwall Passage": {
-    "x": 19,
-    "y": -12,
-    "name": "Rockwall Passage",
-    "basicInfo": "[Transit · High] Between dark rock walls the route holds a reasonably straight line through this ground, its surface grey with pulverised stone and its drainage cuts choked with the same. Wind comes through from the sea side in gusts. The line runs level and wide enough that two loads can pass on it, with the walls standing close on both hands. Nothing beside the worked strip offers shelter. The pulverised stone lies loose and deep enough to take a print, and it rises in a pale cloud behind anything that moves through it. Wall faces are unlined and shed grit into the cuts continuously.\n\nRockwall Passage is where a checkpoint might stand tomorrow and did not yesterday. Bent Halo crews, Claimant hunters and Last Line escorts all move here; Dravon and Ignivex claim it and neither holds it.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Rockwall Passage",
+    "components": {
+      "Region": {
+        "x": 19,
+        "y": -12,
+        "name": "Rockwall Passage",
+        "basicInfo": "[Transit · High] Between dark rock walls the route holds a reasonably straight line through this ground, its surface grey with pulverised stone and its drainage cuts choked with the same. Wind comes through from the sea side in gusts. The line runs level and wide enough that two loads can pass on it, with the walls standing close on both hands. Nothing beside the worked strip offers shelter. The pulverised stone lies loose and deep enough to take a print, and it rises in a pale cloud behind anything that moves through it. Wall faces are unlined and shed grit into the cuts continuously.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/368ef457-1cb7-4062-9171-6ceafb8f4a5a.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4deb9008-1254-4824-8093-196ccc47637b.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 10,
+          "max": 35
+        },
+        "factions": [
+          "The Bent Halo",
+          "The Unbroken Accord",
+          "The Claimants",
+          "The Last Line Company"
+        ],
+        "hiddenInfo": "Rockwall Passage is where a checkpoint might stand tomorrow and did not yesterday. Bent Halo crews, Claimant hunters and Last Line escorts all move here; Dravon and Ignivex claim it and neither holds it.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 193
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 10,
-      "max": 35
-    },
-    "factions": [
-      "The Bent Halo",
-      "The Unbroken Accord",
-      "The Claimants",
-      "The Last Line Company"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

@@ -1,22 +1,31 @@
 {
   "Studied: Painting": {
-    "name": "Studied: Painting",
-    "description": "Prior study of applying color to surfaces to create images — brushwork, color theory, composition, and working with different media.\n\nUseful for fine art, decoration, cultural work, signage, and visual storytelling. Grants Painting +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Painting before the story begins — prior training in applying color to surfaces to create images — brushwork, color theory, composition, and working with different media. The +15 Painting bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Painting",
-        "modifier": 15
+    "id": "Studied: Painting",
+    "components": {
+      "Trait": {
+        "name": "Studied: Painting",
+        "description": "Prior study of applying color to surfaces to create images — brushwork, color theory, composition, and working with different media.\n\nUseful for fine art, decoration, cultural work, signage, and visual storytelling. Grants Painting +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Painting before the story begins — prior training in applying color to surfaces to create images — brushwork, color theory, composition, and working with different media. The +15 Painting bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Painting",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1307
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,43 +1,52 @@
 {
   "quest_unlock_ignivex_a_civilian_forge_shift": {
-    "name": "quest_unlock_ignivex_a_civilian_forge_shift",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "city.ignivex",
-        "operator": "greaterThanOrEqual",
-        "value": 10
+    "id": "quest_unlock_ignivex_a_civilian_forge_shift",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_unlock_ignivex_a_civilian_forge_shift",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "city.ignivex",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "quest-status",
+            "questId": "Ignivex — Keep the Fires Lit",
+            "operator": "regex",
+            "value": "^(hidden|expired|rejected|abandoned)$"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Red Forges"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "At The Red Forges, someone who actually works at The Red Forges can offer this work during a direct conversation: Complete the agreed civilian workshop task and report any interruption or unresolved defect. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Ignivex — Keep the Fires Lit"
+          },
+          {
+            "type": "write-number",
+            "key": "quest.offers.ignivex_a_civilian_forge_shift",
+            "operator": "add",
+            "value": 1
+          }
+        ],
+        "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.ignivex_a_civilian_forge_shift'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.ignivex_a_civilian_forge_shift'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.ignivex_a_civilian_forge_shift',operator:'set',value:_d});}}}"
       },
-      {
-        "type": "quest-status",
-        "questId": "Ignivex — Keep the Fires Lit",
-        "operator": "regex",
-        "value": "^(hidden|expired|rejected|abandoned)$"
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Red Forges"
+      "Template": {},
+      "Order": {
+        "order": 261
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "At The Red Forges, someone who actually works at The Red Forges can offer this work during a direct conversation: Complete the agreed civilian workshop task and report any interruption or unresolved defect. Let the party accept or decline; an offer is not acceptance. Use the giver only if already present in the scene; never summon an absent giver or invent a runner, note, posting or rumor to deliver it. Do not resolve it this turn."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Ignivex — Keep the Fires Lit"
-      },
-      {
-        "type": "write-number",
-        "key": "quest.offers.ignivex_a_civilian_forge_shift",
-        "operator": "add",
-        "value": 1
-      }
-    ],
-    "script": "/* quest-presence-v1 */var _c=check({type:'read-number',key:'quest.offers.ignivex_a_civilian_forge_shift'})||0;if(_c>=4){skip=true;}else{var _d=(check({type:'read-number',key:'calendar.day'})||0)+1;var _l=check({type:'read-number',key:'quest.lastday.ignivex_a_civilian_forge_shift'})||0;if(_l===_d){skip=true;}else{var _n=check({type:'read-number',key:'day.offers'})||0;if((_c>0&&_n>=1)||_n>=2){skip=true;}else{effects.push({type:'write-number',key:'day.offers',operator:'add',value:1});effects.push({type:'write-number',key:'quest.lastday.ignivex_a_civilian_forge_shift',operator:'set',value:_d});}}}"
+    }
   }
 }

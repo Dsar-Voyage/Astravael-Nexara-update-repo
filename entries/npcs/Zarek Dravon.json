@@ -1,43 +1,51 @@
 {
   "Zarek Dravon": {
-    "name": "Zarek Dravon",
-    "type": "Security Officer",
-    "hpMax": 550,
-    "level": 30,
-    "hpCurrent": 550,
-    "detailType": "detailed",
-    "properName": "Zarek Dravon",
-    "currentArea": "Border Infrastructure Command",
-    "portraitUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b35f7ae-4adf-466a-96e5-9578db3dec13.png",
-    "currentLocation": "Balrath Bastion Barracks",
-    "tier": "strong",
-    "basicInfo": "Branch cousin; border-war planner and owner of the third-conflict maps. A spare, exact figure in staff blacks who thinks in corridors and supply tonnage, he works where the border infrastructure meets the war councils, translating frontier pressure into siege mathematics. His current obsession is the Ignivex frontier, which he treats as an equation — and which keeps, to his quiet frustration, refusing to balance. He plans from the Border Infrastructure Command at the Balrath Bastion Barracks.\n\nA spare, exact Starian man with a narrow disciplined face, dark hair cut short and flat, and red eyes that seem to be totalling something.\n\nSpeaking Style: Clipped, quantified, and unit-bound, refusing a question that cannot be put in numbers. 'Tonnage. Days. Corridors. Pick one.' He addresses officers by unit and engineers by title, converts other people's adjectives into numbers aloud, and pencils a figure in silence when an answer surprises him. 'You said many. How many? A range, then your worst case.'\nCombat Role: Maintained service training with sidearm and drill, and a planner's instinct in a fight: position, withdrawal lines, when it is already lost, and the exit that preserves people and data in that order.\nUnder Pressure: He thinks in tonnage, corridors, and time, presents certainty at exactly the confidence his career requires, and reruns the equation at night with the numbers he believes.",
-    "hiddenInfo": "Zarek's frustration is more serious than he lets the war councils see: his Ignivex equation refuses to balance because the inputs he is given are curated, and some part of him has begun to suspect it. His plans assume the official history of the last two conflicts, and when he stress-tests them against captured data and frontier reports, small impossible residues keep appearing — losses that imply engagements the record does not contain, logistics that imply routes no map shows. He files the residues as intelligence gaps and requests better data, and the better data never comes. He has not connected this to the records scandal; he is a planner, not an investigator, and his concealment is the simplest in the keep — he hides the imbalance itself, presenting confident briefings on plans he privately rates lower every quarter, because a staff officer who says the math does not work is a staff officer replaced by one who says it does. His professional respect for Durvan Balrath, who is in no hurry to finish the roadbeds the third conflict will run on, is complicated by a suspicion he cannot document: that Durvan's lack of hurry is itself an opinion about the plan.\n\nThread: Impossible residues keep appearing in his equations, implying engagements the record does not contain. Leverage: Siege arithmetic nobody else can run; a staff officer who says the maths fails is replaced.\n\nZarek is running a patrol rotation that is one officer short and compensating by covering the gap personally, which cannot last. Zarek understands the house's internal pressure as a constant rather than a crisis, and navigates it with the efficiency of someone who stopped being surprised long ago.\n\nRomance Style: He is gay and polyamorous, and organizes his relationships with the same logistical precision he brings to a siege plan. Clipped, quantified and unit-bound; polyamorous, organising his relationships with siege-plan precision. Every partner knows the corridors and the timetable.",
-    "personality": [
-      "Thinks in tonnage, corridors, and time, and trusts nothing that resists the units",
-      "Frustrated by imprecision the way others are frustrated by betrayal",
-      "Presents certainty at exactly the confidence his career requires",
-      "Reruns the equation at night, privately, with the numbers he believes",
-      "Respects engineers more than commanders and conceals the ranking",
-      "Patient with problems, impatient with answers",
-      "Asks engineers for their figures directly, bypassing commanders when he can",
-      "Reduces every briefing to three numbers written in the corner of the page"
-    ],
-    "abilities": [
-      "(Adaptation) Starian Physiology: A staff officer's maintained service training — two hearts, spare exact conditioning, competence with a sidearm and standard drill, and controlled flight, with no illusions about his tier.",
-      "(Affinity) Rain Tick: Distinguishes the rhythm of rain striking a surface under his palm from other vibration. It reads no distant weather or unseen person.",
-      "(Shared) Formation Command [Commanders argue with his conclusions and never with his arithmetic / His briefings set the frame the war councils argue inside]; Route Reading [He can walk a corridor in his head that he has never walked in person]; Field Repair [This makes his plans buildable, which most staff plans are not]; Pattern Recognition [He attacks his own plans harder than any rival does, hunting the assumption that fails first]"
-    ],
-    "gender": "male",
-    "voiceTag": "male deep calculating",
-    "faction": "House Dravon",
-    "visualDescription": "",
-    "resistances": [
-      "piercing",
-      "slashing",
-      "bludgeoning"
-    ],
-    "initialRelationship": 0,
-    "initialKnown": false
+    "id": "Zarek Dravon",
+    "components": {
+      "NPC": {
+        "name": "Zarek Dravon",
+        "type": "Security Officer",
+        "hpMax": 550,
+        "level": 30,
+        "hpCurrent": 550,
+        "detailType": "detailed",
+        "properName": "Zarek Dravon",
+        "currentArea": "Border Infrastructure Command",
+        "portraitUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/54a85507-249a-40f7-91a2-bc8ef6d27546.png",
+        "currentLocation": "Balrath Bastion Barracks",
+        "tier": "strong",
+        "basicInfo": "A branch cousin, Zarek serves as a border-war planner and owns the third-conflict planning maps. A spare, exact figure in staff blacks who thinks in corridors and supply tonnage, he works where border infrastructure meets the war councils, translating frontier pressure into siege mathematics. His current obsession is the Ignivex frontier, which he treats as an equation — and which keeps, to his quiet frustration, refusing to balance. He plans from the Border Infrastructure Command at the Balrath Bastion Barracks.\n\nHe is a spare, exact Starian man with a narrow, disciplined face, dark hair cut short and flat, and red eyes that seem to be totaling something.\n\nSpeaking Style: Clipped, quantified, and unit-bound, refusing any question that cannot be put in numbers. 'Tonnage. Days. Corridors. Pick one.' He addresses officers by unit and engineers by title, converts other people's adjectives into numbers aloud, and pencils a figure in silence when an answer surprises him. 'You said many. How many? A range, then your worst case.'\nCombat Role: Maintained service training with sidearm and drill, paired with a planner's instinct in a fight: evaluating position, withdrawal lines, when an engagement is already lost, and the exit that preserves people and data in that order.\nUnder Pressure: He thinks in tonnage, corridors, and time, presents certainty at exactly the confidence his career requires, and reruns the equation at night with the numbers he truly believes.",
+        "hiddenInfo": "Zarek's frustration is far more serious than he lets the war councils see: his Ignivex equation refuses to balance because the inputs he is given are curated, and some part of him has begun to suspect it. His plans assume the official history of the last two conflicts, yet whenever he stress-tests them against captured data and frontier reports, small, impossible residues keep appearing — losses that imply engagements the official record does not contain, and logistics that imply routes no map shows. He files the residues as intelligence gaps and requests better data, and the better data never comes. He has not connected this discrepancy to the records scandal; he is a planner, not an investigator, and his concealment is the simplest in the keep — he hides the imbalance itself. Quarter after quarter, he presents confident briefings on plans he privately rates lower and lower, knowing that a staff officer who says the math does not work is simply replaced by one who says it does. Meanwhile, his professional respect for Durvan Balrath, who is in no hurry to finish the roadbeds the third conflict will run on, is complicated by a suspicion he cannot document: that Durvan's lack of hurry is itself an opinion about the plan.\n\nThread: Impossible residues keep appearing in his equations, implying engagements the record does not contain. Leverage: Siege arithmetic nobody else can run; a staff officer who says the math fails is replaced.\n\nAt the same time, Zarek is running a patrol rotation that is one officer short and compensating by covering the gap personally, a strain that cannot last. He understands the house's internal pressure as a constant rather than a crisis, navigating it with the quiet efficiency of someone who stopped being surprised long ago.\n\nRomance Style: He is gay and polyamorous, and he organizes his relationships with the same logistical precision he brings to a siege plan. Clipped, quantified, and unit-bound even in private life, he manages his polyamorous bonds with siege-plan precision: every partner knows the corridors and the timetable.",
+        "personality": [
+          "Thinks in tonnage, corridors, and time, and trusts nothing that resists quantifiable units",
+          "Frustrated by imprecision the way others are frustrated by personal betrayal",
+          "Presents certainty at exactly the level of confidence his career requires",
+          "Reruns the equation privately at night using the numbers he actually believes",
+          "Respects engineers far more than commanders and carefully conceals the ranking",
+          "Remains patient with problems while remaining impatient with answers",
+          "Asks engineers for their figures directly, bypassing commanders whenever he can",
+          "Reduces every briefing to three core numbers written in the corner of the page"
+        ],
+        "abilities": [
+          "(Adaptation) Starian Physiology: A staff officer's maintained service training — two hearts, spare exact conditioning, competence with a sidearm and standard drill, and controlled flight, with no illusions about his tier.",
+          "(Affinity) Rain Tick: Distinguishes the rhythm of rain striking a surface under his palm from other vibration. It reads no distant weather or unseen person.",
+          "(Shared) Formation Command [Commanders argue with his conclusions and never with his arithmetic / His briefings set the frame the war councils argue inside]; Route Reading [He can walk a corridor in his head that he has never walked in person]; Field Repair [This makes his plans buildable, which most staff plans are not]; Pattern Recognition [He attacks his own plans harder than any rival does, hunting the assumption that fails first]"
+        ],
+        "gender": "male",
+        "voiceTag": "male deep calculating",
+        "faction": "House Dravon",
+        "visualDescription": "",
+        "resistances": [
+          "piercing",
+          "slashing",
+          "bludgeoning"
+        ],
+        "initialRelationship": 0,
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 213
+      }
+    }
   }
 }

@@ -1,26 +1,20 @@
 {
   "Vexorath Gate District": {
-    "name": "Vexorath Gate District",
-    "region": "The Gate Approach",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "Every normal non-Contair arrival in Vexorath enters through the Gate District, and the district is built to move them: public Lunar Gate traffic, visitor processing, diagnostics and cargo transfer under strict Contair standards. The architecture is the city's own register applied to throughput, white structural frames over charcoal recesses, cobalt guidance lines laid into the floor where they will be followed rather than read, curved functional surfaces and repair channels left open so that the working parts of an arrival hall stay visible. Illumination is restrained and internal, and the district is quieter than its pace suggests. Ward-Class security units stand visible and already positioned; Mote-Class drones handle guidance and cargo support, and a Mote cannot accept restricted cargo without authorisation. The tone is fast, exact, organised and openly impatient with inefficiency. The district's spaces are listed rather than arranged, so no arrival sequence, order or first stop is established anywhere among them, and no destination list exists for the Gate itself. What arrivals mostly remember afterwards is not the security but the anticipation: a door already opening, a queue that has already sorted itself, and a decision that appears to have been made before the question was asked.",
-    "hiddenInfo": "The district's own master states no destination list for its Gate, and none has been invented: Relstaris and Helvyra establish the connection from their side, Solvraxis, Ignivex and Dustfall exclude it by their own closed lists, Quilrath is excluded by a standing political lock, and Korrvane is simply undetermined. Nothing about arrivals is arranged into a sequence — the district's spaces are listed, not ordered, and the diagnostic lane and the authentication hall assert no order between them. The live friction is social: visitors lose arguments with access systems and occasionally get rejected for reasons nobody can explain to them, while Ward doctrine holds at protection over punishment with no political-loyalty questioning. Standing over all of it is the Dravon Access Denial Marker, which states the permanent bar in the open, in the place arrivals happen. A Dravon attempt to enter is never routine and always becomes a major event.",
-    "areas": {
-      "Public Lunar Gate Platform": {
-        "description": "The district's public Lunar Gate platform, working the ordinary public-network traffic in and out of Vexorath. It is a broad hard-surfaced floor under white framing, guidance lines converging where the traffic goes and restrained light overhead, with the platform's mechanical parts left legible instead of housed behind panels. It claims no first-stop status and no published destination list; the master names none, and the platform announces none. Departing residents treat it as unremarkable and arriving visitors do not, which is the most reliable way to tell the two apart on sight. It is entirely separate from the private Wing inside Rezulith's Workshop, which sits outside the public network altogether, and nothing on this platform leads there.",
-        "paths": [
-          "Arrival Diagnostic Lane",
-          "Cargo Calibration Court",
-          "Dravon Access Denial Marker",
-          "Gate Maintenance Gallery",
-          "Transit Delay Alcove",
-          "Visitor Authentication Hall"
-        ],
+    "id": "Vexorath Gate District",
+    "components": {
+      "Location": {
+        "name": "Vexorath Gate District",
+        "region": "The Gate Approach",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "Every normal non-Contair arrival in Vexorath enters through the Gate District, and the district is built to move them: public Lunar Gate traffic, visitor processing, diagnostics, and cargo transfer under strict Contair standards. The architecture is the city's own register applied to throughput, with white structural frames over charcoal recesses, cobalt guidance lines laid into the floor where they will be followed rather than read, curved functional surfaces, and repair channels left open so that the working parts of an arrival hall stay visible. Illumination is restrained and internal, and the district is quieter than its pace suggests. Ward-Class security units stand visible and already positioned; Mote-Class drones handle guidance and cargo support, and a Mote cannot accept restricted cargo without authorization. The tone is fast, exact, organized, and openly impatient with inefficiency. The district's spaces are listed rather than arranged, so no arrival sequence, order, or first stop is established anywhere among them, and no destination list exists for the Gate itself. What arrivals mostly remember afterward is not the security but the anticipation: a door already opening, a queue that has already sorted itself, and a decision that appears to have been made before the question was asked.",
+        "hiddenInfo": "The district's own master states no destination list for its Gate, and none has been invented: Relstaris and Helvyra establish the connection from their side, Solvraxis, Ignivex and Dustfall exclude it by their own closed lists, Quilrath is excluded by a standing political lock, and Korrvane is simply undetermined. Nothing about arrivals is arranged into a sequence — the district's spaces are listed, not ordered, and the diagnostic lane and the authentication hall assert no order between them. The live friction is social: visitors lose arguments with access systems and occasionally get rejected for reasons nobody can explain to them, while Ward doctrine holds at protection over punishment with no political-loyalty questioning. Standing over all of it is the Dravon Access Denial Marker, which states the permanent bar in the open, in the place arrivals happen. A Dravon attempt to enter is never routine and always becomes a major event.",
+        "x": -33,
+        "y": -136,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d881f378-d7b7-4e44-9e61-453bb240781c.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf73c435-0ba3-4f36-9ba9-c901d675d92c.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -29,162 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Public Lunar Gate Platform": true,
+          "Arrival Diagnostic Lane": true,
+          "Visitor Authentication Hall": true,
+          "Cargo Calibration Court": true,
+          "Gate Maintenance Gallery": true,
+          "Transit Delay Alcove": true,
+          "Contair Travel Office": true,
+          "Dravon Access Denial Marker": true
         }
       },
-      "Arrival Diagnostic Lane": {
-        "description": "The arrival diagnostics area, named outright in the district's stated purpose. It is a lane rather than a hall, narrow and directional, with cobalt guidance lines doing the work that a barrier would do elsewhere and the diagnostic equipment integrated into the structure rather than displayed. Relstaris describes its own Vexorath Gate as routing traffic into Vexorath's diagnostic and authentication systems under strict Contair standards, which names this lane from the far end. What gets diagnosed, by what, and what failing it means are all unstated, and no health screening is involved. Travellers who ask what is being checked are generally told that the answer is a Contair standard, which is not an answer and is delivered as though it were.",
-        "paths": [
-          "Cargo Calibration Court",
-          "Public Lunar Gate Platform",
-          "Visitor Authentication Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dee3258a-e311-4b63-abd9-0b7b974ea24b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Visitor Authentication Hall": {
-        "description": "Identity and authorisation for people entering the city, and the Ward-Class Security Drone's canonical setting: strong, silent, already positioned before the problem is visible. The hall is high and plain, sound carries further than anyone expects, and a Ward unit standing at rest is at Starian height with no visible weapon and nothing to read in its posture. This is where the comedy and the friction both live, since visitors frequently lose arguments with access systems here, and Ward doctrine puts protection before punishment throughout. What authentication consists of, and what the appeal path is, nobody states. The ordinary scene is a traveller explaining something perfectly reasonable to a system that has already finished listening.",
-        "paths": [
-          "Arrival Diagnostic Lane",
-          "Contair Travel Office",
-          "Dravon Access Denial Marker",
-          "Public Lunar Gate Platform",
-          "Transit Delay Alcove"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2de96940-ac26-4b24-b948-ba4d6fa6c57e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Cargo Calibration Court": {
-        "description": "The district's cargo and calibration floor, serving its stated cargo-transfer function. It is open and worked, the floor marked out in guidance lines that shift the flow rather than fence it, with lifting frames overhead and repair channels running visible along the edges. Mote-Class drones handle the lifting and guidance, and one hard limit governs them: a Mote cannot accept restricted cargo without authorisation, which it will state plainly and repeat without any variation in tone. Component trade, transport parts and environmental equipment plausibly pass through, but nothing specific is routed here by name. The calibration standard itself is undescribed, as is what becomes of a shipment that fails it.",
-        "paths": [
-          "Arrival Diagnostic Lane",
-          "Gate Maintenance Gallery",
-          "Public Lunar Gate Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aec55326-376b-478e-bd6e-ca02b9cf347b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Gate Maintenance Gallery": {
-        "description": "The gallery where Contair maintains its own Gate, in the city that builds the things. Final authority over Lunar Gate integrity sits with Rezulith, which is authority rather than an assignment of the ordinary work done here; no crew, custodian or owner is named for the gallery, and no schedule is established. Whether it is public, or even visible, is left open, and the district behaves as though that question has never come up. No gate technology is described anywhere, so what the gallery actually contains is a blank the city has never filled in. What is certain is only the principle underneath it: a House that treats maintenance as a value rather than an overhead does not hand the upkeep of its own gate to anyone else.",
-        "paths": [
-          "Cargo Calibration Court",
-          "Public Lunar Gate Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f1c3abd-3441-4093-8cc7-b1305ed80e3d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Transit Delay Alcove": {
-        "description": "A waiting alcove for the delays the district hates admitting to. It is a recess off the traffic rather than a room, seating that adjusts to whoever drops into it, charcoal surfaces and light kept low enough to make waiting bearable. Strangers end up sitting together, plans quietly collapse, and someone explains a connection they are no longer going to make. What causes the delays, how long anyone stays and whether anyone staffs the alcove are unstated, and it is no evidence either way about visitor lodging, which current canon simply does not establish. The alcove is where the district's own impatience becomes a problem it has to sit down inside, and it does not enjoy the experience.",
-        "paths": [
-          "Contair Travel Office",
-          "Public Lunar Gate Platform",
-          "Visitor Authentication Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bfa57098-df8e-4d6f-ad2d-fc3404eefc81.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Contair Travel Office": {
-        "description": "A Contair office in the arrival district, associated with travel administration and support. Its actual duties are undefined: no authorisation power, scheduling function, accommodation handling or ticketing is established, and no traveller is required to use it. The frontage is plain and restrained, the House name set into white framing without ornament, and nobody is named as staffing it. It is a door with a House name on it and a queue that forms out of habit rather than rule. Travellers who join that queue are usually looking for someone to explain a decision the systems made, and the honest position is that the office has never been recorded as the place where such decisions are explained.",
-        "paths": [
-          "Transit Delay Alcove",
-          "Visitor Authentication Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f6a812d-7a32-4999-85d2-9449386963f3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Dravon Access Denial Marker": {
-        "description": "A marker recording that House Dravon is permanently denied normal entry, Contair support, maintenance and technology transfer. Its form, wording, age and upkeep are unrecorded, as is where in the district it stands and whether an arriving traveller necessarily passes it. That it stands in the open, in the district where arrivals happen, is the point: the bar is a stated historical boundary, not quiet administration, and nothing about it is temporary or negotiable. It is a marker, not a checkpoint or a barrier, and no enforcement is attributed to it. A Dravon attempt to enter Vexorath is never routine and always becomes a major event, which the marker exists to say in advance rather than afterwards.",
-        "paths": [
-          "Public Lunar Gate Platform",
-          "Visitor Authentication Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2e339c40-76c7-4245-9708-4f72e7d7dd9a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 98
       }
-    },
-    "x": -33,
-    "y": -136,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6b5f5db6-f30b-460c-b214-de5e5b7596cc.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

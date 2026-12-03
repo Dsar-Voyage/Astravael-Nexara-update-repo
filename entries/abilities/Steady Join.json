@@ -1,20 +1,29 @@
 {
   "Steady Join": {
-    "name": "Steady Join",
-    "description": "Hold an engaged joint in a stable intended relationship while ordinary joining work proceeds.\n\nNo permanent unbreakability, material creation or engineering credential. Supported joints and real loads remain within the personal expression. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Joining and structural stabilization",
-        "amount": 1
+    "id": "Steady Join",
+    "components": {
+      "Ability": {
+        "name": "Steady Join",
+        "description": "Hold an engaged joint in a stable intended relationship while ordinary joining work proceeds.\n\nNo permanent unbreakability, material creation or engineering credential. Supported joints and real loads remain within the personal expression. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Joining and structural stabilization",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 57
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

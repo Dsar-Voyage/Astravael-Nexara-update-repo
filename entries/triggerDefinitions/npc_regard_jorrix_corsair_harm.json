@@ -1,35 +1,44 @@
 {
   "npc_regard_jorrix_corsair_harm": {
-    "name": "npc_regard_jorrix_corsair_harm",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\bJorrix\\b"
+    "id": "npc_regard_jorrix_corsair_harm",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_regard_jorrix_corsair_harm",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\bJorrix\\b"
+          },
+          {
+            "type": "story",
+            "query": "The player has just wronged Jorrix Corsair — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Jorrix Corsair knows it happened"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Academy Affinity and Combat Campus"
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-relationship",
+            "npc": "Jorrix Corsair",
+            "operator": "subtract",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player has just wronged Jorrix Corsair — a consequential lie, a broken commitment, public humiliation, pressing past a boundary they set, or deliberate harm to them or to something they value — and Jorrix Corsair knows it happened"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Academy Affinity and Combat Campus"
+      "Template": {},
+      "Order": {
+        "order": 680
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-relationship",
-        "npc": "Jorrix Corsair",
-        "operator": "subtract",
-        "value": 3
-      }
-    ]
+    }
   }
 }

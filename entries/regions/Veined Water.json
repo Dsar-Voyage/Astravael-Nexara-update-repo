@@ -1,28 +1,36 @@
 {
   "Veined Water": {
-    "x": 1,
-    "y": -10,
-    "name": "Veined Water",
-    "basicInfo": "[Transit · Moderate] Veins of white lie across mid-blue water in long trailing lines, marking where the swell has broken and not yet dispersed. The lines lie roughly parallel and are slowly drawn out by the movement of the water until they thin to nothing. The colour is neither the pale inshore tone nor the heavy outer one. The Verdant Coast runs along the eastern edge of the frame. Sky is clear and the light falls evenly, picking out the white and leaving the blue as a single flat tone. Wind is moderate and consistent, and a flier can hold a heading here for a long stretch without needing to correct.\n\nVeined Water offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Veined Water",
+    "components": {
+      "Region": {
+        "x": 1,
+        "y": -10,
+        "name": "Veined Water",
+        "basicInfo": "[Transit · Moderate] Veins of white lie across mid-blue water in long trailing lines, marking where the swell has broken and not yet dispersed. The lines lie roughly parallel and are slowly drawn out by the movement of the water until they thin to nothing. The colour is neither the pale inshore tone nor the heavy outer one. The Verdant Coast runs along the eastern edge of the frame. Sky is clear and the light falls evenly, picking out the white and leaving the blue as a single flat tone. Wind is moderate and consistent, and a flier can hold a heading here for a long stretch without needing to correct.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88b55262-bb04-4f6e-a8cf-2d658992d893.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11c3aeda-6768-4abe-9605-0c484bb43d5f.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Veined Water offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 141
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

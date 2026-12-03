@@ -1,24 +1,33 @@
 {
   "Showstopper": {
-    "name": "Showstopper",
-    "description": "Land one decisive blow in front of an audience at the moment it will be remembered. The blow is real; the crowd's reaction is its own thing.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 8
+    "id": "Showstopper",
+    "components": {
+      "Ability": {
+        "name": "Showstopper",
+        "description": "Land one decisive blow in front of an audience at the moment it will be remembered. The blow is real; the crowd's reaction is its own thing.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 20
+          },
+          {
+            "type": "trait",
+            "variable": "Luxaryn / Vorreth power striking",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 6
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 20
-      },
-      {
-        "type": "trait",
-        "variable": "Luxaryn / Vorreth power striking",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 771
       }
-    ],
-    "bonus": 25,
-    "cooldown": 6
+    }
   }
 }

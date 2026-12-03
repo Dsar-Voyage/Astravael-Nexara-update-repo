@@ -1,0 +1,40 @@
+{
+  "nx_qualifier_check_in": {
+    "id": "nx_qualifier_check_in",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_qualifier_check_in",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Arena"
+          },
+          {
+            "type": "read-number",
+            "operator": "equals",
+            "value": 1,
+            "key": "arena.stage"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "[Mark] Suspended from the Bracket"
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\n\nconst q=JSON.parse(storage.nxBracket||'{}');\nconst civil=d+(c.offset||12);\nconst cycle=Math.floor((civil-1)/10), day=(civil-1)%10+1;\nconst stage=Number(check({type:'read-number',key:'arena.stage'}))||0;\nconst round=Number(check({type:'read-number',key:'arena.round'}))||0;\nconst story=String(check({type:'story-text'})||'').replace(/<[^>]*>/g,'');\nconst qualifierVenue=at==='The Arena'&&['The Tournament Grounds','The Aerial Ring'].includes(area);\n\nconst input=action.trim().replace(/^(?!(?:i|we)\\b)[\\p{L}\\p{M} .'’-]{1,80}:[ \\t]+/iu,'');\nconst here=/^(?:(?:i|we)\\s+)?(?:check in|report (?:in|for))\\b/i.test(input)||\n  /(?:^|\\band )(?:(?:i|we) )?(?:present|show|hand over) (?:my|our) (?:slip|appointment|booking)\\b/i.test(input);\nif(!qualifierVenue||q.cycle!==cycle||q.qualifier!==d||q.booked>=t||c.tx?.tick===t||!here||\n   /[?\"“]|\\b(?:don't|do not|might|if)\\b/i.test(input)||\n   !['hidden','expired'].some(value=>check({type:'quest-status',questId:\"Korrvane — The Qualifier\",operator:'equals',value}))){\n  skip=true;return;\n}\neffects.push({type:'quest-init',operator:'set',value:\"Korrvane — The Qualifier\"});\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 786
+      }
+    }
+  }
+}

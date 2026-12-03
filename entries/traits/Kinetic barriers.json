@@ -1,31 +1,40 @@
 {
   "Kinetic barriers": {
-    "name": "Kinetic barriers",
-    "description": "You can raise a wall of force. Your affinity projects a personal barrier across a selected approach — blocking a doorway, deflecting a strike, or shielding against debris. The barrier is yours and responds to your focus.\n\nPracticed technique: *Guard Face* — raise a force-bearing barrier across a selected approach.\n\nGood for: defense, protection, blocking access, combat shielding, rescue.",
-    "traitNarrativeEffects": "Kinetic barriers expression. The character raises a personal force-bearing barrier across selected approaches. The barrier shape belongs to this individual expression, not every energy user. No universal immunity, automatic reactive shielding, or barriers the character is not actively maintaining. Practice grants Guard Face and Affinity Control +10. Multiple or larger barriers demand proportionally more effort and concentration.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Affinity Control",
-        "modifier": 1
+    "id": "Kinetic barriers",
+    "components": {
+      "Trait": {
+        "name": "Kinetic barriers",
+        "description": "You can raise a wall of force. Your affinity projects a personal barrier across a selected approach — blocking a doorway, deflecting a strike, or shielding against debris. The barrier is yours and responds to your focus.\n\nPracticed technique: *Guard Face* — raise a force-bearing barrier across a selected approach.\n\nGood for: defense, protection, blocking access, combat shielding, rescue.",
+        "traitNarrativeEffects": "Kinetic barriers expression. The character raises a personal force-bearing barrier across selected approaches. The barrier shape belongs to this individual expression, not every energy user. No universal immunity, automatic reactive shielding, or barriers the character is not actively maintaining. Practice grants Guard Face and Affinity Control +10. Multiple or larger barriers demand proportionally more effort and concentration.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Affinity Control",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Guard Face"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "Starian"
+        ],
+        "excludedBy": [
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian",
+          "qZBV7Nph"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1503
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Guard Face"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Starian"
-    ],
-    "excludedBy": [
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian",
-      "Elyri"
-    ],
-    "requirements": []
+    }
   }
 }

@@ -1,22 +1,31 @@
 {
   "Studied: Drawing": {
-    "name": "Studied: Drawing",
-    "description": "Prior study of creating visual images by hand — line work, perspective, shading, and capturing subjects on paper or screen.\n\nUseful for illustration, technical diagrams, evidence sketching, portraits, and visual communication. Grants Drawing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Drawing before the story begins — prior training in creating visual images by hand — line work, perspective, shading, and capturing subjects on paper or screen. The +15 Drawing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Drawing",
-        "modifier": 15
+    "id": "Studied: Drawing",
+    "components": {
+      "Trait": {
+        "name": "Studied: Drawing",
+        "description": "Prior study of creating visual images by hand — line work, perspective, shading, and capturing subjects on paper or screen.\n\nUseful for illustration, technical diagrams, evidence sketching, portraits, and visual communication. Grants Drawing +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Drawing before the story begins — prior training in creating visual images by hand — line work, perspective, shading, and capturing subjects on paper or screen. The +15 Drawing bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Drawing",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1306
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

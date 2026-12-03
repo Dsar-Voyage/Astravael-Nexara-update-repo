@@ -1,29 +1,38 @@
 {
   "Drag to Cover": {
-    "name": "Drag to Cover",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Myralis / Meravil evasive weave",
-        "amount": 1
+    "id": "Drag to Cover",
+    "components": {
+      "Ability": {
+        "name": "Drag to Cover",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Myralis / Meravil evasive weave",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Dodging",
+            "amount": 15
+          },
+          {
+            "type": "skill",
+            "variable": "First Aid",
+            "amount": 10
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5,
+        "description": "Take one injured person out of the line of attack and into real cover, moving them in a way that does not worsen the injury while you evade what comes at you both.\n\nWhat grew is moving the patient, not just reaching them. It needs actual cover and depends on their weight and your strength; it moves one person, and it treats nothing: stabilising still needs hands, supplies and time.\n\n[trained action only; resolve against the actual scene]"
       },
-      {
-        "type": "skill",
-        "variable": "Dodging",
-        "amount": 15
-      },
-      {
-        "type": "skill",
-        "variable": "First Aid",
-        "amount": 10
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 862
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5,
-    "description": "Take one injured person out of the line of attack and into real cover, moving them in a way that does not worsen the injury while you evade what comes at you both.\n\nWhat grew is moving the patient, not just reaching them. It needs actual cover and depends on their weight and your strength; it moves one person, and it treats nothing: stabilising still needs hands, supplies and time.\n\n[trained action only; resolve against the actual scene]"
+    }
   }
 }

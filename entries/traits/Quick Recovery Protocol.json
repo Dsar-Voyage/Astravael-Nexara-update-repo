@@ -1,29 +1,38 @@
 {
   "Quick Recovery Protocol": {
-    "name": "Quick Recovery Protocol",
-    "description": "🎯 Fast bounce-back from hits. +5 First Aid, +5 Concentration.",
-    "traitNarrativeEffects": "Practiced ability to recover functional capacity quickly after taking damage.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "First Aid",
-        "modifier": 5
+    "id": "Quick Recovery Protocol",
+    "components": {
+      "Trait": {
+        "name": "Quick Recovery Protocol",
+        "description": "🎯 Fast bounce-back from hits. +5 First Aid, +5 Concentration.",
+        "traitNarrativeEffects": "Practiced ability to recover functional capacity quickly after taking damage.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "First Aid",
+            "modifier": 5
+          },
+          {
+            "skill": "Concentration",
+            "modifier": 5
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 50
+          }
+        ]
       },
-      {
-        "skill": "Concentration",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1709
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 50
-      }
-    ]
+    }
   }
 }

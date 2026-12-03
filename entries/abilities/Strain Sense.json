@@ -1,20 +1,29 @@
 {
   "Strain Sense": {
-    "name": "Strain Sense",
-    "description": "Perceive the neural strain supported by this individual expression during an actual close interaction.\n\nNo mind reading, memory editing, mental domination or access to another person’s private thoughts. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Neural stress sensitivity",
-        "amount": 1
+    "id": "Strain Sense",
+    "components": {
+      "Ability": {
+        "name": "Strain Sense",
+        "description": "Perceive the neural strain supported by this individual expression during an actual close interaction.\n\nNo mind reading, memory editing, mental domination or access to another person’s private thoughts. When the actual task exceeds current control or stamina, the intended result can fail or become unsafe; apply the stated effect to the real scene rather than inventing a universal backlash.\n\n[innate biological action, starting foundation]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Neural stress sensitivity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 5
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 5
+      "Template": {},
+      "Order": {
+        "order": 59
       }
-    ],
-    "bonus": 10,
-    "cooldown": 3
+    }
   }
 }

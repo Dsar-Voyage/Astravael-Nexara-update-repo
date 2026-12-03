@@ -1,104 +1,40 @@
 {
   "Dunebreak Hunting Range": {
-    "name": "Dunebreak Hunting Range",
-    "region": "Dune Country",
-    "complexityType": "wilderness",
-    "detailType": "detailed",
-    "radius": 10,
-    "x": 0,
-    "y": 0,
-    "basicInfo": "Open desert country where stabilised dune ridges alternate with hard-packed gravel flats. Slowhide Grazers move through the scrub-dotted troughs between dunes, and Dustrunner packs shadow the herds from the ridge crests. Wind-carved rock outcrops provide the only shade and shelter.",
-    "hiddenInfo": "Dustrunner packs use the dune ridges for coordinated pursuit hunting. Slowhide Grazers are territorial and dangerous when cornered in narrow troughs. Salvage teams from Dustfall occasionally cross this ground and leave cached water supplies in marked rock shelters. Sand conditions change with wind direction — a flat crossing at dawn can be dune-blocked by midday.",
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/00ac085d-e0db-47dc-a0c1-08266495fc72.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Dunebreak Hunting Range",
+    "components": {
+      "Location": {
+        "name": "Dunebreak Hunting Range",
+        "region": "Dune Country",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "radius": 10,
+        "x": 0,
+        "y": 0,
+        "basicInfo": "Open desert country stretches across the range, where stabilized dune ridges alternate with hard-packed gravel flats. Herds of Slowhide Grazers move through the scrub-dotted troughs between the dunes, while Dustrunner packs shadow them from the ridge crests above. Across this exposed terrain, wind-carved rock outcrops offer the only shade and shelter.",
+        "hiddenInfo": "Dustrunner packs use the dune ridges to run coordinated pursuit hunts. Slowhide Grazers are territorial and dangerous when cornered inside the narrow troughs. Salvage teams coming out of Dustfall occasionally cross this ground, leaving cached water supplies behind in marked rock shelters. Sand conditions change with the direction of the wind, so a flat crossing that is open at dawn can be dune-blocked by midday.",
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c8d8ae5d-561b-49e7-8b9d-612b12017772.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Gravel Flat": true,
+          "Dune Ridge Crest": true,
+          "Scrub Trough": true,
+          "Rock Outcrop Shelter": true
         }
+      },
+      "Order": {
+        "order": 130
       }
-    },
-    "areas": {
-      "Gravel Flat": {
-        "description": "A broad hard-packed gravel flat between dune ridges, open to the sky and scoured by wind. Slowhide Grazer tracks cross the surface in well-worn paths between feeding grounds. Good visibility in all directions but no shade or cover.",
-        "paths": [
-          "Dune Ridge Crest",
-          "Rock Outcrop Shelter"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ac07345-f6fd-4532-abd3-f98efd8d32e8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Dune Ridge Crest": {
-        "description": "The wind-sharpened crest of a stabilised dune ridge, offering commanding views across the surrounding desert. Dustrunner tracks and scratchings mark the sand along the ridge — the packs use these high points for spotting prey below. Exposed to wind and sun.",
-        "paths": [
-          "Gravel Flat",
-          "Scrub Trough"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aa615b23-658f-4fd4-9d87-58523f40bf5f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Scrub Trough": {
-        "description": "A sheltered trough between two dune ridges where hardy Nexaran scrub plants have taken hold. Slowhide Grazers browse here, partially screened by the vegetation. The trough funnels movement and limits escape routes — a natural ambush corridor.",
-        "paths": [
-          "Dune Ridge Crest",
-          "Rock Outcrop Shelter"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d252dade-b483-47d1-804c-15750957e0c8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Rock Outcrop Shelter": {
-        "description": "A wind-carved rock outcrop rising from the desert floor, its overhangs and hollows providing the only real shade in the area. Marks of previous travellers — fire-blackened stone, water cache markers — suggest regular use as a rest point. Small fauna shelter in the crevices.",
-        "paths": [
-          "Gravel Flat",
-          "Scrub Trough"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/de805b0d-3800-4845-9ed2-f52021c5d1cb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "initialKnown": false
+    }
   }
 }

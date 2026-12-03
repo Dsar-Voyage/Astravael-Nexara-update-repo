@@ -1,15 +1,23 @@
 {
   "calendar_state": {
-    "name": "calendar_state",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "calendar_state",
+    "components": {
+      "TriggerDefinition": {
+        "name": "calendar_state",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
       }
-    ],
-    "effects": [],
-    "script": "const d=(check({type:'read-number',key:'calendar.day'})||0)+12;const names=['Brightrise', 'Highfire', 'Longburn', 'Ashfall', 'Dimcycle', 'Deephold', 'Ironbreak', 'Greenward'];const day=((d-1)%10)+1;const td=Math.floor(((d-1)%50)/10)+1;const s=Math.floor((d-1)/50)%8;const yr=Math.floor((d-1)/400)+1;effects.push({type:'write-number',key:'calendar.day_of_tenday',operator:'set',value:day});effects.push({type:'write-number',key:'calendar.tenday',operator:'set',value:td});effects.push({type:'write-number',key:'calendar.season_index',operator:'set',value:s});effects.push({type:'write-string',key:'calendar.season',operator:'set',value:names[s]});effects.push({type:'write-number',key:'calendar.year',operator:'set',value:yr});if(storage.lastSeason!==s){if(storage.lastSeason!==undefined){effects.push({type:'story',instruction:'The season has turned to '+names[s]+'. Let it show in weather, light, activity and what people are planning; do not announce the calendar.'});}storage.lastSeason=s;}"
+    }
   }
 }

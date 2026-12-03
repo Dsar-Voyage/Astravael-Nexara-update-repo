@@ -1,4 +1,4 @@
-# itemTypes: 343 entries (10.23)
+# itemTypes: 361 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -124,10 +124,28 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Grip wraps | `Grip wraps` | [Grip wraps.json](<Grip wraps.json>) |
 | Helvyra — Portside Casual | `Helvyra — Portside Casual` | [Helvyra — Portside Casual.json](<Helvyra — Portside Casual.json>) |
 | Helvyra — Pour-Hall Evening | `Helvyra — Pour-Hall Evening` | [Helvyra — Pour-Hall Evening.json](<Helvyra — Pour-Hall Evening.json>) |
+| Home deed — Dustfall | `Home deed — Dustfall` | [Home deed — Dustfall.json](<Home deed — Dustfall.json>) |
+| Home deed — Helvyra | `Home deed — Helvyra` | [Home deed — Helvyra.json](<Home deed — Helvyra.json>) |
+| Home deed — Ignivex | `Home deed — Ignivex` | [Home deed — Ignivex.json](<Home deed — Ignivex.json>) |
+| Home deed — Korrvane | `Home deed — Korrvane` | [Home deed — Korrvane.json](<Home deed — Korrvane.json>) |
+| Home deed — Relstaris | `Home deed — Relstaris` | [Home deed — Relstaris.json](<Home deed — Relstaris.json>) |
+| Home deed — Solvraxis | `Home deed — Solvraxis` | [Home deed — Solvraxis.json](<Home deed — Solvraxis.json>) |
+| Home deed — Vexorath | `Home deed — Vexorath` | [Home deed — Vexorath.json](<Home deed — Vexorath.json>) |
+| Home key | `Home key` | [Home key.json](<Home key.json>) |
+| Home key — Dustfall | `Home key — Dustfall` | [Home key — Dustfall.json](<Home key — Dustfall.json>) |
+| Home key — Helvyra | `Home key — Helvyra` | [Home key — Helvyra.json](<Home key — Helvyra.json>) |
+| Home key — Ignivex | `Home key — Ignivex` | [Home key — Ignivex.json](<Home key — Ignivex.json>) |
+| Home key — Korrvane | `Home key — Korrvane` | [Home key — Korrvane.json](<Home key — Korrvane.json>) |
+| Home key — Quilrath | `Home key — Quilrath` | [Home key — Quilrath.json](<Home key — Quilrath.json>) |
+| Home key — Relstaris | `Home key — Relstaris` | [Home key — Relstaris.json](<Home key — Relstaris.json>) |
+| Home key — Solvraxis | `Home key — Solvraxis` | [Home key — Solvraxis.json](<Home key — Solvraxis.json>) |
+| Home key — Vexorath | `Home key — Vexorath` | [Home key — Vexorath.json](<Home key — Vexorath.json>) |
+| Home occupancy record | `Home occupancy record` | [Home occupancy record.json](<Home occupancy record.json>) |
 | House signet ring | `House signet ring` | [House signet ring.json](<House signet ring.json>) |
 | House-forged blade | `House-forged blade` | [House-forged blade.json](<House-forged blade.json>) |
 | House-forged cuirass | `House-forged cuirass` | [House-forged cuirass.json](<House-forged cuirass.json>) |
 | House-forged helm | `House-forged helm` | [House-forged helm.json](<House-forged helm.json>) |
+| Housing allocation — Quilrath | `Housing allocation — Quilrath` | [Housing allocation — Quilrath.json](<Housing allocation — Quilrath.json>) |
 | Hunting bow | `Hunting bow` | [Hunting bow.json](<Hunting bow.json>) |
 | Hunting field kit | `Hunting field kit` | [Hunting field kit.json](<Hunting field kit.json>) |
 | Ignivex — Evening Ember | `Ignivex — Evening Ember` | [Ignivex — Evening Ember.json](<Ignivex — Evening Ember.json>) |

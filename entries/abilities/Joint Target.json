@@ -1,24 +1,33 @@
 {
   "Joint Target": {
-    "name": "Joint Target",
-    "description": "Strike a specific joint or structural point to take one limb's function away for the exchange.\n\nArmour, anatomy and a target that moves decide whether it works; it is a temporary loss of function, not a break. One limb, one strike, one opponent.\n\n[practiced advantage, not a new power sys]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 9
+    "id": "Joint Target",
+    "components": {
+      "Ability": {
+        "name": "Joint Target",
+        "description": "Strike a specific joint or structural point to take one limb's function away for the exchange.\n\nArmour, anatomy and a target that moves decide whether it works; it is a temporary loss of function, not a break. One limb, one strike, one opponent.\n\n[practiced advantage, not a new power sys]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 9
+          },
+          {
+            "type": "skill",
+            "variable": "Striking",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Targeted Precision",
+            "amount": 1
+          }
+        ],
+        "bonus": 25,
+        "cooldown": 7
       },
-      {
-        "type": "skill",
-        "variable": "Striking",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Targeted Precision",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 629
       }
-    ],
-    "bonus": 25,
-    "cooldown": 7
+    }
   }
 }

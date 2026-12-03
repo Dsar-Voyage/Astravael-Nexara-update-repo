@@ -1,26 +1,35 @@
 {
   "betray_myris_corsair": {
-    "name": "betray_myris_corsair",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "npc-relationship",
-        "npc": "Myris Corsair",
-        "operator": "lessThanOrEqual",
-        "value": -31
-      }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "rep.house_corsair",
-        "operator": "subtract",
-        "value": 10
+    "id": "betray_myris_corsair",
+    "components": {
+      "TriggerDefinition": {
+        "name": "betray_myris_corsair",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Myris Corsair",
+            "operator": "lessThanOrEqual",
+            "value": -31
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.house_corsair",
+            "operator": "subtract",
+            "value": 10
+          },
+          {
+            "type": "story",
+            "instruction": "Word of the player's treatment of Myris Corsair is spreading through House Corsair. Doors are closing."
+          }
+        ]
       },
-      {
-        "type": "story",
-        "instruction": "Word of the player's treatment of Myris Corsair is spreading through House Corsair. Doors are closing."
+      "Template": {},
+      "Order": {
+        "order": 310
       }
-    ]
+    }
   }
 }

@@ -1,34 +1,43 @@
 {
   "Firebreak Invocation": {
-    "name": "Firebreak Invocation",
-    "description": "Invoke a prepared thermal working to strip the heat from a spreading fire along a building-width front, or to raise a wall of heat that seals a breach against passage, in the moment it is needed.\n\nPrepared and banked in advance, the working can be called while burned, exhausted or carrying a casualty. The front holds for the minutes needed to move people, not for a night; a fire it does not fully kill will return. A heat wall stops crossing by making the crossing unbearable, not by a barrier, and can be endured or rushed. Each prepared front is spent on use, and in a thin field it covers a doorway rather than a street.\n\n[learned external magic]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 12
+    "id": "Firebreak Invocation",
+    "components": {
+      "Ability": {
+        "name": "Firebreak Invocation",
+        "description": "Invoke a prepared thermal working to strip the heat from a spreading fire along a building-width front, or to raise a wall of heat that seals a breach against passage, in the moment it is needed.\n\nPrepared and banked in advance, the working can be called while burned, exhausted or carrying a casualty. The front holds for the minutes needed to move people, not for a night; a fire it does not fully kill will return. A heat wall stops crossing by making the crossing unbearable, not by a barrier, and can be endured or rushed. Each prepared front is spent on use, and in a thin field it covers a doorway rather than a street.\n\n[learned external magic]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 12
+          },
+          {
+            "type": "skill",
+            "variable": "Thermal Magic",
+            "amount": 30
+          },
+          {
+            "type": "skill",
+            "variable": "Invocation",
+            "amount": 25
+          },
+          {
+            "type": "trait",
+            "variable": "Channeling Endurance",
+            "amount": 1
+          },
+          {
+            "type": "trait",
+            "variable": "Working Discipline",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 9
       },
-      {
-        "type": "skill",
-        "variable": "Thermal Magic",
-        "amount": 30
-      },
-      {
-        "type": "skill",
-        "variable": "Invocation",
-        "amount": 25
-      },
-      {
-        "type": "trait",
-        "variable": "Channeling Endurance",
-        "amount": 1
-      },
-      {
-        "type": "trait",
-        "variable": "Working Discipline",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 493
       }
-    ],
-    "bonus": 30,
-    "cooldown": 9
+    }
   }
 }

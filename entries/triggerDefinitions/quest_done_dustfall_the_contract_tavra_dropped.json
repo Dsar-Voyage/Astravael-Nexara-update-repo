@@ -1,54 +1,58 @@
 {
   "quest_done_dustfall_the_contract_tavra_dropped": {
-    "name": "quest_done_dustfall_the_contract_tavra_dropped",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Dustfall — The Contract Tavra Dropped"
+    "id": "quest_done_dustfall_the_contract_tavra_dropped",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_dustfall_the_contract_tavra_dropped",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Dustfall — The Contract Tavra Dropped"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.dustfall",
+            "operator": "add",
+            "value": 6
+          },
+          {
+            "type": "write-number",
+            "key": "rep.last_line_company",
+            "operator": "add",
+            "value": 4
+          },
+          {
+            "type": "write-number",
+            "key": "rep.black_pennant",
+            "operator": "add",
+            "value": 2
+          },
+          {
+            "type": "write-number",
+            "key": "rep.claimants",
+            "value": 1,
+            "operator": "subtract"
+          },
+          {
+            "type": "story",
+            "instruction": "The Last Line remembers who stood with them after they walked away from money. The household that was threatened knows the player's face and what they did at the door. Ravik Rusk remembers whether the Claimants were shamed, refused or fought. Injuries and any damage to the housing persist; Sennra Sol has the night on her shelf as Dustfall tells it."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 586
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 480
-      },
-      {
-        "type": "write-number",
-        "key": "city.dustfall",
-        "operator": "add",
-        "value": 6
-      },
-      {
-        "type": "write-number",
-        "key": "rep.last_line_company",
-        "operator": "add",
-        "value": 4
-      },
-      {
-        "type": "write-number",
-        "key": "rep.black_pennant",
-        "operator": "add",
-        "value": 2
-      },
-      {
-        "type": "write-number",
-        "key": "rep.claimants",
-        "operator": "subtract",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The Last Line remembers who stood with them after they walked away from money. The household that was threatened knows the player's face and what they did at the door. Ravik Rusk remembers whether the Claimants were shamed, refused or fought. Injuries and any damage to the housing persist; Sennra Sol has the night on her shelf as Dustfall tells it."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

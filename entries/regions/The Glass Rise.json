@@ -1,28 +1,36 @@
 {
   "The Glass Rise": {
-    "x": 14,
-    "y": -6,
-    "name": "The Glass Rise",
-    "basicInfo": "[Transit · High] Taller frontages appear here, some faced in dark glass that returns the red command-lighting instead of absorbing it. Elevated routes carry between roof levels on fixed spans, and the ground beneath them is paved and kept clear. Drainage channels run the length of each street. The glass is set flush into composite surrounds and the joint lines are the only relief on it. Street level stays shadowed under the spans through most of the day, and the light that reaches it arrives reflected. Quilrath's high building stands close enough east that its lit grids show over the intervening roofs. Part of Quilrath.\n\nNothing on The Glass Rise is a destination; travel here arrives at the nearest named site of Quilrath. Redline command-lights mark whose ground this is.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Glass Rise",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -6,
+        "name": "The Glass Rise",
+        "basicInfo": "[Transit · High] Taller frontages appear here, some faced in dark glass that returns the red command-lighting instead of absorbing it. Elevated routes carry between roof levels on fixed spans, and the ground beneath them is paved and kept clear. Drainage channels run the length of each street. The glass is set flush into composite surrounds and the joint lines are the only relief on it. Street level stays shadowed under the spans through most of the day, and the light that reaches it arrives reflected. Quilrath's high building stands close enough east that its lit grids show over the intervening roofs. Part of Quilrath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/64fe898f-1a02-4c62-96b5-d652ce2a7c7b.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6dccb6f7-83db-4171-b9f4-bde0ad721233.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 31
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing on The Glass Rise is a destination; travel here arrives at the nearest named site of Quilrath. Redline command-lights mark whose ground this is.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 91
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 31
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

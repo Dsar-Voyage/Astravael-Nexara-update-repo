@@ -1,23 +1,20 @@
 {
   "The Emberward": {
-    "name": "The Emberward",
-    "region": "The Emberward",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The Emberward is Ignivex's central civic district and the city's public political floor: government halls opening onto heat-lit plazas, thermal fountains, fire sculptures and Volen banners standing in the open. Citizens from every district come here to gather, argue, celebrate and settle public matters where everyone can watch. The ground is worked in basalt-black stone with copper-bronze fittings, opened wide rather than built tall, so that sound carries and nothing said in the middle of a plaza stays there. The heat is engineered and deliberate, drawn off the geothermal network that keeps Ignivex independent of Contair-managed supply, and it comes off the sculptures and the fountain basins in steady waves residents stop registering and outsiders never quite do. Civic business runs from early shift: officials crossing between halls, families cutting through on errands, delegations walking under escort, newcomers stopping on the stairs because the scale and the air arrive together. Both family districts bring their business onto the same stones, which is why a repair count and the surrender argument get aired within earshot of each other. What the district refuses is privacy, and a grievance raised in the open is finished in the open. Ceremonies and civic announcements happen in front of a crowd, not behind a door.",
-    "hiddenInfo": "Both family districts reach the Emberward, and that is the pressure in it. House Caldris arrives from the walls with repair counts and evacuation needs; House Meravil arrives from the record halls with casualty lists and ration forecasts, and the surrender argument gets aired on the same stones where Volen banners hang. Delegations from off-world are received here under watch, because Ignivex is connected but not widely open, and every visiting party is read for Dravon leanings before it reaches the Delegation Rooms. The Family Houses along the district's residential edge are ordinary civic housing and are not attributed to any House — the private Volen family seat is simply not part of the public district, and people who come looking for it in the Emberward do not find it. A challenge brought to the Challenge Ground is genuinely public: refusing it in front of the plaza costs more than losing it.",
-    "areas": {
-      "The Civic Halls": {
-        "description": "Ignivex's government halls front the plaza in basalt and copper, their interiors cooled by channelled heat rather than sealed against it. Civic business, hearings and administrative work run through them from early shift onward. Inside, the halls run high and plain, their floors worn pale along the lines people actually walk and their copper rails rubbed thin at every turn. Aides carry word between chambers while petitioners wait on benches against the walls, and a board at the entrance lists what is being heard that day and what has been deferred. The deferred list is read more closely than the other one. The tall doors are left open on purpose, so anyone standing outside can hear what is being decided inside.",
-        "paths": [
-          "The Banner Stair",
-          "The Delegation Rooms",
-          "The Ember Plaza"
-        ],
+    "id": "The Emberward",
+    "components": {
+      "Location": {
+        "name": "The Emberward",
+        "region": "QhIjIZm1",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The Emberward is Ignivex's central civic district and the city's public political floor, where government halls open directly onto heat-lit plazas, thermal fountains, fire sculptures, and Volen banners standing in the open. Citizens from every district come here to gather, argue, celebrate, and settle public matters where everyone can watch. Worked in basalt-black stone with copper-bronze fittings, the district is built wide rather than tall so that sound carries across the paving and nothing spoken in the middle of a plaza stays there. The heat is engineered and deliberate, drawn from the geothermal network that keeps Ignivex independent of Contair-managed supply; it rolls off the sculptures and fountain basins in steady waves that residents stop registering and outsiders never quite get used to. Civic business runs from early shift onward: officials cross between halls, families cut through on daily errands, visiting delegations walk under escort, and newcomers pause on the stairs as the scale and the heated air hit them at once. Because both family districts bring their business onto these same stones, a repair count and the surrender argument are regularly aired within earshot of each other. What the district refuses is privacy—a grievance raised in the open is finished in the open, and ceremonies or civic announcements unfold before a watching crowd rather than behind closed doors.",
+        "hiddenInfo": "Both family districts feed directly into the Emberward, and that convergence defines the pressure on its plazas. House Caldris arrives from the walls carrying repair counts and evacuation needs, while House Meravil arrives from the record halls with casualty lists and ration forecasts, and the surrender argument gets aired on the very stones where Volen banners hang. Off-world delegations are received here under close watch; Ignivex remains connected without being widely open, and every visiting party is carefully read for Dravon leanings before reaching the Delegation Rooms. Along the district's residential edge, The Family Houses are ordinary civic housing attributed to no House—the private Volen family seat lies entirely outside the public district, and people who come looking for it in the Emberward do not find it. Meanwhile, a challenge brought to the Challenge Ground is genuinely public, and refusing it in front of the watching plaza costs far more than losing it.",
+        "x": -168,
+        "y": 85,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/781cea1f-e88d-45b1-8794-e42865ff28bc.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b00b6fcb-5443-4f0e-b54e-986f18a588a0.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -26,203 +23,24 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "The Civic Halls": true,
+          "The Ember Plaza": true,
+          "The Fire Sculpture Walk": true,
+          "The Thermal Fountains": true,
+          "The Family Houses": true,
+          "The Banner Stair": true,
+          "The Announcement Step": true,
+          "The Challenge Ground": true,
+          "The Delegation Rooms": true,
+          "The Arrival Steps": true
         }
       },
-      "The Ember Plaza": {
-        "description": "The district's great open floor, paved in dark stone with ember lines worked into the seams so the ground itself glows faintly at dusk. Crowds assemble here for ceremonies, arguments and celebrations, often all three in one evening. Underfoot the paving is dark, close-fitted and slightly uneven where generations of crowds have worn it, and the ember lines in the seams throw just enough light to cross by once the plaza fills. Nothing permanent stands on it, so the space stays open for whatever the city needs it for that evening: a ceremony, a hearing that spilled outdoors, a family shouting itself back into agreement. Ignivex citizens shout in public without shame, and the plaza is built wide enough to hold the noise.",
-        "paths": [
-          "The Announcement Step",
-          "The Arrival Steps",
-          "The Banner Stair",
-          "The Challenge Ground",
-          "The Civic Halls",
-          "The Fire Sculpture Walk",
-          "The Thermal Fountains"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9619b467-4f4a-4682-9f2d-ac604054f5f1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Fire Sculpture Walk": {
-        "description": "A colonnade of public fire sculptures, each a worked metal armature carrying restrained, shaped flame fed from the city's thermal supply. Citizens walk it slowly, and artisans maintain the pieces as a civic commission. Each armature is anchored into the paving and fed by its own regulated line, and the flame shapes differ from piece to piece, some held steady, some worked into a slow turning motion that catches the eye from across the plaza. Maintenance happens in the open, artisans crouched at a base checking fittings while people pass close enough to speak to them. Children are told not to touch the armatures and touch them anyway. The heat comes off them in even waves, warm enough to feel on the face but tuned never to scorch a passerby.",
-        "paths": [
-          "The Ember Plaza",
-          "The Family Houses",
-          "The Thermal Fountains"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/61651735-8312-4d4b-b6a7-c47aa4bdce62.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Thermal Fountains": {
-        "description": "Geothermally fed fountains push steaming water through bronze basins at the plaza's edges, cooling it in stages before it runs out clean. People meet at them, rinse ash from their hands and talk where the noise of the water covers a conversation. The basins step down in stages, bronze darkened by mineral deposit at every rim, and the water goes from steaming to merely warm across the run. The ground around them stays damp and the noise is constant, which is why the fountains are where people bring the conversations they do not want carried across the open paving. Rinsing ash from hands and forearms before eating is ordinary manners here rather than ceremony. On cold nights the steam stands in columns high enough to be seen from the far side of the district.",
-        "paths": [
-          "The Ember Plaza",
-          "The Family Houses",
-          "The Fire Sculpture Walk"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/681f6139-3067-4fa6-82d6-e95599ddffc6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Family Houses": {
-        "description": "Ordinary civic housing built into the Emberward's inner blocks, sharing the district's heat supply and opening onto small stepped courts. Families here live above the city's political floor and hear every argument that happens on it. The blocks are close-built and stepped, with narrow stairs, shared landings and doors left open for the air, and every household draws its cooking and living heat from the same district supply. Laundry, argument and the smell of a meal move between floors without much resistance. Residents complain about the noise off the plaza in the same breath as they refuse to live anywhere quieter. No House emblem hangs over these doors; they are simply where Emberward residents live, work and raise children.",
-        "paths": [
-          "The Fire Sculpture Walk",
-          "The Thermal Fountains"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8250d1c7-d548-44b7-a8d5-34180c361e76.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Banner Stair": {
-        "description": "A broad ceremonial stair rising to the Civic Halls, hung with Volen banners because Volen leads the city and civic emblems default to Volen outside a family district. Processions form here before ceremonies. The steps are broad and shallow, cut from dark stone and worn smooth down the centre, wide enough for a procession to form across rather than in a column. Banner crews work the stair on ordinary mornings with poles and ties, checking cloth for scorch damage and rehanging whatever needs it. Citizens sit on the lower steps to eat and watch the plaza, and nobody moves them along unless a ceremony is forming. The cloth is heat-treated and hangs heavy, and replacing a scorched banner is a routine job nobody treats as symbolic.",
-        "paths": [
-          "The Announcement Step",
-          "The Civic Halls",
-          "The Ember Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ec103cb1-1897-472c-a0c4-bd25d3615110.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Announcement Step": {
-        "description": "A raised speaking step of dark stone set where the plaza narrows, used for civic announcements and public notices. Officials climb it, say the thing plainly and take the reaction. It is a plain block of dark stone with no rail and no shelter, deliberately unimpressive, so that whoever climbs it stands there with nothing to stand behind. The plaza narrows enough at that point for an unamplified voice to reach the back of a crowd. A notice frame beside the step carries the written version, and people gather to read it after the speaker has gone. Bad news is delivered from the same step as good news, and the crowd's habit of answering back is tolerated as normal Ignivex civic life.",
-        "paths": [
-          "The Banner Stair",
-          "The Challenge Ground",
-          "The Ember Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ef7e90cc-ab79-4f3c-b09b-383556bce5bd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Challenge Ground": {
-        "description": "A marked circle of hardened flooring where public challenges are brought and answered in front of witnesses. It is civic rather than martial — the point is that the challenge and the response both happen in the open. The flooring inside the circle is hardened and a shade darker than the paving around it, and the boundary is cut into the stone rather than painted, so it cannot be scuffed away in the middle of a dispute. Challenges brought here are civic as often as personal: a broken agreement, a public insult, a question someone wants answered where witnesses can hear the answer. Onlookers ring the edge closely enough that stepping out of the circle is visible to everyone present.",
-        "paths": [
-          "The Announcement Step",
-          "The Ember Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5a9addc-8215-4c3c-920f-861a39e04c19.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Delegation Rooms": {
-        "description": "Reception rooms off the Civic Halls where visiting delegations are received, cooled somewhat for guests unused to Ignivex conditions. Talks about trade, movement and standing pressure happen here across bronze tables. The rooms are low-ceilinged and screened, served by their own cooling channels, with bronze tables, water within reach and seating arranged so that no side takes the head of the room. Aides wait in the corridor while civic staff carry messages in and out. Visiting parties are read for Dravon leanings long before they reach these doors, and the reading does not stop once they are seated. The comfort is deliberate hospitality, and everyone in the room knows it is also a measurement of who needs it.",
-        "paths": [
-          "The Arrival Steps",
-          "The Civic Halls"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7f141cbe-f2cd-4f60-a331-c03d267eb037.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Arrival Steps": {
-        "description": "The wide entry stair where newcomers first set foot in the civic district, arriving inward from the transit system. Guides, officials and relatives wait at the top. The stair is deliberately wide and shallow, with landings where someone can stop without blocking the flow, and civic staff keep water at the top for arrivals who need it. Guides sort newcomers by where they are going and by how well they are handling the air, which is information gathered by watching rather than by asking. Residents meeting family stand where they can be seen from below. First-time visitors usually stop halfway up, because the heat and the open scale of the plaza land at the same moment and both take getting used to.",
-        "paths": [
-          "The Delegation Rooms",
-          "The Ember Plaza"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b2b96498-b37a-4f4e-abab-36c4afb1fb78.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 18
       }
-    },
-    "x": -168,
-    "y": 85,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c52659e-f48f-4171-8151-f87e786fd0e6.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

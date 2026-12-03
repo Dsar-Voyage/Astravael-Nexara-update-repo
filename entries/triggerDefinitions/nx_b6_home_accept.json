@@ -1,0 +1,41 @@
+{
+  "nx_b6_home_accept": {
+    "id": "nx_b6_home_accept",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_b6_home_accept",
+        "scope": "player",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-string",
+            "operator": "notEquals",
+            "value": "",
+            "key": "nx.home.quote"
+          },
+          {
+            "type": "read-boolean",
+            "operator": "equals",
+            "value": false,
+            "key": "event.active"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Aa]ccept|[Bb]uy|[Pp]ay|[Cc]onfirm|[Aa]gree)\\b"
+          },
+          {
+            "type": "action",
+            "query": "The player explicitly accepts the local housing terms and has lawful access."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\nif (!true) return;\nconst cities = {\"relstaris\":{\"price\":7000},\"solvraxis\":{\"price\":6800},\"korrvane\":{\"price\":7200},\"helvyra\":{\"price\":7000},\"vexorath\":{\"price\":8500},\"ignivex\":{\"price\":6500},\"quilrath\":{\"price\":null},\"dustfall\":{\"price\":6000}};\nconst players = Object.keys(check({type:'player-level'}) || {});\nif (players.length !== 1 || !players[0] || players[0].length > 120) return;\nconst owner = ':' + players[0];\nconst ledger = JSON.parse(storage.nxHomes || '{\"owners\":{}}');\nconst homes = ledger.owners[owner] || {};\nconst tick = check({type:'game-tick'});\nif (!Number.isSafeInteger(tick) || tick < 0) return;\nconst parent = check({type:'party-location'});\nconst area = check({type:'party-area'});\nconst counters = {\"Mixed-House Residential Wards|Young Professional Towers\":\"relstaris\",\"Solvraxis Residential Wards|Valehome Ward\":\"solvraxis\",\"Korrvane City|Mixed-House Residential Terraces\":\"korrvane\",\"Riverrow|Terrace Housing\":\"helvyra\",\"Residential District|Modular Family Rows\":\"vexorath\",\"The Hearth Rows|The Shared Courtyards\":\"ignivex\",\"The Gray Rings|The Civic Counters\":\"quilrath\",\"Dustfall Residential Rows|Converted Cargo Homes\":\"dustfall\"};\nconst city = counters[parent + '|' + area];\nif (!city) return;\nconst home = cities[city];\nlet wallet = check({type:'player-item', item:\"Nexaran Credit\"});\nif (wallet && typeof wallet === 'object' && Object.hasOwn(wallet, players[0]))\n    wallet = wallet[players[0]];\nif (wallet && typeof wallet === 'object' && Object.hasOwn(wallet, \"Nexaran Credit\"))\n    wallet = wallet[\"Nexaran Credit\"];\nif (Array.isArray(wallet)) {\n    const stacks = wallet.map(stack => stack?.quantity ?? stack);\n    if (!stacks.every(amount => Number.isSafeInteger(amount) && amount >= 0)) return;\n    wallet = stacks.reduce((sum, amount) => sum + amount, 0);\n}\nif (wallet && typeof wallet === 'object' && Object.hasOwn(wallet, 'quantity'))\n    wallet = wallet.quantity;\nif (!Number.isSafeInteger(wallet) || wallet < 0) return;\nconst housingAliases = {\"helvyra\":[\"Unit Nine Key\",\"Unit Nine Deed\",\"Home Key — Terrace Five\",\"Home Deed — Terrace Five\",\"Unit Key And Deed\"],\"relstaris\":[\"Unit 4-112 Access Key\",\"Unit 4-112 Deed\",\"Unit 14 Key Chip\",\"Unit 14 Deed\",\"Payment Receipt For Unit 14-c\",\"Recorded Deed For Unit 14-c\"],\"quilrath\":[\"Unit 6-114 Key\",\"Allocation Record Chip\",\"Unit 3-02 Key Fob\",\"Occupancy Confirmation Strip\",\"Unit 2-114 Key Chip\"]};\nconst countItem = item => {\nlet amount = check({type:'player-item', item:item});\nif (amount && typeof amount === 'object' && Object.hasOwn(amount, players[0]))\n    amount = amount[players[0]];\nif (amount && typeof amount === 'object' && Object.hasOwn(amount, item))\n    amount = amount[item];\nif (Array.isArray(amount)) {\n    const stacks = amount.map(stack => stack?.quantity ?? stack);\n    if (!stacks.every(amount => Number.isSafeInteger(amount) && amount >= 0)) return;\n    amount = stacks.reduce((sum, amount) => sum + amount, 0);\n}\nif (amount && typeof amount === 'object' && Object.hasOwn(amount, 'quantity'))\n    amount = amount.quantity;\nif (!Number.isSafeInteger(amount) || amount < 0) return;\nreturn amount;\n};\n\nconst quote = ledger.quote;\nif (!quote || quote.owner !== owner || quote.city !== city || quote.price !== home.price\n    || tick <= quote.tick || tick > quote.tick + 6 || homes[city]\n    || ledger.pending) return;\nif (home.price !== null && wallet < home.price) {\n    effects.push({type:\"story\",instruction:\"Insufficient funds—clerk leads with: “The sale is pending payment in full.” Use actual wallet & approved quote; invent no price, wage requirement, debit, debt, item or receipt.\"});\n    return;\n}\nledger.pending = {owner, city, quoteId:quote.id, id:city + ':transfer:' + tick,\n    tick, price:home.price, before:wallet, expected:wallet - (home.price ?? 0)};\nif (housingAliases[city])\n    ledger.pending.aliasWasAbsent = quote.aliasWasAbsent ?? housingAliases[city].map(item => countItem(item) === 0);\ndelete ledger.quote;\nstorage['nx.home.quote'] = '';\nstorage['nx.home.pending'] = ledger.pending.id;\nstorage.nxHomes = JSON.stringify(ledger);\neffects.push({type:\"story\",instruction:\"NXHOME AUTHORIZED (prior offer): verify consent, price, availability, eligibility & live wallet before 1 isolated paid debit; after, state actual pay/allocation, post-debit balance & private route. Quilrath: Kathvar Nivarek 0-price Standing only. Refusal/read-back/return moves 0 Credits. Confirm the registry verbally. Settlement supplies custody; omit any handover or collection errand. Describe settlement as a registry update. Omit any new housing credential or document, physical or digital. For a completed purchase, say: “The registry now records you as the owner.” Housing paperwork, quotes and payments give no quest progress, milestone or XP.\"});\neffects.push({type:\"story\",instruction:\"Keep lawful private access, decor and actual resting place; grant no other passive benefit or debt. Guests by invitation; travel and visits voluntary. Quotes state terms only. The approved quote is the full price, with zero surcharges. Use live native Credits and ledger; old balances expire. Keep exact authorized amount; never debit settled tender. Trigger owns custody. Narrate quotes, approvals, payments, paperwork and checks as administration: no Major Event or XP. Quilrath assignment moves zero Credits; Access, Grade and curfew stand. Use posted route rules for the actual Grade.\"});\n\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 869
+      }
+    }
+  }
+}

@@ -1,36 +1,45 @@
 {
   "arena_phase_qualifiers": {
-    "name": "arena_phase_qualifiers",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "arena_phase_qualifiers",
+    "components": {
+      "TriggerDefinition": {
+        "name": "arena_phase_qualifiers",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.day_of_tenday",
+            "operator": "lessThanOrEqual",
+            "value": 6
+          },
+          {
+            "type": "story",
+            "query": "The player is at the Arena, the Local Bracket Displays or the Bracket Supply Market, or is following or discussing this tenday's Korrvane bracket"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "korrvane"
+          }
+        ],
+        "script": "const _r=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_r)){skip=true;}",
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Days one to six of the tenday: qualifier phase. Rotating district qualifiers for the smaller recognised houses and open-entry qualifiers for approved outsiders run at the Tournament Grounds and the Aerial Ring under judges, feeding the open slots of the thirty-two; Orvantis, Zelvaris, Caelthorn, Aevon, Luxaryn and Vorreth hold one guaranteed slot each while they keep district standing, one active representative per house, rotated at the house's discretion. Registration, medical checks at the Medic Gate and equipment inspection happen now; the Local Bracket Displays show who is in, prior results and public odds; the Bracket Supply Market is stocking. Seeding follows recent performance without fully determining it. This is ordinary city rhythm, not a summons."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "calendar.day_of_tenday",
-        "operator": "lessThanOrEqual",
-        "value": 6
-      },
-      {
-        "type": "story",
-        "query": "The player is at the Arena, the Local Bracket Displays or the Bracket Supply Market, or is following or discussing this tenday's Korrvane bracket"
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "korrvane"
+      "Template": {},
+      "Order": {
+        "order": 455
       }
-    ],
-    "script": "const _r=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_r)){skip=true;}",
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Days one to six of the tenday: qualifier phase. Rotating district qualifiers for the smaller recognised houses and open-entry qualifiers for approved outsiders run at the Tournament Grounds and the Aerial Ring under judges, feeding the open slots of the thirty-two; Orvantis, Zelvaris, Caelthorn, Aevon, Luxaryn and Vorreth hold one guaranteed slot each while they keep district standing, one active representative per house, rotated at the house's discretion. Registration, medical checks at the Medic Gate and equipment inspection happen now; the Local Bracket Displays show who is in, prior results and public odds; the Bracket Supply Market is stocking. Seeding follows recent performance without fully determining it. This is ordinary city rhythm, not a summons."
-      }
-    ]
+    }
   }
 }

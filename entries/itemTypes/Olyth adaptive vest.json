@@ -1,20 +1,29 @@
 {
   "Olyth adaptive vest": {
-    "name": "Olyth adaptive vest",
-    "description": "🟢 Uncommon · A flexible torso protector designed for Olyth reshaping — segmented panels with controlled expansion joints that accommodate body restructuring without binding or detaching. [ Standard | Uncommon | Yalven Settled Fit ]",
-    "category": "Armor",
-    "slot": "body",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 45
+    "id": "Olyth adaptive vest",
+    "components": {
+      "ItemDefinition": {
+        "name": "Olyth adaptive vest",
+        "description": "🟢 Uncommon · A flexible torso protector designed for Olyth reshaping — segmented panels with controlled expansion joints that accommodate body restructuring without binding or detaching. [ Standard | Uncommon | Yalven Settled Fit ]",
+        "category": "Armor",
+        "slot": "body",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 45
+          },
+          {
+            "type": "skill",
+            "variable": "Reshaping",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Reshaping",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 208
       }
-    ]
+    }
   }
 }

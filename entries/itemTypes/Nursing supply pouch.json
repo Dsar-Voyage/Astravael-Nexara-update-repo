@@ -1,15 +1,24 @@
 {
   "Nursing supply pouch": {
-    "name": "Nursing supply pouch",
-    "category": "Tool",
-    "slot": "Carried gear",
-    "description": "⚪ Common · A hip-mounted pouch containing patient-monitoring tools, medication administration supplies, wound-dressing materials, and species-specific vital-sign reference cards. Standard issue for ward nurses and home-care providers. Restocking is the practitioner's responsibility. [ Standard | Common | Myralis clinic supply ]",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Nursing",
-        "value": 1
+    "id": "Nursing supply pouch",
+    "components": {
+      "ItemDefinition": {
+        "name": "Nursing supply pouch",
+        "category": "Tool",
+        "slot": "Carried gear",
+        "description": "⚪ Common · A hip-mounted pouch containing patient-monitoring tools, medication administration supplies, wound-dressing materials, and species-specific vital-sign reference cards. Standard issue for ward nurses and home-care providers. Restocking is the practitioner's responsibility. [ Standard | Common | Myralis clinic supply ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Nursing",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 283
       }
-    ]
+    }
   }
 }

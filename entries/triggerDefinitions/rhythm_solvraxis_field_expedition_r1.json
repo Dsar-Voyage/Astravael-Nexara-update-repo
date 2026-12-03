@@ -1,35 +1,39 @@
 {
   "rhythm_solvraxis_field_expedition_r1": {
-    "name": "rhythm_solvraxis_field_expedition_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "rhythm_solvraxis_field_expedition_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rhythm_solvraxis_field_expedition_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player notices researchers preparing for an expedition, field equipment being organized, or academic teams departing Solvraxis"
+          },
+          {
+            "type": "read-string",
+            "key": "loc.city",
+            "operator": "equals",
+            "value": "solvraxis"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "A research expedition is departing Solvraxis. The field team loads equipment onto transport — survey instruments, specimen containers, and enough provisions for a week in the wilds. The academic community watches with a mix of excitement and concern. Field work beyond the settled regions is where new knowledge lives, but it's also where researchers sometimes don't come back."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Castro\\ Heights|The\\ Academy\\ Sprawl|The\\ Archive\\ Quarter|The\\ Forest\\ Gate|Glowroot\\ Deep|The\\ Low\\ Shelf|The\\ Worked\\ Clearing)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "story",
-        "query": "The player notices researchers preparing for an expedition, field equipment being organized, or academic teams departing Solvraxis"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-string",
-        "key": "loc.city",
-        "operator": "equals",
-        "value": "solvraxis"
+      "Template": {},
+      "Order": {
+        "order": 527
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "A research expedition is departing Solvraxis. The field team loads equipment onto transport — survey instruments, specimen containers, and enough provisions for a week in the wilds. The academic community watches with a mix of excitement and concern. Field work beyond the settled regions is where new knowledge lives, but it's also where researchers sometimes don't come back."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(Castro\\ Heights|The\\ Academy\\ Sprawl|The\\ Archive\\ Quarter|The\\ Forest\\ Gate|Glowroot\\ Deep|The\\ Low\\ Shelf|The\\ Worked\\ Clearing)$').test(_rg)){skip=true;}"
+    }
   }
 }

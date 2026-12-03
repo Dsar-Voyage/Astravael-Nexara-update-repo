@@ -1,47 +1,56 @@
 {
   "npc_gate_bomilvar_aevon": {
-    "name": "npc_gate_bomilvar_aevon",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Aevon Quarter"
+    "id": "npc_gate_bomilvar_aevon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_gate_bomilvar_aevon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aevon Quarter"
+          },
+          {
+            "type": "read-boolean",
+            "key": "seen.npc_gate_bomilvar_aevon",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "read-number",
+            "key": "city.korrvane",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "story",
+            "query": "The player is in a social situation at Aevon Quarter where they could plausibly encounter Bomilvar Aevon — in their workplace, territory, or a public area they frequent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "known-entity",
+            "entity": "Bomilvar Aevon",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "This is the player's first meeting with Bomilvar Aevon of House Aevon. Introduce them properly: appearance, manner, what makes them distinctive. Bomilvar Aevon treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
+          },
+          {
+            "type": "write-boolean",
+            "key": "seen.npc_gate_bomilvar_aevon",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "seen.npc_gate_bomilvar_aevon",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "read-number",
-        "key": "city.korrvane",
-        "operator": "greaterThanOrEqual",
-        "value": 20
-      },
-      {
-        "type": "story",
-        "query": "The player is in a social situation at Aevon Quarter where they could plausibly encounter Bomilvar Aevon — in their workplace, territory, or a public area they frequent"
+      "Template": {},
+      "Order": {
+        "order": 238
       }
-    ],
-    "effects": [
-      {
-        "type": "known-entity",
-        "entity": "Bomilvar Aevon",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "story",
-        "instruction": "This is the player's first meeting with Bomilvar Aevon of House Aevon. Introduce them properly: appearance, manner, what makes them distinctive. Bomilvar Aevon treats the player as a stranger who has earned enough standing in Korrvane to be worth noticing."
-      },
-      {
-        "type": "write-boolean",
-        "key": "seen.npc_gate_bomilvar_aevon",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

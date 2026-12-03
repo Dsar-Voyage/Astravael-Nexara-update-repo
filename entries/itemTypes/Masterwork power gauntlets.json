@@ -1,25 +1,34 @@
 {
   "Masterwork power gauntlets": {
-    "name": "Masterwork power gauntlets",
-    "description": "🟣 Epic · Exceptional powered gauntlets built to the highest available specification — maximum force amplification, reinforced knuckle geometry, and a power system that sustains peak output longer than standard models. [ Masterwork | Restricted | Vexorath Exchange ]",
-    "category": "Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 8
+    "id": "Masterwork power gauntlets",
+    "components": {
+      "ItemDefinition": {
+        "name": "Masterwork power gauntlets",
+        "description": "🟣 Epic · Exceptional powered gauntlets built to the highest available specification — maximum force amplification, reinforced knuckle geometry, and a power system that sustains peak output longer than standard models. [ Masterwork | Restricted | Vexorath Exchange ]",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 8
+          },
+          {
+            "type": "skill",
+            "variable": "Assisted Gloves",
+            "value": 2
+          },
+          {
+            "type": "attribute",
+            "variable": "strength",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Assisted Gloves",
-        "value": 2
-      },
-      {
-        "type": "attribute",
-        "variable": "strength",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 186
       }
-    ]
+    }
   }
 }

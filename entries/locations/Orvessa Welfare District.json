@@ -1,25 +1,20 @@
 {
   "Orvessa Welfare District": {
-    "name": "Orvessa Welfare District",
-    "region": "The Academy Sprawl",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 2,
-    "basicInfo": "House Orvessa's district of welfare halls, clinics, counselling alcoves, schoolrooms and a guesthouse for new arrivals. Care is offered here plainly, without ceremony and without turning anybody into a case. The buildings are the city's usual white stone and soft light, arranged low and open with short queues, provided chairs, wide doors and nothing anywhere that looks clinical unless it has to. A welfare hall takes a request without making anyone explain themselves twice. A clinic recovery room keeps its monitoring out of the patient's eyeline. A counselling alcove is small enough that using it implies nothing. Supplies for shelters are counted and rotated on ordinary days by people who will carry too many of them at once. Schoolrooms teach the residential side of the city and field the questions children ask about why nobody carries weapons. Newcomers are met at the Gate district and housed here while the city stops being confusing. It is the warmest district in Solvraxis and the one that best explains what the city thinks protection actually means: not only stopping danger, but being there afterwards, plainly, for as long as it takes.\n\nWork on offer here: Solvraxis — The Reserve Count (ask Renzo Orvessa).",
-    "hiddenInfo": "Orvessa's argument is that safety is proven after fear ends, and the district is built to make that literally true: the recovery court, the counselling alcove and the clinic all exist for the scene that comes after the danger rather than during it. In practice the House also works as the city's early warning system. Families arriving at the support counters bring problems Solvraxis would otherwise never see, and the schoolroom's children ask the questions their parents have learned to leave alone. The Lunar Gate Guesthouse pairs with Calessa Orvessa's reception desk over in the Gate district, so House Orvessa is both the first Solvraxis institution most visitors deal with and the one that houses them afterwards, which makes it unusually well informed about who has just arrived and why. Jovian Orvessa's habit of carrying too many supplies at once is a running joke covering a genuinely well-stocked shelter system. The counts of clinics, schoolrooms and shelter points across the city are not published anywhere.",
-    "areas": {
-      "Civilian Welfare Hall": {
-        "description": "The district's main welfare hall: open, unceremonious, staffed by people who never make anyone explain themselves twice. The room is wide and softly lit, with a run of staffed positions, seating that is actually comfortable and enough space between people that a conversation stays where it is held. Support is arranged the way anything civic is arranged in Solvraxis, plainly and without turning the applicant into a subject. Requests are heard, matched to what exists, and arranged while the person is still in the room wherever that is possible. Staff bring water without being asked. Being unremarkable is the whole of the design intention here, and residents treat coming in as no more significant than any other errand.",
-        "paths": [
-          "Family Support Counters",
-          "Public Clinic Recovery Room",
-          "Quiet Counseling Alcove",
-          "Emergency Shelter Supply Room",
-          "Residential Schoolroom"
-        ],
+    "id": "Orvessa Welfare District",
+    "components": {
+      "Location": {
+        "name": "Orvessa Welfare District",
+        "region": "The Academy Sprawl",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 2,
+        "basicInfo": "House Orvessa's district of welfare halls, clinics, counseling alcoves, schoolrooms, and a guesthouse for new arrivals. Care is offered here plainly, without ceremony and without turning anybody into a case. The buildings are built from the city's usual white stone under soft light, arranged low and open with short queues, provided chairs, wide doors, and nothing anywhere that looks clinical unless it has to. A welfare hall takes a request without making anyone explain themselves twice. A clinic recovery room keeps its monitoring out of the patient's eyeline. A counseling alcove is kept small and unassuming enough that a person's use of it carries no implication in itself. Supplies for shelters are counted and rotated on ordinary days by people who will carry too many of them at once. Schoolrooms teach the residential side of the city and field the questions children ask about why nobody carries weapons. Newcomers are met at the Gate district and housed here while the city stops being confusing. It is the warmest district in Solvraxis and the one that best explains what the city thinks protection actually means: not only stopping danger, but being there afterward, plainly, for as long as it takes.\n\nWork on offer here: Solvraxis — The Reserve Count (ask Renzo Orvessa).",
+        "hiddenInfo": "Orvessa's argument is that safety is proven after fear ends, and the district is built to make that literally true: the recovery court, the counseling alcove, and the clinic all exist for the scene that comes after the danger rather than during it. In practice, the House also works as the city's early warning system. Families arriving at the support counters bring problems Solvraxis would otherwise never see, and the schoolroom's children ask the candid questions their parents have learned to leave alone. The Lunar Gate Guesthouse pairs with Calessa Orvessa's reception desk over in the Gate district, so House Orvessa is both the first Solvraxis institution most visitors deal with and the one that houses them afterward, which makes it unusually well informed about who has just arrived and why they came. Jovian Orvessa's habit of carrying too many supplies at once is a running joke covering a genuinely well-stocked shelter system. The counts of how many clinics, schoolrooms, and shelter points there are across the city are not published anywhere.",
+        "x": 13,
+        "y": 183,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cc264e25-e882-4527-9c27-df79608b112b.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/98bbca82-ff3a-460b-b8ed-47e4adc7ede4.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -28,161 +23,22 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Civilian Welfare Hall": true,
+          "Public Clinic Recovery Room": true,
+          "Lunar Gate Guesthouse": true,
+          "Emergency Shelter Supply Room": true,
+          "Quiet Counseling Alcove": true,
+          "Residential Schoolroom": true,
+          "Family Support Counters": true,
+          "Soft Seating Recovery Court": true
         }
       },
-      "Public Clinic Recovery Room": {
-        "description": "A recovery room in the district's public clinic: soft light, low beds, monitoring kept out of the patient's eyeline. The equipment is present and deliberately unemphasised, set behind and above rather than in view, and the room is warm, quiet and arranged so that a visitor can sit close without anyone having to move anything. Care rather than medical machinery. Staff check in often and without fuss, and they let a patient sleep. This is where the conversations after the danger happen, which Solvraxis treats as part of the treatment rather than as something that comes afterwards. Visitors are not limited to fixed hours, and people who simply sit with someone in silence are left to do it.",
-        "paths": [
-          "Civilian Welfare Hall",
-          "Soft Seating Recovery Court",
-          "Quiet Counseling Alcove"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5fcd9727-984c-457c-98a3-706069dbd02b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lunar Gate Guesthouse": {
-        "description": "House Orvessa's guesthouse for arrivals, where a newcomer stays while they work out how the city fits together. Simple rooms, a communal breakfast, staff who will explain something twice without condescension. The rooms are plain, clean and quiet, the communal table is large enough that nobody eats alone unless they want to, and the whole place is arranged around the assumption that its guests are temporarily lost. Questions about customs, transit, law and where to buy anything are answered at any hour by whoever is on. Orvessa meets visitors at the Gate district reception and houses them here; both ends of that arrangement are deliberate. Guests leave when they are ready, and a fair number come back to say so.",
-        "paths": [
-          "Family Support Counters",
-          "Soft Seating Recovery Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c205462f-d2b9-4966-8776-588d627dbdee.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Emergency Shelter Supply Room": {
-        "description": "Shelter stock kept counted, rotated and ready: supply packs, bedding, water, civic lighting. The room is shelved to the ceiling in labelled runs with a working aisle down the middle and a check sheet at the door, and everything in it has a date on it and a place it belongs. On any ordinary day the work is inventory: counting, rotating stock toward its use-by, restacking what the last check disturbed. Jovian Orvessa can reliably be found carrying more of it at once than is sensible, and the resulting logistics comedy is a district fixture nobody has yet managed to prevent. The stock is genuinely ready, which is the point of all the counting, and the drills that use it run without drama.",
-        "paths": [
-          "Civilian Welfare Hall",
-          "Family Support Counters"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7774f72d-b97a-454b-bc77-e11a80a7eb37.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quiet Counseling Alcove": {
-        "description": "A small alcove with two chairs, a screen that closes, and nothing in it that looks clinical. The chairs face each other at a comfortable angle rather than across a desk, the light is low and warm, and the screen closes the alcove off from the corridor without sealing it. Emotional recovery is handled here as ordinary care rather than as intervention, with no referral drama and no ceremony. Sessions are arranged easily and end when they end. The modesty is the point: a person can use it without anyone concluding something has gone badly wrong, and people do use it for things that are genuinely small. There is water on the side table and nothing else at all.",
-        "paths": [
-          "Civilian Welfare Hall",
-          "Public Clinic Recovery Room",
-          "Soft Seating Recovery Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b1fdaeb-97cd-41cd-ad1c-9d559a5243a8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Residential Schoolroom": {
-        "description": "A schoolroom serving the residential side of the city: low tables, pale blue classroom-light clips on every slate, and children who still ask the questions adults have stopped asking. The room is bright and cheerfully untidy, with work pinned up wherever there is space and the tables arranged in groups rather than rows. Teachers field the awkward ones, like why nobody carries weapons and what happens if somebody does. The answers given are honest and age-appropriate, and the follow-up questions are harder than the first ones. Lessons run through the ordinary subjects and out into whatever the class has decided to be interested in. How many such rooms the city has is unrecorded.",
-        "paths": [
-          "Civilian Welfare Hall",
-          "Family Support Counters"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf2d43a5-7249-4b69-b53e-73c57979fc35.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Family Support Counters": {
-        "description": "A row of counters where families arrange the practical end of welfare: assistance, school support, housing help, the conversation that turns a difficulty into something the city can act on. The counters are low enough to talk across while seated, spaced so conversations do not overlap, and staffed by people who know which help actually solves which problem. Queues are short and chairs are provided. Children come along and are given something to do. Cases are opened, arranged and closed at the counter wherever possible rather than referred onward. This is where a private problem becomes visible without becoming a public one, and the staff handle that distinction carefully every single day.",
-        "paths": [
-          "Civilian Welfare Hall",
-          "Lunar Gate Guesthouse",
-          "Emergency Shelter Supply Room",
-          "Residential Schoolroom"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c295c1be-63d3-4565-8451-ee26fd7fb5ab.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Soft Seating Recovery Court": {
-        "description": "A courtyard of deep seating and filtered light, the gentlest space in the district and the clearest statement of what House Orvessa exists for. The seating is genuinely soft and set in small groupings rather than rows, planting filters the light across the court, and the whole space is arranged so that sitting for a long time is comfortable rather than merely possible. People sit here once fear has ended, often beside someone who does not need them to talk about it. Staff pass through without checking on anyone. Safety is proven after fear ends, and this is where the House demonstrates it - not by saying anything, but by having built somewhere to sit afterwards.",
-        "paths": [
-          "Public Clinic Recovery Room",
-          "Lunar Gate Guesthouse",
-          "Quiet Counseling Alcove"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/071f184e-0024-40ee-8627-d7fae088ca1e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 94
       }
-    },
-    "x": 13,
-    "y": 183,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c5875bf-88c5-46de-a039-064e153f95a3.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

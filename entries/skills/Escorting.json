@@ -1,9 +1,18 @@
 {
   "Escorting": {
-    "name": "Escorting",
-    "attribute": "awareness",
-    "type": "combat",
-    "description": "Covers: positioning with another person to manage their exposure to observed threats, cover and exits. Not: coordinating a group's agreed actions, which is Command. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Escorting",
+    "components": {
+      "Skill": {
+        "name": "Escorting",
+        "attribute": "awareness",
+        "type": "combat",
+        "description": "Covers: positioning with another person to manage their exposure to observed threats, cover and exits. Not: coordinating a group's agreed actions, which is Command. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 154
+      }
+    }
   }
 }

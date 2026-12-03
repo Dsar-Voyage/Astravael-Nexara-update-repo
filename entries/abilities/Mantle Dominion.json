@@ -1,24 +1,33 @@
 {
   "Mantle Dominion": {
-    "name": "Mantle Dominion",
-    "description": "Extend the aether mantle into a complete defensive envelope that absorbs, redirects, and dissipates incoming force at structural scale. Sustained operation drains at a rate proportional to what the mantle intercepts.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Aether Mantle",
-        "amount": 1
+    "id": "Mantle Dominion",
+    "components": {
+      "Ability": {
+        "name": "Mantle Dominion",
+        "description": "Extend the aether mantle into a complete defensive envelope that absorbs, redirects, and dissipates incoming force at structural scale. Sustained operation drains at a rate proportional to what the mantle intercepts.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Aether Mantle",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Embodiment",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Embodiment",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 235
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

@@ -1,30 +1,39 @@
 {
   "Studied: Animal Care": {
-    "name": "Studied: Animal Care",
-    "description": "Prior study of maintaining animal health — feeding, grooming, injury treatment, and recognizing signs of illness or distress.\n\nUseful for keeping livestock, companion animals, and working animals healthy and productive. Grants Animal Care +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
-    "traitNarrativeEffects": "This character studied Animal Care before the story begins — prior training in maintaining animal health — feeding, grooming, injury treatment, and recognizing signs of illness or distress. The +15 Animal Care bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Animal Care",
-        "modifier": 15
+    "id": "Studied: Animal Care",
+    "components": {
+      "Trait": {
+        "name": "Studied: Animal Care",
+        "description": "Prior study of maintaining animal health — feeding, grooming, injury treatment, and recognizing signs of illness or distress.\n\nUseful for keeping livestock, companion animals, and working animals healthy and productive. Grants Animal Care +15 directly. An optional pick — you may choose up to two studied skills during character creation. Not available for teenage characters.",
+        "traitNarrativeEffects": "This character studied Animal Care before the story begins — prior training in maintaining animal health — feeding, grooming, injury treatment, and recognizing signs of illness or distress. The +15 Animal Care bonus comes from this background selection and stacks with matching occupation or other sources. This represents preparation, not mastery; actual competence depends on aptitude and practice. Does not grant tools, certification, workplace access, or independent authority beyond what the skill itself covers.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Animal Care",
+            "modifier": 15
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [
+          "Human — Terra",
+          "Starian — Nexara",
+          "Starian",
+          "Kharai — Terra, Terran lineage",
+          "Kharai — Xeon, Xeon lineage",
+          "Rivani — Terra, Terran lineage",
+          "Olyth — Terra"
+        ],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1218
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [
-      "Human — Terra",
-      "Starian — Nexara",
-      "Starian",
-      "Kharai — Terra, Terran lineage",
-      "Kharai — Xeon, Xeon lineage",
-      "Rivani — Terra, Terran lineage",
-      "Olyth — Terra"
-    ],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

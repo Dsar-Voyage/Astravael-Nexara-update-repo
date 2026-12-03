@@ -1,36 +1,20 @@
 {
   "Perimeter Salvage Ground": {
-    "name": "Perimeter Salvage Ground",
-    "region": "The Outer Scatter",
-    "complexityType": "wilderness",
-    "detailType": "detailed",
-    "radius": 5,
-    "x": 0,
-    "y": 0,
-    "basicInfo": "The scattered salvage ground beyond Dustfall's maintained perimeter, where decommissioned cargo modules and stripped machinery slowly surrender to wind and sun. Dustrunner packs den in the larger wrecks, and Trailhound tracking teams from Dustfall periodically sweep the area for predator control.",
-    "hiddenInfo": "Dustrunner dens in the cargo wrecks are well-established and defended. Salvage teams from Dustfall claim specific wrecks and mark them with painted tags — interfering with a claimed wreck creates conflict with the salvagers, not the law. Some wrecks contain intact components that haven't been reached yet. The Perimeter Beacon patrols pass through at irregular intervals.",
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2aa91bb2-da99-4419-826f-76ec9e72c0e2.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "areas": {
-      "Stripped Module Row": {
-        "description": "A line of stripped cargo modules set on bare ground, their panels removed and interiors exposed to the elements. Dustrunner scratchings and den-marks are visible on the remaining structural frames. The modules provide broken cover and channelled movement between them.",
-        "paths": [
-          "Open Salvage Flat",
-          "Deep Wreck Cluster"
-        ],
+    "id": "Perimeter Salvage Ground",
+    "components": {
+      "Location": {
+        "name": "Perimeter Salvage Ground",
+        "region": "The Outer Scatter",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "radius": 5,
+        "x": 0,
+        "y": 0,
+        "basicInfo": "Beyond Dustfall's maintained perimeter lies a scattered salvage ground where decommissioned cargo modules and stripped machinery slowly surrender to wind and sun. Dustrunner packs den inside the larger wrecks, while Trailhound tracking teams out of Dustfall periodically sweep the area for predator control.",
+        "hiddenInfo": "Dustrunner dens inside the cargo wrecks are well-established and defended. Salvage teams out of Dustfall claim specific wrecks and mark them with painted tags — interfering with a claimed wreck creates conflict with the salvagers, not the law. Some wrecks still hold intact components that have not been reached yet, and Perimeter Beacon patrols pass through the ground at irregular intervals.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/30614240-2f56-403a-809e-56c2214b70ae.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c5de555-7414-4f13-856d-37237b485d89.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -39,47 +23,17 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Stripped Module Row": true,
+          "Open Salvage Flat": true,
+          "Deep Wreck Cluster": true
         }
       },
-      "Open Salvage Flat": {
-        "description": "A broad flat area of compacted ground littered with small salvage debris — stripped fasteners, cable remnants, broken composite panels. Clear sightlines but exposed. Trailhound tracking teams use this open ground for scent work.",
-        "paths": [
-          "Stripped Module Row",
-          "Deep Wreck Cluster"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0e029c22-c770-4617-a729-e8aed7dd6ed0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Deep Wreck Cluster": {
-        "description": "A dense cluster of larger decommissioned machinery and cargo frames, some still partially intact. The interior spaces are dark, enclosed and defensible — Dustrunner pack territory. Navigation through the cluster requires squeezing between corroded frames and climbing over collapsed sections.",
-        "paths": [
-          "Stripped Module Row",
-          "Open Salvage Flat"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dab29ef2-4596-4582-9994-bc2b9f43d734.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 136
       }
-    },
-    "initialKnown": false
+    }
   }
 }

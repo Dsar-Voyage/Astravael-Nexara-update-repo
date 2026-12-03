@@ -1,26 +1,20 @@
 {
   "Routefall Market": {
-    "name": "Routefall Market",
-    "region": "Waypoint Sprawl",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "radius": 5,
-    "basicInfo": "The great open market where the routes fall into the city, a broad First Terrace of stall rows under tensioned canopies with food halls along the inner edge. Everything that arrives and is not bound onward is sold here, which makes the market the city's overflow valve as much as its shopfront: produce comes in from the Hauler Yards on the landward approach, river goods come up from the Barge Quays, and whatever the Grand Waypoint does not send onward is on a pitch by mid-morning. Contract callers work raised stones so their voices carry, and route-boards stand at every junction. Loud, crowded and colour-coded, it is where a stranger becomes a Helvyran. Colour is the market's working language, cargo markings and route flashes and certification marks in the bright standardised codes, read at a glance against canopy shade and pale composite underfoot. Nobody owns the ground. Stall assignment and vendor peace are the market moderator's work, Common Scale certification governs goods and Open Circle marks govern charms. Sharing a table with strangers is normal, the Smokeless custom makes a public argument a recognised dispute channel rather than a disturbance, and the noise climbs to its peak by mid-morning and does not really stop until the pitches come down.",
-    "hiddenInfo": "Bareth Kollo assigns every pitch on this terrace and knows every face on it, which is how he noticed that someone is paying rent on stalls that are never worked. The empty frames sit in good positions and nobody has claimed the goodwill, so the money is buying presence rather than trade. At the same time forged Common Scale seals have started appearing on premium goods moving through the Certified Goods Aisle, and the aisle's whole value is that its marks cannot be wrong, so a single confirmed forgery would push every affected claim across the river to the Ledger District. Open Circle students work the Charm Piecework Edge for fees, and some of that work is being done without certification for reasons the students think are good. The Smokeless custom means a public argument here is a recognised dispute channel rather than a disturbance, so a great deal gets said in the open that would never be written down, and the market moderator hears most of it first.",
-    "areas": {
-      "Stall Rows": {
-        "description": "Rank after rank of stalls under tensioned canopies, each pitch marked with its route flash and cargo code so a buyer can read an origin at twenty paces. Produce off the hauler trains sits beside river goods still cold from the quays. Pitches turn over fast, and an empty frame by mid-morning is worth noticing. The canopies are strung high enough for a flier to set down in the cross-aisles and low enough to keep the terrace in shade, so the light under them stays warm and even and the colour-codes stay legible all day. A stallholder holds a pitch by working it, and an assembled frame with nobody behind it draws the moderator's attention before it draws a buyer's.",
-        "paths": [
-          "Certified Goods Aisle",
-          "Charm Piecework Edge",
-          "Food Halls",
-          "Moderator's Post",
-          "Morvane Apothecary Stall",
-          "The Calling Stones"
-        ],
+    "id": "Routefall Market",
+    "components": {
+      "Location": {
+        "name": "Routefall Market",
+        "region": "Waypoint Sprawl",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "radius": 5,
+        "basicInfo": "The great open market where the routes fall into the city is a broad First Terrace of stall rows under tensioned canopies with food halls along the inner edge. Everything that arrives and is not bound onward is sold here, which makes the market the city's overflow valve as much as its shopfront: produce comes in from the Hauler Yards on the landward approach, river goods come up from the Barge Quays, and whatever the Grand Waypoint does not send onward is on a pitch by mid-morning. Contract callers work raised stones so their voices carry, and route-boards stand at every junction. Loud, crowded, and color-coded, it is where a stranger becomes a Helvyran. Color is the market's working language, with cargo markings, route flashes, and certification marks in bright standardized codes read at a glance against canopy shade and pale composite underfoot. Nobody owns the ground. Stall assignment and vendor peace are the market moderator's work, Common Scale certification governs goods, and Open Circle marks govern charms. Sharing a table with strangers is normal, the Smokeless custom makes a public argument a recognized dispute channel rather than a disturbance, and the noise climbs to its peak by mid-morning and does not really stop until the pitches come down.",
+        "hiddenInfo": "Bareth Kollo assigns every pitch on this terrace and knows every face on it, which is how he noticed that someone is paying rent on stalls that are never worked. The empty frames sit in good positions and nobody has claimed the goodwill, so the money is buying presence rather than trade. At the same time, forged Common Scale seals have started appearing on premium goods moving through the Certified Goods Aisle, and the aisle's whole value is that its marks cannot be wrong, so a single confirmed forgery would push every affected claim across the river to the Ledger District. Open Circle students work the Charm Piecework Edge for fees, and some of that work is being done without certification for reasons the students think are good. The Smokeless custom means a public argument here is a recognized dispute channel rather than a disturbance, so a great deal gets said in the open that would never be written down, and the market moderator hears most of it first.",
+        "x": 0,
+        "y": -105,
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf37b331-0487-49df-8ae0-43da3a2e2801.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fb24a95-af7a-4abb-bb0c-68a449e8d038.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -29,181 +23,23 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Stall Rows": true,
+          "Food Halls": true,
+          "The Calling Stones": true,
+          "Certified Goods Aisle": true,
+          "Charm Piecework Edge": true,
+          "Morvane Apothecary Stall": true,
+          "Moderator's Post": true,
+          "The Waiting Cup": true,
+          "Three Seats More": true
         }
       },
-      "Food Halls": {
-        "description": "The inner edge of the market, where dock kitchens and concession counters serve fast, hot, portable food to people between shifts. Shared tables are the default and strangers sit down without asking permission. Steam, route-board glow, and a permanent low roar of six conversations happening across one bench. The cooking is proudly mongrel: river fish and route-cargo produce arriving from opposite directions and meeting in the same bowl, served in whatever form can be carried back to a shift. Counters run continuously rather than by meal, because the city's hours are set by the barge tide and the skyhooks. A bench at the busy hour holds barge crew, clerks, a house factor and somebody's children in one unbroken line.",
-        "paths": [
-          "Stall Rows",
-          "The Calling Stones",
-          "The Waiting Cup",
-          "Three Seats More"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0bb0cdba-719e-4fc6-9d68-01eb54628773.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Calling Stones": {
-        "description": "Raised stones where contract callers stand to be heard, announcing open work aloud, taking terms shouted back, and striking agreements in front of witnesses who count as witnesses. The stone is worn to a shine at standing height. A caller who loses their voice loses their week, so most of them ration it carefully. The stones stand clear of the canopy line so a voice carries down the aisles instead of into fabric, and callers work a loose rotation nobody has written down and everybody observes. Work called here runs from a day's quay labour to a season's route contract, and terms are stated in full, because contract literacy is taught early enough that the crowd follows the fine print in real time and says so.",
-        "paths": [
-          "Food Halls",
-          "Moderator's Post",
-          "Stall Rows"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e01fac48-6761-4929-a0ce-e43e77c108a3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Certified Goods Aisle": {
-        "description": "One aisle where every item carries a Common Scale grading or an Open Circle charm mark, and stallholders pay for the right to stand in it. Buyers come for preservation seals, ward-marked crates and anything where being wrong is expensive. The seals are being checked rather more often than they used to be. The aisle is narrower than the open rows and better lit, with the marks displayed at eye height rather than tucked under a lid, because the whole value of the pitch is that the mark can be read before the price is discussed. A stallholder found carrying an unmarked item loses the pitch rather than the sale, and the pitch is the expensive part.",
-        "paths": [
-          "Charm Piecework Edge",
-          "Moderator's Post",
-          "Stall Rows"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9faa0ac2-2ac7-4802-bb10-e9a3435b7432.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Charm Piecework Edge": {
-        "description": "The market's outer fringe, where Open Circle students take paid commissions: route-charms, preservation seals and small ward-marks written on the spot. Most Helvyrans cannot cast and do not want to; they want to know the fee is fair. The work is done in the open, which is part of the certification culture. Benches and folding tables sit where the canopies end, inscription tools laid out in view and the finished work handed over while the client watches. The clientele is ordinary: a barge family renewing a hull seal, a stallholder wanting a crate marked before a cable run, a courier after a route-charm that will survive the upper terrace.",
-        "paths": [
-          "Certified Goods Aisle",
-          "Morvane Apothecary Stall",
-          "Stall Rows"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f63dd0b-a7e2-409a-a29b-632b8eacb236.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Morvane Apothecary Stall": {
-        "description": "The Morvane family's trading front, stocked with river-trade botanicals that arrive by barge and do not keep long. Sorted trays labelled in the family's own shorthand, and a bench where a keeper will explain what something is for before selling it. The Bankside Care Hall dispensary buys from this stall. Stock turns on the river's schedule rather than the market's, so regulars ask what came up this week rather than asking for a thing by name, and the trays that need preservation seals carry them visibly dated. The explaining is not salesmanship: the keeper will talk a buyer out of a purchase, and does it often enough that the stall's reputation rests on the refusals as much as the sales.",
-        "paths": [
-          "Charm Piecework Edge",
-          "Stall Rows"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f787a34-257f-43ab-bbbd-4427ad5962e2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Moderator's Post": {
-        "description": "Bareth Kollo's working station: a raised desk with the stall map, the pitch ledger and a clear sightline down the main aisle. Vendor peace, pitch assignment and the first hearing of any dispute all happen here. He knows every face on the First Terrace, which some traders find less comfortable than others do. The post is a raised frame rather than an office, open on every side, because a moderator who cannot be approached is no use and one who cannot see the aisle is worse. Disputes arrive loudly under the Smokeless custom and are heard in the open, usually by making both parties say the whole thing again in front of whoever is standing there.",
-        "paths": [
-          "Certified Goods Aisle",
-          "Stall Rows",
-          "The Calling Stones"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b234271-9962-4c09-9586-f133dd119393.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "The Waiting Cup": {
-        "description": "A cafe concession under the food hall canopy with a borrowed view of the route-boards, warm counter lighting and a low acoustic screen against the noise. A fast-order counter, a collection ledge, short-stay tables and a quieter shared bench. The servers can tell who is waiting for a departure and who is waiting for a person. The screen does not silence the market so much as move it a step away, which is the whole product: somewhere to sit inside the noise rather than outside it. Regulars take the ledge over the tables because the ledge faces the boards. Somebody is always here at the wrong hour with nothing to do, and the staff do not move them on.",
-        "paths": [
-          "Food Halls",
-          "Three Seats More"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74ef8087-6cb7-4efb-8aac-41dafbf15fcc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Three Seats More": {
-        "description": "A restaurant concession where the host asks how many are actually eating before moving tables, because shared dining is normal here but a smaller table can be requested without anyone performing sociability. Mixed-route bowls and filled Terva pockets come off a visible finishing station, with the kitchen audible and unshouted. Tables are light enough to be recombined mid-service, so the room's shape changes several times an evening around whoever has arrived together. The finishing station faces the room, which is the concession's answer to the market's certification habit applied to food. Service draws people who have finished a negotiation rather than people between shifts.",
-        "paths": [
-          "Food Halls",
-          "The Waiting Cup"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/17509430-3bc2-4036-9eea-bb93b8b517be.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 11
       }
-    },
-    "x": 0,
-    "y": -105,
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/70f3b5c7-f0c1-43b9-b373-81515517e72c.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

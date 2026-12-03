@@ -1,32 +1,40 @@
 {
   "Refit Strip": {
-    "x": 14,
-    "y": -17,
-    "name": "Refit Strip",
-    "basicInfo": "[Lv 3-77 · Moderate] Repair work sets the character of this ground. Refit Row runs gantries and open bays along the main lane, hulls and drives stripped down in daylight under salvage frames bolted to whatever would hold them, tool chatter carrying a long way in dry air. The Long Shot keeps a doorway on the same stretch, dark and cool behind a heavy curtain hung against the dust. Bay floors are plate laid over levelled sand, stained through with old fluid and gritted for footing. Landing shelves sit close to the bays so nothing has to be dragged far. Walkers cut between bays rather than along the lane, which is usually occupied. Part of Dustfall.\n\nDown the lane, Refit Row is where a supply theft becomes a political fact.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Refit Strip",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -17,
+        "name": "Refit Strip",
+        "basicInfo": "[Lv 3-77 · Moderate] Repair work sets the character of this ground. Refit Row runs gantries and open bays along the main lane, hulls and drives stripped down in daylight under salvage frames bolted to whatever would hold them, tool chatter carrying a long way in dry air. The Long Shot keeps a doorway on the same stretch, dark and cool behind a heavy curtain hung against the dust. Bay floors are plate laid over levelled sand, stained through with old fluid and gritted for footing. Landing shelves sit close to the bays so nothing has to be dragged far. Walkers cut between bays rather than along the lane, which is usually occupied. Part of Dustfall.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8d80e83e-ca53-4ef2-9370-37dc6c90584d.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8495fee3-0f7a-4a94-add7-01dd625e3fe9.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 77
+        },
+        "factions": [
+          "The Iron Jackals",
+          "House Orvantis",
+          "House Caelthorn"
+        ],
+        "hiddenInfo": "Sennra Sol has refused to recognise the warrant Ravik Rusk carries, on the ground that Dravon authority alone backs it, and Rusk has not yet tested how far the town would defend that refusal; everyone in the Long Shot can see the confrontation coming and nobody has scheduled it. Down the lane, Refit Row is where a supply theft becomes a political fact. Sura Venn has pulled a tracker that reports to somebody other than Dravon, meaning a second party has learned the same control architecture, and Korrik Caelthorn may have bought a component matching the missing Corsair manifest without knowing it. Halvora Orvantis audits everything Iven Torris brings in; Kaedra Vossan's Jackals may be auctioning stolen parts in good faith. The job board fills with work that is really about the shipment, and who volunteers unpaid is noted as carefully as who demands payment first.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 358
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 77
-    },
-    "factions": [
-      "The Iron Jackals",
-      "House Orvantis",
-      "House Caelthorn"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

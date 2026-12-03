@@ -1,24 +1,33 @@
 {
   "Material Sovereignty": {
-    "name": "Material Sovereignty",
-    "description": "Perceive, assess, and manipulate material properties across a wide area, identifying every structural weakness and stress point simultaneously. Intervention requires contact; awareness does not.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Material stress and integrity",
-        "amount": 1
+    "id": "Material Sovereignty",
+    "components": {
+      "Ability": {
+        "name": "Material Sovereignty",
+        "description": "Perceive, assess, and manipulate material properties across a wide area, identifying every structural weakness and stress point simultaneously. Intervention requires contact; awareness does not.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Material stress and integrity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 15
+          },
+          {
+            "type": "characterLevel",
+            "amount": 6
+          }
+        ],
+        "bonus": 20,
+        "cooldown": 5
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 15
-      },
-      {
-        "type": "characterLevel",
-        "amount": 6
+      "Template": {},
+      "Order": {
+        "order": 140
       }
-    ],
-    "bonus": 20,
-    "cooldown": 5
+    }
   }
 }

@@ -1,28 +1,36 @@
 {
   "The Faded Blocks": {
-    "x": 14,
-    "y": -8,
-    "name": "The Faded Blocks",
-    "basicInfo": "[Transit · High] Modular blocks continue across this cell in the same ruled arrangement, the units older, their panels faded and repaired in flat patches of a different grey. Standpipes and service points stand at the block ends with rails around them. Roads between the blocks are graded rather than surfaced and hold deep ruts. Water standing in those ruts dries to a pale crust that breaks underfoot. Pole lighting reaches the road centres and leaves the ground against the units in shadow. Part of Quilrath.\n\nThe Faded Blocks is service ground for Quilrath, crossed daily and rarely mentioned. Rank gates, curfew frames and patrol roads apply here as in the rings.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Faded Blocks",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -8,
+        "name": "The Faded Blocks",
+        "basicInfo": "[Transit · High] Modular blocks continue across this cell in the same ruled arrangement, the units older, their panels faded and repaired in flat patches of a different grey. Standpipes and service points stand at the block ends with rails around them. Roads between the blocks are graded rather than surfaced and hold deep ruts. Water standing in those ruts dries to a pale crust that breaks underfoot. Pole lighting reaches the road centres and leaves the ground against the units in shadow. Part of Quilrath.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/686f9b43-cf96-44c8-82d9-11c036aaf694.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/06d5684c-1dae-4d4c-805f-d1c89a0a91da.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 3,
+          "max": 31
+        },
+        "factions": [],
+        "hiddenInfo": "The Faded Blocks is service ground for Quilrath, crossed daily and rarely mentioned. Rank gates, curfew frames and patrol roads apply here as in the rings.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 121
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 3,
-      "max": 31
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

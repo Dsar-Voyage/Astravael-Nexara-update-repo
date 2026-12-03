@@ -1,1304 +1,2978 @@
 {
   "Climbing": {
-    "name": "Climbing",
-    "attribute": "strength",
-    "type": "utility",
-    "description": "Covers: ascending or descending walls, rock, rigging and structures using real grips, bodily capacity and available support such as ropes or harnesses. Not: sustained travel over rough ground on foot, which is Hiking. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Climbing",
+    "components": {
+      "Skill": {
+        "name": "Climbing",
+        "attribute": "strength",
+        "type": "utility",
+        "description": "Covers: ascending or descending walls, rock, rigging and structures using real grips, bodily capacity and available support such as ropes or harnesses. Not: sustained travel over rough ground on foot, which is Hiking. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
   },
   "Running": {
-    "name": "Running",
-    "attribute": "endurance",
-    "type": "utility",
-    "description": "Covers: sustaining ground travel at a demanding pace: sprints, chases and long runs within the body's actual capabilities and footing. Not: pacing multi-day travel over difficult terrain, which is Hiking. Primary Attribute: Endurance.",
-    "startingItems": []
+    "id": "Running",
+    "components": {
+      "Skill": {
+        "name": "Running",
+        "attribute": "endurance",
+        "type": "utility",
+        "description": "Covers: sustaining ground travel at a demanding pace: sprints, chases and long runs within the body's actual capabilities and footing. Not: pacing multi-day travel over difficult terrain, which is Hiking. Primary Attribute: Endurance.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
+      }
+    }
   },
   "Swimming": {
-    "name": "Swimming",
-    "attribute": "endurance",
-    "type": "utility",
-    "description": "Covers: propelling and supporting the body through water under the actual current, temperature and load, including surface rescue swims. Not: controlling a watercraft, which is Boating. Primary Attribute: Endurance.",
-    "startingItems": []
+    "id": "Swimming",
+    "components": {
+      "Skill": {
+        "name": "Swimming",
+        "attribute": "endurance",
+        "type": "utility",
+        "description": "Covers: propelling and supporting the body through water under the actual current, temperature and load, including surface rescue swims. Not: controlling a watercraft, which is Boating. Primary Attribute: Endurance.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
+      }
+    }
   },
   "Hiking": {
-    "name": "Hiking",
-    "attribute": "endurance",
-    "type": "utility",
-    "description": "Covers: pacing sustained travel over difficult ground, choosing footing and managing load and rest so the party arrives able to work. Not: finding the route or fixing position, which is Navigation. Primary Attribute: Endurance.",
-    "startingItems": []
+    "id": "Hiking",
+    "components": {
+      "Skill": {
+        "name": "Hiking",
+        "attribute": "endurance",
+        "type": "utility",
+        "description": "Covers: pacing sustained travel over difficult ground, choosing footing and managing load and rest so the party arrives able to work. Not: finding the route or fixing position, which is Navigation. Primary Attribute: Endurance.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
   },
   "Acrobatics": {
-    "name": "Acrobatics",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: balance, tumbling, vaults, rolls, controlled falls and changes of body position on narrow or moving surfaces. Not: evading a specific observed attack, which is Dodging. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Acrobatics",
+    "components": {
+      "Skill": {
+        "name": "Acrobatics",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: balance, tumbling, vaults, rolls, controlled falls and changes of body position on narrow or moving surfaces. Not: evading a specific observed attack, which is Dodging. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
   },
   "Stealth": {
-    "name": "Stealth",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: moving or remaining concealed from plausible observers using actual cover, light, noise and timing. Not: manipulating small objects unseen, which is Sleight of Hand. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Stealth",
+    "components": {
+      "Skill": {
+        "name": "Stealth",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: moving or remaining concealed from plausible observers using actual cover, light, noise and timing. Not: manipulating small objects unseen, which is Sleight of Hand. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
   },
   "Dodging": {
-    "name": "Dodging",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: evading an observed threat within the available reaction time and movement space, including sidesteps, ducks and dives. Not: meeting a blow with a guard or shield, which is Blocking. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Dodging",
+    "components": {
+      "Skill": {
+        "name": "Dodging",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: evading an observed threat within the available reaction time and movement space, including sidesteps, ducks and dives. Not: meeting a blow with a guard or shield, which is Blocking. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 6
+      }
+    }
   },
   "Lifting": {
-    "name": "Lifting",
-    "attribute": "strength",
-    "type": "utility",
-    "description": "Covers: raising, shifting or repositioning a heavy object with controlled force within real capacity, including short carries. Not: carrying a manageable load over time, which is Loadbearing. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Lifting",
+    "components": {
+      "Skill": {
+        "name": "Lifting",
+        "attribute": "strength",
+        "type": "utility",
+        "description": "Covers: raising, shifting or repositioning a heavy object with controlled force within real capacity, including short carries. Not: carrying a manageable load over time, which is Loadbearing. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
   },
   "Loadbearing": {
-    "name": "Loadbearing",
-    "attribute": "endurance",
-    "type": "utility",
-    "description": "Covers: sustaining the carriage of an already manageable load over distance and time without injury or dropped cargo. Not: the initial raising of something heavy, which is Lifting. Primary Attribute: Endurance.",
-    "startingItems": []
+    "id": "Loadbearing",
+    "components": {
+      "Skill": {
+        "name": "Loadbearing",
+        "attribute": "endurance",
+        "type": "utility",
+        "description": "Covers: sustaining the carriage of an already manageable load over distance and time without injury or dropped cargo. Not: the initial raising of something heavy, which is Lifting. Primary Attribute: Endurance.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 8
+      }
+    }
   },
   "Sleight of Hand": {
-    "name": "Sleight of Hand",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: manipulating small objects discreetly through practiced manual coordination: palming, switching, concealing, picking a pocket. Not: keeping the whole body unseen, which is Stealth. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Sleight of Hand",
+    "components": {
+      "Skill": {
+        "name": "Sleight of Hand",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: manipulating small objects discreetly through practiced manual coordination: palming, switching, concealing, picking a pocket. Not: keeping the whole body unseen, which is Stealth. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 9
+      }
+    }
   },
   "Concentration": {
-    "name": "Concentration",
-    "attribute": "resolve",
-    "type": "utility",
-    "description": "Covers: maintaining attention on a chosen task through ordinary competing distractions, discomfort or pressure. Not: noticing a sensory detail in the surroundings, which is Perception. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Concentration",
+    "components": {
+      "Skill": {
+        "name": "Concentration",
+        "attribute": "resolve",
+        "type": "utility",
+        "description": "Covers: maintaining attention on a chosen task through ordinary competing distractions, discomfort or pressure. Not: noticing a sensory detail in the surroundings, which is Perception. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
+      }
+    }
   },
   "Perception": {
-    "name": "Perception",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: noticing an immediate sensory detail within the body's actual senses, such as a movement, an object out of place or a change in a room, without identifying its hidden cause. Not: methodically combing an area, which is Search. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Perception",
+    "components": {
+      "Skill": {
+        "name": "Perception",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: noticing an immediate sensory detail within the body's actual senses, such as a movement, an object out of place or a change in a room, without identifying its hidden cause. Not: methodically combing an area, which is Search. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 11
+      }
+    }
   },
   "Fishing": {
-    "name": "Fishing",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: reading supported aquatic conditions and using appropriate tackle to catch an organism that is actually present. Not: maintaining a cultivated aquatic system, which is Aquaculture. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Fishing",
+    "components": {
+      "Skill": {
+        "name": "Fishing",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: reading supported aquatic conditions and using appropriate tackle to catch an organism that is actually present. Not: maintaining a cultivated aquatic system, which is Aquaculture. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
   },
   "Hunting": {
-    "name": "Hunting",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: judging an observed quarry's behaviour and planning an approach, stand or stalk within the known ecology. Not: following its physical traces, which is Tracking. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Hunting",
+    "components": {
+      "Skill": {
+        "name": "Hunting",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: judging an observed quarry's behaviour and planning an approach, stand or stalk within the known ecology. Not: following its physical traces, which is Tracking. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 13
+      }
+    }
   },
   "Tracking": {
-    "name": "Tracking",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: following physical traces such as prints, breaks and residue while distinguishing observation from assumption about their source. Not: planning the approach to the quarry, which is Hunting. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Tracking",
+    "components": {
+      "Skill": {
+        "name": "Tracking",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: following physical traces such as prints, breaks and residue while distinguishing observation from assumption about their source. Not: planning the approach to the quarry, which is Hunting. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 14
+      }
+    }
   },
   "Foraging": {
-    "name": "Foraging",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: locating and identifying familiar useful wild materials, food, fuel and fibre without assuming unknown organisms are edible. Not: growing and tending crops, which is Cultivation. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Foraging",
+    "components": {
+      "Skill": {
+        "name": "Foraging",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: locating and identifying familiar useful wild materials, food, fuel and fibre without assuming unknown organisms are edible. Not: growing and tending crops, which is Cultivation. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 15
+      }
+    }
   },
   "Trapping": {
-    "name": "Trapping",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: placing, baiting and maintaining an appropriate capture device for a known quarry and checking it safely, without granting its construction expertise. Not: building the device from raw stock, which is Carpentry. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Trapping",
+    "components": {
+      "Skill": {
+        "name": "Trapping",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: placing, baiting and maintaining an appropriate capture device for a known quarry and checking it safely, without granting its construction expertise. Not: building the device from raw stock, which is Carpentry. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
   },
   "Sheltercraft": {
-    "name": "Sheltercraft",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: choosing a site and assembling a workable field shelter from actual materials and environmental knowledge. Not: establishing and managing fire, which is Firecraft. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Sheltercraft",
+    "components": {
+      "Skill": {
+        "name": "Sheltercraft",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: choosing a site and assembling a workable field shelter from actual materials and environmental knowledge. Not: establishing and managing fire, which is Firecraft. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
   },
   "Firecraft": {
-    "name": "Firecraft",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: establishing and managing a controlled fire where fuel, conditions and permission allow, including safe extinguishing. Not: building the shelter around it, which is Sheltercraft. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Firecraft",
+    "components": {
+      "Skill": {
+        "name": "Firecraft",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: establishing and managing a controlled fire where fuel, conditions and permission allow, including safe extinguishing. Not: building the shelter around it, which is Sheltercraft. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
+      }
+    }
   },
   "Weather Reading": {
-    "name": "Weather Reading",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: interpreting observable weather signs, wind, cloud and pressure to judge the coming hours without predicting inaccessible information. Not: fixing a route or position, which is Navigation. Primary Attribute: Awareness.",
-    "startingItems": []
-  },
-  "Animal Handling": {
-    "name": "Animal Handling",
-    "attribute": "presence",
-    "type": "utility",
-    "description": "Covers: guiding a familiar animal's immediate behaviour with learned cues, posture and its actual receptiveness. Not: routine feeding and husbandry, which is Animal Care. Primary Attribute: Presence.",
-    "startingItems": []
+    "id": "Weather Reading",
+    "components": {
+      "Skill": {
+        "name": "Weather Reading",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: interpreting observable weather signs, wind, cloud and pressure to judge the coming hours without predicting inaccessible information. Not: fixing a route or position, which is Navigation. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
+      }
+    }
   },
   "Animal Care": {
-    "name": "Animal Care",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: routine husbandry for familiar animals: feeding, housing, grooming and recognising common ailments within established biological knowledge. Not: directing an animal in the moment, which is Animal Handling. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Animal Care",
+    "components": {
+      "Skill": {
+        "name": "Animal Care",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: routine husbandry for familiar animals: feeding, housing, grooming and recognising common ailments within established biological knowledge. Not: directing an animal in the moment, which is Animal Handling. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
   },
   "Field Dressing": {
-    "name": "Field Dressing",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: preparing a legally obtained familiar carcass for transport or processing within known safety requirements. Not: portioning it for the table, which is Butchery. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Field Dressing",
+    "components": {
+      "Skill": {
+        "name": "Field Dressing",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: preparing a legally obtained familiar carcass for transport or processing within known safety requirements. Not: portioning it for the table, which is Butchery. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 21
+      }
+    }
   },
   "Navigation": {
-    "name": "Navigation",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: determining a route and current position from available maps, landmarks, instruments and known transit. Not: measuring positions to record them, which is Surveying. Primary Attribute: Awareness.",
-    "startingItems": []
-  },
-  "Field Survey": {
-    "name": "Field Survey",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: recording observable terrain, cover, water and environmental conditions without declaring unseen causes as facts. Not: measuring exact positions and dimensions, which is Surveying. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Navigation",
+    "components": {
+      "Skill": {
+        "name": "Navigation",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: determining a route and current position from available maps, landmarks, instruments and known transit. Not: measuring positions to record them, which is Surveying. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
+      }
+    }
   },
   "Search": {
-    "name": "Search",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: examining a defined area methodically for a person or object using available clues, patterns and elimination. Not: the incidental noticing of a detail, which is Perception. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Search",
+    "components": {
+      "Skill": {
+        "name": "Search",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: examining a defined area methodically for a person or object using available clues, patterns and elimination. Not: the incidental noticing of a detail, which is Perception. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
+      }
+    }
   },
   "Rescue": {
-    "name": "Rescue",
-    "attribute": "strength",
-    "type": "utility",
-    "description": "Covers: the physical recovery or extraction of someone from water, rubble, height or a vehicle using actual equipment and capacity. Not: treating their injuries afterwards, which is First Aid. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Rescue",
+    "components": {
+      "Skill": {
+        "name": "Rescue",
+        "attribute": "strength",
+        "type": "utility",
+        "description": "Covers: the physical recovery or extraction of someone from water, rubble, height or a vehicle using actual equipment and capacity. Not: treating their injuries afterwards, which is First Aid. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 24
+      }
+    }
   },
   "Persuasion": {
-    "name": "Persuasion",
-    "attribute": "charisma",
-    "type": "social",
-    "description": "Covers: making a reasoned personal appeal, request or argument that another person remains free to reject. Not: presenting a deliberately misleading account, which is Deception. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Persuasion",
+    "components": {
+      "Skill": {
+        "name": "Persuasion",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Covers: making a reasoned personal appeal, request or argument that another person remains free to reject. Not: presenting a deliberately misleading account, which is Deception. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
+      }
+    }
   },
   "Bargaining": {
-    "name": "Bargaining",
-    "attribute": "charisma",
-    "type": "social",
-    "description": "Covers: negotiating price, terms and trade concessions in an exchange without compelling agreement. Not: negotiating relations between parties with authority, which is Diplomacy. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Bargaining",
+    "components": {
+      "Skill": {
+        "name": "Bargaining",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Covers: negotiating price, terms and trade concessions in an exchange without compelling agreement. Not: negotiating relations between parties with authority, which is Diplomacy. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
+      }
+    }
   },
   "Deception": {
-    "name": "Deception",
-    "attribute": "charisma",
-    "type": "social",
-    "description": "Covers: presenting a deliberately misleading account, cover story or bluff, subject to evidence and the listener's judgement. Not: portraying a role openly on stage, which is Acting. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Deception",
+    "components": {
+      "Skill": {
+        "name": "Deception",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Covers: presenting a deliberately misleading account, cover story or bluff, subject to evidence and the listener's judgement. Not: portraying a role openly on stage, which is Acting. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      }
+    }
   },
   "Intimidation": {
-    "name": "Intimidation",
-    "attribute": "presence",
-    "type": "social",
-    "description": "Covers: applying a credible threat or imposing manner to change behaviour without guaranteeing compliance. Not: rallying willing people to a cause, which is Leadership. Primary Attribute: Presence.",
-    "startingItems": []
+    "id": "Intimidation",
+    "components": {
+      "Skill": {
+        "name": "Intimidation",
+        "attribute": "presence",
+        "type": "social",
+        "description": "Covers: applying a credible threat or imposing manner to change behaviour without guaranteeing compliance. Not: rallying willing people to a cause, which is Leadership. Primary Attribute: Presence.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
+      }
+    }
   },
   "Leadership": {
-    "name": "Leadership",
-    "attribute": "presence",
-    "type": "social",
-    "description": "Covers: rallying willing participants around a shared undertaking, setting direction and holding morale without creating institutional rank. Not: coordinating agreed tactical actions in a fight, which is Command. Primary Attribute: Presence.",
-    "startingItems": []
+    "id": "Leadership",
+    "components": {
+      "Skill": {
+        "name": "Leadership",
+        "attribute": "presence",
+        "type": "social",
+        "description": "Covers: rallying willing participants around a shared undertaking, setting direction and holding morale without creating institutional rank. Not: coordinating agreed tactical actions in a fight, which is Command. Primary Attribute: Presence.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 29
+      }
+    }
   },
   "Diplomacy": {
-    "name": "Diplomacy",
-    "attribute": "charisma",
-    "type": "social",
-    "description": "Covers: negotiating relations between parties with distinct interests and actual authority, framing terms both can carry home. Not: helping two willing parties settle a specific dispute, which is Mediation. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Diplomacy",
+    "components": {
+      "Skill": {
+        "name": "Diplomacy",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Covers: negotiating relations between parties with distinct interests and actual authority, framing terms both can carry home. Not: helping two willing parties settle a specific dispute, which is Mediation. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
   },
   "Teaching": {
-    "name": "Teaching",
-    "attribute": "presence",
-    "type": "social",
-    "description": "Covers: directing clear practice, explanation and feedback in a subject the teacher actually knows. Not: helping someone articulate personal concerns, which is Counseling. Primary Attribute: Presence.",
-    "startingItems": []
-  },
-  "Counseling": {
-    "name": "Counseling",
-    "attribute": "charisma",
-    "type": "social",
-    "description": "Covers: helping someone articulate concerns and choices without diagnosing unfamiliar conditions or controlling their feelings. Not: structured practice and correction, which is Teaching. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Teaching",
+    "components": {
+      "Skill": {
+        "name": "Teaching",
+        "attribute": "presence",
+        "type": "social",
+        "description": "Covers: directing clear practice, explanation and feedback in a subject the teacher actually knows. Not: helping someone articulate personal concerns, which is Counseling. Primary Attribute: Presence.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
   },
   "Etiquette": {
-    "name": "Etiquette",
-    "attribute": "awareness",
-    "type": "social",
-    "description": "Covers: recognising and following learned social conventions of dress, address, precedence and hospitality in their actual cultural context. Not: winning agreement through argument, which is Persuasion. Primary Attribute: Awareness.",
-    "startingItems": []
-  },
-  "Public Speaking": {
-    "name": "Public Speaking",
-    "attribute": "presence",
-    "type": "social",
-    "description": "Covers: addressing a group clearly, structuring a speech and holding attention without ensuring agreement, such as briefings, toasts, rallies and testimony. Not: performing a scripted role, which is Acting. Primary Attribute: Presence.",
-    "startingItems": []
+    "id": "Etiquette",
+    "components": {
+      "Skill": {
+        "name": "Etiquette",
+        "attribute": "awareness",
+        "type": "social",
+        "description": "Covers: recognising and following learned social conventions of dress, address, precedence and hospitality in their actual cultural context. Not: winning agreement through argument, which is Persuasion. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
+      }
+    }
   },
   "Interviewing": {
-    "name": "Interviewing",
-    "attribute": "charisma",
-    "type": "social",
-    "description": "Covers: eliciting an account through appropriate questions, sequencing and listening, without revealing facts the speaker withholds. Not: examining physical clues and contradictions, which is Investigation. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Interviewing",
+    "components": {
+      "Skill": {
+        "name": "Interviewing",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Covers: eliciting an account through appropriate questions, sequencing and listening, without revealing facts the speaker withholds. Not: examining physical clues and contradictions, which is Investigation. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 33
+      }
+    }
   },
   "Mediation": {
-    "name": "Mediation",
-    "attribute": "charisma",
-    "type": "social",
-    "description": "Covers: helping willing parties resolve a specific dispute while preserving each person's choices and face. Not: negotiating between institutions with authority, which is Diplomacy. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Mediation",
+    "components": {
+      "Skill": {
+        "name": "Mediation",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Covers: helping willing parties resolve a specific dispute while preserving each person's choices and face. Not: negotiating between institutions with authority, which is Diplomacy. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
   },
   "Cooking": {
-    "name": "Cooking",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: preparing familiar meals from compatible ingredients using safe methods, timing and seasoning for the actual species at table. Not: dough, batter and oven processes, which is Baking. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Cooking",
+    "components": {
+      "Skill": {
+        "name": "Cooking",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: preparing familiar meals from compatible ingredients using safe methods, timing and seasoning for the actual species at table. Not: dough, batter and oven processes, which is Baking. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
+      }
+    }
   },
   "Baking": {
-    "name": "Baking",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: controlling dough, batter, proving and heat processes for familiar baked foods, such as bread, pastry, Terva loaves and set desserts. Not: general meal preparation, which is Cooking. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Baking",
+    "components": {
+      "Skill": {
+        "name": "Baking",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: controlling dough, batter, proving and heat processes for familiar baked foods, such as bread, pastry, Terva loaves and set desserts. Not: general meal preparation, which is Cooking. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 36
+      }
+    }
   },
   "Housekeeping": {
-    "name": "Housekeeping",
-    "attribute": "awareness",
-    "type": "profession",
-    "description": "Covers: maintaining clean, orderly domestic spaces, laundry, stores and routines while recognising practical household needs. Not: receiving guests and service, which is Hospitality. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Housekeeping",
+    "components": {
+      "Skill": {
+        "name": "Housekeeping",
+        "attribute": "awareness",
+        "type": "profession",
+        "description": "Covers: maintaining clean, orderly domestic spaces, laundry, stores and routines while recognising practical household needs. Not: receiving guests and service, which is Hospitality. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
+      }
+    }
   },
   "Hospitality": {
-    "name": "Hospitality",
-    "attribute": "charisma",
-    "type": "profession",
-    "description": "Covers: receiving guests, seating, service and resolving ordinary service problems within the establishment's capacity. Not: the domestic cleaning and upkeep behind it, which is Housekeeping. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Hospitality",
+    "components": {
+      "Skill": {
+        "name": "Hospitality",
+        "attribute": "charisma",
+        "type": "profession",
+        "description": "Covers: receiving guests, seating, service and resolving ordinary service problems within the establishment's capacity. Not: the domestic cleaning and upkeep behind it, which is Housekeeping. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
   },
   "Food Preservation": {
-    "name": "Food Preservation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: keeping familiar food safe through supported storage, drying, curing, sealing and cold methods. Not: managing a controlled fermentation, which is Fermentation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Food Preservation",
+    "components": {
+      "Skill": {
+        "name": "Food Preservation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: keeping familiar food safe through supported storage, drying, curing, sealing and cold methods. Not: managing a controlled fermentation, which is Fermentation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 39
+      }
+    }
   },
   "Fermentation": {
-    "name": "Fermentation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: managing a known fermentation process for drink, bread or preserved food within established material and food-safety limits. Not: other preservation methods, which is Food Preservation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Fermentation",
+    "components": {
+      "Skill": {
+        "name": "Fermentation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: managing a known fermentation process for drink, bread or preserved food within established material and food-safety limits. Not: other preservation methods, which is Food Preservation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 40
+      }
+    }
   },
   "Drink Mixing": {
-    "name": "Drink Mixing",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: measuring and combining compatible beverages to a known preparation with speed and consistent presentation. Not: extraction and service of Cyrra, which is Cyrra Brewing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Drink Mixing",
+    "components": {
+      "Skill": {
+        "name": "Drink Mixing",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: measuring and combining compatible beverages to a known preparation with speed and consistent presentation. Not: extraction and service of Cyrra, which is Cyrra Brewing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
   },
   "Cyrra Brewing": {
-    "name": "Cyrra Brewing",
-    "attribute": "awareness",
-    "type": "profession",
-    "description": "Covers: judging and adjusting the extraction, strength and serving of Cyrra within familiar equipment, including grind, water, timing and pour. Not: mixed drinks in general, which is Drink Mixing. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Cyrra Brewing",
+    "components": {
+      "Skill": {
+        "name": "Cyrra Brewing",
+        "attribute": "awareness",
+        "type": "profession",
+        "description": "Covers: judging and adjusting the extraction, strength and serving of Cyrra within familiar equipment, including grind, water, timing and pour. Not: mixed drinks in general, which is Drink Mixing. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 42
+      }
+    }
   },
   "Cultivation": {
-    "name": "Cultivation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: growing and tending known crops using their established needs, seasons and available methods. Not: delivering water to the growing system, which is Irrigation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Cultivation",
+    "components": {
+      "Skill": {
+        "name": "Cultivation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: growing and tending known crops using their established needs, seasons and available methods. Not: delivering water to the growing system, which is Irrigation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
   },
   "Irrigation": {
-    "name": "Irrigation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: managing water delivery, timing and drainage for a known growing system without replacing plumbing competence. Not: repairing domestic pipe systems, which is Plumbing. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Irrigation",
+    "components": {
+      "Skill": {
+        "name": "Irrigation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: managing water delivery, timing and drainage for a known growing system without replacing plumbing competence. Not: repairing domestic pipe systems, which is Plumbing. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      }
+    }
   },
   "Aquaculture": {
-    "name": "Aquaculture",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: maintaining an established aquatic cultivation system for organisms whose care is known, including water quality and feeding. Not: catching wild organisms, which is Fishing. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Aquaculture",
+    "components": {
+      "Skill": {
+        "name": "Aquaculture",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: maintaining an established aquatic cultivation system for organisms whose care is known, including water quality and feeding. Not: catching wild organisms, which is Fishing. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      }
+    }
   },
   "Butchery": {
-    "name": "Butchery",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: portioning and processing familiar food animals with suitable tools and known anatomy, including breaking down Korrin, Selka or Pelli carcasses. Not: preparing a carcass in the field, which is Field Dressing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Butchery",
+    "components": {
+      "Skill": {
+        "name": "Butchery",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: portioning and processing familiar food animals with suitable tools and known anatomy, including breaking down Korrin, Selka or Pelli carcasses. Not: preparing a carcass in the field, which is Field Dressing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
   },
   "Food Testing": {
-    "name": "Food Testing",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: interpreting supported food-quality and contamination tests without inventing universal cross-species compatibility. Not: analysing substances in general, which is Chemistry. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Food Testing",
+    "components": {
+      "Skill": {
+        "name": "Food Testing",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: interpreting supported food-quality and contamination tests without inventing universal cross-species compatibility. Not: analysing substances in general, which is Chemistry. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 47
+      }
+    }
   },
   "Tailoring": {
-    "name": "Tailoring",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: fitting, mending and altering garments for known anatomy and compatible fabric, including hems, seams, closures and species-specific fits. Not: designing garments from a brief, which is Fashion Design. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Tailoring",
+    "components": {
+      "Skill": {
+        "name": "Tailoring",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: fitting, mending and altering garments for known anatomy and compatible fabric, including hems, seams, closures and species-specific fits. Not: designing garments from a brief, which is Fashion Design. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
+      }
+    }
   },
   "Weaving": {
-    "name": "Weaving",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: constructing textile structures with a practiced material and weaving method, from cloth to cord. Not: colouring the finished material, which is Dyeing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Weaving",
+    "components": {
+      "Skill": {
+        "name": "Weaving",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: constructing textile structures with a practiced material and weaving method, from cloth to cord. Not: colouring the finished material, which is Dyeing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 49
+      }
+    }
   },
   "Dyeing": {
-    "name": "Dyeing",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: preparing and applying compatible colour treatments to known materials with proper fixing and safety. Not: constructing the textile itself, which is Weaving. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Dyeing",
+    "components": {
+      "Skill": {
+        "name": "Dyeing",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: preparing and applying compatible colour treatments to known materials with proper fixing and safety. Not: constructing the textile itself, which is Weaving. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 50
+      }
+    }
   },
   "Carpentry": {
-    "name": "Carpentry",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: shaping and assembling known wood or analogous workable stock with suitable tools, including joints, frames, fittings and repairs. Not: shaping metal stock, which is Metalworking. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Carpentry",
+    "components": {
+      "Skill": {
+        "name": "Carpentry",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: shaping and assembling known wood or analogous workable stock with suitable tools, including joints, frames, fittings and repairs. Not: shaping metal stock, which is Metalworking. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 51
+      }
+    }
   },
   "Metalworking": {
-    "name": "Metalworking",
-    "attribute": "strength",
-    "type": "profession",
-    "description": "Covers: shaping known metal stock through supported force, forming, cutting and finishing processes. Not: joining materials with a powered process, which is Welding. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Metalworking",
+    "components": {
+      "Skill": {
+        "name": "Metalworking",
+        "attribute": "strength",
+        "type": "profession",
+        "description": "Covers: shaping known metal stock through supported force, forming, cutting and finishing processes. Not: joining materials with a powered process, which is Welding. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 52
+      }
+    }
   },
   "Welding": {
-    "name": "Welding",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: joining compatible materials with an appropriate powered process and controlled alignment and heat, including seam preparation, heat control and post-weld checks. Not: general metal shaping, which is Metalworking. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Welding",
+    "components": {
+      "Skill": {
+        "name": "Welding",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: joining compatible materials with an appropriate powered process and controlled alignment and heat, including seam preparation, heat control and post-weld checks. Not: general metal shaping, which is Metalworking. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 53
+      }
+    }
   },
   "Glassworking": {
-    "name": "Glassworking",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: forming or finishing familiar glass with supported tools and thermal controls. Not: building layered composite structures, which is Composite Fabrication. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Glassworking",
+    "components": {
+      "Skill": {
+        "name": "Glassworking",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: forming or finishing familiar glass with supported tools and thermal controls. Not: building layered composite structures, which is Composite Fabrication. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 54
+      }
+    }
   },
   "Composite Fabrication": {
-    "name": "Composite Fabrication",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: building a specified composite structure with known constituents, layup and curing requirements. Not: producing precise machined parts, which is Machining. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Composite Fabrication",
+    "components": {
+      "Skill": {
+        "name": "Composite Fabrication",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: building a specified composite structure with known constituents, layup and curing requirements. Not: producing precise machined parts, which is Machining. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 55
+      }
+    }
   },
   "Machining": {
-    "name": "Machining",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: producing precise parts through the controlled operation of a known machine process, including setup, tolerances and finishing passes. Not: fitting the parts together, which is Assembly. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Machining",
+    "components": {
+      "Skill": {
+        "name": "Machining",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: producing precise parts through the controlled operation of a known machine process, including setup, tolerances and finishing passes. Not: fitting the parts together, which is Assembly. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 56
+      }
+    }
   },
   "Assembly": {
-    "name": "Assembly",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: fitting compatible components to a known mechanical arrangement and tolerance, in order and to specification. Not: diagnosing why the assembly fails, which is Mechanics. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Assembly",
+    "components": {
+      "Skill": {
+        "name": "Assembly",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: fitting compatible components to a known mechanical arrangement and tolerance, in order and to specification. Not: diagnosing why the assembly fails, which is Mechanics. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 57
+      }
+    }
   },
   "Structural Design": {
-    "name": "Structural Design",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: planning load-bearing arrangements within known materials, loads and engineering scope. Not: testing whether a material meets its rating, which is Materials Testing. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Structural Design",
+    "components": {
+      "Skill": {
+        "name": "Structural Design",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: planning load-bearing arrangements within known materials, loads and engineering scope. Not: testing whether a material meets its rating, which is Materials Testing. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 58
+      }
+    }
   },
   "Surface Finishing": {
-    "name": "Surface Finishing",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: preparing and finishing an existing surface with coatings, polish or texture without changing its underlying structural rating. Not: applying colour to textiles, which is Dyeing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Surface Finishing",
+    "components": {
+      "Skill": {
+        "name": "Surface Finishing",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: preparing and finishing an existing surface with coatings, polish or texture without changing its underlying structural rating. Not: applying colour to textiles, which is Dyeing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 59
+      }
+    }
   },
   "Armor Fitting": {
-    "name": "Armor Fitting",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: adjusting compatible protective equipment to the wearer's body, movement and attachments without manufacturing new protection. Not: adjusting a weapon's handling, which is Weapon Fitting. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Armor Fitting",
+    "components": {
+      "Skill": {
+        "name": "Armor Fitting",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: adjusting compatible protective equipment to the wearer's body, movement and attachments without manufacturing new protection. Not: adjusting a weapon's handling, which is Weapon Fitting. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
+      }
+    }
   },
   "Weapon Fitting": {
-    "name": "Weapon Fitting",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: adjusting a known weapon's grip, balance and handling within its actual mechanism, including grip replacement, balance and sight adjustment. Not: adjusting protective equipment, which is Armor Fitting. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Weapon Fitting",
+    "components": {
+      "Skill": {
+        "name": "Weapon Fitting",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: adjusting a known weapon's grip, balance and handling within its actual mechanism, including grip replacement, balance and sight adjustment. Not: adjusting protective equipment, which is Armor Fitting. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 61
+      }
+    }
   },
   "Materials Testing": {
-    "name": "Materials Testing",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: evaluating known material properties through supported tests and interpreting their limits. Not: recognising visible defects on site, which is Inspection. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Materials Testing",
+    "components": {
+      "Skill": {
+        "name": "Materials Testing",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: evaluating known material properties through supported tests and interpreting their limits. Not: recognising visible defects on site, which is Inspection. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 62
+      }
+    }
   },
   "Plumbing": {
-    "name": "Plumbing",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: diagnosing and repairing familiar water and waste pipe systems within safe isolation procedures. Not: operating a treatment process, which is Water Treatment. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Plumbing",
+    "components": {
+      "Skill": {
+        "name": "Plumbing",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: diagnosing and repairing familiar water and waste pipe systems within safe isolation procedures. Not: operating a treatment process, which is Water Treatment. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 63
+      }
+    }
   },
   "Electrical Work": {
-    "name": "Electrical Work",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: servicing known electrical circuits, connections and protective devices within demonstrated competence. Not: generation and storage installations, which is Power Systems. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Electrical Work",
+    "components": {
+      "Skill": {
+        "name": "Electrical Work",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: servicing known electrical circuits, connections and protective devices within demonstrated competence. Not: generation and storage installations, which is Power Systems. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 64
+      }
+    }
   },
   "Power Systems": {
-    "name": "Power Systems",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: operating and diagnosing a supported power-generation or storage installation, including cells, converters, loads and safe isolation. Not: wiring and circuits downstream, which is Electrical Work. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Power Systems",
+    "components": {
+      "Skill": {
+        "name": "Power Systems",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: operating and diagnosing a supported power-generation or storage installation, including cells, converters, loads and safe isolation. Not: wiring and circuits downstream, which is Electrical Work. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 65
+      }
+    }
   },
   "Water Treatment": {
-    "name": "Water Treatment",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: operating a known treatment process and judging its supported output tests, including cartridges, dosing and contamination checks. Not: the pipework that carries it, which is Plumbing. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Water Treatment",
+    "components": {
+      "Skill": {
+        "name": "Water Treatment",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: operating a known treatment process and judging its supported output tests, including cartridges, dosing and contamination checks. Not: the pipework that carries it, which is Plumbing. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 66
+      }
+    }
   },
   "Climate Systems": {
-    "name": "Climate Systems",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: servicing familiar environmental-control equipment for air, humidity and filtration without assuming every atmosphere is compatible. Not: heat-transfer plant, which is Thermal Systems. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Climate Systems",
+    "components": {
+      "Skill": {
+        "name": "Climate Systems",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: servicing familiar environmental-control equipment for air, humidity and filtration without assuming every atmosphere is compatible. Not: heat-transfer plant, which is Thermal Systems. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 67
+      }
+    }
   },
   "Thermal Systems": {
-    "name": "Thermal Systems",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: operating and servicing known heat-transfer equipment within its rated limits, including exchangers, geothermal taps and safe shutdown. Not: room air and atmosphere control, which is Climate Systems. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Thermal Systems",
+    "components": {
+      "Skill": {
+        "name": "Thermal Systems",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: operating and servicing known heat-transfer equipment within its rated limits, including exchangers, geothermal taps and safe shutdown. Not: room air and atmosphere control, which is Climate Systems. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 68
+      }
+    }
   },
   "Mechanics": {
-    "name": "Mechanics",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: diagnosing and repairing familiar moving mechanisms, drives and linkages without granting every fabrication process. Not: electronic components and boards, which is Electronics. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Mechanics",
+    "components": {
+      "Skill": {
+        "name": "Mechanics",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: diagnosing and repairing familiar moving mechanisms, drives and linkages without granting every fabrication process. Not: electronic components and boards, which is Electronics. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 69
+      }
+    }
   },
   "Electronics": {
-    "name": "Electronics",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: repairing and assembling compatible electronic components and boards with controlled precision, including boards, connectors, leads and small devices. Not: moving mechanical parts, which is Mechanics. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Electronics",
+    "components": {
+      "Skill": {
+        "name": "Electronics",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: repairing and assembling compatible electronic components and boards with controlled precision, including boards, connectors, leads and small devices. Not: moving mechanical parts, which is Mechanics. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 70
+      }
+    }
   },
   "Diagnostics": {
-    "name": "Diagnostics",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: isolating faults by interpreting supported device measurements and controlled comparisons. Not: sequencing the repair afterwards, which is Repair Planning. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Diagnostics",
+    "components": {
+      "Skill": {
+        "name": "Diagnostics",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: isolating faults by interpreting supported device measurements and controlled comparisons. Not: sequencing the repair afterwards, which is Repair Planning. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 71
+      }
+    }
   },
   "Inspection": {
-    "name": "Inspection",
-    "attribute": "awareness",
-    "type": "profession",
-    "description": "Covers: recognising observable defects, wear and non-conformance and stating what remains unverified. Not: laboratory property testing, which is Materials Testing. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Inspection",
+    "components": {
+      "Skill": {
+        "name": "Inspection",
+        "attribute": "awareness",
+        "type": "profession",
+        "description": "Covers: recognising observable defects, wear and non-conformance and stating what remains unverified. Not: laboratory property testing, which is Materials Testing. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 72
+      }
+    }
   },
   "Repair Planning": {
-    "name": "Repair Planning",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: sequencing supported repair work and estimating its actual parts, risks and dependencies. Not: scheduling preventive service, which is Maintenance Planning. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Repair Planning",
+    "components": {
+      "Skill": {
+        "name": "Repair Planning",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: sequencing supported repair work and estimating its actual parts, risks and dependencies. Not: scheduling preventive service, which is Maintenance Planning. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 73
+      }
+    }
   },
   "Maintenance Planning": {
-    "name": "Maintenance Planning",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: scheduling known preventive service around condition, workload and real support availability. Not: planning a specific repair, which is Repair Planning. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Maintenance Planning",
+    "components": {
+      "Skill": {
+        "name": "Maintenance Planning",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: scheduling known preventive service around condition, workload and real support availability. Not: planning a specific repair, which is Repair Planning. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 74
+      }
+    }
   },
   "Salvage": {
-    "name": "Salvage",
-    "attribute": "awareness",
-    "type": "profession",
-    "description": "Covers: assessing recoverable equipment for condition and practical reuse without granting ownership. Not: recovering raw material from waste streams, which is Reclamation. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Salvage",
+    "components": {
+      "Skill": {
+        "name": "Salvage",
+        "attribute": "awareness",
+        "type": "profession",
+        "description": "Covers: assessing recoverable equipment for condition and practical reuse without granting ownership. Not: recovering raw material from waste streams, which is Reclamation. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 75
+      }
+    }
   },
   "Reclamation": {
-    "name": "Reclamation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: recovering usable material from known waste streams through supported processing, including sorting, separation and safe handling. Not: assessing whole equipment for reuse, which is Salvage. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Reclamation",
+    "components": {
+      "Skill": {
+        "name": "Reclamation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: recovering usable material from known waste streams through supported processing, including sorting, separation and safe handling. Not: assessing whole equipment for reuse, which is Salvage. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 76
+      }
+    }
   },
   "Programming": {
-    "name": "Programming",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: writing or modifying software within actually learned languages and accessible systems. Not: configuring a repeatable process on a supported system, which is Automation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Programming",
+    "components": {
+      "Skill": {
+        "name": "Programming",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: writing or modifying software within actually learned languages and accessible systems. Not: configuring a repeatable process on a supported system, which is Automation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 77
+      }
+    }
   },
   "Data Analysis": {
-    "name": "Data Analysis",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: transforming and interpreting accessible data while preserving uncertainty and provenance. Not: keeping records and storage in order, which is Data Management. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Data Analysis",
+    "components": {
+      "Skill": {
+        "name": "Data Analysis",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: transforming and interpreting accessible data while preserving uncertainty and provenance. Not: keeping records and storage in order, which is Data Management. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 78
+      }
+    }
   },
   "Data Management": {
-    "name": "Data Management",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: maintaining records, storage and recoverable changes within systems the user can access. Not: drawing conclusions from the data, which is Data Analysis. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Data Management",
+    "components": {
+      "Skill": {
+        "name": "Data Management",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: maintaining records, storage and recoverable changes within systems the user can access. Not: drawing conclusions from the data, which is Data Analysis. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 79
+      }
+    }
   },
   "Networking": {
-    "name": "Networking",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: configuring and diagnosing supported communications networks and links, including relays, slates, routing and coverage gaps. Not: defending a system against intrusion, which is Cybersecurity. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Networking",
+    "components": {
+      "Skill": {
+        "name": "Networking",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: configuring and diagnosing supported communications networks and links, including relays, slates, routing and coverage gaps. Not: defending a system against intrusion, which is Cybersecurity. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 80
+      }
+    }
   },
   "Cybersecurity": {
-    "name": "Cybersecurity",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: assessing and defending a known digital system without universal access or automatic compromise. Not: the mathematics of ciphers and keys, which is Cryptography. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Cybersecurity",
+    "components": {
+      "Skill": {
+        "name": "Cybersecurity",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: assessing and defending a known digital system without universal access or automatic compromise. Not: the mathematics of ciphers and keys, which is Cryptography. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 81
+      }
+    }
   },
   "Cryptography": {
-    "name": "Cryptography",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: applying or analysing learned cryptographic methods without bypassing unavailable keys by assertion. Not: system-wide defence and intrusion, which is Cybersecurity. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Cryptography",
+    "components": {
+      "Skill": {
+        "name": "Cryptography",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: applying or analysing learned cryptographic methods without bypassing unavailable keys by assertion. Not: system-wide defence and intrusion, which is Cybersecurity. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 82
+      }
+    }
   },
   "Interface Design": {
-    "name": "Interface Design",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: designing an understandable control interface for actual users and supported functions, including layout, feedback, labels and error states. Not: writing the software behind it, which is Programming. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Interface Design",
+    "components": {
+      "Skill": {
+        "name": "Interface Design",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: designing an understandable control interface for actual users and supported functions, including layout, feedback, labels and error states. Not: writing the software behind it, which is Programming. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 83
+      }
+    }
   },
   "Drone Piloting": {
-    "name": "Drone Piloting",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: directing a compatible drone's movement and immediate controls through the available link. Not: assigning tasks across several units, which is Drone Coordination. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Drone Piloting",
+    "components": {
+      "Skill": {
+        "name": "Drone Piloting",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: directing a compatible drone's movement and immediate controls through the available link. Not: assigning tasks across several units, which is Drone Coordination. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 84
+      }
+    }
   },
   "Drone Coordination": {
-    "name": "Drone Coordination",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: assigning and monitoring complementary tasks across compatible units without perfect remote knowledge. Not: flying one unit by hand, which is Drone Piloting. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Drone Coordination",
+    "components": {
+      "Skill": {
+        "name": "Drone Coordination",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: assigning and monitoring complementary tasks across compatible units without perfect remote knowledge. Not: flying one unit by hand, which is Drone Piloting. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 85
+      }
+    }
   },
   "Robotics": {
-    "name": "Robotics",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: designing or repairing supported robotic mechanisms and control relationships, including actuators, sensors and control loops. Not: configuring a fixed repeatable process, which is Automation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Robotics",
+    "components": {
+      "Skill": {
+        "name": "Robotics",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: designing or repairing supported robotic mechanisms and control relationships, including actuators, sensors and control loops. Not: configuring a fixed repeatable process, which is Automation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 86
+      }
+    }
   },
   "Automation": {
-    "name": "Automation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: configuring a supported system to execute a defined repeatable process, including triggers, sequences, limits and monitoring. Not: designing the mechanism it drives, which is Robotics. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Automation",
+    "components": {
+      "Skill": {
+        "name": "Automation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: configuring a supported system to execute a defined repeatable process, including triggers, sequences, limits and monitoring. Not: designing the mechanism it drives, which is Robotics. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 87
+      }
+    }
   },
   "Augmentation": {
-    "name": "Augmentation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: calibrating or maintaining known augmentation functions within the operator's actual engineering remit. Not: fitting assistive devices to a patient, which is Prosthetics. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Augmentation",
+    "components": {
+      "Skill": {
+        "name": "Augmentation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: calibrating or maintaining known augmentation functions within the operator's actual engineering remit. Not: fitting assistive devices to a patient, which is Prosthetics. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 88
+      }
+    }
   },
   "Reservoir Handling": {
-    "name": "Reservoir Handling",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: operating a compatible Elyri reservoir and its actual support connection without creating charge or repairing a core. Not: servicing aether-based technology, which is Resonance Engineering. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Reservoir Handling",
+    "components": {
+      "Skill": {
+        "name": "Reservoir Handling",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: operating a compatible Elyri reservoir and its actual support connection without creating charge or repairing a core. Not: servicing aether-based technology, which is Resonance Engineering. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 89
+      }
+    }
   },
   "Resonance Engineering": {
-    "name": "Resonance Engineering",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: servicing known aether-based technology using the required equipment, knowledge and support. Not: operating an Elyri support reservoir, which is Reservoir Handling. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Resonance Engineering",
+    "components": {
+      "Skill": {
+        "name": "Resonance Engineering",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: servicing known aether-based technology using the required equipment, knowledge and support. Not: operating an Elyri support reservoir, which is Reservoir Handling. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 90
+      }
+    }
   },
   "First Aid": {
-    "name": "First Aid",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: recognising immediate injury needs and providing assistance within actual training and species knowledge. Not: ranking several casualties by urgency, which is Triage. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "First Aid",
+    "components": {
+      "Skill": {
+        "name": "First Aid",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: recognising immediate injury needs and providing assistance within actual training and species knowledge. Not: ranking several casualties by urgency, which is Triage. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 91
+      }
+    }
   },
   "Triage": {
-    "name": "Triage",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: prioritising immediate care needs among several casualties from available observations without diagnosing every condition. Not: identifying the underlying condition, which is Diagnosis. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Triage",
+    "components": {
+      "Skill": {
+        "name": "Triage",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: prioritising immediate care needs among several casualties from available observations without diagnosing every condition. Not: identifying the underlying condition, which is Diagnosis. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 92
+      }
+    }
   },
   "Diagnosis": {
-    "name": "Diagnosis",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: evaluating a patient's findings within the practitioner's actual clinical and species expertise. Not: performing or reading laboratory tests, which is Clinical Testing. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Diagnosis",
+    "components": {
+      "Skill": {
+        "name": "Diagnosis",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: evaluating a patient's findings within the practitioner's actual clinical and species expertise. Not: performing or reading laboratory tests, which is Clinical Testing. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 93
+      }
+    }
   },
   "Clinical Testing": {
-    "name": "Clinical Testing",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: performing or interpreting supported clinical tests within the trained role, including samples, readers, calibration and reporting. Not: forming the clinical judgement, which is Diagnosis. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Clinical Testing",
+    "components": {
+      "Skill": {
+        "name": "Clinical Testing",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: performing or interpreting supported clinical tests within the trained role, including samples, readers, calibration and reporting. Not: forming the clinical judgement, which is Diagnosis. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 94
+      }
+    }
   },
   "Nursing": {
-    "name": "Nursing",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: delivering trained procedural care and treatment support within the actual authorised role, including dressings, medication, monitoring and patient handling. Not: operative procedures, which is Surgery. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Nursing",
+    "components": {
+      "Skill": {
+        "name": "Nursing",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: delivering trained procedural care and treatment support within the actual authorised role, including dressings, medication, monitoring and patient handling. Not: operative procedures, which is Surgery. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 95
+      }
+    }
   },
   "Surgery": {
-    "name": "Surgery",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: performing a specifically trained operative procedure with appropriate facilities and species expertise. Not: ward and procedural care, which is Nursing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Surgery",
+    "components": {
+      "Skill": {
+        "name": "Surgery",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: performing a specifically trained operative procedure with appropriate facilities and species expertise. Not: ward and procedural care, which is Nursing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 96
+      }
+    }
   },
   "Pharmacology": {
-    "name": "Pharmacology",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: evaluating known therapeutic substances, doses and interactions within actual clinical knowledge. Not: general substance analysis, which is Chemistry. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Pharmacology",
+    "components": {
+      "Skill": {
+        "name": "Pharmacology",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: evaluating known therapeutic substances, doses and interactions within actual clinical knowledge. Not: general substance analysis, which is Chemistry. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 97
+      }
+    }
   },
   "Rehabilitation": {
-    "name": "Rehabilitation",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: planning and guiding supported recovery practice matched to the person's observed capabilities, including exercises, pacing, aids and progress checks. Not: fitting assistive devices, which is Prosthetics. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Rehabilitation",
+    "components": {
+      "Skill": {
+        "name": "Rehabilitation",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: planning and guiding supported recovery practice matched to the person's observed capabilities, including exercises, pacing, aids and progress checks. Not: fitting assistive devices, which is Prosthetics. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 98
+      }
+    }
   },
   "Prosthetics": {
-    "name": "Prosthetics",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: fitting and adjusting a supported prosthetic or assistive device using actual feedback and limits. Not: calibrating augmentation functions, which is Augmentation. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Prosthetics",
+    "components": {
+      "Skill": {
+        "name": "Prosthetics",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: fitting and adjusting a supported prosthetic or assistive device using actual feedback and limits. Not: calibrating augmentation functions, which is Augmentation. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 99
+      }
+    }
   },
   "Clinical Records": {
-    "name": "Clinical Records",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: maintaining accurate care histories and handoffs within actual access and privacy obligations. Not: general institutional records, which is Administration. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Clinical Records",
+    "components": {
+      "Skill": {
+        "name": "Clinical Records",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: maintaining accurate care histories and handoffs within actual access and privacy obligations. Not: general institutional records, which is Administration. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 100
+      }
+    }
   },
   "Core Stabilization": {
-    "name": "Core Stabilization",
-    "attribute": "resolve",
-    "type": "profession",
-    "description": "Covers: performing a specifically learned Elyri stabilisation procedure with compatible support and real clinical competence. Not: operating the reservoir hardware, which is Reservoir Handling. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Core Stabilization",
+    "components": {
+      "Skill": {
+        "name": "Core Stabilization",
+        "attribute": "resolve",
+        "type": "profession",
+        "description": "Covers: performing a specifically learned Elyri stabilisation procedure with compatible support and real clinical competence. Not: operating the reservoir hardware, which is Reservoir Handling. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 101
+      }
+    }
   },
   "Singing": {
-    "name": "Singing",
-    "attribute": "charisma",
-    "type": "profession",
-    "description": "Covers: performing a practiced vocal piece with the voice and range the character actually has, including breath, pitch, phrasing and stage presence. Not: playing an instrument, which is Musicianship. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Singing",
+    "components": {
+      "Skill": {
+        "name": "Singing",
+        "attribute": "charisma",
+        "type": "profession",
+        "description": "Covers: performing a practiced vocal piece with the voice and range the character actually has, including breath, pitch, phrasing and stage presence. Not: playing an instrument, which is Musicianship. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 102
+      }
+    }
   },
   "Dancing": {
-    "name": "Dancing",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: performing practiced rhythmic movement within actual anatomy and mobility, including rhythm, partnering, floor patterns and stamina. Not: tumbling and balance feats, which is Acrobatics. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Dancing",
+    "components": {
+      "Skill": {
+        "name": "Dancing",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: performing practiced rhythmic movement within actual anatomy and mobility, including rhythm, partnering, floor patterns and stamina. Not: tumbling and balance feats, which is Acrobatics. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 103
+      }
+    }
   },
   "Acting": {
-    "name": "Acting",
-    "attribute": "charisma",
-    "type": "profession",
-    "description": "Covers: portraying a role through practiced expression and timing without conferring a false identity, including voice, movement, cues and improvisation. Not: lying to deceive off stage, which is Deception. Primary Attribute: Charisma.",
-    "startingItems": []
+    "id": "Acting",
+    "components": {
+      "Skill": {
+        "name": "Acting",
+        "attribute": "charisma",
+        "type": "profession",
+        "description": "Covers: portraying a role through practiced expression and timing without conferring a false identity, including voice, movement, cues and improvisation. Not: lying to deceive off stage, which is Deception. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 104
+      }
+    }
   },
   "Drawing": {
-    "name": "Drawing",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: representing an observed or imagined subject through controlled drawn marks, including line, proportion, shading and quick studies. Not: pigment and surface work, which is Painting. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Drawing",
+    "components": {
+      "Skill": {
+        "name": "Drawing",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: representing an observed or imagined subject through controlled drawn marks, including line, proportion, shading and quick studies. Not: pigment and surface work, which is Painting. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 105
+      }
+    }
   },
   "Painting": {
-    "name": "Painting",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: building a visual work through practiced pigment or equivalent surface application, including colour mixing, layering, brushwork and finish. Not: line and mark work, which is Drawing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Painting",
+    "components": {
+      "Skill": {
+        "name": "Painting",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: building a visual work through practiced pigment or equivalent surface application, including colour mixing, layering, brushwork and finish. Not: line and mark work, which is Drawing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 106
+      }
+    }
   },
   "Musicianship": {
-    "name": "Musicianship",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: performing on an actually learned instrument without mastery of every instrument family, including technique, tuning, sight-reading and ensemble play. Not: writing the music, which is Composition. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Musicianship",
+    "components": {
+      "Skill": {
+        "name": "Musicianship",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: performing on an actually learned instrument without mastery of every instrument family, including technique, tuning, sight-reading and ensemble play. Not: writing the music, which is Composition. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 107
+      }
+    }
   },
   "Composition": {
-    "name": "Composition",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: developing a coherent musical work within learned forms and notation or recording methods, including melody, harmony, arrangement and structure. Not: performing it, which is Musicianship. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Composition",
+    "components": {
+      "Skill": {
+        "name": "Composition",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: developing a coherent musical work within learned forms and notation or recording methods, including melody, harmony, arrangement and structure. Not: performing it, which is Musicianship. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 108
+      }
+    }
   },
   "Sculpture": {
-    "name": "Sculpture",
-    "attribute": "agility",
-    "type": "profession",
-    "description": "Covers: shaping a visual form in a practiced material with suitable tools, including carving, modelling, casting and surface finish in stone, clay, metal or composite. Not: forming glass, which is Glassworking. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Sculpture",
+    "components": {
+      "Skill": {
+        "name": "Sculpture",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Covers: shaping a visual form in a practiced material with suitable tools, including carving, modelling, casting and surface finish in stone, clay, metal or composite. Not: forming glass, which is Glassworking. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 109
+      }
+    }
   },
   "Writing": {
-    "name": "Writing",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: constructing coherent written expression in an actually learned language and genre, including reports, letters, fiction, lyrics and clear instructions. Not: rendering meaning between languages, which is Translation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Writing",
+    "components": {
+      "Skill": {
+        "name": "Writing",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: constructing coherent written expression in an actually learned language and genre, including reports, letters, fiction, lyrics and clear instructions. Not: rendering meaning between languages, which is Translation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 110
+      }
+    }
   },
   "Photography": {
-    "name": "Photography",
-    "attribute": "awareness",
-    "type": "profession",
-    "description": "Covers: composing and capturing images with an available camera and observable light, including framing, exposure, focus and timing. Not: drawing the subject by hand, which is Drawing. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Photography",
+    "components": {
+      "Skill": {
+        "name": "Photography",
+        "attribute": "awareness",
+        "type": "profession",
+        "description": "Covers: composing and capturing images with an available camera and observable light, including framing, exposure, focus and timing. Not: drawing the subject by hand, which is Drawing. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 111
+      }
+    }
   },
   "Sound Design": {
-    "name": "Sound Design",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: constructing or modifying recorded sound through familiar production methods, including recording, mixing, effects and playback formats. Not: composing the music, which is Composition. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Sound Design",
+    "components": {
+      "Skill": {
+        "name": "Sound Design",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: constructing or modifying recorded sound through familiar production methods, including recording, mixing, effects and playback formats. Not: composing the music, which is Composition. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 112
+      }
+    }
   },
   "Fashion Design": {
-    "name": "Fashion Design",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: developing garment designs appropriate to actual materials, anatomy and intended use, including silhouette, pattern, fabric choice and fit trials. Not: cutting and fitting the garment, which is Tailoring. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Fashion Design",
+    "components": {
+      "Skill": {
+        "name": "Fashion Design",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: developing garment designs appropriate to actual materials, anatomy and intended use, including silhouette, pattern, fabric choice and fit trials. Not: cutting and fitting the garment, which is Tailoring. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 113
+      }
+    }
   },
   "Research": {
-    "name": "Research",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: evaluating a question through available sources and defensible methods, including finding, weighing and citing what the sources support. Not: examining an incident's physical clues, which is Investigation. Primary Attribute: Intellect.",
-    "startingItems": []
-  },
-  "Investigation": {
-    "name": "Investigation",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: examining an incident's clues and contradictions without treating inference as proof, including scene examination, timelines and testing alibis. Not: questioning a witness, which is Interviewing. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Research",
+    "components": {
+      "Skill": {
+        "name": "Research",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: evaluating a question through available sources and defensible methods, including finding, weighing and citing what the sources support. Not: examining an incident's physical clues, which is Investigation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 114
+      }
+    }
   },
   "History": {
-    "name": "History",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: recalling and interpreting studied historical material without resolving protected mysteries, including events, institutions, precedents and their sources. Not: interpreting a jurisdiction's rules, which is Law. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "History",
+    "components": {
+      "Skill": {
+        "name": "History",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: recalling and interpreting studied historical material without resolving protected mysteries, including events, institutions, precedents and their sources. Not: interpreting a jurisdiction's rules, which is Law. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 115
+      }
+    }
   },
   "Law": {
-    "name": "Law",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: interpreting rules of an actually studied jurisdiction without granting legal office, including statutes, procedure, rights and how a case is argued. Not: drafting the agreement itself, which is Contracting. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Law",
+    "components": {
+      "Skill": {
+        "name": "Law",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: interpreting rules of an actually studied jurisdiction without granting legal office, including statutes, procedure, rights and how a case is argued. Not: drafting the agreement itself, which is Contracting. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 116
+      }
+    }
   },
   "Ecology": {
-    "name": "Ecology",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: explaining observed relationships within known ecosystems without inventing species or habitats. Not: the workings of a specified organism, which is Biology. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Ecology",
+    "components": {
+      "Skill": {
+        "name": "Ecology",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: explaining observed relationships within known ecosystems without inventing species or habitats. Not: the workings of a specified organism, which is Biology. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 117
+      }
+    }
   },
   "Biology": {
-    "name": "Biology",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: applying learned knowledge of specified organisms without universal clinical qualification, including anatomy, physiology and species-specific needs. Not: ecosystem relationships, which is Ecology. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Biology",
+    "components": {
+      "Skill": {
+        "name": "Biology",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: applying learned knowledge of specified organisms without universal clinical qualification, including anatomy, physiology and species-specific needs. Not: ecosystem relationships, which is Ecology. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 118
+      }
+    }
   },
   "Chemistry": {
-    "name": "Chemistry",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: analysing familiar substances and processes with suitable tests and equipment, including reactions, purity, hazards and identification. Not: therapeutic substances in patients, which is Pharmacology. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Chemistry",
+    "components": {
+      "Skill": {
+        "name": "Chemistry",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: analysing familiar substances and processes with suitable tests and equipment, including reactions, purity, hazards and identification. Not: therapeutic substances in patients, which is Pharmacology. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 119
+      }
+    }
   },
   "Geology": {
-    "name": "Geology",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: interpreting accessible mineral and landform evidence without inventing deposits or map placement. Not: measuring positions and dimensions, which is Surveying. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Geology",
+    "components": {
+      "Skill": {
+        "name": "Geology",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: interpreting accessible mineral and landform evidence without inventing deposits or map placement. Not: measuring positions and dimensions, which is Surveying. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 120
+      }
+    }
   },
   "Mathematics": {
-    "name": "Mathematics",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: modelling and solving problems within the character's learned mathematical methods, including calculation, estimation, geometry and probability. Not: interpreting a dataset's provenance, which is Data Analysis. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Mathematics",
+    "components": {
+      "Skill": {
+        "name": "Mathematics",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: modelling and solving problems within the character's learned mathematical methods, including calculation, estimation, geometry and probability. Not: interpreting a dataset's provenance, which is Data Analysis. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 121
+      }
+    }
   },
   "Translation": {
-    "name": "Translation",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: rendering meaning between actually learned languages while preserving ambiguity, including idiom, register, tone and technical vocabulary. Not: composing original text, which is Writing. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Translation",
+    "components": {
+      "Skill": {
+        "name": "Translation",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: rendering meaning between actually learned languages while preserving ambiguity, including idiom, register, tone and technical vocabulary. Not: composing original text, which is Writing. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 122
+      }
+    }
   },
   "Archiving": {
-    "name": "Archiving",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: organising and retrieving accessible source material with its provenance intact, including cataloguing, indexing, storage and retrieval. Not: evaluating a question from sources, which is Research. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Archiving",
+    "components": {
+      "Skill": {
+        "name": "Archiving",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: organising and retrieving accessible source material with its provenance intact, including cataloguing, indexing, storage and retrieval. Not: evaluating a question from sources, which is Research. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 123
+      }
+    }
   },
   "Appraisal": {
-    "name": "Appraisal",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: estimating an object's likely quality and value from supported evidence and market familiarity, including authenticity, condition, maker marks and demand. Not: negotiating the price, which is Bargaining. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Appraisal",
+    "components": {
+      "Skill": {
+        "name": "Appraisal",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: estimating an object's likely quality and value from supported evidence and market familiarity, including authenticity, condition, maker marks and demand. Not: negotiating the price, which is Bargaining. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 124
+      }
+    }
   },
   "Administration": {
-    "name": "Administration",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: organising schedules, procedures and paperwork within actual institutional authority, including rosters, filing, permits and meeting records. Not: reconciling money, which is Accounting. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Administration",
+    "components": {
+      "Skill": {
+        "name": "Administration",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: organising schedules, procedures and paperwork within actual institutional authority, including rosters, filing, permits and meeting records. Not: reconciling money, which is Accounting. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 125
+      }
+    }
   },
   "Accounting": {
-    "name": "Accounting",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: reconciling financial records and obligations against available evidence, including ledgers, invoices, wages and reconciliations. Not: arranging purchases, which is Procurement. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Accounting",
+    "components": {
+      "Skill": {
+        "name": "Accounting",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: reconciling financial records and obligations against available evidence, including ledgers, invoices, wages and reconciliations. Not: arranging purchases, which is Procurement. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 126
+      }
+    }
   },
   "Logistics": {
-    "name": "Logistics",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: planning the movement of real supplies and people through available services, including routes, carriers, timing and storage. Not: planning what to pack for a journey, which is Provisioning. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Logistics",
+    "components": {
+      "Skill": {
+        "name": "Logistics",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: planning the movement of real supplies and people through available services, including routes, carriers, timing and storage. Not: planning what to pack for a journey, which is Provisioning. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 127
+      }
+    }
   },
   "Procurement": {
-    "name": "Procurement",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: arranging suitable purchases or requisitions within an actual budget and mandate, including specifications, quotes, suppliers and delivery terms. Not: haggling the price face to face, which is Bargaining. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Procurement",
+    "components": {
+      "Skill": {
+        "name": "Procurement",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: arranging suitable purchases or requisitions within an actual budget and mandate, including specifications, quotes, suppliers and delivery terms. Not: haggling the price face to face, which is Bargaining. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 128
+      }
+    }
   },
   "Merchandising": {
-    "name": "Merchandising",
-    "attribute": "awareness",
-    "type": "profession",
-    "description": "Covers: arranging stock and presentation around observed demand without guaranteeing sales, including displays, price tags, stock rotation and promotion. Not: judging an object's value, which is Appraisal. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Merchandising",
+    "components": {
+      "Skill": {
+        "name": "Merchandising",
+        "attribute": "awareness",
+        "type": "profession",
+        "description": "Covers: arranging stock and presentation around observed demand without guaranteeing sales, including displays, price tags, stock rotation and promotion. Not: judging an object's value, which is Appraisal. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 129
+      }
+    }
   },
   "Event Planning": {
-    "name": "Event Planning",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: coordinating a gathering's real space, service and timing requirements, including venues, catering, schedules and contingencies. Not: receiving the guests on the day, which is Hospitality. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Event Planning",
+    "components": {
+      "Skill": {
+        "name": "Event Planning",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: coordinating a gathering's real space, service and timing requirements, including venues, catering, schedules and contingencies. Not: receiving the guests on the day, which is Hospitality. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 130
+      }
+    }
   },
   "Dispatch": {
-    "name": "Dispatch",
-    "attribute": "presence",
-    "type": "utility",
-    "description": "Covers: issuing clear operational assignments through an actual communication and authority structure. Not: transmitting messages by a signal system, which is Signaling. Primary Attribute: Presence.",
-    "startingItems": []
+    "id": "Dispatch",
+    "components": {
+      "Skill": {
+        "name": "Dispatch",
+        "attribute": "presence",
+        "type": "utility",
+        "description": "Covers: issuing clear operational assignments through an actual communication and authority structure. Not: transmitting messages by a signal system, which is Signaling. Primary Attribute: Presence.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 131
+      }
+    }
   },
   "Contracting": {
-    "name": "Contracting",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: drafting and reconciling an agreement's obligations within actual legal knowledge without compelling acceptance. Not: interpreting the law itself, which is Law. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Contracting",
+    "components": {
+      "Skill": {
+        "name": "Contracting",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: drafting and reconciling an agreement's obligations within actual legal knowledge without compelling acceptance. Not: interpreting the law itself, which is Law. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 132
+      }
+    }
   },
   "Driving": {
-    "name": "Driving",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: controlling a learned class of ground vehicle in traffic, terrain and weather without granting ownership or access. Not: atmospheric aircraft, which is Piloting. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Driving",
+    "components": {
+      "Skill": {
+        "name": "Driving",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: controlling a learned class of ground vehicle in traffic, terrain and weather without granting ownership or access. Not: atmospheric aircraft, which is Piloting. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 133
+      }
+    }
   },
   "Piloting": {
-    "name": "Piloting",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: controlling a learned class of atmospheric aircraft within its actual performance envelope, including takeoff, navigation aids, weather and landing. Not: spacecraft, which is Spaceflight. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Piloting",
+    "components": {
+      "Skill": {
+        "name": "Piloting",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: controlling a learned class of atmospheric aircraft within its actual performance envelope, including takeoff, navigation aids, weather and landing. Not: spacecraft, which is Spaceflight. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 134
+      }
+    }
   },
   "Boating": {
-    "name": "Boating",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: controlling a learned class of watercraft using actual conditions and equipment, including handling, mooring, currents and load. Not: moving the body through water, which is Swimming. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Boating",
+    "components": {
+      "Skill": {
+        "name": "Boating",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: controlling a learned class of watercraft using actual conditions and equipment, including handling, mooring, currents and load. Not: moving the body through water, which is Swimming. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 135
+      }
+    }
   },
   "Spaceflight": {
-    "name": "Spaceflight",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: operating a learned spacecraft class where a supported scenario supplies the vessel and setting, including docking, manoeuvres and system checks. Not: atmospheric aircraft, which is Piloting. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Spaceflight",
+    "components": {
+      "Skill": {
+        "name": "Spaceflight",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: operating a learned spacecraft class where a supported scenario supplies the vessel and setting, including docking, manoeuvres and system checks. Not: atmospheric aircraft, which is Piloting. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 136
+      }
+    }
   },
   "Rigging": {
-    "name": "Rigging",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: securing and balancing a load through appropriate attachment arrangements, knots and anchors. Not: the physical moving of cargo, which is Freight Handling. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Rigging",
+    "components": {
+      "Skill": {
+        "name": "Rigging",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: securing and balancing a load through appropriate attachment arrangements, knots and anchors. Not: the physical moving of cargo, which is Freight Handling. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 137
+      }
+    }
   },
   "Freight Handling": {
-    "name": "Freight Handling",
-    "attribute": "strength",
-    "type": "utility",
-    "description": "Covers: moving and transferring cargo within actual bodily and equipment capacity, including loading, stacking, transfer and safe lifts. Not: securing and balancing it, which is Rigging. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Freight Handling",
+    "components": {
+      "Skill": {
+        "name": "Freight Handling",
+        "attribute": "strength",
+        "type": "utility",
+        "description": "Covers: moving and transferring cargo within actual bodily and equipment capacity, including loading, stacking, transfer and safe lifts. Not: securing and balancing it, which is Rigging. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 138
+      }
+    }
   },
   "Provisioning": {
-    "name": "Provisioning",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: planning compatible travel supplies against actual needs, duration and uncertainty, including food, water, fuel, spares and rationing. Not: moving the supplies, which is Logistics. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Provisioning",
+    "components": {
+      "Skill": {
+        "name": "Provisioning",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: planning compatible travel supplies against actual needs, duration and uncertainty, including food, water, fuel, spares and rationing. Not: moving the supplies, which is Logistics. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 139
+      }
+    }
   },
   "Signaling": {
-    "name": "Signaling",
-    "attribute": "presence",
-    "type": "utility",
-    "description": "Covers: transmitting clear practical messages through an available learned signal system, including lights, flags, codes and relay protocols. Not: issuing operational orders, which is Dispatch. Primary Attribute: Presence.",
-    "startingItems": []
+    "id": "Signaling",
+    "components": {
+      "Skill": {
+        "name": "Signaling",
+        "attribute": "presence",
+        "type": "utility",
+        "description": "Covers: transmitting clear practical messages through an available learned signal system, including lights, flags, codes and relay protocols. Not: issuing operational orders, which is Dispatch. Primary Attribute: Presence.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 140
+      }
+    }
   },
   "Surveying": {
-    "name": "Surveying",
-    "attribute": "intellect",
-    "type": "profession",
-    "description": "Covers: measuring positions and dimensions with available instruments without authoring new canon geography. Not: recording terrain conditions, which is Field Survey. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Surveying",
+    "components": {
+      "Skill": {
+        "name": "Surveying",
+        "attribute": "intellect",
+        "type": "profession",
+        "description": "Covers: measuring positions and dimensions with available instruments without authoring new canon geography. Not: recording terrain conditions, which is Field Survey. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 141
+      }
+    }
   },
   "Route Coordination": {
-    "name": "Route Coordination",
-    "attribute": "intellect",
-    "type": "utility",
-    "description": "Covers: arranging multiple travel legs and handoffs using known transport availability, including timetables, connections, bookings and delays. Not: finding the way once travelling, which is Navigation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Route Coordination",
+    "components": {
+      "Skill": {
+        "name": "Route Coordination",
+        "attribute": "intellect",
+        "type": "utility",
+        "description": "Covers: arranging multiple travel legs and handoffs using known transport availability, including timetables, connections, bookings and delays. Not: finding the way once travelling, which is Navigation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 142
+      }
+    }
   },
   "Striking": {
-    "name": "Striking",
-    "attribute": "strength",
-    "type": "combat",
-    "description": "Covers: trained unarmed blows: punches, kicks, elbows and knees with controlled force within actual biology, including guard, footwork and target selection. Not: holds and leverage, which is Grappling. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Striking",
+    "components": {
+      "Skill": {
+        "name": "Striking",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Covers: trained unarmed blows: punches, kicks, elbows and knees with controlled force within actual biology, including guard, footwork and target selection. Not: holds and leverage, which is Grappling. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 143
+      }
+    }
   },
   "Grappling": {
-    "name": "Grappling",
-    "attribute": "strength",
-    "type": "combat",
-    "description": "Covers: controlling an opponent through holds, throws and leverage subject to their actual resistance, including takedowns, pins, joint control and escapes from holds. Not: blows, which is Striking. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Grappling",
+    "components": {
+      "Skill": {
+        "name": "Grappling",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Covers: controlling an opponent through holds, throws and leverage subject to their actual resistance, including takedowns, pins, joint control and escapes from holds. Not: blows, which is Striking. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 144
+      }
+    }
   },
   "Swordsmanship": {
-    "name": "Swordsmanship",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: an actually trained sword class through its supported offensive and defensive movements, including Wayline and Veltrax styles once learned. Not: short blades, which is Knife Fighting. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Swordsmanship",
+    "components": {
+      "Skill": {
+        "name": "Swordsmanship",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: an actually trained sword class through its supported offensive and defensive movements, including Wayline and Veltrax styles once learned. Not: short blades, which is Knife Fighting. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 145
+      }
+    }
   },
   "Staff Fighting": {
-    "name": "Staff Fighting",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: an actually trained staff or pole weapon within its reach and mechanics, including strikes, sweeps, blocks and thrusts at reach. Not: hammers, batons and other impact weapons, which is Blunt Weapons. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Staff Fighting",
+    "components": {
+      "Skill": {
+        "name": "Staff Fighting",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: an actually trained staff or pole weapon within its reach and mechanics, including strikes, sweeps, blocks and thrusts at reach. Not: hammers, batons and other impact weapons, which is Blunt Weapons. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 146
+      }
+    }
   },
   "Blunt Weapons": {
-    "name": "Blunt Weapons",
-    "attribute": "strength",
-    "type": "combat",
-    "description": "Covers: a trained impact-weapon class such as hammers, batons and mallets, without ignoring armour or material limits. Not: pole weapons, which is Staff Fighting. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Blunt Weapons",
+    "components": {
+      "Skill": {
+        "name": "Blunt Weapons",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Covers: a trained impact-weapon class such as hammers, batons and mallets, without ignoring armour or material limits. Not: pole weapons, which is Staff Fighting. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 147
+      }
+    }
   },
   "Knife Fighting": {
-    "name": "Knife Fighting",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: a trained short-blade class within its actual reach and risks, including grip, guard, close-quarters cuts and thrusts, and retention under pressure. Not: throwing the blade, which is Throwing. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Knife Fighting",
+    "components": {
+      "Skill": {
+        "name": "Knife Fighting",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: a trained short-blade class within its actual reach and risks, including grip, guard, close-quarters cuts and thrusts, and retention under pressure. Not: throwing the blade, which is Throwing. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 148
+      }
+    }
   },
   "Firearms": {
-    "name": "Firearms",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: aiming and operating an actually learned firearm class with real ammunition and handling limits, including stance, aim, reload and malfunction handling. Not: bows and tension-launchers, which is Archery. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Firearms",
+    "components": {
+      "Skill": {
+        "name": "Firearms",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: aiming and operating an actually learned firearm class with real ammunition and handling limits, including stance, aim, reload and malfunction handling. Not: bows and tension-launchers, which is Archery. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 149
+      }
+    }
   },
   "Throwing": {
-    "name": "Throwing",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: placing a thrown object along a physically plausible trajectory within actual capacity, including knives, weighted tools and improvised objects. Not: launching from a bow, which is Archery. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Throwing",
+    "components": {
+      "Skill": {
+        "name": "Throwing",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: placing a thrown object along a physically plausible trajectory within actual capacity, including knives, weighted tools and improvised objects. Not: launching from a bow, which is Archery. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 150
+      }
+    }
   },
   "Archery": {
-    "name": "Archery",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: operating a trained bow or analogous tension-launcher where the story supplies one, including draw, anchor, release and arrow selection. Not: firearms, which is Firearms. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Archery",
+    "components": {
+      "Skill": {
+        "name": "Archery",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: operating a trained bow or analogous tension-launcher where the story supplies one, including draw, anchor, release and arrow selection. Not: firearms, which is Firearms. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 151
+      }
+    }
   },
   "Assisted Gloves": {
-    "name": "Assisted Gloves",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: timing and controlling the actual assistance of equipped gloves within their response and energy limits, including activation timing, force scaling and charge management. Not: unaided blows, which is Striking. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Assisted Gloves",
+    "components": {
+      "Skill": {
+        "name": "Assisted Gloves",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: timing and controlling the actual assistance of equipped gloves within their response and energy limits, including activation timing, force scaling and charge management. Not: unaided blows, which is Striking. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 152
+      }
+    }
   },
   "Blocking": {
-    "name": "Blocking",
-    "attribute": "strength",
-    "type": "combat",
-    "description": "Covers: meeting or redirecting a threat with a suitable body position or real protective object, including guards, parries, shields and improvised cover. Not: moving out of its path, which is Dodging. Primary Attribute: Strength.",
-    "startingItems": []
+    "id": "Blocking",
+    "components": {
+      "Skill": {
+        "name": "Blocking",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Covers: meeting or redirecting a threat with a suitable body position or real protective object, including guards, parries, shields and improvised cover. Not: moving out of its path, which is Dodging. Primary Attribute: Strength.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 153
+      }
+    }
   },
   "Escorting": {
-    "name": "Escorting",
-    "attribute": "awareness",
-    "type": "combat",
-    "description": "Covers: positioning with another person to manage their exposure to observed threats, cover and exits. Not: coordinating a group's agreed actions, which is Command. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Escorting",
+    "components": {
+      "Skill": {
+        "name": "Escorting",
+        "attribute": "awareness",
+        "type": "combat",
+        "description": "Covers: positioning with another person to manage their exposure to observed threats, cover and exits. Not: coordinating a group's agreed actions, which is Command. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 154
+      }
+    }
   },
   "Tactics": {
-    "name": "Tactics",
-    "attribute": "intellect",
-    "type": "combat",
-    "description": "Covers: evaluating immediate conflict options using available information and actual participant capabilities, including positioning, timing, cover and when to disengage. Not: issuing the orders, which is Command. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Tactics",
+    "components": {
+      "Skill": {
+        "name": "Tactics",
+        "attribute": "intellect",
+        "type": "combat",
+        "description": "Covers: evaluating immediate conflict options using available information and actual participant capabilities, including positioning, timing, cover and when to disengage. Not: issuing the orders, which is Command. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 155
+      }
+    }
   },
   "Command": {
-    "name": "Command",
-    "attribute": "presence",
-    "type": "combat",
-    "description": "Covers: coordinating an actual group's agreed tactical actions without guaranteeing compliance, including orders, signals, formation and regrouping. Not: inspiring people to join, which is Leadership. Primary Attribute: Presence.",
-    "startingItems": []
+    "id": "Command",
+    "components": {
+      "Skill": {
+        "name": "Command",
+        "attribute": "presence",
+        "type": "combat",
+        "description": "Covers: coordinating an actual group's agreed tactical actions without guaranteeing compliance, including orders, signals, formation and regrouping. Not: inspiring people to join, which is Leadership. Primary Attribute: Presence.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 156
+      }
+    }
   },
   "Restraint Escape": {
-    "name": "Restraint Escape",
-    "attribute": "agility",
-    "type": "combat",
-    "description": "Covers: working free of a supported physical restraint within actual anatomy and material limits, including cuffs, bindings, holds and confined spaces. Not: hiding objects on the body, which is Sleight of Hand. Primary Attribute: Agility.",
-    "startingItems": []
-  },
-  "Starian Flight": {
-    "name": "Starian Flight",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: refining a Starian's innate aerial movement, such as speed, turns, landings and load, without unlocking or removing baseline flight. Not: ground acrobatics, which is Acrobatics. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Restraint Escape",
+    "components": {
+      "Skill": {
+        "name": "Restraint Escape",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Covers: working free of a supported physical restraint within actual anatomy and material limits, including cuffs, bindings, holds and confined spaces. Not: hiding objects on the body, which is Sleight of Hand. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 157
+      }
+    }
   },
   "Affinity Control": {
-    "name": "Affinity Control",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: refining the character's one established personal affinity expression without acquiring unrelated affinities. Not: learned external workings, which is Channeling. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Affinity Control",
+    "components": {
+      "Skill": {
+        "name": "Affinity Control",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: refining the character's one established personal affinity expression without acquiring unrelated affinities. Not: learned external workings, which is Channeling. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 158
+      }
+    }
   },
   "Listening": {
-    "name": "Listening",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: directing attention to audible information within the body's actual hearing and noise limits, including voices through walls, footsteps and machinery notes. Not: scent, which is Scenting. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Listening",
+    "components": {
+      "Skill": {
+        "name": "Listening",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: directing attention to audible information within the body's actual hearing and noise limits, including voices through walls, footsteps and machinery notes. Not: scent, which is Scenting. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 159
+      }
+    }
   },
   "Scenting": {
-    "name": "Scenting",
-    "attribute": "awareness",
-    "type": "utility",
-    "description": "Covers: differentiating accessible scent information within the body's actual olfactory capability, including tracks, smoke, chemicals and individual signatures. Not: sound, which is Listening. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Scenting",
+    "components": {
+      "Skill": {
+        "name": "Scenting",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: differentiating accessible scent information within the body's actual olfactory capability, including tracks, smoke, chemicals and individual signatures. Not: sound, which is Listening. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 160
+      }
+    }
   },
   "Fine Handling": {
-    "name": "Fine Handling",
-    "attribute": "agility",
-    "type": "utility",
-    "description": "Covers: coordinating delicate visible manual work without replacing a trade's specialised knowledge, including small parts, threads, seals and delicate instruments. Not: concealed manipulation, which is Sleight of Hand. Primary Attribute: Agility.",
-    "startingItems": []
+    "id": "Fine Handling",
+    "components": {
+      "Skill": {
+        "name": "Fine Handling",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: coordinating delicate visible manual work without replacing a trade's specialised knowledge, including small parts, threads, seals and delicate instruments. Not: concealed manipulation, which is Sleight of Hand. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 161
+      }
+    }
   },
   "Reshaping": {
-    "name": "Reshaping",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: controlling an Olyth's bounded compression and shape within mass, core-pattern and fatigue limits, including compression, extension and sustained holds. Not: Elyri embodied practice, which is Embodiment. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Reshaping",
+    "components": {
+      "Skill": {
+        "name": "Reshaping",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: controlling an Olyth's bounded compression and shape within mass, core-pattern and fatigue limits, including compression, extension and sustained holds. Not: Elyri embodied practice, which is Embodiment. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 162
+      }
+    }
   },
   "Embodiment": {
-    "name": "Embodiment",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: controlling an Elyri's specifically established embodied practices within their own core and field limits. Not: learned traditional magic, which is Channeling. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Embodiment",
+    "components": {
+      "Skill": {
+        "name": "Embodiment",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: controlling an Elyri's specifically established embodied practices within their own core and field limits. Not: learned traditional magic, which is Channeling. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 163
+      }
+    }
   },
   "Field Perception": {
-    "name": "Field Perception",
-    "attribute": "awareness",
-    "type": "magic",
-    "description": "Covers: sensing and comparing ambient magical conditions through actual sustained training, including density, disturbance and residue of workings. Not: a learned detection working, which is Arcane Detection. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Field Perception",
+    "components": {
+      "Skill": {
+        "name": "Field Perception",
+        "attribute": "awareness",
+        "type": "magic",
+        "description": "Covers: sensing and comparing ambient magical conditions through actual sustained training, including density, disturbance and residue of workings. Not: a learned detection working, which is Arcane Detection. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 164
+      }
+    }
   },
   "Channeling": {
-    "name": "Channeling",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: shaping an already learned external working while paying its real Vitality cost, including its shape, duration, intensity and safe release. Not: preparing a working in a medium, which is Inscription. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Channeling",
+    "components": {
+      "Skill": {
+        "name": "Channeling",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: shaping an already learned external working while paying its real Vitality cost, including its shape, duration, intensity and safe release. Not: preparing a working in a medium, which is Inscription. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 165
+      }
+    }
   },
   "Inscription": {
-    "name": "Inscription",
-    "attribute": "intellect",
-    "type": "magic",
-    "description": "Covers: preparing a known working in compatible media while paying the making cost, including media choice, marking, stabilising and decay planning. Not: activating a prepared working, which is Invocation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Inscription",
+    "components": {
+      "Skill": {
+        "name": "Inscription",
+        "attribute": "intellect",
+        "type": "magic",
+        "description": "Covers: preparing a known working in compatible media while paying the making cost, including media choice, marking, stabilising and decay planning. Not: activating a prepared working, which is Invocation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 166
+      }
+    }
   },
   "Invocation": {
-    "name": "Invocation",
-    "attribute": "intellect",
-    "type": "magic",
-    "description": "Covers: recognising and activating a compatible prepared working without gaining its construction knowledge, including reading its marks, triggering it and judging remaining use. Not: making the working, which is Inscription. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Invocation",
+    "components": {
+      "Skill": {
+        "name": "Invocation",
+        "attribute": "intellect",
+        "type": "magic",
+        "description": "Covers: recognising and activating a compatible prepared working without gaining its construction knowledge, including reading its marks, triggering it and judging remaining use. Not: making the working, which is Inscription. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 167
+      }
+    }
   },
   "Arcane Inspection": {
-    "name": "Arcane Inspection",
-    "attribute": "awareness",
-    "type": "magic",
-    "description": "Covers: recognising observable decay or disruption in a working within learned competence, including fading marks, disruption and remaining life. Not: renewing it, which is Arcane Upkeep. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Arcane Inspection",
+    "components": {
+      "Skill": {
+        "name": "Arcane Inspection",
+        "attribute": "awareness",
+        "type": "magic",
+        "description": "Covers: recognising observable decay or disruption in a working within learned competence, including fading marks, disruption and remaining life. Not: renewing it, which is Arcane Upkeep. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 168
+      }
+    }
   },
   "Arcane Upkeep": {
-    "name": "Arcane Upkeep",
-    "attribute": "intellect",
-    "type": "magic",
-    "description": "Covers: renewing an already learned working using its actual materials and Vitality requirements, including renewal timing, media replacement and stabilising. Not: judging its condition, which is Arcane Inspection. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Arcane Upkeep",
+    "components": {
+      "Skill": {
+        "name": "Arcane Upkeep",
+        "attribute": "intellect",
+        "type": "magic",
+        "description": "Covers: renewing an already learned working using its actual materials and Vitality requirements, including renewal timing, media replacement and stabilising. Not: judging its condition, which is Arcane Inspection. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 169
+      }
+    }
   },
   "Lightcraft": {
-    "name": "Lightcraft",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: controlling learned external illumination or signal workings without acquiring them from the skill label. Not: heat and cold workings, which is Thermal Magic. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Lightcraft",
+    "components": {
+      "Skill": {
+        "name": "Lightcraft",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: controlling learned external illumination or signal workings without acquiring them from the skill label. Not: heat and cold workings, which is Thermal Magic. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 170
+      }
+    }
   },
   "Thermal Magic": {
-    "name": "Thermal Magic",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: controlling learned thermal workings within actual field, material and Vitality limits, including heating, cooling, containment and safe release. Not: directed force, which is Forcecraft. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Thermal Magic",
+    "components": {
+      "Skill": {
+        "name": "Thermal Magic",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: controlling learned thermal workings within actual field, material and Vitality limits, including heating, cooling, containment and safe release. Not: directed force, which is Forcecraft. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 171
+      }
+    }
   },
   "Forcecraft": {
-    "name": "Forcecraft",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: controlling learned directed-force workings without overriding their actual target and load limits, including push, hold, deflect and controlled release. Not: protective workings, which is Warding. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Forcecraft",
+    "components": {
+      "Skill": {
+        "name": "Forcecraft",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: controlling learned directed-force workings without overriding their actual target and load limits, including push, hold, deflect and controlled release. Not: protective workings, which is Warding. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 172
+      }
+    }
   },
   "Warding": {
-    "name": "Warding",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: controlling a learned protective working without granting universal protection, including scope, duration, placement and renewal of the ward. Not: containment of a target, which is Binding. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Warding",
+    "components": {
+      "Skill": {
+        "name": "Warding",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: controlling a learned protective working without granting universal protection, including scope, duration, placement and renewal of the ward. Not: containment of a target, which is Binding. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 173
+      }
+    }
   },
   "Binding": {
-    "name": "Binding",
-    "attribute": "resolve",
-    "type": "magic",
-    "description": "Covers: controlling a learned containment working subject to its target, escape and preparation limits, including anchoring, holding, tightening and safe release. Not: protective barriers, which is Warding. Primary Attribute: Resolve.",
-    "startingItems": []
+    "id": "Binding",
+    "components": {
+      "Skill": {
+        "name": "Binding",
+        "attribute": "resolve",
+        "type": "magic",
+        "description": "Covers: controlling a learned containment working subject to its target, escape and preparation limits, including anchoring, holding, tightening and safe release. Not: protective barriers, which is Warding. Primary Attribute: Resolve.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 174
+      }
+    }
   },
   "Arcane Detection": {
-    "name": "Arcane Detection",
-    "attribute": "awareness",
-    "type": "magic",
-    "description": "Covers: using a learned detection working within its actual sensing scope, including range, sensitivity and what the working can and cannot reveal. Not: untrained ambient sensing, which is Field Perception. Primary Attribute: Awareness.",
-    "startingItems": []
+    "id": "Arcane Detection",
+    "components": {
+      "Skill": {
+        "name": "Arcane Detection",
+        "attribute": "awareness",
+        "type": "magic",
+        "description": "Covers: using a learned detection working within its actual sensing scope, including range, sensitivity and what the working can and cannot reveal. Not: untrained ambient sensing, which is Field Perception. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 175
+      }
+    }
   },
   "Arcane Preservation": {
-    "name": "Arcane Preservation",
-    "attribute": "intellect",
-    "type": "magic",
-    "description": "Covers: applying a learned preservation working to compatible materials without granting indefinite storage. Not: non-magical storage methods, which is Food Preservation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Arcane Preservation",
+    "components": {
+      "Skill": {
+        "name": "Arcane Preservation",
+        "attribute": "intellect",
+        "type": "magic",
+        "description": "Covers: applying a learned preservation working to compatible materials without granting indefinite storage. Not: non-magical storage methods, which is Food Preservation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 176
+      }
+    }
   },
   "Arcane Healing": {
-    "name": "Arcane Healing",
-    "attribute": "intellect",
-    "type": "magic",
-    "description": "Covers: performing a learned healing working within species knowledge and actual medical limits without reversing death. Not: physical first response, which is First Aid. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Arcane Healing",
+    "components": {
+      "Skill": {
+        "name": "Arcane Healing",
+        "attribute": "intellect",
+        "type": "magic",
+        "description": "Covers: performing a learned healing working within species knowledge and actual medical limits without reversing death. Not: physical first response, which is First Aid. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 177
+      }
+    }
   },
   "Route Marking": {
-    "name": "Route Marking",
-    "attribute": "intellect",
-    "type": "magic",
-    "description": "Covers: applying a learned magical route mark or movement aid without creating transport access or unknown geography. Not: finding the route, which is Navigation. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Route Marking",
+    "components": {
+      "Skill": {
+        "name": "Route Marking",
+        "attribute": "intellect",
+        "type": "magic",
+        "description": "Covers: applying a learned magical route mark or movement aid without creating transport access or unknown geography. Not: finding the route, which is Navigation. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 178
+      }
+    }
   },
   "Sealcraft": {
-    "name": "Sealcraft",
-    "attribute": "intellect",
-    "type": "magic",
-    "description": "Covers: constructing or servicing a learned authentication working without granting access or infallibility, including marks, verification, renewal and tamper signs. Not: protective wards, which is Warding. Primary Attribute: Intellect.",
-    "startingItems": []
+    "id": "Sealcraft",
+    "components": {
+      "Skill": {
+        "name": "Sealcraft",
+        "attribute": "intellect",
+        "type": "magic",
+        "description": "Covers: constructing or servicing a learned authentication working without granting access or infallibility, including marks, verification, renewal and tamper signs. Not: protective wards, which is Warding. Primary Attribute: Intellect.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 179
+      }
+    }
+  },
+  "IRmA2SK_": {
+    "id": "IRmA2SK_",
+    "components": {
+      "Skill": {
+        "name": "Animal Handling",
+        "attribute": "presence",
+        "type": "utility",
+        "description": "Covers: guiding a familiar animal's immediate behaviour with learned cues, posture and its actual receptiveness. Not: routine feeding and husbandry, which is Animal Care. Primary Attribute: Presence.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 180
+      }
+    }
+  },
+  "Z-XGZn73": {
+    "id": "Z-XGZn73",
+    "components": {
+      "Skill": {
+        "name": "Field Survey",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: recording observable terrain, cover, water and environmental conditions without declaring unseen causes as facts. Not: measuring exact positions and dimensions, which is Surveying. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 181
+      }
+    }
+  },
+  "M5OIqgwG": {
+    "id": "M5OIqgwG",
+    "components": {
+      "Skill": {
+        "name": "Counseling",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Covers: helping someone articulate concerns and choices without diagnosing unfamiliar conditions or controlling their feelings. Not: structured practice and correction, which is Teaching. Primary Attribute: Charisma.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 182
+      }
+    }
+  },
+  "nQ7VBgjk": {
+    "id": "nQ7VBgjk",
+    "components": {
+      "Skill": {
+        "name": "Public Speaking",
+        "attribute": "presence",
+        "type": "social",
+        "description": "Covers: addressing a group clearly, structuring a speech and holding attention without ensuring agreement, such as briefings, toasts, rallies and testimony. Not: performing a scripted role, which is Acting. Primary Attribute: Presence.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 183
+      }
+    }
+  },
+  "JMB_hQHl": {
+    "id": "JMB_hQHl",
+    "components": {
+      "Skill": {
+        "name": "Investigation",
+        "attribute": "awareness",
+        "type": "utility",
+        "description": "Covers: examining an incident's clues and contradictions without treating inference as proof, including scene examination, timelines and testing alibis. Not: questioning a witness, which is Interviewing. Primary Attribute: Awareness.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 184
+      }
+    }
+  },
+  "g9l2uPdk": {
+    "id": "g9l2uPdk",
+    "components": {
+      "Skill": {
+        "name": "Starian Flight",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Covers: refining a Starian's innate aerial movement, such as speed, turns, landings and load, without unlocking or removing baseline flight. Not: ground acrobatics, which is Acrobatics. Primary Attribute: Agility.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 185
+      }
+    }
   }
 }

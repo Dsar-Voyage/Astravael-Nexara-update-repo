@@ -1,15 +1,24 @@
 {
   "Field perception lens": {
-    "name": "Field perception lens",
-    "description": "🟢 Uncommon · A small optical device treated with field-reactive compounds that makes certain magical and affinity phenomena visible as colour shifts or distortion patterns. Requires training to interpret. [ Reinforced | Uncommon | Routefall Market ]",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "skill",
-        "variable": "Field Perception",
-        "value": 2
+    "id": "Field perception lens",
+    "components": {
+      "ItemDefinition": {
+        "name": "Field perception lens",
+        "description": "🟢 Uncommon · A small optical device treated with field-reactive compounds that makes certain magical and affinity phenomena visible as colour shifts or distortion patterns. Requires training to interpret. [ Reinforced | Uncommon | Routefall Market ]",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "Field Perception",
+            "value": 2
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 236
       }
-    ]
+    }
   }
 }

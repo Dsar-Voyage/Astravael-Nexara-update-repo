@@ -1,31 +1,39 @@
 {
   "Dustfall Core": {
-    "x": 14,
-    "y": -18,
-    "name": "Dustfall Core",
-    "basicInfo": "[Lv 2-15 · Moderate] This is Dustfall's own centre of gravity, and it looks like everything else here: cargo modules and old stone crowded around open ground, advanced machinery running in the middle of hand-built repair, dust over all of it. Water stations sit where the lanes meet, fed down from the collectors crowding the roofs above. Open landing shelves take flight traffic straight into the built ground. The open ground is packed hard by use and swept in patches, plate laid where traffic is heaviest and bare dirt everywhere else. Gate light and strip lighting pick out the lane mouths once the daylight goes. Part of Dustfall.\n\nThe strip is where the supply failure becomes an argument. Households accuse each other of hoarding and of feeding undeclared arrivals, and shutting the gate for a while is being said aloud in the meal yard before anyone has carried it to the Long Shot's dispute table. Draxen Sol organises a town-wide response without holding any office; Kell Ardan is wherever he should not be; Maressa Oryn keeps her cleaning storefront immaculate and takes contract work elsewhere. If the shortage lasts through the next tenday, households and crews will have to authorise incident delegates, and nobody has agreed what such a mandate may touch.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "Dustfall Core",
+    "components": {
+      "Region": {
+        "x": 14,
+        "y": -18,
+        "name": "Dustfall Core",
+        "basicInfo": "[Lv 2-15 · Moderate] This is Dustfall's own centre of gravity, and it looks like everything else here: cargo modules and old stone crowded around open ground, advanced machinery running in the middle of hand-built repair, dust over all of it. Water stations sit where the lanes meet, fed down from the collectors crowding the roofs above. Open landing shelves take flight traffic straight into the built ground. The open ground is packed hard by use and swept in patches, plate laid where traffic is heaviest and bare dirt everywhere else. Gate light and strip lighting pick out the lane mouths once the daylight goes. Part of Dustfall.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/952023b3-6276-4ee1-8af1-cae6d2362733.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0fce3bf7-924d-480c-9f4e-f323203ce2f7.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 2,
+          "max": 15
+        },
+        "factions": [
+          "The Iron Jackals",
+          "The Last Line Company"
+        ],
+        "hiddenInfo": "The strip is where the supply failure becomes an argument. One Corsair shipment of Contair equipment has not arrived, so ammunition, medical stock, spare parts and Lunar Gate components are short at once, and prices at the water station and the job rail are already moving. Households accuse each other of hoarding and of feeding undeclared arrivals, and shutting the gate for a while is being said aloud in the meal yard before anyone has carried it to the Long Shot's dispute table. Draxen Sol organises a town-wide response without holding any office; Kell Ardan is wherever he should not be; Maressa Oryn keeps her cleaning storefront immaculate and takes contract work elsewhere. If the shortage lasts through the next tenday, households and crews will have to authorise incident delegates, and nobody has agreed what such a mandate may touch.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 362
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 2,
-      "max": 15
-    },
-    "factions": [
-      "The Iron Jackals",
-      "The Last Line Company"
-    ],
-    "hiddenInfo": "",
-    "initialKnown": true
+    }
   }
 }

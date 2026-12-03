@@ -1,42 +1,46 @@
 {
   "quest_done_corridor_names_that_hold": {
-    "name": "quest_done_corridor_names_that_hold",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Corridor — Names That Hold"
+    "id": "quest_done_corridor_names_that_hold",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_corridor_names_that_hold",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Corridor — Names That Hold"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "rep.unbroken_accord",
+            "operator": "add",
+            "value": 3
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_dravon",
+            "value": 1,
+            "operator": "subtract"
+          },
+          {
+            "type": "story",
+            "instruction": "The household knows its own true names and what its papers say, which are now two different things it must keep straight. Edda's shelves and Rask's plan are each one argument further along and no closer to agreeing. If a Kathvar counter has already read the paper once, that reading is in a file. The player is trusted by one cell, not by the Accord."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 594
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 260
-      },
-      {
-        "type": "write-number",
-        "key": "rep.unbroken_accord",
-        "operator": "add",
-        "value": 3
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_dravon",
-        "operator": "subtract",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "instruction": "The household knows its own true names and what its papers say, which are now two different things it must keep straight. Edda's shelves and Rask's plan are each one argument further along and no closer to agreeing. If a Kathvar counter has already read the paper once, that reading is in a file. The player is trusted by one cell, not by the Accord."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

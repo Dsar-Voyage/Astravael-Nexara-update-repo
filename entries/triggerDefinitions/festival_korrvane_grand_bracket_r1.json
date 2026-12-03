@@ -1,41 +1,50 @@
 {
   "festival_korrvane_grand_bracket_r1": {
-    "name": "festival_korrvane_grand_bracket_r1",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "festival_korrvane_grand_bracket_r1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "festival_korrvane_grand_bracket_r1",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.season_index",
+            "operator": "equals",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "calendar.tenday",
+            "operator": "equals",
+            "value": 5
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "query": "The player notices large-scale tournament preparations in Korrvane — visiting fighters, elevated security, Grand Bracket announcements, or the Arena being reconfigured for a major event"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The Grand Bracket: Highfire's last tenday, the culmination of tournament season. Same thirty-two-slot format, same judges, same rules, but the open-entry qualifiers are the fiercest of the year and drawn from across Nexara, the House Seating Tiers are full every day, the City Watch Perches are doubled, the Betting Stands raise their lines and the Bracket Supply Market runs day and night. Tournament administration under Tacitus Genesis runs it; House Genesis watches from above. The Grand Bracket champion is recorded on the Victory Wall with the year and faces the same public ladder question as any weekly champion. Side events on the Civic Training Platforms and the Challenge Lanes fill every free space."
+          }
+        ],
+        "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
       },
-      {
-        "type": "read-number",
-        "key": "calendar.season_index",
-        "operator": "equals",
-        "value": 1
-      },
-      {
-        "type": "read-number",
-        "key": "calendar.tenday",
-        "operator": "equals",
-        "value": 5
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "story",
-        "query": "The player notices large-scale tournament preparations in Korrvane — visiting fighters, elevated security, Grand Bracket announcements, or the Arena being reconfigured for a major event"
+      "Template": {},
+      "Order": {
+        "order": 505
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The Grand Bracket: Highfire's last tenday, the culmination of tournament season. Same thirty-two-slot format, same judges, same rules, but the open-entry qualifiers are the fiercest of the year and drawn from across Nexara, the House Seating Tiers are full every day, the City Watch Perches are doubled, the Betting Stands raise their lines and the Bracket Supply Market runs day and night. Tournament administration under Tacitus Genesis runs it; House Genesis watches from above. The Grand Bracket champion is recorded on the Victory Wall with the year and faces the same public ladder question as any weekly champion. Side events on the Civic Training Platforms and the Challenge Lanes fill every free space."
-      }
-    ],
-    "script": "const _rg=String(check({type:'party-region'})||'');if(!new RegExp('^(The\\ Stacked\\ City|The\\ Arena\\ Bowl|Genesis\\ Cliffs|The\\ Bronze\\ Tiers|Zelvaris\\ Fringe|Korrvane\\ Approach|Tallwood\\ Close|The\\ Approach\\ Deeps)$').test(_rg)){skip=true;}"
+    }
   }
 }

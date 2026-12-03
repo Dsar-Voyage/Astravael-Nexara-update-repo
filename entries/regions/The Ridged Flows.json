@@ -1,28 +1,36 @@
 {
   "The Ridged Flows": {
-    "x": 13,
-    "y": -20,
-    "name": "The Ridged Flows",
-    "basicInfo": "[Transit · High] Flows of dark rock lie in long parallel ridges running toward the water, stopped where they stopped and rough along every edge. Only a thin margin of sea shows. The Dark Terraceswest lies inland of the ridges, and the troughs between them make the easier walking, though they close and open without pattern and force frequent climbs over. Each ridge ends in a blunt steep nose above the margin of water, dropping away too quickly to walk off, so a route that has followed a trough to its end has to turn back or go over. The crests are sharp where the rock broke and smooth where the flow ran, alternating within a stride.\n\nNothing grows at The Ridged Flows; the ground takes heat in and gives it back after dark. Smuggling crews working around Ignivex's eastern mountains cut through ground like this by timing and local knowledge.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Ridged Flows",
+    "components": {
+      "Region": {
+        "x": 13,
+        "y": -20,
+        "name": "The Ridged Flows",
+        "basicInfo": "[Transit · High] Flows of dark rock lie in long parallel ridges running toward the water, stopped where they stopped and rough along every edge. Only a thin margin of sea shows. The Dark Terraceswest lies inland of the ridges, and the troughs between them make the easier walking, though they close and open without pattern and force frequent climbs over. Each ridge ends in a blunt steep nose above the margin of water, dropping away too quickly to walk off, so a route that has followed a trough to its end has to turn back or go over. The crests are sharp where the rock broke and smooth where the flow ran, alternating within a stride.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ab9f696-a21e-433f-99ba-23f2804ec567.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/01940db6-02fa-4f14-aebb-800f591bfc54.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 45
+        },
+        "factions": [],
+        "hiddenInfo": "Nothing grows at The Ridged Flows; the ground takes heat in and gives it back after dark. Smuggling crews working around Ignivex's eastern mountains cut through ground like this by timing and local knowledge.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 311
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 45
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

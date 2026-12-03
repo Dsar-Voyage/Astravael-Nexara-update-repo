@@ -1,4 +1,4 @@
-# skills: 186 entries (10.23)
+# skills: 186 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -10,7 +10,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Administration | `Administration` | [Administration.json](<Administration.json>) |
 | Affinity Control | `Affinity Control` | [Affinity Control.json](<Affinity Control.json>) |
 | Animal Care | `Animal Care` | [Animal Care.json](<Animal Care.json>) |
-| Animal Handling | `Animal Handling` | [Animal Handling.json](<Animal Handling.json>) |
+| Animal Handling | `IRmA2SK_` | [IRmA2SK_.json](<IRmA2SK_.json>) |
 | Appraisal | `Appraisal` | [Appraisal.json](<Appraisal.json>) |
 | Aquaculture | `Aquaculture` | [Aquaculture.json](<Aquaculture.json>) |
 | Arcane Detection | `Arcane Detection` | [Arcane Detection.json](<Arcane Detection.json>) |
@@ -47,7 +47,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Contracting | `Contracting` | [Contracting.json](<Contracting.json>) |
 | Cooking | `Cooking` | [Cooking.json](<Cooking.json>) |
 | Core Stabilization | `Core Stabilization` | [Core Stabilization.json](<Core Stabilization.json>) |
-| Counseling | `Counseling` | [Counseling.json](<Counseling.json>) |
+| Counseling | `M5OIqgwG` | [M5OIqgwG.json](<M5OIqgwG.json>) |
 | Cryptography | `Cryptography` | [Cryptography.json](<Cryptography.json>) |
 | Cultivation | `Cultivation` | [Cultivation.json](<Cultivation.json>) |
 | Cybersecurity | `Cybersecurity` | [Cybersecurity.json](<Cybersecurity.json>) |
@@ -78,7 +78,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Fermentation | `Fermentation` | [Fermentation.json](<Fermentation.json>) |
 | Field Dressing | `Field Dressing` | [Field Dressing.json](<Field Dressing.json>) |
 | Field Perception | `Field Perception` | [Field Perception.json](<Field Perception.json>) |
-| Field Survey | `Field Survey` | [Field Survey.json](<Field Survey.json>) |
+| Field Survey | `Z-XGZn73` | [Z-XGZn73.json](<Z-XGZn73.json>) |
 | Fine Handling | `Fine Handling` | [Fine Handling.json](<Fine Handling.json>) |
 | Firearms | `Firearms` | [Firearms.json](<Firearms.json>) |
 | Firecraft | `Firecraft` | [Firecraft.json](<Firecraft.json>) |
@@ -102,7 +102,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Interface Design | `Interface Design` | [Interface Design.json](<Interface Design.json>) |
 | Interviewing | `Interviewing` | [Interviewing.json](<Interviewing.json>) |
 | Intimidation | `Intimidation` | [Intimidation.json](<Intimidation.json>) |
-| Investigation | `Investigation` | [Investigation.json](<Investigation.json>) |
+| Investigation | `JMB_hQHl` | [JMB_hQHl.json](<JMB_hQHl.json>) |
 | Invocation | `Invocation` | [Invocation.json](<Invocation.json>) |
 | Irrigation | `Irrigation` | [Irrigation.json](<Irrigation.json>) |
 | Knife Fighting | `Knife Fighting` | [Knife Fighting.json](<Knife Fighting.json>) |
@@ -137,7 +137,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Programming | `Programming` | [Programming.json](<Programming.json>) |
 | Prosthetics | `Prosthetics` | [Prosthetics.json](<Prosthetics.json>) |
 | Provisioning | `Provisioning` | [Provisioning.json](<Provisioning.json>) |
-| Public Speaking | `Public Speaking` | [Public Speaking.json](<Public Speaking.json>) |
+| Public Speaking | `nQ7VBgjk` | [nQ7VBgjk.json](<nQ7VBgjk.json>) |
 | Reclamation | `Reclamation` | [Reclamation.json](<Reclamation.json>) |
 | Rehabilitation | `Rehabilitation` | [Rehabilitation.json](<Rehabilitation.json>) |
 | Repair Planning | `Repair Planning` | [Repair Planning.json](<Repair Planning.json>) |
@@ -164,7 +164,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Sound Design | `Sound Design` | [Sound Design.json](<Sound Design.json>) |
 | Spaceflight | `Spaceflight` | [Spaceflight.json](<Spaceflight.json>) |
 | Staff Fighting | `Staff Fighting` | [Staff Fighting.json](<Staff Fighting.json>) |
-| Starian Flight | `Starian Flight` | [Starian Flight.json](<Starian Flight.json>) |
+| Starian Flight | `g9l2uPdk` | [g9l2uPdk.json](<g9l2uPdk.json>) |
 | Stealth | `Stealth` | [Stealth.json](<Stealth.json>) |
 | Striking | `Striking` | [Striking.json](<Striking.json>) |
 | Structural Design | `Structural Design` | [Structural Design.json](<Structural Design.json>) |

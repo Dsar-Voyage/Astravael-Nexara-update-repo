@@ -1,28 +1,36 @@
 {
   "The Salvage Yards": {
-    "x": 16,
-    "y": -18,
-    "name": "The Salvage Yards",
-    "basicInfo": "[Transit · Moderate] Workyards and storage take this ground, less lived in than the rows further west: salvage gantries standing over cleared bays, containers ranked in lines, machinery under canvas between uses. Strip lighting runs along the gantry legs and stays lit through the night. The bays are floored in levelled grit with plate set under the gantry feet, and the container lines leave straight shaded lanes between them. The made ground gives out eastward into Dust Barrens with only beacon lines and worn flight markers to say where the settlement stops. Part of Dustfall.\n\nThe Salvage Yards carries Dustfall's ordinary life outward without any place of its own. No one governs it, and the crews who live here defend it.",
-    "images": {
-      "map": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+    "id": "The Salvage Yards",
+    "components": {
+      "Region": {
+        "x": 16,
+        "y": -18,
+        "name": "The Salvage Yards",
+        "basicInfo": "[Transit · Moderate] Workyards and storage take this ground, less lived in than the rows further west: salvage gantries standing over cleared bays, containers ranked in lines, machinery under canvas between uses. Strip lighting runs along the gantry legs and stays lit through the night. The bays are floored in levelled grit with plate set under the gantry feet, and the container lines leave straight shaded lanes between them. The made ground gives out eastward into Dust Barrens with only beacon lines and worn flight markers to say where the settlement stops. Part of Dustfall.",
+        "images": {
+          "map": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/36a42d02-b8b6-47ef-91e1-db26c372d90e.png"
+          }
         },
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f2b61c6-29a3-4eb3-bcc9-eb0e0982bef6.png"
+        "realm": "Nexara",
+        "npcLevelRange": {
+          "min": 5,
+          "max": 33
+        },
+        "factions": [],
+        "hiddenInfo": "The Salvage Yards carries Dustfall's ordinary life outward without any place of its own. No one governs it, and the crews who live here defend it.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 364
       }
-    },
-    "realm": "Nexara",
-    "npcLevelRange": {
-      "min": 5,
-      "max": 33
-    },
-    "factions": [],
-    "hiddenInfo": "",
-    "initialKnown": false
+    }
   }
 }

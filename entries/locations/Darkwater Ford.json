@@ -1,24 +1,20 @@
 {
   "Darkwater Ford": {
-    "name": "Darkwater Ford",
-    "region": "Dark Water Margin",
-    "complexityType": "wilderness",
-    "detailType": "basic",
-    "radius": 8,
-    "x": 9,
-    "y": -11,
-    "basicInfo": "A river crossing where the forest meets the salt margin, marked with a warning post that nobody has maintained in two seasons. The ford is shallow enough to wade in Ironbreak and Deephold but deep and slow in Greenward — Lurker season. Barge traffic from Helvyra passes the ford mouth, and the current carries the smell of the city's quays downstream to everything that hunts here.",
-    "hiddenInfo": "A Longreach Lurker has claimed the deep pool below the ford and has taken two animals and a salvage drone this season. The warning post should read 'active' but the last route crew to check it was short-handed and marked it 'clear'. Helvyra's route maintenance knows about the discrepancy but has not sent a crew because the ford is technically outside their patrol radius. Trailhound handlers from the eastern settlements avoid the crossing and take the longer bridge route north.",
-    "areas": {
-      "Ford Approach": {
-        "description": "A muddy bank where the forest path meets the river, the trees thinning to stunted salt-tolerant growth at the water's edge. A wooden warning post stands at the bank — its painted status board reads 'CLEAR' in faded letters. Boot prints, animal tracks, and drag marks converge at the water line. The river here is wide, slow, and dark enough that the bottom is invisible from the bank.",
-        "paths": [
-          "The Ford Crossing",
-          "Upstream Bank"
-        ],
+    "id": "Darkwater Ford",
+    "components": {
+      "Location": {
+        "name": "Darkwater Ford",
+        "region": "Dark Water Margin",
+        "complexityType": "wilderness",
+        "detailType": "basic",
+        "radius": 8,
+        "x": 9,
+        "y": -11,
+        "basicInfo": "A river crossing sits where the forest gives way to the salt margin, marked by a warning post that nobody has maintained for two seasons. The ford stays shallow enough to wade across during Ironbreak and Deephold, yet turns deep and sluggish in Greenward — Lurker season. Barge traffic out of Helvyra passes the mouth of the ford, and the current carries the scent of the city's quays downstream to everything that hunts here.",
+        "hiddenInfo": "A Longreach Lurker has claimed the deep pool below the ford, already taking two animals and a salvage drone this season. The warning post ought to read 'active', but the last route crew to inspect the post was short-handed and marked it 'clear'. Route maintenance in Helvyra knows about the discrepancy, yet has sent no crew to correct it because the ford falls technically outside their patrol radius. Trailhound handlers from the eastern settlements avoid the crossing, taking the longer bridge route to the north.",
         "images": {
           "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3579f47c-9460-4d96-bac6-9681da3564ef.png",
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c1aa8c0-570a-4b56-995d-cf18d2ccc67e.png",
             "crop": {
               "focus": {
                 "x": 50,
@@ -27,76 +23,18 @@
               "zoom": 100
             }
           }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Ford Approach": true,
+          "The Ford Crossing": true,
+          "Upstream Bank": true,
+          "Far Bank": true
         }
       },
-      "The Ford Crossing": {
-        "description": "A stretch of river where the bottom rises to waist-depth over a gravel bar — the crossing point. The water moves slowly and the gravel is firm underfoot, but the deep pool is immediately downstream, a drop-off visible as a dark line in the water. Anything that enters the ford disturbs the gravel and sends a vibration downstream. In Greenward, when the water is high, the gravel bar is submerged and the crossing becomes a swim.",
-        "paths": [
-          "Ford Approach",
-          "Far Bank"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/37252a37-316c-443f-a5f6-b4d3845f6bc0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Upstream Bank": {
-        "description": "A quieter stretch of bank upstream of the ford, where the current is faster and the water shallower over exposed rock. A fallen tree spans half the river here, its trunk worn smooth by flood seasons. This is where a careful traveller crosses when the ford feels wrong — slower, harder, but out of the Lurker's territory. Trailhound teams use this route.",
-        "paths": [
-          "Ford Approach"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8224d5c-68d5-4f6f-80ee-da2853201248.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Far Bank": {
-        "description": "The opposite bank of the ford, where the ground rises steeply through salt-margin scrub toward open country. A trampled path leads up from the water to a flat resting area where crossing parties regroup. A cargo drone carcass lies half-submerged at the water's edge — stripped of its payload, hull punctured from below, one leg still gripping the bank.",
-        "paths": [
-          "The Ford Crossing"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d894584-4962-4717-88e3-d0509875c233.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
+      "Order": {
+        "order": 147
       }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c9248a2-8a7c-4984-84b9-a14f10186961.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
-    "initialKnown": true
+    }
   }
 }

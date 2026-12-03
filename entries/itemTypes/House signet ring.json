@@ -1,15 +1,24 @@
 {
   "House signet ring": {
-    "name": "House signet ring",
-    "description": "⚪ Common · A ring bearing the recognised mark of a Nexaran house — a statement of affiliation and standing that opens certain doors and closes others. The significance is social, not magical. [ Standard | Restricted | Issuing House ]",
-    "category": "Accessory",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "attribute",
-        "variable": "presence",
-        "value": 1
+    "id": "House signet ring",
+    "components": {
+      "ItemDefinition": {
+        "name": "House signet ring",
+        "description": "⚪ Common · A ring bearing the recognised mark of a Nexaran house — a statement of affiliation and standing that opens certain doors and closes others. The significance is social, not magical. [ Standard | Restricted | Issuing House ]",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "attribute",
+            "variable": "presence",
+            "value": 1
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 244
       }
-    ]
+    }
   }
 }

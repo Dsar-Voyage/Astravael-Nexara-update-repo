@@ -1,31 +1,40 @@
 {
   "Resonance Severance": {
-    "name": "Resonance Severance",
-    "description": "You can break what others build. Resonance Severance lets you engage and disrupt external magical workings — unraveling a ward, collapsing a barrier, or interfering with sustained enchantments through precise embodied counter-resonance.\n\nPracticed technique: *Pattern Break* — engage an exposed external magical working and disrupt its organization.\n\nAn Elyri disruption practice: powerful interference with magical constructs, not a universal cancel button.",
-    "traitNarrativeEffects": "Resonance Severance embodiment. The Elyri engages exposed external magical workings and disrupts their organization with precise embodied interference. Greater embodied interference than learned dispelling, but not an automatic answer to every spell. No erasure of biological affinity, machine shutdown by fiat, or permission to ignore stored-energy hazards. Practice grants Pattern Break and Embodiment +10. The working must be exposed and accessible; heavily fortified or alien constructs resist.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Embodiment",
-        "modifier": 1
+    "id": "Resonance Severance",
+    "components": {
+      "Trait": {
+        "name": "Resonance Severance",
+        "description": "You can break what others build. Resonance Severance lets you engage and disrupt external magical workings — unraveling a ward, collapsing a barrier, or interfering with sustained enchantments through precise embodied counter-resonance.\n\nPracticed technique: *Pattern Break* — engage an exposed external magical working and disrupt its organization.\n\nAn Elyri disruption practice: powerful interference with magical constructs, not a universal cancel button.",
+        "traitNarrativeEffects": "Resonance Severance embodiment. The Elyri engages exposed external magical workings and disrupts their organization with precise embodied interference. Greater embodied interference than learned dispelling, but not an automatic answer to every spell. No erasure of biological affinity, machine shutdown by fiat, or permission to ignore stored-energy hazards. Practice grants Pattern Break and Embodiment +10. The working must be exposed and accessible; heavily fortified or alien constructs resist.",
+        "attributes": [],
+        "skills": [
+          {
+            "skill": "Embodiment",
+            "modifier": 1
+          }
+        ],
+        "resources": [],
+        "abilities": [
+          "Pattern Break"
+        ],
+        "startingItems": [],
+        "unlockedBy": [
+          "qZBV7Nph"
+        ],
+        "excludedBy": [
+          "Starian",
+          "Human",
+          "l56vUxjw",
+          "OZ1CqgAI",
+          "zwlIrWWV",
+          "Zencadian"
+        ],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1529
       }
-    ],
-    "resources": [],
-    "abilities": [
-      "Pattern Break"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Elyri"
-    ],
-    "excludedBy": [
-      "Starian",
-      "Human",
-      "Kharai",
-      "Rivani",
-      "Olyth",
-      "Zencadian"
-    ],
-    "requirements": []
+    }
   }
 }

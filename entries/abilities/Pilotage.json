@@ -1,15 +1,24 @@
 {
   "Pilotage": {
-    "name": "Pilotage",
-    "description": "Fly or drive a loaded vehicle where the licensed and the cautious will not: rough-field landings, threaded reaches, extraction under bad conditions. Within the craft's rated limits and the pilot's fatigue; weather, damage and an unfamiliar hull raise the risk, and a hard landing is still a landing only if everyone walks away.",
-    "bonus": 25,
-    "cooldown": 6,
-    "requirements": [
-      {
-        "type": "skill",
-        "variable": "Piloting",
-        "amount": 20
+    "id": "Pilotage",
+    "components": {
+      "Ability": {
+        "name": "Pilotage",
+        "description": "Fly or drive a loaded vehicle where the licensed and the cautious will not: rough-field landings, threaded reaches, extraction under bad conditions. Within the craft's rated limits and the pilot's fatigue; weather, damage and an unfamiliar hull raise the risk, and a hard landing is still a landing only if everyone walks away.",
+        "bonus": 25,
+        "cooldown": 6,
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "Piloting",
+            "amount": 20
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 657
       }
-    ]
+    }
   }
 }

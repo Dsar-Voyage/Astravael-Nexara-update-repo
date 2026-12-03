@@ -1,0 +1,34 @@
+{
+  "nx_appointment_close": {
+    "id": "nx_appointment_close",
+    "components": {
+      "TriggerDefinition": {
+        "name": "nx_appointment_close",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "operator": "greaterThanOrEqual",
+            "value": 0,
+            "key": "nx.event.appointment_day"
+          },
+          {
+            "type": "story",
+            "query": "The player and other party explicitly cancel, decline, reschedule or complete the specific agreed appointment in the current story. Mere absence or a recap is insufficient."
+          }
+        ],
+        "effects": [],
+        "script": "(function(){\n\nconst t=Number(check({type:'game-tick'}))||0;\nconst d=Number(check({type:'read-number',key:'calendar.day'}))||0;\nconst c=JSON.parse(storage.nxClock||'{}');\nconst ledger=JSON.parse(storage.nxEvents||'{}');\nledger.done??={};\nconst at=String(check({type:'party-location'})||'');\nconst area=String(check({type:'party-area'})||'');\nconst status=id=>String(check({type:'narrative-event-status',eventId:id})||'inactive');\nconst actionValue=check({type:'action-text'});\nconst action=String(Array.isArray(actionValue)?actionValue.at(-1)||'':actionValue||'');\nconst appt=ledger.appointment;\nif(!appt){skip=true;return;}\ndelete ledger.appointment;\nstorage.nxEvents=JSON.stringify(ledger);\neffects.push({type:'write-number',key:'nx.event.appointment_day',operator:'set',value:-1});\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 791
+      }
+    }
+  }
+}

@@ -1,35 +1,44 @@
 {
   "Hospitality worker": {
-    "name": "Hospitality worker",
-    "description": "Experienced in guest services, event coordination, and creating welcoming environments — whether in an inn, social hall, or private estate. A practiced hospitality worker reads social cues, manages spaces for comfort, and handles event logistics.\n\n🎯 Skills: Hospitality +20, Housekeeping +10, Event Planning +10. Charisma +1.\nChoose the *In training* version if your character is a beginner or still learning.",
-    "traitNarrativeEffects": "This character has real experience guest-facing service work: hosting, event coordination, social management, and maintaining welcoming spaces. The listed skill bonuses (Hospitality +20, Housekeeping +10, Event Planning +10) and Charisma +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
-    "attributes": [
-      {
-        "attribute": "charisma",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Hospitality",
-        "modifier": 20
+    "id": "Hospitality worker",
+    "components": {
+      "Trait": {
+        "name": "Hospitality worker",
+        "description": "Experienced in guest services, event coordination, and creating welcoming environments — whether in an inn, social hall, or private estate. A practiced hospitality worker reads social cues, manages spaces for comfort, and handles event logistics.\n\n🎯 Skills: Hospitality +20, Housekeeping +10, Event Planning +10. Charisma +1.\nChoose the *In training* version if your character is a beginner or still learning.",
+        "traitNarrativeEffects": "This character has real experience guest-facing service work: hosting, event coordination, social management, and maintaining welcoming spaces. The listed skill bonuses (Hospitality +20, Housekeeping +10, Event Planning +10) and Charisma +1 come directly from this selection. Overlapping sources add their modifiers; no double-counting. No employer, wage, equipment, license, or unrestricted authority is automatically granted — describe the actual workplace, status (current, former, or on leave), and specialty. Age alone does not prove work experience.",
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "skills": [
+          {
+            "skill": "Hospitality",
+            "modifier": 20
+          },
+          {
+            "skill": "Housekeeping",
+            "modifier": 10
+          },
+          {
+            "skill": "Event Planning",
+            "modifier": 10
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Teenager"
+        ],
+        "requirements": []
       },
-      {
-        "skill": "Housekeeping",
-        "modifier": 10
-      },
-      {
-        "skill": "Event Planning",
-        "modifier": 10
+      "Template": {},
+      "Order": {
+        "order": 1409
       }
-    ],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [
-      "Teenager"
-    ],
-    "requirements": []
+    }
   }
 }

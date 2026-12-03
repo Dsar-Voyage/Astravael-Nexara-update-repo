@@ -1,48 +1,52 @@
 {
   "quest_done_corridor_paper_that_reads_right": {
-    "name": "quest_done_corridor_paper_that_reads_right",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Corridor — Into the Outer Rings"
+    "id": "quest_done_corridor_paper_that_reads_right",
+    "components": {
+      "TriggerDefinition": {
+        "name": "quest_done_corridor_paper_that_reads_right",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Corridor — Into the Outer Rings"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "city.quilrath",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "write-number",
+            "key": "rep.bent_halo",
+            "operator": "add",
+            "value": 2
+          },
+          {
+            "type": "write-number",
+            "key": "rep.house_dravon",
+            "value": 2,
+            "operator": "subtract"
+          },
+          {
+            "type": "story",
+            "instruction": "A sale is credits in hand and a clerk who now knows a face; a seizure is a file with a name on it that Kathvar staff route and Nivarek may one day read. Whatever was abandoned in Smuggler Country is someone else's find. The Quiet Mile's schedule stands as it did. Torbek Karn remains everyone's quiet friend and nobody's informant, so far."
+          },
+          {
+            "key": "jobs.completed",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 592
       }
-    ],
-    "effects": [
-      {
-        "type": "item-add",
-        "item": "Nexaran Credit",
-        "quantity": 850
-      },
-      {
-        "type": "write-number",
-        "key": "city.quilrath",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "write-number",
-        "key": "rep.bent_halo",
-        "operator": "add",
-        "value": 2
-      },
-      {
-        "type": "write-number",
-        "key": "rep.house_dravon",
-        "operator": "subtract",
-        "value": 2
-      },
-      {
-        "type": "story",
-        "instruction": "A sale is credits in hand and a clerk who now knows a face; a seizure is a file with a name on it that Kathvar staff route and Nivarek may one day read. Whatever was abandoned in Smuggler Country is someone else's find. The Quiet Mile's schedule stands as it did. Torbek Karn remains everyone's quiet friend and nobody's informant, so far."
-      },
-      {
-        "type": "write-number",
-        "key": "jobs.completed",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

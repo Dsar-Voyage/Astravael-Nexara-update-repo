@@ -1,20 +1,29 @@
 {
   "Rivani fitted armor": {
-    "name": "Rivani fitted armor",
-    "description": "🟢 Uncommon · Body armor scaled and fitted for Rivani proportions — accurate sizing, appropriate articulation, and coverage geometry that accounts for the actual body rather than forcing a standard-scale design. [ Standard | Uncommon | Yalven Settled Fit ]",
-    "category": "Armor",
-    "slot": "body",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "armor",
-        "value": 40
+    "id": "Rivani fitted armor",
+    "components": {
+      "ItemDefinition": {
+        "name": "Rivani fitted armor",
+        "description": "🟢 Uncommon · Body armor scaled and fitted for Rivani proportions — accurate sizing, appropriate articulation, and coverage geometry that accounts for the actual body rather than forcing a standard-scale design. [ Standard | Uncommon | Yalven Settled Fit ]",
+        "category": "Armor",
+        "slot": "body",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 40
+          },
+          {
+            "type": "skill",
+            "variable": "Fine Handling",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "variable": "Fine Handling",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 209
       }
-    ]
+    }
   }
 }

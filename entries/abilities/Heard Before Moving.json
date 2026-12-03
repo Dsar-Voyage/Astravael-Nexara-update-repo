@@ -1,29 +1,38 @@
 {
   "Heard Before Moving": {
-    "name": "Heard Before Moving",
-    "description": "Listen to one opponent's footwork and breath to hear when they will move. It hears sound, not thoughts; in a loud place it fails and can overwhelm you.\n\n[trained action only; resolve against the actual scene]",
-    "requirements": [
-      {
-        "type": "characterLevel",
-        "amount": 2
+    "id": "Heard Before Moving",
+    "components": {
+      "Ability": {
+        "name": "Heard Before Moving",
+        "description": "Listen to one opponent's footwork and breath to hear when they will move. It hears sound, not thoughts; in a loud place it fails and can overwhelm you.\n\n[trained action only; resolve against the actual scene]",
+        "requirements": [
+          {
+            "type": "characterLevel",
+            "amount": 2
+          },
+          {
+            "type": "trait",
+            "variable": "Clanmoot grapple rush",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Grappling",
+            "amount": 10
+          },
+          {
+            "type": "skill",
+            "variable": "Listening",
+            "amount": 10
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 5
       },
-      {
-        "type": "trait",
-        "variable": "Clanmoot grapple rush",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Grappling",
-        "amount": 10
-      },
-      {
-        "type": "skill",
-        "variable": "Listening",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 811
       }
-    ],
-    "bonus": 15,
-    "cooldown": 5
+    }
   }
 }

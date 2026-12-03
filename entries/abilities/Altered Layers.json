@@ -1,29 +1,38 @@
 {
   "Altered Layers": {
-    "name": "Altered Layers",
-    "description": "Distinguish deliberate alteration from genuine age and wear, separating forgery, artificial aging, replaced parts and later repair from the original state, in the order they were applied.\n\nThe reading deepens into sequence: not only that an object was altered but which changes came first and which were made to look older than they are, as an appraisal or a dispute needs. It cannot name the forger, date a layer beyond rough order and recency, or read an object newly assembled from genuinely old material as anything but old parts. Skilled alteration made with knowledge of this expression can be missed. Contact is required and a full reading takes time.\n\n[innate biological action]",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "Material authenticity and trace",
-        "amount": 1
+    "id": "Altered Layers",
+    "components": {
+      "Ability": {
+        "name": "Altered Layers",
+        "description": "Distinguish deliberate alteration from genuine age and wear, separating forgery, artificial aging, replaced parts and later repair from the original state, in the order they were applied.\n\nThe reading deepens into sequence: not only that an object was altered but which changes came first and which were made to look older than they are, as an appraisal or a dispute needs. It cannot name the forger, date a layer beyond rough order and recency, or read an object newly assembled from genuinely old material as anything but old parts. Skilled alteration made with knowledge of this expression can be missed. Contact is required and a full reading takes time.\n\n[innate biological action]",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Material authenticity and trace",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "Affinity Control",
+            "amount": 25
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          },
+          {
+            "type": "trait",
+            "variable": "Affinity Refinement",
+            "amount": 1
+          }
+        ],
+        "bonus": 30,
+        "cooldown": 8
       },
-      {
-        "type": "skill",
-        "variable": "Affinity Control",
-        "amount": 25
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
-      },
-      {
-        "type": "trait",
-        "variable": "Affinity Refinement",
-        "amount": 1
+      "Template": {},
+      "Order": {
+        "order": 379
       }
-    ],
-    "bonus": 30,
-    "cooldown": 8
+    }
   }
 }
