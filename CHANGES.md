@@ -9,6 +9,96 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.06 — Clock, Arena & Crafting Update (published 2026-12-06, publish 24)
+
+📬 This update comes almost entirely from your /feedback reports and comments since the December Update. 🕰️ Time now moves the way you say it does, 🏟️ the Arena plays fair and pays out properly, 🔧 upgrades actually change your gear, and ⚔️ fights and spars end the way they should.
+
+🧪 Every fix here was tested in live singleplayer runs before it shipped (most of them three passing runs or more).
+
+### 🕰️ 1. Time and the civic clock ⏳
+
+Nexara keeps its own civic clock 📅 (the date line at the end of each turn). A few kinds of actions used to leave it behind while the story moved on, so the story and the clock disagreed. Now:
+
+- ⏱️ **Waits move exactly what you say.** "I wait half an hour" or "I wait ten minutes in the gallery" moves the clock by that much, not to the next part of the day.
+- 🗓️ **Spending time moves the clock.** All of these now land the clock where you said:
+  - 🛠️ "I spend the day helping with repairs, then head home in the evening"
+  - 🛒 "I spend the morning / afternoon / evening at the market"
+  - 🛌 "I spend three days resting" or "I pass the next tenday training"
+  - 🎯 "…until the morning of tenday 2 day 10"
+- 🤷 **The hours pass even if the plan falls through.** If you plan a day of work and the job never turns up, the story still cuts to the time you named instead of staying at breakfast. A failed plan just means idle hours.
+- ☕ **A rest is not a night's sleep.** "I rest and rejoin the caravan later" no longer skips the story to the next morning while the clock stays put. A daytime rest moves time forward one stretch of the day.
+- 🌤️ **Quiet turns move time too.** A run of quiet turns steps the clock forward, and the story now follows the step instead of drifting hours behind or ahead of it.
+- 🧼 **The date line stays clean.** It's always written as a plain date and time, never as a "Civic Clock Note:" speaker line that then repeats every turn.
+
+### 🏟️ 2. The Arena and betting 🎰
+
+😱 The Arena had some of the wildest reports this month: opponents dying in sanctioned bouts, ten turns of waiting for a bout that never got called, and a betting slip that grew to 💸 5,760,000 Credits.
+
+**🛡️ Sanctioned bouts never kill**
+- 😵‍💫 An Arena opponent brought to 0 health is **knocked out, alive**, and carried to the Medic Gate 🚑. Even when the game's own combat result says "Dead", the story treats it as a knockout: no no-pulse verdicts, no mysterious poisonings, no body carried out.
+- ⚡ Stun, sedative, tranquilizer and rubber-round shots (shot, dart or gas) count as **subduing**, not killing.
+- 🌆 Fights **outside** the Arena are unchanged: death is still possible there, and a confirmed death is never quietly undone.
+
+**📣 Your bout gets called**
+- 🥊 Once you're ready on the line, you're called within a turn or two.
+- 🕵️ Suspicious odds are still a story you can investigate, but they never hold, delay or void your bout or a stake you already placed. No more "your sheet hasn't posted" or "held pending the odds review" loops. 🔁🚫
+
+**📒 Bets stay on the books**
+- 🎟️ A paid bet stands under your name until it settles, so the bookmaker won't tell you "no bet under your name tonight".
+- 💳 Winnings are paid in Credits.
+
+**🏦 House limits (every book in the Arena district)**
+- 🎫 One slip covers one bout and settles when the judges rule.
+- 💰 At most **500 Credits** per slip.
+- 📊 Odds from **evens to 5 to 1**.
+- 🏆 A winning slip pays the **stake back plus the winnings** at its odds: evens doubles it, and 500 at 5 to 1 pays 3,000 in all.
+- 🚫 No accumulator, climbing-scale or roll-forward slips. Winnings never ride on, and a new bet is a new slip under the same limits.
+
+💪 Purses and job pay are untouched, so the Arena still pays well for fighters. It just can't print millions anymore. 🖨️💸❌
+
+### 🔧 3. Crafting and upgrades 🛠️
+
+😤 Upgrading a held item used to spend your parts and leave the item exactly as it was.
+
+- 🔄 **An upgrade is a swap.** Finished work on a held item (an upgrade, an installed part, a refit) uses up the parts and the old item and gives you the result under a **new name** that shows the change, like "Compact Stunner With Sight" 🔭 or "Yalven Drone With Sensor Module" 🛸.
+- 🧩 **Parts never vanish without a result,** and you never end up holding both the old and new versions.
+- 🔋 **Performance parts count as upgrades.** A high-capacity cell, output rewiring or reinforced couplings rename the item too. A plain reload or a like-for-like repair keeps the old name.
+- 📈 **Upgrades build on what you had.** The new item is told to keep the old item's bonuses and earlier changes and only add, within tier caps, with a description of what changed. 🎲 The game still rolls item bonuses itself, so a number can occasionally shift.
+
+### ⚔️ 4. Fights and spars 🥋
+
+- 🗣️ **A vow means something.** An opponent who swore never to yield keeps fighting until they're really hurt, down or stopped, instead of surrendering after one exchange.
+- 💤 **A knockout stays a knockout** for the rest of the turn. No more choking someone out and having them wake up a few breaths later.
+- 👊 **A punch is an attack.** A declared punch, kick or weapon blow is treated as an attack, even if you call it nonlethal or fists-only, and is never narrated as a pin. 🤼 Holds, pins, chokes, tackles and restraints are subduing. ℹ️ Voyage's own combat result can still say "Subdued" on a first landed punch; that label comes from the engine.
+- 🚶 **Spars start where they start.** An agreed spar that begins somewhere else (you set terms in one place and walk to the yard) still opens properly. An early start written while you're still talking terms no longer blocks the real one.
+- 🛎️ **Spar calls stay with spars.** A referee's "that's the bout" closes a spar, never a street or grudge fight. A bystander calling off a brawl can't turn it into a closed spar that refuses a rematch.
+- 🆔 **People the game makes up are tracked in fights.** On Voyage's new engine (v38), NPCs the game creates on the fly get random IDs, and the combat scripts couldn't match them. Fights against them now open, close and record properly ✅, the same as fights against Nexara's own characters.
+
+### 💬 5. NPCs and "Another Genesis at the Table" 🍳
+
+- 🤐 **No more "the offer stands" tags.** An NPC whose offer you turned down or left unanswered no longer keeps it alive with lines like "the offer stands", "it'll keep", "if you change your mind" or a parting reminder. They count as repeating the offer, which NPCs already avoid.
+- 🥐 **The Genesis breakfast is a breakfast.** Ark and Tacitus each make their ask once and let it rest. They don't argue their cases against each other or set deadlines, and the table moves on to breakfast, household news and their own mornings. ⏳ The choice waits until you bring it up.
+- 📜 **The first quest doesn't nag.** It now reads "Decide in your own time whether to train with Ark, help Tacitus, both or neither…" instead of asking you to answer them.
+
+### 💾 Sections changed (for save and remix updaters) 🧰
+- 🧠 `aiInstructions`: generateStory, generateActionInfo, ItemGenerationAndUsage, generateNPCIntents, generateNPCUpdates.
+- ⚙️ `triggerDefinitions`: 17 scripts: the civic clock (`calendar_day_advance`), 14 Nexara Combat scripts, two companion care failsafes and the Arena stoppage failsafe.
+- 📍 `locations`: The Arena. `areas`: The Betting Stands, Betting Gallery.
+- 🎯 `quests`: Korrvane — The Qualifier, Korrvane — The Main Bracket.
+- 🎬 `storyStarts`: Another Genesis at the Table.
+- ➕➖ Nothing added or removed.
+
+### 🧳 Keeping an old save
+🔄 Turn on **Game → Advanced → "Auto-update world settings"** to get the narrator, item, Arena and NPC rules. ⚠️ Triggers don't update that way: for the clock and fight script fixes, start a new game 🆕 or follow the UPDATE_GUIDE in the repo 📖.
+
+### 🔍 Known and still being looked at 👀
+- 👥 **Multiplayer clock:** in some public multiplayer games the date slipped back a day and then held at an evening time. 💡 Until that's fixed, saying you sleep until morning (or "wait until tomorrow") moves the day forward.
+- 🌙 **Evenings:** after 18:00 the clock moves only when you travel, name a time or sleep, so a long evening in one place can sit at the same hour.
+
+📨 Send **/feedback** in game on the turn where something went wrong, or leave a comment on the world. 💜 Thank you to everyone who reported these!
+
+---
+
 ## 12.03 — The December Update (published 2026-12-03, publish 23)
 
 A redrawn world map, NPCs who talk like people instead of catchphrases, steadier spars, and the whole world made ready for Voyage's new engine (v38). An existing save picks up the new NPC text and narrator rules through Auto-update; a new game also gets the v38 script fixes (see "Keeping an old save" at the end).
