@@ -22,6 +22,12 @@ fix that ships gets an entry here.
 
 - 🎬 **Visual novel mode is on by default.** New games open in visual novel mode. You can still switch it off whenever you like.
 
+### 🧪 3. Experimental: update the game you're already playing
+
+- 💾 **The Voyage Save Updater** (<https://dsar-voyage.github.io/Voyage-save-updater/>) brings a new release into a game you've already started, and keeps your character, story, party and progress. It works for Astravael: Nexara, MHA: Your Story and Marvel-DC Combined, runs in your browser, and never uploads your save.
+- 🛟 **It's experimental, with no guarantee.** Make a backup first (Settings → Game → Save a Copy) and keep playing the copy if anything looks wrong. You need a computer (saves are too big to paste on a phone) and about 15 minutes; the walkthrough on the page takes you through every step.
+- 🎨 Some things still need a new game: new art, new openings and story moments you've already passed.
+
 📂 Changed files: [releases/12.11.changes.md](releases/12.11.changes.md): `otherSettings` and 4 triggers (calendar_day_advance, calendar_days_pass, nx_clock_bootstrap, nx_clock_native_sync).
 
 ## 12.06 — Clock, Arena & Crafting Update (published 2026-12-06, publish 24)
