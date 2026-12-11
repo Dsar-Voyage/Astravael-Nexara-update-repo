@@ -9,6 +9,21 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.11 — Clock Polish (published 2026-12-11, publish 25)
+
+📬 A small follow-up to 12.06, straight from your comments. 🕰️ The civic clock never slips back a day, 🌙 evenings move on their own, and 📖 visual novel mode is the default.
+
+### 🕰️ 1. The civic clock
+
+- ⏪ **The date never goes backwards.** Some multiplayer parties saw the date fall back from day 3 to day 2 and then sit at 19:00 for many turns. The clock now remembers the latest date and time it reached, and if it ever reads an older one, it puts the newer one back instead of carrying the old one forward. 🙏 Thanks to the players who reported it in the comments. We only test in singleplayer, so tell us if your multiplayer clock still slips.
+- 🌙 **Evenings move on their own.** A run of quiet turns now steps the evening forward too: 18:00 → 20:00 → 22:00. It stops at 22:00: midnight and the next day still need sleep, a time you name, or travel.
+
+### 📖 2. Display
+
+- 🎬 **Visual novel mode is on by default.** New games open in visual novel mode. You can still switch it off whenever you like.
+
+📂 Changed files: [releases/12.11.changes.md](releases/12.11.changes.md): `otherSettings` and 4 triggers (calendar_day_advance, calendar_days_pass, nx_clock_bootstrap, nx_clock_native_sync).
+
 ## 12.06 — Clock, Arena & Crafting Update (published 2026-12-06, publish 24)
 
 📬 This update comes almost entirely from your /feedback reports and comments since the December Update. 🕰️ Time now moves the way you say it does, 🏟️ the Arena plays fair and pays out properly, 🔧 upgrades actually change your gear, and ⚔️ fights and spars end the way they should.
