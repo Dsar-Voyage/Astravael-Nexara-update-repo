@@ -1,4 +1,4 @@
-# areas: 1594 entries (12.11)
+# areas: 1594 entries (12.14)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

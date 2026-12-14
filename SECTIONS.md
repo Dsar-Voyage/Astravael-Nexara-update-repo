@@ -1,13 +1,13 @@
-# Sections (12.11)
+# Sections (12.14)
 
 Every section of the world, as one file in [`sections/`](sections/). The big sections are also split
 into one file per entry in [`entries/`](entries/). **content** and **settings** sections are safe to
 copy into your own save; leave **meta** sections alone.
 
-| Section | Category | What it holds | Size | Entries | Changed in 12.11 |
+| Section | Category | What it holds | Size | Entries | Changed in 12.14 |
 |---|---|---|---|---|---|
 | [abilities](sections/abilities.json) · [entries](entries/abilities/INDEX.md) | content | Every technique and ability (affinities, magic, combat), with unlock levels and effects | 947,766 B | 869 | no |
-| [aiInstructions](sections/aiInstructions.json) · [entries](entries/aiInstructions/INDEX.md) | settings | Narrator and engine instruction blocks (story, NPCs, encounters, starts) | 357,084 B | 18 | no |
+| [aiInstructions](sections/aiInstructions.json) · [entries](entries/aiInstructions/INDEX.md) | settings | Narrator and engine instruction blocks (story, NPCs, encounters, starts) | 357,082 B | 18 | **yes** |
 | [arcs](sections/arcs.json) · [entries](entries/arcs/INDEX.md) | content | Long story arcs | 725 B | 1 | no |
 | [areas](sections/areas.json) · [entries](entries/areas/INDEX.md) | content | Every area inside a location (v38 keeps areas as their own records) | 2,243,873 B | 1594 | no |
 | [attributeSettings](sections/attributeSettings.json) | settings | Attributes and their modifiers | 1,090 B |  | no |
@@ -37,7 +37,7 @@ copy into your own save; leave **meta** sections alone.
 | [narratorStyle](sections/narratorStyle.json) | settings | Narrator voice | 2,019 B |  | no |
 | [npcTypes](sections/npcTypes.json) · [entries](entries/npcTypes/INDEX.md) | content | Types used for generated NPCs | 231,597 B | 61 | no |
 | [npcs](sections/npcs.json) · [entries](entries/npcs/INDEX.md) | content | Every named character: profiles, looks and hidden info | 2,231,873 B | 379 | no |
-| [otherSettings](sections/otherSettings.json) | settings | Miscellaneous numbers | 121 B |  | **yes** |
+| [otherSettings](sections/otherSettings.json) | settings | Miscellaneous numbers | 121 B |  | no |
 | [premadeCharacters](sections/premadeCharacters.json) · [entries](entries/premadeCharacters/INDEX.md) | content | The premade player characters | 39,923 B | 20 | no |
 | [progressionSettings](sections/progressionSettings.json) | settings | Levelling cadence | 1,933 B |  | no |
 | [questTriggers](sections/questTriggers.json) · [entries](entries/questTriggers/INDEX.md) | content | Quest progress triggers | 50,102 B | 57 | no |
@@ -56,5 +56,5 @@ copy into your own save; leave **meta** sections alone.
 | [tipSettings](sections/tipSettings.json) | settings | Loading tips | 6,195 B |  | no |
 | [traitCategories](sections/traitCategories.json) · [entries](entries/traitCategories/INDEX.md) | content | Trait categories (species, backgrounds, affinities ...) | 53,282 B | 14 | no |
 | [traits](sections/traits.json) · [entries](entries/traits/INDEX.md) | content | Every trait: species, Houses, affinities, backgrounds and their narrator rules | 2,282,309 B | 1829 | no |
-| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, events, combat, homes, portrait looks ... | 2,128,342 B | 896 | **yes** |
+| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, events, combat, homes, portrait looks ... | 2,129,033 B | 896 | **yes** |
 | [worldLore](sections/worldLore.json) · [entries](entries/worldLore/INDEX.md) | content | World lore entries | 983,350 B | 630 | no |

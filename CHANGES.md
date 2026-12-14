@@ -9,6 +9,23 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.14 — Clear Calls (published 2026-12-14, publish 26)
+
+🥊 A small fix release: the combat bookkeeping lines that showed up as code in your story now read as part of the scene.
+
+### 🥊 1. Combat calls read like the story
+
+- 🧾 **No more code lines.** Spars, Arena bouts, knockouts, care and deaths used to leave a line like `[[NX5 BOUT START|Doren Kelon|Brena Solh]]` in the story. They now read as a short narrator line, for example "Spar begins — Doren Kelon, refereed by Brena Solh." and "Spar ends — Doren Kelon, refereed by Brena Solh."
+- 📋 **The full set:** Spar begins / Spar ends, Arena bout begins / Arena bout ends, Down but breathing, Confirmed dead, Care given.
+- 🎬 **Visual novel mode:** the line shows as narration, never as a character speaking.
+- 🧑‍🤝‍🧑 **Right names:** the narrator names your opponent, never you.
+- 💾 **Older games:** a game started before 12.14 keeps the old lines until you start a new one or bring 12.14 in with the Save Updater. In an updated game, the old lines in its history are still read.
+
+### 🔜 Known issues
+
+- ⏱️ Now and then the narrator writes "Spar begins" a moment early, while you're still warming up. The game ignores an early call, and the spar is still recorded when it ends.
+- 🏟️ The Arena bracket and Quilrath checkpoint lines (`NX-BRACKET-…`, `NX-QUILRATH-CLEAR`) still look like code. They're next.
+
 ## 12.11 — Clock Polish (published 2026-12-11, publish 25)
 
 📬 A small follow-up to 12.06, straight from your comments. 🕰️ The civic clock never slips back a day, 🌙 evenings move on their own, and 📖 visual novel mode is the default.
