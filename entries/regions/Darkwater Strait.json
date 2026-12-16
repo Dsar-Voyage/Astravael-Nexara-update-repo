@@ -3,33 +3,43 @@
     "id": "Darkwater Strait",
     "components": {
       "Region": {
-        "x": 10,
-        "y": -18,
-        "name": "Darkwater Strait",
-        "basicInfo": "[Transit · Low] South along the channel the water brightens again between two darker reaches, running clear blue under a light swell. Black shelf rock edges the eastern side, and there are gaps in it where a flier can get down onto stone above the surf. Most movement through here runs the length of the strait rather than across it, so the traffic keeps to the middle. That shelf is the Ashen Coast, with pale grit banked against it above the reach of the water. The gaps are narrow and easily overshot, and they show from the air as breaks in the line of surf rather than as anything on the stone.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e826d9df-2c7c-444d-a6a2-8089afd11e1d.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Darkwater Strait holds standing water in its hollows and no soil worth the name. Starian bandits are not unknown on lonely coast, and cover here shelters them as readily as a traveller.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 10,
+          "y": -18
+        }
       },
       "Order": {
         "order": 276
+      },
+      "Name": {
+        "name": "Darkwater Strait"
+      },
+      "Description": {
+        "text": "[Transit · Low] South along the channel the water brightens again between two darker reaches, running clear blue under a light swell. Black shelf rock edges the eastern side, and there are gaps in it where a flier can get down onto stone above the surf. Most movement through here runs the length of the strait rather than across it, so the traffic keeps to the middle. That shelf is the Ashen Coast, with pale grit banked against it above the reach of the water. The gaps are narrow and easily overshot, and they show from the air as breaks in the line of surf rather than as anything on the stone."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Darkwater Strait holds standing water in its hollows and no soil worth the name. Starian bandits are not unknown on lonely coast, and cover here shelters them as readily as a traveller."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e826d9df-2c7c-444d-a6a2-8089afd11e1d.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

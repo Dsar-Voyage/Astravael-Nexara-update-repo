@@ -3,45 +3,49 @@
     "id": "Volen Compound",
     "components": {
       "Location": {
-        "name": "Volen Compound",
-        "region": "The House Precincts",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Volen Compound represents Ignivex in the capital as something far broader than fire combat: thermal materials expertise, food and feast traditions, memorial practice, energy knowledge, and a direct emotional style that many Relstaris officials find difficult to handle. It is warm in every sense, opening its hearth hall and feast chamber to the public and keeping an emergency heat response team on standby for the city. Politically, it is impatient, and it does not disguise it. The compound stands on the same inherited ground as its neighbors, with ancient star-metal footings and old reused conduits beneath, but the house has rebuilt above them in its own materials, so dark heat-worked metal and deep fired surfaces run where the rest of the shared ground shows pale stone and glass. Nothing here matches the frontages on either side, and nobody has ever suggested that it should. Corelight reaches the outer courts through the civic markings and moves with routing, but inside the compound the light is mostly its own, hearth and forge and ember, which is why the buildings look occupied at hours when their neighbors look closed. Materials, contract work, and trade support are sold at posted terms, the public meals are given without charge and paid for by the house, and the distinction between the two is something the delegation explains far more often than it should have to.",
-        "hiddenInfo": "Volen's practical usefulness in the capital is also its political leverage. The Emergency Heat Response Bay is a genuine civic asset that the city relies on during fire, geothermal, and high-temperature incidents, and every deployment strengthens an argument the house is already making about being taken seriously between crises. The Direct Complaint Desk was created after Volen representatives refused to keep routing concerns through five layers of polite administration; it now receives complaints from residents with no connection to the house at all, a habit that quietly embarrasses several Republic offices. Memorial practice on the Ember Terrace regularly collides with Dravon, since Volen's remembrance of war losses names specific causes that the Dravon delegation disputes in public. Ignivex materials also become critical during city failures, giving the Trade Office influence well out of proportion to its size. Finally, more honest negotiation happens over a shared meal in the Feast Chamber than in any formal session, a fact Volen exploits deliberately.",
-        "x": 25,
-        "y": -122,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/349c3a60-aa1b-4ae0-8e74-3ebc56f89d29.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Volen Hearth Hall": true,
-          "Ignivex Delegation Office": true,
-          "Thermal Materials Gallery": true,
-          "Controlled Flame Court": true,
-          "Public Feast Chamber": true,
-          "Memorial Ember Terrace": true,
-          "Volen Residential Wing": true,
-          "Emergency Heat Response Bay": true,
-          "Cultural Performance Room": true,
-          "Direct Complaint Desk": true,
-          "Ignivex Trade Office": true,
-          "Cooling Garden": true
-        }
+        "entryAreaId": "Volen Hearth Hall",
+        "parentRegion": "The House Precincts"
       },
       "Order": {
         "order": 59
+      },
+      "Transform": {
+        "position": {
+          "x": 25,
+          "y": -122
+        }
+      },
+      "Name": {
+        "name": "Volen Compound"
+      },
+      "Description": {
+        "text": "The Volen Compound represents Ignivex in the capital as something far broader than fire combat: thermal materials expertise, food and feast traditions, memorial practice, energy knowledge, and a direct emotional style that many Relstaris officials find difficult to handle. It is warm in every sense, opening its hearth hall and feast chamber to the public and keeping an emergency heat response team on standby for the city. Politically, it is impatient, and it does not disguise it. The compound stands on the same inherited ground as its neighbors, with ancient star-metal footings and old reused conduits beneath, but the house has rebuilt above them in its own materials, so dark heat-worked metal and deep fired surfaces run where the rest of the shared ground shows pale stone and glass. Nothing here matches the frontages on either side, and nobody has ever suggested that it should. Corelight reaches the outer courts through the civic markings and moves with routing, but inside the compound the light is mostly its own, hearth and forge and ember, which is why the buildings look occupied at hours when their neighbors look closed. Materials, contract work, and trade support are sold at posted terms, the public meals are given without charge and paid for by the house, and the distinction between the two is something the delegation explains far more often than it should have to."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Volen's practical usefulness in the capital is also its political leverage. The Emergency Heat Response Bay is a genuine civic asset that the city relies on during fire, geothermal, and high-temperature incidents, and every deployment strengthens an argument the house is already making about being taken seriously between crises. The Direct Complaint Desk was created after Volen representatives refused to keep routing concerns through five layers of polite administration; it now receives complaints from residents with no connection to the house at all, a habit that quietly embarrasses several Republic offices. Memorial practice on the Ember Terrace regularly collides with Dravon, since Volen's remembrance of war losses names specific causes that the Dravon delegation disputes in public. Ignivex materials also become critical during city failures, giving the Trade Office influence well out of proportion to its size. Finally, more honest negotiation happens over a shared meal in the Feast Chamber than in any formal session, a fact Volen exploits deliberately."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/349c3a60-aa1b-4ae0-8e74-3ebc56f89d29.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

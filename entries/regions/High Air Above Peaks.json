@@ -3,33 +3,43 @@
     "id": "High Air Above Peaks",
     "components": {
       "Region": {
-        "x": 12,
-        "y": -1,
-        "name": "High Air Above Peaks",
-        "basicInfo": "[Transit · High] High air with nothing under it but more air, the blue thinning toward the top of the frame and hazing along its lower edge. The ridges of the Silver Peaks stand off to the south, snow showing on their upper faces. Light arrives without obstruction and carries no warmth with it, so anything facing the sun heats while everything in shadow stays bitter. Cloud is scarce and what there is lies well below. The haze along the lower edge is not weather but distance, piled up until the far ground loses its colour and keeps only its shape. Fliers at this level work in cold moving air and do not stay in it longer than a crossing requires.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c76b8b7-a81e-47ce-8dc8-04b921919de9.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Thin cold air over High Air Above Peaks, with bare rock and old snow beneath and no footing that could be called a landing. Exposure is the hazard; nothing here ambushes anyone who is not already lost.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 12,
+          "y": -1
+        }
       },
       "Order": {
         "order": 11
+      },
+      "Name": {
+        "name": "High Air Above Peaks"
+      },
+      "Description": {
+        "text": "[Transit · High] High air with nothing under it but more air, the blue thinning toward the top of the frame and hazing along its lower edge. The ridges of the Silver Peaks stand off to the south, snow showing on their upper faces. Light arrives without obstruction and carries no warmth with it, so anything facing the sun heats while everything in shadow stays bitter. Cloud is scarce and what there is lies well below. The haze along the lower edge is not weather but distance, piled up until the far ground loses its colour and keeps only its shape. Fliers at this level work in cold moving air and do not stay in it longer than a crossing requires."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Thin cold air over High Air Above Peaks, with bare rock and old snow beneath and no footing that could be called a landing. Exposure is the hazard; nothing here ambushes anyone who is not already lost."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c76b8b7-a81e-47ce-8dc8-04b921919de9.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

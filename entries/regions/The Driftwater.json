@@ -3,33 +3,43 @@
     "id": "The Driftwater",
     "components": {
       "Region": {
-        "x": 10,
-        "y": -11,
-        "name": "The Driftwater",
-        "basicInfo": "[Transit · Moderate] Broad bright water with a slow set to it, moving along the channel rather than across, so that anything adrift here travels. Light off the surface turns strong and low-angled at the ends of the day. The green edge of the Verdant Coast holds in view to the west, and eastward the same open blue continues with nothing between to land on. The green edge there is cliffed and forested above the water, and it is the only relief anywhere in the frame. The set carries steadily down the length of the channel and holds its direction through the day, so a flier who stops working is moved without noticing it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e93de35d-2473-4d84-911e-02acad963405.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The Driftwater is transit air over deep water, crossed rather than visited. Nothing here needs story evidence except the weather.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 10,
+          "y": -11
+        }
       },
       "Order": {
         "order": 168
+      },
+      "Name": {
+        "name": "The Driftwater"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Broad bright water with a slow set to it, moving along the channel rather than across, so that anything adrift here travels. Light off the surface turns strong and low-angled at the ends of the day. The green edge of the Verdant Coast holds in view to the west, and eastward the same open blue continues with nothing between to land on. The green edge there is cliffed and forested above the water, and it is the only relief anywhere in the frame. The set carries steadily down the length of the channel and holds its direction through the day, so a flier who stops working is moved without noticing it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Driftwater is transit air over deep water, crossed rather than visited. Nothing here needs story evidence except the weather."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e93de35d-2473-4d84-911e-02acad963405.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

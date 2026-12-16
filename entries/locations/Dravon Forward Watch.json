@@ -3,37 +3,49 @@
     "id": "Dravon Forward Watch",
     "components": {
       "Location": {
-        "name": "Dravon Forward Watch",
-        "region": "The Outer Blockworks",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 13,
-        "y": -5,
-        "basicInfo": "A Dravon security outpost stands on the edge of Quilrath's outer blockworks, where gray composite structures give way to open volcanic rock. Ward-Class drones hold a perimeter grid while ground patrols sweep the approaches. From this boundary post, the watch monitors the eastern wilderness for unauthorized movement, smuggling routes, and Dustrunner incursions toward the city's outer districts.",
-        "hiddenInfo": "House Dravon uses this outpost as a staging point for sweeps into the wilderness east of Quilrath. In Deephold, the patrol rotation runs undermanned, and the eastern perimeter holds blind spots that smugglers and Claimant scouts have learned to exploit. The drone grid also suffers a maintenance gap every third cycle that a careful observer can time.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2d68466c-500a-4d8a-8e11-4a47a8325cb0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Patrol Staging Yard": true,
-          "Dravon Beacon Line": true,
-          "Observation Gantry": true,
-          "Eastern Scree Approach": true
-        }
+        "entryAreaId": "Patrol Staging Yard",
+        "parentRegion": "The Outer Blockworks"
       },
       "Order": {
         "order": 138
+      },
+      "Transform": {
+        "position": {
+          "x": 13,
+          "y": -5
+        }
+      },
+      "Name": {
+        "name": "Dravon Forward Watch"
+      },
+      "Description": {
+        "text": "A Dravon security outpost stands on the edge of Quilrath's outer blockworks, where gray composite structures give way to open volcanic rock. Ward-Class drones hold a perimeter grid while ground patrols sweep the approaches. From this boundary post, the watch monitors the eastern wilderness for unauthorized movement, smuggling routes, and Dustrunner incursions toward the city's outer districts."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "House Dravon uses this outpost as a staging point for sweeps into the wilderness east of Quilrath. In Deephold, the patrol rotation runs undermanned, and the eastern perimeter holds blind spots that smugglers and Claimant scouts have learned to exploit. The drone grid also suffers a maintenance gap every third cycle that a careful observer can time."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2d68466c-500a-4d8a-8e11-4a47a8325cb0.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

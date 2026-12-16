@@ -3,38 +3,49 @@
     "id": "Deepcanopy Hunting Ground",
     "components": {
       "Location": {
-        "name": "Deepcanopy Hunting Ground",
-        "region": "Roadcut Forest",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 8,
-        "x": 0,
-        "y": 0,
-        "basicInfo": "A stretch of old-growth Nexaran forest where the canopy closes overhead and filtered light reaches the forest floor in shifting columns. Game trails cross between the root buttresses and fallen trunks, while the territorial calls of Ridgewing birds echo from the upper branches.",
-        "hiddenInfo": "Trailhound packs hunt through these woods in coordinated sweeps, and Ridgewing nesting pairs defend their canopy territory aggressively during Highfire. After rain falls, Fieldmoth swarms gather thickly near fungal deadfall. The Frontier Care House occasionally sends out patrols to clear predator pressure from the nearby route corridors.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9c91c33-da85-4172-8a24-18dbbccde6c5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Canopy Break Clearing": true,
-          "Root-Buttress Trail": true,
-          "Ridgewing Nesting Stand": true,
-          "Stream Crossing": true,
-          "Fallen Trunk Ridge": true
-        }
+        "entryAreaId": "Canopy Break Clearing",
+        "parentRegion": "Roadcut Forest"
       },
       "Order": {
         "order": 128
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Deepcanopy Hunting Ground"
+      },
+      "Description": {
+        "text": "A stretch of old-growth Nexaran forest where the canopy closes overhead and filtered light reaches the forest floor in shifting columns. Game trails cross between the root buttresses and fallen trunks, while the territorial calls of Ridgewing birds echo from the upper branches."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Trailhound packs hunt through these woods in coordinated sweeps, and Ridgewing nesting pairs defend their canopy territory aggressively during Highfire. After rain falls, Fieldmoth swarms gather thickly near fungal deadfall. The Frontier Care House occasionally sends out patrols to clear predator pressure from the nearby route corridors."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9c91c33-da85-4172-8a24-18dbbccde6c5.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

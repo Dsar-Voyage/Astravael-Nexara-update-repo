@@ -3,41 +3,49 @@
     "id": "The Handoff",
     "components": {
       "Location": {
-        "name": "The Handoff",
-        "region": "Route's End Station",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Handoff is the local nickname for the Dustfall-facing Separate Accord support outpost on the corridor, a mixed settlement built from inherited service structures and newer modular shelters. Old footings and reused plating support dwellings, shelters, and service rooms added over time by whoever needed them, and the entire outpost is kept sealed, swept, and maintained against the dry wind that scours the frontier on either side. A small permanent core of care workers, maintainers, coordinators, and resident households serves a much larger rotating population of route travelers. The outpost is not a headquarters, holds no corridor territory, recognizes no central leader, and recruits nobody: receiving aid or selling supplies here makes a person nothing in particular. Responsibility attaches to specific tasks rather than standing authority, and residents who disagree are neither expelled nor reclassified. Its original builder, founding date, and deep provenance remain unassigned; instead of a founding story, the structures carry dated repairs marked with the names of their current maintainers. Its promise is modest: put the burden down, receive an honest account of what help exists, and make the next decision with something other than fear available.\n\nWork on offer here: The Handoff — Before the Food Runs Out.",
-        "hiddenInfo": "The settlement's central argument is how to remain useful without letting usefulness become ownership, and every delay here becomes somebody else's washing, repair, meal, or missed sleep. Both Archive and Edge people receive help here and neither wing commands the other; the place is no headquarters, holds no corridor territory, and keeps no master registry of protected people or cells. The Exchange Bench deliberately refuses to join its supply receipts to its lists of travelers, and Archive members handle their own protected material through their own cells rather than through the Bench. Care is given by clinical need rather than usefulness to either wing, which regularly means a wounded Edge fighter and a frightened escapee are treated in the same room. Responsibility attaches to specific tasks, not to permanent authority: a clinician directs treatment, a maintainer can isolate unsafe equipment, and a dissenting resident is not expelled, recruited, or classified as disloyal. Funding comes from donations, purchased services, household contributions, and paid supply contracts, and residents may decline a donor's terms that would compromise care or private shelter. The outpost's original builder, founding date, capacities, and census are unassigned, and its repairs have dates and present maintainers rather than a founding story.",
-        "x": -3,
-        "y": 3,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/73511ca9-650a-4108-b3b0-d67d2fe4a576.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Receiving Apron": true,
-          "The Exchange Bench": true,
-          "The Care Room": true,
-          "The Common Table": true,
-          "The Household Walk": true,
-          "The Repair Bay": true,
-          "The Service Spine": true,
-          "The Rest and Departure Room": true
-        }
+        "entryAreaId": "The Receiving Apron",
+        "parentRegion": "Route's End Station"
       },
       "Order": {
         "order": 110
+      },
+      "Transform": {
+        "position": {
+          "x": -3,
+          "y": 3
+        }
+      },
+      "Name": {
+        "name": "The Handoff"
+      },
+      "Description": {
+        "text": "The Handoff is the local nickname for the Dustfall-facing Separate Accord support outpost on the corridor, a mixed settlement built from inherited service structures and newer modular shelters. Old footings and reused plating support dwellings, shelters, and service rooms added over time by whoever needed them, and the entire outpost is kept sealed, swept, and maintained against the dry wind that scours the frontier on either side. A small permanent core of care workers, maintainers, coordinators, and resident households serves a much larger rotating population of route travelers. The outpost is not a headquarters, holds no corridor territory, recognizes no central leader, and recruits nobody: receiving aid or selling supplies here makes a person nothing in particular. Responsibility attaches to specific tasks rather than standing authority, and residents who disagree are neither expelled nor reclassified. Its original builder, founding date, and deep provenance remain unassigned; instead of a founding story, the structures carry dated repairs marked with the names of their current maintainers. Its promise is modest: put the burden down, receive an honest account of what help exists, and make the next decision with something other than fear available.\n\nWork on offer here: The Handoff — Before the Food Runs Out."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The settlement's central argument is how to remain useful without letting usefulness become ownership, and every delay here becomes somebody else's washing, repair, meal, or missed sleep. Both Archive and Edge people receive help here and neither wing commands the other; the place is no headquarters, holds no corridor territory, and keeps no master registry of protected people or cells. The Exchange Bench deliberately refuses to join its supply receipts to its lists of travelers, and Archive members handle their own protected material through their own cells rather than through the Bench. Care is given by clinical need rather than usefulness to either wing, which regularly means a wounded Edge fighter and a frightened escapee are treated in the same room. Responsibility attaches to specific tasks, not to permanent authority: a clinician directs treatment, a maintainer can isolate unsafe equipment, and a dissenting resident is not expelled, recruited, or classified as disloyal. Funding comes from donations, purchased services, household contributions, and paid supply contracts, and residents may decline a donor's terms that would compromise care or private shelter. The outpost's original builder, founding date, capacities, and census are unassigned, and its repairs have dates and present maintainers rather than a founding story."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/73511ca9-650a-4108-b3b0-d67d2fe4a576.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Impenetrable Dark",
     "components": {
       "Region": {
-        "x": 4,
-        "y": -20,
-        "name": "The Impenetrable Dark",
-        "basicInfo": "[Transit · Moderate] Impenetrable dark water, blue only by name, taking the sun without returning it and holding the same tone from one edge of the frame to the other. The surface carries no white at any point and shows its movement only as a slow tilting of the whole frame. The swell moves slowly and does not break. No cloud stands over it. Sky above is clear and pales toward the horizon, and the contrast between the two makes the water look heavier than it is. Crossings here are the longest sort of empty flying, and crews keep to a set altitude by habit, because nothing below will correct them.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ca8cfba-90f9-497f-bdd2-0cc081f4ce9a.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Over The Impenetrable Dark the wind is the only fixed thing, and it changes. Distance is the danger; the sea itself is indifferent.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 4,
+          "y": -20
+        }
       },
       "Order": {
         "order": 302
+      },
+      "Name": {
+        "name": "The Impenetrable Dark"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Impenetrable dark water, blue only by name, taking the sun without returning it and holding the same tone from one edge of the frame to the other. The surface carries no white at any point and shows its movement only as a slow tilting of the whole frame. The swell moves slowly and does not break. No cloud stands over it. Sky above is clear and pales toward the horizon, and the contrast between the two makes the water look heavier than it is. Crossings here are the longest sort of empty flying, and crews keep to a set altitude by habit, because nothing below will correct them."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Over The Impenetrable Dark the wind is the only fixed thing, and it changes. Distance is the danger; the sea itself is indifferent."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ca8cfba-90f9-497f-bdd2-0cc081f4ce9a.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

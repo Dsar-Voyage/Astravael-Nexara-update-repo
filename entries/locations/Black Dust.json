@@ -3,42 +3,49 @@
     "id": "Black Dust",
     "components": {
       "Location": {
-        "name": "Black Dust",
-        "region": "Black Dust Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "basicInfo": "Black Dust is Tessik Luxaryn's low-lit establishment on the less legible edge of the settlement, a place where criminal, mercenary, and covert business gets settled over a table rather than at gunpoint. Built from old stone and cargo plating, the structure keeps the hard desert glare outside its door. Within, the walls are deadened, windows are scarce, and the light is shaded down to pools of lamplight over the tables. Gang negotiations, refugee movement, informants, and stolen technology all pass through the same space. The quiet danger here lies in the dangerous decisions people make across the tables rather than in constant violence. The room is generally orderly, drinks arrive without commentary, and any dispute that starts inside is expected to finish elsewhere. No crew owns the place and none is permitted to act as though it does—the condition on which everyone is served. Ordinary needs are met alongside covert ones, in a settlement where a smuggler may be the only person able to move medicine and a known killer may run a transport service that fulfills every contract it takes. Tessik sells introductions rather than loyalty, sets a price on both, and is candid about the difference with anyone who mistakes one for the other.",
-        "hiddenInfo": "Tessik's value lies in selling introductions rather than loyalty, and he keeps the room functional by ensuring no single faction can treat the establishment as its own territory. A Dravon contact holds a known seat here, an arrangement that Accord-sympathetic patrons tolerate because knowing exactly where the contact sits is worth more than driving him out. Nyra Sorel's claimed history conflicts with Ovar Kethrin's missing-person records and Miren Tal's identity files, and at least one of those three accounts is a deliberate fabrication. False safe-passage offers are sold under this roof alongside genuine ones, and the two cannot be told apart by price. Selka Vaereth negotiates here on behalf of the Black Pennant and distrusts Nyra on an instinct she has not justified. With the Corsair shipment missing, either Tessik or Nyra can supply a route toward the cargo network, and whoever supplies it will attach conditions that only become clear after the fact. In the quiet corner, the refugees are not automatically innocent of unrelated conduct, and the staff do not ask.",
-        "x": 0,
-        "y": -3,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fdf40189-c242-4a9c-9e2d-ed5f8d0940ca.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Floor": true,
-          "Tessik's Booth": true,
-          "Rear Deal Room": true,
-          "Unmarked Storage": true,
-          "Smuggler Exit": true,
-          "Gang Table": true,
-          "Quiet Refugee Corner": true,
-          "Dravon Contact Seat": true,
-          "Privacy Booths": true
-        }
+        "entryAreaId": "Main Floor",
+        "parentRegion": "Black Dust Quarter"
       },
       "Order": {
         "order": 3
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": -3
+        }
+      },
+      "Name": {
+        "name": "Black Dust"
+      },
+      "Description": {
+        "text": "Black Dust is Tessik Luxaryn's low-lit establishment on the less legible edge of the settlement, a place where criminal, mercenary, and covert business gets settled over a table rather than at gunpoint. Built from old stone and cargo plating, the structure keeps the hard desert glare outside its door. Within, the walls are deadened, windows are scarce, and the light is shaded down to pools of lamplight over the tables. Gang negotiations, refugee movement, informants, and stolen technology all pass through the same space. The quiet danger here lies in the dangerous decisions people make across the tables rather than in constant violence. The room is generally orderly, drinks arrive without commentary, and any dispute that starts inside is expected to finish elsewhere. No crew owns the place and none is permitted to act as though it does—the condition on which everyone is served. Ordinary needs are met alongside covert ones, in a settlement where a smuggler may be the only person able to move medicine and a known killer may run a transport service that fulfills every contract it takes. Tessik sells introductions rather than loyalty, sets a price on both, and is candid about the difference with anyone who mistakes one for the other."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Tessik's value lies in selling introductions rather than loyalty, and he keeps the room functional by ensuring no single faction can treat the establishment as its own territory. A Dravon contact holds a known seat here, an arrangement that Accord-sympathetic patrons tolerate because knowing exactly where the contact sits is worth more than driving him out. Nyra Sorel's claimed history conflicts with Ovar Kethrin's missing-person records and Miren Tal's identity files, and at least one of those three accounts is a deliberate fabrication. False safe-passage offers are sold under this roof alongside genuine ones, and the two cannot be told apart by price. Selka Vaereth negotiates here on behalf of the Black Pennant and distrusts Nyra on an instinct she has not justified. With the Corsair shipment missing, either Tessik or Nyra can supply a route toward the cargo network, and whoever supplies it will attach conditions that only become clear after the fact. In the quiet corner, the refugees are not automatically innocent of unrelated conduct, and the staff do not ask."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fdf40189-c242-4a9c-9e2d-ed5f8d0940ca.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

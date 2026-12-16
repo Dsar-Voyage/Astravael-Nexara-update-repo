@@ -3,48 +3,49 @@
     "id": "The Vein Market",
     "components": {
       "Location": {
-        "name": "The Vein Market",
-        "region": "The Grand Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Vein Market is the best-known name for a market that never occupies one permanent shape, moving between old service spaces, closed legal businesses, hidden cargo routes, private residences, and abandoned structures. Everyone in Low Relstaris knows it exists and knows how to ask after it; almost nobody knows where it will be next. It sells restricted goods, information, discreet services, and emergency supplies, and it can help people the official systems will not. Because it borrows its rooms, it has no architecture of its own: one cycle it fills a stripped service hall lined in old star-metal, the next a shuttered shopfront with the fittings still in place, and the color of any given pitch belongs to whatever building is hosting it. What travels with the Market is the lighting, portable and harsh, and the layout, which always leaves sightlines to every entrance and a clear run toward the exit. Trading begins after the Corelight drops toward evening routing and thins before the maintenance windows, when crews are moving and attention is cheap. Everything is paid for, mostly in credit and sometimes in obligation, and the second kind is the expensive one. The Market's rules are real, locally enforced, and the only reason it is survivable.\n\nWork on offer here: Relstaris — The Deepways Passenger (ask Kessa Ruun).",
-        "hiddenInfo": "Only the Market's current pitch is concealed; the Market itself is common knowledge, and its reputation is the reason people find it. Its rules are real and locally enforced, which is what makes it survivable: the Underworld Food Hall is neutral ground, the Moving Exit is relocated on a schedule that defeats raids, and the peacekeepers protect customers the law failed. The cost is the Debt Ledger Hall, where informal loans convert into obligations and, eventually, into people used as collateral. Civic officials depend on the Scarcity Auction more than any of them will state publicly, and legal supply failures in the capital are followed within hours by price movements here. Right now the Reputation Knife Desk is running a fabricated-evidence campaign against an Academy student whose family cannot afford to contest it, and the Quiet Return Counter is holding house property nobody can be seen to reclaim.",
-        "x": 162,
-        "y": -200,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c09aaf6-f4d4-4ba2-915e-a99658d57aa1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Restricted Technology Stalls": true,
-          "Information Broker Court": true,
-          "Unlicensed Medical Room": true,
-          "False Credential Office": true,
-          "Hidden Cargo Exchange": true,
-          "Smuggler's Passage": true,
-          "Stolen House Goods Market": true,
-          "Vein Market Contract Rooms": true,
-          "Underworld Food Hall": true,
-          "The Moving Exit": true,
-          "Scarcity Auction": true,
-          "Reputation Knife Desk": true,
-          "Quiet Return Counter": true,
-          "No Questions Workshop": true,
-          "Debt Ledger Hall": true
-        }
+        "entryAreaId": "Restricted Technology Stalls",
+        "parentRegion": "The Grand Approach"
       },
       "Order": {
         "order": 81
+      },
+      "Transform": {
+        "position": {
+          "x": 162,
+          "y": -200
+        }
+      },
+      "Name": {
+        "name": "The Vein Market"
+      },
+      "Description": {
+        "text": "The Vein Market is the best-known name for a market that never occupies one permanent shape, moving between old service spaces, closed legal businesses, hidden cargo routes, private residences, and abandoned structures. Everyone in Low Relstaris knows it exists and knows how to ask after it; almost nobody knows where it will be next. It sells restricted goods, information, discreet services, and emergency supplies, and it can help people the official systems will not. Because it borrows its rooms, it has no architecture of its own: one cycle it fills a stripped service hall lined in old star-metal, the next a shuttered shopfront with the fittings still in place, and the color of any given pitch belongs to whatever building is hosting it. What travels with the Market is the lighting, portable and harsh, and the layout, which always leaves sightlines to every entrance and a clear run toward the exit. Trading begins after the Corelight drops toward evening routing and thins before the maintenance windows, when crews are moving and attention is cheap. Everything is paid for, mostly in credit and sometimes in obligation, and the second kind is the expensive one. The Market's rules are real, locally enforced, and the only reason it is survivable.\n\nWork on offer here: Relstaris — The Deepways Passenger (ask Kessa Ruun)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Only the Market's current pitch is concealed; the Market itself is common knowledge, and its reputation is the reason people find it. Its rules are real and locally enforced, which is what makes it survivable: the Underworld Food Hall is neutral ground, the Moving Exit is relocated on a schedule that defeats raids, and the peacekeepers protect customers the law failed. The cost is the Debt Ledger Hall, where informal loans convert into obligations and, eventually, into people used as collateral. Civic officials depend on the Scarcity Auction more than any of them will state publicly, and legal supply failures in the capital are followed within hours by price movements here. Right now the Reputation Knife Desk is running a fabricated-evidence campaign against an Academy student whose family cannot afford to contest it, and the Quiet Return Counter is holding house property nobody can be seen to reclaim."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c09aaf6-f4d4-4ba2-915e-a99658d57aa1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

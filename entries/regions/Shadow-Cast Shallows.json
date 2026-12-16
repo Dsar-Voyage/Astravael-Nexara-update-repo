@@ -3,33 +3,43 @@
     "id": "Shadow-Cast Shallows",
     "components": {
       "Region": {
-        "x": 3,
-        "y": -3,
-        "name": "Shadow-Cast Shallows",
-        "basicInfo": "[Transit · Moderate] Green-blue shallows tone dominates the water, pale enough that the swell throws its own shadow onto the back of each wave. Those shadows travel with the swell and give the water a worked, folded look that the open sea further out never has. Above the horizon the cloud is broken into separate flat-bottomed pieces. The wind is moderate and the surface only lightly foamed. The flat bottoms all sit at the same level, and the sky between them is a clean untroubled blue. There is nothing in the cell to navigate by and nothing to avoid, so fliers pass through without changing anything.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d76c1bbc-49e7-4e5c-9323-b99952350482.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Over Shadow-Cast Shallows the wind is the only fixed thing, and it changes. A downed traveller is a rescue only if someone saw them go down.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 3,
+          "y": -3
+        }
       },
       "Order": {
         "order": 40
+      },
+      "Name": {
+        "name": "Shadow-Cast Shallows"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Green-blue shallows tone dominates the water, pale enough that the swell throws its own shadow onto the back of each wave. Those shadows travel with the swell and give the water a worked, folded look that the open sea further out never has. Above the horizon the cloud is broken into separate flat-bottomed pieces. The wind is moderate and the surface only lightly foamed. The flat bottoms all sit at the same level, and the sky between them is a clean untroubled blue. There is nothing in the cell to navigate by and nothing to avoid, so fliers pass through without changing anything."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Over Shadow-Cast Shallows the wind is the only fixed thing, and it changes. A downed traveller is a rescue only if someone saw them go down."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d76c1bbc-49e7-4e5c-9323-b99952350482.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

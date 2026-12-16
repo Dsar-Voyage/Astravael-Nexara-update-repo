@@ -3,33 +3,43 @@
     "id": "Salt Ledges",
     "components": {
       "Region": {
-        "x": 20,
-        "y": -12,
-        "name": "Salt Ledges",
-        "basicInfo": "[Transit · Low] Ledges of dark rock lie in wide steps above the water, this cell being more stone than sea, the whole surface pitted and streaked pale where salt has dried on it. Growth is absent. The steps run roughly parallel to the water, which makes the walking along them easier than the walking across them, and the widest takes a landing cleanly. The North Route runs inland to the west, and the ledges between it and the water are the whole of what lies between. Grit collects in the pits and grinds under a boot at every step, which wears the pale streaking off the walking lines.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9854960e-0e4c-4a0d-b863-ec37a53974e8.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Fliers use Salt Ledges as a coast mark; walkers find the going slow and the shelter poor. Wildlife works the tideline; a careless camp attracts it.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 20,
+          "y": -12
+        }
       },
       "Order": {
         "order": 194
+      },
+      "Name": {
+        "name": "Salt Ledges"
+      },
+      "Description": {
+        "text": "[Transit · Low] Ledges of dark rock lie in wide steps above the water, this cell being more stone than sea, the whole surface pitted and streaked pale where salt has dried on it. Growth is absent. The steps run roughly parallel to the water, which makes the walking along them easier than the walking across them, and the widest takes a landing cleanly. The North Route runs inland to the west, and the ledges between it and the water are the whole of what lies between. Grit collects in the pits and grinds under a boot at every step, which wears the pale streaking off the walking lines."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Fliers use Salt Ledges as a coast mark; walkers find the going slow and the shelter poor. Wildlife works the tideline; a careless camp attracts it."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9854960e-0e4c-4a0d-b863-ec37a53974e8.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

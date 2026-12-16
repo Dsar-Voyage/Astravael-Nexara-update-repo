@@ -3,33 +3,43 @@
     "id": "Twin Coast Water",
     "components": {
       "Region": {
-        "x": 1,
-        "y": -12,
-        "name": "Twin Coast Water",
-        "basicInfo": "[Transit · Moderate] Land closes this water on two sides, south and east, where the Verdant Coast comes round, and the sea between runs a solid mid-to-deep blue with low crests on it. The two green edges meet out of frame and the water between them narrows without closing. Cloud is absent. The swell shortens as it approaches the shore and stacks up without breaking in the open. Colour holds the same from the middle of the frame to either shore, since nothing shallow lies between. Fliers cutting the corner rather than following the shoreline take this water and gain time by it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3097daff-9b5c-49db-a4f8-3c17f30c6049.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under Twin Coast Water: a flier who loses a heading here has only the sun to correct it. Wildlife under the surface is possible and rarely seen; bandits do not work water this open.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 1,
+          "y": -12
+        }
       },
       "Order": {
         "order": 178
+      },
+      "Name": {
+        "name": "Twin Coast Water"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Land closes this water on two sides, south and east, where the Verdant Coast comes round, and the sea between runs a solid mid-to-deep blue with low crests on it. The two green edges meet out of frame and the water between them narrows without closing. Cloud is absent. The swell shortens as it approaches the shore and stacks up without breaking in the open. Colour holds the same from the middle of the frame to either shore, since nothing shallow lies between. Fliers cutting the corner rather than following the shoreline take this water and gain time by it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under Twin Coast Water: a flier who loses a heading here has only the sun to correct it. Wildlife under the surface is possible and rarely seen; bandits do not work water this open."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3097daff-9b5c-49db-a4f8-3c17f30c6049.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

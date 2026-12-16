@@ -3,45 +3,49 @@
     "id": "Convergence Festival Grounds",
     "components": {
       "Location": {
-        "name": "Convergence Festival Grounds",
-        "region": "Starfall Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Convergence Festival Grounds are the open district Relstaris built so the whole of Nexara can be celebrated without forcing every large event into the civic center. Fields, pavilion rings, competition courts, and a food mile fill and empty with the festival calendar. On a major convergence, the crowd runs into the hundreds of thousands; between festivals, it is a large, pleasant public park. The ground itself is deliberately plain, with pale, hard-wearing surfacing, low star-glass service housings, anchor points and power taps set flush and left uncovered, and long runs of old conduit reused to feed the temporary grids. Color arrives with the delegations and leaves with them, so the same field is red and gold one season and something else entirely the next, and nothing here is finished in a palette the grounds own. Corelight falls across the open ground unobstructed, and the festival program is built around its routing, with the heavy work of raising and striking staging done in the maintenance windows. Pitches, pavilion slots, and market frames are leased and paid for. Between events, the fields are used by families, by flyers practicing, and by cleanup crews still working through the last convergence.",
-        "hiddenInfo": "Regional rivalry is the true engine driving the grounds. Pavilion placement within the ring is negotiated months in advance and read closely as a statement about standing, and a minor house granted a prominent slot can find itself unexpectedly recognized across the planet. Sabotage of rival programming happens during most seasons and is almost never traced because the Temporary Market Grid and the Festival Worker Camp turn over thousands of unregistered, short-term staff. Crowd Response keeps a standing file on politicians attempting to attach themselves to civic celebrations they did not organize. Even so, the genuine danger here is sheer scale. A lost child or a missing performer inside a crowd of this size is a serious emergency, and every convergence tests the Response Hall's coordination with the Public Protection District. After the crowds depart, cleanup crews routinely turn up property, evidence, and occasionally people who never left.",
-        "x": -160,
-        "y": 143,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8963ba33-3019-4a47-88b6-24adfb00da18.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Grand Festival Field": true,
-          "Regional Pavilion Ring": true,
-          "Public Competition Court": true,
-          "Festival Food Mile": true,
-          "Family Recreation Gardens": true,
-          "Open Flight Showcase": true,
-          "Minor-House Celebration Court": true,
-          "Temporary Market Grid": true,
-          "Public Rest Terraces": true,
-          "Emergency Crowd Response Hall": true,
-          "Festival Worker Camp": true,
-          "After-Festival Grounds": true
-        }
+        "entryAreaId": "Grand Festival Field",
+        "parentRegion": "Starfall Quarter"
       },
       "Order": {
         "order": 79
+      },
+      "Transform": {
+        "position": {
+          "x": -160,
+          "y": 143
+        }
+      },
+      "Name": {
+        "name": "Convergence Festival Grounds"
+      },
+      "Description": {
+        "text": "The Convergence Festival Grounds are the open district Relstaris built so the whole of Nexara can be celebrated without forcing every large event into the civic center. Fields, pavilion rings, competition courts, and a food mile fill and empty with the festival calendar. On a major convergence, the crowd runs into the hundreds of thousands; between festivals, it is a large, pleasant public park. The ground itself is deliberately plain, with pale, hard-wearing surfacing, low star-glass service housings, anchor points and power taps set flush and left uncovered, and long runs of old conduit reused to feed the temporary grids. Color arrives with the delegations and leaves with them, so the same field is red and gold one season and something else entirely the next, and nothing here is finished in a palette the grounds own. Corelight falls across the open ground unobstructed, and the festival program is built around its routing, with the heavy work of raising and striking staging done in the maintenance windows. Pitches, pavilion slots, and market frames are leased and paid for. Between events, the fields are used by families, by flyers practicing, and by cleanup crews still working through the last convergence."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Regional rivalry is the true engine driving the grounds. Pavilion placement within the ring is negotiated months in advance and read closely as a statement about standing, and a minor house granted a prominent slot can find itself unexpectedly recognized across the planet. Sabotage of rival programming happens during most seasons and is almost never traced because the Temporary Market Grid and the Festival Worker Camp turn over thousands of unregistered, short-term staff. Crowd Response keeps a standing file on politicians attempting to attach themselves to civic celebrations they did not organize. Even so, the genuine danger here is sheer scale. A lost child or a missing performer inside a crowd of this size is a serious emergency, and every convergence tests the Response Hall's coordination with the Public Protection District. After the crowds depart, cleanup crews routinely turn up property, evidence, and occasionally people who never left."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8963ba33-3019-4a47-88b6-24adfb00da18.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Wind Ranks",
     "components": {
       "Region": {
-        "x": 6,
-        "y": -2,
-        "name": "The Wind Ranks",
-        "basicInfo": "[Transit · Moderate] Wind is the dominant fact here, steady and single in direction, pushing the whole surface into ordered ranks that show white only at their tops. The blue beneath is strong and clean. The ranks stand at a slight angle to the line of travel, each presenting a long sloped face and a short steep back. High cloud is sparse enough to leave the light unfiltered. Where the tops go white the foam is torn away at once rather than left to lie. A flier working into this wind loses ground across the span, and one running with it arrives early and overheated.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a87b182c-227f-4b6e-9641-18ce1df7fb1b.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under The Wind Ranks: a flier who loses a heading here has only the sun to correct it. Weather arrives from the open quarter with little warning and no shelter.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 6,
+          "y": -2
+        }
       },
       "Order": {
         "order": 25
+      },
+      "Name": {
+        "name": "The Wind Ranks"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Wind is the dominant fact here, steady and single in direction, pushing the whole surface into ordered ranks that show white only at their tops. The blue beneath is strong and clean. The ranks stand at a slight angle to the line of travel, each presenting a long sloped face and a short steep back. High cloud is sparse enough to leave the light unfiltered. Where the tops go white the foam is torn away at once rather than left to lie. A flier working into this wind loses ground across the span, and one running with it arrives early and overheated."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under The Wind Ranks: a flier who loses a heading here has only the sun to correct it. Weather arrives from the open quarter with little warning and no shelter."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a87b182c-227f-4b6e-9641-18ce1df7fb1b.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

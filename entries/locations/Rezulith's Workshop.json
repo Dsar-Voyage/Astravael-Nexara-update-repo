@@ -3,43 +3,49 @@
     "id": "Rezulith's Workshop",
     "components": {
       "Location": {
-        "name": "Rezulith's Workshop",
-        "region": "The Gate Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Workshop is an independent central complex and a living extension of Rezulith Contair's mind: corridors move, tool platforms reconfigure, and entire rooms may be reassigned between visits, so nobody who works here carries a reliable plan of it in their head. It holds the Lumina Core, advanced research, restricted fabrication, the family residence, and the private link to orbit, amid suspended work platforms, layered tool arms, and large prototype silhouettes. The light is restrained and comes from the work rather than from the architecture, the surfaces are pale where they are finished and open where they are not, and the repair channels are less channels than exposed working anatomy. Rezulith holds final technical authority over the Lumina Core, Lunar Gate integrity, the Outer Shell, citywide defense, and anything capable of threatening the wider Contair network, and she is the greatest technical authority in Vexorath without being its sole social authority. The tone is brilliant, shifting, controlled chaos inside precise systems. Reaching the Workshop is not the same as entering it, and being inside it is not clearance for anything within it. Paul Thovex lives with all of this and still tells her when a perfect design makes no sense to an ordinary person.",
-        "hiddenInfo": "Rezulith holds final technical authority over the Lumina Core, Lunar Gate integrity, the Outer Shell, citywide defense, and anything capable of threatening the wider Contair network — she is the greatest technical authority in Vexorath, but not its sole social authority, and her flaw is assuming sufficient understanding makes every decision obvious. The Private Lunar Gate Wing is the restricted surface link to Lumina Reach and is not part of Nexara's public network: nothing about it is self-service, reaching Vexorath puts nobody within reach of it, and standing inside the Workshop is not the same as being cleared to use it — approval is settled before a guest arrives, as a station-operations matter rather than an audience with Rezulith. Two things stay unresolved on purpose. The Seris Transfer Bay's function is undefined: what transfers, in which direction, and why is deliberately unanswered, and a bay bearing Seris's name sits inside the Workshop she does not live in. And Lumina Minor keeps changing Workshop systems without using Rezulith's preferred architecture.\n\nThe Seris Transfer Bay's function is deliberately undefined, and Lumina Minor keeps changing Workshop systems without Rezulith's preferred architecture; Paul Thovex logs each change.",
-        "x": -132,
-        "y": -65,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/13e7c899-43d8-46fa-8ee6-d74d23530443.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Lumina Core Chamber": true,
-          "Private Lunar Gate Wing": true,
-          "Rezulith's Main Fabrication Floor": true,
-          "Seris Transfer Bay": true,
-          "Lumina Major Interface Chamber": true,
-          "Restricted Cold Storage": true,
-          "Prototype Containment Hall": true,
-          "Deep Systems Observatory": true,
-          "Rezulith's Residence": true,
-          "Paul Thovex's modified storage pod marked “Possible Further Use”": true
-        }
+        "entryAreaId": "Lumina Core Chamber",
+        "parentRegion": "The Gate Approach"
       },
       "Order": {
         "order": 108
+      },
+      "Transform": {
+        "position": {
+          "x": -132,
+          "y": -65
+        }
+      },
+      "Name": {
+        "name": "Rezulith's Workshop"
+      },
+      "Description": {
+        "text": "The Workshop is an independent central complex and a living extension of Rezulith Contair's mind: corridors move, tool platforms reconfigure, and entire rooms may be reassigned between visits, so nobody who works here carries a reliable plan of it in their head. It holds the Lumina Core, advanced research, restricted fabrication, the family residence, and the private link to orbit, amid suspended work platforms, layered tool arms, and large prototype silhouettes. The light is restrained and comes from the work rather than from the architecture, the surfaces are pale where they are finished and open where they are not, and the repair channels are less channels than exposed working anatomy. Rezulith holds final technical authority over the Lumina Core, Lunar Gate integrity, the Outer Shell, citywide defense, and anything capable of threatening the wider Contair network, and she is the greatest technical authority in Vexorath without being its sole social authority. The tone is brilliant, shifting, controlled chaos inside precise systems. Reaching the Workshop is not the same as entering it, and being inside it is not clearance for anything within it. Paul Thovex lives with all of this and still tells her when a perfect design makes no sense to an ordinary person."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Rezulith holds final technical authority over the Lumina Core, Lunar Gate integrity, the Outer Shell, citywide defense, and anything capable of threatening the wider Contair network — she is the greatest technical authority in Vexorath, but not its sole social authority, and her flaw is assuming sufficient understanding makes every decision obvious. The Private Lunar Gate Wing is the restricted surface link to Lumina Reach and is not part of Nexara's public network: nothing about it is self-service, reaching Vexorath puts nobody within reach of it, and standing inside the Workshop is not the same as being cleared to use it — approval is settled before a guest arrives, as a station-operations matter rather than an audience with Rezulith. Two things stay unresolved on purpose. The Seris Transfer Bay's function is undefined: what transfers, in which direction, and why is deliberately unanswered, and a bay bearing Seris's name sits inside the Workshop she does not live in. And Lumina Minor keeps changing Workshop systems without using Rezulith's preferred architecture.\n\nThe Seris Transfer Bay's function is deliberately undefined, and Lumina Minor keeps changing Workshop systems without Rezulith's preferred architecture; Paul Thovex logs each change."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/13e7c899-43d8-46fa-8ee6-d74d23530443.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

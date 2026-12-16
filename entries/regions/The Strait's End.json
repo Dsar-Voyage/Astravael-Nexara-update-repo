@@ -3,33 +3,43 @@
     "id": "The Strait's End",
     "components": {
       "Region": {
-        "x": 10,
-        "y": -20,
-        "name": "The Strait's End",
-        "basicInfo": "[Transit · Moderate] Navy water, heavy and slow, marks the southern limit of the channel where it gives out eastward into the Open Ocean. Swells run long and hold very little light. The air is cooler here than anywhere up the strait and carries more moisture with it, and cloud can close the whole reach in without leaving a horizon to fly against. Open Ocean takes the water east of this corner, and the change between the two is felt in the swell before it is seen in the colour. The surface lifts and settles without breaking anywhere across the cell.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8713ec0c-de65-4146-9293-152a4bb81050.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Over The Strait's End the wind is the only fixed thing, and it changes. Wildlife under the surface is possible and rarely seen; bandits do not work water this open.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 10,
+          "y": -20
+        }
       },
       "Order": {
         "order": 308
+      },
+      "Name": {
+        "name": "The Strait's End"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Navy water, heavy and slow, marks the southern limit of the channel where it gives out eastward into the Open Ocean. Swells run long and hold very little light. The air is cooler here than anywhere up the strait and carries more moisture with it, and cloud can close the whole reach in without leaving a horizon to fly against. Open Ocean takes the water east of this corner, and the change between the two is felt in the swell before it is seen in the colour. The surface lifts and settles without breaking anywhere across the cell."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Over The Strait's End the wind is the only fixed thing, and it changes. Wildlife under the surface is possible and rarely seen; bandits do not work water this open."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8713ec0c-de65-4146-9293-152a4bb81050.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

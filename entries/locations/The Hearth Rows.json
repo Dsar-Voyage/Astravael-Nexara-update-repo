@@ -3,44 +3,49 @@
     "id": "The Hearth Rows",
     "components": {
       "Location": {
-        "name": "The Hearth Rows",
-        "region": "o6OtkGiE",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Hearth Rows are Ignivex's residential districts: housing built around communal heat cores, with shared courtyards, neighborhood fire markers and emergency shelters close at hand. This is everyday life under standing pressure — family kitchens, shared heat, children underfoot, and civic defense traditions carried at neighborhood level. The rows are built close and stepped, housing gathered around communal heat cores that are regulated and maintained as common property, with shared courtyards between the blocks, marked heat-safe routes threading through them and reinforced shelters never far from any door. The walls are dark stone, doors stand open for the air, and each block carries a fire marker at its corner with a small maintained flame identifying the row and its muster point. Ordinary life is loud and communal: kitchens opening toward the courts, cooking heat drawn off the shared core, children underfoot on the paving. Alerts interrupt all of it and drills rehearse the interruption, and then the rows go back to what they were doing, because the meals, the repairs and the festival work are what the defending is for. Hospitality arrives faster than a visitor expects, and privacy does not exist at all. Lysa Caldris coordinates the civilian-defense side of it.",
-        "hiddenInfo": "Ordinary domestic life here runs on the assumption that the city will be attacked again. Lysa Caldris's work — neighborhood defense shelters, emergency supply caches, heat-safe routes and civilian alert drills — is woven into the calendar alongside meals and school, and families who treat the drills casually get spoken to by their neighbors rather than by any official. That produces its own friction: households argue over stored supplies, over which children are trusted with shelter keys, and over whether readiness has tipped into fear. The Rows also sit downstream of every other district's tensions. A forge rivalry, a market grudge or a Crucible Yard humiliation comes home at the end of the shift and is aired on the Row Step, and a dispute that outgrows the Row Step becomes the kind that reaches the Smoke Court. Caldris Wallworks connects here, so the district that builds the shelters is the same one the residents already know by name.",
-        "x": 88,
-        "y": 177,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a64d97b-f1bf-4101-80f5-26387fcbbd4b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Communal Heat Cores": true,
-          "The Family Kitchens": true,
-          "The Shared Courtyards": true,
-          "The Emergency Shelters": true,
-          "The Fire Markers": true,
-          "The Drill Yard": true,
-          "The Supply Caches": true,
-          "The Heat-Safe Routes": true,
-          "The Row Step": true,
-          "The Low Flame": true,
-          "Player Home — Ignivex": true
-        }
+        "entryAreaId": "The Communal Heat Cores",
+        "parentRegion": "o6OtkGiE"
       },
       "Order": {
         "order": 123
+      },
+      "Transform": {
+        "position": {
+          "x": 88,
+          "y": 177
+        }
+      },
+      "Name": {
+        "name": "The Hearth Rows"
+      },
+      "Description": {
+        "text": "The Hearth Rows are Ignivex's residential districts: housing built around communal heat cores, with shared courtyards, neighborhood fire markers and emergency shelters close at hand. This is everyday life under standing pressure — family kitchens, shared heat, children underfoot, and civic defense traditions carried at neighborhood level. The rows are built close and stepped, housing gathered around communal heat cores that are regulated and maintained as common property, with shared courtyards between the blocks, marked heat-safe routes threading through them and reinforced shelters never far from any door. The walls are dark stone, doors stand open for the air, and each block carries a fire marker at its corner with a small maintained flame identifying the row and its muster point. Ordinary life is loud and communal: kitchens opening toward the courts, cooking heat drawn off the shared core, children underfoot on the paving. Alerts interrupt all of it and drills rehearse the interruption, and then the rows go back to what they were doing, because the meals, the repairs and the festival work are what the defending is for. Hospitality arrives faster than a visitor expects, and privacy does not exist at all. Lysa Caldris coordinates the civilian-defense side of it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Ordinary domestic life here runs on the assumption that the city will be attacked again. Lysa Caldris's work — neighborhood defense shelters, emergency supply caches, heat-safe routes and civilian alert drills — is woven into the calendar alongside meals and school, and families who treat the drills casually get spoken to by their neighbors rather than by any official. That produces its own friction: households argue over stored supplies, over which children are trusted with shelter keys, and over whether readiness has tipped into fear. The Rows also sit downstream of every other district's tensions. A forge rivalry, a market grudge or a Crucible Yard humiliation comes home at the end of the shift and is aired on the Row Step, and a dispute that outgrows the Row Step becomes the kind that reaches the Smoke Court. Caldris Wallworks connects here, so the district that builds the shelters is the same one the residents already know by name."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a64d97b-f1bf-4101-80f5-26387fcbbd4b.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

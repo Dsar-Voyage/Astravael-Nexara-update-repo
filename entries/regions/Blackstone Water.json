@@ -3,33 +3,43 @@
     "id": "Blackstone Water",
     "components": {
       "Region": {
-        "x": 20,
-        "y": -19,
-        "name": "Blackstone Water",
-        "basicInfo": "[Transit · Moderate] Beside the dark rock of the Ashen Coast to the west, the water runs mid-blue with broken white across it, its colour thrown off by the black stone of the shoreline. The black stone takes all the light that reaches it and returns none, so the shore reads as an absence rather than as a line. Swell arrives obliquely and rebounds into a confused chop close in. Cloud is negligible. Out from the rock the swell recovers its shape and runs on with the white settling into short trails behind it. Fliers keep clear of the shore air here, which comes off the heated rock in rough rising columns.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3cdbc77b-513e-48ca-b02a-575024a8de60.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under Blackstone Water: a flier who loses a heading here has only the sun to correct it. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 20,
+          "y": -19
+        }
       },
       "Order": {
         "order": 298
+      },
+      "Name": {
+        "name": "Blackstone Water"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Beside the dark rock of the Ashen Coast to the west, the water runs mid-blue with broken white across it, its colour thrown off by the black stone of the shoreline. The black stone takes all the light that reaches it and returns none, so the shore reads as an absence rather than as a line. Swell arrives obliquely and rebounds into a confused chop close in. Cloud is negligible. Out from the rock the swell recovers its shape and runs on with the white settling into short trails behind it. Fliers keep clear of the shore air here, which comes off the heated rock in rough rising columns."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under Blackstone Water: a flier who loses a heading here has only the sun to correct it. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3cdbc77b-513e-48ca-b02a-575024a8de60.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

@@ -3,39 +3,49 @@
     "id": "Rux Corsair's Sword School",
     "components": {
       "Location": {
-        "name": "Rux Corsair's Sword School",
-        "region": "Hauler's Row",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The east-bank home of the Corsair swordsmanship tradition: long halls with high windows onto the Longreach, worn training floors, and an archive that matters as much as the training space. It faces the Veltrax Redcourt across the water, and the river between them is the point. Disciplined rather than showy, deliberately. The school stands on the east bank of the Bladebanks within walking distance of Riverrow and Merchant Row, and the Redcourt is a ferry or a flight away, a distance every student can state exactly. Inside, river light crosses the practice floors all morning and the boards are worn pale along the lines the forms actually use, and the contrast with the Redcourt's red angles is deliberate on both banks. Days run to morning forms, graded sparring in the afternoon, archive study, and the steady low-grade awareness of the school directly opposite. Students board in the dormitory wing or rent nearby, instructors correct by moving a wrist rather than by speaking, and families come to watch gradings. Rux Corsair runs the school, and its Blade Courts carry recognised civic authority as one of Helvyra's four dispute channels, so the building is a public institution as much as a training hall. Injuries go up to Bankside Care Hall like everyone else's.",
-        "hiddenInfo": "The Blade Courts carry recognized civic authority as one of Helvyra's four dispute channels, which means an honor matter heard here becomes a public fact the city cannot unhear, and one currently pending would be better for everyone unheard. A challenge was accepted that should not have been accepted, and the Wayline Archive is being consulted to establish whether that acceptance was even procedurally valid: the archive settles disputed points by what its records say happened, so whoever reads it first shapes the outcome. Seryn Corsair crosses to the Redcourt openly, and the dormitory wing holds opinions about that which it does not express to her face; a student defecting to the far bank is the school's oldest fear and its most useful rumor. Student Rentals doubles as an attendance record, and one student's rent is being paid from an unexpected direction. Injuries go to Bankside Care Hall, where they are logged beside the Redcourt's, which is how the unexplained wound pattern became visible at all.",
-        "x": -222,
-        "y": 20,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/84a4404a-10e0-4241-aece-8ac349f14f59.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Training Hall": true,
-          "Wayline Archive": true,
-          "Blade Courts": true,
-          "Student Rentals": true,
-          "Dormitory Wing": true,
-          "River Terrace": true
-        }
+        "entryAreaId": "Main Training Hall",
+        "parentRegion": "Hauler's Row"
       },
       "Order": {
         "order": 115
+      },
+      "Transform": {
+        "position": {
+          "x": -222,
+          "y": 20
+        }
+      },
+      "Name": {
+        "name": "Rux Corsair's Sword School"
+      },
+      "Description": {
+        "text": "The east-bank home of the Corsair swordsmanship tradition: long halls with high windows onto the Longreach, worn training floors, and an archive that matters as much as the training space. It faces the Veltrax Redcourt across the water, and the river between them is the point. Disciplined rather than showy, deliberately. The school stands on the east bank of the Bladebanks within walking distance of Riverrow and Merchant Row, and the Redcourt is a ferry or a flight away, a distance every student can state exactly. Inside, river light crosses the practice floors all morning and the boards are worn pale along the lines the forms actually use, and the contrast with the Redcourt's red angles is deliberate on both banks. Days run to morning forms, graded sparring in the afternoon, archive study, and the steady low-grade awareness of the school directly opposite. Students board in the dormitory wing or rent nearby, instructors correct by moving a wrist rather than by speaking, and families come to watch gradings. Rux Corsair runs the school, and its Blade Courts carry recognised civic authority as one of Helvyra's four dispute channels, so the building is a public institution as much as a training hall. Injuries go up to Bankside Care Hall like everyone else's."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Blade Courts carry recognized civic authority as one of Helvyra's four dispute channels, which means an honor matter heard here becomes a public fact the city cannot unhear, and one currently pending would be better for everyone unheard. A challenge was accepted that should not have been accepted, and the Wayline Archive is being consulted to establish whether that acceptance was even procedurally valid: the archive settles disputed points by what its records say happened, so whoever reads it first shapes the outcome. Seryn Corsair crosses to the Redcourt openly, and the dormitory wing holds opinions about that which it does not express to her face; a student defecting to the far bank is the school's oldest fear and its most useful rumor. Student Rentals doubles as an attendance record, and one student's rent is being paid from an unexpected direction. Injuries go to Bankside Care Hall, where they are logged beside the Redcourt's, which is how the unexplained wound pattern became visible at all."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/84a4404a-10e0-4241-aece-8ac349f14f59.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

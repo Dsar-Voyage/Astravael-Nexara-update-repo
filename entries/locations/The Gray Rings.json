@@ -3,44 +3,49 @@
     "id": "The Gray Rings",
     "components": {
       "Location": {
-        "name": "The Gray Rings",
-        "region": "GDYnyTPk",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Ring 2, the compliant middle city: administrative blocks, standard housing, state commerce and industry in gray composite instead of star-glass, under red command-lights older and dimmer than the Inner Circle's. The composite is patched where it has been repaired and the repairs do not quite match, which is the ring's most honest visual detail. Assigned work, standardized goods of famously adequate quality and civics instruction fill the day under the Civic Standing Grades. Mornings run on shift horns and queue boards; the streets fill twice a day and are unremarkable in between. This is where the regime looks most like a functioning state. Counters are staffed, permits issue, clinics treat people, classes are taught, and a household with clean paperwork can live an entire ordinary life inside the system as designed. Nivarek assesses Standing here and Kathvar administrators process what that Standing means at the counters, the queues and the gates. Many residents believe in the order they live under, keep decent and careful lives, and file honest reports. The pressure is procedural rather than dramatic: a grade that moves on a relative's audit, a permit that takes three days instead of one, a stock board that is shorter this week than last.\n\nWork on offer here: Quilrath — A Day at the Permit Counter; Quilrath — The Corrected File (ask Odrin Kathvar).",
-        "hiddenInfo": "Standing decides housing, work assignment, movement radius, queue speed and audit frequency, and Nivarek decides Standing — Kathvar administrators at the counters only process what has already been determined, which does not stop people begging the wrong clerk. Ferrik Nivarek audits from the Standing Office believing precision is mercy; his files are immaculate and his sleep is not. Torbek Karn works a Provision Hall counter and moves extras through the tolerated gray market with perfect paperwork, useful to the same officials who periodically raid it — everyone's quiet friend, nobody's informant so far. Merron Talvek teaches the official history in the Civics Classrooms, believes about half of it, and polices which half he says aloud; a pupil recently asked him about a name he remembers and the records do not. Olna Bresk runs a floor in the Works, files honest reports and has never been audited, which is the regime's best argument in one decent person. The horror here is procedural, not theatrical: what the ladder quietly does to people who love someone on a lower rung.",
-        "x": 20,
-        "y": -133,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a231bd6e-fc35-4efa-98e5-5efee5cafa0f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Standing Office": true,
-          "Provision Hall": true,
-          "The Works": true,
-          "The Administrative Blocks": true,
-          "The Standard Housing Blocks": true,
-          "The Civics Classrooms": true,
-          "The Gray Ring Clinic": true,
-          "The Ring Gate": true,
-          "The Civic Counters": true,
-          "The Measured Hour": true,
-          "Player Home — Quilrath": true
-        }
+        "entryAreaId": "Standing Office",
+        "parentRegion": "GDYnyTPk"
       },
       "Order": {
         "order": 43
+      },
+      "Transform": {
+        "position": {
+          "x": 20,
+          "y": -133
+        }
+      },
+      "Name": {
+        "name": "The Gray Rings"
+      },
+      "Description": {
+        "text": "Ring 2, the compliant middle city: administrative blocks, standard housing, state commerce and industry in gray composite instead of star-glass, under red command-lights older and dimmer than the Inner Circle's. The composite is patched where it has been repaired and the repairs do not quite match, which is the ring's most honest visual detail. Assigned work, standardized goods of famously adequate quality and civics instruction fill the day under the Civic Standing Grades. Mornings run on shift horns and queue boards; the streets fill twice a day and are unremarkable in between. This is where the regime looks most like a functioning state. Counters are staffed, permits issue, clinics treat people, classes are taught, and a household with clean paperwork can live an entire ordinary life inside the system as designed. Nivarek assesses Standing here and Kathvar administrators process what that Standing means at the counters, the queues and the gates. Many residents believe in the order they live under, keep decent and careful lives, and file honest reports. The pressure is procedural rather than dramatic: a grade that moves on a relative's audit, a permit that takes three days instead of one, a stock board that is shorter this week than last.\n\nWork on offer here: Quilrath — A Day at the Permit Counter; Quilrath — The Corrected File (ask Odrin Kathvar)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Standing decides housing, work assignment, movement radius, queue speed and audit frequency, and Nivarek decides Standing — Kathvar administrators at the counters only process what has already been determined, which does not stop people begging the wrong clerk. Ferrik Nivarek audits from the Standing Office believing precision is mercy; his files are immaculate and his sleep is not. Torbek Karn works a Provision Hall counter and moves extras through the tolerated gray market with perfect paperwork, useful to the same officials who periodically raid it — everyone's quiet friend, nobody's informant so far. Merron Talvek teaches the official history in the Civics Classrooms, believes about half of it, and polices which half he says aloud; a pupil recently asked him about a name he remembers and the records do not. Olna Bresk runs a floor in the Works, files honest reports and has never been audited, which is the regime's best argument in one decent person. The horror here is procedural, not theatrical: what the ladder quietly does to people who love someone on a lower rung."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a231bd6e-fc35-4efa-98e5-5efee5cafa0f.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

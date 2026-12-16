@@ -3,33 +3,43 @@
     "id": "The Copper Fringe",
     "components": {
       "Region": {
-        "x": 18,
-        "y": -14,
-        "name": "The Copper Fringe",
-        "basicInfo": "[Transit · Moderate] Sparse heavy structures stand on this ground, set apart on levelled stone with unbuilt rock between them and walled routes linking them. Copper-bronze plating shows dull on the exposed corners. Grilles are rare here and the surface is cooler than the streets to the west. The levelled stone is cut square and finishes at a clean edge, past which the rock is broken and holds ash in its hollows. Walled routes are floored in slab and roofed only where they meet a structure. Part of Ignivex.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8735566-c5b9-44ac-93db-3812cd1d0b69.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 4,
-          "max": 54
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing on The Copper Fringe is a destination; travel here arrives at the nearest named site of Ignivex. Heat grilles, firebreak gates and alert horns reach this far.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 18,
+          "y": -14
+        }
       },
       "Order": {
         "order": 222
+      },
+      "Name": {
+        "name": "The Copper Fringe"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Sparse heavy structures stand on this ground, set apart on levelled stone with unbuilt rock between them and walled routes linking them. Copper-bronze plating shows dull on the exposed corners. Grilles are rare here and the surface is cooler than the streets to the west. The levelled stone is cut square and finishes at a clean edge, past which the rock is broken and holds ash in its hollows. Walled routes are floored in slab and roofed only where they meet a structure. Part of Ignivex."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing on The Copper Fringe is a destination; travel here arrives at the nearest named site of Ignivex. Heat grilles, firebreak gates and alert horns reach this far."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8735566-c5b9-44ac-93db-3812cd1d0b69.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 54
       }
     }
   }

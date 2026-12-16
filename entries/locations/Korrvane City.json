@@ -3,44 +3,49 @@
     "id": "Korrvane City",
     "components": {
       "Location": {
-        "name": "Korrvane City",
-        "region": "The Stacked City",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Korrvane City is the broad civic hub of the cliff metropolis, the layer where visitors first understand that open sky is road space and public training is ordinary. Built through cliff faces, elevated platforms, suspended civic layers, and open sky corridors, this three-dimensional Starian metropolis introduces the city's scale without absorbing the work of the specialized locations around it. Storm-metal platforms and suspended walks stack above the cliff faces, banners snapping in constant wind while residents read house colors and match histories as casually as street signs. Vertical streets climb between layers, suspended bridges cross the open gaps, and rooftop landing pads take arrivals that never touch a stair. Here the sky is not empty space above the buildings; it is the main road system, sorted by speed and marked with directional lights. Everyday life fills the rest of the hub: deliveries drop onto terrace pads, children learn lane control long before anything resembling combat, families watch practice from balconies, and lifts and ramps carry the many residents who do not fly. Most people here hold occupations that have nothing to do with competition. The hub is loud, airborne, confident, and communal without being a warzone, and shifting wind conditions reorganize more of the day than any schedule does.",
-        "hiddenInfo": "The hub's real tension is that Korrvane measures everyone in public and then has to live with the results. Challenge boards and bracket displays are officially neutral, yet posting order, board placement, and display prominence work as quiet political instruments, and someone is always arguing that a legal challenge was buried under three open-house notices. The City Watch Perches log far more than unsafe challenges: they track obstruction reports, repeat aggressors, and the slow accumulation of grudges that have not yet become matches. Because the watch answers to civic administration rather than to Genesis directly—and because its officers are not Dravon-style enforcers—their authority depends entirely on the surrounding crowd agreeing with them in the moment. Out on the residential terraces, families who have never fielded a competitor carry opinions about the ladder as strong as any house's, while retired contenders teaching at the learning terraces pass down old rivalries alongside lane etiquette. The gap between what the official boards display and what the neighborhoods already know is where most city rumors begin.",
-        "x": 36,
-        "y": 153,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c19af36d-84cf-4901-adb4-f8d44bb31eb1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "City Arrival Platforms": true,
-          "Upper Flight Courts": true,
-          "Mid-Level Civic Walks": true,
-          "Windbreak Balconies": true,
-          "Mixed-House Residential Terraces": true,
-          "Civic Learning Terraces": true,
-          "Public Challenge Boards": true,
-          "Local Bracket Displays": true,
-          "Civic Training Platforms": true,
-          "City Watch Perches": true,
-          "Player Home — Korrvane": true
-        }
+        "entryAreaId": "City Arrival Platforms",
+        "parentRegion": "The Stacked City"
       },
       "Order": {
         "order": 25
+      },
+      "Transform": {
+        "position": {
+          "x": 36,
+          "y": 153
+        }
+      },
+      "Name": {
+        "name": "Korrvane City"
+      },
+      "Description": {
+        "text": "Korrvane City is the broad civic hub of the cliff metropolis, the layer where visitors first understand that open sky is road space and public training is ordinary. Built through cliff faces, elevated platforms, suspended civic layers, and open sky corridors, this three-dimensional Starian metropolis introduces the city's scale without absorbing the work of the specialized locations around it. Storm-metal platforms and suspended walks stack above the cliff faces, banners snapping in constant wind while residents read house colors and match histories as casually as street signs. Vertical streets climb between layers, suspended bridges cross the open gaps, and rooftop landing pads take arrivals that never touch a stair. Here the sky is not empty space above the buildings; it is the main road system, sorted by speed and marked with directional lights. Everyday life fills the rest of the hub: deliveries drop onto terrace pads, children learn lane control long before anything resembling combat, families watch practice from balconies, and lifts and ramps carry the many residents who do not fly. Most people here hold occupations that have nothing to do with competition. The hub is loud, airborne, confident, and communal without being a warzone, and shifting wind conditions reorganize more of the day than any schedule does."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The hub's real tension is that Korrvane measures everyone in public and then has to live with the results. Challenge boards and bracket displays are officially neutral, yet posting order, board placement, and display prominence work as quiet political instruments, and someone is always arguing that a legal challenge was buried under three open-house notices. The City Watch Perches log far more than unsafe challenges: they track obstruction reports, repeat aggressors, and the slow accumulation of grudges that have not yet become matches. Because the watch answers to civic administration rather than to Genesis directly—and because its officers are not Dravon-style enforcers—their authority depends entirely on the surrounding crowd agreeing with them in the moment. Out on the residential terraces, families who have never fielded a competitor carry opinions about the ladder as strong as any house's, while retired contenders teaching at the learning terraces pass down old rivalries alongside lane etiquette. The gap between what the official boards display and what the neighborhoods already know is where most city rumors begin."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c19af36d-84cf-4901-adb4-f8d44bb31eb1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

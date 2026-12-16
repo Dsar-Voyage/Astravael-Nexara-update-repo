@@ -3,43 +3,49 @@
     "id": "Chronicle Hall",
     "components": {
       "Location": {
-        "name": "Chronicle Hall",
-        "region": "The Outer Shell",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Chronicle Hall holds Vexorath's survival memory, engineering history, public education, and civic identity, carrying a tone that is reflective, precise, and proud without boasting. The building is quieter than the rest of the city while sharing Vexorath's restrained internal lighting. Pale structural frames rise over charcoal recesses, and the cobalt guidance lines run softer here than they do on a working floor. Contair preserves failed designs as carefully as successful ones because failure is treated as evidence rather than shame, and the Hall is where that working habit becomes a public institution. Galleries, archives, a teaching court, and a memorial share the same structure. This is a historical and cultural institution rather than a military archive, and not every archive space hides a conspiracy. One holding inside it is restricted while the rest of the Hall stands openly public, which is the ordinary shape of a civic institution rather than evidence of anything hidden. The city's own line runs underneath all of it—that nothing fails the same way twice—and the Hall is the visible proof that somebody wrote down why. Residents bring visitors here when they want to explain why Vexorath is the way it is.",
-        "hiddenInfo": "This is a historical and cultural institution rather than a military archive, and nine of its ten spaces stand openly public. The single restricted holding is the Restricted Dravon Archive, and restriction there aligns with Contair's ordinary classification of technology by risk, reproducibility, political consequence, and maintenance burden—criteria on which Dravon material meets all four. Restricted does not mean secret, and this is not a conspiracy vault; the Hall's public function survives beside it intact. It remains distinct from the Outer Shell's Dravon Attack Archive, with no relationship between them asserted, and the permanent Contair bar on Dravon is not softened here. The Hall's standing brief covers drone evolution, failed systems, personhood disputes, and the history of constructs created in response to attacks, though which of its ten areas holds which subject is not established. The Chronicle's own entry for Vexorath's first recorded assault reads simply as not named, and no attacker, date, or battle name has been invented to fill that record.",
-        "x": 65,
-        "y": -172,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8b1f3b2-f480-4561-940c-58029171362c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "First Assault Gallery": true,
-          "Failed Design Archive": true,
-          "Breakthrough Record Hall": true,
-          "Survivor Testimony Chamber": true,
-          "Construct Evolution Walk": true,
-          "Lunar Gate History Wing": true,
-          "Lumina Reach Foundation Display": true,
-          "Public Lesson Court": true,
-          "Restricted Dravon Archive": true,
-          "Memorial Repair Bench": true
-        }
+        "entryAreaId": "First Assault Gallery",
+        "parentRegion": "The Outer Shell"
       },
       "Order": {
         "order": 107
+      },
+      "Transform": {
+        "position": {
+          "x": 65,
+          "y": -172
+        }
+      },
+      "Name": {
+        "name": "Chronicle Hall"
+      },
+      "Description": {
+        "text": "Chronicle Hall holds Vexorath's survival memory, engineering history, public education, and civic identity, carrying a tone that is reflective, precise, and proud without boasting. The building is quieter than the rest of the city while sharing Vexorath's restrained internal lighting. Pale structural frames rise over charcoal recesses, and the cobalt guidance lines run softer here than they do on a working floor. Contair preserves failed designs as carefully as successful ones because failure is treated as evidence rather than shame, and the Hall is where that working habit becomes a public institution. Galleries, archives, a teaching court, and a memorial share the same structure. This is a historical and cultural institution rather than a military archive, and not every archive space hides a conspiracy. One holding inside it is restricted while the rest of the Hall stands openly public, which is the ordinary shape of a civic institution rather than evidence of anything hidden. The city's own line runs underneath all of it—that nothing fails the same way twice—and the Hall is the visible proof that somebody wrote down why. Residents bring visitors here when they want to explain why Vexorath is the way it is."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "This is a historical and cultural institution rather than a military archive, and nine of its ten spaces stand openly public. The single restricted holding is the Restricted Dravon Archive, and restriction there aligns with Contair's ordinary classification of technology by risk, reproducibility, political consequence, and maintenance burden—criteria on which Dravon material meets all four. Restricted does not mean secret, and this is not a conspiracy vault; the Hall's public function survives beside it intact. It remains distinct from the Outer Shell's Dravon Attack Archive, with no relationship between them asserted, and the permanent Contair bar on Dravon is not softened here. The Hall's standing brief covers drone evolution, failed systems, personhood disputes, and the history of constructs created in response to attacks, though which of its ten areas holds which subject is not established. The Chronicle's own entry for Vexorath's first recorded assault reads simply as not named, and no attacker, date, or battle name has been invented to fill that record."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8b1f3b2-f480-4561-940c-58029171362c.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

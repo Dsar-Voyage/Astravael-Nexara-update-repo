@@ -3,33 +3,43 @@
     "id": "Clear Channel Deep",
     "components": {
       "Region": {
-        "x": 10,
-        "y": -12,
-        "name": "Clear Channel Deep",
-        "basicInfo": "[Transit · Moderate] Clear channel water, pale in its reading, with the deeper middle showing as a distinct darker band running the length of the cell. Nothing stands out of it. A green rim holds in view along the western side, and the water continues east as more of the same, so a flier arriving from inland faces the widest part of the crossing from this point. That green rim is the Verdant Coast, headland rock with growth on its tops, and it is the last ground before the water opens. The darker middle band holds its position through the day and runs straight enough to be used as a line rather than as a mark.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/be09069a-7ace-4aa5-8f6c-26059c130b5f.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing marks Clear Channel Deep but swell; the crossing is made on held height and remembered bearing. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 10,
+          "y": -12
+        }
       },
       "Order": {
         "order": 185
+      },
+      "Name": {
+        "name": "Clear Channel Deep"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Clear channel water, pale in its reading, with the deeper middle showing as a distinct darker band running the length of the cell. Nothing stands out of it. A green rim holds in view along the western side, and the water continues east as more of the same, so a flier arriving from inland faces the widest part of the crossing from this point. That green rim is the Verdant Coast, headland rock with growth on its tops, and it is the last ground before the water opens. The darker middle band holds its position through the day and runs straight enough to be used as a line rather than as a mark."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing marks Clear Channel Deep but swell; the crossing is made on held height and remembered bearing. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/be09069a-7ace-4aa5-8f6c-26059c130b5f.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

@@ -3,37 +3,49 @@
     "id": "Bare Shoulder Pass",
     "components": {
       "Location": {
-        "name": "Bare Shoulder Pass",
-        "region": "The Bare Shoulders",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 12,
-        "y": -7,
-        "basicInfo": "This mountain pass cuts through the bare gray shoulders east of Quilrath, where Ridgewing territory overlaps the route between the highland settlements and the coast. It is the fastest path through the ridge, but crosses the Ridgewing pair's nesting band. Ground travelers are ignored; fliers are challenged. Route crews mark the territory boundaries with warning posts that the wind tears down every Longburn.",
-        "hiddenInfo": "A resident Ridgewing pair has nested on the lee face above the pass for six seasons. The female is larger than average, and her territorial warning stoops have come closer to physical contact with each passing year. A Quilrath flight instructor uses the pass as a final exam: students who navigate the territory without triggering a stoop graduate, while those who fail descend on foot. The pair produced a chick this Brightrise, and the male's territorial range has expanded to cover the eastern approach.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ca5bf44-8aa2-4094-949e-7a8d22333d0f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Western Approach": true,
-          "Pass Summit": true,
-          "Sheltered Notch": true,
-          "Eastern Descent": true
-        }
+        "entryAreaId": "Western Approach",
+        "parentRegion": "The Bare Shoulders"
       },
       "Order": {
         "order": 152
+      },
+      "Transform": {
+        "position": {
+          "x": 12,
+          "y": -7
+        }
+      },
+      "Name": {
+        "name": "Bare Shoulder Pass"
+      },
+      "Description": {
+        "text": "This mountain pass cuts through the bare gray shoulders east of Quilrath, where Ridgewing territory overlaps the route between the highland settlements and the coast. It is the fastest path through the ridge, but crosses the Ridgewing pair's nesting band. Ground travelers are ignored; fliers are challenged. Route crews mark the territory boundaries with warning posts that the wind tears down every Longburn."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "A resident Ridgewing pair has nested on the lee face above the pass for six seasons. The female is larger than average, and her territorial warning stoops have come closer to physical contact with each passing year. A Quilrath flight instructor uses the pass as a final exam: students who navigate the territory without triggering a stoop graduate, while those who fail descend on foot. The pair produced a chick this Brightrise, and the male's territorial range has expanded to cover the eastern approach."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ca5bf44-8aa2-4094-949e-7a8d22333d0f.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

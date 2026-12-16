@@ -3,33 +3,43 @@
     "id": "The Scrub Margin",
     "components": {
       "Region": {
-        "x": 18,
-        "y": -6,
-        "name": "The Scrub Margin",
-        "basicInfo": "[Transit · High] Bare ground takes up as much of this cell as building does: grit, low scrub and hard-packed dust between the last composite rows. A patrol road runs the edge, surfaced and kerbed where the structures stop, with marker posts along it at even spacing. Off the road the dust holds tracks and the scrub grows only in the lee of the rows. Light on the open side is plain daylight, and the red fittings on the last frontages read weakly against it. A flier finds level ground on the open side and none at all among the rows. Part of Quilrath.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e6e7a908-8bbd-44b4-8351-2ba527ffcd07.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 3,
-          "max": 31
-        },
-        "factions": [],
-        "hiddenInfo": "Cross The Scrub Margin to reach Quilrath's real districts; it holds only what the city overflows. Redline command-lights mark whose ground this is.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 18,
+          "y": -6
+        }
       },
       "Order": {
         "order": 94
+      },
+      "Name": {
+        "name": "The Scrub Margin"
+      },
+      "Description": {
+        "text": "[Transit · High] Bare ground takes up as much of this cell as building does: grit, low scrub and hard-packed dust between the last composite rows. A patrol road runs the edge, surfaced and kerbed where the structures stop, with marker posts along it at even spacing. Off the road the dust holds tracks and the scrub grows only in the lee of the rows. Light on the open side is plain daylight, and the red fittings on the last frontages read weakly against it. A flier finds level ground on the open side and none at all among the rows. Part of Quilrath."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Cross The Scrub Margin to reach Quilrath's real districts; it holds only what the city overflows. Redline command-lights mark whose ground this is."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e6e7a908-8bbd-44b4-8351-2ba527ffcd07.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 31
       }
     }
   }

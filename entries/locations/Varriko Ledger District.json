@@ -3,43 +3,49 @@
     "id": "Varriko Ledger District",
     "components": {
       "Location": {
-        "name": "Varriko Ledger District",
-        "region": "The Ledger Terraces",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Varriko's quarter on the west bank: contract law, insurance, bond vaults, arbitration and cargo claims, and the legal counterweight to Corsair's handshake culture. It is the cleanest, quietest and most formally intimidating commercial area in Helvyra. Where Corsair spaces are busy and social, these are exact, and nobody shouts here for long. It stands near the Grand Waypoint and Routefall Market across the water, and the ferry crossing matters: the Ledger Court Annex exists inside the Waypoint precisely because some disputes cannot wait for it. The buildings are plain, pale and hard-edged, the city's bright route colour-codes reduced here to filing marks, and the noise of the working quarters arrives as a distant thing. Days run to claim counters, arbitration sessions, witness sealing and bond vault access, and the clerks do not threaten anybody; they pull up the record. Merchants, insurers, claimants, bonded parties and anyone whose argument has outgrown the market come here, a surprising number of them without a house behind them. Nothing decided in this district is enforced by force. It is enforced by the certainty that everyone else in Helvyra will read the record afterwards.",
-        "hiddenInfo": "Oren Varriko's fake perfect bond and Verel Ondin's forged Common Scale seal are the same shape of crime, and canon poses the obvious question without answering it: whether one forger is producing both. If so, the two most trusted marks in Helvyra are compromised by a single hand, and the Bond Vaults are the reason that would be an existential threat rather than a merely expensive one. Verification procedure in the Witness Seal Office has been tightened without explanation, which is itself telltale information. Meanwhile, the Private Liability Chambers are hearing a matter that cannot be allowed to reach a public counter; because the access log records who entered even though it records nothing of what was said, involved parties are sending factors instead of appearing in person. The house also serves as the instrument through which legal pressure gets applied to a Corsair problem: the Ledger Court Annex inside the Grand Waypoint settles what cannot wait for the ferry, while full proceedings escalate here across the water, meaning the crossing itself is used as a deliberate tactic.",
-        "x": 35,
-        "y": -122,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ac23e7b0-5045-46b4-9f09-73e884df11b1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Varriko Ledger Hall": true,
-          "Public Claim Counters": true,
-          "Cargo Insurance Desks": true,
-          "Arbitration Rooms": true,
-          "Contract Review Gallery": true,
-          "Witness Seal Office": true,
-          "Private Liability Chambers": true,
-          "Merchant Waiting Terrace": true,
-          "Varriko House Office": true,
-          "Varriko Bond Vaults": true
-        }
+        "entryAreaId": "Varriko Ledger Hall",
+        "parentRegion": "The Ledger Terraces"
       },
       "Order": {
         "order": 116
+      },
+      "Transform": {
+        "position": {
+          "x": 35,
+          "y": -122
+        }
+      },
+      "Name": {
+        "name": "Varriko Ledger District"
+      },
+      "Description": {
+        "text": "House Varriko's quarter on the west bank: contract law, insurance, bond vaults, arbitration and cargo claims, and the legal counterweight to Corsair's handshake culture. It is the cleanest, quietest and most formally intimidating commercial area in Helvyra. Where Corsair spaces are busy and social, these are exact, and nobody shouts here for long. It stands near the Grand Waypoint and Routefall Market across the water, and the ferry crossing matters: the Ledger Court Annex exists inside the Waypoint precisely because some disputes cannot wait for it. The buildings are plain, pale and hard-edged, the city's bright route colour-codes reduced here to filing marks, and the noise of the working quarters arrives as a distant thing. Days run to claim counters, arbitration sessions, witness sealing and bond vault access, and the clerks do not threaten anybody; they pull up the record. Merchants, insurers, claimants, bonded parties and anyone whose argument has outgrown the market come here, a surprising number of them without a house behind them. Nothing decided in this district is enforced by force. It is enforced by the certainty that everyone else in Helvyra will read the record afterwards."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Oren Varriko's fake perfect bond and Verel Ondin's forged Common Scale seal are the same shape of crime, and canon poses the obvious question without answering it: whether one forger is producing both. If so, the two most trusted marks in Helvyra are compromised by a single hand, and the Bond Vaults are the reason that would be an existential threat rather than a merely expensive one. Verification procedure in the Witness Seal Office has been tightened without explanation, which is itself telltale information. Meanwhile, the Private Liability Chambers are hearing a matter that cannot be allowed to reach a public counter; because the access log records who entered even though it records nothing of what was said, involved parties are sending factors instead of appearing in person. The house also serves as the instrument through which legal pressure gets applied to a Corsair problem: the Ledger Court Annex inside the Grand Waypoint settles what cannot wait for the ferry, while full proceedings escalate here across the water, meaning the crossing itself is used as a deliberate tactic."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ac23e7b0-5045-46b4-9f09-73e884df11b1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,45 +3,49 @@
     "id": "Corsair Compound",
     "components": {
       "Location": {
-        "name": "Corsair Compound",
-        "region": "The House Precincts",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Corsair Compound is one of the busiest houses on the Concourse because almost every major Relstaris institution depends on movement, cargo, visitors, or commercial negotiation. Welcoming, expensive, and socially well connected, the building brings together route negotiation floors, a hospitality court, merchant lodgings, and a kitchen that never closes to arriving couriers. That warmth is genuine, though it should never obscure how much information passes through the building. Structurally, the compound is the most extended building on the shared ground, an old core wrapped in generations of balconies, galleries, and later additions in the signature style Corsair brought to the whole city. Ancient footings sit beneath it, while reused conduits carry light up into every later story. Its palette is distinctly its own and quite unlike its neighbors, with warm stone and deep glazing accented by brightly picked-out balcony fronts, on the working theory that a trading house should be easy to find. Corelight reaches the courts and the roof through the civic markings and shifts with the routing, brightening as the work period opens and thinning during the maintenance window, right when courier traffic peaks and the kitchen is at its busiest. Everything inside carries a price, from lodging and contract facilitation down to the drinks in the lounges, and the compound makes no secret of the fact that hospitality here is an investment rather than a gift.",
-        "hiddenInfo": "Hospitality serves as the compound's intelligence apparatus. The Commercial Intelligence Office conducts entirely legal market analysis, route risk assessment, and political trade forecasting, and what it pieces together from lounge conversation, cargo patterns, and courier timings frequently outpaces the Republic's own briefings. Route contracts signed on the Negotiation Floor regularly shape the way the city actually behaves more than official votes do, creating recurring friction between Corsair profit and Republic policy. Meanwhile, the Cargo Dispute Chamber is where shipments turn out to carry political consequences. A delayed or misrouted consignment has more than once exposed an arrangement that nobody intended to make public. The Xyren Sign Gallery operates as an ongoing provocation, a professionally curated exhibition of anti-Xyren signage gathered from across Nexara that turns trade hostility into public embarrassment, prompting Xyren to answer in kind through influence rather than complaint. The Inheritance Archive preserves records of old Corsair Core influence and route agreements that still shape who may move what through the capital.",
-        "x": -205,
-        "y": -102,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d7371339-ba3d-4fb7-8ba0-86d93d5b95c0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Corsair Delegation Hall": true,
-          "Route Negotiation Floor": true,
-          "Visiting Merchant Residence": true,
-          "Premium Contract Lounge": true,
-          "Commercial Intelligence Office": true,
-          "Hospitality Court": true,
-          "Courier Roof": true,
-          "Cargo Dispute Chamber": true,
-          "Xyren Sign Gallery": true,
-          "Neutral Contract Bar": true,
-          "Inheritance Archive": true,
-          "Late Arrival Kitchen": true
-        }
+        "entryAreaId": "Corsair Delegation Hall",
+        "parentRegion": "The House Precincts"
       },
       "Order": {
         "order": 58
+      },
+      "Transform": {
+        "position": {
+          "x": -205,
+          "y": -102
+        }
+      },
+      "Name": {
+        "name": "Corsair Compound"
+      },
+      "Description": {
+        "text": "The Corsair Compound is one of the busiest houses on the Concourse because almost every major Relstaris institution depends on movement, cargo, visitors, or commercial negotiation. Welcoming, expensive, and socially well connected, the building brings together route negotiation floors, a hospitality court, merchant lodgings, and a kitchen that never closes to arriving couriers. That warmth is genuine, though it should never obscure how much information passes through the building. Structurally, the compound is the most extended building on the shared ground, an old core wrapped in generations of balconies, galleries, and later additions in the signature style Corsair brought to the whole city. Ancient footings sit beneath it, while reused conduits carry light up into every later story. Its palette is distinctly its own and quite unlike its neighbors, with warm stone and deep glazing accented by brightly picked-out balcony fronts, on the working theory that a trading house should be easy to find. Corelight reaches the courts and the roof through the civic markings and shifts with the routing, brightening as the work period opens and thinning during the maintenance window, right when courier traffic peaks and the kitchen is at its busiest. Everything inside carries a price, from lodging and contract facilitation down to the drinks in the lounges, and the compound makes no secret of the fact that hospitality here is an investment rather than a gift."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Hospitality serves as the compound's intelligence apparatus. The Commercial Intelligence Office conducts entirely legal market analysis, route risk assessment, and political trade forecasting, and what it pieces together from lounge conversation, cargo patterns, and courier timings frequently outpaces the Republic's own briefings. Route contracts signed on the Negotiation Floor regularly shape the way the city actually behaves more than official votes do, creating recurring friction between Corsair profit and Republic policy. Meanwhile, the Cargo Dispute Chamber is where shipments turn out to carry political consequences. A delayed or misrouted consignment has more than once exposed an arrangement that nobody intended to make public. The Xyren Sign Gallery operates as an ongoing provocation, a professionally curated exhibition of anti-Xyren signage gathered from across Nexara that turns trade hostility into public embarrassment, prompting Xyren to answer in kind through influence rather than complaint. The Inheritance Archive preserves records of old Corsair Core influence and route agreements that still shape who may move what through the capital."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d7371339-ba3d-4fb7-8ba0-86d93d5b95c0.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

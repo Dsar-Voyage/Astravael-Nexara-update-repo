@@ -3,41 +3,49 @@
     "id": "Vexorath Gate District",
     "components": {
       "Location": {
-        "name": "Vexorath Gate District",
-        "region": "The Gate Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Every normal non-Contair arrival in Vexorath enters through the Gate District, and the district is built to move them: public Lunar Gate traffic, visitor processing, diagnostics, and cargo transfer under strict Contair standards. The architecture is the city's own register applied to throughput, with white structural frames over charcoal recesses, cobalt guidance lines laid into the floor where they will be followed rather than read, curved functional surfaces, and repair channels left open so that the working parts of an arrival hall stay visible. Illumination is restrained and internal, and the district is quieter than its pace suggests. Ward-Class security units stand visible and already positioned; Mote-Class drones handle guidance and cargo support, and a Mote cannot accept restricted cargo without authorization. The tone is fast, exact, organized, and openly impatient with inefficiency. The district's spaces are listed rather than arranged, so no arrival sequence, order, or first stop is established anywhere among them, and no destination list exists for the Gate itself. What arrivals mostly remember afterward is not the security but the anticipation: a door already opening, a queue that has already sorted itself, and a decision that appears to have been made before the question was asked.",
-        "hiddenInfo": "The district's own master states no destination list for its Gate, and none has been invented: Relstaris and Helvyra establish the connection from their side, Solvraxis, Ignivex and Dustfall exclude it by their own closed lists, Quilrath is excluded by a standing political lock, and Korrvane is simply undetermined. Nothing about arrivals is arranged into a sequence — the district's spaces are listed, not ordered, and the diagnostic lane and the authentication hall assert no order between them. The live friction is social: visitors lose arguments with access systems and occasionally get rejected for reasons nobody can explain to them, while Ward doctrine holds at protection over punishment with no political-loyalty questioning. Standing over all of it is the Dravon Access Denial Marker, which states the permanent bar in the open, in the place arrivals happen. A Dravon attempt to enter is never routine and always becomes a major event.",
-        "x": -33,
-        "y": -136,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf73c435-0ba3-4f36-9ba9-c901d675d92c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Public Lunar Gate Platform": true,
-          "Arrival Diagnostic Lane": true,
-          "Visitor Authentication Hall": true,
-          "Cargo Calibration Court": true,
-          "Gate Maintenance Gallery": true,
-          "Transit Delay Alcove": true,
-          "Contair Travel Office": true,
-          "Dravon Access Denial Marker": true
-        }
+        "entryAreaId": "Public Lunar Gate Platform",
+        "parentRegion": "The Gate Approach"
       },
       "Order": {
         "order": 98
+      },
+      "Transform": {
+        "position": {
+          "x": -33,
+          "y": -136
+        }
+      },
+      "Name": {
+        "name": "Vexorath Gate District"
+      },
+      "Description": {
+        "text": "Every normal non-Contair arrival in Vexorath enters through the Gate District, and the district is built to move them: public Lunar Gate traffic, visitor processing, diagnostics, and cargo transfer under strict Contair standards. The architecture is the city's own register applied to throughput, with white structural frames over charcoal recesses, cobalt guidance lines laid into the floor where they will be followed rather than read, curved functional surfaces, and repair channels left open so that the working parts of an arrival hall stay visible. Illumination is restrained and internal, and the district is quieter than its pace suggests. Ward-Class security units stand visible and already positioned; Mote-Class drones handle guidance and cargo support, and a Mote cannot accept restricted cargo without authorization. The tone is fast, exact, organized, and openly impatient with inefficiency. The district's spaces are listed rather than arranged, so no arrival sequence, order, or first stop is established anywhere among them, and no destination list exists for the Gate itself. What arrivals mostly remember afterward is not the security but the anticipation: a door already opening, a queue that has already sorted itself, and a decision that appears to have been made before the question was asked."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The district's own master states no destination list for its Gate, and none has been invented: Relstaris and Helvyra establish the connection from their side, Solvraxis, Ignivex and Dustfall exclude it by their own closed lists, Quilrath is excluded by a standing political lock, and Korrvane is simply undetermined. Nothing about arrivals is arranged into a sequence — the district's spaces are listed, not ordered, and the diagnostic lane and the authentication hall assert no order between them. The live friction is social: visitors lose arguments with access systems and occasionally get rejected for reasons nobody can explain to them, while Ward doctrine holds at protection over punishment with no political-loyalty questioning. Standing over all of it is the Dravon Access Denial Marker, which states the permanent bar in the open, in the place arrivals happen. A Dravon attempt to enter is never routine and always becomes a major event."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf73c435-0ba3-4f36-9ba9-c901d675d92c.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

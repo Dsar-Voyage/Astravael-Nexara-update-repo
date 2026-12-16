@@ -3,41 +3,49 @@
     "id": "Civic Systems Quarter",
     "components": {
       "Location": {
-        "name": "Civic Systems Quarter",
-        "region": "Civic Systems Level",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Civic Systems Quarter is where residents get their hands on the systems that shape daily life: resident interface, civic review, accessibility testing, and public planning, all in one clear analytical building. The interior expresses the city's register at its plainest: white structural frames over charcoal recesses, cobalt guidance lines across the floors, restrained internal illumination, public worktables left out where people can sit down at them, and modular rooms that are reconfigured for whatever is being reviewed rather than built for one use. Maelis Contair anchors it, translating resident needs into system changes and stopping engineers from treating confused users as defects. The Quarter's standing brief is civilian usability, accessibility, privacy, and complaint patterns. It is not a court and it is not a council; it is the place a resident goes when a system has done something technically correct and unacceptable, and it hears that complaint as evidence rather than as a nuisance. It is also distinct from the Civic Assembly Floor, and neither outranks the other. The recurring frustration inside the building is not hostility but slowness: a complaint becomes a pattern, a pattern becomes a review, and the resident who raised it has usually stopped expecting an answer by the time one arrives.\n\nWork on offer here: Vexorath — More Than Intended (ask Paul Thovex); House Contair — The Way It Is Actually Used (ask Maelis Contair).",
-        "hiddenInfo": "Two live problems sit in this building right now. The first is Maelis's own discovery that residents have been quietly working around a system rather than reporting it — the complaint pattern that never arrived because people solved it themselves and told nobody. The second is sharper: Vexorath records systems rather than private lives, but the distinction is imperfect, because connected systems can reveal behavior indirectly. A resident who discovers that infrastructure monitoring recorded more than intended brings that issue to the Privacy Challenge Chamber, and canon keeps it an ongoing tension rather than a solved ethical problem. The Quarter is distinct from Vexorath City's Civic Assembly Floor and neither outranks the other. Emergency control is temporary and its decisions are reviewed afterward, and technical authority must explain restrictions once an emergency ends — that duty is established, but no venue for it has ever been assigned.",
-        "x": -110,
-        "y": 78,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1e0d5ad1-7bcb-47a9-af7f-62b91e00ba7f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Resident Interface Forum": true,
-          "Housing Configuration Gallery": true,
-          "Accessibility Test Floor": true,
-          "Public Systems Review Hall": true,
-          "Operational Custodian Offices": true,
-          "Privacy Challenge Chamber": true,
-          "Civic Simulation Room": true,
-          "Community Repair Desk": true
-        }
+        "entryAreaId": "Resident Interface Forum",
+        "parentRegion": "Civic Systems Level"
       },
       "Order": {
         "order": 100
+      },
+      "Transform": {
+        "position": {
+          "x": -110,
+          "y": 78
+        }
+      },
+      "Name": {
+        "name": "Civic Systems Quarter"
+      },
+      "Description": {
+        "text": "The Civic Systems Quarter is where residents get their hands on the systems that shape daily life: resident interface, civic review, accessibility testing, and public planning, all in one clear analytical building. The interior expresses the city's register at its plainest: white structural frames over charcoal recesses, cobalt guidance lines across the floors, restrained internal illumination, public worktables left out where people can sit down at them, and modular rooms that are reconfigured for whatever is being reviewed rather than built for one use. Maelis Contair anchors it, translating resident needs into system changes and stopping engineers from treating confused users as defects. The Quarter's standing brief is civilian usability, accessibility, privacy, and complaint patterns. It is not a court and it is not a council; it is the place a resident goes when a system has done something technically correct and unacceptable, and it hears that complaint as evidence rather than as a nuisance. It is also distinct from the Civic Assembly Floor, and neither outranks the other. The recurring frustration inside the building is not hostility but slowness: a complaint becomes a pattern, a pattern becomes a review, and the resident who raised it has usually stopped expecting an answer by the time one arrives.\n\nWork on offer here: Vexorath — More Than Intended (ask Paul Thovex); House Contair — The Way It Is Actually Used (ask Maelis Contair)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Two live problems sit in this building right now. The first is Maelis's own discovery that residents have been quietly working around a system rather than reporting it — the complaint pattern that never arrived because people solved it themselves and told nobody. The second is sharper: Vexorath records systems rather than private lives, but the distinction is imperfect, because connected systems can reveal behavior indirectly. A resident who discovers that infrastructure monitoring recorded more than intended brings that issue to the Privacy Challenge Chamber, and canon keeps it an ongoing tension rather than a solved ethical problem. The Quarter is distinct from Vexorath City's Civic Assembly Floor and neither outranks the other. Emergency control is temporary and its decisions are reviewed afterward, and technical authority must explain restrictions once an emergency ends — that duty is established, but no venue for it has ever been assigned."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1e0d5ad1-7bcb-47a9-af7f-62b91e00ba7f.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

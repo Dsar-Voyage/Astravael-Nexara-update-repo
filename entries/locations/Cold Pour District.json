@@ -3,39 +3,49 @@
     "id": "Cold Pour District",
     "components": {
       "Location": {
-        "name": "Cold Pour District",
-        "region": "The Cold Steps",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The entertainment bank is made of brew cellars cut back into the riverbank, cool year-round and warm-lit in lantern amber, with pour halls at street level and music rooms deeper inside. The district takes over after dark, once the skyhooks finally stop. Canon is explicit that this is where deals become friendships, making it business by other means. It is a walk from the First Terrace and from Riverrow, and travelers come down to it from the Gate Hub, so the crowd mixes crews coming off shift, brokers finishing what the Waypoint started, and people who arrived in the city that afternoon. The cellars stay cool through every season—the whole reason the trade settled in them—and the deeper a room sits in the bank, the quieter it gets and the more of the work the lantern amber does. Cellar-masters and hall keepers run their own doors, and no single authority runs any of it. Along the water here, the Bank Wardens work drunk retrieval nightly, a listed duty and an entirely unglamorous one. Sharing a table with strangers is normal here, and because the cellars are where deals turn into friendships, a great deal of the city's actual business is settled in rooms that keep no record at all of having hosted it.",
-        "hiddenInfo": "Essim Corle holds a Quilrath vintage down in the Long Pour's cellar that nobody will admit to importing. The Dravon Disconnection is absolute and leaves no legitimate route by which the vintage could have reached this cellar. It is the thread-end of a smuggling line, and Essim remains a keeper of everyone's secrets precisely because he never pulls at threads. Canon ties Xyren Corsair to this district, placing the head of House Corsair regularly in the one part of the city where conversations go unrecorded. The Back Tables are discreet rather than invisible, and taking a seat at one is a statement in itself. The shrewdest business happens instead at an ordinary table in a loud hall where nobody can hear anything beyond the person sitting opposite. Traveling musicians take the Music Rooms a night at a time and overhear a great deal they were never meant to catch. Because the Bank Wardens work drunk retrieval on the Riverbank Steps every night, the wardens have a standing, entirely legitimate reason to be here after dark.",
-        "x": -143,
-        "y": 3,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/95965998-0a42-4db9-b409-57cf0f088954.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Long Pour": true,
-          "Cellar Row": true,
-          "Pour Halls": true,
-          "Music Rooms": true,
-          "Back Tables": true,
-          "Riverbank Steps": true
-        }
+        "entryAreaId": "Long Pour",
+        "parentRegion": "The Cold Steps"
       },
       "Order": {
         "order": 12
+      },
+      "Transform": {
+        "position": {
+          "x": -143,
+          "y": 3
+        }
+      },
+      "Name": {
+        "name": "Cold Pour District"
+      },
+      "Description": {
+        "text": "The entertainment bank is made of brew cellars cut back into the riverbank, cool year-round and warm-lit in lantern amber, with pour halls at street level and music rooms deeper inside. The district takes over after dark, once the skyhooks finally stop. Canon is explicit that this is where deals become friendships, making it business by other means. It is a walk from the First Terrace and from Riverrow, and travelers come down to it from the Gate Hub, so the crowd mixes crews coming off shift, brokers finishing what the Waypoint started, and people who arrived in the city that afternoon. The cellars stay cool through every season—the whole reason the trade settled in them—and the deeper a room sits in the bank, the quieter it gets and the more of the work the lantern amber does. Cellar-masters and hall keepers run their own doors, and no single authority runs any of it. Along the water here, the Bank Wardens work drunk retrieval nightly, a listed duty and an entirely unglamorous one. Sharing a table with strangers is normal here, and because the cellars are where deals turn into friendships, a great deal of the city's actual business is settled in rooms that keep no record at all of having hosted it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Essim Corle holds a Quilrath vintage down in the Long Pour's cellar that nobody will admit to importing. The Dravon Disconnection is absolute and leaves no legitimate route by which the vintage could have reached this cellar. It is the thread-end of a smuggling line, and Essim remains a keeper of everyone's secrets precisely because he never pulls at threads. Canon ties Xyren Corsair to this district, placing the head of House Corsair regularly in the one part of the city where conversations go unrecorded. The Back Tables are discreet rather than invisible, and taking a seat at one is a statement in itself. The shrewdest business happens instead at an ordinary table in a loud hall where nobody can hear anything beyond the person sitting opposite. Traveling musicians take the Music Rooms a night at a time and overhear a great deal they were never meant to catch. Because the Bank Wardens work drunk retrieval on the Riverbank Steps every night, the wardens have a standing, entirely legitimate reason to be here after dark."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/95965998-0a42-4db9-b409-57cf0f088954.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

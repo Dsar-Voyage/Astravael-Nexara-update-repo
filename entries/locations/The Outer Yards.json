@@ -3,38 +3,49 @@
     "id": "The Outer Yards",
     "components": {
       "Location": {
-        "name": "The Outer Yards",
-        "region": "Ld26zdum",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "x": 17,
-        "y": -7,
-        "basicInfo": "The Outer Yards form Quilrath's industrial perimeter — wide composite ranges set well apart across surfaced yards, fenced off and gated along the road. The city keeps everything it does not want near the center out here: heavy equipment depots, salvage processing sheds, drone maintenance facilities, and the cargo staging grounds that feed the outer districts. Crews fill the yards during shift hours, and security patrols take over after dark. Red command-lights burn on the gate posts and nowhere else along the perimeter fencing.",
-        "hiddenInfo": "The Outer Yards handle the logistics that keep Quilrath's outer districts supplied, moving goods through hands that Dravon monitors closely but cannot completely control. For two seasons, a cargo staging master has been skimming medical supplies and diverting them toward the Boundary Line, hiding the shortfall behind inventory adjustments that Nivarek's audit cycle has not yet uncovered. After hours, Balrath technicians use three of the drone maintenance bays to run unauthorized upgrades on patrol drones — fielding practical improvements that Balrath's official procurement budget cannot fund.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/32c8cbce-003a-49e8-aa49-9364d38af4ae.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Cargo Staging Ground": true,
-          "Drone Maintenance Bay": true,
-          "Salvage Processing Shed": true,
-          "Equipment Depot": true,
-          "Perimeter Fence Line": true
-        }
+        "entryAreaId": "Cargo Staging Ground",
+        "parentRegion": "Ld26zdum"
       },
       "Order": {
         "order": 159
+      },
+      "Transform": {
+        "position": {
+          "x": 17,
+          "y": -7
+        }
+      },
+      "Name": {
+        "name": "The Outer Yards"
+      },
+      "Description": {
+        "text": "The Outer Yards form Quilrath's industrial perimeter — wide composite ranges set well apart across surfaced yards, fenced off and gated along the road. The city keeps everything it does not want near the center out here: heavy equipment depots, salvage processing sheds, drone maintenance facilities, and the cargo staging grounds that feed the outer districts. Crews fill the yards during shift hours, and security patrols take over after dark. Red command-lights burn on the gate posts and nowhere else along the perimeter fencing."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Outer Yards handle the logistics that keep Quilrath's outer districts supplied, moving goods through hands that Dravon monitors closely but cannot completely control. For two seasons, a cargo staging master has been skimming medical supplies and diverting them toward the Boundary Line, hiding the shortfall behind inventory adjustments that Nivarek's audit cycle has not yet uncovered. After hours, Balrath technicians use three of the drone maintenance bays to run unauthorized upgrades on patrol drones — fielding practical improvements that Balrath's official procurement budget cannot fund."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/32c8cbce-003a-49e8-aa49-9364d38af4ae.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

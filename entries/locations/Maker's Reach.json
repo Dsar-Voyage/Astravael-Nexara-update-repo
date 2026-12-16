@@ -3,47 +3,49 @@
     "id": "Maker's Reach",
     "components": {
       "Location": {
-        "name": "Maker's Reach",
-        "region": "Hundred Houses",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Maker's Reach is the production, repair, design, and small-industry district where Relstaris builds and fixes much of what it consumes, from civic infrastructure and kitchen systems to clothing. Less prestigious than Academy research and far less controlled than Vexorath engineering, its strength lies in practical work done to real deadlines by independent specialists and minor-house crafts. The district is busy, noisy, inventive, and physically grounded, built low and heavy in soot-darkened stone and plate over an older star-metal frame. Its workshop rows run beneath gantries that were hung for a different trade entirely, with reused conduit carrying power to benches that never appeared in any original plan. Color comes from the shutters: every unit is painted by whoever holds it, and the rows change palette from one frontage to the next. Corelight reaches the yards in a broad wash and sets the working day. The foundry and repair crews start before it reaches full daytime intensity, while the quieter benches work on through the evening shift. Heavy power draws are scheduled into the maintenance window. Materials, bench rent, certification, and tool hire all cost money, and the district's oldest argument is over who pays for the parts when a repair goes wrong.",
-        "hiddenInfo": "Maker's Reach solves problems that prestigious institutions have failed at, and its makers resent having to say so politely. A civic repair crew here has just fixed something that the research campus modeled incorrectly for two cycles, and neither side is handling the question of credit well. Meanwhile, counterfeit certification is the district's live scandal: forged Contair-standard marks have appeared on locally made components, and the Standards Office is trying to determine whether the source is a workshop or an inspector. A prototype abandoned in the salvage yard has turned out to be valuable to people who do not shop in the Prototype Market, and its inventor has started being approached in the street. At the same time, redevelopment pressure is rising along the older workshop rows, with construction contracts already drafted for housing that would displace whole families of makers. An apprentice and a master are in open dispute over whose design a successful piece actually was, and the Under-the-Table Repair Door has relocated yet again, staying one step ahead of an inspection whose schedule it already knows.",
-        "x": -125,
-        "y": 40,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/53557f4f-195a-4adc-976b-0f486d2036ff.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Independent Workshop Rows": true,
-          "Civic Repair Yards": true,
-          "Star-Metal Foundry Hall": true,
-          "Textile and Garment Court": true,
-          "Food Systems Workshop": true,
-          "Flight Equipment Bay": true,
-          "Contair Standards Office": true,
-          "Prototype Market": true,
-          "Apprentice Work Court": true,
-          "Failed Design Salvage Yard": true,
-          "Construction Contract Office": true,
-          "Emergency Fabrication Floor": true,
-          "Quiet Inventor Rooms": true,
-          "Under-the-Table Repair Door": true
-        }
+        "entryAreaId": "Independent Workshop Rows",
+        "parentRegion": "Hundred Houses"
       },
       "Order": {
         "order": 73
+      },
+      "Transform": {
+        "position": {
+          "x": -125,
+          "y": 40
+        }
+      },
+      "Name": {
+        "name": "Maker's Reach"
+      },
+      "Description": {
+        "text": "Maker's Reach is the production, repair, design, and small-industry district where Relstaris builds and fixes much of what it consumes, from civic infrastructure and kitchen systems to clothing. Less prestigious than Academy research and far less controlled than Vexorath engineering, its strength lies in practical work done to real deadlines by independent specialists and minor-house crafts. The district is busy, noisy, inventive, and physically grounded, built low and heavy in soot-darkened stone and plate over an older star-metal frame. Its workshop rows run beneath gantries that were hung for a different trade entirely, with reused conduit carrying power to benches that never appeared in any original plan. Color comes from the shutters: every unit is painted by whoever holds it, and the rows change palette from one frontage to the next. Corelight reaches the yards in a broad wash and sets the working day. The foundry and repair crews start before it reaches full daytime intensity, while the quieter benches work on through the evening shift. Heavy power draws are scheduled into the maintenance window. Materials, bench rent, certification, and tool hire all cost money, and the district's oldest argument is over who pays for the parts when a repair goes wrong."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Maker's Reach solves problems that prestigious institutions have failed at, and its makers resent having to say so politely. A civic repair crew here has just fixed something that the research campus modeled incorrectly for two cycles, and neither side is handling the question of credit well. Meanwhile, counterfeit certification is the district's live scandal: forged Contair-standard marks have appeared on locally made components, and the Standards Office is trying to determine whether the source is a workshop or an inspector. A prototype abandoned in the salvage yard has turned out to be valuable to people who do not shop in the Prototype Market, and its inventor has started being approached in the street. At the same time, redevelopment pressure is rising along the older workshop rows, with construction contracts already drafted for housing that would displace whole families of makers. An apprentice and a master are in open dispute over whose design a successful piece actually was, and the Under-the-Table Repair Door has relocated yet again, staying one step ahead of an inspection whose schedule it already knows."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/53557f4f-195a-4adc-976b-0f486d2036ff.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Rough Crossing",
     "components": {
       "Region": {
-        "x": 3,
-        "y": -19,
-        "name": "The Rough Crossing",
-        "basicInfo": "[Transit · Moderate] Rough mid-blue water with white running across it in irregular seams, the swell steepening and breaking more often than in the calmer seas either side. Crests are pushed over before they are fully formed and collapse sideways, which is what leaves the seams crooked. The sky is clear. Wind has strength in it and comes across the run of the swell. Light falls on a surface too broken to return it evenly, and the water reads as a mass of small separate brightnesses. Fliers take the buffeting at height rather than descending, since the air lower down is worse where the surface works like this.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5838bd9b-f166-4099-a05f-531042c2f5b3.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Over The Rough Crossing the wind is the only fixed thing, and it changes. Weather arrives from the open quarter with little warning and no shelter.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 3,
+          "y": -19
+        }
       },
       "Order": {
         "order": 286
+      },
+      "Name": {
+        "name": "The Rough Crossing"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Rough mid-blue water with white running across it in irregular seams, the swell steepening and breaking more often than in the calmer seas either side. Crests are pushed over before they are fully formed and collapse sideways, which is what leaves the seams crooked. The sky is clear. Wind has strength in it and comes across the run of the swell. Light falls on a surface too broken to return it evenly, and the water reads as a mass of small separate brightnesses. Fliers take the buffeting at height rather than descending, since the air lower down is worse where the surface works like this."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Over The Rough Crossing the wind is the only fixed thing, and it changes. Weather arrives from the open quarter with little warning and no shelter."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5838bd9b-f166-4099-a05f-531042c2f5b3.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

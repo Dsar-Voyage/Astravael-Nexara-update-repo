@@ -3,44 +3,49 @@
     "id": "Dustfall",
     "components": {
       "Location": {
-        "name": "Dustfall",
-        "region": "Dustfall Core",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Dustfall is the broad settlement itself: stacked cargo homes, patched environmental towers, and salvaged plating strung along a single working strip. It stands in tropical coastal desert near volcanic Ignivex, with ocean access and no major freshwater river serving as a settlement-wide supply artery, so the air stays dry, the wind scores every exposed surface, and the daylight arrives hard and flat off pale ground. Built from cargo modules, alien metal, old stone, reinforced glass, and salvaged infrastructure, the town is lit by practical work lamps, gate light, strip lighting, and that hard desert glare, and personalized throughout with house fragments, paint, fabric, tools, signs, and family objects. Nobody rules it, so the strip carries the settlement's civic life instead, running from the water station to the job rail to the communal meal yard. Nothing here is technologically backward: advanced Starian machinery stands inside hand-built repairs, and shortages turn on cost, compatible parts, maintenance, and coordination rather than on primitive equipment. Households tell different accounts of when this accumulation became home and agree on no founding date. It is dry, armed, worn, and genuinely inhabited, a place where weapons rests stand beside family tables, childcare is shared across doorways, and shopkeepers sweep dust off good machinery before opening.",
-        "hiddenInfo": "The settlement hub deliberately does not absorb the specialized work of its bars, repair district, housing, gate, perimeter, or routehead, and the gap shows most when something breaks. A Corsair shipment carrying Contair equipment has failed to arrive, leaving ammunition, medical stock, spare parts, and Lunar Gate components all short at once, and no major house is coming to sort it out. Prices along the strip are already moving. Public arguments about who is hoarding, who is feeding undeclared arrivals, and whether the gate should be shut for a while surface out here in the open before they ever reach the Long Shot's dispute table. Draxen Sol organizes town-wide response without holding any office, Sennra Sol's reputation spills out of her bar into the street, and Kell Ardan is reliably somewhere he is not supposed to be. Maressa Oryn keeps an immaculate garment-cleaning storefront here and accepts contract killings elsewhere—a fact the strip knows and does not discuss. During an emergency, affected households, businesses, and crews can authorize temporary incident delegates. Their mandate expires with the incident and creates no permanent authority.",
-        "x": -15,
-        "y": 55,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7575f6c6-4131-4e28-8cfb-f75b1317f0b1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Settlement Strip": true,
-          "Public Water and Environmental Station": true,
-          "Shared Cargo Court": true,
-          "Open Carry Walk": true,
-          "Informal Job Rail": true,
-          "Dustfall Meal Yard": true,
-          "Public Repair Board": true,
-          "Mixed-House Housing Edge": true,
-          "Quiet Thread storefront": true,
-          "General Arrival Shelf": true,
-          "The Held Seat": true
-        }
+        "entryAreaId": "Main Settlement Strip",
+        "parentRegion": "Dustfall Core"
       },
       "Order": {
         "order": 0
+      },
+      "Transform": {
+        "position": {
+          "x": -15,
+          "y": 55
+        }
+      },
+      "Name": {
+        "name": "Dustfall"
+      },
+      "Description": {
+        "text": "Dustfall is the broad settlement itself: stacked cargo homes, patched environmental towers, and salvaged plating strung along a single working strip. It stands in tropical coastal desert near volcanic Ignivex, with ocean access and no major freshwater river serving as a settlement-wide supply artery, so the air stays dry, the wind scores every exposed surface, and the daylight arrives hard and flat off pale ground. Built from cargo modules, alien metal, old stone, reinforced glass, and salvaged infrastructure, the town is lit by practical work lamps, gate light, strip lighting, and that hard desert glare, and personalized throughout with house fragments, paint, fabric, tools, signs, and family objects. Nobody rules it, so the strip carries the settlement's civic life instead, running from the water station to the job rail to the communal meal yard. Nothing here is technologically backward: advanced Starian machinery stands inside hand-built repairs, and shortages turn on cost, compatible parts, maintenance, and coordination rather than on primitive equipment. Households tell different accounts of when this accumulation became home and agree on no founding date. It is dry, armed, worn, and genuinely inhabited, a place where weapons rests stand beside family tables, childcare is shared across doorways, and shopkeepers sweep dust off good machinery before opening."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The settlement hub deliberately does not absorb the specialized work of its bars, repair district, housing, gate, perimeter, or routehead, and the gap shows most when something breaks. A Corsair shipment carrying Contair equipment has failed to arrive, leaving ammunition, medical stock, spare parts, and Lunar Gate components all short at once, and no major house is coming to sort it out. Prices along the strip are already moving. Public arguments about who is hoarding, who is feeding undeclared arrivals, and whether the gate should be shut for a while surface out here in the open before they ever reach the Long Shot's dispute table. Draxen Sol organizes town-wide response without holding any office, Sennra Sol's reputation spills out of her bar into the street, and Kell Ardan is reliably somewhere he is not supposed to be. Maressa Oryn keeps an immaculate garment-cleaning storefront here and accepts contract killings elsewhere—a fact the strip knows and does not discuss. During an emergency, affected households, businesses, and crews can authorize temporary incident delegates. Their mandate expires with the incident and creates no permanent authority."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7575f6c6-4131-4e28-8cfb-f75b1317f0b1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

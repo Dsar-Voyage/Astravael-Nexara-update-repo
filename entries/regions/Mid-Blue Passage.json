@@ -3,33 +3,43 @@
     "id": "Mid-Blue Passage",
     "components": {
       "Region": {
-        "x": 5,
-        "y": -3,
-        "name": "Mid-Blue Passage",
-        "basicInfo": "[Transit · Moderate] Clean mid-blue water running out to every edge of the frame, the swell long and low and the crests seldom breaking. A few pieces of high cloud stand well above it. The track shifts and lengthens as the sun moves, and the water either side of it keeps a colour the glare does not touch. Light falls hard on the surface and gives back a broad bright track. Below the lit layer the blue closes quickly, so the water looks solid rather than clear from any height. Fliers hold whatever height keeps them out of the worst of the reflected glare and do not descend without cause.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e7ccf499-7fda-4d6d-ad19-cb0eb8b10758.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under Mid-Blue Passage: a flier who loses a heading here has only the sun to correct it. Distance is the danger; the sea itself is indifferent.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 5,
+          "y": -3
+        }
       },
       "Order": {
         "order": 42
+      },
+      "Name": {
+        "name": "Mid-Blue Passage"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Clean mid-blue water running out to every edge of the frame, the swell long and low and the crests seldom breaking. A few pieces of high cloud stand well above it. The track shifts and lengthens as the sun moves, and the water either side of it keeps a colour the glare does not touch. Light falls hard on the surface and gives back a broad bright track. Below the lit layer the blue closes quickly, so the water looks solid rather than clear from any height. Fliers hold whatever height keeps them out of the worst of the reflected glare and do not descend without cause."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under Mid-Blue Passage: a flier who loses a heading here has only the sun to correct it. Distance is the danger; the sea itself is indifferent."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e7ccf499-7fda-4d6d-ad19-cb0eb8b10758.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Southern Turn",
     "components": {
       "Region": {
-        "x": 8,
-        "y": -20,
-        "name": "The Southern Turn",
-        "basicInfo": "[Transit · Moderate] At the southern corner of the bright channel the water turns dark and the swells lengthen, taking on the character of the Open Ocean lying north and west. Light no longer skips off the surface as it does further up the strait. This is where easy navigation ends, and a crossing from here is something to be planned and provisioned rather than simply begun. Open Ocean holds the whole of the northern and western view from this corner, and the water carries into it without a line on the surface anywhere. Swells arrive long and deep and lift a low flier through a slow rise and fall with nothing sharp in it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69a4804e-5430-4b5f-8798-5069c1d49425.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The Southern Turn offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Nothing here needs story evidence except the weather.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 8,
+          "y": -20
+        }
       },
       "Order": {
         "order": 306
+      },
+      "Name": {
+        "name": "The Southern Turn"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] At the southern corner of the bright channel the water turns dark and the swells lengthen, taking on the character of the Open Ocean lying north and west. Light no longer skips off the surface as it does further up the strait. This is where easy navigation ends, and a crossing from here is something to be planned and provisioned rather than simply begun. Open Ocean holds the whole of the northern and western view from this corner, and the water carries into it without a line on the surface anywhere. Swells arrive long and deep and lift a low flier through a slow rise and fall with nothing sharp in it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Southern Turn offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Nothing here needs story evidence except the weather."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69a4804e-5430-4b5f-8798-5069c1d49425.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

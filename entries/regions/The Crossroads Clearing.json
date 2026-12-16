@@ -3,33 +3,43 @@
     "id": "The Crossroads Clearing",
     "components": {
       "Region": {
-        "x": 3,
-        "y": -11,
-        "name": "The Crossroads Clearing",
-        "basicInfo": "[Transit · Low] Tracks cross this cell in more directions than the forest would suggest, cut through standing timber and kept open by use, with cleared ground at the junctions. The canopy either side is full and the undergrowth beneath it heavy. Streams run through in shallow beds and meet the tracks at fords rather than bridges. Pale growth lines the cut edges where light has been let in, marking the routes after dark. Verdant Coast lies west past the last of the timber. The junctions are trampled bare and wide enough to put down on, which makes them the only landing ground in a cell otherwise closed over.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b6db0239-43dd-42aa-a19b-312f82661632.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing is built at The Crossroads Clearing; the forest here is a thing cities lean on rather than a place they own. Wildlife is the ordinary hazard; Starian bandits the less ordinary one, and both need story evidence.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 3,
+          "y": -11
+        }
       },
       "Order": {
         "order": 163
+      },
+      "Name": {
+        "name": "The Crossroads Clearing"
+      },
+      "Description": {
+        "text": "[Transit · Low] Tracks cross this cell in more directions than the forest would suggest, cut through standing timber and kept open by use, with cleared ground at the junctions. The canopy either side is full and the undergrowth beneath it heavy. Streams run through in shallow beds and meet the tracks at fords rather than bridges. Pale growth lines the cut edges where light has been let in, marking the routes after dark. Verdant Coast lies west past the last of the timber. The junctions are trampled bare and wide enough to put down on, which makes them the only landing ground in a cell otherwise closed over."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing is built at The Crossroads Clearing; the forest here is a thing cities lean on rather than a place they own. Wildlife is the ordinary hazard; Starian bandits the less ordinary one, and both need story evidence."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b6db0239-43dd-42aa-a19b-312f82661632.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

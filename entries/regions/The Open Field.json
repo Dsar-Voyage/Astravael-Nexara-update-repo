@@ -3,33 +3,43 @@
     "id": "The Open Field",
     "components": {
       "Region": {
-        "x": 7,
-        "y": -4,
-        "name": "The Open Field",
-        "basicInfo": "[Transit · Moderate] Unbroken open water, bright blue and lightly worked, with no coast in frame although the cliffs of the Verdant Coast lie somewhere south of it. The swell is long and even. The working of the surface is fine enough that it breaks the glare into countless separate points rather than one sheet. There is no cloud to speak of and the glare off the surface is considerable through the middle of the day. Light carries a long way down into the blue and the colour holds strong to the limit of what returns. Fliers use the set of the swell as a wind check and otherwise have nothing to read.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd755e53-cf18-474e-8d21-a80b90019795.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under The Open Field: a flier who loses a heading here has only the sun to correct it. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 7,
+          "y": -4
+        }
       },
       "Order": {
         "order": 62
+      },
+      "Name": {
+        "name": "The Open Field"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Unbroken open water, bright blue and lightly worked, with no coast in frame although the cliffs of the Verdant Coast lie somewhere south of it. The swell is long and even. The working of the surface is fine enough that it breaks the glare into countless separate points rather than one sheet. There is no cloud to speak of and the glare off the surface is considerable through the middle of the day. Light carries a long way down into the blue and the colour holds strong to the limit of what returns. Fliers use the set of the swell as a wind check and otherwise have nothing to read."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under The Open Field: a flier who loses a heading here has only the sun to correct it. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd755e53-cf18-474e-8d21-a80b90019795.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

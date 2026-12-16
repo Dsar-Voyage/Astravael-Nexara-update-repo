@@ -3,37 +3,49 @@
     "id": "The Patrol Runs",
     "components": {
       "Location": {
-        "name": "The Patrol Runs",
-        "region": "YmIb4UOm",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "x": 18,
-        "y": -7,
-        "basicInfo": "The Patrol Runs form Quilrath's outermost security belt: long, surfaced patrol roads connected by turning loops, with low composite sheds and chain-linked holding yards set in the spaces between them. Here, Dravon processes whatever the outer perimeter catches—unauthorized movement, curfew violations, smuggling attempts, and the occasional Dustrunner pack that strays too close to the built edge. Functional and bleak from end to end, these outer patrol runs are staffed by officers who regard the posting as a punishment.",
-        "hiddenInfo": "In practice, the holding yards process far more curfew violations than genuine security threats, and the patrol officers on duty know it well. A quiet understanding holds between the run commanders and the Boundary Line residents: minor violations are handled with a warning and a standing-grade note rather than full detention, simply because the detention facility is already at capacity with smuggling cases and has nowhere left to put a curfew violator. Although two officers have been reassigned for excessive leniency, their replacements adopted the exact same practice within a week.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a481bbca-c0df-4ee5-9978-19b6a4d6e37c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Patrol Road South": true,
-          "Turning Loop Station": true,
-          "Holding Yard 3": true,
-          "Watch Shed": true
-        }
+        "entryAreaId": "Patrol Road South",
+        "parentRegion": "YmIb4UOm"
       },
       "Order": {
         "order": 160
+      },
+      "Transform": {
+        "position": {
+          "x": 18,
+          "y": -7
+        }
+      },
+      "Name": {
+        "name": "The Patrol Runs"
+      },
+      "Description": {
+        "text": "The Patrol Runs form Quilrath's outermost security belt: long, surfaced patrol roads connected by turning loops, with low composite sheds and chain-linked holding yards set in the spaces between them. Here, Dravon processes whatever the outer perimeter catches—unauthorized movement, curfew violations, smuggling attempts, and the occasional Dustrunner pack that strays too close to the built edge. Functional and bleak from end to end, these outer patrol runs are staffed by officers who regard the posting as a punishment."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "In practice, the holding yards process far more curfew violations than genuine security threats, and the patrol officers on duty know it well. A quiet understanding holds between the run commanders and the Boundary Line residents: minor violations are handled with a warning and a standing-grade note rather than full detention, simply because the detention facility is already at capacity with smuggling cases and has nowhere left to put a curfew violator. Although two officers have been reassigned for excessive leniency, their replacements adopted the exact same practice within a week."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a481bbca-c0df-4ee5-9978-19b6a4d6e37c.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

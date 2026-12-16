@@ -3,39 +3,49 @@
     "id": "Skyhook Docks",
     "components": {
       "Location": {
-        "name": "Skyhook Docks",
-        "region": "Skyhook Clearing",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Helvyra's aerial cargo terminal occupies the upper east terrace, moving containers continuously between barge, warehouse, Waypoint, and open air. The skyhooks themselves are tall smart-cable crane towers whose slow, heavy arcs are visible from every terrace in Helvyra. Those sweeping arcs are the city's constant motion: while a hook is swinging, Helvyra is working. Flight is the standard approach for the crews employed here, leaving the terrace edges open while lifts and ramps serve everyone else. Direct cable transfers run down to the Barge Quays and across to the Grand Waypoint, making these docks the upper half of the freight seam that joins river transport to everything else. Riggers, crane crews, load certifiers, and flight-cargo handlers work until late, dressed in rope-tan and weathered copper under a sky that is rarely still this high on the terraces. Corsair runs the operation, the Common Scale grades the loads, and the Bank Wardens hold crane discipline authority. Certification is treated with total seriousness on the plain principle that any rigger who signs off on a hook must stand beneath it. Up here, the wind is a permanent argument and the drop is a permanent fact, and no one who has worked a full shift treats either one as dramatic.",
-        "hiddenInfo": "Petch Immar refuses to certify a hook he would not stand under, and his record wall shows the refusals as prominently as the approvals, which is why his last refusal has not been overruled despite the schedule pressure behind it. A rigging failure here recently was not a failure in the way the incident report describes, and the discrepancy sits between the Counterweight House's load calculation and what was actually lifted. Cargo has been diverted mid-transfer on the cable runs at least once, which is only possible with cooperation at both ends. Juna Dray is testing for her first solo certification with the whole river watching from below and her grandmother pointedly not: the Drays are three generations on the water and she wants the air, which reads in the family as defection rather than ambition. The Bank Wardens hold crane discipline authority up here, and Common Scale grading governs every load, so a bad certification implicates three institutions at once.",
-        "x": -135,
-        "y": -138,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/645aad3c-459b-4b11-b394-cdcc3588536b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Load Apron": true,
-          "Hook Towers": true,
-          "Counterweight House": true,
-          "Certification Office": true,
-          "Riggers' Commons": true,
-          "High Edge Walk": true
-        }
+        "entryAreaId": "Main Load Apron",
+        "parentRegion": "Skyhook Clearing"
       },
       "Order": {
         "order": 111
+      },
+      "Transform": {
+        "position": {
+          "x": -135,
+          "y": -138
+        }
+      },
+      "Name": {
+        "name": "Skyhook Docks"
+      },
+      "Description": {
+        "text": "Helvyra's aerial cargo terminal occupies the upper east terrace, moving containers continuously between barge, warehouse, Waypoint, and open air. The skyhooks themselves are tall smart-cable crane towers whose slow, heavy arcs are visible from every terrace in Helvyra. Those sweeping arcs are the city's constant motion: while a hook is swinging, Helvyra is working. Flight is the standard approach for the crews employed here, leaving the terrace edges open while lifts and ramps serve everyone else. Direct cable transfers run down to the Barge Quays and across to the Grand Waypoint, making these docks the upper half of the freight seam that joins river transport to everything else. Riggers, crane crews, load certifiers, and flight-cargo handlers work until late, dressed in rope-tan and weathered copper under a sky that is rarely still this high on the terraces. Corsair runs the operation, the Common Scale grades the loads, and the Bank Wardens hold crane discipline authority. Certification is treated with total seriousness on the plain principle that any rigger who signs off on a hook must stand beneath it. Up here, the wind is a permanent argument and the drop is a permanent fact, and no one who has worked a full shift treats either one as dramatic."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Petch Immar refuses to certify a hook he would not stand under, and his record wall shows the refusals as prominently as the approvals, which is why his last refusal has not been overruled despite the schedule pressure behind it. A rigging failure here recently was not a failure in the way the incident report describes, and the discrepancy sits between the Counterweight House's load calculation and what was actually lifted. Cargo has been diverted mid-transfer on the cable runs at least once, which is only possible with cooperation at both ends. Juna Dray is testing for her first solo certification with the whole river watching from below and her grandmother pointedly not: the Drays are three generations on the water and she wants the air, which reads in the family as defection rather than ambition. The Bank Wardens hold crane discipline authority up here, and Common Scale grading governs every load, so a bad certification implicates three institutions at once."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/645aad3c-459b-4b11-b394-cdcc3588536b.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

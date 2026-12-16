@@ -3,40 +3,49 @@
     "id": "The Ascendant Keep",
     "components": {
       "Location": {
-        "name": "The Ascendant Keep",
-        "region": "The Black Star Rise",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Dravon's central seat is a command fortress rather than a palace: black star-glass walls, red tactical light, sealed elevators, and holographic battle maps above panoramic windows overlooking the districts it controls. The approach is severe and deliberately legible, the interior a sequence of halls, chambers, and courts connected by corridors that carry sound badly and sightlines well. War planning, elite ceremony, advancement, and family power all converge in the same building. A declaration made in one chamber is recorded in another before the speaker has left the floor. Elite guards stand in exact formation, and the corridors remain quieter than they should be. Movement inside runs on sealed lifts and rank-gated doors, so most people who work here only ever see the section their standing reaches. Officers, adjutants, ceremonial staff, household attendants, and Nivarek observers each keep to their own assigned routes through the fortress. Natural light reaches only the outer windows; everything inward of them is lit red. Visitors are escorted throughout, held between appointments in bare anterooms, and told plainly that waiting is part of the process. Nothing here is carved like ancient stone—every surface is cast, fitted, and replaced the moment it wears.\n\nWork on offer here: House Dravon — Walk the Gates Unknown (ask Orvane Dravon).",
-        "hiddenInfo": "The Red War Room is where Dravon's next move actually lives — Ignivex pressure, Dustfall containment, Contair and Relstaris files, and the early shape of off-world expansion routes. Anything stolen from it is worth a house. Kaldor Dravon remains the active head, fully in command and dangerous; he delegates daily operations to Sorin and Vaelen deliberately, and permits the succession pressure between them because sharpened heirs and guessing rivals both serve him. Kaldor's War Gallery frames the First Dravon Conflict as noble resistance to disorder and stays quiet about Ark Genesis and the Castro power that ended the campaign; the Second Conflict's treatment is even more selective. The gaps between the gallery's version and the true chronology are traceable, and the Correction Archive across the city in the Nivarek Compound holds the revisions before release. The Oath Courts look ceremonial and function as surveillance: Nivarek observes every vow, and advancement trials are where loyalty is proven or quietly lost.\n\nInside the Ascendant Keep, Kaldor Dravon remains fully in command and deliberately permits the succession pressure between Sorin and Vaelen, while the Red War Room holds Ignivex pressure, Dustfall containment and the early shape of off-world routes.",
-        "x": 53,
-        "y": 35,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a60f2373-2284-4844-ae54-eaeeaf37f955.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Ascendant Hall": true,
-          "The Iron Assembly": true,
-          "The Red War Room": true,
-          "Kaldor's War Gallery": true,
-          "The Inner Obsidian Yard": true,
-          "The Oath Courts": true,
-          "Private Dravon Strategy Suites": true
-        }
+        "entryAreaId": "Ascendant Hall",
+        "parentRegion": "The Black Star Rise"
       },
       "Order": {
         "order": 40
+      },
+      "Transform": {
+        "position": {
+          "x": 53,
+          "y": 35
+        }
+      },
+      "Name": {
+        "name": "The Ascendant Keep"
+      },
+      "Description": {
+        "text": "House Dravon's central seat is a command fortress rather than a palace: black star-glass walls, red tactical light, sealed elevators, and holographic battle maps above panoramic windows overlooking the districts it controls. The approach is severe and deliberately legible, the interior a sequence of halls, chambers, and courts connected by corridors that carry sound badly and sightlines well. War planning, elite ceremony, advancement, and family power all converge in the same building. A declaration made in one chamber is recorded in another before the speaker has left the floor. Elite guards stand in exact formation, and the corridors remain quieter than they should be. Movement inside runs on sealed lifts and rank-gated doors, so most people who work here only ever see the section their standing reaches. Officers, adjutants, ceremonial staff, household attendants, and Nivarek observers each keep to their own assigned routes through the fortress. Natural light reaches only the outer windows; everything inward of them is lit red. Visitors are escorted throughout, held between appointments in bare anterooms, and told plainly that waiting is part of the process. Nothing here is carved like ancient stone—every surface is cast, fitted, and replaced the moment it wears.\n\nWork on offer here: House Dravon — Walk the Gates Unknown (ask Orvane Dravon)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Red War Room is where Dravon's next move actually lives — Ignivex pressure, Dustfall containment, Contair and Relstaris files, and the early shape of off-world expansion routes. Anything stolen from it is worth a house. Kaldor Dravon remains the active head, fully in command and dangerous; he delegates daily operations to Sorin and Vaelen deliberately, and permits the succession pressure between them because sharpened heirs and guessing rivals both serve him. Kaldor's War Gallery frames the First Dravon Conflict as noble resistance to disorder and stays quiet about Ark Genesis and the Castro power that ended the campaign; the Second Conflict's treatment is even more selective. The gaps between the gallery's version and the true chronology are traceable, and the Correction Archive across the city in the Nivarek Compound holds the revisions before release. The Oath Courts look ceremonial and function as surveillance: Nivarek observes every vow, and advancement trials are where loyalty is proven or quietly lost.\n\nInside the Ascendant Keep, Kaldor Dravon remains fully in command and deliberately permits the succession pressure between Sorin and Vaelen, while the Red War Room holds Ignivex pressure, Dustfall containment and the early shape of off-world routes."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a60f2373-2284-4844-ae54-eaeeaf37f955.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

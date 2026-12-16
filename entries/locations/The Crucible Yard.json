@@ -3,42 +3,49 @@
     "id": "The Crucible Yard",
     "components": {
       "Location": {
-        "name": "The Crucible Yard",
-        "region": "The Forgelight",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Crucible Yard is Ignivex's training and discipline ground — not a tournament arena but a survival school, with floors and rings held at deliberately punishing temperatures. What is taught here is pain tolerance, hand-to-hand offense, breath control and restraint, all of it at once. The Yard is a working ground rather than a built showpiece: open floors, marked rings, sealed chambers and plain halls in basalt-black stone, with copper-bronze fittings and ember-line markings at the boundaries that matter. The heat is engineered and held high on purpose, fed from the same geothermal supply that runs the rest of the city, and the air above the working surfaces moves visibly. Sessions run in rotations from early morning, instructors calling corrections across the floor, students queueing at the water points, attendants pulling the ones who have stopped answering properly. A local tolerance for heat is not an affinity, and nobody on this ground confuses the two. Outsiders may watch from the edges with permission and are not invited onto the floors, because the conditioning temperatures that make the training work would make an unadapted visitor a casualty. Maeryn Volen instructs, and her standard is control rather than power.",
-        "hiddenInfo": "Korrvane trains people to win a match; the Crucible Yard trains people to keep moving after they have already been hit, because Ignivex expects to be attacked. That difference shows in who struggles here. Kaivor Volen's raw surges outrun his control, and the Restraint Trials exist precisely for students like him — Maeryn has little patience for anyone who confuses anger with strength, and she will fail a trainee for winning badly. Tessan Caldris trains alongside the Volen students, admires Oryn and wants to prove himself, which is its own hazard in a place where the instructors are watching for exactly that impulse. Trainees who overrun the heat end up at the Cooling Steps to recover; that is a routine functional relationship, not a scandal, though some students treat needing it as a defeat. The First Flame Ground is the ceremonial ground for the coming-of-age rite, and the rite tests the same qualities the Yard drills daily: controlled power, discipline, restraint.",
-        "x": -183,
-        "y": -112,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4229986-5b93-47e7-aae6-4d1d6ba4eb2a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Heat Floor": true,
-          "The Breath Chambers": true,
-          "The Pain Line": true,
-          "Maeryn’s Instruction Ring": true,
-          "The Duel Rings": true,
-          "The First Flame Ground": true,
-          "The Restraint Trials": true,
-          "Student Quarters": true,
-          "The Instructors’ Hall": true
-        }
+        "entryAreaId": "The Heat Floor",
+        "parentRegion": "The Forgelight"
       },
       "Order": {
         "order": 19
+      },
+      "Transform": {
+        "position": {
+          "x": -183,
+          "y": -112
+        }
+      },
+      "Name": {
+        "name": "The Crucible Yard"
+      },
+      "Description": {
+        "text": "The Crucible Yard is Ignivex's training and discipline ground — not a tournament arena but a survival school, with floors and rings held at deliberately punishing temperatures. What is taught here is pain tolerance, hand-to-hand offense, breath control and restraint, all of it at once. The Yard is a working ground rather than a built showpiece: open floors, marked rings, sealed chambers and plain halls in basalt-black stone, with copper-bronze fittings and ember-line markings at the boundaries that matter. The heat is engineered and held high on purpose, fed from the same geothermal supply that runs the rest of the city, and the air above the working surfaces moves visibly. Sessions run in rotations from early morning, instructors calling corrections across the floor, students queueing at the water points, attendants pulling the ones who have stopped answering properly. A local tolerance for heat is not an affinity, and nobody on this ground confuses the two. Outsiders may watch from the edges with permission and are not invited onto the floors, because the conditioning temperatures that make the training work would make an unadapted visitor a casualty. Maeryn Volen instructs, and her standard is control rather than power."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Korrvane trains people to win a match; the Crucible Yard trains people to keep moving after they have already been hit, because Ignivex expects to be attacked. That difference shows in who struggles here. Kaivor Volen's raw surges outrun his control, and the Restraint Trials exist precisely for students like him — Maeryn has little patience for anyone who confuses anger with strength, and she will fail a trainee for winning badly. Tessan Caldris trains alongside the Volen students, admires Oryn and wants to prove himself, which is its own hazard in a place where the instructors are watching for exactly that impulse. Trainees who overrun the heat end up at the Cooling Steps to recover; that is a routine functional relationship, not a scandal, though some students treat needing it as a defeat. The First Flame Ground is the ceremonial ground for the coming-of-age rite, and the rite tests the same qualities the Yard drills daily: controlled power, discipline, restraint."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4229986-5b93-47e7-aae6-4d1d6ba4eb2a.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

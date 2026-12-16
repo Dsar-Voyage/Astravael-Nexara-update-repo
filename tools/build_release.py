@@ -145,9 +145,12 @@ def sections_of(G):
     for k, v in G.items():
         if k == "entities":
             for eid, e in v.items():
-                types = [t for t in e["components"] if t not in EXTRA_TYPES]
-                if len(types) != 1 or types[0] not in TYPE_SEC:
-                    sys.exit(f"ERROR: entity {eid} has record types {types}; add them to TYPE_SEC")
+                # v39 (39/9) splits records into shared components (Name, Description, Place, Discovery ...):
+                # the record type is the one component listed in TYPE_SEC
+                types = [t for t in e["components"] if t in TYPE_SEC]
+                if len(types) != 1:
+                    sys.exit(f"ERROR: entity {eid} has role components {types} of {list(e['components'])}; "
+                             "add the role to TYPE_SEC")
                 out.setdefault(TYPE_SEC[types[0]], {})[eid] = e
         elif k == "parties":
             for pk, pv in (v.get("") or {}).items():
@@ -178,7 +181,10 @@ def safe_name(key, used):
 
 def label_of(key, v):
     if isinstance(v, dict) and isinstance(v.get("components"), dict):
-        v = next((c for t, c in v["components"].items() if t not in EXTRA_TYPES), v)
+        nm = v["components"].get("Name")
+        if isinstance(nm, dict) and isinstance(nm.get("name"), str) and nm["name"].strip():
+            return nm["name"].strip()
+        v = next((c for t, c in v["components"].items() if t in TYPE_SEC), v)
     if isinstance(v, dict):
         for f in ("name", "title", "displayName"):
             if isinstance(v.get(f), str) and v[f].strip():

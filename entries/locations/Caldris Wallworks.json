@@ -3,45 +3,49 @@
     "id": "Caldris Wallworks",
     "components": {
       "Location": {
-        "name": "Caldris Wallworks",
-        "region": "Caldris Stoneworks",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Caldris Wallworks is House Caldris's district and Ignivex's defensive infrastructure quarter, built to be held. Basalt-black walls reinforced with copper-bronze frame the fortified interior wall routes, emergency response lanes, firebreak gates, and reinforced maintenance corridors along which the district is built. The walls carry muted red lights, heavy thermal shutters, and ember-line markings, while House Caldris emblems mark the gates and armor racks. Firebreak gates sit at the joins between sections that can be sealed off and sections that cannot, and the reinforced corridors allow crews and residents to move under cover between depots, gates, and shelters. An ordinary day in the Wallworks runs on inventory, drills, breach repair, and patrol preparation. Response crews turn out from the depots, wall-runners move fast along the elevated routes, wardens time shelter access against real capacity, and patrols form up for the contested outer territory. House Caldris's business is civilian protection, and the house holds that surrender is not strategy but infection. The district places its memorial stones—cut with the names of defenders who died holding breach points—directly along the corridors people walk every day rather than in a hall built for the purpose. Drills, repairs, staging, and readiness are all part of the district's ordinary work.\n\nWork on offer here: House Volen — Through the Heat (ask Varessa Volen).",
-        "hiddenInfo": "The Wallworks exists because Ignivex is attacked often enough that defense has become architecture. This quarter is not built for ceremony like the Emberward or for training pride like the Crucible Yard. Davor Caldris personally held a breach gate during a Dravon raid, and the house's position follows directly from that stand. The house is loyal to Volen and certain that surrender is not strategy but infection.\n\nPractical defense still creates friction inside Ignivex. Rava Caldris runs emergency response with no patience for pride when civilians are at risk, which puts her at odds with Volen aggression more often than either side advertises. Maedra Caldris designs the firebreak gates. She is deliberately not Contair-trained, keeping the city's defenses locally sourced in the same spirit as its power. Orvak Caldris's patrols stage from these gates into the Dravon-Contested Outer Territory, whose position and extent are undefined. Meanwhile, Tessan trains at the Crucible Yard and wants to prove himself. That ambition is watched closely here. Lysa Caldris coordinates the civilian shield out into the Hearth Rows.\n\nEach rotation of Orvak Caldris's patrols returns from the contested territory with a repair count. It falls to Lysa Caldris to turn that count into shelter capacity in the Hearth Rows. Rava Caldris's responsibility for emergency response puts her at odds with Volen aggression whenever pride gets in the way of protecting civilians, more often than either side says. Maedra Caldris's gate designs are deliberately the work of someone without Contair training. Tessan, still training at the Crucible Yard, wants to be seen.",
-        "x": 213,
-        "y": -26,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e7f6131c-25a0-4c17-8b69-983216d978aa.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Caldris Family Halls": true,
-          "Emergency Response Depots": true,
-          "Firebreak Gate Control Rooms": true,
-          "Breach Repair Yards": true,
-          "Civilian Shelter Access Points": true,
-          "Wall-Runner Routes": true,
-          "Patrol Staging Platforms": true,
-          "Heat-Resistant Supply Lockers": true,
-          "Fortified Neighborhood Corridors": true,
-          "Defender Memorial Stones": true,
-          "Maedra’s Gate Workshop": true,
-          "The Armor Racks": true
-        }
+        "entryAreaId": "Caldris Family Halls",
+        "parentRegion": "Caldris Stoneworks"
       },
       "Order": {
         "order": 20
+      },
+      "Transform": {
+        "position": {
+          "x": 213,
+          "y": -26
+        }
+      },
+      "Name": {
+        "name": "Caldris Wallworks"
+      },
+      "Description": {
+        "text": "Caldris Wallworks is House Caldris's district and Ignivex's defensive infrastructure quarter, built to be held. Basalt-black walls reinforced with copper-bronze frame the fortified interior wall routes, emergency response lanes, firebreak gates, and reinforced maintenance corridors along which the district is built. The walls carry muted red lights, heavy thermal shutters, and ember-line markings, while House Caldris emblems mark the gates and armor racks. Firebreak gates sit at the joins between sections that can be sealed off and sections that cannot, and the reinforced corridors allow crews and residents to move under cover between depots, gates, and shelters. An ordinary day in the Wallworks runs on inventory, drills, breach repair, and patrol preparation. Response crews turn out from the depots, wall-runners move fast along the elevated routes, wardens time shelter access against real capacity, and patrols form up for the contested outer territory. House Caldris's business is civilian protection, and the house holds that surrender is not strategy but infection. The district places its memorial stones—cut with the names of defenders who died holding breach points—directly along the corridors people walk every day rather than in a hall built for the purpose. Drills, repairs, staging, and readiness are all part of the district's ordinary work.\n\nWork on offer here: House Volen — Through the Heat (ask Varessa Volen)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Wallworks exists because Ignivex is attacked often enough that defense has become architecture. This quarter is not built for ceremony like the Emberward or for training pride like the Crucible Yard. Davor Caldris personally held a breach gate during a Dravon raid, and the house's position follows directly from that stand. The house is loyal to Volen and certain that surrender is not strategy but infection.\n\nPractical defense still creates friction inside Ignivex. Rava Caldris runs emergency response with no patience for pride when civilians are at risk, which puts her at odds with Volen aggression more often than either side advertises. Maedra Caldris designs the firebreak gates. She is deliberately not Contair-trained, keeping the city's defenses locally sourced in the same spirit as its power. Orvak Caldris's patrols stage from these gates into the Dravon-Contested Outer Territory, whose position and extent are undefined. Meanwhile, Tessan trains at the Crucible Yard and wants to prove himself. That ambition is watched closely here. Lysa Caldris coordinates the civilian shield out into the Hearth Rows.\n\nEach rotation of Orvak Caldris's patrols returns from the contested territory with a repair count. It falls to Lysa Caldris to turn that count into shelter capacity in the Hearth Rows. Rava Caldris's responsibility for emergency response puts her at odds with Volen aggression whenever pride gets in the way of protecting civilians, more often than either side says. Maedra Caldris's gate designs are deliberately the work of someone without Contair training. Tessan, still training at the Crucible Yard, wants to be seen."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e7f6131c-25a0-4c17-8b69-983216d978aa.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

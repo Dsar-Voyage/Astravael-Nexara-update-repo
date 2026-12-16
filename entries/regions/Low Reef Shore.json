@@ -3,33 +3,43 @@
     "id": "Low Reef Shore",
     "components": {
       "Region": {
-        "x": 4,
-        "y": -17,
-        "name": "Low Reef Shore",
-        "basicInfo": "[Transit · Low] Hard dark ground makes up most of this stretch, bare and low, running out to a waterline that shows as a narrow band of deep blue along one side. Nothing of any height grows on it. The surf is heard rather than seen from the inland part, and the crossing on foot is straightforward and exposed the whole way over. Open Ocean holds the water both south and west, and the deep blue band is the near edge of it. The surface is not loose stone but fine material pressed hard, and it rings under a heel and takes almost no print, so nothing crossing it leaves a record.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6e178cfd-d04c-43da-95e9-64a18b85a012.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "The shore at Low Reef Shore is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. The nearest help is the nearest city, and it is not close.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 4,
+          "y": -17
+        }
       },
       "Order": {
         "order": 256
+      },
+      "Name": {
+        "name": "Low Reef Shore"
+      },
+      "Description": {
+        "text": "[Transit · Low] Hard dark ground makes up most of this stretch, bare and low, running out to a waterline that shows as a narrow band of deep blue along one side. Nothing of any height grows on it. The surf is heard rather than seen from the inland part, and the crossing on foot is straightforward and exposed the whole way over. Open Ocean holds the water both south and west, and the deep blue band is the near edge of it. The surface is not loose stone but fine material pressed hard, and it rings under a heel and takes almost no print, so nothing crossing it leaves a record."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The shore at Low Reef Shore is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. The nearest help is the nearest city, and it is not close."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6e178cfd-d04c-43da-95e9-64a18b85a012.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "Dune Grass Shore",
     "components": {
       "Region": {
-        "x": 3,
-        "y": -5,
-        "name": "Dune Grass Shore",
-        "basicInfo": "[Transit · Low] Blue water takes up nearly the whole of this reach, bright and moving in long swells that break white and then reassemble. The shore shows only as a thin dark seam along one edge, too narrow to walk without wading. A flier crossing holds height for want of anywhere to set down, and the line of green beyond the water is the only thing worth steering by. Open Ocean lies north and west, and the join between it and this water is a matter of tone rather than anything on the surface. Wind crosses the swell rather than running with it, so the crests carry torn spray that lifts, hangs and drops back.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a56c9e4f-9fdc-469e-b704-7f6ff059f4c5.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Fliers use Dune Grass Shore as a coast mark; walkers find the going slow and the shelter poor. The nearest help is the nearest city, and it is not close.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 3,
+          "y": -5
+        }
       },
       "Order": {
         "order": 74
+      },
+      "Name": {
+        "name": "Dune Grass Shore"
+      },
+      "Description": {
+        "text": "[Transit · Low] Blue water takes up nearly the whole of this reach, bright and moving in long swells that break white and then reassemble. The shore shows only as a thin dark seam along one edge, too narrow to walk without wading. A flier crossing holds height for want of anywhere to set down, and the line of green beyond the water is the only thing worth steering by. Open Ocean lies north and west, and the join between it and this water is a matter of tone rather than anything on the surface. Wind crosses the swell rather than running with it, so the crests carry torn spray that lifts, hangs and drops back."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Fliers use Dune Grass Shore as a coast mark; walkers find the going slow and the shelter poor. The nearest help is the nearest city, and it is not close."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a56c9e4f-9fdc-469e-b704-7f6ff059f4c5.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

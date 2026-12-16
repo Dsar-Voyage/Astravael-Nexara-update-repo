@@ -3,37 +3,49 @@
     "id": "Glass Threshold Market",
     "components": {
       "Location": {
-        "name": "Glass Threshold Market",
-        "region": "The Glass Threshold",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "x": 16,
-        "y": -6,
-        "basicInfo": "The Glass Threshold Market forms the commercial transition between Quilrath's inner star-glass district and the outer composite city. Shops and services line the ground level where star-glass frontage gives way to gray composite, catering to residents who can afford more than the Numbered Streets offer but less than the inner city demands. The district brings together licensed vendors, approved service providers, and the occasional establishment that has survived three changes of regulation. Along the planted strips between the buildings, surveillance pylons stand in line, watching everything.",
-        "hiddenInfo": "The Glass Threshold is the point where Dravon's economy directly meets its population. The licensed businesses operating here pay fees that fund inner-city maintenance, under a fee schedule carefully calibrated to extract the maximum amount that each business can survive paying. Behind a licensed provisions shop, a Kathvar-backed lending service operates, offering standing-grade improvement loans at rates that keep borrowers paying for years. The surveillance pylons record everything that happens, yet the footage is reviewed only when Nivarek specifically requests it—meaning that most transactions here are watched but not seen.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1775cae8-10bd-4e58-835d-8d444a7c68aa.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Threshold Arcade": true,
-          "Threshold Plaza": true,
-          "Licensed Provisions Hall": true,
-          "Pylon Walk": true
-        }
+        "entryAreaId": "Threshold Arcade",
+        "parentRegion": "The Glass Threshold"
       },
       "Order": {
         "order": 161
+      },
+      "Transform": {
+        "position": {
+          "x": 16,
+          "y": -6
+        }
+      },
+      "Name": {
+        "name": "Glass Threshold Market"
+      },
+      "Description": {
+        "text": "The Glass Threshold Market forms the commercial transition between Quilrath's inner star-glass district and the outer composite city. Shops and services line the ground level where star-glass frontage gives way to gray composite, catering to residents who can afford more than the Numbered Streets offer but less than the inner city demands. The district brings together licensed vendors, approved service providers, and the occasional establishment that has survived three changes of regulation. Along the planted strips between the buildings, surveillance pylons stand in line, watching everything."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Glass Threshold is the point where Dravon's economy directly meets its population. The licensed businesses operating here pay fees that fund inner-city maintenance, under a fee schedule carefully calibrated to extract the maximum amount that each business can survive paying. Behind a licensed provisions shop, a Kathvar-backed lending service operates, offering standing-grade improvement loans at rates that keep borrowers paying for years. The surveillance pylons record everything that happens, yet the footage is reviewed only when Nivarek specifically requests it—meaning that most transactions here are watched but not seen."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1775cae8-10bd-4e58-835d-8d444a7c68aa.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

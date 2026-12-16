@@ -3,41 +3,49 @@
     "id": "Valcoro Academy",
     "components": {
       "Location": {
-        "name": "Valcoro Academy",
-        "region": "The Academy Sprawl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Valcoro's academy for civic defense, Castro-style movement, non-weapon defense, composure and the ethics of force, taught to students who mostly live out in the city's wards. Training floors, open courts, lecture halls and a scheduling desk in permanent crisis. The grounds are white stone and clear space, built so that a court with open air above it sits a short walk from a hall where people are arguing about when force is justified, and the academy considers those two rooms to be teaching the same subject. Days run on a timetable that is contested from the moment it is posted: halls booked twice, rotations shuffled, visiting examiners arriving on an afternoon that was supposed to be free. Students are corrected in front of each other as a matter of course and recover from it quickly, because everybody's turn arrives. Instructors watch from a balcony above the floors and decide more with a look than they ever say out loud. Beginners start on padding and are told plainly that mistakes are ordinary. The House line is control before force, and the academy is organized to make that true under pressure rather than merely to state it. Disciplined and bright, and considerably funnier than its reputation suggests.",
-        "hiddenInfo": "The House motto, control before force, is a working curriculum rather than a slogan, and the academy's real subject is what a person trained to fight owes a city that outlaws weapons. Two matters inside the grounds stay unresolved. The Sealed Training Garden remains closed: what is inside, why it was sealed, by whom, since when, who may enter, and what students are told are all deliberately unanswered, and the confident theories circulating in the dormitories are evidence of nothing. And Marcon Valcoro assigned Marea Valcoro her first student group a full year early, on purpose; she has not worked out why, and he has not said. Around those two questions, ordinary academy life continues. Tavian Valcoro is perpetually one scheduling crisis behind. Ilaria certifies who may teach the public shape of Castro-adjacent forms, while Lioren is patient with students and merciless with parents who push children into flight too early. Instructors settle a student's term with a glance from the observation balcony. Valcoro sells training and certification that other cities respect, which means its judgments travel considerably further than its students realize.",
-        "x": 213,
-        "y": 134,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e833df53-bf0b-47fd-8cd8-e858c4df3387.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Training Floor": true,
-          "Open Movement Court": true,
-          "Composure Halls": true,
-          "Civic Ethics Lecture Hall": true,
-          "Beginner Training Court": true,
-          "Schedule Desk Corridor": true,
-          "Sealed Training Garden": true,
-          "Instructor Observation Balcony": true
-        }
+        "entryAreaId": "Main Training Floor",
+        "parentRegion": "The Academy Sprawl"
       },
       "Order": {
         "order": 91
+      },
+      "Transform": {
+        "position": {
+          "x": 213,
+          "y": 134
+        }
+      },
+      "Name": {
+        "name": "Valcoro Academy"
+      },
+      "Description": {
+        "text": "House Valcoro's academy for civic defense, Castro-style movement, non-weapon defense, composure and the ethics of force, taught to students who mostly live out in the city's wards. Training floors, open courts, lecture halls and a scheduling desk in permanent crisis. The grounds are white stone and clear space, built so that a court with open air above it sits a short walk from a hall where people are arguing about when force is justified, and the academy considers those two rooms to be teaching the same subject. Days run on a timetable that is contested from the moment it is posted: halls booked twice, rotations shuffled, visiting examiners arriving on an afternoon that was supposed to be free. Students are corrected in front of each other as a matter of course and recover from it quickly, because everybody's turn arrives. Instructors watch from a balcony above the floors and decide more with a look than they ever say out loud. Beginners start on padding and are told plainly that mistakes are ordinary. The House line is control before force, and the academy is organized to make that true under pressure rather than merely to state it. Disciplined and bright, and considerably funnier than its reputation suggests."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The House motto, control before force, is a working curriculum rather than a slogan, and the academy's real subject is what a person trained to fight owes a city that outlaws weapons. Two matters inside the grounds stay unresolved. The Sealed Training Garden remains closed: what is inside, why it was sealed, by whom, since when, who may enter, and what students are told are all deliberately unanswered, and the confident theories circulating in the dormitories are evidence of nothing. And Marcon Valcoro assigned Marea Valcoro her first student group a full year early, on purpose; she has not worked out why, and he has not said. Around those two questions, ordinary academy life continues. Tavian Valcoro is perpetually one scheduling crisis behind. Ilaria certifies who may teach the public shape of Castro-adjacent forms, while Lioren is patient with students and merciless with parents who push children into flight too early. Instructors settle a student's term with a glance from the observation balcony. Valcoro sells training and certification that other cities respect, which means its judgments travel considerably further than its students realize."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e833df53-bf0b-47fd-8cd8-e858c4df3387.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

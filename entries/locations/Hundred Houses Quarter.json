@@ -3,47 +3,49 @@
     "id": "Hundred Houses Quarter",
     "components": {
       "Location": {
-        "name": "Hundred Houses Quarter",
-        "region": "Hundred Houses",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Hundred Houses Quarter is the dense district of the smaller houses that actually keep Relstaris running: established families with historic frontages, rising branches in rented rooms, declining compounds too large for the families left in them, and professional houses built on medicine, transit, archives, or food. Some houses own towers, some share an office, and standing here is unequal, visible, and constantly renegotiated. It is historic, ambitious, and socially alert to a degree outsiders find exhausting. The quarter is the most layered fabric in the capital, with ancient star-metal frames carrying story after story of later work, old conduits rerouted through stairwells and shopfronts, and single buildings holding a defensive foundation, a trade-era balcony range, a later restoration, and a current tenancy. No two streets share a palette, because every frontage was finished when its house could afford it and in whatever it could afford. Corelight reaches the quarter through the paving and the stair lighting and shifts with city routing, and here the maintenance window is a household matter, the hour the shops close and the roof gardens fill. Rent, fees, brokers, recognition filings, and tuition are the constant subject of conversation, since almost every house in the district is paying for a political presence out of something that has nothing to do with politics.\n\nWork on offer here: Relstaris — The Sealed Wing (ask Hadrik Vaelith).",
-        "hiddenInfo": "The Quarter's real business is recognition. Recognition Hearing Rooms decide whether a family gains housefront rights and civic standing, and petition brokers make a living guiding those cases through Republic systems that were not designed for small houses; a rising house challenging an established family usually does it through a filing rather than a confrontation. Declining Compound Row is quietly being sold off in parts, and each sale changes who holds ground near the Concourse. The Empty Housefront is the district's standing mystery: fully staffed and funded, with no verified family member appearing for cycles, and nobody willing to be the one who asks the question formally. The Unrepresented Houses Desk sees families who have lost legal access entirely, and its caseworkers know which of them have begun taking help from the underworld instead. On the Common Roof Gardens, minor-house representatives speak far more honestly than they ever do in a hearing.",
-        "x": -78,
-        "y": 182,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/df3db30f-04ef-4ee2-bca4-56ef9486bca4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Old Housefront Avenue": true,
-          "Shared Representative Hall": true,
-          "Rising Houses Court": true,
-          "Declining Compound Row": true,
-          "Professional House Gallery": true,
-          "Petition Broker Offices": true,
-          "Minor-House Residence Towers": true,
-          "Recognition Hearing Rooms": true,
-          "The Empty Housefront": true,
-          "Public Genealogy Walk": true,
-          "Shared Security Court": true,
-          "Unrepresented Houses Desk": true,
-          "Housefront Market": true,
-          "Common Roof Gardens": true
-        }
+        "entryAreaId": "Old Housefront Avenue",
+        "parentRegion": "Hundred Houses"
       },
       "Order": {
         "order": 60
+      },
+      "Transform": {
+        "position": {
+          "x": -78,
+          "y": 182
+        }
+      },
+      "Name": {
+        "name": "Hundred Houses Quarter"
+      },
+      "Description": {
+        "text": "The Hundred Houses Quarter is the dense district of the smaller houses that actually keep Relstaris running: established families with historic frontages, rising branches in rented rooms, declining compounds too large for the families left in them, and professional houses built on medicine, transit, archives, or food. Some houses own towers, some share an office, and standing here is unequal, visible, and constantly renegotiated. It is historic, ambitious, and socially alert to a degree outsiders find exhausting. The quarter is the most layered fabric in the capital, with ancient star-metal frames carrying story after story of later work, old conduits rerouted through stairwells and shopfronts, and single buildings holding a defensive foundation, a trade-era balcony range, a later restoration, and a current tenancy. No two streets share a palette, because every frontage was finished when its house could afford it and in whatever it could afford. Corelight reaches the quarter through the paving and the stair lighting and shifts with city routing, and here the maintenance window is a household matter, the hour the shops close and the roof gardens fill. Rent, fees, brokers, recognition filings, and tuition are the constant subject of conversation, since almost every house in the district is paying for a political presence out of something that has nothing to do with politics.\n\nWork on offer here: Relstaris — The Sealed Wing (ask Hadrik Vaelith)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Quarter's real business is recognition. Recognition Hearing Rooms decide whether a family gains housefront rights and civic standing, and petition brokers make a living guiding those cases through Republic systems that were not designed for small houses; a rising house challenging an established family usually does it through a filing rather than a confrontation. Declining Compound Row is quietly being sold off in parts, and each sale changes who holds ground near the Concourse. The Empty Housefront is the district's standing mystery: fully staffed and funded, with no verified family member appearing for cycles, and nobody willing to be the one who asks the question formally. The Unrepresented Houses Desk sees families who have lost legal access entirely, and its caseworkers know which of them have begun taking help from the underworld instead. On the Common Roof Gardens, minor-house representatives speak far more honestly than they ever do in a hearing."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/df3db30f-04ef-4ee2-bca4-56ef9486bca4.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

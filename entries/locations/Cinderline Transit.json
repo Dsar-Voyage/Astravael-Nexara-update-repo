@@ -3,40 +3,49 @@
     "id": "Cinderline Transit",
     "components": {
       "Location": {
-        "name": "Cinderline Transit",
-        "region": "Cinderline Junction",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Cinderline is Ignivex's internal movement system, treated as a single citywide location: heat-resistant lanes, thermal lift platforms, and controlled vent routes threaded through a city built around its own heat. It connects the districts and provides protected access to the Lunar Gate. The Cinderline is infrastructure before it is a service: lanes surfaced against sustained heat and settling ash, thermal lift platforms driven off the city's own supply, and controlled vent routes gated and signed where people pass alongside moving hot gas. It hums, runs warm, and carries a dry mineral smell that residents associate with getting somewhere. There are no per-district stations, and the network's topology and route geometry are not published; the crews hold the real knowledge of it in their heads. A working day brings commuters, freight, response crews drilling the reserved paths, gate traffic moving under watch, and controllers reading lane conditions, lift states, and vent pressures off live boards. The standing worry is deliberate damage rather than wear, because Dravon pressure targets systems more often than walls. Commuters, response crews, and travelers heading for the gate all share it.",
-        "hiddenInfo": "The Cinderline is also one of Ignivex's most serious exposures. Standing Dravon pressure targets systems rather than open walls, and a movement network is the obvious system to target — which is why a lane fault, a stuck lift or a vent anomaly is never treated as merely mechanical here, and why transit crews get questioned in a way that occasionally curdles into suspicion of their own colleagues. The emergency response paths serve Rava Caldris's response teams, so the network's condition is directly a civilian-survival matter: if the paths are down when a breach happens, people who could have been evacuated are not. The Line Control Room carries that weight constantly. What the city has deliberately never written down is the Cinderline's actual topology — there are no per-district stations, and the route geometry and line count are undefined even to most of the people who ride it daily. The vent paths are among the routes the Cinder Run passes through, though the Run has no fixed course.\n\nThe network's real topology is deliberately unwritten and lives in the crews' heads.",
-        "x": 15,
-        "y": -15,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f3d5b00-ca07-461a-a5dc-230d34682a84.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Heat-Resistant Lanes": true,
-          "The Thermal Lift Platforms": true,
-          "The Controlled Vent Routes": true,
-          "The Emergency Response Paths": true,
-          "Protected Gate Access": true,
-          "The Line Control Room": true,
-          "The Transit Crew Rooms": true
-        }
+        "entryAreaId": "The Heat-Resistant Lanes",
+        "parentRegion": "Cinderline Junction"
       },
       "Order": {
         "order": 122
+      },
+      "Transform": {
+        "position": {
+          "x": 15,
+          "y": -15
+        }
+      },
+      "Name": {
+        "name": "Cinderline Transit"
+      },
+      "Description": {
+        "text": "The Cinderline is Ignivex's internal movement system, treated as a single citywide location: heat-resistant lanes, thermal lift platforms, and controlled vent routes threaded through a city built around its own heat. It connects the districts and provides protected access to the Lunar Gate. The Cinderline is infrastructure before it is a service: lanes surfaced against sustained heat and settling ash, thermal lift platforms driven off the city's own supply, and controlled vent routes gated and signed where people pass alongside moving hot gas. It hums, runs warm, and carries a dry mineral smell that residents associate with getting somewhere. There are no per-district stations, and the network's topology and route geometry are not published; the crews hold the real knowledge of it in their heads. A working day brings commuters, freight, response crews drilling the reserved paths, gate traffic moving under watch, and controllers reading lane conditions, lift states, and vent pressures off live boards. The standing worry is deliberate damage rather than wear, because Dravon pressure targets systems more often than walls. Commuters, response crews, and travelers heading for the gate all share it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Cinderline is also one of Ignivex's most serious exposures. Standing Dravon pressure targets systems rather than open walls, and a movement network is the obvious system to target — which is why a lane fault, a stuck lift or a vent anomaly is never treated as merely mechanical here, and why transit crews get questioned in a way that occasionally curdles into suspicion of their own colleagues. The emergency response paths serve Rava Caldris's response teams, so the network's condition is directly a civilian-survival matter: if the paths are down when a breach happens, people who could have been evacuated are not. The Line Control Room carries that weight constantly. What the city has deliberately never written down is the Cinderline's actual topology — there are no per-district stations, and the route geometry and line count are undefined even to most of the people who ride it daily. The vent paths are among the routes the Cinder Run passes through, though the Run has no fixed course.\n\nThe network's real topology is deliberately unwritten and lives in the crews' heads."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f3d5b00-ca07-461a-a5dc-230d34682a84.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

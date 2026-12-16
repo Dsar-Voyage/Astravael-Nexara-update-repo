@@ -3,45 +3,49 @@
     "id": "Genesis Embassy",
     "components": {
       "Location": {
-        "name": "Genesis Embassy",
-        "region": "The House Precincts",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Genesis Embassy is House Genesis's compound on the Concourse, Korrvane's house presence in the capital, and a standing reminder that Castro dominance is stable but not unquestioned. It is physically imposing and unusually open, built around strength presented as service rather than luxury, with training courts for assigned representatives and defenders rather than public tournaments. It does not attempt to recreate the Korrvane Arena, and visitors expecting one are gently corrected. The compound occupies old ground and shows it: heavy Genesis-era footings and supports carry the current buildings, ancient star-metal stands exposed at the wall bases where later facing was deliberately stopped short, and old conduit channels run inside the modern lighting and muster systems. The palette is its own, dark structural stone and unpolished metal against the paler frontages nearby, and nothing about it has been softened to match the shared ground it faces. Corelight reaches the courts through the paving and the lane markings and moves with city routing, brightening as the work period opens and thinning through the maintenance window, which the drill schedule is written around. The public galleries and the court are free to enter, while the house pays for its own training staff, stores, residence and the standing readiness that makes its emergency role credible.",
-        "hiddenInfo": "Most of the embassy's actual work is carried out by Tacitus while Ark's office remains carefully maintained and largely empty, a protocol fiction that the staff manage with practiced diplomacy. The Emergency Muster Deck is genuinely operational. Genesis personnel assemble there during capitol emergencies, sometimes before the Republic has formally requested assistance, and that willingness to move first is admired by the public while watched carefully by the Protection Coordination Chamber. Inside the house, an unresolved argument persists over whether a formal challenge represents civic duty or personal pride, and young representatives arriving from Korrvane frequently treat Relstaris as if it operated by Korrvane rules, an impulse the Formal Challenge Floor is partly designed to contain. Meanwhile, Aela's Guest Residence connects Genesis and Castro family life in a way that both houses value and neither wants examined politically, and the friendly Castro-Genesis rivalry produces more diplomatic anxiety in other compounds than open hostility would.",
-        "x": -22,
-        "y": -10,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/17b8c93a-e390-464a-aa43-9b6a960d2fd9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Genesis Embassy Court": true,
-          "Korrvane Delegation Hall": true,
-          "Formal Challenge Floor": true,
-          "Emergency Muster Deck": true,
-          "Representative Training Court": true,
-          "Tacitus's Working Office": true,
-          "Ark's Rarely Used Office": true,
-          "Genesis Residential Wing": true,
-          "Aela's Guest Residence": true,
-          "Old Genesis Core Memorial": true,
-          "Public Strength Gallery": true,
-          "Grounded Conversation Room": true
-        }
+        "entryAreaId": "Genesis Embassy Court",
+        "parentRegion": "The House Precincts"
       },
       "Order": {
         "order": 127
+      },
+      "Transform": {
+        "position": {
+          "x": -22,
+          "y": -10
+        }
+      },
+      "Name": {
+        "name": "Genesis Embassy"
+      },
+      "Description": {
+        "text": "The Genesis Embassy is House Genesis's compound on the Concourse, Korrvane's house presence in the capital, and a standing reminder that Castro dominance is stable but not unquestioned. It is physically imposing and unusually open, built around strength presented as service rather than luxury, with training courts for assigned representatives and defenders rather than public tournaments. It does not attempt to recreate the Korrvane Arena, and visitors expecting one are gently corrected. The compound occupies old ground and shows it: heavy Genesis-era footings and supports carry the current buildings, ancient star-metal stands exposed at the wall bases where later facing was deliberately stopped short, and old conduit channels run inside the modern lighting and muster systems. The palette is its own, dark structural stone and unpolished metal against the paler frontages nearby, and nothing about it has been softened to match the shared ground it faces. Corelight reaches the courts through the paving and the lane markings and moves with city routing, brightening as the work period opens and thinning through the maintenance window, which the drill schedule is written around. The public galleries and the court are free to enter, while the house pays for its own training staff, stores, residence and the standing readiness that makes its emergency role credible."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Most of the embassy's actual work is carried out by Tacitus while Ark's office remains carefully maintained and largely empty, a protocol fiction that the staff manage with practiced diplomacy. The Emergency Muster Deck is genuinely operational. Genesis personnel assemble there during capitol emergencies, sometimes before the Republic has formally requested assistance, and that willingness to move first is admired by the public while watched carefully by the Protection Coordination Chamber. Inside the house, an unresolved argument persists over whether a formal challenge represents civic duty or personal pride, and young representatives arriving from Korrvane frequently treat Relstaris as if it operated by Korrvane rules, an impulse the Formal Challenge Floor is partly designed to contain. Meanwhile, Aela's Guest Residence connects Genesis and Castro family life in a way that both houses value and neither wants examined politically, and the friendly Castro-Genesis rivalry produces more diplomatic anxiety in other compounds than open hostility would."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/17b8c93a-e390-464a-aa43-9b6a960d2fd9.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

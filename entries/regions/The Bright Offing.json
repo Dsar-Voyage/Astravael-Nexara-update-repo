@@ -3,33 +3,43 @@
     "id": "The Bright Offing",
     "components": {
       "Region": {
-        "x": 9,
-        "y": -6,
-        "name": "The Bright Offing",
-        "basicInfo": "[Transit · Moderate] Open water, evenly bright, moving in swells that arrive without fixed rhythm and pass on. The surface gives back so much light at midday that the horizon softens and the far shore goes uncertain. Ground lies only to the west, a dark forested line seen edge-on, and a flier wanting to come down commits to reaching it rather than looking for anything nearer. That line is Luminous Forest, and nothing else stands above the water in any other direction. Radiant Strait begins north and east of here, brighter again and shallower in its reading, so the water changes character twice inside a single crossing.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/31dbc7ed-d710-4996-b5b6-1a38eabdfc9b.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing marks The Bright Offing but swell; the crossing is made on held height and remembered bearing. Nothing here needs story evidence except the weather.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 9,
+          "y": -6
+        }
       },
       "Order": {
         "order": 333
+      },
+      "Name": {
+        "name": "The Bright Offing"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Open water, evenly bright, moving in swells that arrive without fixed rhythm and pass on. The surface gives back so much light at midday that the horizon softens and the far shore goes uncertain. Ground lies only to the west, a dark forested line seen edge-on, and a flier wanting to come down commits to reaching it rather than looking for anything nearer. That line is Luminous Forest, and nothing else stands above the water in any other direction. Radiant Strait begins north and east of here, brighter again and shallower in its reading, so the water changes character twice inside a single crossing."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing marks The Bright Offing but swell; the crossing is made on held height and remembered bearing. Nothing here needs story evidence except the weather."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/31dbc7ed-d710-4996-b5b6-1a38eabdfc9b.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

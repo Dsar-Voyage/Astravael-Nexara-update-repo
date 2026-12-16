@@ -3,33 +3,43 @@
     "id": "Drifting Shadow Sea",
     "components": {
       "Region": {
-        "x": 2,
-        "y": -17,
-        "name": "Drifting Shadow Sea",
-        "basicInfo": "[Transit · Moderate] Ragged cloud drifts across a good part of the sky, its shadows moving over water that is blue where the sun reaches it and slate where it does not. The shadows have soft edges and change shape as they travel, so the boundary between the lit and unlit water is never fixed. The swell is moderate and the foam thin. Air alternates between still and gusting as the cloud passes over. In the lit patches the blue carries light well down, and in the shaded ones the surface closes and shows nothing beneath it. Fliers take the clear patches for height and let the shaded ones push them down a little.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3debb0b3-d896-415a-bdeb-aae6053b793f.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Drifting Shadow Sea offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Nothing here needs story evidence except the weather.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 2,
+          "y": -17
+        }
       },
       "Order": {
         "order": 254
+      },
+      "Name": {
+        "name": "Drifting Shadow Sea"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Ragged cloud drifts across a good part of the sky, its shadows moving over water that is blue where the sun reaches it and slate where it does not. The shadows have soft edges and change shape as they travel, so the boundary between the lit and unlit water is never fixed. The swell is moderate and the foam thin. Air alternates between still and gusting as the cloud passes over. In the lit patches the blue carries light well down, and in the shaded ones the surface closes and shows nothing beneath it. Fliers take the clear patches for height and let the shaded ones push them down a little."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Drifting Shadow Sea offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Nothing here needs story evidence except the weather."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3debb0b3-d896-415a-bdeb-aae6053b793f.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

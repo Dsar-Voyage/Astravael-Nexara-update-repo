@@ -3,40 +3,49 @@
     "id": "The Lower Grounds",
     "components": {
       "Location": {
-        "name": "The Lower Grounds",
-        "region": "The Stacked City",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Lower Grounds are Korrvane at ground level, where heavy work, grounded transport, structural maintenance, visitor support and practical commerce concentrate. Wide causeways run west out of the cliff base toward the approach routes, and lifts climb from here to every layer above. This is not the city's weak level; it is the level that keeps the rest of it standing. The cliff rises directly overhead in lit, stacked layers, so the district spends much of the day in its shadow and hears the flight lanes more clearly than it sees them. Surfaces are built for load rather than for display: heavy stone paving, storm-metal cradles, reinforced lift housings and repair frontages that carry the marks of what they work on. The people here are fitters, haulers, platform crews, lift attendants, porters, guides and the families who live alongside them, and their standing in Korrvane rests on competence rather than on bracket results. Non-fliers are served properly here rather than tolerated, which the district considers a plain statement of fact. Arena traffic passes through on bracket days and the ramps fill with house colors, but the haulage does not stop for it, and the crews resent being asked to. Something structural is always being repaired, and everyone can name what.\n\nWork on offer here: Korrvane — Under Whose Mark (ask Nira Drathen).",
-        "hiddenInfo": "Everything the upper city breaks is repaired down here, and the crews know the exact toll the tournament culture takes each week. Impact Repair Row reads structural stress the same way the Zelvaris archive reads fighters, and its workers can often name which platform is due to fail before any official notice says so. Class and elevation tension runs deep through the district without poverty being the source: these are proud, well-paid trades that fiercely resent being described as the bottom of anything. The Grounded Cup is where that resentment gets aired, in the company of workers, non-fliers, Sol visitors whose weapons culture makes the locals uneasy, and anyone tired of upper-level boasting. Visitor guides here compete openly for newcomers and will cheerfully warn them which apparent shortcuts are actually Aevon routes ending in a fifty-meter drop. Heavy Cargo Court handles shipments too large or unstable for flight traffic, which means it occasionally handles cargo nobody has declared accurately.",
-        "x": 247,
-        "y": 234,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf773e1a-e606-4a43-9db9-a2bc9538360f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Ground Arrival Court": true,
-          "Arena Rampway": true,
-          "Lift Exchange": true,
-          "Impact Repair Row": true,
-          "Grounded Cup": true,
-          "Visitor Guide Stalls": true,
-          "Heavy Cargo Court": true
-        }
+        "entryAreaId": "Ground Arrival Court",
+        "parentRegion": "The Stacked City"
       },
       "Order": {
         "order": 31
+      },
+      "Transform": {
+        "position": {
+          "x": 247,
+          "y": 234
+        }
+      },
+      "Name": {
+        "name": "The Lower Grounds"
+      },
+      "Description": {
+        "text": "The Lower Grounds are Korrvane at ground level, where heavy work, grounded transport, structural maintenance, visitor support and practical commerce concentrate. Wide causeways run west out of the cliff base toward the approach routes, and lifts climb from here to every layer above. This is not the city's weak level; it is the level that keeps the rest of it standing. The cliff rises directly overhead in lit, stacked layers, so the district spends much of the day in its shadow and hears the flight lanes more clearly than it sees them. Surfaces are built for load rather than for display: heavy stone paving, storm-metal cradles, reinforced lift housings and repair frontages that carry the marks of what they work on. The people here are fitters, haulers, platform crews, lift attendants, porters, guides and the families who live alongside them, and their standing in Korrvane rests on competence rather than on bracket results. Non-fliers are served properly here rather than tolerated, which the district considers a plain statement of fact. Arena traffic passes through on bracket days and the ramps fill with house colors, but the haulage does not stop for it, and the crews resent being asked to. Something structural is always being repaired, and everyone can name what.\n\nWork on offer here: Korrvane — Under Whose Mark (ask Nira Drathen)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Everything the upper city breaks is repaired down here, and the crews know the exact toll the tournament culture takes each week. Impact Repair Row reads structural stress the same way the Zelvaris archive reads fighters, and its workers can often name which platform is due to fail before any official notice says so. Class and elevation tension runs deep through the district without poverty being the source: these are proud, well-paid trades that fiercely resent being described as the bottom of anything. The Grounded Cup is where that resentment gets aired, in the company of workers, non-fliers, Sol visitors whose weapons culture makes the locals uneasy, and anyone tired of upper-level boasting. Visitor guides here compete openly for newcomers and will cheerfully warn them which apparent shortcuts are actually Aevon routes ending in a fifty-meter drop. Heavy Cargo Court handles shipments too large or unstable for flight traffic, which means it occasionally handles cargo nobody has declared accurately."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf773e1a-e606-4a43-9db9-a2bc9538360f.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,48 +3,49 @@
     "id": "The Deepways",
     "components": {
       "Location": {
-        "name": "The Deepways",
-        "region": "The Grand Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Deepways are a hidden transit and infrastructure network older than the modern district map, composed of abandoned transit rings, Core conduits, former security routes, sealed passages, and maintenance shafts. Omitted from the official city map and controlled by no single group, the network serves those who need to travel unseen, move cargo, make an escape, or occasionally live where official plans record only empty corridor. It stands as the clearest physical record of how the capital was built: ancient star-metal structure bearing loads nothing above still requires, live energy conduits sealed inside later walls, security fittings from one administration bolted directly through the work of another, and expansion-era stonework finished to a standard the modern city no longer bothers to match. Light comes only from the glow of the conduits themselves, failing civic fittings, and whatever travelers carry by hand. Because Corelight reaches almost none of these passages, time down here is measured by the maintenance windows above, when crews move and the network is at its busiest and least private. Nothing down here carries an official toll, yet everything costs something: a guide demands a fee, a map sells for whatever a buyer's situation will bear, and a passage that proved safe last season can become the reason someone never returns.",
-        "hiddenInfo": "Nobody holds the Deepways, and that is the whole problem. Maintenance crews have legal routes through it, smugglers have agreed neutral passages, and the two overlap without anyone negotiating; the Deepways Map Exchange sells competing, incomplete charts at high prices, which regularly sends two groups who each believe they are alone into the same hall. Someone is currently running an Illegal Gate Relay Room, attempting to redirect or imitate transit infrastructure, which is a Contair-grade engineering problem that no Contair engineer has been asked to look at. The Lost Citadel Stair still connects toward a former government wing, and what survives at the Sealed Dravon Checkpoint includes working systems from a prior administration. Beneath Low Relstaris the Flooded Utility Trench is worsening, and the residents of The Wrong Turn Residence live in a space the city does not record and therefore will not repair.",
-        "x": 0,
-        "y": -202,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/27e24e6a-35dc-4e82-950a-8f686f33ff2f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Abandoned Transit Ring": true,
-          "Core Conduit Walk": true,
-          "Hidden Freight Route": true,
-          "Old Corsair Passage": true,
-          "Sealed Dravon Checkpoint": true,
-          "Forgotten Genesis Reinforcement Tunnel": true,
-          "Maintenance Worker Paths": true,
-          "Illegal Gate Relay Room": true,
-          "Underworld Safe Passage": true,
-          "Collapsed Core-Era Hall": true,
-          "Lost Citadel Stair": true,
-          "Flooded Utility Trench": true,
-          "Unmarked Surface Doors": true,
-          "The Wrong Turn Residence": true,
-          "Deepways Map Exchange": true
-        }
+        "entryAreaId": "Abandoned Transit Ring",
+        "parentRegion": "The Grand Approach"
       },
       "Order": {
         "order": 82
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": -202
+        }
+      },
+      "Name": {
+        "name": "The Deepways"
+      },
+      "Description": {
+        "text": "The Deepways are a hidden transit and infrastructure network older than the modern district map, composed of abandoned transit rings, Core conduits, former security routes, sealed passages, and maintenance shafts. Omitted from the official city map and controlled by no single group, the network serves those who need to travel unseen, move cargo, make an escape, or occasionally live where official plans record only empty corridor. It stands as the clearest physical record of how the capital was built: ancient star-metal structure bearing loads nothing above still requires, live energy conduits sealed inside later walls, security fittings from one administration bolted directly through the work of another, and expansion-era stonework finished to a standard the modern city no longer bothers to match. Light comes only from the glow of the conduits themselves, failing civic fittings, and whatever travelers carry by hand. Because Corelight reaches almost none of these passages, time down here is measured by the maintenance windows above, when crews move and the network is at its busiest and least private. Nothing down here carries an official toll, yet everything costs something: a guide demands a fee, a map sells for whatever a buyer's situation will bear, and a passage that proved safe last season can become the reason someone never returns."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Nobody holds the Deepways, and that is the whole problem. Maintenance crews have legal routes through it, smugglers have agreed neutral passages, and the two overlap without anyone negotiating; the Deepways Map Exchange sells competing, incomplete charts at high prices, which regularly sends two groups who each believe they are alone into the same hall. Someone is currently running an Illegal Gate Relay Room, attempting to redirect or imitate transit infrastructure, which is a Contair-grade engineering problem that no Contair engineer has been asked to look at. The Lost Citadel Stair still connects toward a former government wing, and what survives at the Sealed Dravon Checkpoint includes working systems from a prior administration. Beneath Low Relstaris the Flooded Utility Trench is worsening, and the residents of The Wrong Turn Residence live in a space the city does not record and therefore will not repair."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/27e24e6a-35dc-4e82-950a-8f686f33ff2f.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

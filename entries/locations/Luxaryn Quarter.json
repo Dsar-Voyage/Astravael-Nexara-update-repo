@@ -3,41 +3,49 @@
     "id": "Luxaryn Quarter",
     "components": {
       "Location": {
-        "name": "Luxaryn Quarter",
-        "region": "The Arena Bowl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Luxaryn Quarter proves that standing in Korrvane is not built only through victories. Set in the mid-to-lower transition toward the Commerce Layer, the district sits naturally along the broad post-match flow leaving the Arena without controlling the civic routes that carry that traffic. Away from tournament traffic, it remains a lived-in residential neighborhood of family homes, practice spaces, guest balconies, food, and ordinary daily life. The quarter is warm-lit and generously proportioned, finished in wine-red and cream against bronze fittings, with wide flightways, deep balconies, and stalls built into every approach. At most hours, the smell of cooking rises to reach the lane above. Feeding people, hosting rivals, keeping relationships alive, and controlling the city's post-match social rhythm create genuine influence, and the house does not apologize for having built its standing that way. Winners and losers arrive together after a bracket and are fed in the same way, which is the house's deliberate method rather than mere decoration. Even so, the house competes seriously, and its contenders sharply resent being read as a mere extension of the party. On an ordinary week, the district runs on deliveries, neighborhood kitchens, children underfoot, evening music, and a great deal of invisible work by the people who arrange who sits where. Here, a guest list is a political document, though nobody calls it one.",
-        "hiddenInfo": "Feeding people, hosting rivals, keeping relationships alive, and controlling the city's post-match social rhythm generate real political leverage, and Luxaryn understands the exact weight of what it holds. Qartessa's food routes reach through both the Commerce Layer and the Arena's street ring, which is how Luxaryn vendors occupy the best positions without ever having seized them by force. Salambor's command over access to the feast hall governs guest lists and rival spacing alike. An invitation withheld is a message the entire city knows how to read. Cross-house diplomacy takes place here in a way it never can at the Judges' Dais, because a shared table permits conversations that a tribunal forbids. The quarter's private frustration centers on Didobara, whose combat ambition is dead serious and who is persistently taken less seriously than the festivities around her. Reducing her achievements to an excuse for a celebration is the fastest way to insult this house. Hannix carries the opposite reputation while remaining equally capable in both directions. Celebrating after a defeat is a genuine Luxaryn practice and is no consolation.",
-        "x": 39,
-        "y": -19,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9380372b-0a2c-41b0-baf3-46818d4772d3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Hadavar’s Feast Hall": true,
-          "Festival Flightway": true,
-          "Didobara’s Practice Yard": true,
-          "Hannix’s Party Court": true,
-          "Street Food Crown": true,
-          "House Guest Balconies": true,
-          "After-Match Commons": true,
-          "Music Steps": true
-        }
+        "entryAreaId": "Hadavar’s Feast Hall",
+        "parentRegion": "The Arena Bowl"
       },
       "Order": {
         "order": 37
+      },
+      "Transform": {
+        "position": {
+          "x": 39,
+          "y": -19
+        }
+      },
+      "Name": {
+        "name": "Luxaryn Quarter"
+      },
+      "Description": {
+        "text": "Luxaryn Quarter proves that standing in Korrvane is not built only through victories. Set in the mid-to-lower transition toward the Commerce Layer, the district sits naturally along the broad post-match flow leaving the Arena without controlling the civic routes that carry that traffic. Away from tournament traffic, it remains a lived-in residential neighborhood of family homes, practice spaces, guest balconies, food, and ordinary daily life. The quarter is warm-lit and generously proportioned, finished in wine-red and cream against bronze fittings, with wide flightways, deep balconies, and stalls built into every approach. At most hours, the smell of cooking rises to reach the lane above. Feeding people, hosting rivals, keeping relationships alive, and controlling the city's post-match social rhythm create genuine influence, and the house does not apologize for having built its standing that way. Winners and losers arrive together after a bracket and are fed in the same way, which is the house's deliberate method rather than mere decoration. Even so, the house competes seriously, and its contenders sharply resent being read as a mere extension of the party. On an ordinary week, the district runs on deliveries, neighborhood kitchens, children underfoot, evening music, and a great deal of invisible work by the people who arrange who sits where. Here, a guest list is a political document, though nobody calls it one."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Feeding people, hosting rivals, keeping relationships alive, and controlling the city's post-match social rhythm generate real political leverage, and Luxaryn understands the exact weight of what it holds. Qartessa's food routes reach through both the Commerce Layer and the Arena's street ring, which is how Luxaryn vendors occupy the best positions without ever having seized them by force. Salambor's command over access to the feast hall governs guest lists and rival spacing alike. An invitation withheld is a message the entire city knows how to read. Cross-house diplomacy takes place here in a way it never can at the Judges' Dais, because a shared table permits conversations that a tribunal forbids. The quarter's private frustration centers on Didobara, whose combat ambition is dead serious and who is persistently taken less seriously than the festivities around her. Reducing her achievements to an excuse for a celebration is the fastest way to insult this house. Hannix carries the opposite reputation while remaining equally capable in both directions. Celebrating after a defeat is a genuine Luxaryn practice and is no consolation."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9380372b-0a2c-41b0-baf3-46818d4772d3.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

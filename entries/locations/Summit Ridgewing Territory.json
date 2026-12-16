@@ -3,37 +3,49 @@
     "id": "Summit Ridgewing Territory",
     "components": {
       "Location": {
-        "name": "Summit Ridgewing Territory",
-        "region": "The Snowline",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 5,
-        "x": 152,
-        "y": 163,
-        "basicInfo": "Above the treeline, high mountain terrain of bare rock ridges and alpine scrub provides hunting territory for Ridgewing pairs. The air is thin and cold, the wind constant, and the views extend across the mountain spine to distant lowlands. The terrain is exposed and physically demanding.",
-        "hiddenInfo": "Ridgewing pairs are fiercely territorial at altitude and attack perceived threats with coordinated diving strikes. The thin air and steep terrain limit ground mobility for non-flying species. Weather changes rapidly — clear mornings can become whiteout conditions within an hour. A few sheltered rock hollows offer emergency cover.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a82c94ac-c262-497b-8425-7a373efa7cfc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Exposed Ridge Crest": true,
-          "Alpine Scrub Bowl": true,
-          "Rock Hollow Shelter": true,
-          "Scree Slope": true
-        }
+        "entryAreaId": "Exposed Ridge Crest",
+        "parentRegion": "The Snowline"
       },
       "Order": {
         "order": 133
+      },
+      "Transform": {
+        "position": {
+          "x": 152,
+          "y": 163
+        }
+      },
+      "Name": {
+        "name": "Summit Ridgewing Territory"
+      },
+      "Description": {
+        "text": "Above the treeline, high mountain terrain of bare rock ridges and alpine scrub provides hunting territory for Ridgewing pairs. The air is thin and cold, the wind constant, and the views extend across the mountain spine to distant lowlands. The terrain is exposed and physically demanding."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Ridgewing pairs are fiercely territorial at altitude and attack perceived threats with coordinated diving strikes. The thin air and steep terrain limit ground mobility for non-flying species. Weather changes rapidly — clear mornings can become whiteout conditions within an hour. A few sheltered rock hollows offer emergency cover."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a82c94ac-c262-497b-8425-7a373efa7cfc.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

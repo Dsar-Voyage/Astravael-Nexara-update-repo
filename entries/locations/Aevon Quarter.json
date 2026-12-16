@@ -3,41 +3,49 @@
     "id": "Aevon Quarter",
     "components": {
       "Location": {
-        "name": "Aevon Quarter",
-        "region": "The Bronze Tiers",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Aevon Quarter barely touches the ground. It occupies the open space between Korrvane's major city layers, a lattice of suspended terraces, drift rings and marker gardens that expresses the city's vertical design more clearly than any other district. The tone is beautiful, exposed and fast, and it is frankly inconvenient for anyone who cannot fly. The structures are pale stone and bronze-trimmed storm-metal shaped to shed wind rather than block it, hung on cables and bracing that read as deliberate rather than temporary, with almost nothing enclosed and very little railed. The house turned the city's three-dimensional design into a complete combat and social identity, and its members read altitude, descent, wake pressure and traffic flow better than anyone else in Korrvane. That mastery is justified in open sky and vulnerable the moment an opponent forces them onto the ground. Ordinary life happens at height too: families live here, deliveries arrive in the air, children are taught to hold position before they are taught anything else, and couriers stage out of the terraces between jobs. The quarter is reachable by lift for visitors, deliveries and residents who need it, which some members treat as basic hospitality and others as a concession they resent. The wind markers are checked before every launch, by everyone.",
-        "hiddenInfo": "The quarter's aerial superiority is genuine, and so is the cost that comes with it. Aevon seating at the Arena sits on high open-air platforms that non-fliers struggle to reach, and that same logic shapes the home district itself. Because of this, the house is constantly negotiating its relationship with the two-thirds of Korrvane that conducts its life on decking. The Non-Flier Waiting Lift operates as a concession, though some residents treat it as an apology they never agreed to offer. Through Yadira's courier work, the house has detailed knowledge of routes across the entire city, including cuts that officially do not exist, and that knowledge is worth more than most of the quarter's visible assets. Meanwhile, Elissara's speed run and Magonex's drift ring host informal contests whose outcomes circulate faster than any bracket. At the Sky Etiquette School, instructors teach lane courtesy to visitors and locals alike. They privately regard that instruction as the quarter's true civic defense because every serious lane-obstruction investigation raises the question of whether Aevon's routes are safe for the people flying beneath them.",
-        "x": -160,
-        "y": -3,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d1b6df0-b4f9-4ef4-ab51-66ec3f927de2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Open-Sky Terrace": true,
-          "Spiral Descent Court": true,
-          "Bomilvar’s High Platform": true,
-          "Elissara’s Speed Run": true,
-          "Magonex’s Drift Ring": true,
-          "Wind-Marker Gardens": true,
-          "Non-Flier Waiting Lift": true,
-          "Sky Etiquette School": true
-        }
+        "entryAreaId": "Open-Sky Terrace",
+        "parentRegion": "The Bronze Tiers"
       },
       "Order": {
         "order": 36
+      },
+      "Transform": {
+        "position": {
+          "x": -160,
+          "y": -3
+        }
+      },
+      "Name": {
+        "name": "Aevon Quarter"
+      },
+      "Description": {
+        "text": "Aevon Quarter barely touches the ground. It occupies the open space between Korrvane's major city layers, a lattice of suspended terraces, drift rings and marker gardens that expresses the city's vertical design more clearly than any other district. The tone is beautiful, exposed and fast, and it is frankly inconvenient for anyone who cannot fly. The structures are pale stone and bronze-trimmed storm-metal shaped to shed wind rather than block it, hung on cables and bracing that read as deliberate rather than temporary, with almost nothing enclosed and very little railed. The house turned the city's three-dimensional design into a complete combat and social identity, and its members read altitude, descent, wake pressure and traffic flow better than anyone else in Korrvane. That mastery is justified in open sky and vulnerable the moment an opponent forces them onto the ground. Ordinary life happens at height too: families live here, deliveries arrive in the air, children are taught to hold position before they are taught anything else, and couriers stage out of the terraces between jobs. The quarter is reachable by lift for visitors, deliveries and residents who need it, which some members treat as basic hospitality and others as a concession they resent. The wind markers are checked before every launch, by everyone."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The quarter's aerial superiority is genuine, and so is the cost that comes with it. Aevon seating at the Arena sits on high open-air platforms that non-fliers struggle to reach, and that same logic shapes the home district itself. Because of this, the house is constantly negotiating its relationship with the two-thirds of Korrvane that conducts its life on decking. The Non-Flier Waiting Lift operates as a concession, though some residents treat it as an apology they never agreed to offer. Through Yadira's courier work, the house has detailed knowledge of routes across the entire city, including cuts that officially do not exist, and that knowledge is worth more than most of the quarter's visible assets. Meanwhile, Elissara's speed run and Magonex's drift ring host informal contests whose outcomes circulate faster than any bracket. At the Sky Etiquette School, instructors teach lane courtesy to visitors and locals alike. They privately regard that instruction as the quarter's true civic defense because every serious lane-obstruction investigation raises the question of whether Aevon's routes are safe for the people flying beneath them."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d1b6df0-b4f9-4ef4-ab51-66ec3f927de2.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

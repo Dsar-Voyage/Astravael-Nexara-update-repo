@@ -3,41 +3,49 @@
     "id": "The Ashrings",
     "components": {
       "Location": {
-        "name": "The Ashrings",
-        "region": "The Ashring Stacks",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Ring 3, the outer residential and labor belts: patched prefab housing, work-order queues and curfew gates, where the city stops pretending. The prefab is repaired rather than replaced, in whatever material a household could legitimately obtain, and the command-lights along the rows are older still than the Gray Rings' and stand further apart. Grade 4 Half-lights live probationary and audited, and conquered-house lines mostly enter the ladder here. A day runs on the boards: present for assignment, wait, work, collect an allotment, be inside before the gates close. Clinic care has visibly thinned and the queues are longer than the ones two rings in. Kathvar administrators work the permit desks and the checkpoint documentation; Standing itself is determined elsewhere and arrives here already decided. The ring's defining fact is a gap rather than a presence: surveillance is total at the ring gates and threadbare in the deep interior, because the regime watches movement between rings more than life inside them. Households manage the difference between what the record says and what a family actually needs, and the management is practical rather than dramatic - shared cooking, watched children, a repair done quietly, a place held in a queue for a neighbour who is late.\n\nWork on offer here: Corridor — Names That Hold (ask Edda Nhalor).",
-        "hiddenInfo": "The ring's defining fact is a gap rather than a presence. Surveillance is total at the ring gates and threadbare in the deep Ashrings, because the regime watches movement between rings far more closely than life inside them — so people keep their opinions for where the pylons do not reach, and illegal activity plausibly follows the same gap without belonging to anyone in particular. Audits weigh family association, so a relative's fall drags a whole household into review; Sedran Vaereth is raising two children under exactly that pressure, furious at Dravon and at the cousins in Dustfall whose gang name makes every Vaereth audit worse. When the Accord's Edge wing strikes a Standing Office or a checkpoint, the reprisal audits land here within days, on Archive families as often as anyone, which is the Archive's standing argument against the Edge and an argument with no clean winner. The Deep Shelves cell is somewhere in Quilrath and nobody has placed it.",
-        "x": 13,
-        "y": 32,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c4577361-f2ab-4684-9346-66b33ff05ac5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Prefab Rows": true,
-          "The Work-Order Queues": true,
-          "The Curfew Gates": true,
-          "The Ashring Clinic": true,
-          "The Deep Ashrings": true,
-          "The Permit Desk": true,
-          "The Provision Counter": true,
-          "The Spare Room": true
-        }
+        "entryAreaId": "The Prefab Rows",
+        "parentRegion": "The Ashring Stacks"
       },
       "Order": {
         "order": 44
+      },
+      "Transform": {
+        "position": {
+          "x": 13,
+          "y": 32
+        }
+      },
+      "Name": {
+        "name": "The Ashrings"
+      },
+      "Description": {
+        "text": "Ring 3, the outer residential and labor belts: patched prefab housing, work-order queues and curfew gates, where the city stops pretending. The prefab is repaired rather than replaced, in whatever material a household could legitimately obtain, and the command-lights along the rows are older still than the Gray Rings' and stand further apart. Grade 4 Half-lights live probationary and audited, and conquered-house lines mostly enter the ladder here. A day runs on the boards: present for assignment, wait, work, collect an allotment, be inside before the gates close. Clinic care has visibly thinned and the queues are longer than the ones two rings in. Kathvar administrators work the permit desks and the checkpoint documentation; Standing itself is determined elsewhere and arrives here already decided. The ring's defining fact is a gap rather than a presence: surveillance is total at the ring gates and threadbare in the deep interior, because the regime watches movement between rings more than life inside them. Households manage the difference between what the record says and what a family actually needs, and the management is practical rather than dramatic - shared cooking, watched children, a repair done quietly, a place held in a queue for a neighbour who is late.\n\nWork on offer here: Corridor — Names That Hold (ask Edda Nhalor)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The ring's defining fact is a gap rather than a presence. Surveillance is total at the ring gates and threadbare in the deep Ashrings, because the regime watches movement between rings far more closely than life inside them — so people keep their opinions for where the pylons do not reach, and illegal activity plausibly follows the same gap without belonging to anyone in particular. Audits weigh family association, so a relative's fall drags a whole household into review; Sedran Vaereth is raising two children under exactly that pressure, furious at Dravon and at the cousins in Dustfall whose gang name makes every Vaereth audit worse. When the Accord's Edge wing strikes a Standing Office or a checkpoint, the reprisal audits land here within days, on Archive families as often as anyone, which is the Archive's standing argument against the Edge and an argument with no clean winner. The Deep Shelves cell is somewhere in Quilrath and nobody has placed it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c4577361-f2ab-4684-9346-66b33ff05ac5.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Brightwater Edge",
     "components": {
       "Region": {
-        "x": 8,
-        "y": -15,
-        "name": "The Brightwater Edge",
-        "basicInfo": "[Transit · Low] Most of this ground is land: green over broken rock, with pale sand collected in the low places and the sea showing only as a bright edge along one side. Wind comes across it steadily and keeps the growth short. The walking is straightforward, the footing changes from turf to grit without warning, and the open sand takes a landing where the turf does not. Luminous Forest closes the ground north and west, and the bright edge east is Radiant Strait. Broken rock shows through the turf as flat plates the size of a stride, level with the surface and easy to cross until one lifts underfoot.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/409b510f-1f82-43f4-84fb-ee1c26f6d051.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "The shore at The Brightwater Edge is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. Wildlife works the tideline; a careless camp attracts it.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 8,
+          "y": -15
+        }
       },
       "Order": {
         "order": 345
+      },
+      "Name": {
+        "name": "The Brightwater Edge"
+      },
+      "Description": {
+        "text": "[Transit · Low] Most of this ground is land: green over broken rock, with pale sand collected in the low places and the sea showing only as a bright edge along one side. Wind comes across it steadily and keeps the growth short. The walking is straightforward, the footing changes from turf to grit without warning, and the open sand takes a landing where the turf does not. Luminous Forest closes the ground north and west, and the bright edge east is Radiant Strait. Broken rock shows through the turf as flat plates the size of a stride, level with the surface and easy to cross until one lifts underfoot."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The shore at The Brightwater Edge is walkable at the cost of wet footing, and the surf covers the sound of anything approaching. Wildlife works the tideline; a careless camp attracts it."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/409b510f-1f82-43f4-84fb-ee1c26f6d051.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

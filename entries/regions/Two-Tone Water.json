@@ -3,33 +3,43 @@
     "id": "Two-Tone Water",
     "components": {
       "Region": {
-        "x": 4,
-        "y": -2,
-        "name": "Two-Tone Water",
-        "basicInfo": "[Transit · Moderate] Two colours of water share this frame: a pale worked turquoise where the swell breaks and a darker steadier blue in the troughs between. The pale worked water carries light a short way and returns it green, while the darker troughs swallow it entirely. Cloud lies along the horizon in a low continuous band that thins with height. The air is moving and damp. Under the band the horizon is a soft join with no clean line anywhere along it. A crossing made early is generally calmer than one made later, when the surface roughens and the cloud builds upward.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0e06a7f9-d1f5-438b-8875-452d77824549.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Over Two-Tone Water the wind is the only fixed thing, and it changes. Wildlife under the surface is possible and rarely seen; bandits do not work water this open.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 4,
+          "y": -2
+        }
       },
       "Order": {
         "order": 23
+      },
+      "Name": {
+        "name": "Two-Tone Water"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Two colours of water share this frame: a pale worked turquoise where the swell breaks and a darker steadier blue in the troughs between. The pale worked water carries light a short way and returns it green, while the darker troughs swallow it entirely. Cloud lies along the horizon in a low continuous band that thins with height. The air is moving and damp. Under the band the horizon is a soft join with no clean line anywhere along it. A crossing made early is generally calmer than one made later, when the surface roughens and the cloud builds upward."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Over Two-Tone Water the wind is the only fixed thing, and it changes. Wildlife under the surface is possible and rarely seen; bandits do not work water this open."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0e06a7f9-d1f5-438b-8875-452d77824549.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

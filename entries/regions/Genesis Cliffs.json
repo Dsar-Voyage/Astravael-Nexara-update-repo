@@ -3,36 +3,49 @@
     "id": "Genesis Cliffs",
     "components": {
       "Region": {
-        "x": 5,
-        "y": -5,
-        "name": "Genesis Cliffs",
-        "basicInfo": "[Lv 2-93 · Moderate] Cliff and open water meet along the northern side of this ground, the rock dropping in dark storm-metal tiers toward the sea. The Genesis Compound is set into the face itself, galleries and reinforced glass following the stone rather than cutting across it, and Genesis Ridge rises bare and wind-raked behind. Banners stand stiff off the landing shelves. The tiers underfoot are heavy stone slab bedded onto the cliff and edged in bronze-black trim, damp with spray at the lip. Wind comes off the water without a break, carrying salt and the slap of banner cloth against rail. Part of Korrvane.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b5deb848-fb81-488d-8d52-7c685707fc96.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 2,
-          "max": 93
-        },
-        "factions": [
-          "House Genesis",
-          "House Castro"
-        ],
-        "hiddenInfo": "Korrvane is governed from a single desk in the Genesis Compound. Tacitus Genesis handles minor-house disputes, Arena policy, Contair maintenance relationships and citywide emergencies from an office that never clears, while Ark Genesis anchors the challenge culture and keeps breaking a training ground whose replacement is now a routine line item. Up on Genesis Ridge, reached only through restricted airspace, Sorvina carries grief through private matches on the scar path, Orvanus decides case by case which markers to explain, and conversations happen that neither Ark nor Tacitus would have inside. Challenger invitations from the Visitor Hall carry political weight recipients rarely read correctly, and one has just gone to a Marrik in Dustfall whose family is split over answering it before the bracket.",
-        "initialKnown": true
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 5,
+          "y": -5
+        }
       },
       "Order": {
         "order": 76
+      },
+      "Name": {
+        "name": "Genesis Cliffs"
+      },
+      "Description": {
+        "text": "[Lv 2-93 · Moderate] Cliff and open water meet along the northern side of this ground, the rock dropping in dark storm-metal tiers toward the sea. The Genesis Compound is set into the face itself, galleries and reinforced glass following the stone rather than cutting across it, and Genesis Ridge rises bare and wind-raked behind. Banners stand stiff off the landing shelves. The tiers underfoot are heavy stone slab bedded onto the cliff and edged in bronze-black trim, damp with spray at the lip. Wind comes off the water without a break, carrying salt and the slap of banner cloth against rail. Part of Korrvane."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "Secrets": {
+        "text": "Korrvane is governed from a single desk in the Genesis Compound. Tacitus Genesis handles minor-house disputes, Arena policy, Contair maintenance relationships and citywide emergencies from an office that never clears, while Ark Genesis anchors the challenge culture and keeps breaking a training ground whose replacement is now a routine line item. Up on Genesis Ridge, reached only through restricted airspace, Sorvina carries grief through private matches on the scar path, Orvanus decides case by case which markers to explain, and conversations happen that neither Ark nor Tacitus would have inside. Challenger invitations from the Visitor Hall carry political weight recipients rarely read correctly, and one has just gone to a Marrik in Dustfall whose family is split over answering it before the bracket."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b5deb848-fb81-488d-8d52-7c685707fc96.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 93
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "House Genesis",
+          "House Castro"
+        ]
       }
     }
   }

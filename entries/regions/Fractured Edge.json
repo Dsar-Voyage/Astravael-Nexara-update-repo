@@ -3,33 +3,43 @@
     "id": "Fractured Edge",
     "components": {
       "Region": {
-        "x": 16,
-        "y": -20,
-        "name": "Fractured Edge",
-        "basicInfo": "[Transit · High] Fractured rock makes up this ground, black slabs broken small and lying at angles, with pale grit filling between them and the sea reduced to a thin dark line. Nothing green appears anywhere on it. The Dark Terraceseast lies inland, and the grit-filled ground between the slabs is the only surface here even enough to bring a flier down on. The slabs lean consistently one way across whole stretches, as though the ground shifted once beneath them, and a walker going with the lean crosses faster than one going against it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d7fa6ec5-f6b3-4021-9899-a37649e465af.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Glare off the bleached stone at Fractured Edge is severe; dust rises with the afternoon wind and sits in the hollows. Wildlife is scarce and what survives here is not gentle.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 16,
+          "y": -20
+        }
       },
       "Order": {
         "order": 314
+      },
+      "Name": {
+        "name": "Fractured Edge"
+      },
+      "Description": {
+        "text": "[Transit · High] Fractured rock makes up this ground, black slabs broken small and lying at angles, with pale grit filling between them and the sea reduced to a thin dark line. Nothing green appears anywhere on it. The Dark Terraceseast lies inland, and the grit-filled ground between the slabs is the only surface here even enough to bring a flier down on. The slabs lean consistently one way across whole stretches, as though the ground shifted once beneath them, and a walker going with the lean crosses faster than one going against it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Glare off the bleached stone at Fractured Edge is severe; dust rises with the afternoon wind and sits in the hollows. Wildlife is scarce and what survives here is not gentle."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d7fa6ec5-f6b3-4021-9899-a37649e465af.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

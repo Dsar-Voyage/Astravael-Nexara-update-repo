@@ -3,47 +3,49 @@
     "id": "South Arrival Ward",
     "components": {
       "Location": {
-        "name": "South Arrival Ward",
-        "region": "The Grand Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Built for newcomers who have reached Relstaris without yet finding a permanent place in the capital, the South Arrival Ward gathers short-term rooms, employment intake, orientation schooling, and cheap food available at every hour. Some residents move on within days; others remain for years after temporary housing becomes the first community to accept them. The district is hopeful, unstable, crowded, and culturally mixed. Stacked blocks of ochre stone and gray paneling rise close and vertical over an older star-metal frame, linked by external stairs and public lifts, while reused conduit runs up the outer walls to feed rooms added long after the original buildings were finished. The color follows no master plan: successive owners have repainted the frontages until the ward reads as a shifting patchwork from any angle. Corelight reaches the lower lanes late and thin, leaving the ward to keep its own lamps burning through the working periods until the streets fill again at the evening shift when the gate crews change. Nothing here comes free except advice. Rooms, meals, storage, lessons, and passage all carry a price, and the distance between what a newcomer was promised and what a room actually costs remains the ward's defining fact.",
-        "hiddenInfo": "The Ward runs on promises, and a measurable share of them prove false. Along Independent Recruiter Row, honest small employers sit at the same tables as operators who collect placement fees for jobs that do not exist, while staff at the No Sponsor Desk are currently working through a cluster of arrivals who all named the same promised patron and found nobody waiting. Underworld figures move through the district offering faster solutions than the public offices can provide; their terms are clearer, and their money arrives first. Inside the Short-Term Residence Towers, one family is coming apart over whether to remain in the capital at all, with half the household already working while the other half counts passage costs at the Return Passage Office. Meanwhile, the long-term residents who run the First Week Court provide more real orientation than the formal school does, and they have begun warning newcomers about specific recruiters by name — a practice that has made the court itself a target for anonymous complaints to which nobody will attach a name.",
-        "x": 10,
-        "y": 222,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbaaec73-3778-4510-a0ac-814596891909.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "New Arrival Housing": true,
-          "Employment Intake Hall": true,
-          "Short-Term Residence Towers": true,
-          "Family Reception Center": true,
-          "Public Orientation School": true,
-          "Cheap Food Terrace": true,
-          "Independent Recruiter Row": true,
-          "Arrival Services Clinic": true,
-          "Temporary Storage Hall": true,
-          "Newcomer Flight Lessons": true,
-          "House Contact Office": true,
-          "No Sponsor Desk": true,
-          "Return Passage Office": true,
-          "First Week Court": true
-        }
+        "entryAreaId": "New Arrival Housing",
+        "parentRegion": "The Grand Approach"
       },
       "Order": {
         "order": 69
+      },
+      "Transform": {
+        "position": {
+          "x": 10,
+          "y": 222
+        }
+      },
+      "Name": {
+        "name": "South Arrival Ward"
+      },
+      "Description": {
+        "text": "Built for newcomers who have reached Relstaris without yet finding a permanent place in the capital, the South Arrival Ward gathers short-term rooms, employment intake, orientation schooling, and cheap food available at every hour. Some residents move on within days; others remain for years after temporary housing becomes the first community to accept them. The district is hopeful, unstable, crowded, and culturally mixed. Stacked blocks of ochre stone and gray paneling rise close and vertical over an older star-metal frame, linked by external stairs and public lifts, while reused conduit runs up the outer walls to feed rooms added long after the original buildings were finished. The color follows no master plan: successive owners have repainted the frontages until the ward reads as a shifting patchwork from any angle. Corelight reaches the lower lanes late and thin, leaving the ward to keep its own lamps burning through the working periods until the streets fill again at the evening shift when the gate crews change. Nothing here comes free except advice. Rooms, meals, storage, lessons, and passage all carry a price, and the distance between what a newcomer was promised and what a room actually costs remains the ward's defining fact."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Ward runs on promises, and a measurable share of them prove false. Along Independent Recruiter Row, honest small employers sit at the same tables as operators who collect placement fees for jobs that do not exist, while staff at the No Sponsor Desk are currently working through a cluster of arrivals who all named the same promised patron and found nobody waiting. Underworld figures move through the district offering faster solutions than the public offices can provide; their terms are clearer, and their money arrives first. Inside the Short-Term Residence Towers, one family is coming apart over whether to remain in the capital at all, with half the household already working while the other half counts passage costs at the Return Passage Office. Meanwhile, the long-term residents who run the First Week Court provide more real orientation than the formal school does, and they have begun warning newcomers about specific recruiters by name — a practice that has made the court itself a target for anonymous complaints to which nobody will attach a name."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbaaec73-3778-4510-a0ac-814596891909.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,40 +3,49 @@
     "id": "Balrath Bastion Barracks",
     "components": {
       "Location": {
-        "name": "Balrath Bastion Barracks",
-        "region": "Bastion Hard",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Balrath makes conquest physical. Known as Balrath Barracks to most and the Gate-House to outsiders, this is first and foremost a working industrial compound. It builds and maintains the walls, gates, drones, transit locks, and issued equipment that let Dravon control who moves through Quilrath. Armored machine halls, red-lit gate machinery, drone racks, and heavy transit lifts run loud beneath a surface of strict discipline. The halls sit stacked one above another and linked by black alloy walkways. The repair bays seal tight for testing, while the maintenance pits below the floor line stand open as active working spaces in plain view. Shifts change at the blast of a horn, and crews march in formation until they reach their stations. Engineers, wall technicians, gate operators, drone-line supervisors, quartermasters, and rapid-response troops all share the site yet rarely mix outside their own halls. Along the walls, gold-coded command lines mark both route and authority, while the equipment depots refuse to issue a single piece of gear without a name attached. Above the upper tiers, aerial patrol launch slots fire off at intervals throughout the day. The compound's discipline shows less in how little mess the work makes than in how quickly a mess is cleared away.",
-        "hiddenInfo": "Because everything that makes the city a cage is manufactured here, everything that makes it a cage can be reached from here. Gate lockdowns, rank-gate behavior, and surveillance pylon coverage are all set from the Inner Wall Control Yards, and a single act of sabotage in the Gateworks alters what the Inner Compliance Gate will accept. The Labor Transit Systems Office handles the uncomfortable business of moving classified conquered-house populations out to the Camp Belt. The engineers who route those transports know exactly what their work supplies, and Lurani Balrath has begun asking questions about it. The Prototype Gate Lab exists because Dravon wants Lunar Gates of its own but cannot build them without Contair. Namar Balrath's admiration for the technology he is supposed to replace shades into the illegal study of captured equipment, though the lab neither adds a new gate nor alters the city's single Relstaris link. Border Infrastructure Command's corridor plans are preparation for a third conflict. Calling them contingency plans would misstate their purpose.",
-        "x": 3,
-        "y": 20,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/906ef270-46b6-490c-8e23-08da96f8652d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Balrath Gateworks": true,
-          "Inner Wall Control Yards": true,
-          "Drone Assembly Tiers": true,
-          "Military Equipment Depots": true,
-          "Border Infrastructure Command": true,
-          "Labor Transit Systems Office": true,
-          "Prototype Gate Lab": true
-        }
+        "entryAreaId": "Balrath Gateworks",
+        "parentRegion": "Bastion Hard"
       },
       "Order": {
         "order": 42
+      },
+      "Transform": {
+        "position": {
+          "x": 3,
+          "y": 20
+        }
+      },
+      "Name": {
+        "name": "Balrath Bastion Barracks"
+      },
+      "Description": {
+        "text": "House Balrath makes conquest physical. Known as Balrath Barracks to most and the Gate-House to outsiders, this is first and foremost a working industrial compound. It builds and maintains the walls, gates, drones, transit locks, and issued equipment that let Dravon control who moves through Quilrath. Armored machine halls, red-lit gate machinery, drone racks, and heavy transit lifts run loud beneath a surface of strict discipline. The halls sit stacked one above another and linked by black alloy walkways. The repair bays seal tight for testing, while the maintenance pits below the floor line stand open as active working spaces in plain view. Shifts change at the blast of a horn, and crews march in formation until they reach their stations. Engineers, wall technicians, gate operators, drone-line supervisors, quartermasters, and rapid-response troops all share the site yet rarely mix outside their own halls. Along the walls, gold-coded command lines mark both route and authority, while the equipment depots refuse to issue a single piece of gear without a name attached. Above the upper tiers, aerial patrol launch slots fire off at intervals throughout the day. The compound's discipline shows less in how little mess the work makes than in how quickly a mess is cleared away."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Because everything that makes the city a cage is manufactured here, everything that makes it a cage can be reached from here. Gate lockdowns, rank-gate behavior, and surveillance pylon coverage are all set from the Inner Wall Control Yards, and a single act of sabotage in the Gateworks alters what the Inner Compliance Gate will accept. The Labor Transit Systems Office handles the uncomfortable business of moving classified conquered-house populations out to the Camp Belt. The engineers who route those transports know exactly what their work supplies, and Lurani Balrath has begun asking questions about it. The Prototype Gate Lab exists because Dravon wants Lunar Gates of its own but cannot build them without Contair. Namar Balrath's admiration for the technology he is supposed to replace shades into the illegal study of captured equipment, though the lab neither adds a new gate nor alters the city's single Relstaris link. Border Infrastructure Command's corridor plans are preparation for a third conflict. Calling them contingency plans would misstate their purpose."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/906ef270-46b6-490c-8e23-08da96f8652d.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

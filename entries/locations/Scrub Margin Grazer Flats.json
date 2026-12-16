@@ -3,37 +3,49 @@
     "id": "Scrub Margin Grazer Flats",
     "components": {
       "Location": {
-        "name": "Scrub Margin Grazer Flats",
-        "region": "The Scrub Margin",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 18,
-        "y": -6,
-        "basicInfo": "Open scrubland at the edge of Quilrath's built ground where Slowhide Grazers from the eastern holdings range onto wild pasture. The scrub is low and sparse — grey-green growth on gritty soil between dark rock outcrops. Holdings to the west send herds here in Greenward when the row pastures are grazed short. Dustrunner packs follow the herds from the waste.",
-        "hiddenInfo": "The grazer flats are contested ground between two neighboring holdings whose shared boundary was never formally surveyed. Both holdings claim the central water depression, and both regularly run their herds onto it. A Dustrunner pack of six to eight runners has been actively working the unmarked boundary line, taking calves from whichever herd is least watched at the time, while the rival holdings blame each other for the ongoing losses.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e25cb9a3-f950-455e-9416-db2f1022cc86.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Scrub Pasture": true,
-          "Water Depression": true,
-          "Dustrunner Kill Site": true,
-          "Perimeter Outcrop": true
-        }
+        "entryAreaId": "Scrub Pasture",
+        "parentRegion": "The Scrub Margin"
       },
       "Order": {
         "order": 148
+      },
+      "Transform": {
+        "position": {
+          "x": 18,
+          "y": -6
+        }
+      },
+      "Name": {
+        "name": "Scrub Margin Grazer Flats"
+      },
+      "Description": {
+        "text": "Open scrubland at the edge of Quilrath's built ground where Slowhide Grazers from the eastern holdings range onto wild pasture. The scrub is low and sparse — grey-green growth on gritty soil between dark rock outcrops. Holdings to the west send herds here in Greenward when the row pastures are grazed short. Dustrunner packs follow the herds from the waste."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "The grazer flats are contested ground between two neighboring holdings whose shared boundary was never formally surveyed. Both holdings claim the central water depression, and both regularly run their herds onto it. A Dustrunner pack of six to eight runners has been actively working the unmarked boundary line, taking calves from whichever herd is least watched at the time, while the rival holdings blame each other for the ongoing losses."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e25cb9a3-f950-455e-9416-db2f1022cc86.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

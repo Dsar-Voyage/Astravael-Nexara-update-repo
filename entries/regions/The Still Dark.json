@@ -3,33 +3,43 @@
     "id": "The Still Dark",
     "components": {
       "Region": {
-        "x": 6,
-        "y": -19,
-        "name": "The Still Dark",
-        "basicInfo": "[Transit · Moderate] Still, dark and slow, the water here barely lifts, and what swell there is passes under without breaking or catching light. The sky above is clear and empty. The water holds one tone from edge to edge with no gradient and no mark on it. The surface returns so little that from height it is hard to tell whether it moves at all. Air over it is as still as the surface, offering no lift, no sink and nothing to correct for. Fliers rely entirely on instrument, since a flat black plane gives no cue about altitude.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/416a2ee8-6d03-4a34-a529-6b09a4275099.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing marks The Still Dark but swell; the crossing is made on held height and remembered bearing. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 6,
+          "y": -19
+        }
       },
       "Order": {
         "order": 289
+      },
+      "Name": {
+        "name": "The Still Dark"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Still, dark and slow, the water here barely lifts, and what swell there is passes under without breaking or catching light. The sky above is clear and empty. The water holds one tone from edge to edge with no gradient and no mark on it. The surface returns so little that from height it is hard to tell whether it moves at all. Air over it is as still as the surface, offering no lift, no sink and nothing to correct for. Fliers rely entirely on instrument, since a flat black plane gives no cue about altitude."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing marks The Still Dark but swell; the crossing is made on held height and remembered bearing. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/416a2ee8-6d03-4a34-a529-6b09a4275099.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

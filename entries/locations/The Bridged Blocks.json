@@ -3,38 +3,49 @@
     "id": "The Bridged Blocks",
     "components": {
       "Location": {
-        "name": "The Bridged Blocks",
-        "region": "IqfJp7bF",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "x": 14,
-        "y": -5,
-        "basicInfo": "Covered walkways bridge the upper floors of this residential blockwork, dividing the district into ground-level streets and an elevated network that locals know far better than any official map can show. Built from low composite, the blocks stand cleaner and closer-set than the Darkened Rows, though older and plainer than the Gray Rings. Residents here hold moderate Standing Grades and maintain the quiet kind of stability that comes from staying unnoticed. The upper walkway network serves as the neighborhood's true infrastructure—acting as social space, trade corridor, and information channel all rolled into one.",
-        "hiddenInfo": "Originally constructed for maintenance access, the elevated walkway network has been quietly repurposed by residents into the district's primary social infrastructure. While Dravon's surveillance monitors the ground-level streets thoroughly, the upper walkways carry camera coverage only at their major junctions. Locals hold sensitive conversations along the open stretches between those monitored intersections, and the neighborhood's informal economy—tutoring, repair services, and document assistance—operates almost entirely on the upper level. A Nivarek audit flagged this surveillance gap two seasons ago, but the recommended cameras remain uninstalled after their installation budget was diverted to the inner city.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71f1c285-5058-42db-8f3d-2a5b319dee0a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Ground Street": true,
-          "Walkway Stair": true,
-          "Upper Walkway": true,
-          "Block Courtyard": true,
-          "Walkway Tea Room": true
-        }
+        "entryAreaId": "Ground Street",
+        "parentRegion": "IqfJp7bF"
       },
       "Order": {
         "order": 162
+      },
+      "Transform": {
+        "position": {
+          "x": 14,
+          "y": -5
+        }
+      },
+      "Name": {
+        "name": "The Bridged Blocks"
+      },
+      "Description": {
+        "text": "Covered walkways bridge the upper floors of this residential blockwork, dividing the district into ground-level streets and an elevated network that locals know far better than any official map can show. Built from low composite, the blocks stand cleaner and closer-set than the Darkened Rows, though older and plainer than the Gray Rings. Residents here hold moderate Standing Grades and maintain the quiet kind of stability that comes from staying unnoticed. The upper walkway network serves as the neighborhood's true infrastructure—acting as social space, trade corridor, and information channel all rolled into one."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Originally constructed for maintenance access, the elevated walkway network has been quietly repurposed by residents into the district's primary social infrastructure. While Dravon's surveillance monitors the ground-level streets thoroughly, the upper walkways carry camera coverage only at their major junctions. Locals hold sensitive conversations along the open stretches between those monitored intersections, and the neighborhood's informal economy—tutoring, repair services, and document assistance—operates almost entirely on the upper level. A Nivarek audit flagged this surveillance gap two seasons ago, but the recommended cameras remain uninstalled after their installation budget was diverted to the inner city."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71f1c285-5058-42db-8f3d-2a5b319dee0a.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

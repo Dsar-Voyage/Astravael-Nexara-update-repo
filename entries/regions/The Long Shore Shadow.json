@@ -3,33 +3,43 @@
     "id": "The Long Shore Shadow",
     "components": {
       "Region": {
-        "x": 1,
-        "y": -11,
-        "name": "The Long Shore Shadow",
-        "basicInfo": "[Transit · Moderate] Even blue water with a low swell and a light scatter of foam, the coastline of the Verdant Coast holding the eastern margin in a continuous green band. The swell comes in long and slack and lifts the surface without shaping it. The sky is clear. Sun lies far enough over to put the shore into shadow while the water stays lit. That shadowed shore reads as a dark band against lit water, which makes it easier to follow than it is in the middle of the day. Fliers moving north or south use the shoreline as reference and stay out over the sea where the air is less broken.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74ecd335-ffd1-4cce-a50a-1ee1779efa7e.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Over The Long Shore Shadow the wind is the only fixed thing, and it changes. Weather arrives from the open quarter with little warning and no shelter.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 1,
+          "y": -11
+        }
       },
       "Order": {
         "order": 161
+      },
+      "Name": {
+        "name": "The Long Shore Shadow"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Even blue water with a low swell and a light scatter of foam, the coastline of the Verdant Coast holding the eastern margin in a continuous green band. The swell comes in long and slack and lifts the surface without shaping it. The sky is clear. Sun lies far enough over to put the shore into shadow while the water stays lit. That shadowed shore reads as a dark band against lit water, which makes it easier to follow than it is in the middle of the day. Fliers moving north or south use the shoreline as reference and stay out over the sea where the air is less broken."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Over The Long Shore Shadow the wind is the only fixed thing, and it changes. Weather arrives from the open quarter with little warning and no shelter."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74ecd335-ffd1-4cce-a50a-1ee1779efa7e.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

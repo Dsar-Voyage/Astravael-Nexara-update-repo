@@ -3,33 +3,43 @@
     "id": "Navy Deeps",
     "components": {
       "Region": {
-        "x": 2,
-        "y": -20,
-        "name": "Navy Deeps",
-        "basicInfo": "[Transit · Moderate] Uniform navy from edge to edge, the swell so long that a flier passes over several crests without registering the change. The crests run wide and low and lift the surface without shaping it. No rock or spit interrupts the surface anywhere in frame. The sky is clear and the sun high, and the water absorbs almost all of it. Light goes down into the navy and returns a colour so nearly uniform that nothing anywhere offers an edge to settle on. Air is stable and the flying steady, but the absence of any visual reference makes altitude the thing most easily lost out here.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e609e51-222c-471b-abd6-e955ab53ad8b.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Navy Deeps offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Weather arrives from the open quarter with little warning and no shelter.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 2,
+          "y": -20
+        }
       },
       "Order": {
         "order": 300
+      },
+      "Name": {
+        "name": "Navy Deeps"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Uniform navy from edge to edge, the swell so long that a flier passes over several crests without registering the change. The crests run wide and low and lift the surface without shaping it. No rock or spit interrupts the surface anywhere in frame. The sky is clear and the sun high, and the water absorbs almost all of it. Light goes down into the navy and returns a colour so nearly uniform that nothing anywhere offers an edge to settle on. Air is stable and the flying steady, but the absence of any visual reference makes altitude the thing most easily lost out here."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Navy Deeps offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Weather arrives from the open quarter with little warning and no shelter."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e609e51-222c-471b-abd6-e955ab53ad8b.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

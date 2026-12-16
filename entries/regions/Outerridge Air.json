@@ -3,33 +3,43 @@
     "id": "Outerridge Air",
     "components": {
       "Region": {
-        "x": 18,
-        "y": -3,
-        "name": "Outerridge Air",
-        "basicInfo": "[Transit · Low] Air and cloud fill most of this cell, with the outer ridges of the massif showing as pale teeth along its lower edge. Weather crosses in bands and visibility swings from clean to nothing and back. Updraughts run hard along those ridges and can be worked by a flier who reads them, but they turn to rotor and sink on the lee side without looking any different. Ice glazes the exposed faces on the windward side and leaves the lee dry, so what a footing is worth changes within a stride of crossing a crest. Nothing grows anywhere in the cell. Part of Vexorath.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/320549bb-1364-44fe-be1d-c0d8ed8a90b4.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 4,
-          "max": 28
-        },
-        "factions": [],
-        "hiddenInfo": "Outerridge Air is service ground for Vexorath, crossed daily and rarely mentioned. Approach lanes are marked in cobalt; off them is rock and air.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 18,
+          "y": -3
+        }
       },
       "Order": {
         "order": 53
+      },
+      "Name": {
+        "name": "Outerridge Air"
+      },
+      "Description": {
+        "text": "[Transit · Low] Air and cloud fill most of this cell, with the outer ridges of the massif showing as pale teeth along its lower edge. Weather crosses in bands and visibility swings from clean to nothing and back. Updraughts run hard along those ridges and can be worked by a flier who reads them, but they turn to rotor and sink on the lee side without looking any different. Ice glazes the exposed faces on the windward side and leaves the lee dry, so what a footing is worth changes within a stride of crossing a crest. Nothing grows anywhere in the cell. Part of Vexorath."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Outerridge Air is service ground for Vexorath, crossed daily and rarely mentioned. Approach lanes are marked in cobalt; off them is rock and air."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/320549bb-1364-44fe-be1d-c0d8ed8a90b4.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 28
       }
     }
   }

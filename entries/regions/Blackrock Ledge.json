@@ -3,33 +3,43 @@
     "id": "Blackrock Ledge",
     "components": {
       "Region": {
-        "x": 11,
-        "y": -13,
-        "name": "Blackrock Ledge",
-        "basicInfo": "[Transit · High] Black rock stands along the eastern margin of this reach and drops straight to water that stays bright right up against the stone. There is no shelving beach on that side and no easy landing. Fliers coming off the Ashen Wastes choose a crossing point by where the rock allows a launch rather than by where the water happens to be narrowest. The black margin at the water is the Ashen Coast, dropping clean with no shelf to stand on at its foot. Water right against the stone stays bright rather than darkening, since nothing washed off the rock gets into it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/152d0342-f8dd-4fd5-b9a3-ebcc1bd0582d.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing grows at Blackrock Ledge; the ground takes heat in and gives it back after dark. Water is whatever a traveller carried in.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 11,
+          "y": -13
+        }
       },
       "Order": {
         "order": 201
+      },
+      "Name": {
+        "name": "Blackrock Ledge"
+      },
+      "Description": {
+        "text": "[Transit · High] Black rock stands along the eastern margin of this reach and drops straight to water that stays bright right up against the stone. There is no shelving beach on that side and no easy landing. Fliers coming off the Ashen Wastes choose a crossing point by where the rock allows a launch rather than by where the water happens to be narrowest. The black margin at the water is the Ashen Coast, dropping clean with no shelf to stand on at its foot. Water right against the stone stays bright rather than darkening, since nothing washed off the rock gets into it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing grows at Blackrock Ledge; the ground takes heat in and gives it back after dark. Water is whatever a traveller carried in."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/152d0342-f8dd-4fd5-b9a3-ebcc1bd0582d.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

@@ -3,37 +3,49 @@
     "id": "Pennant Freight Camp",
     "components": {
       "Location": {
-        "name": "Pennant Freight Camp",
-        "region": "Worn Freight Ground",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 18,
-        "y": -9,
-        "basicInfo": "A hidden camp in the freight country where the Black Pennant stages raids on corridor convoys. Together, the worn pale rock and scattered freight debris provide cover for modular shelters rigged from salvaged cargo panels. The camp relocates every few weeks, yet the freight ground's maze of abandoned pallets and broken hauler chassis always offers another viable site.",
-        "hiddenInfo": "The Pennant uses this camp as a forward base for intercepting Dravon supply convoys heading south along the corridor. Rhex Vaereth's lieutenants rotate crews through on a cycle timed to convoy schedules leaked by a Dravon logistics clerk who believes they are selling to the Unbroken Accord. Behind the raids lies the camp's real purpose: restitution raids aimed at reclaiming what House Vaereth lost.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7de85084-9cfc-4d11-b33c-137325b39894.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Freight Debris Field": true,
-          "Hidden Shelter Row": true,
-          "Ambush Corridor": true,
-          "Supply Cache": true
-        }
+        "entryAreaId": "Freight Debris Field",
+        "parentRegion": "Worn Freight Ground"
       },
       "Order": {
         "order": 140
+      },
+      "Transform": {
+        "position": {
+          "x": 18,
+          "y": -9
+        }
+      },
+      "Name": {
+        "name": "Pennant Freight Camp"
+      },
+      "Description": {
+        "text": "A hidden camp in the freight country where the Black Pennant stages raids on corridor convoys. Together, the worn pale rock and scattered freight debris provide cover for modular shelters rigged from salvaged cargo panels. The camp relocates every few weeks, yet the freight ground's maze of abandoned pallets and broken hauler chassis always offers another viable site."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "The Pennant uses this camp as a forward base for intercepting Dravon supply convoys heading south along the corridor. Rhex Vaereth's lieutenants rotate crews through on a cycle timed to convoy schedules leaked by a Dravon logistics clerk who believes they are selling to the Unbroken Accord. Behind the raids lies the camp's real purpose: restitution raids aimed at reclaiming what House Vaereth lost."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7de85084-9cfc-4d11-b33c-137325b39894.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

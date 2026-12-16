@@ -3,41 +3,49 @@
     "id": "Vorreth Quarter",
     "components": {
       "Location": {
-        "name": "Vorreth Quarter",
-        "region": "The Bronze Tiers",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Vorreth Quarter challenges Korrvane's obsession with measurement. The district is real, functional and inhabited, sitting on the eastern slope away from the legible civic spine, but its records, routes, occupancy and public behavior never settle into a stable pattern. The tone is quiet and occupied rather than sinister, and it is genuinely difficult to map. The building stock is muted plum and gray over bronze-black trim, well kept and deliberately unremarkable, with fewer banners than any other district and none that announce anything. Wind moves through the terraces the way it moves through the rest of the city, and the quarter is no darker, no colder and no emptier than its neighbors. People live here ordinarily: food is delivered, children are raised, repairs are made, residents work occupations across the city and come home. The house has competed in Korrvane for years and its representatives appear in the bracket like anyone else, yet its tactics, records and public roster resist confident interpretation, and its results are the reliable weak point in every prediction the city makes. Statements from the house are clear enough to be useful and vague enough to resolve nothing. Nothing here is concealed so much as unlabeled, and no visit produces quite the same account as the last one.",
-        "hiddenInfo": "Nobody can say for certain whether the quarter's inconsistency is deliberate method, accumulated accident or a bit of both, and the house has never clarified. Vorreth results regularly damage the Arena's prediction models and the betting stands price them at a permanent discount, which is either a disadvantage or a very old advantage. Bomivex's record wall holds house history in a form that contradicts the civic archives on several points, and each side maintains its own version is correct. Magovar's platform stands empty often enough that its emptiness has become a subject in itself. Azrubara receives visitors in a hall where conversations are pleasant, unhurried and afterward surprisingly hard to summarize. Residence rows shift occupancy between visits, guest rooms appear where there was no door the previous day, and the misdirection walk sends the unfamiliar in circles without anyone obstructing them. The quarter is on the map, pays its civic obligations and fields its bracket competitor every week. It simply demonstrates that Korrvane cannot measure everything, which the city finds harder to forgive than deception.",
-        "x": 164,
-        "y": -248,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9567370b-6270-4eb9-9e87-0362d7641fc7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Unmarked Entry Court": true,
-          "Shifting Residence Rows": true,
-          "Azrubara’s Quiet Hall": true,
-          "Bomivex’s Record Wall": true,
-          "Magovar’s Empty Platform": true,
-          "Misdirection Walk": true,
-          "Guest Room That Was Not There Yesterday": true,
-          "Silent Viewing Deck": true
-        }
+        "entryAreaId": "Unmarked Entry Court",
+        "parentRegion": "The Bronze Tiers"
       },
       "Order": {
         "order": 38
+      },
+      "Transform": {
+        "position": {
+          "x": 164,
+          "y": -248
+        }
+      },
+      "Name": {
+        "name": "Vorreth Quarter"
+      },
+      "Description": {
+        "text": "Vorreth Quarter challenges Korrvane's obsession with measurement. The district is real, functional and inhabited, sitting on the eastern slope away from the legible civic spine, but its records, routes, occupancy and public behavior never settle into a stable pattern. The tone is quiet and occupied rather than sinister, and it is genuinely difficult to map. The building stock is muted plum and gray over bronze-black trim, well kept and deliberately unremarkable, with fewer banners than any other district and none that announce anything. Wind moves through the terraces the way it moves through the rest of the city, and the quarter is no darker, no colder and no emptier than its neighbors. People live here ordinarily: food is delivered, children are raised, repairs are made, residents work occupations across the city and come home. The house has competed in Korrvane for years and its representatives appear in the bracket like anyone else, yet its tactics, records and public roster resist confident interpretation, and its results are the reliable weak point in every prediction the city makes. Statements from the house are clear enough to be useful and vague enough to resolve nothing. Nothing here is concealed so much as unlabeled, and no visit produces quite the same account as the last one."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Nobody can say for certain whether the quarter's inconsistency is deliberate method, accumulated accident or a bit of both, and the house has never clarified. Vorreth results regularly damage the Arena's prediction models and the betting stands price them at a permanent discount, which is either a disadvantage or a very old advantage. Bomivex's record wall holds house history in a form that contradicts the civic archives on several points, and each side maintains its own version is correct. Magovar's platform stands empty often enough that its emptiness has become a subject in itself. Azrubara receives visitors in a hall where conversations are pleasant, unhurried and afterward surprisingly hard to summarize. Residence rows shift occupancy between visits, guest rooms appear where there was no door the previous day, and the misdirection walk sends the unfamiliar in circles without anyone obstructing them. The quarter is on the map, pays its civic obligations and fields its bracket competitor every week. It simply demonstrates that Korrvane cannot measure everything, which the city finds harder to forgive than deception."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9567370b-6270-4eb9-9e87-0362d7641fc7.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

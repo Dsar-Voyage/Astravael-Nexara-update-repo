@@ -3,38 +3,51 @@
     "id": "Old Flow Road",
     "components": {
       "Region": {
-        "x": 19,
-        "y": -11,
-        "name": "Old Flow Road",
-        "basicInfo": "[Transit · High] Old flow country, almost entirely stone: dark grey to black, lying in long low rolls with ash gathered in the seams. No water shows from anywhere on it. A worked road runs through the middle, and off the road the surface alternates between solid rock and hollow-sounding crust often enough that most traffic stays on the worked line. The road is The North Route, arriving from the north and carrying on south, and the Ashen Wastes hold the ground to the west. Ash lying in the seams takes a print deeply and keeps it, so what has crossed away from the road stays legible between one weather and the next.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 19,
+          "y": -11
+        }
+      },
+      "Order": {
+        "order": 337
+      },
+      "Name": {
+        "name": "Old Flow Road"
+      },
+      "Description": {
+        "text": "[Transit · High] Old flow country, almost entirely stone: dark grey to black, lying in long low rolls with ash gathered in the seams. No water shows from anywhere on it. A worked road runs through the middle, and off the road the surface alternates between solid rock and hollow-sounding crust often enough that most traffic stays on the worked line. The road is The North Route, arriving from the north and carrying on south, and the Ashen Wastes hold the ground to the west. Ash lying in the seams takes a print deeply and keeps it, so what has crossed away from the road stays legible between one weather and the next."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Old Flow Road carries freight tracks, dust and the marks of every crew that passed, none of them named. Skirmishes between the competing claims keep regular patrol off the line."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
             },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/16e9e7ed-9061-4835-84b3-584c12ca197e.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 10,
-          "max": 35
-        },
-        "factions": [
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/16e9e7ed-9061-4835-84b3-584c12ca197e.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 35
+      },
+      "FactionPresence": {
+        "factionIds": [
           "The Bent Halo",
           "The Unbroken Accord",
           "The Claimants",
           "The Last Line Company"
-        ],
-        "hiddenInfo": "Old Flow Road carries freight tracks, dust and the marks of every crew that passed, none of them named. Skirmishes between the competing claims keep regular patrol off the line.",
-        "initialKnown": false
-      },
-      "Order": {
-        "order": 337
+        ]
       }
     }
   }

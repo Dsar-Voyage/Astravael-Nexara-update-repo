@@ -3,33 +3,43 @@
     "id": "Thornbreak Scrub",
     "components": {
       "Region": {
-        "x": 3,
-        "y": -14,
-        "name": "Thornbreak Scrub",
-        "basicInfo": "[Transit · Low] Thin forest stands over firm rolling ground, the canopy broken enough that the undergrowth beneath it grows tall and tangles the spaces between trunks. Rock breaks the surface along the higher lines. Tracks run east toward Windbreak Edgewest and south toward Verdant Coast, both worn and neither surfaced. Glow after dusk is moderate and comes mostly off the tangled growth at chest height rather than off the floor. Verdant Coast holds the ground south and west, so two sides of the cell open toward water. The tall undergrowth between the trunks is springy and hard to push through and forces the tracks to hold their lines.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1e58c59-1bce-46ed-b67e-591fe011e7ee.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Thornbreak Scrub is walkable, crossable on foot in a day and easier from the air, where the canopy reads as one surface. A lost traveller here is found by the streams, which all run somewhere.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 3,
+          "y": -14
+        }
       },
       "Order": {
         "order": 341
+      },
+      "Name": {
+        "name": "Thornbreak Scrub"
+      },
+      "Description": {
+        "text": "[Transit · Low] Thin forest stands over firm rolling ground, the canopy broken enough that the undergrowth beneath it grows tall and tangles the spaces between trunks. Rock breaks the surface along the higher lines. Tracks run east toward Windbreak Edgewest and south toward Verdant Coast, both worn and neither surfaced. Glow after dusk is moderate and comes mostly off the tangled growth at chest height rather than off the floor. Verdant Coast holds the ground south and west, so two sides of the cell open toward water. The tall undergrowth between the trunks is springy and hard to push through and forces the tracks to hold their lines."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Thornbreak Scrub is walkable, crossable on foot in a day and easier from the air, where the canopy reads as one surface. A lost traveller here is found by the streams, which all run somewhere."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1e58c59-1bce-46ed-b67e-591fe011e7ee.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

@@ -9,22 +9,100 @@ fix that ships gets an entry here.
 
 ---
 
-## 12.14 — Clear Calls (published 2026-12-14, publish 26)
+## 12.16 — Clear Calls (published 2026-12-16, publish 26)
 
-🥊 A small fix release: the combat bookkeeping lines that showed up as code in your story now read as part of the scene.
+📬 A fix release, and the first Nexara build on Voyage's new world format (v39.9).
+
+- 🥊 Combat lines now read like the story instead of code.
+- 🔁 Rematches count, however many you ask for.
+- 👀 Looking at a place no longer walks you there.
+- 🛠️ The whole world is converted to v39.9 and validates with no errors.
+
+🧪 Every fix below was checked in live singleplayer test runs before release. The rematch fix passed three separate runs.
 
 ### 🥊 1. Combat calls read like the story
 
-- 🧾 **No more code lines.** Spars, Arena bouts, knockouts, care and deaths used to leave a line like `[[NX5 BOUT START|Doren Kelon|Brena Solh]]` in the story. They now read as a short narrator line, for example "Spar begins — Doren Kelon, refereed by Brena Solh." and "Spar ends — Doren Kelon, refereed by Brena Solh."
-- 📋 **The full set:** Spar begins / Spar ends, Arena bout begins / Arena bout ends, Down but breathing, Confirmed dead, Care given.
+Nexara keeps track of your spars, Arena bouts, knockouts, care and deaths, so the world can remember them later: who you fought, who refereed, who went down and who got patched up. To do that, the narrator used to leave a line like this in your story:
+
+`[[NX5 BOUT START|Doren Kelon|Brena Solh]]`
+
+🧾 **Now it's a short narrator line instead:**
+- "Spar begins — Doren Kelon, refereed by Brena Solh."
+- "Spar ends — Doren Kelon, refereed by Brena Solh."
+
+📋 **The full set:**
+- 🤜 Spar begins / Spar ends
+- 🏟️ Arena bout begins / Arena bout ends
+- 😵‍💫 Down but breathing
+- 🕯️ Confirmed dead
+- 🩹 Care given
+
 - 🎬 **Visual novel mode:** the line shows as narration, never as a character speaking.
 - 🧑‍🤝‍🧑 **Right names:** the narrator names your opponent, never you.
-- 💾 **Older games:** a game started before 12.14 keeps the old lines until you start a new one or bring 12.14 in with the Save Updater. In an updated game, the old lines in its history are still read.
+- 📒 **Same bookkeeping:** the same events are recorded as before. Only the way the line looks has changed.
+
+🙈 **Why not hide the line completely?** In 12.11 I tried. Voyage hid it from the game's scripts too, so spars quietly stopped being recorded. I tested every way of hiding it I could find, and none of them works. So the line now reads like part of the story.
+
+### 🔁 2. Rematches count
+
+😤 If you asked the same partner for another round with the same referee within six turns, the second and third bouts weren't recorded. Their "Spar ends" line didn't match anything, so the game lost track of them.
+
+- 🥊 **Every bout opens and closes on its own,** however many rematches you ask for.
+- 🛡️ A "Spar begins" written in the same breath as the bout that just ended still doesn't count as a new bout, so one spar is never recorded twice.
+- 🧪 Tested in three live runs: back-to-back bouts against the same partner and referee, each one opened and closed.
+
+### 👀 3. Looking is not walking
+
+🏟️ In all ten cities, an action like "I walk to the terraces and look out over the Arena" used to send you to the Arena. The city travel helper grabbed the only place name it saw, even when you were only looking at it.
+
+- 🧭 **Place names after looking words are ignored** when the game works out where you're going. Those words are look, watch, gaze, stare, peer, view, admire, observe and overlook.
+- 🚶 **Going still goes:** "I head to the Commerce Layer" still takes you straight there.
+- 🗺️ If nothing is left to go to, the travel helper steps aside and Voyage handles the move as written.
+
+### 🛠️ 4. Voyage v39.9
+
+Voyage moved worlds to a new format this week. Nexara is converted and checked:
+
+- ✅ Every realm, region, area, location, faction, NPC, skill, trait, lore entry and event carried over, with nothing added or removed.
+- ✅ The world passes Voyage's draft and publish checks with **0 errors and 0 warnings**.
+- 🗺️ Travel was re-tested on the new format: the map, the paths between places and faction presence all work.
+
+📜 **Voyage's own update this week also changed how quests check their progress.** I re-ran a Nexara job quest on it ("Relstaris — A Shift at the Civic Desk"):
+- 🙅 A quest offer you turn down isn't pitched to you again.
+- ⏳ A half-finished job doesn't count as done.
+- 🏁 The quest completes once, when you actually finish it.
+
+### 💾 Your saves
+
+- 🧳 **Your saves keep working.** A game started before 12.16 keeps the old rules and the old combat lines until you start a new one or bring 12.16 in with the Save Updater.
+- 📜 **Old lines are still read.** In an updated game, the old code-style lines already in its history still count.
+- 🔄 **Auto-update** (Game → Advanced → "Auto-update world settings") brings in the new narrator rules. ⚠️ The script fixes (rematches, travel) need a new game or the Save Updater.
+
+### 💾 Sections changed (for save and remix updaters)
+
+- 🧠 `aiInstructions`: generateStory ("Nexara: Defeat and care", the narrator rules for the combat lines).
+- ⚙️ `triggerDefinitions`: 18 scripts, compared with 12.11: 4 Nexara Combat scripts (opening exchange, exchange observer, resolve receipts, care receipt), arena_bout_won, arena_bout_lost, nx_qualifier_ruled_loss, companion_stabilized_after_care, and the 10 city_transit scripts.
+- 🛠️ Every other record shows as changed only because of the v39.9 format conversion. Nothing was added or removed.
+- 📂 Full list: [releases/12.16.changes.md](releases/12.16.changes.md). 12.14 was prepared but never published; its changes are part of 12.16.
 
 ### 🔜 Known issues
 
 - ⏱️ Now and then the narrator writes "Spar begins" a moment early, while you're still warming up. The game ignores an early call, and the spar is still recorded when it ends.
 - 🏟️ The Arena bracket and Quilrath checkpoint lines (`NX-BRACKET-…`, `NX-QUILRATH-CLEAR`) still look like code. They're next.
+
+### 🌐 Public server
+
+🎮 Voyage has Nexara on an official public multiplayer server through December 18. I only test in singleplayer, so if the clock or anything else acts up in multiplayer, please tell me with /feedback.
+
+### 🧪 Bring it into your game
+
+💾 The experimental Voyage Save Updater can bring 12.16 into a game you've already started: <https://dsar-voyage.github.io/Voyage-save-updater/>
+- 🛟 Back up first: Settings → Game → Save a Copy.
+- 💻 You need a computer, and it takes about 15 minutes.
+
+📨 Send **/feedback** in game on the turn where something went wrong, or leave a comment on the world.
+
+💜 Thank you for playing Nexara, and keep the reports coming!
 
 ## 12.11 — Clock Polish (published 2026-12-11, publish 25)
 

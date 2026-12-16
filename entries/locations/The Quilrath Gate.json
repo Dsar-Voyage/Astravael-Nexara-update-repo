@@ -3,38 +3,49 @@
     "id": "The Quilrath Gate",
     "components": {
       "Location": {
-        "name": "The Quilrath Gate",
-        "region": "Gateward Compound",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Quilrath's single Lunar Gate has only one direct destination: Relstaris. The gate is old, Contair-built before the permanent bar, and kept barely functional by Dravon engineers working without Contair support. The structure stands at the center of a working yard of staging areas, cargo lanes, escort stations, and engineer positions, where the contrast between the original work and the Dravon patching laid over it is visible to anyone who looks at the foundations. Traffic moves under treaty-remnant inspection: cleared departures form up in the yard, arrivals are processed in an intake hall, and inspectors examine the legacy structure under escort because its foundations are Contair infrastructure that Dravon cannot legally refuse to have inspected. Engineers monitor field readings, log faults, and improvise repairs out of whatever is available, then document each improvisation carefully afterward. The work never stops and never gets ahead. Nothing here reaches anywhere but Relstaris, and no route board suggests otherwise. Every failure of this gate tightens the city, and everyone who works the yard knows it, giving the whole facility the particular carefulness of people maintaining something they cannot replace.\n\nWork on offer here: Quilrath — The Gate's Last Failure (ask Pelna Ostrek).",
-        "hiddenInfo": "The inspections exist because the gate's foundations are legacy Contair infrastructure that Dravon cannot legally refuse to have examined and cannot afford to lose — inspectors enter under Access Level 2 as escorted inner visitors, and the escort is not a courtesy. Pelna Ostrek, the Dravon engineer who liaises with them, dreads two things equally: the day the gate fails for good, and the inspectors noticing how close that day is. Her readings say the next failure may be the last one; filing the report would end her career, and not filing it might end the gate. Nobody present knows how to build what they are maintaining, and Balrath's Prototype Gate Lab has not changed that. There is no Helvyra link and no Corsair Waypoint here — the Dravon Disconnection is absolute — so Relstaris political traffic is the city's one direct door, while everything else arrives indirectly or not at all. No route, corridor, or transit sequence between this gate and anywhere else in Quilrath is fixed.",
-        "x": -76,
-        "y": -211,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5d9028e-f849-4d3f-aaba-ae0da0590a2c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Quilrath Gate Yard": true,
-          "The Legacy Gate Structure": true,
-          "The Inspection Floor": true,
-          "The Engineer Stations": true,
-          "The Arrival Processing": true
-        }
+        "entryAreaId": "Quilrath Gate Yard",
+        "parentRegion": "Gateward Compound"
       },
       "Order": {
         "order": 47
+      },
+      "Transform": {
+        "position": {
+          "x": -76,
+          "y": -211
+        }
+      },
+      "Name": {
+        "name": "The Quilrath Gate"
+      },
+      "Description": {
+        "text": "Quilrath's single Lunar Gate has only one direct destination: Relstaris. The gate is old, Contair-built before the permanent bar, and kept barely functional by Dravon engineers working without Contair support. The structure stands at the center of a working yard of staging areas, cargo lanes, escort stations, and engineer positions, where the contrast between the original work and the Dravon patching laid over it is visible to anyone who looks at the foundations. Traffic moves under treaty-remnant inspection: cleared departures form up in the yard, arrivals are processed in an intake hall, and inspectors examine the legacy structure under escort because its foundations are Contair infrastructure that Dravon cannot legally refuse to have inspected. Engineers monitor field readings, log faults, and improvise repairs out of whatever is available, then document each improvisation carefully afterward. The work never stops and never gets ahead. Nothing here reaches anywhere but Relstaris, and no route board suggests otherwise. Every failure of this gate tightens the city, and everyone who works the yard knows it, giving the whole facility the particular carefulness of people maintaining something they cannot replace.\n\nWork on offer here: Quilrath — The Gate's Last Failure (ask Pelna Ostrek)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The inspections exist because the gate's foundations are legacy Contair infrastructure that Dravon cannot legally refuse to have examined and cannot afford to lose — inspectors enter under Access Level 2 as escorted inner visitors, and the escort is not a courtesy. Pelna Ostrek, the Dravon engineer who liaises with them, dreads two things equally: the day the gate fails for good, and the inspectors noticing how close that day is. Her readings say the next failure may be the last one; filing the report would end her career, and not filing it might end the gate. Nobody present knows how to build what they are maintaining, and Balrath's Prototype Gate Lab has not changed that. There is no Helvyra link and no Corsair Waypoint here — the Dravon Disconnection is absolute — so Relstaris political traffic is the city's one direct door, while everything else arrives indirectly or not at all. No route, corridor, or transit sequence between this gate and anywhere else in Quilrath is fixed."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5d9028e-f849-4d3f-aaba-ae0da0590a2c.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

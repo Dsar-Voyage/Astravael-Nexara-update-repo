@@ -3,62 +3,49 @@
     "id": "The North Routehead",
     "components": {
       "Location": {
-        "name": "The North Routehead",
-        "region": "The Routehead Flats",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The North Routehead is where Dustfall ends and the corridor begins: a working edge for escort assembly, cargo inspection, route warnings, and the last water station before the frontier. It occupies open ground of hard pale surface and sparse tropical-desert scrub at the settlement's northern border, built up from salvaged plating, old stone footings, and cargo modules. Shade frames do what they can against the daylight glare, and beacons and work lamps take over once the light drops. Transport contracts are signed here, bounty crews camp on the flats, and the Bent Halo's landing shelf is built directly beneath the routehead. No authority runs the ground: inspections are simply operators protecting themselves, warnings are posted by whoever received them, and a warrant issued elsewhere is not automatically recognized. Ordinary traffic fills most of the day, with local households booking transport, crews loading household freight, and somebody's relatives waiting for an arrival that is running late. Beyond this point, the route opens into shared encounter space that neither Dravon nor Ignivex effectively controls and where no patrol schedule can be relied on, so departures are prepared thoroughly and farewells are said properly. Busy, suspicious, mobile, and exposed, it is the final permanent Dustfall location before the corridor.\n\nWork on offer here: Corridor — The Manifest That Lies (ask Saevik Ruun); Corridor — Around the Eastern Mountains (ask Neyra Vey).",
-        "hiddenInfo": "This is the final permanent Dustfall location; beyond it, the route becomes shared encounter space that neither Dravon nor Ignivex effectively controls, and where no patrol schedule can be relied on. The Claimants camp here with outside warrants and keep raising the question of which authorities Dustfall should recognize — Ravik Rusk currently holds a warrant that Sennra Sol has refused, and a client the Last Line Company walked away from has hired his crew instead. Miren Tal may be selling route records to Dravon intermediaries, which would explain how an organized interception knew the timing of the Corsair shipment. Beneath the routehead, The Crooked Landing moves refugees, medicine, and restricted cargo behind false manifests; damage to the shelf would stop Bent Halo extraction entirely and force Dustfall to decide whether scarce legitimate gate components should go toward repairing an illegal smuggling site. Nearby, Serik Varn runs the settlement's most dependable transport service out of Cold Wake Transit and is widely believed to have murdered several former partners, at least one to the town's quiet benefit. Meanwhile, passengers have disappeared from otherwise perfect runs.",
-        "x": 94,
-        "y": -148,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f08d16b-5915-4d61-9a1c-88ea7d40d8b8.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Route Marker Post": true,
-          "Escort Assembly Yard": true,
-          "Cargo Inspection Ramp": true,
-          "Hidden Compartment Bench": true,
-          "Patrol Notice Board": true,
-          "Dust Condition Scanner": true,
-          "Last Water Station": true,
-          "Abandoned Dravon Sign": true,
-          "Cold Wake Transit": true,
-          "The Crooked Landing": true,
-          "Bent Dock": true,
-          "False Manifest Desk": true,
-          "Cargo Sling Bay": true,
-          "Refugee Bench": true,
-          "Hidden Fuel Cell Rack": true,
-          "Route Map Wall": true,
-          "Ysara's Observation Slot": true,
-          "Concealed Departure Cut": true,
-          "Emergency Drop Tunnel": true,
-          "Claim Camp": true,
-          "Warrant Board": true,
-          "Capture Gear Rack": true,
-          "Ravik's Negotiation Awning": true,
-          "Cyrra's Tracking Station": true,
-          "Dask's Restraint Bay": true,
-          "Miren's Record Module": true,
-          "Prisoner Bench": true,
-          "Ready-Launch Pad": true,
-          "Sleeping Pods": true
-        }
+        "entryAreaId": "Route Marker Post",
+        "parentRegion": "The Routehead Flats"
       },
       "Order": {
         "order": 9
+      },
+      "Transform": {
+        "position": {
+          "x": 94,
+          "y": -148
+        }
+      },
+      "Name": {
+        "name": "The North Routehead"
+      },
+      "Description": {
+        "text": "The North Routehead is where Dustfall ends and the corridor begins: a working edge for escort assembly, cargo inspection, route warnings, and the last water station before the frontier. It occupies open ground of hard pale surface and sparse tropical-desert scrub at the settlement's northern border, built up from salvaged plating, old stone footings, and cargo modules. Shade frames do what they can against the daylight glare, and beacons and work lamps take over once the light drops. Transport contracts are signed here, bounty crews camp on the flats, and the Bent Halo's landing shelf is built directly beneath the routehead. No authority runs the ground: inspections are simply operators protecting themselves, warnings are posted by whoever received them, and a warrant issued elsewhere is not automatically recognized. Ordinary traffic fills most of the day, with local households booking transport, crews loading household freight, and somebody's relatives waiting for an arrival that is running late. Beyond this point, the route opens into shared encounter space that neither Dravon nor Ignivex effectively controls and where no patrol schedule can be relied on, so departures are prepared thoroughly and farewells are said properly. Busy, suspicious, mobile, and exposed, it is the final permanent Dustfall location before the corridor.\n\nWork on offer here: Corridor — The Manifest That Lies (ask Saevik Ruun); Corridor — Around the Eastern Mountains (ask Neyra Vey)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "This is the final permanent Dustfall location; beyond it, the route becomes shared encounter space that neither Dravon nor Ignivex effectively controls, and where no patrol schedule can be relied on. The Claimants camp here with outside warrants and keep raising the question of which authorities Dustfall should recognize — Ravik Rusk currently holds a warrant that Sennra Sol has refused, and a client the Last Line Company walked away from has hired his crew instead. Miren Tal may be selling route records to Dravon intermediaries, which would explain how an organized interception knew the timing of the Corsair shipment. Beneath the routehead, The Crooked Landing moves refugees, medicine, and restricted cargo behind false manifests; damage to the shelf would stop Bent Halo extraction entirely and force Dustfall to decide whether scarce legitimate gate components should go toward repairing an illegal smuggling site. Nearby, Serik Varn runs the settlement's most dependable transport service out of Cold Wake Transit and is widely believed to have murdered several former partners, at least one to the town's quiet benefit. Meanwhile, passengers have disappeared from otherwise perfect runs."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f08d16b-5915-4d61-9a1c-88ea7d40d8b8.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

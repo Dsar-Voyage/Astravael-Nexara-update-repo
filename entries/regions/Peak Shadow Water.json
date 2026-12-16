@@ -3,33 +3,43 @@
     "id": "Peak Shadow Water",
     "components": {
       "Region": {
-        "x": 19,
-        "y": -3,
-        "name": "Peak Shadow Water",
-        "basicInfo": "[Transit · Moderate] Westward the grey slopes of the Silver Peaks close the frame, and the water in front of them runs pale and moving, foam in short lines across a moderate swell. Cloud sits above the ridge line and spills seaward in a thinning sheet. The sheet stops short of the open water and leaves the outer part of the frame in clear light. The air near the mountains is unsettled. Colour in the sea runs grey-green where the mountain shadow falls on it and pale blue where it does not. Fliers making for the peaks from the water stand off and gain height before committing to the slope.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/38aaf7ab-7582-4eef-9139-8fbef6962b72.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under Peak Shadow Water: a flier who loses a heading here has only the sun to correct it. Wildlife under the surface is possible and rarely seen; bandits do not work water this open.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 19,
+          "y": -3
+        }
       },
       "Order": {
         "order": 54
+      },
+      "Name": {
+        "name": "Peak Shadow Water"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Westward the grey slopes of the Silver Peaks close the frame, and the water in front of them runs pale and moving, foam in short lines across a moderate swell. Cloud sits above the ridge line and spills seaward in a thinning sheet. The sheet stops short of the open water and leaves the outer part of the frame in clear light. The air near the mountains is unsettled. Colour in the sea runs grey-green where the mountain shadow falls on it and pale blue where it does not. Fliers making for the peaks from the water stand off and gain height before committing to the slope."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under Peak Shadow Water: a flier who loses a heading here has only the sun to correct it. Wildlife under the surface is possible and rarely seen; bandits do not work water this open."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/38aaf7ab-7582-4eef-9139-8fbef6962b72.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

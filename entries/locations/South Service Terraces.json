@@ -3,47 +3,49 @@
     "id": "South Service Terraces",
     "components": {
       "Location": {
-        "name": "South Service Terraces",
-        "region": "Hundred Houses",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Stepped residential terraces house the gate, market, cargo, maintenance, and service workers who keep Relstaris moving while remaining nearly invisible in formal accounts of the city. Housing, childcare, clinics, and transit here are organized around rotating shifts rather than daylight. The district is practical, crowded, strongly communal, and consistently undervalued by the quarters it serves. Its blocks step back in courses of gray-green stone over an older star-metal frame, linked by public stairs, lifts, and walkways, with reused conduit running up the outside of the blocks to feed rooms and stairwell lamps added long after the buildings were finished. Frontages are painted by the households that hold them, and no two courses match—a fact residents regard as the whole point. Corelight reaches the lower terraces only briefly and lingers longer on the upper levels, so the neighborhood reads the shift pattern off its own lamps as much as off the light, and everybody knows when the maintenance window arrives by the sudden drop in water pressure. Rent, utilities, childcare, and clinic charges are all real burdens on a service wage, and the district's local institutions exist precisely because those costs are the ordinary pressure of daily life here.",
-        "hiddenInfo": "The terraces know how much leverage they hold and are increasingly willing to use it. Labor action here would halt both the Gate Hub and the Grand Market within a day, and the Service Association Rooms — called the Service Union Rooms by Branna Sol and the service workers themselves, the same place under a working name — are currently weighing exactly that response over shift conditions on the cargo floors. At the same time, a routine maintenance contract has been found to contain assignments far more dangerous than its written terms admit, and the worker who noticed is deciding whom to take it to. Redevelopment spreading out of Maker's Reach is displacing families from the older terraces, leaving the Rent Dispute Office fighting cases faster than it can win them. Meanwhile, a service worker who cleans an eastern compound has overheard a piece of political talk they were never meant to hear and has told nobody outside their own stair. Finally, the Supply Shortage Kitchen has been running longer than usual this season, which means the supply disruption upstream is far worse than the Market is publicly admitting.",
-        "x": 115,
-        "y": -138,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e51aacdd-4ae8-4ae5-866a-796b71bbf308.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Gateworker Housing": true,
-          "Market Staff Rows": true,
-          "Maintenance Family Terraces": true,
-          "Shift Change Plaza": true,
-          "Worker Food Court": true,
-          "Public Childcare Hall": true,
-          "Service Association Rooms": true,
-          "Affordable Clinic": true,
-          "Night Transit Station": true,
-          "Community Repair Court": true,
-          "Worker School Annex": true,
-          "Public Bath and Recovery Hall": true,
-          "Rent Dispute Office": true,
-          "Supply Shortage Kitchen": true
-        }
+        "entryAreaId": "Gateworker Housing",
+        "parentRegion": "Hundred Houses"
       },
       "Order": {
         "order": 74
+      },
+      "Transform": {
+        "position": {
+          "x": 115,
+          "y": -138
+        }
+      },
+      "Name": {
+        "name": "South Service Terraces"
+      },
+      "Description": {
+        "text": "Stepped residential terraces house the gate, market, cargo, maintenance, and service workers who keep Relstaris moving while remaining nearly invisible in formal accounts of the city. Housing, childcare, clinics, and transit here are organized around rotating shifts rather than daylight. The district is practical, crowded, strongly communal, and consistently undervalued by the quarters it serves. Its blocks step back in courses of gray-green stone over an older star-metal frame, linked by public stairs, lifts, and walkways, with reused conduit running up the outside of the blocks to feed rooms and stairwell lamps added long after the buildings were finished. Frontages are painted by the households that hold them, and no two courses match—a fact residents regard as the whole point. Corelight reaches the lower terraces only briefly and lingers longer on the upper levels, so the neighborhood reads the shift pattern off its own lamps as much as off the light, and everybody knows when the maintenance window arrives by the sudden drop in water pressure. Rent, utilities, childcare, and clinic charges are all real burdens on a service wage, and the district's local institutions exist precisely because those costs are the ordinary pressure of daily life here."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The terraces know how much leverage they hold and are increasingly willing to use it. Labor action here would halt both the Gate Hub and the Grand Market within a day, and the Service Association Rooms — called the Service Union Rooms by Branna Sol and the service workers themselves, the same place under a working name — are currently weighing exactly that response over shift conditions on the cargo floors. At the same time, a routine maintenance contract has been found to contain assignments far more dangerous than its written terms admit, and the worker who noticed is deciding whom to take it to. Redevelopment spreading out of Maker's Reach is displacing families from the older terraces, leaving the Rent Dispute Office fighting cases faster than it can win them. Meanwhile, a service worker who cleans an eastern compound has overheard a piece of political talk they were never meant to hear and has told nobody outside their own stair. Finally, the Supply Shortage Kitchen has been running longer than usual this season, which means the supply disruption upstream is far worse than the Market is publicly admitting."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e51aacdd-4ae8-4ae5-866a-796b71bbf308.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

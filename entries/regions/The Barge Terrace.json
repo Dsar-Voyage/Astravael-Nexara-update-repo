@@ -3,36 +3,49 @@
     "id": "The Barge Terrace",
     "components": {
       "Region": {
-        "x": 5,
-        "y": -13,
-        "name": "The Barge Terrace",
-        "basicInfo": "[Lv 9-66 · Low] Water takes a fifth of this ground and most of its noise. Cargo ramps and stairways cut down from the terraces to the Barge Quays, where hulls lie against wet stone and loads swing up on skyhook cable through the working day. Mornings come cold off the river and the paving stays dark long after. The Open Circle holds clear ground above the loading, amber-lit at its margins, and route-boards on every corner run the day's colour-codes for what moves and when. Quay stone underfoot is grooved for grip and worn smooth at the ramp heads where loads are dragged across it. Fliers keep out of the cable arcs and come down on the terrace instead. Part of Helvyra.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/273fcf13-0969-458f-96a8-06a7c7d8766d.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 9,
-          "max": 66
-        },
-        "factions": [
-          "House Corsair",
-          "The Open Circle"
-        ],
-        "hiddenInfo": "Imma Dray refused a rich contract to haul unmarked crates and the client did not take it well, so the crates found another hull and the Drays are watching the berth line to see whose. Tolvir Nash of the Bank Wardens has an impossible question: cargo went into the river upstream and never surfaced anywhere on a river the wardens work this closely, and the trackers involved may connect to the non-Dravon signal Dustfall keeps raising. On the Open Circle's island, piecework charms failed on the same day, the Circle and the Yalven Forgeworks are publicly committed to explanations that are both wrong, and Quenna Sil is holding a student's route-charm that worked where route-charms cannot. Maelrix Corsair makes every unexplained result political, and the high season will raise the water before any of it is settled.",
-        "initialKnown": true
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 5,
+          "y": -13
+        }
       },
       "Order": {
         "order": 340
+      },
+      "Name": {
+        "name": "The Barge Terrace"
+      },
+      "Description": {
+        "text": "[Lv 9-66 · Low] Water takes a fifth of this ground and most of its noise. Cargo ramps and stairways cut down from the terraces to the Barge Quays, where hulls lie against wet stone and loads swing up on skyhook cable through the working day. Mornings come cold off the river and the paving stays dark long after. The Open Circle holds clear ground above the loading, amber-lit at its margins, and route-boards on every corner run the day's colour-codes for what moves and when. Quay stone underfoot is grooved for grip and worn smooth at the ramp heads where loads are dragged across it. Fliers keep out of the cable arcs and come down on the terrace instead. Part of Helvyra."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "Secrets": {
+        "text": "Imma Dray refused a rich contract to haul unmarked crates and the client did not take it well, so the crates found another hull and the Drays are watching the berth line to see whose. Tolvir Nash of the Bank Wardens has an impossible question: cargo went into the river upstream and never surfaced anywhere on a river the wardens work this closely, and the trackers involved may connect to the non-Dravon signal Dustfall keeps raising. On the Open Circle's island, piecework charms failed on the same day, the Circle and the Yalven Forgeworks are publicly committed to explanations that are both wrong, and Quenna Sil is holding a student's route-charm that worked where route-charms cannot. Maelrix Corsair makes every unexplained result political, and the high season will raise the water before any of it is settled."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/273fcf13-0969-458f-96a8-06a7c7d8766d.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 9,
+        "max": 66
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "House Corsair",
+          "The Open Circle"
+        ]
       }
     }
   }

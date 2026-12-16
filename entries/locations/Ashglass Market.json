@@ -3,45 +3,49 @@
     "id": "Ashglass Market",
     "components": {
       "Location": {
-        "name": "Ashglass Market",
-        "region": "Ashglass Row",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Ashglass Market is Ignivex's market district, bright and crowded beneath heatproof awnings and the ashglass canopies that serve as its visual signature. Stalls sell food, clothing, fire-treated materials, heat-resistant tools, spices, thermal devices, and Volen ceremonial goods — anything from a meal to a ceremony's regalia. The market is roofed rather than walled, with ashglass panes spanning the central run and filtering the light into a dim amber that traders steer by, while the outer lanes shelter under heatproof awnings strung on copper frames. Underfoot, the lanes are packed hard and swept constantly, because ash settles on everything in Ignivex and a stall that looks dusty simply does not sell. Trade begins early and runs loud, with stallholders calling out, buyers testing wares, porters shouldering through the press, and cooking heat stacking on top of the city's own warmth along the food counters. The spice rankings and heat waivers attached to the food are less a joke at an outsider's expense than an earnest warning that outsiders keep disregarding. What ashglass is actually made of is not something anyone in the lanes will explain, and the question is turned aside with the same easy courtesy the Corsair post uses when asked where its cargo comes from. Rumor is part of ordinary market business, and festival season brings custom through every row.",
-        "hiddenInfo": "The market runs on merchants and trade families, but the established Corsair trade presence is the part everyone has an opinion about. Which house or crew holds the trade post, what it actually carries, how its goods reach a city under standing Dravon pressure, and what arrangement it has with House Volen are all genuinely unsettled — the goods appear, the prices are met, and questions get deflected pleasantly. That uncertainty makes the Rumor Tables valuable to the traders, festival organizers, and people who are simply listening, all of whom trade information here faster than any civic channel moves it. A dispute that cannot be settled at the Dispute Bench becomes the kind of grievance that reaches the Smoke Court, a fact merchants know well and use as leverage well before anyone files anything. Sabotage suspicion from the Red Forges lands here too, since a failed piece is often blamed on the materials bought in these rows.",
-        "x": -10,
-        "y": -8,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0d19bc14-5a96-4dea-8f37-f35d04f52fe2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Ashglass Canopies": true,
-          "The Awning Rows": true,
-          "The Spice Line": true,
-          "Fire-Treated Goods Row": true,
-          "The Tool Stalls": true,
-          "The Thermal Device Stalls": true,
-          "Ceremonial Goods Row": true,
-          "The Food Rows": true,
-          "The Corsair Trade Post": true,
-          "The Rumor Tables": true,
-          "The Dispute Bench": true,
-          "The Second Helping": true
-        }
+        "entryAreaId": "The Ashglass Canopies",
+        "parentRegion": "Ashglass Row"
       },
       "Order": {
         "order": 120
+      },
+      "Transform": {
+        "position": {
+          "x": -10,
+          "y": -8
+        }
+      },
+      "Name": {
+        "name": "Ashglass Market"
+      },
+      "Description": {
+        "text": "Ashglass Market is Ignivex's market district, bright and crowded beneath heatproof awnings and the ashglass canopies that serve as its visual signature. Stalls sell food, clothing, fire-treated materials, heat-resistant tools, spices, thermal devices, and Volen ceremonial goods — anything from a meal to a ceremony's regalia. The market is roofed rather than walled, with ashglass panes spanning the central run and filtering the light into a dim amber that traders steer by, while the outer lanes shelter under heatproof awnings strung on copper frames. Underfoot, the lanes are packed hard and swept constantly, because ash settles on everything in Ignivex and a stall that looks dusty simply does not sell. Trade begins early and runs loud, with stallholders calling out, buyers testing wares, porters shouldering through the press, and cooking heat stacking on top of the city's own warmth along the food counters. The spice rankings and heat waivers attached to the food are less a joke at an outsider's expense than an earnest warning that outsiders keep disregarding. What ashglass is actually made of is not something anyone in the lanes will explain, and the question is turned aside with the same easy courtesy the Corsair post uses when asked where its cargo comes from. Rumor is part of ordinary market business, and festival season brings custom through every row."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The market runs on merchants and trade families, but the established Corsair trade presence is the part everyone has an opinion about. Which house or crew holds the trade post, what it actually carries, how its goods reach a city under standing Dravon pressure, and what arrangement it has with House Volen are all genuinely unsettled — the goods appear, the prices are met, and questions get deflected pleasantly. That uncertainty makes the Rumor Tables valuable to the traders, festival organizers, and people who are simply listening, all of whom trade information here faster than any civic channel moves it. A dispute that cannot be settled at the Dispute Bench becomes the kind of grievance that reaches the Smoke Court, a fact merchants know well and use as leverage well before anyone files anything. Sabotage suspicion from the Red Forges lands here too, since a failed piece is often blamed on the materials bought in these rows."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0d19bc14-5a96-4dea-8f37-f35d04f52fe2.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

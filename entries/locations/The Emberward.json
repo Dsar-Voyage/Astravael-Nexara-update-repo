@@ -3,43 +3,49 @@
     "id": "The Emberward",
     "components": {
       "Location": {
-        "name": "The Emberward",
-        "region": "QhIjIZm1",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Emberward is Ignivex's central civic district and the city's public political floor, where government halls open directly onto heat-lit plazas, thermal fountains, fire sculptures, and Volen banners standing in the open. Citizens from every district come here to gather, argue, celebrate, and settle public matters where everyone can watch. Worked in basalt-black stone with copper-bronze fittings, the district is built wide rather than tall so that sound carries across the paving and nothing spoken in the middle of a plaza stays there. The heat is engineered and deliberate, drawn from the geothermal network that keeps Ignivex independent of Contair-managed supply; it rolls off the sculptures and fountain basins in steady waves that residents stop registering and outsiders never quite get used to. Civic business runs from early shift onward: officials cross between halls, families cut through on daily errands, visiting delegations walk under escort, and newcomers pause on the stairs as the scale and the heated air hit them at once. Because both family districts bring their business onto these same stones, a repair count and the surrender argument are regularly aired within earshot of each other. What the district refuses is privacy—a grievance raised in the open is finished in the open, and ceremonies or civic announcements unfold before a watching crowd rather than behind closed doors.",
-        "hiddenInfo": "Both family districts feed directly into the Emberward, and that convergence defines the pressure on its plazas. House Caldris arrives from the walls carrying repair counts and evacuation needs, while House Meravil arrives from the record halls with casualty lists and ration forecasts, and the surrender argument gets aired on the very stones where Volen banners hang. Off-world delegations are received here under close watch; Ignivex remains connected without being widely open, and every visiting party is carefully read for Dravon leanings before reaching the Delegation Rooms. Along the district's residential edge, The Family Houses are ordinary civic housing attributed to no House—the private Volen family seat lies entirely outside the public district, and people who come looking for it in the Emberward do not find it. Meanwhile, a challenge brought to the Challenge Ground is genuinely public, and refusing it in front of the watching plaza costs far more than losing it.",
-        "x": -168,
-        "y": 85,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b00b6fcb-5443-4f0e-b54e-986f18a588a0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Civic Halls": true,
-          "The Ember Plaza": true,
-          "The Fire Sculpture Walk": true,
-          "The Thermal Fountains": true,
-          "The Family Houses": true,
-          "The Banner Stair": true,
-          "The Announcement Step": true,
-          "The Challenge Ground": true,
-          "The Delegation Rooms": true,
-          "The Arrival Steps": true
-        }
+        "entryAreaId": "The Civic Halls",
+        "parentRegion": "QhIjIZm1"
       },
       "Order": {
         "order": 18
+      },
+      "Transform": {
+        "position": {
+          "x": -168,
+          "y": 85
+        }
+      },
+      "Name": {
+        "name": "The Emberward"
+      },
+      "Description": {
+        "text": "The Emberward is Ignivex's central civic district and the city's public political floor, where government halls open directly onto heat-lit plazas, thermal fountains, fire sculptures, and Volen banners standing in the open. Citizens from every district come here to gather, argue, celebrate, and settle public matters where everyone can watch. Worked in basalt-black stone with copper-bronze fittings, the district is built wide rather than tall so that sound carries across the paving and nothing spoken in the middle of a plaza stays there. The heat is engineered and deliberate, drawn from the geothermal network that keeps Ignivex independent of Contair-managed supply; it rolls off the sculptures and fountain basins in steady waves that residents stop registering and outsiders never quite get used to. Civic business runs from early shift onward: officials cross between halls, families cut through on daily errands, visiting delegations walk under escort, and newcomers pause on the stairs as the scale and the heated air hit them at once. Because both family districts bring their business onto these same stones, a repair count and the surrender argument are regularly aired within earshot of each other. What the district refuses is privacy—a grievance raised in the open is finished in the open, and ceremonies or civic announcements unfold before a watching crowd rather than behind closed doors."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Both family districts feed directly into the Emberward, and that convergence defines the pressure on its plazas. House Caldris arrives from the walls carrying repair counts and evacuation needs, while House Meravil arrives from the record halls with casualty lists and ration forecasts, and the surrender argument gets aired on the very stones where Volen banners hang. Off-world delegations are received here under close watch; Ignivex remains connected without being widely open, and every visiting party is carefully read for Dravon leanings before reaching the Delegation Rooms. Along the district's residential edge, The Family Houses are ordinary civic housing attributed to no House—the private Volen family seat lies entirely outside the public district, and people who come looking for it in the Emberward do not find it. Meanwhile, a challenge brought to the Challenge Ground is genuinely public, and refusing it in front of the watching plaza costs far more than losing it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b00b6fcb-5443-4f0e-b54e-986f18a588a0.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

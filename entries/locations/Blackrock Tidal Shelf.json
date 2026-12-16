@@ -3,37 +3,49 @@
     "id": "Blackrock Tidal Shelf",
     "components": {
       "Location": {
-        "name": "Blackrock Tidal Shelf",
-        "region": "Tilted Slab Coast",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 5,
-        "x": 0,
-        "y": 0,
-        "basicInfo": "A broad tidal shelf of dark, tilted rock slabs emerges at low water along the coast, colonized by Tideclaw populations and scavenging shore fauna. Rock pools across the stone trap marine life between tides, holding pockets of water until the sea returns. Behind the shelf, a sheer, wind-blasted cliff rises, its upper faces occupied by nesting Eavesdart colonies.",
-        "hiddenInfo": "Tideclaw colonies defend their feeding pools aggressively — groups of three or more coordinate to drive competitors away from the pools. Overhead, Eavesdarts nest in the cliff face and launch down to dive-mob anything that approaches their ledges. Tidal timing is critical here: the shelf floods fast on the incoming tide, and as the water rises, the retreat route to higher ground narrows to a single scramble path.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f5790ea1-0b76-4716-8f37-21c114f688da.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Tideclaw Pool Flats": true,
-          "Cliff Base Scramble": true,
-          "Eavesdart Cliff Face": true,
-          "Exposed Slab Ridge": true
-        }
+        "entryAreaId": "Tideclaw Pool Flats",
+        "parentRegion": "Tilted Slab Coast"
       },
       "Order": {
         "order": 131
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Blackrock Tidal Shelf"
+      },
+      "Description": {
+        "text": "A broad tidal shelf of dark, tilted rock slabs emerges at low water along the coast, colonized by Tideclaw populations and scavenging shore fauna. Rock pools across the stone trap marine life between tides, holding pockets of water until the sea returns. Behind the shelf, a sheer, wind-blasted cliff rises, its upper faces occupied by nesting Eavesdart colonies."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Tideclaw colonies defend their feeding pools aggressively — groups of three or more coordinate to drive competitors away from the pools. Overhead, Eavesdarts nest in the cliff face and launch down to dive-mob anything that approaches their ledges. Tidal timing is critical here: the shelf floods fast on the incoming tide, and as the water rises, the retreat route to higher ground narrows to a single scramble path."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f5790ea1-0b76-4716-8f37-21c114f688da.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,38 +3,51 @@
     "id": "The Dust Flat",
     "components": {
       "Region": {
-        "x": 19,
-        "y": -13,
-        "name": "The Dust Flat",
-        "basicInfo": "[Transit · High] Grit and stone dust cover the worked surface through this stretch, so the route shows mainly as a flatness rather than as a made edge. Loose material builds along the shoulders and slides under a foot placed without care. Where the grit has thinned, worked stone shows beneath it in patches of a colder grey than the country around. The light is hard and the rock beside the line is warm to the hand. That flatness runs true enough to follow at speed, and its compacted core is firmer than anything either side of it. Ashen Coast lies east beyond the rock.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 19,
+          "y": -13
+        }
+      },
+      "Order": {
+        "order": 208
+      },
+      "Name": {
+        "name": "The Dust Flat"
+      },
+      "Description": {
+        "text": "[Transit · High] Grit and stone dust cover the worked surface through this stretch, so the route shows mainly as a flatness rather than as a made edge. Loose material builds along the shoulders and slides under a foot placed without care. Where the grit has thinned, worked stone shows beneath it in patches of a colder grey than the country around. The light is hard and the rock beside the line is warm to the hand. That flatness runs true enough to follow at speed, and its compacted core is firmer than anything either side of it. Ashen Coast lies east beyond the rock."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The worked line through The Dust Flat belongs to the North Route toward Dustfall: made, patched, unmaintained. Cover shelters danger as readily as travellers, and an ambush needs story evidence, not assumption."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
             },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bc8dbc04-3ace-43f7-81d4-722818df55d3.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 10,
-          "max": 35
-        },
-        "factions": [
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bc8dbc04-3ace-43f7-81d4-722818df55d3.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 35
+      },
+      "FactionPresence": {
+        "factionIds": [
           "The Bent Halo",
           "The Unbroken Accord",
           "The Claimants",
           "The Last Line Company"
-        ],
-        "hiddenInfo": "The worked line through The Dust Flat belongs to the North Route toward Dustfall: made, patched, unmaintained. Cover shelters danger as readily as travellers, and an ambush needs story evidence, not assumption.",
-        "initialKnown": false
-      },
-      "Order": {
-        "order": 208
+        ]
       }
     }
   }

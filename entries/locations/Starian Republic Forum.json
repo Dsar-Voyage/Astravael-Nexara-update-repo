@@ -3,49 +3,49 @@
     "id": "Starian Republic Forum",
     "components": {
       "Location": {
-        "name": "Starian Republic Forum",
-        "region": "Forum Heights",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "While the Republic Council meets inside the Citadel, the Starian Republic Forum serves as the larger public political complex where representatives explain, defend, and negotiate those decisions in front of everyone. Formal, loud, visible, and genuinely pluralistic, the complex stays crowded with delegates, press, minor-house observers, district representatives, and protesters who all hold legal standing to be on the premises. Ordinary citizens can walk in, read the official record, and watch their representative endure a bad afternoon. Architecturally, the complex joins a run of halls from different ages into a single building; a visitor crosses from heavy old civic stone into a trade-era colonnade and then into plain Republic fitting without ever leaving the public route. Star-metal bracing shows through where later facing was cut back, old conduit channels carry the current lighting runs, and the colors change hall by hall because nothing here was built to one scheme. Corelight reaches the public galleries through upper glass and shifts with city routing, brightening as the work period opens and thinning through maintenance—a shift that tells the staff when a long session has run past its hour. Entry to the public areas costs nothing, yet legal standing, filing fees, advocates, travel, and time away from paid work all cost a great deal, making the divide between the houses that can absorb those expenses and the people who cannot visible in every queue.",
-        "hiddenInfo": "The Forum is where the Republic's failures surface first. Dravon's delegation runs a sustained legal campaign against Castro legitimacy from its public-facing office, arguing civic failures rather than making accusations it cannot document, and each genuine service collapse strengthens it. Minor houses use the Observer Gallery and Petition Season Pavilion to force procedural recognition that the major seats keep deferring, and the pressure is building rather than easing. The Representative Dining Court produces more binding agreements than the Speaking Floor, which is why press coordinators watch its entrances. In the Intercity Emergency Coordination Room an aid request from another city quickly reveals which houses will help and which expect concessions first, and those ledgers are remembered long after the emergency ends. Leaks are common here and rarely accidental: a decision made privately in the Citadel is often reframed on the Press Court floor before its authors have agreed how to describe it.",
-        "x": 150,
-        "y": 152,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aa7777dd-c4f6-4054-8106-d41fe3f2f701.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Public Assembly Hall": true,
-          "Representative Speaking Floor": true,
-          "Republic Press Court": true,
-          "Civic Hearing Rooms": true,
-          "Major-House Delegation Offices": true,
-          "Minor-House Observer Gallery": true,
-          "District Delegate Chamber": true,
-          "Public Records Hall": true,
-          "Protest Plaza": true,
-          "Representative Dining Court": true,
-          "Emergency Public Briefing Hall": true,
-          "Petition Season Pavilion": true,
-          "External Relations Hall": true,
-          "Shared Declaration Chamber": true,
-          "Forum Emergency Coordination Room": true,
-          "Treaty and Contact Archive": true
-        }
+        "entryAreaId": "Public Assembly Hall",
+        "parentRegion": "Forum Heights"
       },
       "Order": {
         "order": 51
+      },
+      "Transform": {
+        "position": {
+          "x": 150,
+          "y": 152
+        }
+      },
+      "Name": {
+        "name": "Starian Republic Forum"
+      },
+      "Description": {
+        "text": "While the Republic Council meets inside the Citadel, the Starian Republic Forum serves as the larger public political complex where representatives explain, defend, and negotiate those decisions in front of everyone. Formal, loud, visible, and genuinely pluralistic, the complex stays crowded with delegates, press, minor-house observers, district representatives, and protesters who all hold legal standing to be on the premises. Ordinary citizens can walk in, read the official record, and watch their representative endure a bad afternoon. Architecturally, the complex joins a run of halls from different ages into a single building; a visitor crosses from heavy old civic stone into a trade-era colonnade and then into plain Republic fitting without ever leaving the public route. Star-metal bracing shows through where later facing was cut back, old conduit channels carry the current lighting runs, and the colors change hall by hall because nothing here was built to one scheme. Corelight reaches the public galleries through upper glass and shifts with city routing, brightening as the work period opens and thinning through maintenance—a shift that tells the staff when a long session has run past its hour. Entry to the public areas costs nothing, yet legal standing, filing fees, advocates, travel, and time away from paid work all cost a great deal, making the divide between the houses that can absorb those expenses and the people who cannot visible in every queue."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Forum is where the Republic's failures surface first. Dravon's delegation runs a sustained legal campaign against Castro legitimacy from its public-facing office, arguing civic failures rather than making accusations it cannot document, and each genuine service collapse strengthens it. Minor houses use the Observer Gallery and Petition Season Pavilion to force procedural recognition that the major seats keep deferring, and the pressure is building rather than easing. The Representative Dining Court produces more binding agreements than the Speaking Floor, which is why press coordinators watch its entrances. In the Intercity Emergency Coordination Room an aid request from another city quickly reveals which houses will help and which expect concessions first, and those ledgers are remembered long after the emergency ends. Leaks are common here and rarely accidental: a decision made privately in the Citadel is often reframed on the Press Court floor before its authors have agreed how to describe it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aa7777dd-c4f6-4054-8106-d41fe3f2f701.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

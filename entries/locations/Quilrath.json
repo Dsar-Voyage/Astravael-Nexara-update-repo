@@ -3,41 +3,49 @@
     "id": "Quilrath",
     "components": {
       "Location": {
-        "name": "Quilrath",
-        "region": "The Black Star Rise",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The polished inner city of the Dravon empire: black star-glass towers, red command-light grids and gold status inlays along elevated avenues. The avenues run above sealed transit corridors and open into angular civic plazas, and every surface is kept clean enough to show a fingerprint. Surveillance pylons, automated checkpoint bridges and silent patrol drones sort everyone who moves here by rank, family and loyalty standing. The sorting is quiet. A gate reads a citizen and opens, or reads a citizen and does not, and the queue behind has learned not to comment either way. Projection banners of approved Dravon history hang over the main routes, and the ordinary sound of the place is engineered: dampened corridors, measured footsteps, announcements that arrive at one fixed volume and stop when they are finished. Officers, couriers, clerks and approved households cross it on errands with a recorded start and a recorded end. Comfort is real in the Inner Circle, and it is issued rather than owned. Rank-gated residences, reserved tables, unhurried service and warm interiors all exist here, and every one of them rests on a standing that can be reviewed. Visitors are processed before they see any of it and escorted if they cannot move alone. Damage is repaired fast: a scuffed inlay is replaced before most residents notice it was scuffed.",
-        "hiddenInfo": "The Inner Circle is beautiful because the suffering has been pushed outward. Movement runs on Access Levels 0 through 9, and access functions as a social weapon as much as a technical one: it can be quietly lowered after a relative's bad audit, temporarily raised to bait someone into a room, or revoked mid-errand so a citizen discovers their new standing at a rank gate in front of witnesses. The Red Ledger Intake Office is where that machinery first shows a seam. Citizens arrive with travel-status problems, summons, and record corrections, and a few of them are actually holding the edge of the disappearing-records scandal that runs to Red Ledger Prime in the Nivarek Compound. Names are going missing from the system entirely, and nobody waiting in the intake queue is told that. The Victory Walk's edited conquest reliefs contradict the historical chronicle Maelra Dravon is supposed to be curating, and the vandalism that occasionally appears there is not random. Helvyra is absent from every route board: the Dravon Disconnection is absolute, and the city's one gate reaches Relstaris only.",
-        "x": -110,
-        "y": -60,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb61e521-0f4d-4fb0-b2d8-00590f79735a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Command Spine": true,
-          "The Inner Compliance Gate": true,
-          "The Rank Gates": true,
-          "The High Civic Rings": true,
-          "The Victory Walk": true,
-          "The Civic Watch Plazas": true,
-          "Red Ledger Intake Office": true,
-          "The Gilt Setting": true
-        }
+        "entryAreaId": "The Command Spine",
+        "parentRegion": "The Black Star Rise"
       },
       "Order": {
         "order": 39
+      },
+      "Transform": {
+        "position": {
+          "x": -110,
+          "y": -60
+        }
+      },
+      "Name": {
+        "name": "Quilrath"
+      },
+      "Description": {
+        "text": "The polished inner city of the Dravon empire: black star-glass towers, red command-light grids and gold status inlays along elevated avenues. The avenues run above sealed transit corridors and open into angular civic plazas, and every surface is kept clean enough to show a fingerprint. Surveillance pylons, automated checkpoint bridges and silent patrol drones sort everyone who moves here by rank, family and loyalty standing. The sorting is quiet. A gate reads a citizen and opens, or reads a citizen and does not, and the queue behind has learned not to comment either way. Projection banners of approved Dravon history hang over the main routes, and the ordinary sound of the place is engineered: dampened corridors, measured footsteps, announcements that arrive at one fixed volume and stop when they are finished. Officers, couriers, clerks and approved households cross it on errands with a recorded start and a recorded end. Comfort is real in the Inner Circle, and it is issued rather than owned. Rank-gated residences, reserved tables, unhurried service and warm interiors all exist here, and every one of them rests on a standing that can be reviewed. Visitors are processed before they see any of it and escorted if they cannot move alone. Damage is repaired fast: a scuffed inlay is replaced before most residents notice it was scuffed."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Inner Circle is beautiful because the suffering has been pushed outward. Movement runs on Access Levels 0 through 9, and access functions as a social weapon as much as a technical one: it can be quietly lowered after a relative's bad audit, temporarily raised to bait someone into a room, or revoked mid-errand so a citizen discovers their new standing at a rank gate in front of witnesses. The Red Ledger Intake Office is where that machinery first shows a seam. Citizens arrive with travel-status problems, summons, and record corrections, and a few of them are actually holding the edge of the disappearing-records scandal that runs to Red Ledger Prime in the Nivarek Compound. Names are going missing from the system entirely, and nobody waiting in the intake queue is told that. The Victory Walk's edited conquest reliefs contradict the historical chronicle Maelra Dravon is supposed to be curating, and the vandalism that occasionally appears there is not random. Helvyra is absent from every route board: the Dravon Disconnection is absolute, and the city's one gate reaches Relstaris only."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb61e521-0f4d-4fb0-b2d8-00590f79735a.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

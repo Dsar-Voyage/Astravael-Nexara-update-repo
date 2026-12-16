@@ -3,49 +3,49 @@
     "id": "Relstaris Grand Market",
     "components": {
       "Location": {
-        "name": "Relstaris Grand Market",
-        "region": "The Grand Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "This is the broadest legal consumer market on Nexara, where almost anything legally available anywhere on the planet can be found through an official seller, specialist importer, family stall, or house gallery. Minor houses and independent makers use it to build influence without holding any political power at all. It is dense, colorful, competitive, and socially layered from the salvage courts to the luxury galleries. The Market is a roofed and half-roofed sprawl of stone arcades, star-glass galleries, and open courts laid over a much older star-metal frame, with Corsair balconies overhanging lanes that were cut long after they were built and old conduits reused to carry lane lighting and cold storage. No two lanes share a palette: each has been painted, hung, and re-signed by the sellers who hold it, and the contrast between a salvage court and a luxury gallery is the first thing a visitor reads. Corelight crosses the open courts and sets the trading day, the food halls busiest before it reaches full daytime intensity and the galleries filling as it drops. Leases, pitch fees, verification charges, and mediation costs are all real, and every rung of the Market is contested by somebody already standing on the one below.",
-        "hiddenInfo": "The Market is one of the few ladders in Relstaris that does not require a house behind you, which makes every rung contested. A minor-house product has become famous fast enough that larger sellers are trying to buy, copy or discredit it, and the Rising Name Promenade slot it holds expires soon. Counterfeit Contair-standard equipment is circulating through legal sellers who believe their paperwork is genuine, and the Vexorath Verification Desk has started rejecting whole consignments. A recent business collapse has turned into a property war over the lease, fought through the Mediation Court and the Failure Auction Floor at once. Dustfall salvage brought in stolen cargo that the Waypoint has been quietly looking for, and the seller cannot explain the chain of ownership. A public boycott is building against one gallery over a cultural claim it made about a regional product, and underworld goods are entering the Market through at least one seller who thinks they are simply getting a very good price.",
-        "x": -227,
-        "y": -205,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c4fda394-5768-42b9-9d5f-e8216c4e8d0b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Hundred-House Market": true,
-          "Luxury Trade Gallery": true,
-          "Independent Artisan Rows": true,
-          "Regional Food Exchange": true,
-          "Training Goods Hall": true,
-          "Dustfall Salvage Court": true,
-          "Ignivex Materials Lane": true,
-          "Korrvane Competition Market": true,
-          "Solvraxis Cultural Exhibition": true,
-          "Quilrath Equipment Row": true,
-          "Vexorath Verification Desk": true,
-          "Helvyra Trade Arcade": true,
-          "Public Contract Hall": true,
-          "Market Mediation Court": true,
-          "Failure Auction Floor": true,
-          "Rising Name Promenade": true
-        }
+        "entryAreaId": "Hundred-House Market",
+        "parentRegion": "The Grand Approach"
       },
       "Order": {
         "order": 70
+      },
+      "Transform": {
+        "position": {
+          "x": -227,
+          "y": -205
+        }
+      },
+      "Name": {
+        "name": "Relstaris Grand Market"
+      },
+      "Description": {
+        "text": "This is the broadest legal consumer market on Nexara, where almost anything legally available anywhere on the planet can be found through an official seller, specialist importer, family stall, or house gallery. Minor houses and independent makers use it to build influence without holding any political power at all. It is dense, colorful, competitive, and socially layered from the salvage courts to the luxury galleries. The Market is a roofed and half-roofed sprawl of stone arcades, star-glass galleries, and open courts laid over a much older star-metal frame, with Corsair balconies overhanging lanes that were cut long after they were built and old conduits reused to carry lane lighting and cold storage. No two lanes share a palette: each has been painted, hung, and re-signed by the sellers who hold it, and the contrast between a salvage court and a luxury gallery is the first thing a visitor reads. Corelight crosses the open courts and sets the trading day, the food halls busiest before it reaches full daytime intensity and the galleries filling as it drops. Leases, pitch fees, verification charges, and mediation costs are all real, and every rung of the Market is contested by somebody already standing on the one below."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Market is one of the few ladders in Relstaris that does not require a house behind you, which makes every rung contested. A minor-house product has become famous fast enough that larger sellers are trying to buy, copy or discredit it, and the Rising Name Promenade slot it holds expires soon. Counterfeit Contair-standard equipment is circulating through legal sellers who believe their paperwork is genuine, and the Vexorath Verification Desk has started rejecting whole consignments. A recent business collapse has turned into a property war over the lease, fought through the Mediation Court and the Failure Auction Floor at once. Dustfall salvage brought in stolen cargo that the Waypoint has been quietly looking for, and the seller cannot explain the chain of ownership. A public boycott is building against one gallery over a cultural claim it made about a regional product, and underworld goods are entering the Market through at least one seller who thinks they are simply getting a very good price."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c4fda394-5768-42b9-9d5f-e8216c4e8d0b.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

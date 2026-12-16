@@ -3,42 +3,49 @@
     "id": "The Festival Kiln",
     "components": {
       "Location": {
-        "name": "The Festival Kiln",
-        "region": "Kiln Slope",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Festival Kiln is Ignivex's public celebration space: a massive civic ground engineered to handle controlled flame at scale. Festivals, flame dances, cooking competitions, firework displays, oath ceremonies, and endurance games all take place here, drawing citizens from across the city. Built in heavy, plain dark stone and copper-bronze, the single civic ground holds a vast central floor ringed by access ramps and stepped spectator terraces with heat shielding built directly into the seating. Worked channels feed the flame dance ring, elevated stands sit ready for the firework crews, and a sunken hollow at the edge holds memorial burns apart from everything else. The ground underfoot stays warm long after an event has ended. Between gatherings, the space is swept, inspected, and left largely empty. When an event arrives, however, it fills from every district at once: families claim terrace positions early, cooks set up along their working lines, oath-takers wait with their witnesses, and mourners gather at the hollow. The constant friction of the venue is the crowd and the calendar, and the very same ground also holds the memorial burns for Ignivex's dead.",
-        "hiddenInfo": "That double use is the Kiln's character rather than a contradiction — the city celebrates and grieves in one place, sometimes within the same week, and the transition between the two is handled by people who do it often. Emberwake is a citywide remembrance event, not a Kiln monopoly: controlled flames are lit across Ignivex for the dead, lost family, old battles, failed apprentices and past disasters, and the Emberwake Lighting Ground is only this district's part in it. The Cinder Run is likewise not owned here. It is an uncoursed route through heat-heavy districts, vent paths, forge roads, firebreak routes and public stairs, with no fixed start, finish, order or district sequence — the Endurance Ground serves the Kiln's endurance events generally and is not the Run's starting line, whatever competitors claim. Under standing Dravon pressure, a full Kiln is both a morale instrument and a very large gathering of civilians in one place, and both facts are understood.",
-        "x": 73,
-        "y": -153,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8cf23034-d948-4ec4-8212-3bcabd17407a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Kiln Floor": true,
-          "The Flame Dance Ring": true,
-          "The Great Heat Table Grounds": true,
-          "The Firework Stands": true,
-          "The Oath Platform": true,
-          "The Endurance Ground": true,
-          "The Memorial Burn Hollow": true,
-          "The Emberwake Lighting Ground": true,
-          "The Spectator Terraces": true
-        }
+        "entryAreaId": "The Kiln Floor",
+        "parentRegion": "Kiln Slope"
       },
       "Order": {
         "order": 125
+      },
+      "Transform": {
+        "position": {
+          "x": 73,
+          "y": -153
+        }
+      },
+      "Name": {
+        "name": "The Festival Kiln"
+      },
+      "Description": {
+        "text": "The Festival Kiln is Ignivex's public celebration space: a massive civic ground engineered to handle controlled flame at scale. Festivals, flame dances, cooking competitions, firework displays, oath ceremonies, and endurance games all take place here, drawing citizens from across the city. Built in heavy, plain dark stone and copper-bronze, the single civic ground holds a vast central floor ringed by access ramps and stepped spectator terraces with heat shielding built directly into the seating. Worked channels feed the flame dance ring, elevated stands sit ready for the firework crews, and a sunken hollow at the edge holds memorial burns apart from everything else. The ground underfoot stays warm long after an event has ended. Between gatherings, the space is swept, inspected, and left largely empty. When an event arrives, however, it fills from every district at once: families claim terrace positions early, cooks set up along their working lines, oath-takers wait with their witnesses, and mourners gather at the hollow. The constant friction of the venue is the crowd and the calendar, and the very same ground also holds the memorial burns for Ignivex's dead."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "That double use is the Kiln's character rather than a contradiction — the city celebrates and grieves in one place, sometimes within the same week, and the transition between the two is handled by people who do it often. Emberwake is a citywide remembrance event, not a Kiln monopoly: controlled flames are lit across Ignivex for the dead, lost family, old battles, failed apprentices and past disasters, and the Emberwake Lighting Ground is only this district's part in it. The Cinder Run is likewise not owned here. It is an uncoursed route through heat-heavy districts, vent paths, forge roads, firebreak routes and public stairs, with no fixed start, finish, order or district sequence — the Endurance Ground serves the Kiln's endurance events generally and is not the Run's starting line, whatever competitors claim. Under standing Dravon pressure, a full Kiln is both a morale instrument and a very large gathering of civilians in one place, and both facts are understood."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8cf23034-d948-4ec4-8212-3bcabd17407a.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

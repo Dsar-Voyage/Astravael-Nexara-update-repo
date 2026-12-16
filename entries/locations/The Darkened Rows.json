@@ -3,38 +3,49 @@
     "id": "The Darkened Rows",
     "components": {
       "Location": {
-        "name": "The Darkened Rows",
-        "region": "fZwFk8Ug",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "x": 14,
-        "y": -7,
-        "basicInfo": "Quilrath's outer housing belt where the red command-lighting has failed in the middle stretches and nobody has come to fix it. Prefab rows run in long unbroken lines, their panels of several different ages and none of them matched. External stairs are bolted on. People here live under Dravon's rules without Dravon's investment — rent collected, curfew enforced, maintenance deferred. The rows house shift workers, low-standing families, relocated populations and anyone whose Standing Grade keeps them out of the Gray Rings but off the open streets.",
-        "hiddenInfo": "The lighting failure is not neglect — it is policy. Nivarek records show the maintenance budget was reallocated to surveillance upgrades in the inner city three seasons ago, and the work order was closed as 'deferred pending review'. Residents have rigged their own lights from salvaged parts, which is technically an unauthorized modification. A Kathvar-linked black-market electrician runs a repair service from Row 14 that Dravon patrols know about and have not shut down because the alternative is total darkness in three blocks.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e6440c2e-31ad-44d1-a509-a558a3d27852.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Row 7 Walk": true,
-          "Stairwell Landing 4": true,
-          "Row End Market": true,
-          "The Unlit Stretch": true,
-          "Upper Corridor": true
-        }
+        "entryAreaId": "Row 7 Walk",
+        "parentRegion": "fZwFk8Ug"
       },
       "Order": {
         "order": 155
+      },
+      "Transform": {
+        "position": {
+          "x": 14,
+          "y": -7
+        }
+      },
+      "Name": {
+        "name": "The Darkened Rows"
+      },
+      "Description": {
+        "text": "Quilrath's outer housing belt where the red command-lighting has failed in the middle stretches and nobody has come to fix it. Prefab rows run in long unbroken lines, their panels of several different ages and none of them matched. External stairs are bolted on. People here live under Dravon's rules without Dravon's investment — rent collected, curfew enforced, maintenance deferred. The rows house shift workers, low-standing families, relocated populations and anyone whose Standing Grade keeps them out of the Gray Rings but off the open streets."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The lighting failure is not neglect — it is policy. Nivarek records show the maintenance budget was reallocated to surveillance upgrades in the inner city three seasons ago, and the work order was closed as 'deferred pending review'. Residents have rigged their own lights from salvaged parts, which is technically an unauthorized modification. A Kathvar-linked black-market electrician runs a repair service from Row 14 that Dravon patrols know about and have not shut down because the alternative is total darkness in three blocks."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e6440c2e-31ad-44d1-a509-a558a3d27852.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

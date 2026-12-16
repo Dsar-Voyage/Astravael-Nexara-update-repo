@@ -3,33 +3,43 @@
     "id": "The Darkfall",
     "components": {
       "Region": {
-        "x": 4,
-        "y": -11,
-        "name": "The Darkfall",
-        "basicInfo": "[Transit · Low] The densest cover in this part of the forest stands here, canopy closed over broken rock and deep leaf litter, with almost nothing cleared. Water shows at the edge of the frame and small streams run down toward it over stepped ground. Undergrowth is thick enough that the few foot tracks are the only practical lines through. Glowing growth covers the fallen timber in sheets and gives the interior a steady pale light once the canopy has shut out the sky. Streams here run in stepped beds over rock and drop between one level and the next, so the sound of water carries through the interior. The leaf litter is deep enough to take a boot to the ankle in places.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b0f74a7-ff20-490d-beac-01ee0158a3ef.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Cover at The Darkfall is total below the canopy and useless above it. A lost traveller here is found by the streams, which all run somewhere.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 4,
+          "y": -11
+        }
       },
       "Order": {
         "order": 164
+      },
+      "Name": {
+        "name": "The Darkfall"
+      },
+      "Description": {
+        "text": "[Transit · Low] The densest cover in this part of the forest stands here, canopy closed over broken rock and deep leaf litter, with almost nothing cleared. Water shows at the edge of the frame and small streams run down toward it over stepped ground. Undergrowth is thick enough that the few foot tracks are the only practical lines through. Glowing growth covers the fallen timber in sheets and gives the interior a steady pale light once the canopy has shut out the sky. Streams here run in stepped beds over rock and drop between one level and the next, so the sound of water carries through the interior. The leaf litter is deep enough to take a boot to the ankle in places."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Cover at The Darkfall is total below the canopy and useless above it. A lost traveller here is found by the streams, which all run somewhere."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b0f74a7-ff20-490d-beac-01ee0158a3ef.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

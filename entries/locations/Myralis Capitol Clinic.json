@@ -3,50 +3,49 @@
     "id": "Myralis Capitol Clinic",
     "components": {
       "Location": {
-        "name": "Myralis Capitol Clinic",
-        "region": "Hundred Houses",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Myralis Capitol Clinic stands as the most respected neutral specialist medical institution in Relstaris, following the clinical standards of the Myralis Continuum in Vexorath while serving residents of every house, including Dravon. It covers trauma, recovery, prosthetics, neural medicine, clinical ethics, and Core-holder monitoring, drawing its authority from trust and consent rather than political alignment. Its halls remain calm, technically advanced, and deliberately unaffiliated, with no house symbol appearing anywhere inside. The building is finished in pale green and white star-glass, and the interior light is kept soft and even. Because the older structure it occupies was restored rather than replaced, ancient star-metal framing runs through wards fitted to current clinical specifications, and a decommissioned conduit run carries cabling along a corridor originally built for something else entirely. Rather than following the Corelight, the facility works to clinical time, staffed continuously through every shift and maintenance window, though the intake hall fills predictably as the city's working intensity ends. Care is charged, and financial arrangements for patients who cannot meet the cost are handled discreetly where the waiting queue cannot overhear. The corridors stay quiet, the floors are clean, and somebody is always waiting.",
-        "hiddenInfo": "The Clinic's neutrality remains under constant, polite pressure from outside interests. Houses attempt to shape diagnoses, sponsors and employers try to adjust health records, and the Medical Records Integrity Office spends most of its time refusing people who are certain of their own entitlement. Meanwhile, the Core Holder Health Suite monitors the current holder without holding any authority over the Core itself—a distinction that matters enormously whenever rumors about the holder's health begin circulating. Ethics cases are accumulating in the Synthetic and Biological Interface Review around prosthetics, dependency, and consent, while the Clinical Ethics Court hears disputes that the Academy would prefer stayed internal following an injury scandal in its training program. The Unlicensed Practice Liaison quietly guides underworld patients and practitioners toward safe care without automatic punishment, an approach that works in practice even though the Public Protection District has never formally endorsed it. Records held here could also prove that a public defeat involved sabotage.",
-        "x": 65,
-        "y": -8,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8162015f-a5a2-4db7-8548-6fe740441ffc.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Public Intake Hall": true,
-          "Cross-House Trauma Center": true,
-          "Core Holder Health Suite": true,
-          "Academy Recovery Wing": true,
-          "Prosthetics and Adaptation Institute": true,
-          "Continuum Transfer Liaison": true,
-          "Synthetic and Biological Interface Review": true,
-          "Clinical Ethics Court": true,
-          "Neutral Medical Arbitration Rooms": true,
-          "Public Recovery Gardens": true,
-          "Emergency Flight Intake": true,
-          "Low Relstaris Outreach Clinic": true,
-          "Confidential Care Floor": true,
-          "Medical Records Integrity Office": true,
-          "Disaster Treatment Hall": true,
-          "Unlicensed Practice Liaison": true,
-          "Family Waiting Commons": true
-        }
+        "entryAreaId": "Public Intake Hall",
+        "parentRegion": "Hundred Houses"
       },
       "Order": {
         "order": 87
+      },
+      "Transform": {
+        "position": {
+          "x": 65,
+          "y": -8
+        }
+      },
+      "Name": {
+        "name": "Myralis Capitol Clinic"
+      },
+      "Description": {
+        "text": "The Myralis Capitol Clinic stands as the most respected neutral specialist medical institution in Relstaris, following the clinical standards of the Myralis Continuum in Vexorath while serving residents of every house, including Dravon. It covers trauma, recovery, prosthetics, neural medicine, clinical ethics, and Core-holder monitoring, drawing its authority from trust and consent rather than political alignment. Its halls remain calm, technically advanced, and deliberately unaffiliated, with no house symbol appearing anywhere inside. The building is finished in pale green and white star-glass, and the interior light is kept soft and even. Because the older structure it occupies was restored rather than replaced, ancient star-metal framing runs through wards fitted to current clinical specifications, and a decommissioned conduit run carries cabling along a corridor originally built for something else entirely. Rather than following the Corelight, the facility works to clinical time, staffed continuously through every shift and maintenance window, though the intake hall fills predictably as the city's working intensity ends. Care is charged, and financial arrangements for patients who cannot meet the cost are handled discreetly where the waiting queue cannot overhear. The corridors stay quiet, the floors are clean, and somebody is always waiting."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Clinic's neutrality remains under constant, polite pressure from outside interests. Houses attempt to shape diagnoses, sponsors and employers try to adjust health records, and the Medical Records Integrity Office spends most of its time refusing people who are certain of their own entitlement. Meanwhile, the Core Holder Health Suite monitors the current holder without holding any authority over the Core itself—a distinction that matters enormously whenever rumors about the holder's health begin circulating. Ethics cases are accumulating in the Synthetic and Biological Interface Review around prosthetics, dependency, and consent, while the Clinical Ethics Court hears disputes that the Academy would prefer stayed internal following an injury scandal in its training program. The Unlicensed Practice Liaison quietly guides underworld patients and practitioners toward safe care without automatic punishment, an approach that works in practice even though the Public Protection District has never formally endorsed it. Records held here could also prove that a public defeat involved sabotage."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8162015f-a5a2-4db7-8548-6fe740441ffc.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

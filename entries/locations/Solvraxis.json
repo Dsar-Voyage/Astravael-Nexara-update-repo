@@ -3,42 +3,49 @@
     "id": "Solvraxis",
     "components": {
       "Location": {
-        "name": "Solvraxis",
-        "region": "Castro Heights",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Solvraxis is House Castro's city on Nexara: a haven of white stone, dark star-glass, silver-blue light, and violet accents, immaculately maintained and openly proud of its refinement. It is smaller than Relstaris and smaller than Helvyra, and it has never tried to rival either in sprawl—selective, polished, and carefully kept, with large open spaces where another city would have built. This main hub is the city's public face, an open run of walks, quiet courts, and public gardens around the core transit interchange, where nobody carries a weapon and nobody finds that absence strange. Pale stone surfaces lie level underfoot, lighting is soft rather than bright and rises from the architecture itself rather than from signage, and the aerial lanes above the walks stay clear enough that residents drop out of flight onto a court without anyone breaking stride. Most movement is personal flight, while the Public Transit Rings carry anyone who prefers the ground, and neither choice draws comment. An ordinary day here holds errands, meetings, students being collected, and long, unhurried conversations in places built to hold them. Everything is observed socially rather than officially: people notice one another, remember, and mention it later. It is a protected haven that expects to be treated as one—less a hard decree than a set of manners a newcomer picks up within a day of arriving.\n\nWork on offer here: Solvraxis — Counting on No One Armed (ask Neressa Valcoro).",
-        "hiddenInfo": "The hub's calm is genuine, but it is also an export. Solvraxis sells education, verification and trust to cities that cannot generate their own, and every polished walk is part of that argument. The most consequential room here is the smallest: The Veyth Notary, a thin-income premises belonging to a faded minor House with no district, no civic seat and no political weight beyond the authority of its seals. Its family archive is said to hold a contract a wealthy family would pay heavily to bury; which family, what it proves, how old it is and who else knows all remain unanswered, and the Veyths themselves are notaries rather than schemers. The hub keeps other loose ends in plain view. Nobody agrees what Corelight names. The Gravitic Gardens' gravitic character is never explained. Luminous Gatecourt's relationship to the Lunar Gate District is asserted by no one, despite the name. The Civic Peace Stations here are the city-core instance of a service that runs citywide, and how many others exist is not published. A visitor who mistakes the quiet for emptiness tends to discover that Solvraxis is socially observant long before it is forgiving.",
-        "x": 138,
-        "y": -153,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2178d8db-1ae5-4d60-9fa9-a7757db0f8a0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Luminous Gatecourt": true,
-          "City Core Walk": true,
-          "Starfall Promenade": true,
-          "Gravitic Gardens": true,
-          "Still Court": true,
-          "Corelight Walk": true,
-          "Public Transit Rings": true,
-          "Civic Peace Stations": true,
-          "The Veyth Notary": true
-        }
+        "entryAreaId": "Luminous Gatecourt",
+        "parentRegion": "Castro Heights"
       },
       "Order": {
         "order": 89
+      },
+      "Transform": {
+        "position": {
+          "x": 138,
+          "y": -153
+        }
+      },
+      "Name": {
+        "name": "Solvraxis"
+      },
+      "Description": {
+        "text": "Solvraxis is House Castro's city on Nexara: a haven of white stone, dark star-glass, silver-blue light, and violet accents, immaculately maintained and openly proud of its refinement. It is smaller than Relstaris and smaller than Helvyra, and it has never tried to rival either in sprawl—selective, polished, and carefully kept, with large open spaces where another city would have built. This main hub is the city's public face, an open run of walks, quiet courts, and public gardens around the core transit interchange, where nobody carries a weapon and nobody finds that absence strange. Pale stone surfaces lie level underfoot, lighting is soft rather than bright and rises from the architecture itself rather than from signage, and the aerial lanes above the walks stay clear enough that residents drop out of flight onto a court without anyone breaking stride. Most movement is personal flight, while the Public Transit Rings carry anyone who prefers the ground, and neither choice draws comment. An ordinary day here holds errands, meetings, students being collected, and long, unhurried conversations in places built to hold them. Everything is observed socially rather than officially: people notice one another, remember, and mention it later. It is a protected haven that expects to be treated as one—less a hard decree than a set of manners a newcomer picks up within a day of arriving.\n\nWork on offer here: Solvraxis — Counting on No One Armed (ask Neressa Valcoro)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The hub's calm is genuine, but it is also an export. Solvraxis sells education, verification and trust to cities that cannot generate their own, and every polished walk is part of that argument. The most consequential room here is the smallest: The Veyth Notary, a thin-income premises belonging to a faded minor House with no district, no civic seat and no political weight beyond the authority of its seals. Its family archive is said to hold a contract a wealthy family would pay heavily to bury; which family, what it proves, how old it is and who else knows all remain unanswered, and the Veyths themselves are notaries rather than schemers. The hub keeps other loose ends in plain view. Nobody agrees what Corelight names. The Gravitic Gardens' gravitic character is never explained. Luminous Gatecourt's relationship to the Lunar Gate District is asserted by no one, despite the name. The Civic Peace Stations here are the city-core instance of a service that runs citywide, and how many others exist is not published. A visitor who mistakes the quiet for emptiness tends to discover that Solvraxis is socially observant long before it is forgiving."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2178d8db-1ae5-4d60-9fa9-a7757db0f8a0.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

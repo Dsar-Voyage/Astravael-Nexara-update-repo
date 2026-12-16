@@ -3,36 +3,49 @@
     "id": "Jackal Salvage Blind",
     "components": {
       "Location": {
-        "name": "Jackal Salvage Blind",
-        "region": "Hummock Waste",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 18,
-        "y": -12,
-        "basicInfo": "An Iron Jackals outpost sits in the hummock waste between the corridor and the coast, where the Jackals intercept salvage convoys and strip Derelict Cargo Lifters that wander off the freight lanes. The hummocked black rock provides natural concealment, and the Jackals have improved that cover with camouflaged observation points and a processing yard tucked out of sight inside a shallow depression.",
-        "hiddenInfo": "Ralven Nox's second ledger records the salvage that passes through this blind — the material that was never purchased and never auctioned. The haul includes stripped drone cores, Dravon security components with their serial numbers filed off, and cargo that fell off a lifter that was helped to fall. The Jackals consider this blind their territory and will negotiate before fighting, but they will fight.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d0155140-95df-47b3-85c2-bfa441c599c7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Hummock Observation Point": true,
-          "Processing Depression": true,
-          "Lifter Intercept Lane": true
-        }
+        "entryAreaId": "Hummock Observation Point",
+        "parentRegion": "Hummock Waste"
       },
       "Order": {
         "order": 141
+      },
+      "Transform": {
+        "position": {
+          "x": 18,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "Jackal Salvage Blind"
+      },
+      "Description": {
+        "text": "An Iron Jackals outpost sits in the hummock waste between the corridor and the coast, where the Jackals intercept salvage convoys and strip Derelict Cargo Lifters that wander off the freight lanes. The hummocked black rock provides natural concealment, and the Jackals have improved that cover with camouflaged observation points and a processing yard tucked out of sight inside a shallow depression."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Ralven Nox's second ledger records the salvage that passes through this blind — the material that was never purchased and never auctioned. The haul includes stripped drone cores, Dravon security components with their serial numbers filed off, and cargo that fell off a lifter that was helped to fall. The Jackals consider this blind their territory and will negotiate before fighting, but they will fight."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d0155140-95df-47b3-85c2-bfa441c599c7.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

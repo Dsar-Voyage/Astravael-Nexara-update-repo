@@ -3,37 +3,49 @@
     "id": "The Southreach",
     "components": {
       "Location": {
-        "name": "The Southreach",
-        "region": "Southreach Edge",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Ring 5, the outermost southern approaches toward Dustfall, comprises patrol roads, checkpoint chains and the smuggler country where Dravon's writ frays. The built part of it is thin and functional - hard surfacing, barrier posts, checkpoint housings, monitoring masts standing alone on open ground - and between those points the country is broken, unimproved and difficult. Redline sweep formations work this ground against smuggling, refugee movement and Accord traffic, deploying under the same red command-lights the corps is named for and moving in formation rather than as individuals. Checkpoint documentation is handled by outer-ring civic staff; the authority behind it is not theirs. Traffic is sparse and consists mostly of the things the state has authorized, which means anything unscheduled is conspicuous. Away from the roads, the ground rewards knowledge of it and punishes the lack, and the practical reach of any patrol is a matter of hours and terrain rather than of policy. Further out, competing claims along the shared frontier route exceed what anyone can actually control, and skirmishing keeps regular patrol off it. The writ is real and it frays, and both facts are the place.\n\nWork on offer here: Quilrath — The Schedule That Changed (ask Cadi Selm); Corridor — Into the Outer Rings (ask Torbek Karn); Corridor — Past the Quiet Mile (ask Cadi Selm).",
-        "hiddenInfo": "Underneath the patrols run the escape lines south. The Quiet Mile is a stretch of the Southreach where the patrol schedule has been quietly purchasable for years, and the Archive's routes use it — a standing arrangement, not a guarantee, and a new officer or a trap would look identical until someone walked it. Cadi Selm guides families through carrying Archive copies as memorized fragments and has never seen Dustfall in daylight. Beyond the Quiet Mile lies the Accord's Dustfall-facing outpost, the settlement the mutual-aid lists actually run through; Dustfall itself is not Accord. Captain Avrenna Volsk sweeps this ground as a true believer with one crack in her certainty: a childhood friend who exists in no record and whom she remembers anyway. Competing Dravon and Ignivex claims on the shared frontier route exceed what either can actually control, and ongoing skirmishes keep regular patrol off it — without removing a single checkpoint here.",
-        "x": -95,
-        "y": -108,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cdb4f439-20d2-4626-a4bd-e9db6fe7c0f6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Patrol Roads": true,
-          "The Checkpoint Chains": true,
-          "Smuggler Country": true,
-          "The Quiet Mile": true
-        }
+        "entryAreaId": "The Patrol Roads",
+        "parentRegion": "Southreach Edge"
       },
       "Order": {
         "order": 46
+      },
+      "Transform": {
+        "position": {
+          "x": -95,
+          "y": -108
+        }
+      },
+      "Name": {
+        "name": "The Southreach"
+      },
+      "Description": {
+        "text": "Ring 5, the outermost southern approaches toward Dustfall, comprises patrol roads, checkpoint chains and the smuggler country where Dravon's writ frays. The built part of it is thin and functional - hard surfacing, barrier posts, checkpoint housings, monitoring masts standing alone on open ground - and between those points the country is broken, unimproved and difficult. Redline sweep formations work this ground against smuggling, refugee movement and Accord traffic, deploying under the same red command-lights the corps is named for and moving in formation rather than as individuals. Checkpoint documentation is handled by outer-ring civic staff; the authority behind it is not theirs. Traffic is sparse and consists mostly of the things the state has authorized, which means anything unscheduled is conspicuous. Away from the roads, the ground rewards knowledge of it and punishes the lack, and the practical reach of any patrol is a matter of hours and terrain rather than of policy. Further out, competing claims along the shared frontier route exceed what anyone can actually control, and skirmishing keeps regular patrol off it. The writ is real and it frays, and both facts are the place.\n\nWork on offer here: Quilrath — The Schedule That Changed (ask Cadi Selm); Corridor — Into the Outer Rings (ask Torbek Karn); Corridor — Past the Quiet Mile (ask Cadi Selm)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Underneath the patrols run the escape lines south. The Quiet Mile is a stretch of the Southreach where the patrol schedule has been quietly purchasable for years, and the Archive's routes use it — a standing arrangement, not a guarantee, and a new officer or a trap would look identical until someone walked it. Cadi Selm guides families through carrying Archive copies as memorized fragments and has never seen Dustfall in daylight. Beyond the Quiet Mile lies the Accord's Dustfall-facing outpost, the settlement the mutual-aid lists actually run through; Dustfall itself is not Accord. Captain Avrenna Volsk sweeps this ground as a true believer with one crack in her certainty: a childhood friend who exists in no record and whom she remembers anyway. Competing Dravon and Ignivex claims on the shared frontier route exceed what either can actually control, and ongoing skirmishes keep regular patrol off it — without removing a single checkpoint here."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cdb4f439-20d2-4626-a4bd-e9db6fe7c0f6.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

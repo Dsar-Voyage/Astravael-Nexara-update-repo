@@ -3,33 +3,43 @@
     "id": "Salt-Bitten Shore",
     "components": {
       "Region": {
-        "x": 9,
-        "y": -9,
-        "name": "Salt-Bitten Shore",
-        "basicInfo": "[Transit · Low] Low shore, more water than land, with a thin strip of rock and salt-bitten green holding the western edge against a swell that arrives steadily and without much force. Light comes off the surface hard through the middle of the day. A flier can put down on the strip, but it narrows and widens without warning and offers no cover once the wind rises. Behind the strip the ground rises into Luminous Forest, and the brighter water of Radiant Strait lies north and east of the swell running here. Close in, the sea passes over a pale bottom and reads green rather than blue for a short way out from the rock.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a40b711-c43e-41ef-b4a0-b10755f00a1b.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Fliers use Salt-Bitten Shore as a coast mark; walkers find the going slow and the shelter poor. The route inland is whatever the rock allows.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 9,
+          "y": -9
+        }
       },
       "Order": {
         "order": 129
+      },
+      "Name": {
+        "name": "Salt-Bitten Shore"
+      },
+      "Description": {
+        "text": "[Transit · Low] Low shore, more water than land, with a thin strip of rock and salt-bitten green holding the western edge against a swell that arrives steadily and without much force. Light comes off the surface hard through the middle of the day. A flier can put down on the strip, but it narrows and widens without warning and offers no cover once the wind rises. Behind the strip the ground rises into Luminous Forest, and the brighter water of Radiant Strait lies north and east of the swell running here. Close in, the sea passes over a pale bottom and reads green rather than blue for a short way out from the rock."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Fliers use Salt-Bitten Shore as a coast mark; walkers find the going slow and the shelter poor. The route inland is whatever the rock allows."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a40b711-c43e-41ef-b4a0-b10755f00a1b.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

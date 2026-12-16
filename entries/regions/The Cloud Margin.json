@@ -3,33 +3,43 @@
     "id": "The Cloud Margin",
     "components": {
       "Region": {
-        "x": 7,
-        "y": -12,
-        "name": "The Cloud Margin",
-        "basicInfo": "[Transit · Low] Cloud sits low over this cell more often than not, and the canopy beneath it is patchy, alternating with cleared ground and made surfaces. Roads run east and west between The Grand Approach and The Loose Floor, and the forest has been pushed back from them. Small streams drain toward the worked country west. Under the trees the glowing growth is ordinary rather than thick, enough to show the track edges and not much more. The Longreach lies west of this ground. Cloud sitting low keeps the light flat and the cleared surfaces dark, and it lifts off the canopy later than off the open ground.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2e5bcaf1-6749-4514-9988-b0423a2b6b1b.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing is built at The Cloud Margin; the forest here is a thing cities lean on rather than a place they own. A lost traveller here is found by the streams, which all run somewhere.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 7,
+          "y": -12
+        }
       },
       "Order": {
         "order": 182
+      },
+      "Name": {
+        "name": "The Cloud Margin"
+      },
+      "Description": {
+        "text": "[Transit · Low] Cloud sits low over this cell more often than not, and the canopy beneath it is patchy, alternating with cleared ground and made surfaces. Roads run east and west between The Grand Approach and The Loose Floor, and the forest has been pushed back from them. Small streams drain toward the worked country west. Under the trees the glowing growth is ordinary rather than thick, enough to show the track edges and not much more. The Longreach lies west of this ground. Cloud sitting low keeps the light flat and the cleared surfaces dark, and it lifts off the canopy later than off the open ground."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing is built at The Cloud Margin; the forest here is a thing cities lean on rather than a place they own. A lost traveller here is found by the streams, which all run somewhere."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2e5bcaf1-6749-4514-9988-b0423a2b6b1b.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

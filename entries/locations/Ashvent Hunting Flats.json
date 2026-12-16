@@ -3,37 +3,49 @@
     "id": "Ashvent Hunting Flats",
     "components": {
       "Location": {
-        "name": "Ashvent Hunting Flats",
-        "region": "Clinker Fields",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 6,
-        "x": 0,
-        "y": 0,
-        "basicInfo": "Active geothermal vents punctuate a stark stretch of volcanic clinker and hardened ash flows across the flats. Ventcrawlers colonize the warm fissures, while Glassmidge swarms pulse above the rising thermal updrafts. The ground is treacherous underfoot, with thin crusts stretched over hollow tubes and sudden temperature gradients.",
-        "hiddenInfo": "Ventcrawler colonies defend their vent clusters aggressively. Above the flats, the thermal updrafts attract Glassmidge swarms that can disorient travelers. Rare mineral deposits exposed by recent vent activity draw occasional prospectors out from Ignivex. Some of the fissures connect to deeper geothermal systems and release unpredictable steam bursts.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7e2b4f7c-27dc-4289-9413-15e1222f9ec9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Active Vent Cluster": true,
-          "Cooled Flow Corridor": true,
-          "Glassmidge Thermal": true,
-          "Crust Shelf Overlook": true
-        }
+        "entryAreaId": "Active Vent Cluster",
+        "parentRegion": "Clinker Fields"
       },
       "Order": {
         "order": 129
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Ashvent Hunting Flats"
+      },
+      "Description": {
+        "text": "Active geothermal vents punctuate a stark stretch of volcanic clinker and hardened ash flows across the flats. Ventcrawlers colonize the warm fissures, while Glassmidge swarms pulse above the rising thermal updrafts. The ground is treacherous underfoot, with thin crusts stretched over hollow tubes and sudden temperature gradients."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Ventcrawler colonies defend their vent clusters aggressively. Above the flats, the thermal updrafts attract Glassmidge swarms that can disorient travelers. Rare mineral deposits exposed by recent vent activity draw occasional prospectors out from Ignivex. Some of the fissures connect to deeper geothermal systems and release unpredictable steam bursts."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7e2b4f7c-27dc-4289-9413-15e1222f9ec9.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 6
       }
     }
   }

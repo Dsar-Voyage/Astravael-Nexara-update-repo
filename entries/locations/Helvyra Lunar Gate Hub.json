@@ -3,39 +3,49 @@
     "id": "Helvyra Lunar Gate Hub",
     "components": {
       "Location": {
-        "name": "Helvyra Lunar Gate Hub",
-        "region": "Skyhook Clearing",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Helvyra's Lunar Gate terminus occupies the highest ring above the terraces, open to the sky with gate frames set around its inner face and inspection lanes threaded between them. In a city otherwise proudly untidy, it is the cleanest and most formal space. The ring crowns the High Hooks, reached by flight or the terrace lifts, and the approach alone shows anyone arriving what kind of city this is. The entire stepped interchange drops away below while the skyhooks turn at eye level. Gates move travelers here rather than freight, and that division of labor is deliberate. Lunar Gates move people, Waypoints move the economy, and the Longreach moves the bulk, with all three systems interlocking without replacing one another. The Helvyra Gate Compact governs the hub. The hub master manages scheduling and compliance while Contair inspection teams operate on Compact authority. The friction between the two sides is permanent, polite, and load-bearing. Travelers, house representatives, students arriving for the schools or the Circle, and newcomers seeing Helvyra for the first time all come through this ring. Its destination list is exact and closed, and the Dustfall link relies on that settlement's old, patched gate, forcing the link's schedule to bend around its failures.",
-        "hiddenInfo": "Ondrel Vask's manifest archive is complete and has a gap in it: a traveler whose documentation passed every Compact check and whom nobody at either end of the link remembers. He has not reported it, because reporting it hands the matter to the Contair inspection post, and a recent Compact inspection turned up an irregularity that is Contair's own fault and that both sides need never said aloud. The politeness between hub staff and inspectors is real and load-bearing. The Dustfall link runs on that settlement's old, patched gate and is scheduled around its failures, so people get stranded here on the concourse with nowhere to be and a great deal of time to talk. The destination list is closed: Relstaris, Solvraxis, Korrvane, Vexorath, and Dustfall, never Quilrath, and no direct Ignivex link at all. Anything that arrives claiming another origin is a problem the hub is not equipped to admit exists.",
-        "x": -17,
-        "y": 103,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6aa718b5-6889-408e-86b0-63c60bb650cd.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Arrival Ring": true,
-          "Departure Concourse": true,
-          "Compact Inspection Lanes": true,
-          "Hub Scheduling Office": true,
-          "Contair Inspection Post": true,
-          "Traveller Orientation Deck": true
-        }
+        "entryAreaId": "Arrival Ring",
+        "parentRegion": "Skyhook Clearing"
       },
       "Order": {
         "order": 112
+      },
+      "Transform": {
+        "position": {
+          "x": -17,
+          "y": 103
+        }
+      },
+      "Name": {
+        "name": "Helvyra Lunar Gate Hub"
+      },
+      "Description": {
+        "text": "Helvyra's Lunar Gate terminus occupies the highest ring above the terraces, open to the sky with gate frames set around its inner face and inspection lanes threaded between them. In a city otherwise proudly untidy, it is the cleanest and most formal space. The ring crowns the High Hooks, reached by flight or the terrace lifts, and the approach alone shows anyone arriving what kind of city this is. The entire stepped interchange drops away below while the skyhooks turn at eye level. Gates move travelers here rather than freight, and that division of labor is deliberate. Lunar Gates move people, Waypoints move the economy, and the Longreach moves the bulk, with all three systems interlocking without replacing one another. The Helvyra Gate Compact governs the hub. The hub master manages scheduling and compliance while Contair inspection teams operate on Compact authority. The friction between the two sides is permanent, polite, and load-bearing. Travelers, house representatives, students arriving for the schools or the Circle, and newcomers seeing Helvyra for the first time all come through this ring. Its destination list is exact and closed, and the Dustfall link relies on that settlement's old, patched gate, forcing the link's schedule to bend around its failures."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Ondrel Vask's manifest archive is complete and has a gap in it: a traveler whose documentation passed every Compact check and whom nobody at either end of the link remembers. He has not reported it, because reporting it hands the matter to the Contair inspection post, and a recent Compact inspection turned up an irregularity that is Contair's own fault and that both sides need never said aloud. The politeness between hub staff and inspectors is real and load-bearing. The Dustfall link runs on that settlement's old, patched gate and is scheduled around its failures, so people get stranded here on the concourse with nowhere to be and a great deal of time to talk. The destination list is closed: Relstaris, Solvraxis, Korrvane, Vexorath, and Dustfall, never Quilrath, and no direct Ignivex link at all. Anything that arrives claiming another origin is a problem the hub is not equipped to admit exists."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6aa718b5-6889-408e-86b0-63c60bb650cd.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,38 +3,49 @@
     "id": "The Underbank",
     "components": {
       "Location": {
-        "name": "The Underbank",
-        "region": "The Cold Steps",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Water-level cheap rooms are cut back into the bank directly below Riverrow, damp in the high season and honest about it. This is the city's first rung, sitting at the waterline immediately beside the Barge Quays. That proximity is how most residents find work: a walk of minutes takes a tenant from a rented room to a berth where hands are needed. The rooms are low and cheap by the night or by the season, with stone that sweats when the river runs high and lamps that stay lit because the daylight down here is borrowed from somewhere else. New arrivals with nothing land here broke and work their way up one terrace at a time, living along the same corridors as seasonal labor between contracts, people between jobs, and the ones who have stayed here longer than they ever meant to. Everyone on the terraces above has either lived here once or sits just one bad season away from landing here. Room keepers run their own houses while the Bank Wardens hold the water edge, and no house claims the district at all. A keeper's ledger records who made it up the terraces and who simply stopped appearing, serving as the only continuous account anyone keeps of the city's arrivals.",
-        "hiddenInfo": "Tam Vessic keeps a ledger tracking who made it up the terraces and who simply stopped appearing, and three recent tenants sit in the second column: gone within a month, their rent paid in advance and their rooms left untouched. Paid-forward rent means whoever arranged it expected them not to need the rooms at all, which is a very different matter from tenants who simply ran. Because Vessic rents to arrivals whom other keepers turn away, his rooms are also where people come when they need not to be looked for, and the Shared Wash House circulates that kind of news long before any ledger records it. Nearby, the Day-Work Board feeds casual labor straight to the Barge Quays and out to the Hauler Yards, making it the fastest way in the city to disappear into legitimate work under no particular name. Pell Odran also lodges here when the belt is out of season. No house claims the Underbank, and the Bank Wardens only hold the water edge, meaning what happens inside the rooms falls under nobody's jurisdiction at all.",
-        "x": 25,
-        "y": -100,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/62b2d889-f076-4818-950e-28dc058e67f3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Rented Rooms": true,
-          "The Keeper's Desk": true,
-          "Waterline Walk": true,
-          "Day-Work Board": true,
-          "Shared Wash House": true
-        }
+        "entryAreaId": "Rented Rooms",
+        "parentRegion": "The Cold Steps"
       },
       "Order": {
         "order": 119
+      },
+      "Transform": {
+        "position": {
+          "x": 25,
+          "y": -100
+        }
+      },
+      "Name": {
+        "name": "The Underbank"
+      },
+      "Description": {
+        "text": "Water-level cheap rooms are cut back into the bank directly below Riverrow, damp in the high season and honest about it. This is the city's first rung, sitting at the waterline immediately beside the Barge Quays. That proximity is how most residents find work: a walk of minutes takes a tenant from a rented room to a berth where hands are needed. The rooms are low and cheap by the night or by the season, with stone that sweats when the river runs high and lamps that stay lit because the daylight down here is borrowed from somewhere else. New arrivals with nothing land here broke and work their way up one terrace at a time, living along the same corridors as seasonal labor between contracts, people between jobs, and the ones who have stayed here longer than they ever meant to. Everyone on the terraces above has either lived here once or sits just one bad season away from landing here. Room keepers run their own houses while the Bank Wardens hold the water edge, and no house claims the district at all. A keeper's ledger records who made it up the terraces and who simply stopped appearing, serving as the only continuous account anyone keeps of the city's arrivals."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Tam Vessic keeps a ledger tracking who made it up the terraces and who simply stopped appearing, and three recent tenants sit in the second column: gone within a month, their rent paid in advance and their rooms left untouched. Paid-forward rent means whoever arranged it expected them not to need the rooms at all, which is a very different matter from tenants who simply ran. Because Vessic rents to arrivals whom other keepers turn away, his rooms are also where people come when they need not to be looked for, and the Shared Wash House circulates that kind of news long before any ledger records it. Nearby, the Day-Work Board feeds casual labor straight to the Barge Quays and out to the Hauler Yards, making it the fastest way in the city to disappear into legitimate work under no particular name. Pell Odran also lodges here when the belt is out of season. No house claims the Underbank, and the Bank Wardens only hold the water edge, meaning what happens inside the rooms falls under nobody's jurisdiction at all."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/62b2d889-f076-4818-950e-28dc058e67f3.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

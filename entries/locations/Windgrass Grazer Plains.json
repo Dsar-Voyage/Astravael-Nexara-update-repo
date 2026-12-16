@@ -3,37 +3,49 @@
     "id": "Windgrass Grazer Plains",
     "components": {
       "Location": {
-        "name": "Windgrass Grazer Plains",
-        "region": "Glowroot Deep",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 12,
-        "x": 90,
-        "y": -131,
-        "basicInfo": "Rolling open grassland where Nexaran windgrass grows waist-high between scattered rock clusters. Slowhide Grazer herds move through the grass in loose groups, and Dustrunner packs shadow them from downwind. The terrain is deceptively open — the grass conceals ground-level hazards and approaching predators.",
-        "hiddenInfo": "Slowhide Grazers are herd animals that stampede when threatened, dangerous to anything in their path. Dustrunner packs coordinate attacks through the tall grass using sound and scent. The rock clusters serve as observation points and defensible positions. Fieldmoth swarms emerge from the grass at dusk in spectacular but disorienting numbers.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bab33d49-6d96-4112-be50-7da2c25f2d9d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Tall Grass Corridor": true,
-          "Grazer Watering Hollow": true,
-          "Rock Cluster Vantage": true,
-          "Dusk Emergence Flat": true
-        }
+        "entryAreaId": "Tall Grass Corridor",
+        "parentRegion": "Glowroot Deep"
       },
       "Order": {
         "order": 134
+      },
+      "Transform": {
+        "position": {
+          "x": 90,
+          "y": -131
+        }
+      },
+      "Name": {
+        "name": "Windgrass Grazer Plains"
+      },
+      "Description": {
+        "text": "Rolling open grassland where Nexaran windgrass grows waist-high between scattered rock clusters. Slowhide Grazer herds move through the grass in loose groups, and Dustrunner packs shadow them from downwind. The terrain is deceptively open — the grass conceals ground-level hazards and approaching predators."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Slowhide Grazers are herd animals that stampede when threatened, dangerous to anything in their path. Dustrunner packs coordinate attacks through the tall grass using sound and scent. The rock clusters serve as observation points and defensible positions. Fieldmoth swarms emerge from the grass at dusk in spectacular but disorienting numbers."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bab33d49-6d96-4112-be50-7da2c25f2d9d.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 12
       }
     }
   }

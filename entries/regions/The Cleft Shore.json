@@ -3,33 +3,43 @@
     "id": "The Cleft Shore",
     "components": {
       "Region": {
-        "x": 12,
-        "y": -13,
-        "name": "The Cleft Shore",
-        "basicInfo": "[Transit · Low] A narrow band of volcanic ground holds between the waste and Radiant Strait, cut by shallow clefts that run down to the water and end in drops. The rock is dark and unweathered where the sea works at it. Its surface is rough, sound and blackened, holding grip even where spray has wet it. Wind moves steadily along the margin, carrying salt one way and grit the other. The band is level enough to walk quickly and narrow enough that both its edges stay in view at once. Cleft floors are dark, damp and slick wherever the spray reaches them.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/64f933a2-0d91-49cc-8ef5-33c772a51f53.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Where The Cleft Shore meets the water there is stone to stand on and little else; landings are possible and rarely worth it. The route inland is whatever the rock allows.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 12,
+          "y": -13
+        }
       },
       "Order": {
         "order": 202
+      },
+      "Name": {
+        "name": "The Cleft Shore"
+      },
+      "Description": {
+        "text": "[Transit · Low] A narrow band of volcanic ground holds between the waste and Radiant Strait, cut by shallow clefts that run down to the water and end in drops. The rock is dark and unweathered where the sea works at it. Its surface is rough, sound and blackened, holding grip even where spray has wet it. Wind moves steadily along the margin, carrying salt one way and grit the other. The band is level enough to walk quickly and narrow enough that both its edges stay in view at once. Cleft floors are dark, damp and slick wherever the spray reaches them."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Where The Cleft Shore meets the water there is stone to stand on and little else; landings are possible and rarely worth it. The route inland is whatever the rock allows."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/64f933a2-0d91-49cc-8ef5-33c772a51f53.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

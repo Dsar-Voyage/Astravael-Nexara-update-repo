@@ -3,33 +3,43 @@
     "id": "The Deep Channel",
     "components": {
       "Region": {
-        "x": 10,
-        "y": -19,
-        "name": "The Deep Channel",
-        "basicInfo": "[Transit · Moderate] Heavy blue water, less lit than the reaches to the north and slower to give up what lies under it. The eastern side carries the broken dark line of the Ashen Coast, with surf standing white in its gaps. Wind runs the length of the channel here rather than across it, which makes an eastward crossing short work and a southward run a long grind. The dark line on that side is shelf rock running out flat to a clean edge, and the surf standing in its gaps is the only white anywhere in the cell. Water here holds its colour under any light and gives no reading of what lies beneath it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/772fde5a-f133-4b55-b307-370af34e6afd.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The Deep Channel is transit air over deep water, crossed rather than visited. Distance is the danger; the sea itself is indifferent.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 10,
+          "y": -19
+        }
       },
       "Order": {
         "order": 292
+      },
+      "Name": {
+        "name": "The Deep Channel"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Heavy blue water, less lit than the reaches to the north and slower to give up what lies under it. The eastern side carries the broken dark line of the Ashen Coast, with surf standing white in its gaps. Wind runs the length of the channel here rather than across it, which makes an eastward crossing short work and a southward run a long grind. The dark line on that side is shelf rock running out flat to a clean edge, and the surf standing in its gaps is the only white anywhere in the cell. Water here holds its colour under any light and gives no reading of what lies beneath it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Deep Channel is transit air over deep water, crossed rather than visited. Distance is the danger; the sea itself is indifferent."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/772fde5a-f133-4b55-b307-370af34e6afd.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

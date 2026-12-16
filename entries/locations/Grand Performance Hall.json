@@ -3,47 +3,49 @@
     "id": "Grand Performance Hall",
     "components": {
       "Location": {
-        "name": "Grand Performance Hall",
-        "region": "The Grand Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Grand Performance Hall stands as the most respected public arts venue in Relstaris, hosting music, theater, civic ceremonies, Academy showcases, and major competitions. Its performance spaces range from a vast main house down to a small room built for experiments nobody is sure will work. A successful appearance on these boards can remake a career, while a public failure can define someone for cycles. The building itself has been inherited several times over and repaired by every government that held it: ancient star-metal carries the vast span of the main house, narrow service corridors run behind the newer walls in a pattern plainly cut for security rather than stagehands, balconies from a later expansion era hang over the auditorium, and current restoration work shows clearly in the fresh star-glass framing every entrance. Inside, the palette is deep red and worn bronze, a combination that belongs to no other district. Corelight reaches the plaza outside, and the technical floor takes its cue directly from that light, with evening programming beginning as the routing shifts. Nothing here is free except the open-air court: seats are ticketed, rehearsal chambers are booked and charged, and the better sightlines cost accordingly. Performers arrive early, crews arrive earlier still, and the queue for ticket returns forms long before the doors open.",
-        "hiddenInfo": "The Hall's programming is quietly and fiercely contested. Patrons up on the balcony fund seasons and then press the director over content, casting, and which minor house receives the main stage. At least one sponsorship is currently being used to keep a piece about an earlier Core transfer completely off the schedule. The Performer Archive holds records of banned pieces and disastrous nights that several established families would prefer stayed unrequested, and researchers who ask for them tend to be noticed. Backstage, contract and ownership disputes run constantly between Academy-trained performers and the houses that sponsored their training. Sabotage happens here more often than the Hall admits publicly, and it is rarely obvious whether the underlying motive is personal rivalry, commercial pressure, or politics. The Emergency Replacement Room is the reason: an understudy who steps out onto the boards on a ruined night can leave famous, meaning someone always benefits when a night is ruined.",
-        "x": 166,
-        "y": 191,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a1b40c1d-c281-47c4-a3fa-e27239a1eb68.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Grand Main Stage": true,
-          "Public Performance Court": true,
-          "Minor-House Theater": true,
-          "Academy Showcase Hall": true,
-          "Artist Dressing Wing": true,
-          "Rehearsal Chambers": true,
-          "Cultural Festival Plaza": true,
-          "Patron Balcony": true,
-          "Performer Archive": true,
-          "Backstage Contract Office": true,
-          "Technical Production Floor": true,
-          "Public Critic Gallery": true,
-          "Emergency Replacement Room": true,
-          "Silent Stage": true
-        }
+        "entryAreaId": "Grand Main Stage",
+        "parentRegion": "The Grand Approach"
       },
       "Order": {
         "order": 76
+      },
+      "Transform": {
+        "position": {
+          "x": 166,
+          "y": 191
+        }
+      },
+      "Name": {
+        "name": "Grand Performance Hall"
+      },
+      "Description": {
+        "text": "The Grand Performance Hall stands as the most respected public arts venue in Relstaris, hosting music, theater, civic ceremonies, Academy showcases, and major competitions. Its performance spaces range from a vast main house down to a small room built for experiments nobody is sure will work. A successful appearance on these boards can remake a career, while a public failure can define someone for cycles. The building itself has been inherited several times over and repaired by every government that held it: ancient star-metal carries the vast span of the main house, narrow service corridors run behind the newer walls in a pattern plainly cut for security rather than stagehands, balconies from a later expansion era hang over the auditorium, and current restoration work shows clearly in the fresh star-glass framing every entrance. Inside, the palette is deep red and worn bronze, a combination that belongs to no other district. Corelight reaches the plaza outside, and the technical floor takes its cue directly from that light, with evening programming beginning as the routing shifts. Nothing here is free except the open-air court: seats are ticketed, rehearsal chambers are booked and charged, and the better sightlines cost accordingly. Performers arrive early, crews arrive earlier still, and the queue for ticket returns forms long before the doors open."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Hall's programming is quietly and fiercely contested. Patrons up on the balcony fund seasons and then press the director over content, casting, and which minor house receives the main stage. At least one sponsorship is currently being used to keep a piece about an earlier Core transfer completely off the schedule. The Performer Archive holds records of banned pieces and disastrous nights that several established families would prefer stayed unrequested, and researchers who ask for them tend to be noticed. Backstage, contract and ownership disputes run constantly between Academy-trained performers and the houses that sponsored their training. Sabotage happens here more often than the Hall admits publicly, and it is rarely obvious whether the underlying motive is personal rivalry, commercial pressure, or politics. The Emergency Replacement Room is the reason: an understudy who steps out onto the boards on a ruined night can leave famous, meaning someone always benefits when a night is ruined."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a1b40c1d-c281-47c4-a3fa-e27239a1eb68.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,39 +3,52 @@
     "id": "The House Precincts",
     "components": {
       "Region": {
-        "x": 8,
-        "y": -10,
-        "name": "The House Precincts",
-        "basicInfo": "[Lv 3-69 · Low] Walled grounds rather than streets: the Castro, Contair, Corsair, Dravon and Volen compounds each keep their own block, each built and lit to its own colours, so no two frontages along the Grand House Concourse match. The Genesis Embassy holds a separate plot. Planted open land lies between them and forest stands beyond the eastern edge. The Concourse runs as one continuous paved strip with every wall set back from it, and what lies between the compounds is grass, gravel and planting rather than building. Approach from the air is direct and lands inside the walls; the Concourse itself is walkable from end to end. Part of Relstaris.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 8,
+          "y": -10
+        }
+      },
+      "Order": {
+        "order": 148
+      },
+      "Name": {
+        "name": "The House Precincts"
+      },
+      "Description": {
+        "text": "[Lv 3-69 · Low] Walled grounds rather than streets: the Castro, Contair, Corsair, Dravon and Volen compounds each keep their own block, each built and lit to its own colours, so no two frontages along the Grand House Concourse match. The Genesis Embassy holds a separate plot. Planted open land lies between them and forest stands beyond the eastern edge. The Concourse runs as one continuous paved strip with every wall set back from it, and what lies between the compounds is grass, gravel and planting rather than building. Approach from the air is direct and lands inside the walls; the Concourse itself is walkable from end to end. Part of Relstaris."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "Secrets": {
+        "text": "The Concourse's neutrality is maintained by effort, and the effort is being tested from six directions at once. Inside the Dravon Compound, Cassor Dravon runs Kaldor's campaign against Castro legitimacy as law and public argument, and the Quiet Defection Room holds a list that loyalists and hostile outsiders would both act on if it escaped. Varis Contair's Systems Audit Hall can order unsafe infrastructure shut down, and the Independent Failure Archive records every warning the Republic postponed for political reasons. Lucan Castro and Mariel Valcoro manage a Secure Citadel Transit whose log is genuinely sensitive. Tyra Volen's Ember Terrace remembrance names causes the Dravon delegation disputes in public, and Decimus Genesis's Emergency Muster Deck moves before the Republic asks. The next delegation arrival is choreographed so that none of them meet."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
             },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3340e10-4cc2-4cd1-9f64-9b0eb49bd940.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 3,
-          "max": 69
-        },
-        "factions": [
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3340e10-4cc2-4cd1-9f64-9b0eb49bd940.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 69
+      },
+      "FactionPresence": {
+        "factionIds": [
           "Starian Republic",
           "House Castro",
           "House Valcoro",
           "House Dravon",
           "House Nivarek"
-        ],
-        "hiddenInfo": "The Concourse's neutrality is maintained by effort, and the effort is being tested from six directions at once. Inside the Dravon Compound, Cassor Dravon runs Kaldor's campaign against Castro legitimacy as law and public argument, and the Quiet Defection Room holds a list that loyalists and hostile outsiders would both act on if it escaped. Varis Contair's Systems Audit Hall can order unsafe infrastructure shut down, and the Independent Failure Archive records every warning the Republic postponed for political reasons. Lucan Castro and Mariel Valcoro manage a Secure Citadel Transit whose log is genuinely sensitive. Tyra Volen's Ember Terrace remembrance names causes the Dravon delegation disputes in public, and Decimus Genesis's Emergency Muster Deck moves before the Republic asks. The next delegation arrival is choreographed so that none of them meet.",
-        "initialKnown": true
-      },
-      "Order": {
-        "order": 148
+        ]
       }
     }
   }

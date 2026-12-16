@@ -3,40 +3,49 @@
     "id": "Riverrow",
     "components": {
       "Location": {
-        "name": "Riverrow",
-        "region": "The Cold Steps",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Riverrow is ordinary residential Helvyra, where most of the city actually lives. Stretching across the mid and lower residential terraces with the Underbank directly below at the waterline, the district is built of plain terraced housing in pale composite and rope-tan, patched across generations and worn comfortable rather than smart. Everything within the quarter lies a walk or a short flight away, with stepped, close-built homes sharing stairs and washing lines strung between flight balconies. Most residents never touch a sword or a spell; instead, dock crews, clerks, riggers, and warehouse keepers pass route-boards on every corner going to and from work. Because the neighborhood supplies labor to the Quays, the Docks, and the Waypoint, domestic life is scheduled around arrivals, making those corner boards matter as much here as they do on a trade floor, and whatever happens to the freight system registers in these households first. Children attend the civic route-school to learn route-reading, weights and measures, contract literacy, flight safety, and swim-and-current discipline before much else, followed by local apprenticeships that carry more weight than any classroom. Ordinary civic life governs the district, the Bank Wardens hold the waterline edge, and no house claims anything.",
-        "hiddenInfo": "Darrow Culle teaches contract literacy early enough that no child's first contract is also their first lesson, and a student's homework, worked on real documents, has exposed a genuinely forged manifest. That document has a source, turning a classroom exercise into evidence in something considerably larger than a school. Because the neighborhood supplies labor to the Quays, the Docks, and the Waypoint, a work injury lands here as an immediate household finance problem before it is anything else, and the Neighbourhood Kitchen quietly feeds families in that position without announcing it. Meanwhile, the Morvane apothecary household works river-trade botanicals out of these terraces, supplying both the market stall and the Bankside dispensary in a trade that puts them in contact with everything coming up the river. When trouble reaches the district, the street closes ranks fast and without discussion, which is why Bank Wardens working the waterline edge receive accurate information about the river and nothing at all about the houses above it.",
-        "x": 143,
-        "y": 140,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7326e7f8-f98f-493a-8eca-8446dbcd1c74.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Civic Route-School": true,
-          "Terrace Housing": true,
-          "Neighbourhood Kitchen": true,
-          "Morvane Apothecary House": true,
-          "The Corner Boards": true,
-          "Swim Steps": true,
-          "Player Home — Helvyra": true
-        }
+        "entryAreaId": "Civic Route-School",
+        "parentRegion": "The Cold Steps"
       },
       "Order": {
         "order": 118
+      },
+      "Transform": {
+        "position": {
+          "x": 143,
+          "y": 140
+        }
+      },
+      "Name": {
+        "name": "Riverrow"
+      },
+      "Description": {
+        "text": "Riverrow is ordinary residential Helvyra, where most of the city actually lives. Stretching across the mid and lower residential terraces with the Underbank directly below at the waterline, the district is built of plain terraced housing in pale composite and rope-tan, patched across generations and worn comfortable rather than smart. Everything within the quarter lies a walk or a short flight away, with stepped, close-built homes sharing stairs and washing lines strung between flight balconies. Most residents never touch a sword or a spell; instead, dock crews, clerks, riggers, and warehouse keepers pass route-boards on every corner going to and from work. Because the neighborhood supplies labor to the Quays, the Docks, and the Waypoint, domestic life is scheduled around arrivals, making those corner boards matter as much here as they do on a trade floor, and whatever happens to the freight system registers in these households first. Children attend the civic route-school to learn route-reading, weights and measures, contract literacy, flight safety, and swim-and-current discipline before much else, followed by local apprenticeships that carry more weight than any classroom. Ordinary civic life governs the district, the Bank Wardens hold the waterline edge, and no house claims anything."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Darrow Culle teaches contract literacy early enough that no child's first contract is also their first lesson, and a student's homework, worked on real documents, has exposed a genuinely forged manifest. That document has a source, turning a classroom exercise into evidence in something considerably larger than a school. Because the neighborhood supplies labor to the Quays, the Docks, and the Waypoint, a work injury lands here as an immediate household finance problem before it is anything else, and the Neighbourhood Kitchen quietly feeds families in that position without announcing it. Meanwhile, the Morvane apothecary household works river-trade botanicals out of these terraces, supplying both the market stall and the Bankside dispensary in a trade that puts them in contact with everything coming up the river. When trouble reaches the district, the street closes ranks fast and without discussion, which is why Bank Wardens working the waterline edge receive accurate information about the river and nothing at all about the houses above it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7326e7f8-f98f-493a-8eca-8446dbcd1c74.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

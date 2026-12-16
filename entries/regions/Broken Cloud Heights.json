@@ -3,33 +3,43 @@
     "id": "Broken Cloud Heights",
     "components": {
       "Region": {
-        "x": 17,
-        "y": -1,
-        "name": "Broken Cloud Heights",
-        "basicInfo": "[Transit · High] Broken cloud fills much of the frame, pale and flat-bottomed, with gaps showing blue above and the grey-white of the Silver Peaks below to the south. The flat bottoms mark a single level where the rising air gives out, so everything above that line is bright and everything below it grey. The air is damp inside the cloud and clear between. Fliers pick their way through the gaps rather than committing to the murk, because what lies beneath is rock and snow and gives no warning of itself through vapour. Light comes through the gaps in shafts that travel across the snow beneath.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/07922676-e510-4be2-bc9d-0b011631d810.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Broken Cloud Heights is high ground and higher air; weather crosses it in bands and visibility swings from clean to nothing. A flier who drops into cloud here has rock in every direction.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 17,
+          "y": -1
+        }
       },
       "Order": {
         "order": 16
+      },
+      "Name": {
+        "name": "Broken Cloud Heights"
+      },
+      "Description": {
+        "text": "[Transit · High] Broken cloud fills much of the frame, pale and flat-bottomed, with gaps showing blue above and the grey-white of the Silver Peaks below to the south. The flat bottoms mark a single level where the rising air gives out, so everything above that line is bright and everything below it grey. The air is damp inside the cloud and clear between. Fliers pick their way through the gaps rather than committing to the murk, because what lies beneath is rock and snow and gives no warning of itself through vapour. Light comes through the gaps in shafts that travel across the snow beneath."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Broken Cloud Heights is high ground and higher air; weather crosses it in bands and visibility swings from clean to nothing. A flier who drops into cloud here has rock in every direction."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/07922676-e510-4be2-bc9d-0b011631d810.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

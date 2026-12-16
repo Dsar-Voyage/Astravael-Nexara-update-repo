@@ -3,33 +3,43 @@
     "id": "The Light Track",
     "components": {
       "Region": {
-        "x": 5,
-        "y": -1,
-        "name": "The Light Track",
-        "basicInfo": "[Transit · Moderate] Light lies on the water in a long broken track that shifts as the flier moves, and either side of it the blue is clean and unvaried. The track widens and narrows as the surface tilts, and where it passes the blue shows a paler core before closing again. The swell is gentle, the surface almost unruffled between crests. Air over it is warm and rising in patches, giving small lifts and drops that are felt rather than seen, and the crossing is steady work rather than difficult work. Sky above is almost bare, a faint high veil that softens nothing and shades nothing.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e607e328-8843-4a21-b482-e595cd03de2a.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Over The Light Track the wind is the only fixed thing, and it changes. Nothing here needs story evidence except the weather.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 5,
+          "y": -1
+        }
       },
       "Order": {
         "order": 4
+      },
+      "Name": {
+        "name": "The Light Track"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Light lies on the water in a long broken track that shifts as the flier moves, and either side of it the blue is clean and unvaried. The track widens and narrows as the surface tilts, and where it passes the blue shows a paler core before closing again. The swell is gentle, the surface almost unruffled between crests. Air over it is warm and rising in patches, giving small lifts and drops that are felt rather than seen, and the crossing is steady work rather than difficult work. Sky above is almost bare, a faint high veil that softens nothing and shades nothing."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Over The Light Track the wind is the only fixed thing, and it changes. Nothing here needs story evidence except the weather."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e607e328-8843-4a21-b482-e595cd03de2a.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

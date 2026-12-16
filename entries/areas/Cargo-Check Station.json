@@ -3,24 +3,32 @@
     "id": "Cargo-Check Station",
     "components": {
       "Area": {
-        "description": "Incoming goods are checked here before they reach the stalls. It is a working bay with unloading space, inspection benches, and a manifest station, kept as clean as the market floor because the same district maintains both. Darian Bellovari runs it and knows every courier by name, which is why the weapon-free law lands here as ordinary procedure rather than security theater. Manifests are read against loads, questions are asked conversationally, and a discrepancy is resolved with the courier rather than over their head. A shipment that fails a check becomes a social embarrassment well before it becomes a civic problem. Couriers wait with their loads and are offered somewhere to sit, which most of them take.",
-        "paths": [
+        "parentLocation": "Bellovari Market District"
+      },
+      "Name": {
+        "name": "Cargo-Check Station"
+      },
+      "Description": {
+        "text": "Incoming goods are checked here before they reach the stalls. It is a working bay with unloading space, inspection benches, and a manifest station, kept as clean as the market floor because the same district maintains both. Darian Bellovari runs it and knows every courier by name, which is why the weapon-free law lands here as ordinary procedure rather than security theater. Manifests are read against loads, questions are asked conversationally, and a discrepancy is resolved with the courier rather than over their head. A shipment that fails a check becomes a social embarrassment well before it becomes a civic problem. Couriers wait with their loads and are offered somewhere to sit, which most of them take."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/31911aeb-4acf-4978-a437-72cc7e26a299.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Starfall Market",
           "Corsair Housefront"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/31911aeb-4acf-4978-a437-72cc7e26a299.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Cargo-Check Station"
+        ]
       }
     }
   }

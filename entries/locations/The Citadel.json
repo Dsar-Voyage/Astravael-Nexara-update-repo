@@ -3,77 +3,49 @@
     "id": "The Citadel",
     "components": {
       "Location": {
-        "name": "The Citadel",
-        "region": "Corelight Crown",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Citadel stands at the exact political center of Relstaris: Darkstar's residence, the meeting place of the Republic Council, the home of the advisor network, and the most protected descent toward the Core. It is not a palace but an immense working structure, ancient and restrained, that visibly preserves the architecture of previous Core holders rather than erasing them. Petitioners, staff, representatives and protesters move through its public levels every day under constant, polite observation. The building is a section cut through the city's whole history. Genesis-era foundations and challenge spaces carry Dravon security corridors, Corsair balconies open off later Castro restoration, and Republic fittings are bolted to all of it without pretending the layers match. Ancient star-metal bracing stands exposed where newer star-glass facing was cut back and never replaced, and old energy conduits run inside the lighting and signal runs that serve the modern offices. Corelight rises through the lower structure and is the building's clock as much as its light, strengthening with the opening of the work period, easing through the evening and dropping noticeably when maintenance routing takes hold. Access is the real currency here: entry costs nothing, an escort is not automatic, and a matter can take cycles of filings, travel and unpaid time that many petitioners cannot afford.",
-        "hiddenInfo": "Nearly everything decided here is decided before it is announced. Council Deliberation Rooms handle the real negotiation; the Republic Council Chamber ratifies it, and the Petition Gallery receives the consequences weeks later. The Advisor Review Office currently has open work on conflicts of interest inside the administrative floors, which is why some advisors have become conspicuously cooperative. The Sealed Former-Holder Quarters and the Deep Citadel Archive hold records concerning old challenges, sabotage, and emergency authority that several living houses would prefer to keep classified rather than destroyed, and reclassification requests are a routine, quiet fight. Access matters more than rank: Castro Protection Wing personnel control the Secure Family Transit, the Core Descent is gated separately from everything above it, and a petitioner with the right advocate can reach a hearing faster than a representative with a grievance. Long-serving maintenance staff know passages the current security model does not fully account for, because previous governments built them.",
-        "x": -5,
-        "y": -125,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e64d2a25-0ca4-4515-bae9-3a5d80825af7.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Citadel Approach": true,
-          "Coreward Steps": true,
-          "Public Entry Hall": true,
-          "Petition Gallery": true,
-          "Republic Hearing Chamber": true,
-          "Public Arbitration Court": true,
-          "Historical Custodian Walk": true,
-          "Core Observation Gallery": true,
-          "Civic Memorial Court": true,
-          "Republic Council Chamber": true,
-          "Representative Hall": true,
-          "Council Deliberation Rooms": true,
-          "Emergency Session Chamber": true,
-          "Republic Records Office": true,
-          "House Relations Office": true,
-          "Minor-House Petition Office": true,
-          "District Coordination Floor": true,
-          "Planetary Affairs Chamber": true,
-          "Intercity Emergency Coordination Room": true,
-          "External Contact Office": true,
-          "Senior Advisor Hall": true,
-          "City Operations Floor": true,
-          "Core Systems Coordination Office": true,
-          "Public Welfare Administration": true,
-          "Market and Labor Administration": true,
-          "Academy Liaison Office": true,
-          "Protection Coordination Chamber": true,
-          "Advisor Review Office": true,
-          "Darkstar's Working Chamber": true,
-          "Darkstar's Residence": true,
-          "Private Foresight Room": true,
-          "Vega's Diplomatic Office": true,
-          "Castro Protection Wing": true,
-          "Family Reception Room": true,
-          "Secure Family Transit": true,
-          "Private Reflection Terrace": true,
-          "Core Challenge Court": true,
-          "Witness Gallery": true,
-          "Protected Contest Floor": true,
-          "Core Descent": true,
-          "Core Security Ring": true,
-          "Emergency Isolation Chamber": true,
-          "Deep Citadel Archive": true,
-          "Sealed Former-Holder Quarters": true
-        }
+        "entryAreaId": "Citadel Approach",
+        "parentRegion": "Corelight Crown"
       },
       "Order": {
         "order": 49
+      },
+      "Transform": {
+        "position": {
+          "x": -5,
+          "y": -125
+        }
+      },
+      "Name": {
+        "name": "The Citadel"
+      },
+      "Description": {
+        "text": "The Citadel stands at the exact political center of Relstaris: Darkstar's residence, the meeting place of the Republic Council, the home of the advisor network, and the most protected descent toward the Core. It is not a palace but an immense working structure, ancient and restrained, that visibly preserves the architecture of previous Core holders rather than erasing them. Petitioners, staff, representatives and protesters move through its public levels every day under constant, polite observation. The building is a section cut through the city's whole history. Genesis-era foundations and challenge spaces carry Dravon security corridors, Corsair balconies open off later Castro restoration, and Republic fittings are bolted to all of it without pretending the layers match. Ancient star-metal bracing stands exposed where newer star-glass facing was cut back and never replaced, and old energy conduits run inside the lighting and signal runs that serve the modern offices. Corelight rises through the lower structure and is the building's clock as much as its light, strengthening with the opening of the work period, easing through the evening and dropping noticeably when maintenance routing takes hold. Access is the real currency here: entry costs nothing, an escort is not automatic, and a matter can take cycles of filings, travel and unpaid time that many petitioners cannot afford."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Nearly everything decided here is decided before it is announced. Council Deliberation Rooms handle the real negotiation; the Republic Council Chamber ratifies it, and the Petition Gallery receives the consequences weeks later. The Advisor Review Office currently has open work on conflicts of interest inside the administrative floors, which is why some advisors have become conspicuously cooperative. The Sealed Former-Holder Quarters and the Deep Citadel Archive hold records concerning old challenges, sabotage, and emergency authority that several living houses would prefer to keep classified rather than destroyed, and reclassification requests are a routine, quiet fight. Access matters more than rank: Castro Protection Wing personnel control the Secure Family Transit, the Core Descent is gated separately from everything above it, and a petitioner with the right advocate can reach a hearing faster than a representative with a grievance. Long-serving maintenance staff know passages the current security model does not fully account for, because previous governments built them."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e64d2a25-0ca4-4515-bae9-3a5d80825af7.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

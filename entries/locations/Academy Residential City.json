@@ -3,48 +3,49 @@
     "id": "Academy Residential City",
     "components": {
       "Location": {
-        "name": "Academy Residential City",
-        "region": "Academy Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Academy's residential district is large enough to hold several completely different ways of living: supervised first-cycle housing, independent towers, house-sponsored residences, and low-cost rooms for unsponsored students. Faculty live here too, a few streets and a large social distance away. It is busy, social, chaotic, and emotionally immediate at all hours. The district is built tall and close in pale stone and star-glass, its towers linked by suspended bridges and public lifts, with older star-metal frames carrying newer floors and reused conduits threaded up the stairwells to feed rooms that were never in the original plan. Color is not uniform: sponsored streets keep their frontages restored, the independent blocks are painted by their residents, and nobody has ever imposed a single scheme. Corelight sets the rhythm even here, with the towers waking as it rises toward the teaching hours and the food walk coming alive after it drops, and residents learn to expect the water pressure to fall through the maintenance window. Rent, deposits, meals, and laundry all cost money, and the difference between a sponsored room and an unsponsored one is visible in the stairwell before anyone opens a door.",
-        "hiddenInfo": "Housing here maps wealth, sponsorship, and house politics onto physical streets, and everyone living in it can read the map. The Resident Mediation Office is currently handling a case it cannot solve with rules: a Dravon student and a Castro student assigned to the same mixed-house dormitory are both refusing to request a transfer for reasons of pride. Several students are hiding academic failure from families who are still paying, and the Recovery House shelters at least one who has been publicly humiliated and has not left the building in days. The Empty Bed Office is tracking a withdrawal that does not add up — a student who stopped attending without notice, whose contacts in the residence all give slightly different accounts. Underworld recruitment reaches the Academy through this district rather than the campuses, arriving as a friendly neighbor with a small favor to ask and a job that pays too well. Food theft from the communal kitchens, meanwhile, is prosecuted socially with a seriousness that visiting parents find genuinely alarming.",
-        "x": 40,
-        "y": -118,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0fa97484-d220-483c-8ad7-cc7e6046ead5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "First-Cycle Residences": true,
-          "Advanced Student Towers": true,
-          "Mixed-House Dormitories": true,
-          "House-Sponsored Residences": true,
-          "Independent Student Housing": true,
-          "Faculty Housing Court": true,
-          "Communal Kitchens": true,
-          "Rooftop Study Gardens": true,
-          "Student Laundry Court": true,
-          "Resident Mediation Office": true,
-          "Late-Night Food Walk": true,
-          "Dormitory Flight Court": true,
-          "Family Visit Residences": true,
-          "Academic Recovery House": true,
-          "The Empty Bed Office": true
-        }
+        "entryAreaId": "First-Cycle Residences",
+        "parentRegion": "Academy Quarter"
       },
       "Order": {
         "order": 65
+      },
+      "Transform": {
+        "position": {
+          "x": 40,
+          "y": -118
+        }
+      },
+      "Name": {
+        "name": "Academy Residential City"
+      },
+      "Description": {
+        "text": "The Academy's residential district is large enough to hold several completely different ways of living: supervised first-cycle housing, independent towers, house-sponsored residences, and low-cost rooms for unsponsored students. Faculty live here too, a few streets and a large social distance away. It is busy, social, chaotic, and emotionally immediate at all hours. The district is built tall and close in pale stone and star-glass, its towers linked by suspended bridges and public lifts, with older star-metal frames carrying newer floors and reused conduits threaded up the stairwells to feed rooms that were never in the original plan. Color is not uniform: sponsored streets keep their frontages restored, the independent blocks are painted by their residents, and nobody has ever imposed a single scheme. Corelight sets the rhythm even here, with the towers waking as it rises toward the teaching hours and the food walk coming alive after it drops, and residents learn to expect the water pressure to fall through the maintenance window. Rent, deposits, meals, and laundry all cost money, and the difference between a sponsored room and an unsponsored one is visible in the stairwell before anyone opens a door."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Housing here maps wealth, sponsorship, and house politics onto physical streets, and everyone living in it can read the map. The Resident Mediation Office is currently handling a case it cannot solve with rules: a Dravon student and a Castro student assigned to the same mixed-house dormitory are both refusing to request a transfer for reasons of pride. Several students are hiding academic failure from families who are still paying, and the Recovery House shelters at least one who has been publicly humiliated and has not left the building in days. The Empty Bed Office is tracking a withdrawal that does not add up — a student who stopped attending without notice, whose contacts in the residence all give slightly different accounts. Underworld recruitment reaches the Academy through this district rather than the campuses, arriving as a friendly neighbor with a small favor to ask and a job that pays too well. Food theft from the communal kitchens, meanwhile, is prosecuted socially with a seriousness that visiting parents find genuinely alarming."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0fa97484-d220-483c-8ad7-cc7e6046ead5.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

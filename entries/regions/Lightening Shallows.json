@@ -3,33 +3,43 @@
     "id": "Lightening Shallows",
     "components": {
       "Region": {
-        "x": 7,
-        "y": -3,
-        "name": "Lightening Shallows",
-        "basicInfo": "[Transit · Moderate] Colour lightens across this water toward the pale foam-laced tone of the shallower sea, though nothing actually shows through the surface. Swells run moderate and break in short white lines at their tops. The white lines last only a moment before the next face rolls them under. Cloud is minor and high. Where the tone lightens the water returns more of the sky and less of its own colour, though the change is even and has no edge to it. The crossing is unremarkable in fair weather, and fliers use it as the easy part of a longer span rather than as a stage in itself.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1135dbae-878a-4f87-8a5c-66716fd4eb13.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Lightening Shallows offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 7,
+          "y": -3
+        }
       },
       "Order": {
         "order": 44
+      },
+      "Name": {
+        "name": "Lightening Shallows"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Colour lightens across this water toward the pale foam-laced tone of the shallower sea, though nothing actually shows through the surface. Swells run moderate and break in short white lines at their tops. The white lines last only a moment before the next face rolls them under. Cloud is minor and high. Where the tone lightens the water returns more of the sky and less of its own colour, though the change is even and has no edge to it. The crossing is unremarkable in fair weather, and fliers use it as the easy part of a longer span rather than as a stage in itself."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Lightening Shallows offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1135dbae-878a-4f87-8a5c-66716fd4eb13.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

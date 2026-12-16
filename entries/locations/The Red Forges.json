@@ -3,44 +3,49 @@
     "id": "The Red Forges",
     "components": {
       "Location": {
-        "name": "The Red Forges",
-        "region": "The Forgelight",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Red Forges is Ignivex's forge and craft district, and it is culturally prestigious rather than merely industrial. Metalwork houses, thermal crafting lines and heat-channel machinery run advanced thermal engineering at district scale, turning out shaped weapons, treated armor and fine craft work. The district is built around its heat rather than merely subjected to it: heat-channel machinery runs beneath and through the workshops, thermal crafting lines hold temperatures no hand can judge, and the metalwork houses stand tall-roofed under extraction hoods and shielding. Basalt-black walls carry copper-bronze bracing, the light is the working light of open metal, and the noise is constant and layered. An ordinary day is masters, journeymen and apprentices sharing floors by rotation, masters taking on apprentices by word and handshake, buyers arriving for commissions, and rare material released only on a master's say-so. Local fitting, thermal craft and armor treatment happen here, which is what gives Ignivex's standardized sets their working identity. The district's standing tension is that when a piece fails nobody can prove whether it was rivalry, a Dravon hand or plain bad work, and all three get said aloud. Guild standing, apprenticeships and family workshops set the social order here.\n\nWork on offer here: Ignivex — Keep the Fires Lit; Ignivex — The Remade Commission (ask Tavren Halessin).",
-        "hiddenInfo": "When a piece fails in the Red Forges, nobody can tell immediately whether the cause was a rival, a Dravon agent or simply bad work — and all three accusations get made, often the same day. That ambiguity is the district's live tension: standing Dravon pressure targets systems rather than open walls, so sabotage is a real possibility, but so is wounded pride looking for somewhere to land. The Rivalry Yard is where those arguments surface publicly; the Rare Materials Store is where they get expensive. Inside the Halessin workshop the same pattern runs in miniature. Maeron, Nessa and Tavren Halessin make window panes for the trade and take one commission at a time for pride, and a ruined commission is being quietly remade after hours. All three hold competing private theories about whose fault the ruin was, and none of them has said theirs aloud — which is the only reason the family is still working smoothly.",
-        "x": -28,
-        "y": 186,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d5bc822d-65a3-4fd1-9141-fc49c41b6a5d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Metalwork Houses": true,
-          "Thermal Crafting Lines": true,
-          "The Heat-Channel Machinery": true,
-          "The Artisan Guild Halls": true,
-          "Weapon Shaping Floors": true,
-          "Armor Treatment Baths": true,
-          "Family-Run Workshops": true,
-          "The Apprentice Benches": true,
-          "The Rare Materials Store": true,
-          "The Halessin Workshop": true,
-          "The Rivalry Yard": true
-        }
+        "entryAreaId": "Metalwork Houses",
+        "parentRegion": "The Forgelight"
       },
       "Order": {
         "order": 22
+      },
+      "Transform": {
+        "position": {
+          "x": -28,
+          "y": 186
+        }
+      },
+      "Name": {
+        "name": "The Red Forges"
+      },
+      "Description": {
+        "text": "The Red Forges is Ignivex's forge and craft district, and it is culturally prestigious rather than merely industrial. Metalwork houses, thermal crafting lines and heat-channel machinery run advanced thermal engineering at district scale, turning out shaped weapons, treated armor and fine craft work. The district is built around its heat rather than merely subjected to it: heat-channel machinery runs beneath and through the workshops, thermal crafting lines hold temperatures no hand can judge, and the metalwork houses stand tall-roofed under extraction hoods and shielding. Basalt-black walls carry copper-bronze bracing, the light is the working light of open metal, and the noise is constant and layered. An ordinary day is masters, journeymen and apprentices sharing floors by rotation, masters taking on apprentices by word and handshake, buyers arriving for commissions, and rare material released only on a master's say-so. Local fitting, thermal craft and armor treatment happen here, which is what gives Ignivex's standardized sets their working identity. The district's standing tension is that when a piece fails nobody can prove whether it was rivalry, a Dravon hand or plain bad work, and all three get said aloud. Guild standing, apprenticeships and family workshops set the social order here.\n\nWork on offer here: Ignivex — Keep the Fires Lit; Ignivex — The Remade Commission (ask Tavren Halessin)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "When a piece fails in the Red Forges, nobody can tell immediately whether the cause was a rival, a Dravon agent or simply bad work — and all three accusations get made, often the same day. That ambiguity is the district's live tension: standing Dravon pressure targets systems rather than open walls, so sabotage is a real possibility, but so is wounded pride looking for somewhere to land. The Rivalry Yard is where those arguments surface publicly; the Rare Materials Store is where they get expensive. Inside the Halessin workshop the same pattern runs in miniature. Maeron, Nessa and Tavren Halessin make window panes for the trade and take one commission at a time for pride, and a ruined commission is being quietly remade after hours. All three hold competing private theories about whose fault the ruin was, and none of them has said theirs aloud — which is the only reason the family is still working smoothly."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d5bc822d-65a3-4fd1-9141-fc49c41b6a5d.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

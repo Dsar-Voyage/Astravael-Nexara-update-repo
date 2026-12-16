@@ -3,43 +3,49 @@
     "id": "Armada Holds",
     "components": {
       "Location": {
-        "name": "Armada Holds",
-        "region": "Armada Shelf",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Armada Holds is silent, immense, and controlled. Its work encompasses drone storage, maintenance, classification, doctrine, and emergency deployment for the drone population that vastly outnumbers Vexorath's Starians. The volumes are enormous and almost unlit, with white structural framing running away into deep charcoal recesses and cobalt guidance lines marking the working lanes. Illumination stays restrained to where people actually are, and the entire facility rests in quiet because most of what it holds is not currently doing anything. Worker galleries and civil-defense racks stand alongside Ward, Aegis, and restricted Echo facilities. Here, drones serve as infrastructure, workforce, emergency support, and defense, yet they are not all people. The Holds is built to keep making that distinction rather than to settle it. This is not police infrastructure, and Vexorath is not a police state. Ward doctrine puts protection before punishment, and Aegis units cannot be deployed for routine civic enforcement. Tavris Contair governs doctrine here rather than simply commanding machines. His work decides what a unit does when it is no longer possible to carry out the plan. What unsettles first-time visitors is not menace, but sheer scale—and the fact that none of it is switched on.",
-        "hiddenInfo": "This facility is not police infrastructure, and Vexorath is not a police state. Ward doctrine prioritizes protection over punishment, strictly forbids criminal punishment and political-loyalty interrogation, and keeps units out of private homes without emergency cause. Aegis units cannot be deployed for routine civic enforcement and draw their strength from formation discipline rather than individual power. Echo-Class work remains restricted and is not public spectacle. An Echo shell models the appearance, voice, posture, and reproducible technique of a specific living Starian. It copies none of that Starian's memories, identity, consciousness, relationships, or true affinity powers. Authorization requires informed consent from the source Starian, clinical separation from Myralis records, technical review, a defined purpose, a limited deployment period, and a reset plan. Meanwhile, the Inactive Personality Review Bay holds the hardest open question in the city. A quirky drone is not automatically a person, and a construct is not denied review merely because its individuality emerged unintentionally. No case there is resolved.",
-        "x": -188,
-        "y": -55,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/978ed09c-815e-4791-99fd-0bd609861fb2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Worker Drone Galleries": true,
-          "Civil Defense Racks": true,
-          "Ward Deployment Hall": true,
-          "Aegis Formation Vault": true,
-          "Echo Simulation Chamber": true,
-          "Drone Maintenance Wells": true,
-          "Tactical Coordination Room": true,
-          "Classification Control Room": true,
-          "Inactive Personality Review Bay": true,
-          "Emergency Launch Corridor": true
-        }
+        "entryAreaId": "Worker Drone Galleries",
+        "parentRegion": "Armada Shelf"
       },
       "Order": {
         "order": 105
+      },
+      "Transform": {
+        "position": {
+          "x": -188,
+          "y": -55
+        }
+      },
+      "Name": {
+        "name": "Armada Holds"
+      },
+      "Description": {
+        "text": "Armada Holds is silent, immense, and controlled. Its work encompasses drone storage, maintenance, classification, doctrine, and emergency deployment for the drone population that vastly outnumbers Vexorath's Starians. The volumes are enormous and almost unlit, with white structural framing running away into deep charcoal recesses and cobalt guidance lines marking the working lanes. Illumination stays restrained to where people actually are, and the entire facility rests in quiet because most of what it holds is not currently doing anything. Worker galleries and civil-defense racks stand alongside Ward, Aegis, and restricted Echo facilities. Here, drones serve as infrastructure, workforce, emergency support, and defense, yet they are not all people. The Holds is built to keep making that distinction rather than to settle it. This is not police infrastructure, and Vexorath is not a police state. Ward doctrine puts protection before punishment, and Aegis units cannot be deployed for routine civic enforcement. Tavris Contair governs doctrine here rather than simply commanding machines. His work decides what a unit does when it is no longer possible to carry out the plan. What unsettles first-time visitors is not menace, but sheer scale—and the fact that none of it is switched on."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "This facility is not police infrastructure, and Vexorath is not a police state. Ward doctrine prioritizes protection over punishment, strictly forbids criminal punishment and political-loyalty interrogation, and keeps units out of private homes without emergency cause. Aegis units cannot be deployed for routine civic enforcement and draw their strength from formation discipline rather than individual power. Echo-Class work remains restricted and is not public spectacle. An Echo shell models the appearance, voice, posture, and reproducible technique of a specific living Starian. It copies none of that Starian's memories, identity, consciousness, relationships, or true affinity powers. Authorization requires informed consent from the source Starian, clinical separation from Myralis records, technical review, a defined purpose, a limited deployment period, and a reset plan. Meanwhile, the Inactive Personality Review Bay holds the hardest open question in the city. A quirky drone is not automatically a person, and a construct is not denied review merely because its individuality emerged unintentionally. No case there is resolved."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/978ed09c-815e-4791-99fd-0bd609861fb2.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

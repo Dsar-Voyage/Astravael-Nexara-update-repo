@@ -3,47 +3,49 @@
     "id": "Forgotten House Ward",
     "components": {
       "Location": {
-        "name": "Forgotten House Ward",
-        "region": "The Grand Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Forgotten House Ward is a quiet, worn district of compounds built by houses that declined, vanished, merged, lost recognition, or moved away. While some structures stand completely empty, most hold tenants, informal communities, workshops, descendants without legal ownership, or caretakers still waiting for families that will not return. Politically abandoned rather than derelict, the ward holds people who have built something real inside unresolved property law. It is the most color-faded part of the capital, yet still not a single color: house blues, deep reds, and greens survive in patches on stonework that has not been recoated in generations, and wherever a facing has been repaired, new star-glass sits bright and obviously wrong against everything around it. Ancient star-metal shows at the foundations of compounds built long after it. The Corelight reaches the ward at ordinary intensity and residents read the shifts off it like anyone else, but the neighborhood keeps its own rhythm, since almost nobody here commutes to the districts that set the city's working hours. Utilities are paid for through arrangements as unresolved as the tenancies, and sound carries a long way down avenues built for processions that no longer happen.",
-        "hiddenInfo": "Ownership here is the live question. The Disputed Property Office processes claims against records lost across three changes of government, while the Old House Archive holds damaged documents capable of restoring a family name or destroying one. Both legal and criminal inheritance brokers are working those rooms now. Developers want the ward cleared and apply pressure through tenancy reclassification rather than eviction notices, even as the Resident Community Court governs the neighborhood in practice despite holding no standing that anyone above it recognizes. At least one former compound has been taken over by an underworld crew who found the walls and the privacy convenient. The Sealed Custodian-Era Building predates the surrounding ward and has never been properly reopened, and its connection to an earlier Core holder is the sort of historical evidence that would alter the legal status of several families at once.",
-        "x": -145,
-        "y": 158,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12664598-6c2b-4505-ae18-01b4eaeb224b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Empty Housefront Avenue": true,
-          "Occupied Former Compounds": true,
-          "Collapsed Representative Hall": true,
-          "Hidden Family Shrine": true,
-          "Unclaimed Residential Tower": true,
-          "Illegal Workshop Court": true,
-          "Disputed Property Office": true,
-          "Forgotten House Archive": true,
-          "Resident Community Court": true,
-          "Sealed Custodian-Era Building": true,
-          "Name Removal Wall": true,
-          "Inheritance Broker Rooms": true,
-          "Returner's Gate": true,
-          "Public Salvage Boundary": true
-        }
+        "entryAreaId": "Empty Housefront Avenue",
+        "parentRegion": "The Grand Approach"
       },
       "Order": {
         "order": 84
+      },
+      "Transform": {
+        "position": {
+          "x": -145,
+          "y": 158
+        }
+      },
+      "Name": {
+        "name": "Forgotten House Ward"
+      },
+      "Description": {
+        "text": "The Forgotten House Ward is a quiet, worn district of compounds built by houses that declined, vanished, merged, lost recognition, or moved away. While some structures stand completely empty, most hold tenants, informal communities, workshops, descendants without legal ownership, or caretakers still waiting for families that will not return. Politically abandoned rather than derelict, the ward holds people who have built something real inside unresolved property law. It is the most color-faded part of the capital, yet still not a single color: house blues, deep reds, and greens survive in patches on stonework that has not been recoated in generations, and wherever a facing has been repaired, new star-glass sits bright and obviously wrong against everything around it. Ancient star-metal shows at the foundations of compounds built long after it. The Corelight reaches the ward at ordinary intensity and residents read the shifts off it like anyone else, but the neighborhood keeps its own rhythm, since almost nobody here commutes to the districts that set the city's working hours. Utilities are paid for through arrangements as unresolved as the tenancies, and sound carries a long way down avenues built for processions that no longer happen."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Ownership here is the live question. The Disputed Property Office processes claims against records lost across three changes of government, while the Old House Archive holds damaged documents capable of restoring a family name or destroying one. Both legal and criminal inheritance brokers are working those rooms now. Developers want the ward cleared and apply pressure through tenancy reclassification rather than eviction notices, even as the Resident Community Court governs the neighborhood in practice despite holding no standing that anyone above it recognizes. At least one former compound has been taken over by an underworld crew who found the walls and the privacy convenient. The Sealed Custodian-Era Building predates the surrounding ward and has never been properly reopened, and its connection to an earlier Core holder is the sort of historical evidence that would alter the legal status of several families at once."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12664598-6c2b-4505-ae18-01b4eaeb224b.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

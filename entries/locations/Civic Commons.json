@@ -3,45 +3,49 @@
     "id": "Civic Commons",
     "components": {
       "Location": {
-        "name": "Civic Commons",
-        "region": "Forum Heights",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Civic Commons is the district that keeps Central Relstaris from belonging only to officials. Under the shadow of government towers, it gathers gardens lit by the city grid, festival plazas, family services, school courts, and affordable food terraces. Residents eat lunch here, children visit public institutions, and mixed-house families gather without anyone checking whose house they belong to. The district is open and lively, and considerably less formal than anything uphill. Because the district was built and rebuilt in pieces, its halls and terraces rest on older foundations that once served other purposes. Star-metal bracing shows through at the stair heads, and old conduit runs have been reused to carry the garden lighting. Nothing holds to a single palette. The food terraces are built of warm stone, the service halls of plain pale composite, and the gardens of dark planting laid over glowing paving, with an abrupt change from one to the next. Corelight acts as the district's clock as much as its illumination, brightening as the work period opens, holding steady through the evening crowds, and dropping back during the maintenance window when the terraces begin to pack up. Everything here costs something, from a meal to a childcare place or a festival pitch, and the district's reputation rests on being the part of Central Relstaris where those costs remain manageable for an ordinary household.",
-        "hiddenInfo": "The Commons quietly absorbs the human cost of the politics practiced above it. The Petitioners' Rest Hall exists because ordinary people spend days navigating government bureaucracy, and its staff see who has been ground down by a process long before the Republic hears about it. In the Community Mediation Rooms, staff handle mixed-house disputes that would escalate into house incidents if they ever reached the Concourse, and mediators work hard to keep those disputes local. Meanwhile, Family Services caseworkers track patterns across household records that map neatly onto whichever district has recently lost services, making their aggregate reports politically awkward. In the Shared Festival Plaza, festival scheduling is negotiated between cultural groups under pressure from house sponsors who would prefer prominence, and the coordinator's rota is defended fiercely. The Open Debate Steps are watched informally by Forum staff, because an argument that catches on here reliably reaches the Speaking Floor within the month.",
-        "x": -172,
-        "y": 152,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a0deeb1-1c44-476a-b6f0-17de3f107116.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Shared Festival Plaza": true,
-          "Corelight Gardens": true,
-          "Open Debate Steps": true,
-          "Family Services Hall": true,
-          "Civic School Court": true,
-          "Public Performance Walk": true,
-          "Youth Flight Park": true,
-          "Community Mediation Rooms": true,
-          "Public Food Terraces": true,
-          "Central Recreation Court": true,
-          "Petitioners' Rest Hall": true,
-          "Night Garden Walk": true
-        }
+        "entryAreaId": "Shared Festival Plaza",
+        "parentRegion": "Forum Heights"
       },
       "Order": {
         "order": 53
+      },
+      "Transform": {
+        "position": {
+          "x": -172,
+          "y": 152
+        }
+      },
+      "Name": {
+        "name": "Civic Commons"
+      },
+      "Description": {
+        "text": "The Civic Commons is the district that keeps Central Relstaris from belonging only to officials. Under the shadow of government towers, it gathers gardens lit by the city grid, festival plazas, family services, school courts, and affordable food terraces. Residents eat lunch here, children visit public institutions, and mixed-house families gather without anyone checking whose house they belong to. The district is open and lively, and considerably less formal than anything uphill. Because the district was built and rebuilt in pieces, its halls and terraces rest on older foundations that once served other purposes. Star-metal bracing shows through at the stair heads, and old conduit runs have been reused to carry the garden lighting. Nothing holds to a single palette. The food terraces are built of warm stone, the service halls of plain pale composite, and the gardens of dark planting laid over glowing paving, with an abrupt change from one to the next. Corelight acts as the district's clock as much as its illumination, brightening as the work period opens, holding steady through the evening crowds, and dropping back during the maintenance window when the terraces begin to pack up. Everything here costs something, from a meal to a childcare place or a festival pitch, and the district's reputation rests on being the part of Central Relstaris where those costs remain manageable for an ordinary household."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Commons quietly absorbs the human cost of the politics practiced above it. The Petitioners' Rest Hall exists because ordinary people spend days navigating government bureaucracy, and its staff see who has been ground down by a process long before the Republic hears about it. In the Community Mediation Rooms, staff handle mixed-house disputes that would escalate into house incidents if they ever reached the Concourse, and mediators work hard to keep those disputes local. Meanwhile, Family Services caseworkers track patterns across household records that map neatly onto whichever district has recently lost services, making their aggregate reports politically awkward. In the Shared Festival Plaza, festival scheduling is negotiated between cultural groups under pressure from house sponsors who would prefer prominence, and the coordinator's rota is defended fiercely. The Open Debate Steps are watched informally by Forum staff, because an argument that catches on here reliably reaches the Speaking Floor within the month."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a0deeb1-1c44-476a-b6f0-17de3f107116.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

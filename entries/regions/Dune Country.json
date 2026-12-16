@@ -3,33 +3,43 @@
     "id": "Dune Country",
     "components": {
       "Region": {
-        "x": 17,
-        "y": -18,
-        "name": "Dune Country",
-        "basicInfo": "[Transit · Moderate] Sand dominates this stretch, pale and dune-shaped wherever the wind has had room to work, with the occasional dark shelf of rock breaking the surface. Nothing tall grows on any of it. Dune faces slip in small sheets when they are climbed, taking a stride's worth of gain back at every step. Blown grit travels constantly at ankle height and stings higher when the wind gets up. The shelves stand barely above the sand, swept bare on their tops and drifted hard against on one side. Sound carries poorly across ground this soft, and the wind covers most of what there is.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2a16400-4075-4b3b-9bc0-14db6b1b567e.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing at Dune Country is built, marked or watered; the beacon line is the nearest made thing. Refugees on foot come this way when the route is watched.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 17,
+          "y": -18
+        }
       },
       "Order": {
         "order": 280
+      },
+      "Name": {
+        "name": "Dune Country"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Sand dominates this stretch, pale and dune-shaped wherever the wind has had room to work, with the occasional dark shelf of rock breaking the surface. Nothing tall grows on any of it. Dune faces slip in small sheets when they are climbed, taking a stride's worth of gain back at every step. Blown grit travels constantly at ankle height and stings higher when the wind gets up. The shelves stand barely above the sand, swept bare on their tops and drifted hard against on one side. Sound carries poorly across ground this soft, and the wind covers most of what there is."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing at Dune Country is built, marked or watered; the beacon line is the nearest made thing. Refugees on foot come this way when the route is watched."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2a16400-4075-4b3b-9bc0-14db6b1b567e.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

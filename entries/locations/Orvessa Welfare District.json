@@ -3,41 +3,49 @@
     "id": "Orvessa Welfare District",
     "components": {
       "Location": {
-        "name": "Orvessa Welfare District",
-        "region": "The Academy Sprawl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Orvessa's district of welfare halls, clinics, counseling alcoves, schoolrooms, and a guesthouse for new arrivals. Care is offered here plainly, without ceremony and without turning anybody into a case. The buildings are built from the city's usual white stone under soft light, arranged low and open with short queues, provided chairs, wide doors, and nothing anywhere that looks clinical unless it has to. A welfare hall takes a request without making anyone explain themselves twice. A clinic recovery room keeps its monitoring out of the patient's eyeline. A counseling alcove is kept small and unassuming enough that a person's use of it carries no implication in itself. Supplies for shelters are counted and rotated on ordinary days by people who will carry too many of them at once. Schoolrooms teach the residential side of the city and field the questions children ask about why nobody carries weapons. Newcomers are met at the Gate district and housed here while the city stops being confusing. It is the warmest district in Solvraxis and the one that best explains what the city thinks protection actually means: not only stopping danger, but being there afterward, plainly, for as long as it takes.\n\nWork on offer here: Solvraxis — The Reserve Count (ask Renzo Orvessa).",
-        "hiddenInfo": "Orvessa's argument is that safety is proven after fear ends, and the district is built to make that literally true: the recovery court, the counseling alcove, and the clinic all exist for the scene that comes after the danger rather than during it. In practice, the House also works as the city's early warning system. Families arriving at the support counters bring problems Solvraxis would otherwise never see, and the schoolroom's children ask the candid questions their parents have learned to leave alone. The Lunar Gate Guesthouse pairs with Calessa Orvessa's reception desk over in the Gate district, so House Orvessa is both the first Solvraxis institution most visitors deal with and the one that houses them afterward, which makes it unusually well informed about who has just arrived and why they came. Jovian Orvessa's habit of carrying too many supplies at once is a running joke covering a genuinely well-stocked shelter system. The counts of how many clinics, schoolrooms, and shelter points there are across the city are not published anywhere.",
-        "x": 13,
-        "y": 183,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/98bbca82-ff3a-460b-b8ed-47e4adc7ede4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Civilian Welfare Hall": true,
-          "Public Clinic Recovery Room": true,
-          "Lunar Gate Guesthouse": true,
-          "Emergency Shelter Supply Room": true,
-          "Quiet Counseling Alcove": true,
-          "Residential Schoolroom": true,
-          "Family Support Counters": true,
-          "Soft Seating Recovery Court": true
-        }
+        "entryAreaId": "Civilian Welfare Hall",
+        "parentRegion": "The Academy Sprawl"
       },
       "Order": {
         "order": 94
+      },
+      "Transform": {
+        "position": {
+          "x": 13,
+          "y": 183
+        }
+      },
+      "Name": {
+        "name": "Orvessa Welfare District"
+      },
+      "Description": {
+        "text": "House Orvessa's district of welfare halls, clinics, counseling alcoves, schoolrooms, and a guesthouse for new arrivals. Care is offered here plainly, without ceremony and without turning anybody into a case. The buildings are built from the city's usual white stone under soft light, arranged low and open with short queues, provided chairs, wide doors, and nothing anywhere that looks clinical unless it has to. A welfare hall takes a request without making anyone explain themselves twice. A clinic recovery room keeps its monitoring out of the patient's eyeline. A counseling alcove is kept small and unassuming enough that a person's use of it carries no implication in itself. Supplies for shelters are counted and rotated on ordinary days by people who will carry too many of them at once. Schoolrooms teach the residential side of the city and field the questions children ask about why nobody carries weapons. Newcomers are met at the Gate district and housed here while the city stops being confusing. It is the warmest district in Solvraxis and the one that best explains what the city thinks protection actually means: not only stopping danger, but being there afterward, plainly, for as long as it takes.\n\nWork on offer here: Solvraxis — The Reserve Count (ask Renzo Orvessa)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Orvessa's argument is that safety is proven after fear ends, and the district is built to make that literally true: the recovery court, the counseling alcove, and the clinic all exist for the scene that comes after the danger rather than during it. In practice, the House also works as the city's early warning system. Families arriving at the support counters bring problems Solvraxis would otherwise never see, and the schoolroom's children ask the candid questions their parents have learned to leave alone. The Lunar Gate Guesthouse pairs with Calessa Orvessa's reception desk over in the Gate district, so House Orvessa is both the first Solvraxis institution most visitors deal with and the one that houses them afterward, which makes it unusually well informed about who has just arrived and why they came. Jovian Orvessa's habit of carrying too many supplies at once is a running joke covering a genuinely well-stocked shelter system. The counts of how many clinics, schoolrooms, and shelter points there are across the city are not published anywhere."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/98bbca82-ff3a-460b-b8ed-47e4adc7ede4.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

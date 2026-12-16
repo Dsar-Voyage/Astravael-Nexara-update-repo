@@ -3,45 +3,49 @@
     "id": "Lumina Reach",
     "components": {
       "Location": {
-        "name": "Lumina Reach",
-        "region": "The Gate Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Lumina Reach is Contair's sovereign orbital station, not a city district and not on the surface at all, but a ring structure in orbit above Nexara, reached by a private gate link rather than by any public route. Curved rings, white-cobalt armor, elegant docking structures, rotational residences, and broad views of the planet make it calm, elegant, watchful, and self-contained, and the visual clutter the surface tolerates is simply absent here: quiet automation corridors, contained defense systems, and light kept low enough that the planet stays the brightest thing in most rooms. Solanis Contair manages station operations, automation, and scheduling, and people genuinely live and work up here. The station is neither closed nor public. Access follows legitimate purpose and operational responsibility rather than surname or social standing, so being Contair bypasses nothing, curiosity creates no access, no standing tour program exists, and House Dravon's permanent denial remains controlling. Residents and assigned personnel treat the gate as a commute. Lumina Reach is also the reason why attacking Vexorath stopped being something a house could plan as a territorial campaign, and it carries that fact without ever mentioning it.",
-        "hiddenInfo": "The station is neither closed nor public: access follows legitimate purpose and operational responsibility rather than surname or social standing, so being Contair bypasses nothing, curiosity creates no access, and no standing tour program exists. House Dravon's permanent denial remains controlling. Authorized visits, docking coordination, and ordinary access decisions sit with Solanis or with station systems under him and do not routinely climb to Rezulith, who engages where access becomes a genuine technical or defensive question. Lumina Major is central to station life, yet she is not equipment and is not the gatekeeper — when she declines something asked of her directly, that is personhood rather than security policy. The Orbital Defense Ring, Solanis Command Gallery, sensitive fabrication, Deep-Space Sensor Hall, and Emergency Isolation Sector stay restricted absent a justified operational purpose. Known Space routes, traffic, and politics remain deliberately undeveloped, and Solanis has already found a deep-space traffic pattern that does not match known routes.",
-        "x": 58,
-        "y": 205,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/880b66b4-d3ae-401b-aad5-2625e19c7e8a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Lumina Major Operational Hub": true,
-          "Solanis Command Gallery": true,
-          "Orbital Defense Ring": true,
-          "Nexara Observation Deck": true,
-          "Deep-Space Survey Chamber": true,
-          "Docking Spine": true,
-          "Rotational Residential Ring": true,
-          "Deep-Space Sensor Hall": true,
-          "Station Fabrication Bay": true,
-          "Private Gate Arrival Chamber": true,
-          "Emergency Isolation Sector": true,
-          "Known Space Preparation Deck": true
-        }
+        "entryAreaId": "Lumina Major Operational Hub",
+        "parentRegion": "The Gate Approach"
       },
       "Order": {
         "order": 109
+      },
+      "Transform": {
+        "position": {
+          "x": 58,
+          "y": 205
+        }
+      },
+      "Name": {
+        "name": "Lumina Reach"
+      },
+      "Description": {
+        "text": "Lumina Reach is Contair's sovereign orbital station, not a city district and not on the surface at all, but a ring structure in orbit above Nexara, reached by a private gate link rather than by any public route. Curved rings, white-cobalt armor, elegant docking structures, rotational residences, and broad views of the planet make it calm, elegant, watchful, and self-contained, and the visual clutter the surface tolerates is simply absent here: quiet automation corridors, contained defense systems, and light kept low enough that the planet stays the brightest thing in most rooms. Solanis Contair manages station operations, automation, and scheduling, and people genuinely live and work up here. The station is neither closed nor public. Access follows legitimate purpose and operational responsibility rather than surname or social standing, so being Contair bypasses nothing, curiosity creates no access, no standing tour program exists, and House Dravon's permanent denial remains controlling. Residents and assigned personnel treat the gate as a commute. Lumina Reach is also the reason why attacking Vexorath stopped being something a house could plan as a territorial campaign, and it carries that fact without ever mentioning it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The station is neither closed nor public: access follows legitimate purpose and operational responsibility rather than surname or social standing, so being Contair bypasses nothing, curiosity creates no access, and no standing tour program exists. House Dravon's permanent denial remains controlling. Authorized visits, docking coordination, and ordinary access decisions sit with Solanis or with station systems under him and do not routinely climb to Rezulith, who engages where access becomes a genuine technical or defensive question. Lumina Major is central to station life, yet she is not equipment and is not the gatekeeper — when she declines something asked of her directly, that is personhood rather than security policy. The Orbital Defense Ring, Solanis Command Gallery, sensitive fabrication, Deep-Space Sensor Hall, and Emergency Isolation Sector stay restricted absent a justified operational purpose. Known Space routes, traffic, and politics remain deliberately undeveloped, and Solanis has already found a deep-space traffic pattern that does not match known routes."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/880b66b4-d3ae-401b-aad5-2625e19c7e8a.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

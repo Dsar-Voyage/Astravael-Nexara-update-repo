@@ -3,39 +3,49 @@
     "id": "The Hauler Yards",
     "components": {
       "Location": {
-        "name": "The Hauler Yards",
-        "region": "Hauler's Row",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The road-freight terminal on Helvyra's landward approach, where overland convoys terminate and the farm belt's produce and seasonal labour enter the city. Wide hardstanding aprons, staging lanes marked in route colour-code, open sky and dust. The rhythm here is arrival-and-turnaround rather than the river's tidal patience. This is where the road meets the rest of the interchange: roads come in, and transfer runs down to Routefall Market and the Grand Waypoint, which makes the yards the city's only established contact point with its hinterland. The long low shapes of vehicles built to cross a continent stand uncoupling on the aprons, a produce transfer hall behind them smells of the belt rather than the river, and a hiring wall posts the season's work. Convoy crews come off long hauls, transfer handlers and produce factors work the lanes, and seasonal farmhands arrive for a season and leave again. Corsair route contracts govern the traffic and Common Scale grading governs the produce, while the Bank Wardens have no authority out here at all. It is a freight terminal rather than a traveller terminus, since Lunar Gates are how travellers normally arrive, but nothing about the roads forbids a person walking in on one.",
-        "hiddenInfo": "A recent convoy arrived short, and the paperwork at the Route Inspection Post balances in a way that the load itself does not. More awkwardly, cargo that should have come by river has been arriving by road, at cost, and nobody involved will say why, which points at something on the Longreach that somebody wants avoided. The Bank Wardens have no authority out here, a fact convoy crews mention often and cheerfully, so the yards run on Corsair route contracts and Common Scale grading alone. The Hiring Wall posts seasonal work from before dawn and is exactly the kind of place Pell Odran passes through without staying: he fled a bonded-labour contract and keeps moving, and that contract can follow a person into the city through a posting board as easily as through a court. Produce failure in the belt would show up here first, in grades and volumes, days before the market or any household felt it.",
-        "x": 148,
-        "y": 118,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0cd13bcc-f749-49b2-afdd-cbe5020022ad.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Convoy Aprons": true,
-          "Staging Lanes": true,
-          "Produce Transfer Hall": true,
-          "The Hiring Wall": true,
-          "Crew Rest Rooms": true,
-          "Route Inspection Post": true
-        }
+        "entryAreaId": "Convoy Aprons",
+        "parentRegion": "Hauler's Row"
       },
       "Order": {
         "order": 114
+      },
+      "Transform": {
+        "position": {
+          "x": 148,
+          "y": 118
+        }
+      },
+      "Name": {
+        "name": "The Hauler Yards"
+      },
+      "Description": {
+        "text": "The road-freight terminal on Helvyra's landward approach, where overland convoys terminate and the farm belt's produce and seasonal labour enter the city. Wide hardstanding aprons, staging lanes marked in route colour-code, open sky and dust. The rhythm here is arrival-and-turnaround rather than the river's tidal patience. This is where the road meets the rest of the interchange: roads come in, and transfer runs down to Routefall Market and the Grand Waypoint, which makes the yards the city's only established contact point with its hinterland. The long low shapes of vehicles built to cross a continent stand uncoupling on the aprons, a produce transfer hall behind them smells of the belt rather than the river, and a hiring wall posts the season's work. Convoy crews come off long hauls, transfer handlers and produce factors work the lanes, and seasonal farmhands arrive for a season and leave again. Corsair route contracts govern the traffic and Common Scale grading governs the produce, while the Bank Wardens have no authority out here at all. It is a freight terminal rather than a traveller terminus, since Lunar Gates are how travellers normally arrive, but nothing about the roads forbids a person walking in on one."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "A recent convoy arrived short, and the paperwork at the Route Inspection Post balances in a way that the load itself does not. More awkwardly, cargo that should have come by river has been arriving by road, at cost, and nobody involved will say why, which points at something on the Longreach that somebody wants avoided. The Bank Wardens have no authority out here, a fact convoy crews mention often and cheerfully, so the yards run on Corsair route contracts and Common Scale grading alone. The Hiring Wall posts seasonal work from before dawn and is exactly the kind of place Pell Odran passes through without staying: he fled a bonded-labour contract and keeps moving, and that contract can follow a person into the city through a posting board as easily as through a court. Produce failure in the belt would show up here first, in grades and volumes, days before the market or any household felt it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0cd13bcc-f749-49b2-afdd-cbe5020022ad.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

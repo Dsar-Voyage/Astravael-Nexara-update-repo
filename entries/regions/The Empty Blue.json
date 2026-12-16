@@ -3,33 +3,43 @@
     "id": "The Empty Blue",
     "components": {
       "Region": {
-        "x": 8,
-        "y": -1,
-        "name": "The Empty Blue",
-        "basicInfo": "[Transit · Moderate] Nothing interrupts the surface in any direction: no rock, no bar, no change of colour that would mark shallower ground. The blue is even and strong, the swell regular, the light flat and high. Light goes into the water cleanly and comes back from well below the surface, giving the blue a depth of tone that has nothing to do with texture. Crossings are made without reference to anything below, and a flier who loses a heading has no means of recovering it from what is in sight. The sky is clear to every quarter and the horizon holds a sharp circle with no thickening anywhere on it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a4d8b47-616d-4195-b509-21efc4694f85.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing marks The Empty Blue but swell; the crossing is made on held height and remembered bearing. A downed traveller is a rescue only if someone saw them go down.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 8,
+          "y": -1
+        }
       },
       "Order": {
         "order": 7
+      },
+      "Name": {
+        "name": "The Empty Blue"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Nothing interrupts the surface in any direction: no rock, no bar, no change of colour that would mark shallower ground. The blue is even and strong, the swell regular, the light flat and high. Light goes into the water cleanly and comes back from well below the surface, giving the blue a depth of tone that has nothing to do with texture. Crossings are made without reference to anything below, and a flier who loses a heading has no means of recovering it from what is in sight. The sky is clear to every quarter and the horizon holds a sharp circle with no thickening anywhere on it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing marks The Empty Blue but swell; the crossing is made on held height and remembered bearing. A downed traveller is a rescue only if someone saw them go down."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a4d8b47-616d-4195-b509-21efc4694f85.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

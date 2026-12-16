@@ -3,33 +3,43 @@
     "id": "The Brightening Shallows",
     "components": {
       "Region": {
-        "x": 10,
-        "y": -17,
-        "name": "The Brightening Shallows",
-        "basicInfo": "[Transit · Moderate] Chop builds through this reach whenever the channel wind sets against the run of the water, and the surface breaks into short white ridges that carry a long way down its length. The colour stays bright regardless. Dark coastal rock lies along the eastern side, close enough to reach in bad air, and southbound fliers keep it in sight for that reason. That rock is the Ashen Coast, ash-pale over black and low to the water for the whole length of the cell. The white ridges of chop run down the channel rather than across it and hold together far past where they formed.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ea8ba0eb-e1a4-4883-aee8-00e9519039d2.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The Brightening Shallows offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Distance is the danger; the sea itself is indifferent.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 10,
+          "y": -17
+        }
       },
       "Order": {
         "order": 260
+      },
+      "Name": {
+        "name": "The Brightening Shallows"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Chop builds through this reach whenever the channel wind sets against the run of the water, and the surface breaks into short white ridges that carry a long way down its length. The colour stays bright regardless. Dark coastal rock lies along the eastern side, close enough to reach in bad air, and southbound fliers keep it in sight for that reason. That rock is the Ashen Coast, ash-pale over black and low to the water for the whole length of the cell. The white ridges of chop run down the channel rather than across it and hold together far past where they formed."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Brightening Shallows offers no rock, no bar and no rest, and the light off it is the main hazard by midday. Distance is the danger; the sea itself is indifferent."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ea8ba0eb-e1a4-4883-aee8-00e9519039d2.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

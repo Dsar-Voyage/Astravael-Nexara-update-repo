@@ -3,33 +3,43 @@
     "id": "Bright Coast Run",
     "components": {
       "Region": {
-        "x": 1,
-        "y": -9,
-        "name": "Bright Coast Run",
-        "basicInfo": "[Transit · Moderate] Along this stretch the sea holds an even bright blue, worked into low crests by a wind running down the line of the coast. The crests are small and regular and carry white only on the steepest of them. The Verdant Coast edges the frame to the east, green and continuous. Cloud is negligible and the light hard. Wind holds its direction without varying, which keeps the surface uniform from one edge of the frame to the other. Fliers on this line have ground within reach on one side and nothing at all on the other, which settles most route choices.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/717b68f7-3a03-4092-96af-e59b32c5fae8.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Bright Coast Run is transit air over deep water, crossed rather than visited. Weather arrives from the open quarter with little warning and no shelter.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 1,
+          "y": -9
+        }
       },
       "Order": {
         "order": 125
+      },
+      "Name": {
+        "name": "Bright Coast Run"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Along this stretch the sea holds an even bright blue, worked into low crests by a wind running down the line of the coast. The crests are small and regular and carry white only on the steepest of them. The Verdant Coast edges the frame to the east, green and continuous. Cloud is negligible and the light hard. Wind holds its direction without varying, which keeps the surface uniform from one edge of the frame to the other. Fliers on this line have ground within reach on one side and nothing at all on the other, which settles most route choices."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Bright Coast Run is transit air over deep water, crossed rather than visited. Weather arrives from the open quarter with little warning and no shelter."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/717b68f7-3a03-4092-96af-e59b32c5fae8.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

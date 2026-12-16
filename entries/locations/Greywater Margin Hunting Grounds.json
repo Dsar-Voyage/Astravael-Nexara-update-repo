@@ -3,36 +3,49 @@
     "id": "Greywater Margin Hunting Grounds",
     "components": {
       "Location": {
-        "name": "Greywater Margin Hunting Grounds",
-        "region": "Greywater Margin",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 3,
-        "y": -12,
-        "basicInfo": "Open ground and scattered stands of timber stretch along the forest margin where the continuous canopy finally breaks apart. This transition zone draws wildlife from both the forest and the open country beyond: Trailhounds work the margin alongside their handlers, Dustrunners probe from the waste, and Fieldmoth swarms drift from the beacon lines after nightfall. With its mix of tree cover and open terrain, the borderland serves as natural hunting territory.",
-        "hiddenInfo": "Helvyra's route maintenance crews use the margin as a staging area for forest patrols, while an informal market in pelts, Dustrunner teeth, and Fieldmoth wing cases operates out of a camp that no one officially acknowledges. Although the camp sits on technically unclaimed ground, a Dravon patrol has started visiting every second week—a routine that the traders interpret as a protection arrangement and Dravon interprets as a census.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd3c4f5a-a53d-4375-bdfc-52148587b8c5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Forest Edge": true,
-          "Open Margin": true,
-          "Trader Camp": true
-        }
+        "entryAreaId": "Forest Edge",
+        "parentRegion": "Greywater Margin"
       },
       "Order": {
         "order": 154
+      },
+      "Transform": {
+        "position": {
+          "x": 3,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "Greywater Margin Hunting Grounds"
+      },
+      "Description": {
+        "text": "Open ground and scattered stands of timber stretch along the forest margin where the continuous canopy finally breaks apart. This transition zone draws wildlife from both the forest and the open country beyond: Trailhounds work the margin alongside their handlers, Dustrunners probe from the waste, and Fieldmoth swarms drift from the beacon lines after nightfall. With its mix of tree cover and open terrain, the borderland serves as natural hunting territory."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Helvyra's route maintenance crews use the margin as a staging area for forest patrols, while an informal market in pelts, Dustrunner teeth, and Fieldmoth wing cases operates out of a camp that no one officially acknowledges. Although the camp sits on technically unclaimed ground, a Dravon patrol has started visiting every second week—a routine that the traders interpret as a protection arrangement and Dravon interprets as a census."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd3c4f5a-a53d-4375-bdfc-52148587b8c5.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

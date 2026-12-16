@@ -3,48 +3,49 @@
     "id": "Open Contract Hall",
     "components": {
       "Location": {
-        "name": "Open Contract Hall",
-        "region": "Hundred Houses",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The capital's central place for jobs, apprenticeships, public contracts and independent work, connecting workers, professionals, students, houses, businesses and institutions in one enormous hall. It is one of the clearest expressions of Relstaris's promise that anyone can become anything, and one of the clearest demonstrations of how easily opportunity turns into exploitation. Ambitious, crowded, hopeful and entirely transactional. The building is a single great volume of pale grey stone and star-glass on a star-metal frame, galleries stacked around an open floor, its listing boards mounted on panels that were cut into a Dravon-era corridor wall and never fully disguised. Old conduits carry the board lighting, and the brass rails along the galleries have been polished by hands rather than by staff. Corelight falls through the high glazing onto the public floor and marks the hiring day, the crowd thickest before it reaches full daytime intensity and thinning as it drops, with the immediate queue still standing well into the evening shift. Registration is free and most of what happens here is not: credential checks, contract reviews, arbitration filings and the cost of the days spent waiting.\n\nWork on offer here: Relstaris — The Signed Shift (ask Branna Sol).",
-        "hiddenInfo": "The Hall's rules are sound, though actual enforcement depends on who complains. Staff in the Fair Contract Review Office are currently tracking a contract template circulating across the public floor that is legal, readable, and carefully engineered to trap the signer in unpaid obligation. It has already surfaced under three different employer names. Meanwhile, Sol contractors continue to be offered a disproportionate share of dangerous work through the Sol Contractor Board. An organizer is building a case from the Disputed Payment Court's records to prove the broader pattern rather than the individual incidents. A major house is recruiting a specialist away from a family business that will not survive the loss. Underworld recruiters are copying public listings word for word and running interviews two streets away, which is why the Reputation Verification Desk has started checking employers as well as applicants. The files on failed jobs, injuries, and disappearances are kept in the Closed Contract Archive, and someone has been requesting rather too many of them.",
-        "x": 200,
-        "y": 157,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/80461501-56ae-4b80-9fd2-9a6bfbb83bed.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Public Job Floor": true,
-          "Professional Contract Gallery": true,
-          "Apprenticeship Court": true,
-          "Independent Contractor Hall": true,
-          "Civic Service Desk": true,
-          "Academy Graduate Lane": true,
-          "House Recruitment Rooms": true,
-          "Sol Contractor Board": true,
-          "Fair Contract Review Office": true,
-          "Disputed Payment Court": true,
-          "Reputation Verification Desk": true,
-          "Second Career Pavilion": true,
-          "Anonymous Talent Demonstration Rooms": true,
-          "Closed Contract Archive": true,
-          "Immediate Work Queue": true
-        }
+        "entryAreaId": "Public Job Floor",
+        "parentRegion": "Hundred Houses"
       },
       "Order": {
         "order": 72
+      },
+      "Transform": {
+        "position": {
+          "x": 200,
+          "y": 157
+        }
+      },
+      "Name": {
+        "name": "Open Contract Hall"
+      },
+      "Description": {
+        "text": "The capital's central place for jobs, apprenticeships, public contracts and independent work, connecting workers, professionals, students, houses, businesses and institutions in one enormous hall. It is one of the clearest expressions of Relstaris's promise that anyone can become anything, and one of the clearest demonstrations of how easily opportunity turns into exploitation. Ambitious, crowded, hopeful and entirely transactional. The building is a single great volume of pale grey stone and star-glass on a star-metal frame, galleries stacked around an open floor, its listing boards mounted on panels that were cut into a Dravon-era corridor wall and never fully disguised. Old conduits carry the board lighting, and the brass rails along the galleries have been polished by hands rather than by staff. Corelight falls through the high glazing onto the public floor and marks the hiring day, the crowd thickest before it reaches full daytime intensity and thinning as it drops, with the immediate queue still standing well into the evening shift. Registration is free and most of what happens here is not: credential checks, contract reviews, arbitration filings and the cost of the days spent waiting.\n\nWork on offer here: Relstaris — The Signed Shift (ask Branna Sol)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Hall's rules are sound, though actual enforcement depends on who complains. Staff in the Fair Contract Review Office are currently tracking a contract template circulating across the public floor that is legal, readable, and carefully engineered to trap the signer in unpaid obligation. It has already surfaced under three different employer names. Meanwhile, Sol contractors continue to be offered a disproportionate share of dangerous work through the Sol Contractor Board. An organizer is building a case from the Disputed Payment Court's records to prove the broader pattern rather than the individual incidents. A major house is recruiting a specialist away from a family business that will not survive the loss. Underworld recruiters are copying public listings word for word and running interviews two streets away, which is why the Reputation Verification Desk has started checking employers as well as applicants. The files on failed jobs, injuries, and disappearances are kept in the Closed Contract Archive, and someone has been requesting rather too many of them."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/80461501-56ae-4b80-9fd2-9a6bfbb83bed.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

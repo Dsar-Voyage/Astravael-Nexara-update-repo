@@ -3,33 +3,43 @@
     "id": "The Crusted Vents",
     "components": {
       "Region": {
-        "x": 16,
-        "y": -12,
-        "name": "The Crusted Vents",
-        "basicInfo": "[Transit · Severe] Crusted flow fields cover this ground, black and ridged, with lava showing in narrow lines where the crust is thinnest. Vents on the higher ground release steam in steady columns. A hardened service route crosses the field on piers, its deck plated and its rail ember-marked, and the glow under the crust is bright enough to follow the route by. The deck plating is ribbed for grip and warm through a boot sole, the piers footed on the thickest crust the field offers. Ground either side of the piers will not carry weight.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/79bcf4ae-1ba5-4aaf-91b4-b2aab12f5902.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Steam stands off the vents at The Crusted Vents in steady columns, and lava shows where the crust is thinnest. The piered service route is Ignivex's and is watched from the Wellhead Fields; leaving it is the danger.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 16,
+          "y": -12
+        }
       },
       "Order": {
         "order": 191
+      },
+      "Name": {
+        "name": "The Crusted Vents"
+      },
+      "Description": {
+        "text": "[Transit · Severe] Crusted flow fields cover this ground, black and ridged, with lava showing in narrow lines where the crust is thinnest. Vents on the higher ground release steam in steady columns. A hardened service route crosses the field on piers, its deck plated and its rail ember-marked, and the glow under the crust is bright enough to follow the route by. The deck plating is ribbed for grip and warm through a boot sole, the piers footed on the thickest crust the field offers. Ground either side of the piers will not carry weight."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Steam stands off the vents at The Crusted Vents in steady columns, and lava shows where the crust is thinnest. The piered service route is Ignivex's and is watched from the Wellhead Fields; leaving it is the danger."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/79bcf4ae-1ba5-4aaf-91b4-b2aab12f5902.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

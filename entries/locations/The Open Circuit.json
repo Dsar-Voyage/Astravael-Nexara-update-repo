@@ -3,47 +3,49 @@
     "id": "The Open Circuit",
     "components": {
       "Location": {
-        "name": "The Open Circuit",
-        "region": "Academy Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "A public and commercial training district operating entirely outside the Academy, The Open Circuit serves residents who are not students, professionals seeking specialized instruction, visitors testing unfamiliar techniques, and anyone who cannot or will not enter house-controlled training. Private instructors, rental gear, and open floors are available to whoever can pay the daily rate, making the district active, competitive, and occasionally exploitative. Physically, it is a run of converted halls in gray-green stone and dulled star-glass—older star-metal structures reroofed and subdivided by successive owners, with reused conduit feeding the lighting rigs and the soft-field boundaries that keep the interior volumes usable. Because frontages are painted by whoever holds the lease, the street reads as a row of competing claims rather than a single district identity. Corelight crosses the halls through clerestory slots to mark the trading day; the floors grow busiest as the light rises toward working hours and swell again after it drops for the evening, while the cheapest rates fall during the maintenance window. Floor time, instruction, gear rental, certification, and recovery programs are all priced and posted. The district asks for money rather than a house name, which is the exact reason people come to it.",
-        "hiddenInfo": "The Circuit's openness is its strength and its weakness: anyone may teach here, and the False Master Investigation Office exists because of what that permits. It is currently building a case against an instructor whose fabricated record has already cost two clients serious injuries, and the man has moved halls twice to stay ahead of it. The Unlicensed Door has reopened under new ownership again, with the same equipment and a different name over it. Challenge Broker Hall arranges legal contests, but at least one current arrangement is a cover for something else entirely, and the broker involved may not know it. A disgraced Academy student is rebuilding out here where nobody checks transcripts, training beside a minor-house instructor whose reputation is climbing fast enough to attract house attention. Begin Again Court keeps the district honest about what it sells, since most of the people crossing it are proof that talent and a career are different things.",
-        "x": 150,
-        "y": -165,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fea2f6c5-2dd9-4f06-81c9-45ecf0be2493.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Public Training Floors": true,
-          "Private Instructor Row": true,
-          "Cross-Discipline Hall": true,
-          "Aerial Practice Volume": true,
-          "Controlled Impact Court": true,
-          "Precision Studio": true,
-          "Professional Certification Office": true,
-          "Recovery House": true,
-          "Equipment Rental Exchange": true,
-          "Public Demonstration Stage": true,
-          "Challenge Broker Hall": true,
-          "False Master Investigation Office": true,
-          "Unlicensed Door": true,
-          "Begin Again Court": true
-        }
+        "entryAreaId": "Public Training Floors",
+        "parentRegion": "Academy Quarter"
       },
       "Order": {
         "order": 67
+      },
+      "Transform": {
+        "position": {
+          "x": 150,
+          "y": -165
+        }
+      },
+      "Name": {
+        "name": "The Open Circuit"
+      },
+      "Description": {
+        "text": "A public and commercial training district operating entirely outside the Academy, The Open Circuit serves residents who are not students, professionals seeking specialized instruction, visitors testing unfamiliar techniques, and anyone who cannot or will not enter house-controlled training. Private instructors, rental gear, and open floors are available to whoever can pay the daily rate, making the district active, competitive, and occasionally exploitative. Physically, it is a run of converted halls in gray-green stone and dulled star-glass—older star-metal structures reroofed and subdivided by successive owners, with reused conduit feeding the lighting rigs and the soft-field boundaries that keep the interior volumes usable. Because frontages are painted by whoever holds the lease, the street reads as a row of competing claims rather than a single district identity. Corelight crosses the halls through clerestory slots to mark the trading day; the floors grow busiest as the light rises toward working hours and swell again after it drops for the evening, while the cheapest rates fall during the maintenance window. Floor time, instruction, gear rental, certification, and recovery programs are all priced and posted. The district asks for money rather than a house name, which is the exact reason people come to it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Circuit's openness is its strength and its weakness: anyone may teach here, and the False Master Investigation Office exists because of what that permits. It is currently building a case against an instructor whose fabricated record has already cost two clients serious injuries, and the man has moved halls twice to stay ahead of it. The Unlicensed Door has reopened under new ownership again, with the same equipment and a different name over it. Challenge Broker Hall arranges legal contests, but at least one current arrangement is a cover for something else entirely, and the broker involved may not know it. A disgraced Academy student is rebuilding out here where nobody checks transcripts, training beside a minor-house instructor whose reputation is climbing fast enough to attract house attention. Begin Again Court keeps the district honest about what it sells, since most of the people crossing it are proof that talent and a career are different things."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fea2f6c5-2dd9-4f06-81c9-45ecf0be2493.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

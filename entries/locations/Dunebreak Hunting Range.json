@@ -3,37 +3,49 @@
     "id": "Dunebreak Hunting Range",
     "components": {
       "Location": {
-        "name": "Dunebreak Hunting Range",
-        "region": "Dune Country",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 10,
-        "x": 0,
-        "y": 0,
-        "basicInfo": "Open desert country stretches across the range, where stabilized dune ridges alternate with hard-packed gravel flats. Herds of Slowhide Grazers move through the scrub-dotted troughs between the dunes, while Dustrunner packs shadow them from the ridge crests above. Across this exposed terrain, wind-carved rock outcrops offer the only shade and shelter.",
-        "hiddenInfo": "Dustrunner packs use the dune ridges to run coordinated pursuit hunts. Slowhide Grazers are territorial and dangerous when cornered inside the narrow troughs. Salvage teams coming out of Dustfall occasionally cross this ground, leaving cached water supplies behind in marked rock shelters. Sand conditions change with the direction of the wind, so a flat crossing that is open at dawn can be dune-blocked by midday.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c8d8ae5d-561b-49e7-8b9d-612b12017772.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Gravel Flat": true,
-          "Dune Ridge Crest": true,
-          "Scrub Trough": true,
-          "Rock Outcrop Shelter": true
-        }
+        "entryAreaId": "Gravel Flat",
+        "parentRegion": "Dune Country"
       },
       "Order": {
         "order": 130
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Dunebreak Hunting Range"
+      },
+      "Description": {
+        "text": "Open desert country stretches across the range, where stabilized dune ridges alternate with hard-packed gravel flats. Herds of Slowhide Grazers move through the scrub-dotted troughs between the dunes, while Dustrunner packs shadow them from the ridge crests above. Across this exposed terrain, wind-carved rock outcrops offer the only shade and shelter."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Dustrunner packs use the dune ridges to run coordinated pursuit hunts. Slowhide Grazers are territorial and dangerous when cornered inside the narrow troughs. Salvage teams coming out of Dustfall occasionally cross this ground, leaving cached water supplies behind in marked rock shelters. Sand conditions change with the direction of the wind, so a flat crossing that is open at dawn can be dune-blocked by midday."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c8d8ae5d-561b-49e7-8b9d-612b12017772.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 10
       }
     }
   }

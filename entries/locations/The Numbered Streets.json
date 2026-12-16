@@ -3,38 +3,49 @@
     "id": "The Numbered Streets",
     "components": {
       "Location": {
-        "name": "The Numbered Streets",
-        "region": "gTKLrPB1",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "x": 17,
-        "y": -6,
-        "basicInfo": "In Quilrath's eastern working district, streets meet at strict right angles and go by numbers instead of names. Dark-toned, unbroken composite frontages line the thoroughfares, marked with red command-lines that burn dimmer than those in the inner city. Laid out purely for efficiency, the grid has never been redesigned. Its residents are industrial workers, maintenance crews, lower-grade administrators, and the families of people who lived here before Dravon took hold and now have nowhere else to go. The district remains orderly, functional, and largely forgotten by anyone who does not live within its grid.",
-        "hiddenInfo": "Nivarek imposed the street-numbering system during the first census after Dravon consolidated Quilrath, stripping away the original neighborhood names that locals still use among themselves. Everyone living on Street 14 still calls it Ashwall Lane, and even the Dravon census clerk who processes that block's records has begun using the old name without realizing it. Meanwhile, an Unbroken Accord contact operates out of a repair shop on Street 22, quietly running a document service that helps residents correct Standing Grade errors without risking the official appeals process.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f92dfbb3-5794-4c68-b2be-537ed61707d9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Street 14 Block": true,
-          "Street 22 Junction": true,
-          "The Shift Canteen": true,
-          "Patrol Kiosk": true,
-          "Drainage Works": true
-        }
+        "entryAreaId": "Street 14 Block",
+        "parentRegion": "gTKLrPB1"
       },
       "Order": {
         "order": 157
+      },
+      "Transform": {
+        "position": {
+          "x": 17,
+          "y": -6
+        }
+      },
+      "Name": {
+        "name": "The Numbered Streets"
+      },
+      "Description": {
+        "text": "In Quilrath's eastern working district, streets meet at strict right angles and go by numbers instead of names. Dark-toned, unbroken composite frontages line the thoroughfares, marked with red command-lines that burn dimmer than those in the inner city. Laid out purely for efficiency, the grid has never been redesigned. Its residents are industrial workers, maintenance crews, lower-grade administrators, and the families of people who lived here before Dravon took hold and now have nowhere else to go. The district remains orderly, functional, and largely forgotten by anyone who does not live within its grid."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Nivarek imposed the street-numbering system during the first census after Dravon consolidated Quilrath, stripping away the original neighborhood names that locals still use among themselves. Everyone living on Street 14 still calls it Ashwall Lane, and even the Dravon census clerk who processes that block's records has begun using the old name without realizing it. Meanwhile, an Unbroken Accord contact operates out of a repair shop on Street 22, quietly running a document service that helps residents correct Standing Grade errors without risking the official appeals process."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f92dfbb3-5794-4c68-b2be-537ed61707d9.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

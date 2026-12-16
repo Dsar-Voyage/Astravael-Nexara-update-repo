@@ -3,33 +3,43 @@
     "id": "The Walkway Warrens",
     "components": {
       "Region": {
-        "x": 13,
-        "y": -17,
-        "name": "The Walkway Warrens",
-        "basicInfo": "[Transit · Moderate] Built ground almost wall to wall, and none of it planned — cargo modules stacked into blocks, alien-metal sheeting lapped over old stone, reinforced glass salvaged in whatever sizes came to hand. Rooftop walkways cross between the stacks, so most movement happens a level above the lanes. Patched environmental towers stand clear of the roofline with ducting strapped on in later layers. The lanes below run narrow and shaded, floored in swept dirt with offcut plate laid where the dirt turns to dust. Sound comes down from overhead rather than along, footfall carrying on the walkway decking. Part of Dustfall.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/857f4905-13fc-4d85-aa9b-d2e85846c5df.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 5,
-          "max": 33
-        },
-        "factions": [],
-        "hiddenInfo": "The Walkway Warrens is service ground for Dustfall, crossed daily and rarely mentioned. Collectors, guy lines and dust; the beacon line is close.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 13,
+          "y": -17
+        }
       },
       "Order": {
         "order": 357
+      },
+      "Name": {
+        "name": "The Walkway Warrens"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Built ground almost wall to wall, and none of it planned — cargo modules stacked into blocks, alien-metal sheeting lapped over old stone, reinforced glass salvaged in whatever sizes came to hand. Rooftop walkways cross between the stacks, so most movement happens a level above the lanes. Patched environmental towers stand clear of the roofline with ducting strapped on in later layers. The lanes below run narrow and shaded, floored in swept dirt with offcut plate laid where the dirt turns to dust. Sound comes down from overhead rather than along, footfall carrying on the walkway decking. Part of Dustfall."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Walkway Warrens is service ground for Dustfall, crossed daily and rarely mentioned. Collectors, guy lines and dust; the beacon line is close."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/857f4905-13fc-4d85-aa9b-d2e85846c5df.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 33
       }
     }
   }

@@ -3,39 +3,49 @@
     "id": "The Common Scale Hall",
     "components": {
       "Location": {
-        "name": "The Common Scale Hall",
-        "region": "Forgeworks Ground",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "basicInfo": "This is Helvyra's standards body: weights, measures, cargo grading, and the certification behind every honest transaction. Deliberately unimpressive from outside and immaculate within, it stands on the west bank between the Ledger District and the Forge Rows and under no house at all. The most boring and most powerful honest work in the city happens here. Its position is a statement in itself, at the working quarters' center of gravity rather than beside any house, adjoining neither, with a public entrance at street level that anyone may walk through. Inside, calibration rooms are held at fixed conditions, the reference standards themselves sit under seal, and a public grading floor lets anyone watch their own cargo assessed. Days run to grading, calibration, seal issue, and hearings on standards questions, all of it slow, exact, and unglamorous. The Hall certifies for the Waypoint, the Market, the Quays, the Hauler Yards, and the Forgeworks without preference among them. It is staffed by minor-house and independent arbiters and never by Corsairs, and that independence is exactly what makes the Corsair network trustworthy. Its seal is the most forged object on Nexara, a fact the building treats as an operating condition rather than an insult.",
-        "hiddenInfo": "A forged Common Scale seal is circulating on premium cargo, and Verel Ondin is the senior arbiter tracing it, which means comparing register entries in the Records Vault against consignments that should not exist. The trail runs toward Oren Varriko's impossibly perfect bond across the district, and canon leaves open whether one forger made both. The Hall's independence is structurally load-bearing for the entire city: it stands under no house, is staffed by minor-house and independent arbiters and never by Corsairs, and its neutrality is exactly what makes the Corsair network trustworthy. That makes an arbiter under pressure the most dangerous thing that could happen here, and pressure is being applied. Tampering with a Sealed Reference would be worse still and almost undetectable from outside, since everything downstream would simply agree with the corrupted standard. Certification can also be withheld, entirely lawfully, at a moment that ruins someone.",
-        "x": -103,
-        "y": 148,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d859163a-f1b2-404b-becc-31bf1c5cc663.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Public Grading Floor": true,
-          "Calibration Rooms": true,
-          "The Sealed References": true,
-          "Seal Issue Office": true,
-          "Arbiters' Chambers": true,
-          "Records Vault": true
-        }
+        "entryAreaId": "Public Grading Floor",
+        "parentRegion": "Forgeworks Ground"
       },
       "Order": {
         "order": 117
+      },
+      "Transform": {
+        "position": {
+          "x": -103,
+          "y": 148
+        }
+      },
+      "Name": {
+        "name": "The Common Scale Hall"
+      },
+      "Description": {
+        "text": "This is Helvyra's standards body: weights, measures, cargo grading, and the certification behind every honest transaction. Deliberately unimpressive from outside and immaculate within, it stands on the west bank between the Ledger District and the Forge Rows and under no house at all. The most boring and most powerful honest work in the city happens here. Its position is a statement in itself, at the working quarters' center of gravity rather than beside any house, adjoining neither, with a public entrance at street level that anyone may walk through. Inside, calibration rooms are held at fixed conditions, the reference standards themselves sit under seal, and a public grading floor lets anyone watch their own cargo assessed. Days run to grading, calibration, seal issue, and hearings on standards questions, all of it slow, exact, and unglamorous. The Hall certifies for the Waypoint, the Market, the Quays, the Hauler Yards, and the Forgeworks without preference among them. It is staffed by minor-house and independent arbiters and never by Corsairs, and that independence is exactly what makes the Corsair network trustworthy. Its seal is the most forged object on Nexara, a fact the building treats as an operating condition rather than an insult."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "A forged Common Scale seal is circulating on premium cargo, and Verel Ondin is the senior arbiter tracing it, which means comparing register entries in the Records Vault against consignments that should not exist. The trail runs toward Oren Varriko's impossibly perfect bond across the district, and canon leaves open whether one forger made both. The Hall's independence is structurally load-bearing for the entire city: it stands under no house, is staffed by minor-house and independent arbiters and never by Corsairs, and its neutrality is exactly what makes the Corsair network trustworthy. That makes an arbiter under pressure the most dangerous thing that could happen here, and pressure is being applied. Tampering with a Sealed Reference would be worse still and almost undetectable from outside, since everything downstream would simply agree with the corrupted standard. Certification can also be withheld, entirely lawfully, at a moment that ruins someone."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d859163a-f1b2-404b-becc-31bf1c5cc663.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

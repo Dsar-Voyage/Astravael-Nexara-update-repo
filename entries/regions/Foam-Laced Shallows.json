@@ -3,33 +3,43 @@
     "id": "Foam-Laced Shallows",
     "components": {
       "Region": {
-        "x": 3,
-        "y": -2,
-        "name": "Foam-Laced Shallows",
-        "basicInfo": "[Transit · Moderate] Foam laces the water in long torn lines, the swell steep enough to break at its crests and pale enough underneath to show green where it thins. Crests collapse forward instead of rolling, throwing their water ahead of them and leaving a pale stain that the following crest crosses. Above the horizon the sky carries scattered cloud with clear gaps between. Wind comes across rather than along the swell, which leaves the surface confused. The horizon is visible but broken by the swell itself, rising and dropping as the nearer water lifts. Fliers hold height through it and do not try to read a heading off the wave pattern.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/94fac9e1-2f1b-424f-9d49-da6c806d21be.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The colour of Foam-Laced Shallows says nothing about what lies beneath, and nothing here will catch a tired flier. Distance is the danger; the sea itself is indifferent.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 3,
+          "y": -2
+        }
       },
       "Order": {
         "order": 22
+      },
+      "Name": {
+        "name": "Foam-Laced Shallows"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Foam laces the water in long torn lines, the swell steep enough to break at its crests and pale enough underneath to show green where it thins. Crests collapse forward instead of rolling, throwing their water ahead of them and leaving a pale stain that the following crest crosses. Above the horizon the sky carries scattered cloud with clear gaps between. Wind comes across rather than along the swell, which leaves the surface confused. The horizon is visible but broken by the swell itself, rising and dropping as the nearer water lifts. Fliers hold height through it and do not try to read a heading off the wave pattern."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The colour of Foam-Laced Shallows says nothing about what lies beneath, and nothing here will catch a tired flier. Distance is the danger; the sea itself is indifferent."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/94fac9e1-2f1b-424f-9d49-da6c806d21be.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

@@ -3,38 +3,51 @@
     "id": "Worn Freight Ground",
     "components": {
       "Region": {
-        "x": 18,
-        "y": -9,
-        "name": "Worn Freight Ground",
-        "basicInfo": "[Transit · High] Worn pale rock takes up most of this ground, close enough to the freight country eastward that crossing traffic has polished lines into it. Ash has been swept out of the shallow seams by use and wind together. The stone holds heat and gives it back well into the evening. Underfoot it is smooth and fine-grained, giving little purchase along the polished stretches. Those polished lines run darker than the rock around them and stay visible when nothing else marks a way across. Ground this open offers no cover worth the name at any hour of the day.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 18,
+          "y": -9
+        }
+      },
+      "Order": {
+        "order": 138
+      },
+      "Name": {
+        "name": "Worn Freight Ground"
+      },
+      "Description": {
+        "text": "[Transit · High] Worn pale rock takes up most of this ground, close enough to the freight country eastward that crossing traffic has polished lines into it. Ash has been swept out of the shallow seams by use and wind together. The stone holds heat and gives it back well into the evening. Underfoot it is smooth and fine-grained, giving little purchase along the polished stretches. Those polished lines run darker than the rock around them and stay visible when nothing else marks a way across. Ground this open offers no cover worth the name at any hour of the day."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Worn Freight Ground is corridor ground, one stretch of the functional sequence between the Quiet Mile, the Handoff and the North Routehead. Cover shelters danger as readily as travellers, and an ambush needs story evidence, not assumption."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
             },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ff5b2cd9-dd17-4d24-837e-edd896551a8b.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 10,
-          "max": 35
-        },
-        "factions": [
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ff5b2cd9-dd17-4d24-837e-edd896551a8b.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 35
+      },
+      "FactionPresence": {
+        "factionIds": [
           "The Bent Halo",
           "The Unbroken Accord",
           "The Claimants",
           "The Last Line Company"
-        ],
-        "hiddenInfo": "Worn Freight Ground is corridor ground, one stretch of the functional sequence between the Quiet Mile, the Handoff and the North Routehead. Cover shelters danger as readily as travellers, and an ambush needs story evidence, not assumption.",
-        "initialKnown": false
-      },
-      "Order": {
-        "order": 138
+        ]
       }
     }
   }

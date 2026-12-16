@@ -3,45 +3,49 @@
     "id": "Vexorath Exchange",
     "components": {
       "Location": {
-        "name": "Vexorath Exchange",
-        "region": "Civic Systems Level",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Exchange serves as Vexorath's public trade and social hub, where components, tools, prototypes, contracts, and information change hands across a busy, technical, and commercially controlled floor. The building keeps the city's architectural register but wears it harder: white structural framing is scuffed at hand height against charcoal recesses, cobalt guidance lines are rubbed pale where foot traffic actually moves, and repair channels stand open overhead so a trader can point directly at a fault rather than describe it. Independent inventors keep tables here alongside material brokers and toolwrights, while the city's eating and drinking life runs through the same building, keeping the space genuinely social rather than merely transactional. Outsiders are welcome to trade within Vexorath's existing entry rules, which include the permanent Dravon bar. Because Contair does not sell every invention—classifying technology by risk, reproducibility, political consequence, and maintenance burden—some of what buyers ask for here is politely unavailable anywhere. The overall scale, stall structure, pricing, opening pattern, and exact rules on who is permitted to trade all remain unestablished. In practice, the floor sounds like a hundred people being precise at once, and near the tool end it smells of oil and cut metal.\n\nWork on offer here: Vexorath — The Drone That Won't Land; Trade — Running the Lot to Helvyra.",
-        "hiddenInfo": "The Exchange supports component hunts, contract disputes, fraudulent Contair goods, independent inventors, Corsair deals, Dustfall buyers, and technology that should not have reached the public floor — with that last risk serving as the live worry. Contair does not sell every invention, instead classifying technology by risk, reproducibility, political consequence, and maintenance burden, while a Dravon-derived component turning up inside a public system remains a standing hook. Counterfeit Contair marks are a planetary problem rather than a merely local one: Relstaris maintains its own Vexorath Verification Desk for the exact same reason this floor keeps an authenticity station. Meanwhile, the Vexorath Waypoint is the origin point of the planet-wide sign tradition: the Corsair trade post operates under a permit requiring an unflattering sign about Xyren Corsair, a condition written into the permit by Rezulith herself and now repeated at every Waypoint on Nexara. Inside The Overclock, two long-serving bartender drones display harmless quirks acquired from years of local adaptation, though a quirky drone is not automatically a person.",
-        "x": 68,
-        "y": -192,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f390926a-d231-4d9b-9935-1017fff9689b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Component Floor": true,
-          "Prototype Demonstration Court": true,
-          "Material Broker Rows": true,
-          "Restricted Technology Counter": true,
-          "Toolwright Gallery": true,
-          "Repair Contract Board": true,
-          "Independent Inventor Tables": true,
-          "Verification and Authenticity Station": true,
-          "Quiet Negotiation Rooms": true,
-          "Vexorath Waypoint": true,
-          "The Overclock": true,
-          "A Small Adjustment": true
-        }
+        "entryAreaId": "Main Component Floor",
+        "parentRegion": "Civic Systems Level"
       },
       "Order": {
         "order": 103
+      },
+      "Transform": {
+        "position": {
+          "x": 68,
+          "y": -192
+        }
+      },
+      "Name": {
+        "name": "Vexorath Exchange"
+      },
+      "Description": {
+        "text": "The Exchange serves as Vexorath's public trade and social hub, where components, tools, prototypes, contracts, and information change hands across a busy, technical, and commercially controlled floor. The building keeps the city's architectural register but wears it harder: white structural framing is scuffed at hand height against charcoal recesses, cobalt guidance lines are rubbed pale where foot traffic actually moves, and repair channels stand open overhead so a trader can point directly at a fault rather than describe it. Independent inventors keep tables here alongside material brokers and toolwrights, while the city's eating and drinking life runs through the same building, keeping the space genuinely social rather than merely transactional. Outsiders are welcome to trade within Vexorath's existing entry rules, which include the permanent Dravon bar. Because Contair does not sell every invention—classifying technology by risk, reproducibility, political consequence, and maintenance burden—some of what buyers ask for here is politely unavailable anywhere. The overall scale, stall structure, pricing, opening pattern, and exact rules on who is permitted to trade all remain unestablished. In practice, the floor sounds like a hundred people being precise at once, and near the tool end it smells of oil and cut metal.\n\nWork on offer here: Vexorath — The Drone That Won't Land; Trade — Running the Lot to Helvyra."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Exchange supports component hunts, contract disputes, fraudulent Contair goods, independent inventors, Corsair deals, Dustfall buyers, and technology that should not have reached the public floor — with that last risk serving as the live worry. Contair does not sell every invention, instead classifying technology by risk, reproducibility, political consequence, and maintenance burden, while a Dravon-derived component turning up inside a public system remains a standing hook. Counterfeit Contair marks are a planetary problem rather than a merely local one: Relstaris maintains its own Vexorath Verification Desk for the exact same reason this floor keeps an authenticity station. Meanwhile, the Vexorath Waypoint is the origin point of the planet-wide sign tradition: the Corsair trade post operates under a permit requiring an unflattering sign about Xyren Corsair, a condition written into the permit by Rezulith herself and now repeated at every Waypoint on Nexara. Inside The Overclock, two long-serving bartender drones display harmless quirks acquired from years of local adaptation, though a quirky drone is not automatically a person."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f390926a-d231-4d9b-9935-1017fff9689b.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

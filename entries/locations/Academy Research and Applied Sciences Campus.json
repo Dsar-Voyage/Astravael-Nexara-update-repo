@@ -3,49 +3,49 @@
     "id": "Academy Research and Applied Sciences Campus",
     "components": {
       "Location": {
-        "name": "Academy Research and Applied Sciences Campus",
-        "region": "Academy Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Academy's research campus brings Contair-trained engineers, Myralis medical specialists, independent scholars, house-funded programs, and visiting Helvyran magical researchers together along the same corridors. Its institutes cover applied systems, affinity theory, medicine, materials, and Core systems history. The tone is intellectual, competitive, experimental, and heavily regulated. The buildings are pale composite and green-tinted star-glass set on star-metal frames, connected by covered walks and stacked so that a laboratory sits above a workshop and below an office, with old conduit runs left in place along the ceilings and quietly reused to carry instrument power. Nothing is one color: each institute has repainted its own frontage over the decades, and nobody has ever made them agree. Corelight enters through the green glass as a cool wash and shifts on the city's routing, which the campus reads as its clock, with the deepest instrument work scheduled into the low maintenance window when the supply is steadiest. An ordinary day is bookings, refusals, and paperwork: test slots, review filings, subject consents, and verification queues. Funding is visible everywhere, since sponsors are named on the bays they pay for, and equipment, materials, and chamber time all cost money that somebody has to have raised.\n\nWork on offer here: Study — Readings from the Flooded Foundation (ask Nexis Contair).",
-        "hiddenInfo": "Regulation here is far from decorative. The Ethics and Risk Review Court can stop a project outright, and the Contair Verification Annex can refuse a modification no matter who funded it—a refusal currently sitting between a house sponsor and a team that assumed approval would be a formality. Suppression remains the campus's recurring problem: one house is pressing to bury a result that embarrasses it, while a junior scholar's discovery is being reframed in a sponsor's publications as the sponsor's own achievement. Meanwhile, the Comparative Magic and Affinity Institute has turned unexpectedly political because a magical method solved a problem where affinity-based work had failed for two full cycles, and the professional resentment is real. A project shelved as a failure years ago has also proven commercially valuable, and more than one party has been reading the Failed Project Archive with renewed interest. Beyond that, a medical ethics dispute involving synthetic-person review currently sits open before the Ethics Court, and an old Core systems theory recovered on this campus directly contradicts the version of Relstaris history taught by the Republic.",
-        "x": 23,
-        "y": 110,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ea849ab-b610-4587-a49f-9d333c9a1948.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Applied Systems Institute": true,
-          "Affinity Theory Laboratories": true,
-          "Comparative Magic and Affinity Institute": true,
-          "Open Circle Visiting Research Studio": true,
-          "Medical Research Institute": true,
-          "Materials Science Hall": true,
-          "Gate Systems Classroom": true,
-          "Core Systems Theory Wing": true,
-          "Independent Research Offices": true,
-          "House-Funded Project Gallery": true,
-          "Ethics and Risk Review Court": true,
-          "Prototype Testing Chamber": true,
-          "Research Publishing House": true,
-          "Failed Project Archive": true,
-          "Contair Verification Annex": true,
-          "Myralis Clinical Partnership Floor": true
-        }
+        "entryAreaId": "Applied Systems Institute",
+        "parentRegion": "Academy Quarter"
       },
       "Order": {
         "order": 63
+      },
+      "Transform": {
+        "position": {
+          "x": 23,
+          "y": 110
+        }
+      },
+      "Name": {
+        "name": "Academy Research and Applied Sciences Campus"
+      },
+      "Description": {
+        "text": "The Academy's research campus brings Contair-trained engineers, Myralis medical specialists, independent scholars, house-funded programs, and visiting Helvyran magical researchers together along the same corridors. Its institutes cover applied systems, affinity theory, medicine, materials, and Core systems history. The tone is intellectual, competitive, experimental, and heavily regulated. The buildings are pale composite and green-tinted star-glass set on star-metal frames, connected by covered walks and stacked so that a laboratory sits above a workshop and below an office, with old conduit runs left in place along the ceilings and quietly reused to carry instrument power. Nothing is one color: each institute has repainted its own frontage over the decades, and nobody has ever made them agree. Corelight enters through the green glass as a cool wash and shifts on the city's routing, which the campus reads as its clock, with the deepest instrument work scheduled into the low maintenance window when the supply is steadiest. An ordinary day is bookings, refusals, and paperwork: test slots, review filings, subject consents, and verification queues. Funding is visible everywhere, since sponsors are named on the bays they pay for, and equipment, materials, and chamber time all cost money that somebody has to have raised.\n\nWork on offer here: Study — Readings from the Flooded Foundation (ask Nexis Contair)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Regulation here is far from decorative. The Ethics and Risk Review Court can stop a project outright, and the Contair Verification Annex can refuse a modification no matter who funded it—a refusal currently sitting between a house sponsor and a team that assumed approval would be a formality. Suppression remains the campus's recurring problem: one house is pressing to bury a result that embarrasses it, while a junior scholar's discovery is being reframed in a sponsor's publications as the sponsor's own achievement. Meanwhile, the Comparative Magic and Affinity Institute has turned unexpectedly political because a magical method solved a problem where affinity-based work had failed for two full cycles, and the professional resentment is real. A project shelved as a failure years ago has also proven commercially valuable, and more than one party has been reading the Failed Project Archive with renewed interest. Beyond that, a medical ethics dispute involving synthetic-person review currently sits open before the Ethics Court, and an old Core systems theory recovered on this campus directly contradicts the version of Relstaris history taught by the Republic."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ea849ab-b610-4587-a49f-9d333c9a1948.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

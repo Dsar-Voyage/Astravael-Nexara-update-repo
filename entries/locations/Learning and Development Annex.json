@@ -3,41 +3,49 @@
     "id": "Learning and Development Annex",
     "components": {
       "Location": {
-        "name": "Learning and Development Annex",
-        "region": "The Residential Tier",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Annex teaches children and adults, and retrains specialists whose work has narrowed too far for civilian use. Its curriculum is Vexorath's own: systems literacy, maintenance responsibility, civic participation, ethical use of automation, historical attack records, how to report a fault without hiding it, how to explain a technical idea to a non-specialist, and when not to automate something. The rooms are built to be worked in rather than sat in, with public worktables under white structural framing, charcoal recesses, cobalt guidance lines through the floors, restrained internal illumination and repair channels left open so that a lesson can be held against the thing it is about. Underneath all of it sits the belief the city is built on: understanding failure matters more than memorizing success, and nothing fails the same way twice. Engineering talent is encouraged and is not treated as the only form of intelligence, so a student who finds a social flaw, an ethical risk or a usability failure is told outright that they have contributed to the design. The tone is curious, practical and collaborative. The building is loud in the middle of the day and littered with half-finished work that nobody has tidied away, because tidying it away would defeat the point.",
-        "hiddenInfo": "The teaching philosophy here is genuinely unusual: understanding failure matters more than memorizing success, and the city's own guiding line — nothing fails the same way twice — stands directly behind the Failure Demonstration Lab. Meanwhile, the Systems Ethics Classroom is where the hardest material lives and stays unresolved on purpose. A system built to remove fear can still end up shaping every decision, and Vexorath's best internal stories come straight from the tense line between safety and control. The drone personhood boundary is teachable here as well, alongside the city's unresolved monitoring tension, and nothing in that room gets settled. Notably, two areas share their display names with spaces elsewhere in Vexorath — Youth Learning Rooms with the Residential District, and Apprentice Work Bays with the Fabrication Yards — and canon insists that these are distinct physical instances with no progression, pipeline, supervisory relationship, or required movement between them. Neither pair was ever renamed.",
-        "x": 28,
-        "y": 145,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b90cb6c-d355-4cfb-b88c-9a5d4e8996e1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Annex Learning Rooms": true,
-          "Failure Demonstration Lab": true,
-          "Apprentice Work Bays": true,
-          "Systems Ethics Classroom": true,
-          "Public Explanation Stage": true,
-          "Materials Practice Floor": true,
-          "Drone Conduct Workshop": true,
-          "Historical Design Library": true
-        }
+        "entryAreaId": "Annex Learning Rooms",
+        "parentRegion": "The Residential Tier"
       },
       "Order": {
         "order": 101
+      },
+      "Transform": {
+        "position": {
+          "x": 28,
+          "y": 145
+        }
+      },
+      "Name": {
+        "name": "Learning and Development Annex"
+      },
+      "Description": {
+        "text": "The Annex teaches children and adults, and retrains specialists whose work has narrowed too far for civilian use. Its curriculum is Vexorath's own: systems literacy, maintenance responsibility, civic participation, ethical use of automation, historical attack records, how to report a fault without hiding it, how to explain a technical idea to a non-specialist, and when not to automate something. The rooms are built to be worked in rather than sat in, with public worktables under white structural framing, charcoal recesses, cobalt guidance lines through the floors, restrained internal illumination and repair channels left open so that a lesson can be held against the thing it is about. Underneath all of it sits the belief the city is built on: understanding failure matters more than memorizing success, and nothing fails the same way twice. Engineering talent is encouraged and is not treated as the only form of intelligence, so a student who finds a social flaw, an ethical risk or a usability failure is told outright that they have contributed to the design. The tone is curious, practical and collaborative. The building is loud in the middle of the day and littered with half-finished work that nobody has tidied away, because tidying it away would defeat the point."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The teaching philosophy here is genuinely unusual: understanding failure matters more than memorizing success, and the city's own guiding line — nothing fails the same way twice — stands directly behind the Failure Demonstration Lab. Meanwhile, the Systems Ethics Classroom is where the hardest material lives and stays unresolved on purpose. A system built to remove fear can still end up shaping every decision, and Vexorath's best internal stories come straight from the tense line between safety and control. The drone personhood boundary is teachable here as well, alongside the city's unresolved monitoring tension, and nothing in that room gets settled. Notably, two areas share their display names with spaces elsewhere in Vexorath — Youth Learning Rooms with the Residential District, and Apprentice Work Bays with the Fabrication Yards — and canon insists that these are distinct physical instances with no progression, pipeline, supervisory relationship, or required movement between them. Neither pair was ever renamed."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b90cb6c-d355-4cfb-b88c-9a5d4e8996e1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

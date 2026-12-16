@@ -3,33 +3,43 @@
     "id": "The Ashpale Shore",
     "components": {
       "Region": {
-        "x": 11,
-        "y": -17,
-        "name": "The Ashpale Shore",
-        "basicInfo": "[Transit · Low] Ash-pale ground covers a good part of this stretch, fine and loose over the dark rock beneath, so the colour of the coast changes with how recently the wind has blown. The sea takes only a narrow share of the cell. Underfoot the loose layer gives and then meets stone, and fliers reading the surface from above judge it by shade rather than shape. Radiant Strait holds the narrow water to the west, and Caldris Stoneworkswest stands inland to the east. Wind works the loose layer into low ripples that run in ranks across the open ground, as regular as anything on the sea and firm enough to walk along.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab193670-2475-4796-ac86-4e1455eddb74.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Fliers use The Ashpale Shore as a coast mark; walkers find the going slow and the shelter poor. The route inland is whatever the rock allows.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 11,
+          "y": -17
+        }
       },
       "Order": {
         "order": 261
+      },
+      "Name": {
+        "name": "The Ashpale Shore"
+      },
+      "Description": {
+        "text": "[Transit · Low] Ash-pale ground covers a good part of this stretch, fine and loose over the dark rock beneath, so the colour of the coast changes with how recently the wind has blown. The sea takes only a narrow share of the cell. Underfoot the loose layer gives and then meets stone, and fliers reading the surface from above judge it by shade rather than shape. Radiant Strait holds the narrow water to the west, and Caldris Stoneworkswest stands inland to the east. Wind works the loose layer into low ripples that run in ranks across the open ground, as regular as anything on the sea and firm enough to walk along."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Fliers use The Ashpale Shore as a coast mark; walkers find the going slow and the shelter poor. The route inland is whatever the rock allows."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab193670-2475-4796-ac86-4e1455eddb74.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

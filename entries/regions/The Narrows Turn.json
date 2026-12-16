@@ -3,33 +3,43 @@
     "id": "The Narrows Turn",
     "components": {
       "Region": {
-        "x": 9,
-        "y": -13,
-        "name": "The Narrows Turn",
-        "basicInfo": "[Transit · Low] Steep green falls toward the water and ends at rock that has been cut back into a face. Dark swell works the base of it, loud and without pause. Land takes the greater share of this cell, and the practical route runs above the trees rather than below them, because the slope below closes out over the sea in several places. The green is the falling edge of Luminous Forest, and eastward past the cut the water brightens into Radiant Strait. Seepage runs down the face in narrow dark lines that never dry, and the stone either side is pale by comparison.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/907e311e-927c-4cfc-b3eb-13ea5fe7332d.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Along The Narrows Turn the line between sea and land moves with every set of swell. The nearest help is the nearest city, and it is not close.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 9,
+          "y": -13
+        }
       },
       "Order": {
         "order": 199
+      },
+      "Name": {
+        "name": "The Narrows Turn"
+      },
+      "Description": {
+        "text": "[Transit · Low] Steep green falls toward the water and ends at rock that has been cut back into a face. Dark swell works the base of it, loud and without pause. Land takes the greater share of this cell, and the practical route runs above the trees rather than below them, because the slope below closes out over the sea in several places. The green is the falling edge of Luminous Forest, and eastward past the cut the water brightens into Radiant Strait. Seepage runs down the face in narrow dark lines that never dry, and the stone either side is pale by comparison."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Along The Narrows Turn the line between sea and land moves with every set of swell. The nearest help is the nearest city, and it is not close."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/907e311e-927c-4cfc-b3eb-13ea5fe7332d.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

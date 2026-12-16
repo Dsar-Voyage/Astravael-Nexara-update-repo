@@ -3,45 +3,49 @@
     "id": "The Relstaris Core",
     "components": {
       "Location": {
-        "name": "The Relstaris Core",
-        "region": "Corelight Crown",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Relstaris Core is the vast, ancient energy system housed beneath the Citadel that powers the capital and its central grid. It is machinery—neither a throne nor a source of personal power—and most residents know it simply as the light beneath the city and the reason control of the Citadel matters. Only specialists understand its full architecture, and only a small roster of authorized staff ever stand inside its chambers. Its output drives city lighting, vertical transit, civic infrastructure, water and utility distribution, emergency barriers, Citadel systems, and the visible Corelight threaded through the streets above. The facility is not a single build: ancient star-metal chambers hold control platforms from several past governments, old conduits still run live inside newer casing, and current Republic fittings are bolted to surfaces shaped for equipment nobody now uses. The light down here is the same glow the city above reads as a clock, and its rise and fall with demand, routing, and maintenance is actively planned and watched from these floors rather than merely observed. Nothing about the Core is free to the districts it serves, since utilities carry local costs, and the routing choices made on these decks decide which neighborhoods feel a shortage first. Crews work in short rotations, carry their own logs, and treat every unlabeled branch as older than the record meant to describe it.",
-        "hiddenInfo": "Access is the whole politics of this place. Entry is controlled through the Citadel's descent and verified again at the Coreward Threshold, so the engineers who keep the city lit answer to a security chain rather than to the Republic floor, and the Core Systems Coordination Office above them has influence over demand but no authority over the machine. Routing decisions made on the Core Control Platform determine which districts feel a shortage first, and those decisions have repeatedly been leaned on for political reasons that never appear in the routing log. The Historical Holder Stations and Deep Power Conduits predate every current house: sections of the old architecture still respond to inputs modern systems no longer document, and maintenance crews maintain informal knowledge the official schematics do not carry. The Transition Verification Chamber exists because a contest outcome above means nothing until functional control is confirmed down here, which makes this the actual point where a change of government becomes real.",
-        "x": -5,
-        "y": -80,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad1133f2-d57d-41cf-8939-631ef1b3f3ba.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Coreward Threshold": true,
-          "Primary Power Chamber": true,
-          "Core Control Platform": true,
-          "Energy Routing Gallery": true,
-          "Stabilization Floor": true,
-          "Core Maintenance Access": true,
-          "Emergency Shutdown Ring": true,
-          "Historical Holder Stations": true,
-          "Deep Power Conduits": true,
-          "Restricted Core Center": true,
-          "Holder Access Station": true,
-          "Transition Verification Chamber": true
-        }
+        "entryAreaId": "Coreward Threshold",
+        "parentRegion": "Corelight Crown"
       },
       "Order": {
         "order": 50
+      },
+      "Transform": {
+        "position": {
+          "x": -5,
+          "y": -80
+        }
+      },
+      "Name": {
+        "name": "The Relstaris Core"
+      },
+      "Description": {
+        "text": "The Relstaris Core is the vast, ancient energy system housed beneath the Citadel that powers the capital and its central grid. It is machinery—neither a throne nor a source of personal power—and most residents know it simply as the light beneath the city and the reason control of the Citadel matters. Only specialists understand its full architecture, and only a small roster of authorized staff ever stand inside its chambers. Its output drives city lighting, vertical transit, civic infrastructure, water and utility distribution, emergency barriers, Citadel systems, and the visible Corelight threaded through the streets above. The facility is not a single build: ancient star-metal chambers hold control platforms from several past governments, old conduits still run live inside newer casing, and current Republic fittings are bolted to surfaces shaped for equipment nobody now uses. The light down here is the same glow the city above reads as a clock, and its rise and fall with demand, routing, and maintenance is actively planned and watched from these floors rather than merely observed. Nothing about the Core is free to the districts it serves, since utilities carry local costs, and the routing choices made on these decks decide which neighborhoods feel a shortage first. Crews work in short rotations, carry their own logs, and treat every unlabeled branch as older than the record meant to describe it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Access is the whole politics of this place. Entry is controlled through the Citadel's descent and verified again at the Coreward Threshold, so the engineers who keep the city lit answer to a security chain rather than to the Republic floor, and the Core Systems Coordination Office above them has influence over demand but no authority over the machine. Routing decisions made on the Core Control Platform determine which districts feel a shortage first, and those decisions have repeatedly been leaned on for political reasons that never appear in the routing log. The Historical Holder Stations and Deep Power Conduits predate every current house: sections of the old architecture still respond to inputs modern systems no longer document, and maintenance crews maintain informal knowledge the official schematics do not carry. The Transition Verification Chamber exists because a contest outcome above means nothing until functional control is confirmed down here, which makes this the actual point where a change of government becomes real."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad1133f2-d57d-41cf-8939-631ef1b3f3ba.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

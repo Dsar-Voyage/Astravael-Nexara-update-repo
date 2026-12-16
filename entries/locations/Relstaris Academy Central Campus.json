@@ -3,48 +3,49 @@
     "id": "Relstaris Academy Central Campus",
     "components": {
       "Location": {
-        "name": "Relstaris Academy Central Campus",
-        "region": "Academy Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The administrative and ceremonial heart of Relstaris Academy, the most prestigious school on Nexara, is where admissions, faculty government, public lectures, and graduation all take place. Students from every recognized house and from independent or disputed backgrounds cross its forum on their way between the specialized campuses. The campus is grand, crowded, culturally mixed, and openly competitive. Built in pale stone and reflective star-glass over older star-metal, the campus wears its custodial eras openly: a Genesis foundation lies beneath the forum, narrow Dravon security corridors run behind the record floors, Corsair balconies were added to halls that never wanted them, later Castro restoration shapes the ceremonial rooms, and current Republic use is stamped across the paperwork. Corelight carries through the glass and sets the working day, brightening for the teaching hours and dropping to a low amber during the maintenance window when the library retrieval lines are serviced. On an ordinary day, clerks, ushers, examiners, instructors, society officers, and a great many students crowd through the same few doors, leaving the queues as the real architecture. Nothing here is free: tuition, examination fees, transcript copies, and society charters all cost money, and the offices that reduce those costs have the longest benches outside them.",
-        "hiddenInfo": "The Academy is chartered under the Republic rather than run as an office of the Citadel, and Central Campus is where that institutional independence is both defended and quietly eroded. Every major house works the building: sponsorship offers are routed through Admissions, donations arrive at Alumni Hall with expectations attached, and house societies can turn a cultural argument into a disciplinary matter. No house controls the place, which is precisely why the pressure never stops. Right now, an unknown examinee without a sponsor is outscoring a celebrated legacy applicant, and the review of that result has already left the Admissions Court for the Faculty Council. A separate cheating finding has ended a prodigy's reputation in a single afternoon, and the appeal is turning political because the student's house is prepared to argue Republic interference. Meanwhile, the Dravon Student Rights Desk remains the campus's rawest nerve: half the student body believes it launders a hostile house's influence, while the other half has watched what happens to Dravon students without it. Outside, student petitions against Republic oversight run weekly on the steps, and administrators take great care not to be photographed near them.",
-        "x": 175,
-        "y": 132,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c4a1743-1846-4b4b-acb1-c0cbdbfff1c1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Academy Grand Forum": true,
-          "Central Administration Hall": true,
-          "Admissions Court": true,
-          "House Society Gallery": true,
-          "Public Lecture Rotunda": true,
-          "Academy Library": true,
-          "Faculty Council Hall": true,
-          "Honors Chamber": true,
-          "Disciplinary Review Court": true,
-          "Student Petition Steps": true,
-          "Graduation Terrace": true,
-          "Alumni Hall": true,
-          "Independent Student Office": true,
-          "Dravon Student Rights Desk": true,
-          "Public Achievement Gallery": true
-        }
+        "entryAreaId": "Academy Grand Forum",
+        "parentRegion": "Academy Quarter"
       },
       "Order": {
         "order": 61
+      },
+      "Transform": {
+        "position": {
+          "x": 175,
+          "y": 132
+        }
+      },
+      "Name": {
+        "name": "Relstaris Academy Central Campus"
+      },
+      "Description": {
+        "text": "The administrative and ceremonial heart of Relstaris Academy, the most prestigious school on Nexara, is where admissions, faculty government, public lectures, and graduation all take place. Students from every recognized house and from independent or disputed backgrounds cross its forum on their way between the specialized campuses. The campus is grand, crowded, culturally mixed, and openly competitive. Built in pale stone and reflective star-glass over older star-metal, the campus wears its custodial eras openly: a Genesis foundation lies beneath the forum, narrow Dravon security corridors run behind the record floors, Corsair balconies were added to halls that never wanted them, later Castro restoration shapes the ceremonial rooms, and current Republic use is stamped across the paperwork. Corelight carries through the glass and sets the working day, brightening for the teaching hours and dropping to a low amber during the maintenance window when the library retrieval lines are serviced. On an ordinary day, clerks, ushers, examiners, instructors, society officers, and a great many students crowd through the same few doors, leaving the queues as the real architecture. Nothing here is free: tuition, examination fees, transcript copies, and society charters all cost money, and the offices that reduce those costs have the longest benches outside them."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Academy is chartered under the Republic rather than run as an office of the Citadel, and Central Campus is where that institutional independence is both defended and quietly eroded. Every major house works the building: sponsorship offers are routed through Admissions, donations arrive at Alumni Hall with expectations attached, and house societies can turn a cultural argument into a disciplinary matter. No house controls the place, which is precisely why the pressure never stops. Right now, an unknown examinee without a sponsor is outscoring a celebrated legacy applicant, and the review of that result has already left the Admissions Court for the Faculty Council. A separate cheating finding has ended a prodigy's reputation in a single afternoon, and the appeal is turning political because the student's house is prepared to argue Republic interference. Meanwhile, the Dravon Student Rights Desk remains the campus's rawest nerve: half the student body believes it launders a hostile house's influence, while the other half has watched what happens to Dravon students without it. Outside, student petitions against Republic oversight run weekly on the steps, and administrators take great care not to be photographed near them."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c4a1743-1846-4b4b-acb1-c0cbdbfff1c1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

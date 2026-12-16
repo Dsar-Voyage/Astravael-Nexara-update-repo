@@ -3,33 +3,43 @@
     "id": "Tidemark Bay",
     "components": {
       "Region": {
-        "x": 4,
-        "y": -5,
-        "name": "Tidemark Bay",
-        "basicInfo": "[Transit · Low] Water dominates, mid-blue and veined white where the swell turns over itself, with a broken rock margin holding the eastern side. Salt-killed growth clings in the seams of the stone and gives out well short of the waterline. The worked ground of The Northern Ledges stands beyond that margin, and the only easy landing is the flat rock above the surf. Northward the water opens out into Open Ocean and loses its veining; southward the dark cover of Luminous Forest closes the horizon. The margin rings hollow underfoot where blocks have parted from one another, and the gaps between them are wide enough to catch a boot.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2adcb338-55ea-4957-82bb-8f45fafe621f.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Tidemark Bay holds standing water in its hollows and no soil worth the name. Nothing crosses here on any schedule.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 4,
+          "y": -5
+        }
       },
       "Order": {
         "order": 326
+      },
+      "Name": {
+        "name": "Tidemark Bay"
+      },
+      "Description": {
+        "text": "[Transit · Low] Water dominates, mid-blue and veined white where the swell turns over itself, with a broken rock margin holding the eastern side. Salt-killed growth clings in the seams of the stone and gives out well short of the waterline. The worked ground of The Northern Ledges stands beyond that margin, and the only easy landing is the flat rock above the surf. Northward the water opens out into Open Ocean and loses its veining; southward the dark cover of Luminous Forest closes the horizon. The margin rings hollow underfoot where blocks have parted from one another, and the gaps between them are wide enough to catch a boot."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Tidemark Bay holds standing water in its hollows and no soil worth the name. Nothing crosses here on any schedule."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2adcb338-55ea-4957-82bb-8f45fafe621f.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

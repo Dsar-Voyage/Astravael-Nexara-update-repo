@@ -3,84 +3,49 @@
     "id": "Dustfall Residential Rows",
     "components": {
       "Location": {
-        "name": "Dustfall Residential Rows",
-        "region": "The Stacked Rows",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Residential Rows are where Dustfall actually lives: converted cargo homes, shared kitchen courts, rooftop water collectors and a children's flight yard, plus the compounds of households and houses that failed elsewhere. Modules are stacked several high and joined by external stairs, bridges and short flights between roofs, built from cargo shells, alien metal, old stone and reinforced glass, sealed and resealed against a dust that gets into everything. The light is hard overhead and the lanes hold shade, so life moves outdoors in the cooler hours and indoors in the middle of the day. The Nhalor refugee shelter, the Black Pennant's Old Banner Hall, Marrik Hall's training business and the Pelorr family's vertical workshop all stand within it. Ordinary life runs through all of it: cooperative lessons, shared childcare across households whose adults work dangerous jobs, meals cooked in common, homes improved a panel at a time, arguments over the last compatible power cell. Every roof carries its own collector and its own maintenance dispute. It is worn, crowded, heavily personalised and fiercely protective, and the household marks on the doors are address rather than authority.\n\nWork on offer here: Dustfall — Marrik's Invitation (ask Sev Marrik); Corridor — The Name on the Wrong List (ask Ovar Kethrin).",
-        "hiddenInfo": "This residential district is what the perimeter actually defends, though several of the organizations sheltering within it are also actively recruiting here. In Old Banner Hall, The Black Pennant preserves House Vaereth identity and trains displaced youth while its Locked Recruitment Chamber records commitments that are difficult to withdraw from; a young survivor asking to leave is currently testing whether Rhex Vaereth sees betrayal faster than Selka sees the risk of recreating Dravon control. The Iron Jackals protect families through Messa Taar's informal food and shelter agreement with the Nhalor household, and the Jackals' protection debts fall due on people who cannot afford to pay them. In the Last Names Room, Ovar Kethrin's missing-person records contradict identity files held elsewhere in Dustfall, and his established connection to the Archive carries names across the divide without functioning as a joint monument. Meanwhile, Sev Marrik has received a Korrvane tournament invitation that his father reads as redemption and his mother reads as danger. Maressa Oryn lives above her cleaning business and accepts contract killings only outside the settlement. Under the approved reconciliation, Pelorr Stack stands as a Residential Rows home and workshop; Refit Row refers customers to it rather than containing it.",
-        "x": 10,
-        "y": 68,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/29ff9cf0-7086-4c56-9bd2-5ad2a83fff70.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Sol Family Rows": true,
-          "Converted Cargo Homes": true,
-          "Shared Kitchen Court": true,
-          "Children's Flight Yard": true,
-          "Weapons Safety Bench": true,
-          "Refugee Rooms": true,
-          "Rooftop Water Collectors": true,
-          "Quiet Evening Walk": true,
-          "South Scrapwall Housing Edge": true,
-          "Edras Stitchhouse": true,
-          "The Last Names Room": true,
-          "Quiet Thread Residence": true,
-          "Nhalor Rooms": true,
-          "Shared Entry Court": true,
-          "Avessa's Kitchen": true,
-          "Corren's Lesson Table": true,
-          "Tiva's Roof Workshop": true,
-          "Nhalor Rooms — Children's Flight Yard": true,
-          "Nhalor Rooms — Family Rooms": true,
-          "Temporary Sleeping Hall": true,
-          "Quiet Intake Room": true,
-          "Rear Escape Passage": true,
-          "Old Banner Hall": true,
-          "Black Pennant Court": true,
-          "Vaereth Sleeping Gallery": true,
-          "Selka's Agreement Room": true,
-          "Eyla's Treatment Alcove": true,
-          "Torven's Impact Wall": true,
-          "Kalen's Roof Run": true,
-          "Old House Archive": true,
-          "Locked Recruitment Chamber": true,
-          "Marrik Hall": true,
-          "Old Burst Court": true,
-          "Darven's Lesson Floor": true,
-          "Mareva's Rental Counter": true,
-          "Sev's Roof Lane": true,
-          "Repaired Recovery Room": true,
-          "Family Kitchen": true,
-          "Closed Trophy Alcove": true,
-          "Public Practice Yard": true,
-          "Marrik Hall — Family Rooms": true,
-          "Pelorr Stack": true,
-          "Customer Waiting Step": true,
-          "Hana's Joining Bench": true,
-          "Velan's Frame Deck": true,
-          "Household Parts Shelf": true,
-          "Test Wall": true,
-          "Shared Family Rooms": true,
-          "Rooftop Material Rack": true,
-          "Collapsed Prototype Corner": true,
-          "Player Home — Dustfall": true
-        }
+        "entryAreaId": "Sol Family Rows",
+        "parentRegion": "The Stacked Rows"
       },
       "Order": {
         "order": 7
+      },
+      "Transform": {
+        "position": {
+          "x": 10,
+          "y": 68
+        }
+      },
+      "Name": {
+        "name": "Dustfall Residential Rows"
+      },
+      "Description": {
+        "text": "The Residential Rows are where Dustfall actually lives: converted cargo homes, shared kitchen courts, rooftop water collectors and a children's flight yard, plus the compounds of households and houses that failed elsewhere. Modules are stacked several high and joined by external stairs, bridges and short flights between roofs, built from cargo shells, alien metal, old stone and reinforced glass, sealed and resealed against a dust that gets into everything. The light is hard overhead and the lanes hold shade, so life moves outdoors in the cooler hours and indoors in the middle of the day. The Nhalor refugee shelter, the Black Pennant's Old Banner Hall, Marrik Hall's training business and the Pelorr family's vertical workshop all stand within it. Ordinary life runs through all of it: cooperative lessons, shared childcare across households whose adults work dangerous jobs, meals cooked in common, homes improved a panel at a time, arguments over the last compatible power cell. Every roof carries its own collector and its own maintenance dispute. It is worn, crowded, heavily personalised and fiercely protective, and the household marks on the doors are address rather than authority.\n\nWork on offer here: Dustfall — Marrik's Invitation (ask Sev Marrik); Corridor — The Name on the Wrong List (ask Ovar Kethrin)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "This residential district is what the perimeter actually defends, though several of the organizations sheltering within it are also actively recruiting here. In Old Banner Hall, The Black Pennant preserves House Vaereth identity and trains displaced youth while its Locked Recruitment Chamber records commitments that are difficult to withdraw from; a young survivor asking to leave is currently testing whether Rhex Vaereth sees betrayal faster than Selka sees the risk of recreating Dravon control. The Iron Jackals protect families through Messa Taar's informal food and shelter agreement with the Nhalor household, and the Jackals' protection debts fall due on people who cannot afford to pay them. In the Last Names Room, Ovar Kethrin's missing-person records contradict identity files held elsewhere in Dustfall, and his established connection to the Archive carries names across the divide without functioning as a joint monument. Meanwhile, Sev Marrik has received a Korrvane tournament invitation that his father reads as redemption and his mother reads as danger. Maressa Oryn lives above her cleaning business and accepts contract killings only outside the settlement. Under the approved reconciliation, Pelorr Stack stands as a Residential Rows home and workshop; Refit Row refers customers to it rather than containing it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/29ff9cf0-7086-4c56-9bd2-5ad2a83fff70.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

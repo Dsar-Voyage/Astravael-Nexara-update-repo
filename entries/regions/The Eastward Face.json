@@ -3,35 +3,48 @@
     "id": "The Eastward Face",
     "components": {
       "Region": {
-        "x": 16,
-        "y": -3,
-        "name": "The Eastward Face",
-        "basicInfo": "[Lv 9-15 · Low] Curved white blocks step down the eastern shoulder of the massif in even ranks, their charcoal recesses deep enough to read as shadow from well out. This is Vexorath City ground — dense, quiet, finished — with repair channels running visible along the frontages and small gardens set into the gaps between them. Flight lanes come in low over the rim. Stairs between ranks are shallow and continuous, cut from the same pale material as the frontages, so a descent reads as one surface rather than a series of steps. The gardens hold the only loose ground on this side. Part of Vexorath.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cfd0128d-21a4-43cc-86d9-2a7c33ed88f6.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 9,
-          "max": 15
-        },
-        "factions": [
-          "House Contair"
-        ],
-        "hiddenInfo": "Vexorath City behaves like an active participant without anyone treating it as a conscious person, and that gap is where its trouble lives. A civic system can reach a technically correct decision that lands badly on real people, an environmental route has begun favouring the wrong users on these terraces, and a maintenance alert may be the visible edge of something deeper. Residents debate automation changes on the Civic Assembly Floor, which does not overrule a genuine systems emergency, though technical authority must explain its restrictions afterwards and the venue has never been fixed. The Lumina Core Indicator Court remains the standing puzzle: nobody states what the indicator displays, what its states mean, or who may stand in the court and read it. The route fault has a review date on the Assembly agenda, and the indicator changed state the morning it was set.",
-        "initialKnown": true
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 16,
+          "y": -3
+        }
       },
       "Order": {
         "order": 51
+      },
+      "Name": {
+        "name": "The Eastward Face"
+      },
+      "Description": {
+        "text": "[Lv 9-15 · Low] Curved white blocks step down the eastern shoulder of the massif in even ranks, their charcoal recesses deep enough to read as shadow from well out. This is Vexorath City ground — dense, quiet, finished — with repair channels running visible along the frontages and small gardens set into the gaps between them. Flight lanes come in low over the rim. Stairs between ranks are shallow and continuous, cut from the same pale material as the frontages, so a descent reads as one surface rather than a series of steps. The gardens hold the only loose ground on this side. Part of Vexorath."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "Secrets": {
+        "text": "Vexorath City behaves like an active participant without anyone treating it as a conscious person, and that gap is where its trouble lives. A civic system can reach a technically correct decision that lands badly on real people, an environmental route has begun favouring the wrong users on these terraces, and a maintenance alert may be the visible edge of something deeper. Residents debate automation changes on the Civic Assembly Floor, which does not overrule a genuine systems emergency, though technical authority must explain its restrictions afterwards and the venue has never been fixed. The Lumina Core Indicator Court remains the standing puzzle: nobody states what the indicator displays, what its states mean, or who may stand in the court and read it. The route fault has a review date on the Assembly agenda, and the indicator changed state the morning it was set."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cfd0128d-21a4-43cc-86d9-2a7c33ed88f6.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 9,
+        "max": 15
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "House Contair"
+        ]
       }
     }
   }

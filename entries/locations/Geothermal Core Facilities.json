@@ -3,43 +3,49 @@
     "id": "Geothermal Core Facilities",
     "components": {
       "Location": {
-        "name": "Geothermal Core Facilities",
-        "region": "The Wellhead Fields",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Geothermal Core Facilities serve as the player-facing access point to Ignivex's geothermal power network—a complex of heat tunnels, pressure chambers, thermal conduits, turbine halls, and maintenance routes built into and beneath the city. Maintained by Ignivex crews, this system provides local power, heat regulation, defensive pressure systems, transit support, and emergency infrastructure. What can be reached here is only the accessible face of a larger distributed system. The network's full extent, depth, capacity, and interconnections are not published or drawn, and none of those details are discussed with people who have no business knowing them. The accessible portions are shored in heat-rated material and lit in low amber, marked at every junction with posted limits that crews treat as absolute, and loud enough inside the turbine halls to force communication by hand signal. Work down here is continuous: inspection rotations, conduit checks logged twice, pressure readings taken both by gauge and by feel, and repair teams living inside the maintenance routes for the full duration of a fault. Rated gear is mandatory, and heat adaptation is no substitute for it. Because the network is also the city's largest single exposure, an unexplained pressure drop is treated as a possible act before it is treated as a fault. Tharen Volen oversees major parts of the network.\n\nWork on offer here: Ignivex — Heat Below the Streets (ask Tharen Volen).",
-        "hiddenInfo": "This is why Ignivex can refuse Contair-managed infrastructure and refuse Dravon in the same breath, and the city's pride in that self-sufficiency is real — resilience under siege is built into the design. It is also the city's largest single exposure. Geothermal sabotage can threaten entire districts, and standing Dravon pressure targets systems rather than open walls, which is why the Sabotage Watch Points exist and why a cracked conduit is investigated as a possible act before it is written off as wear. Tharen Volen's battlefield is underground: heat tunnels, pressure chambers, thermal gates, sabotage points and geothermal engines that would kill most outsiders in minutes. Caldris Wallworks connects here, tying the power network directly to the city's defense. What a player can reach is the accessible face of the network, not the network — its plant count, topology, depth, capacity and full underground extent are undefined, and parts of the system stay hidden.",
-        "x": -207,
-        "y": -189,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5e4062f8-f2c9-4ada-8bd2-e997b9ba9481.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Heat Tunnels": true,
-          "The Pressure Chambers": true,
-          "The Thermal Conduits": true,
-          "The Turbine Halls": true,
-          "The Maintenance Routes": true,
-          "The Emergency Access Paths": true,
-          "The Thermal Gates": true,
-          "The Geothermal Engines": true,
-          "The Sabotage Watch Points": true,
-          "Tharen’s Overseer Station": true
-        }
+        "entryAreaId": "The Heat Tunnels",
+        "parentRegion": "The Wellhead Fields"
       },
       "Order": {
         "order": 23
+      },
+      "Transform": {
+        "position": {
+          "x": -207,
+          "y": -189
+        }
+      },
+      "Name": {
+        "name": "Geothermal Core Facilities"
+      },
+      "Description": {
+        "text": "The Geothermal Core Facilities serve as the player-facing access point to Ignivex's geothermal power network—a complex of heat tunnels, pressure chambers, thermal conduits, turbine halls, and maintenance routes built into and beneath the city. Maintained by Ignivex crews, this system provides local power, heat regulation, defensive pressure systems, transit support, and emergency infrastructure. What can be reached here is only the accessible face of a larger distributed system. The network's full extent, depth, capacity, and interconnections are not published or drawn, and none of those details are discussed with people who have no business knowing them. The accessible portions are shored in heat-rated material and lit in low amber, marked at every junction with posted limits that crews treat as absolute, and loud enough inside the turbine halls to force communication by hand signal. Work down here is continuous: inspection rotations, conduit checks logged twice, pressure readings taken both by gauge and by feel, and repair teams living inside the maintenance routes for the full duration of a fault. Rated gear is mandatory, and heat adaptation is no substitute for it. Because the network is also the city's largest single exposure, an unexplained pressure drop is treated as a possible act before it is treated as a fault. Tharen Volen oversees major parts of the network.\n\nWork on offer here: Ignivex — Heat Below the Streets (ask Tharen Volen)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "This is why Ignivex can refuse Contair-managed infrastructure and refuse Dravon in the same breath, and the city's pride in that self-sufficiency is real — resilience under siege is built into the design. It is also the city's largest single exposure. Geothermal sabotage can threaten entire districts, and standing Dravon pressure targets systems rather than open walls, which is why the Sabotage Watch Points exist and why a cracked conduit is investigated as a possible act before it is written off as wear. Tharen Volen's battlefield is underground: heat tunnels, pressure chambers, thermal gates, sabotage points and geothermal engines that would kill most outsiders in minutes. Caldris Wallworks connects here, tying the power network directly to the city's defense. What a player can reach is the accessible face of the network, not the network — its plant count, topology, depth, capacity and full underground extent are undefined, and parts of the system stay hidden."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5e4062f8-f2c9-4ada-8bd2-e997b9ba9481.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

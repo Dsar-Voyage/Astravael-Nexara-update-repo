@@ -3,33 +3,43 @@
     "id": "Sandy Root Floor",
     "components": {
       "Region": {
-        "x": 5,
-        "y": -10,
-        "name": "Sandy Root Floor",
-        "basicInfo": "[Transit · Low] Pale sandy soil underlies this stretch of forest and shows through wherever traffic or water has worn the surface. The canopy is moderate rather than closed, and enough light reaches the floor to keep the undergrowth thick. Tracks run east toward Academy Quarter and are the easiest going in the cell. The glowing growth spreads flat across the ground here instead of climbing, so after dusk the worn paths read as dark lines through a lit floor. The tracks running east are worn wide and shallow rather than cut, and they carry traffic in both directions at most hours.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f234d075-e138-4f61-966d-c7d7fae9b72f.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Sandy Root Floor is walkable, crossable on foot in a day and easier from the air, where the canopy reads as one surface. The canopy gives no landing; the clearings decide the route.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 5,
+          "y": -10
+        }
       },
       "Order": {
         "order": 145
+      },
+      "Name": {
+        "name": "Sandy Root Floor"
+      },
+      "Description": {
+        "text": "[Transit · Low] Pale sandy soil underlies this stretch of forest and shows through wherever traffic or water has worn the surface. The canopy is moderate rather than closed, and enough light reaches the floor to keep the undergrowth thick. Tracks run east toward Academy Quarter and are the easiest going in the cell. The glowing growth spreads flat across the ground here instead of climbing, so after dusk the worn paths read as dark lines through a lit floor. The tracks running east are worn wide and shallow rather than cut, and they carry traffic in both directions at most hours."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Sandy Root Floor is walkable, crossable on foot in a day and easier from the air, where the canopy reads as one surface. The canopy gives no landing; the clearings decide the route."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f234d075-e138-4f61-966d-c7d7fae9b72f.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

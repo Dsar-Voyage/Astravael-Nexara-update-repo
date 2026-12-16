@@ -3,33 +3,43 @@
     "id": "The Sea Stacks",
     "components": {
       "Region": {
-        "x": 11,
-        "y": -8,
-        "name": "The Sea Stacks",
-        "basicInfo": "[Transit · Low] Stacks stand off the shore in a loose scatter, black and squared off by the sea, with heavy navy water working between them. The land side is bare flow rock, without soil or shelter of any kind. Surf hits hard and rebounds off the stacks so the water between never settles, and the only quiet ground is the flat above the splash line. Radiant Strait lies west beyond the stacks, and the stripped ground of the Ashen Wastes runs inland to the east. Air between the stacks is broken and unreliable, lifting on one side and dropping on the other, so fliers hold above rather than thread the gaps.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d1e5bdb3-1c65-4ffe-a43e-b9c433fa4c7e.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "The Sea Stacks is a margin rather than a place: salt, rock and the swell working at both. Nothing crosses here on any schedule.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 11,
+          "y": -8
+        }
       },
       "Order": {
         "order": 119
+      },
+      "Name": {
+        "name": "The Sea Stacks"
+      },
+      "Description": {
+        "text": "[Transit · Low] Stacks stand off the shore in a loose scatter, black and squared off by the sea, with heavy navy water working between them. The land side is bare flow rock, without soil or shelter of any kind. Surf hits hard and rebounds off the stacks so the water between never settles, and the only quiet ground is the flat above the splash line. Radiant Strait lies west beyond the stacks, and the stripped ground of the Ashen Wastes runs inland to the east. Air between the stacks is broken and unreliable, lifting on one side and dropping on the other, so fliers hold above rather than thread the gaps."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Sea Stacks is a margin rather than a place: salt, rock and the swell working at both. Nothing crosses here on any schedule."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d1e5bdb3-1c65-4ffe-a43e-b9c433fa4c7e.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Snowline",
     "components": {
       "Region": {
-        "x": 13,
-        "y": -3,
-        "name": "The Snowline",
-        "basicInfo": "[Transit · High] Bare rock makes up nearly all of this ground: grey, fractured, stepping up in ledges too narrow to shelter on. Snow survives only in the seams that never take direct light. The slope drops southward into the dark conifer of the Highland Forest and climbs eastward toward Mist Under Canopy, and the wind across the open faces is strong enough to matter to anything on foot. Frost works the fractured rock apart and leaves fresh edges on it, so the ledges shed fragments onto whatever lies below them. The ground offers nothing to get out of the wind behind, and the walking is a matter of picking between one narrow step and the next.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/61b400db-b760-48ca-8f69-dfa3d7128628.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The Snowline is high ground and higher air; weather crosses it in bands and visibility swings from clean to nothing. Vexorath's approach lanes are marked; everything off them is not.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 13,
+          "y": -3
+        }
       },
       "Order": {
         "order": 321
+      },
+      "Name": {
+        "name": "The Snowline"
+      },
+      "Description": {
+        "text": "[Transit · High] Bare rock makes up nearly all of this ground: grey, fractured, stepping up in ledges too narrow to shelter on. Snow survives only in the seams that never take direct light. The slope drops southward into the dark conifer of the Highland Forest and climbs eastward toward Mist Under Canopy, and the wind across the open faces is strong enough to matter to anything on foot. Frost works the fractured rock apart and leaves fresh edges on it, so the ledges shed fragments onto whatever lies below them. The ground offers nothing to get out of the wind behind, and the walking is a matter of picking between one narrow step and the next."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Snowline is high ground and higher air; weather crosses it in bands and visibility swings from clean to nothing. Vexorath's approach lanes are marked; everything off them is not."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/61b400db-b760-48ca-8f69-dfa3d7128628.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

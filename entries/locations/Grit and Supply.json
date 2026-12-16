@@ -3,42 +3,49 @@
     "id": "Grit and Supply",
     "components": {
       "Location": {
-        "name": "Grit and Supply",
-        "region": "The Sand Scatter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "basicInfo": "Veyra Corsair's supply house is Dustfall's most dependable connection to broader Nexaran trade, which is not the same as a reliable one. It occupies a long building of cargo modules and reinforced frontage with a high roll-door bay at the back, lit by hard overhead lamps that leave nothing on the shelves flattering. Ammunition, secondhand Contair stock, medical supply and gate components pass across its counters when they arrive at all. Corsair shipments come irregularly and never cheaply, so stock is deep in some lines and simply absent in others, and regulars learn to buy the compatible part rather than the ideal one. None of the equipment here is primitive; the constraints are cost, compatibility, maintenance and whether a load reached the settlement. The floor is crowded, commercially sharp and irregularly stocked, and the people working it range from crews resupplying for a route to a parent buying a replacement seal for a child's room. Veyra runs it without ceremony, prices it without apology, and keeps a posted sign about her relative that has become a landmark in its own right.\n\nWork on offer here: Dust On The Route (ask Veyra Corsair).",
-        "hiddenInfo": "A Corsair shipment carrying Contair equipment has not arrived, and it held ammunition, medical stock, spare parts and Lunar Gate components on one manifest. Veyra reported it missing and may be carrying a Corsair-side contract complication she has not described to anyone in Dustfall. The Gate Component Cage is the part that matters most: if the missing component is not locally replaceable, the Lunar Gate begins failing and the settlement's argument turns from prices to isolation. The shop also runs a Bent Halo counter for genuinely legitimate parts, a boundary the smugglers observe because losing the supply relationship would cost them more than the deception would gain. Hidden humanitarian cargo, counterfeit goods, Corsair route politics and equipment bound for outer Quilrath buyers all move through the same rear bay, and Veyra prefers not to know which is which until a ledger entry forces her to. Dravon inspection pressure reaches her through intermediaries rather than directly.",
-        "x": 30,
-        "y": -135,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8d2f67d-a34c-424a-b9b1-69c8f7f72445.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Supply Floor": true,
-          "Ammunition Counter": true,
-          "Secondhand Contair Shelves": true,
-          "Shipment Ledger Desk": true,
-          "Locked Medical Cabinet": true,
-          "Gate Component Cage": true,
-          "Rear Cargo Bay": true,
-          "Unclaimed Package Rack": true,
-          "Bent Halo legitimate-parts counter": true
-        }
+        "entryAreaId": "Main Supply Floor",
+        "parentRegion": "The Sand Scatter"
       },
       "Order": {
         "order": 2
+      },
+      "Transform": {
+        "position": {
+          "x": 30,
+          "y": -135
+        }
+      },
+      "Name": {
+        "name": "Grit and Supply"
+      },
+      "Description": {
+        "text": "Veyra Corsair's supply house is Dustfall's most dependable connection to broader Nexaran trade, which is not the same as a reliable one. It occupies a long building of cargo modules and reinforced frontage with a high roll-door bay at the back, lit by hard overhead lamps that leave nothing on the shelves flattering. Ammunition, secondhand Contair stock, medical supply and gate components pass across its counters when they arrive at all. Corsair shipments come irregularly and never cheaply, so stock is deep in some lines and simply absent in others, and regulars learn to buy the compatible part rather than the ideal one. None of the equipment here is primitive; the constraints are cost, compatibility, maintenance and whether a load reached the settlement. The floor is crowded, commercially sharp and irregularly stocked, and the people working it range from crews resupplying for a route to a parent buying a replacement seal for a child's room. Veyra runs it without ceremony, prices it without apology, and keeps a posted sign about her relative that has become a landmark in its own right.\n\nWork on offer here: Dust On The Route (ask Veyra Corsair)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "A Corsair shipment carrying Contair equipment has not arrived, and it held ammunition, medical stock, spare parts and Lunar Gate components on one manifest. Veyra reported it missing and may be carrying a Corsair-side contract complication she has not described to anyone in Dustfall. The Gate Component Cage is the part that matters most: if the missing component is not locally replaceable, the Lunar Gate begins failing and the settlement's argument turns from prices to isolation. The shop also runs a Bent Halo counter for genuinely legitimate parts, a boundary the smugglers observe because losing the supply relationship would cost them more than the deception would gain. Hidden humanitarian cargo, counterfeit goods, Corsair route politics and equipment bound for outer Quilrath buyers all move through the same rear bay, and Veyra prefers not to know which is which until a ledger entry forces her to. Dravon inspection pressure reaches her through intermediaries rather than directly."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8d2f67d-a34c-424a-b9b1-69c8f7f72445.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

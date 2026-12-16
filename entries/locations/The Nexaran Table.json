@@ -3,49 +3,49 @@
     "id": "The Nexaran Table",
     "components": {
       "Location": {
-        "name": "The Nexaran Table",
-        "region": "Starfall Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Nexaran Table is a dense dining district rather than a single restaurant, packed with celebrated houses, family businesses, Academy kitchens, street food and rooms representing every major city on Nexara. Locals argue about it constantly and eat in it daily. In Relstaris a name can be built through food as effectively as through combat, scholarship or politics. The district is a working demonstration of the city's refusal of a single palette: each frontage is finished in whatever its kitchen wants to say about itself, so copper, deep green, bare star-metal, smoked glass and painted stone sit shoulder to shoulder down the same run of street, many of them fitted into structures that were something else under an earlier government and still show the old openings. Kitchens take their rhythm from the Corelight, prep beginning as it rises toward work intensity and the long service running through the evening shift, with the all-night rooms carrying whatever is left. Ingredients, equipment, staff and leases all cost money, and a family business here is a genuine financial risk rather than a lifestyle. The smell in the street changes every few paces and never stops entirely, and the loading bays are busy at hours when the dining rooms are dark.",
-        "hiddenInfo": "The district's fights are cultural before they are ever commercial. Purists attack The Open Table for combining traditions, The Measured Feast refuses to let Quilrath cuisine be read as Dravon politics, and Dust and Glass is watched for any sign that it is treating frontier hardship as decoration. Critic's Walk holds real power here: a single unfair review has closed a family business inside a season, and at least one current ranking is being quietly paid for. Recipe and technique theft moves through staff poaching rather than documents, so the Restaurant Supply Exchange doubles as the district's rumor exchange. Underworld transactions ride in on supply deliveries, since nobody inspects a crate of ingredients as closely as they inspect a person. Meanwhile, the Failed Kitchen Auction keeps producing openings, and the next celebrated chef in Relstaris is currently working a shift at the Academy Culinary Showcase.",
-        "x": 23,
-        "y": -160,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e710cf07-6202-4227-99e0-0e9f390335a3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Open Table": true,
-          "The Quiet Orbit": true,
-          "The Upper Bracket": true,
-          "Wayfarer's Rest": true,
-          "Emberhouse": true,
-          "The Measured Feast": true,
-          "Last Arrival Kitchen": true,
-          "No House Required": true,
-          "Dust and Glass": true,
-          "The Verified Plate": true,
-          "Hundred Family Court": true,
-          "Academy Culinary Showcase": true,
-          "Critic's Walk": true,
-          "Restaurant Supply Exchange": true,
-          "Failed Kitchen Auction": true,
-          "Private Family Dining Rooms": true
-        }
+        "entryAreaId": "The Open Table",
+        "parentRegion": "Starfall Quarter"
       },
       "Order": {
         "order": 78
+      },
+      "Transform": {
+        "position": {
+          "x": 23,
+          "y": -160
+        }
+      },
+      "Name": {
+        "name": "The Nexaran Table"
+      },
+      "Description": {
+        "text": "The Nexaran Table is a dense dining district rather than a single restaurant, packed with celebrated houses, family businesses, Academy kitchens, street food and rooms representing every major city on Nexara. Locals argue about it constantly and eat in it daily. In Relstaris a name can be built through food as effectively as through combat, scholarship or politics. The district is a working demonstration of the city's refusal of a single palette: each frontage is finished in whatever its kitchen wants to say about itself, so copper, deep green, bare star-metal, smoked glass and painted stone sit shoulder to shoulder down the same run of street, many of them fitted into structures that were something else under an earlier government and still show the old openings. Kitchens take their rhythm from the Corelight, prep beginning as it rises toward work intensity and the long service running through the evening shift, with the all-night rooms carrying whatever is left. Ingredients, equipment, staff and leases all cost money, and a family business here is a genuine financial risk rather than a lifestyle. The smell in the street changes every few paces and never stops entirely, and the loading bays are busy at hours when the dining rooms are dark."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The district's fights are cultural before they are ever commercial. Purists attack The Open Table for combining traditions, The Measured Feast refuses to let Quilrath cuisine be read as Dravon politics, and Dust and Glass is watched for any sign that it is treating frontier hardship as decoration. Critic's Walk holds real power here: a single unfair review has closed a family business inside a season, and at least one current ranking is being quietly paid for. Recipe and technique theft moves through staff poaching rather than documents, so the Restaurant Supply Exchange doubles as the district's rumor exchange. Underworld transactions ride in on supply deliveries, since nobody inspects a crate of ingredients as closely as they inspect a person. Meanwhile, the Failed Kitchen Auction keeps producing openings, and the next celebrated chef in Relstaris is currently working a shift at the Academy Culinary Showcase."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e710cf07-6202-4227-99e0-0e9f390335a3.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

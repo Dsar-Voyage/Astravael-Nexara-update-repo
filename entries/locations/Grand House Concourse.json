@@ -3,45 +3,49 @@
     "id": "Grand House Concourse",
     "components": {
       "Location": {
-        "name": "Grand House Concourse",
-        "region": "The House Precincts",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Grand House Concourse serves as the shared ground linking the six major-house compounds and connecting them to the wider Hundred Houses Quarter. Under a rule maintained by the Republic and enforced at clearly marked boundaries, no house may permanently close the avenue or move unrestricted forces across it. The space is impressive, fiercely competitive, and culturally diverse, and every ceremony held here doubles as an argument over precedence. The Concourse itself is older than most of the frontages facing it, laid upon ancient star-metal foundations with reused energy conduits that run beneath the processional way and surface at inspection covers set into the paving. Because each compound was finished to its own house's taste, a short walk passes through six incompatible palettes and six distinct styles of stonework, while the shared paving between them remains deliberately plain so that nothing in it can be claimed. Corelight rises through the paving and boundary markings in time with the city's routing, brightening as the work period opens and dropping low through the maintenance window. Ceremonies are scheduled around those shifts in the light. Everything on this shared ground costs somebody something. Pitches, bookings, guest accommodations, and ceremonial allocations are all charged for and all contested, making the review office that settles those disputes busier than any ceremonial hall on the avenue.",
-        "hiddenInfo": "Neutrality here is maintained by constant administrative effort. The Shared Ground Review Office currently handles a steady flow of attempts to claim, restrict, or quietly alter civic property: a boundary marker moved by two meters, a residence walk annexed by a security cordon, or a rotunda booking that excludes a rival by scheduling. Historical Claim Markers are the most sensitive objects on the Concourse because several record compound boundaries that have since changed, and more than one house would prefer those markers reinterpreted. Delegation arrivals at the Representative Arrival Court are choreographed so that rival houses do not meet, and the ceremony coordinator's timetable is treated as confidential for good reason. Minor houses use the Minor-House Passage precisely because it requires no major-house permission, and pressure to narrow, reroute, or close it during major events is a recurring dispute that the Republic keeps refusing. Neutral security staff answer to the Concourse, not to any compound, and are constantly courted.",
-        "x": -38,
-        "y": -180,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/458d11e8-607e-4c79-8f09-934a05f75e47.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Major-House Processional": true,
-          "Neutral Reception Court": true,
-          "Public House Gallery": true,
-          "Formal Petition Steps": true,
-          "Shared Negotiation Rooms": true,
-          "House Security Boundaries": true,
-          "Delegation Residence Walk": true,
-          "Historical Claim Markers": true,
-          "Public Cultural Rotunda": true,
-          "Representative Arrival Court": true,
-          "Minor-House Passage": true,
-          "Shared Ground Review Office": true
-        }
+        "entryAreaId": "Major-House Processional",
+        "parentRegion": "The House Precincts"
       },
       "Order": {
         "order": 54
+      },
+      "Transform": {
+        "position": {
+          "x": -38,
+          "y": -180
+        }
+      },
+      "Name": {
+        "name": "Grand House Concourse"
+      },
+      "Description": {
+        "text": "The Grand House Concourse serves as the shared ground linking the six major-house compounds and connecting them to the wider Hundred Houses Quarter. Under a rule maintained by the Republic and enforced at clearly marked boundaries, no house may permanently close the avenue or move unrestricted forces across it. The space is impressive, fiercely competitive, and culturally diverse, and every ceremony held here doubles as an argument over precedence. The Concourse itself is older than most of the frontages facing it, laid upon ancient star-metal foundations with reused energy conduits that run beneath the processional way and surface at inspection covers set into the paving. Because each compound was finished to its own house's taste, a short walk passes through six incompatible palettes and six distinct styles of stonework, while the shared paving between them remains deliberately plain so that nothing in it can be claimed. Corelight rises through the paving and boundary markings in time with the city's routing, brightening as the work period opens and dropping low through the maintenance window. Ceremonies are scheduled around those shifts in the light. Everything on this shared ground costs somebody something. Pitches, bookings, guest accommodations, and ceremonial allocations are all charged for and all contested, making the review office that settles those disputes busier than any ceremonial hall on the avenue."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Neutrality here is maintained by constant administrative effort. The Shared Ground Review Office currently handles a steady flow of attempts to claim, restrict, or quietly alter civic property: a boundary marker moved by two meters, a residence walk annexed by a security cordon, or a rotunda booking that excludes a rival by scheduling. Historical Claim Markers are the most sensitive objects on the Concourse because several record compound boundaries that have since changed, and more than one house would prefer those markers reinterpreted. Delegation arrivals at the Representative Arrival Court are choreographed so that rival houses do not meet, and the ceremony coordinator's timetable is treated as confidential for good reason. Minor houses use the Minor-House Passage precisely because it requires no major-house permission, and pressure to narrow, reroute, or close it during major events is a recurring dispute that the Republic keeps refusing. Neutral security staff answer to the Concourse, not to any compound, and are constantly courted."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/458d11e8-607e-4c79-8f09-934a05f75e47.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,48 +3,49 @@
     "id": "Public Protection District",
     "components": {
       "Location": {
-        "name": "Public Protection District",
-        "region": "Forum Heights",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Public Protection District serves as the capital's center for public safety, investigation, mediation, and emergency response, operating under the Republic rather than any single house. Its ranks draw from multiple houses alongside independent professionals and specialist responders, with civilian review built into the structure of the District itself. Its stated mandate is to protect shared civic ground without imposing one house's culture on the city, a promise that faces constant testing. Architecturally, the District is built to be approached rather than defended. Pale gray-blue star-glass, wide unscreened frontages, and public service counters set close to the street are all fitted into an older civic structure. No part of it carries a house emblem, and the star-metal framing remains exposed wherever the refit ran out of reasons to hide it. Shifts turn with the Corelight, with the heavier briefings falling at the transition into evening routing while maintenance windows remain staffed for the incidents that accompany them. Counter services are free to residents, though the District's costs are debated in the Republic every cycle. Protectors, mediators, reviewers, and clerks share the same corridors, and the queue in the complaint hall is visible from most of them.",
-        "hiddenInfo": "The District's independence is contested from several directions at once. Protectors are pressured by their own houses to interpret incidents favorably, Dravon publicly accuses the force of political bias, and the House Security Liaison Floor has to coordinate with private compound forces without handing them public authority. Evidence here disappears through legal influence rather than theft, which is precisely why the Evidence Integrity Vault was built and why its logs are watched. The Underworld Investigation Wing is currently working the supply chains that connect the Vein Market to legitimate businesses, and it knows that some civic offices are relying on illegal supply during shortages. Missing Persons carries the District's heaviest and least funded caseload: newcomers, students, and workers who vanish into the city, some into the Hollow Ring under new names and some into the Deepways. Community responders in Low Relstaris keep arriving before formal deployment, which the Civilian Review Chamber treats as a finding rather than an anecdote.",
-        "x": -150,
-        "y": 10,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f2ee7dc4-9bb8-49d4-8b36-9a5d47275a17.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Civic Protector Hall": true,
-          "Emergency Flight Deck": true,
-          "Gate Incident Response": true,
-          "Public Mediation Court": true,
-          "Cross-House Security Room": true,
-          "Detainment Review Office": true,
-          "Disaster Coordination Center": true,
-          "Academy Incident Unit": true,
-          "Underworld Investigation Wing": true,
-          "Public Complaint Hall": true,
-          "Civilian Review Chamber": true,
-          "Missing Persons Office": true,
-          "House Security Liaison Floor": true,
-          "Community Response School": true,
-          "Evidence Integrity Vault": true
-        }
+        "entryAreaId": "Civic Protector Hall",
+        "parentRegion": "Forum Heights"
       },
       "Order": {
         "order": 86
+      },
+      "Transform": {
+        "position": {
+          "x": -150,
+          "y": 10
+        }
+      },
+      "Name": {
+        "name": "Public Protection District"
+      },
+      "Description": {
+        "text": "The Public Protection District serves as the capital's center for public safety, investigation, mediation, and emergency response, operating under the Republic rather than any single house. Its ranks draw from multiple houses alongside independent professionals and specialist responders, with civilian review built into the structure of the District itself. Its stated mandate is to protect shared civic ground without imposing one house's culture on the city, a promise that faces constant testing. Architecturally, the District is built to be approached rather than defended. Pale gray-blue star-glass, wide unscreened frontages, and public service counters set close to the street are all fitted into an older civic structure. No part of it carries a house emblem, and the star-metal framing remains exposed wherever the refit ran out of reasons to hide it. Shifts turn with the Corelight, with the heavier briefings falling at the transition into evening routing while maintenance windows remain staffed for the incidents that accompany them. Counter services are free to residents, though the District's costs are debated in the Republic every cycle. Protectors, mediators, reviewers, and clerks share the same corridors, and the queue in the complaint hall is visible from most of them."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The District's independence is contested from several directions at once. Protectors are pressured by their own houses to interpret incidents favorably, Dravon publicly accuses the force of political bias, and the House Security Liaison Floor has to coordinate with private compound forces without handing them public authority. Evidence here disappears through legal influence rather than theft, which is precisely why the Evidence Integrity Vault was built and why its logs are watched. The Underworld Investigation Wing is currently working the supply chains that connect the Vein Market to legitimate businesses, and it knows that some civic offices are relying on illegal supply during shortages. Missing Persons carries the District's heaviest and least funded caseload: newcomers, students, and workers who vanish into the city, some into the Hollow Ring under new names and some into the Deepways. Community responders in Low Relstaris keep arriving before formal deployment, which the Civilian Review Chamber treats as a finding rather than an anecdote."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f2ee7dc4-9bb8-49d4-8b36-9a5d47275a17.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

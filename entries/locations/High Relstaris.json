@@ -3,48 +3,49 @@
     "id": "High Relstaris",
     "components": {
       "Location": {
-        "name": "High Relstaris",
-        "region": "Forum Heights",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "High Relstaris is the elevated district crossing above several sections of the capital, holding the city's highest public flight routes, observatories, communications terraces, gardens, and landing decks. It is open, luminous, and exposed, with the Corelight rising through it and the entire city grid legible below. Wealthy residents, flight controllers, researchers, service crews, and ordinary visitors share the same high platforms—an arrangement that is not always comfortable for the residents. The district is built light: pale star-glass, thin structure, open decks, and long spans that read as almost nothing when seen from below, much of it anchored into star-metal masts raised for earlier purposes and reused rather than rebuilt. Cabling and service runs thread through old conduit never intended to climb this far. Because the Corelight passes directly through the district rather than reaching it second-hand, its shifts are more visible here than anywhere else in the capital, and the platforms fill and empty accordingly. Public ground remains genuinely public and free, which is precisely what the district's residents are contesting; private residences, landing rights, and flight-lane clearances are expensive and allocated rather than bought. Meanwhile, service crews work the same structures the views depend on, though most visitors never see the crews at work.",
-        "hiddenInfo": "High Relstaris is where the capital watches, listens, and plans. The Signal Anomaly Room is working on unexplained long-range transmissions that nobody has yet been able to classify or dismiss, and the Future Orbital Planning Office is studying what an official capitol-to-orbit connection would require, with Republic, Contair, Corsair, and civic specialists at the same table and no finished platform approved. Neither project has settled conclusions, and both attract interest well beyond their remit. Politically, the district's residents are pressing to restrict public access to the overlooks and the High Civic Garden, which would turn shared civic ground into a private amenity and has drawn a Republic objection. The Skyline Service Platforms are worked by crews maintaining structures most residents only admire from below, and their conditions are the district's quiet scandal. Flight emergencies up here are managed from Emergency Sky Control, and at this altitude margins are small.",
-        "x": 5,
-        "y": 163,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ed45698-cd16-46ad-92b1-a9d43de22dae.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "High Flight Crown": true,
-          "Planetary Observatory": true,
-          "Long-Range Communications Terrace": true,
-          "High Civic Garden": true,
-          "Diplomatic Landing Deck": true,
-          "Emergency Sky Control": true,
-          "Weather Observation Gallery": true,
-          "High Relstaris Residences": true,
-          "Public Corelight View": true,
-          "Silent Overlook": true,
-          "Academy Sky Laboratory": true,
-          "Signal Anomaly Room": true,
-          "Future Orbital Planning Office": true,
-          "Skyline Service Platforms": true,
-          "High Challenge Route": true
-        }
+        "entryAreaId": "High Flight Crown",
+        "parentRegion": "Forum Heights"
       },
       "Order": {
         "order": 88
+      },
+      "Transform": {
+        "position": {
+          "x": 5,
+          "y": 163
+        }
+      },
+      "Name": {
+        "name": "High Relstaris"
+      },
+      "Description": {
+        "text": "High Relstaris is the elevated district crossing above several sections of the capital, holding the city's highest public flight routes, observatories, communications terraces, gardens, and landing decks. It is open, luminous, and exposed, with the Corelight rising through it and the entire city grid legible below. Wealthy residents, flight controllers, researchers, service crews, and ordinary visitors share the same high platforms—an arrangement that is not always comfortable for the residents. The district is built light: pale star-glass, thin structure, open decks, and long spans that read as almost nothing when seen from below, much of it anchored into star-metal masts raised for earlier purposes and reused rather than rebuilt. Cabling and service runs thread through old conduit never intended to climb this far. Because the Corelight passes directly through the district rather than reaching it second-hand, its shifts are more visible here than anywhere else in the capital, and the platforms fill and empty accordingly. Public ground remains genuinely public and free, which is precisely what the district's residents are contesting; private residences, landing rights, and flight-lane clearances are expensive and allocated rather than bought. Meanwhile, service crews work the same structures the views depend on, though most visitors never see the crews at work."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "High Relstaris is where the capital watches, listens, and plans. The Signal Anomaly Room is working on unexplained long-range transmissions that nobody has yet been able to classify or dismiss, and the Future Orbital Planning Office is studying what an official capitol-to-orbit connection would require, with Republic, Contair, Corsair, and civic specialists at the same table and no finished platform approved. Neither project has settled conclusions, and both attract interest well beyond their remit. Politically, the district's residents are pressing to restrict public access to the overlooks and the High Civic Garden, which would turn shared civic ground into a private amenity and has drawn a Republic objection. The Skyline Service Platforms are worked by crews maintaining structures most residents only admire from below, and their conditions are the district's quiet scandal. Flight emergencies up here are managed from Emergency Sky Control, and at this altitude margins are small."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ed45698-cd16-46ad-92b1-a9d43de22dae.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

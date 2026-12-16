@@ -3,40 +3,49 @@
     "id": "The Flight Lanes",
     "components": {
       "Location": {
-        "name": "The Flight Lanes",
-        "region": "The Arena Bowl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Flight Lanes are Korrvane's roads. Marked bands of open air run between every layer of the city, lit by directional signals and sorted by speed, purpose and priority. Movement through them supports full scenes on its own: commutes, races, chases, disputes and the constant public display of skill that the city treats as ordinary. The sky is not empty space above Korrvane; it is the main road system, and it is regulated like one. Slower traffic keeps to the outer bands, couriers hold priority inside the marked cuts, emergency descent always has right-of-way, a challenge must move into an open challenge lane before anything begins, nothing resembling a fight is permitted in gate approach airspace, and hovering in an active merge earns immediate public correction. Deliberate wake disruption is treated as hostile conduct rather than as poor manners. Visitors are told to follow the markers instead of copying locals at full speed, and most of the corrections handed out in a day go to people who did the opposite. The lanes carry ordinary life as much as spectacle: deliveries, school routes, shift traffic, families flying together at low speed, and instructors running students through merges. Lower descent routes and lift infrastructure carry everyone the lanes do not serve, which is a large part of the city.\n\nWork on offer here: Korrvane — The Lane Failure (ask Yadira Aevon).",
-        "hiddenInfo": "The lanes run on etiquette more than enforcement, and the etiquette is specific. Slower traffic keeps to the outer bands. Couriers hold priority inside marked cuts. Emergency descent always has right-of-way. Declared challenges must move into an open challenge lane, and there is no fighting whatsoever in gate approach airspace. Hovering in an active merge is dangerous; deliberate wake disruption is treated as hostile conduct and can end in civic consequences rather than a rematch. Visitors are told to follow the markers instead of copying locals at full speed, and the ones who ignore that advice keep the Emergency Drop Lanes busy. Lane obstruction investigations are a genuine civic workload, because an obstruction at a merge can injure people who never agreed to any contest. Yadira Aevon knows nearly all the courier cuts, which makes her route knowledge quietly valuable to more people than couriers. Genesis Approach Airspace is restricted and monitored, and an unescorted flier drifting into it gets a very fast, very polite correction.",
-        "x": 18,
-        "y": 187,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/084efe8a-900d-4be6-9710-501f5ca4a5e9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Transit Lanes": true,
-          "Challenge Lanes": true,
-          "Courier Cuts": true,
-          "Training Spirals": true,
-          "Lower Descent Routes": true,
-          "Genesis Approach Airspace": true,
-          "Emergency Drop Lanes": true
-        }
+        "entryAreaId": "Transit Lanes",
+        "parentRegion": "The Arena Bowl"
       },
       "Order": {
         "order": 29
+      },
+      "Transform": {
+        "position": {
+          "x": 18,
+          "y": 187
+        }
+      },
+      "Name": {
+        "name": "The Flight Lanes"
+      },
+      "Description": {
+        "text": "The Flight Lanes are Korrvane's roads. Marked bands of open air run between every layer of the city, lit by directional signals and sorted by speed, purpose and priority. Movement through them supports full scenes on its own: commutes, races, chases, disputes and the constant public display of skill that the city treats as ordinary. The sky is not empty space above Korrvane; it is the main road system, and it is regulated like one. Slower traffic keeps to the outer bands, couriers hold priority inside the marked cuts, emergency descent always has right-of-way, a challenge must move into an open challenge lane before anything begins, nothing resembling a fight is permitted in gate approach airspace, and hovering in an active merge earns immediate public correction. Deliberate wake disruption is treated as hostile conduct rather than as poor manners. Visitors are told to follow the markers instead of copying locals at full speed, and most of the corrections handed out in a day go to people who did the opposite. The lanes carry ordinary life as much as spectacle: deliveries, school routes, shift traffic, families flying together at low speed, and instructors running students through merges. Lower descent routes and lift infrastructure carry everyone the lanes do not serve, which is a large part of the city.\n\nWork on offer here: Korrvane — The Lane Failure (ask Yadira Aevon)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The lanes run on etiquette more than enforcement, and the etiquette is specific. Slower traffic keeps to the outer bands. Couriers hold priority inside marked cuts. Emergency descent always has right-of-way. Declared challenges must move into an open challenge lane, and there is no fighting whatsoever in gate approach airspace. Hovering in an active merge is dangerous; deliberate wake disruption is treated as hostile conduct and can end in civic consequences rather than a rematch. Visitors are told to follow the markers instead of copying locals at full speed, and the ones who ignore that advice keep the Emergency Drop Lanes busy. Lane obstruction investigations are a genuine civic workload, because an obstruction at a merge can injure people who never agreed to any contest. Yadira Aevon knows nearly all the courier cuts, which makes her route knowledge quietly valuable to more people than couriers. Genesis Approach Airspace is restricted and monitored, and an unescorted flier drifting into it gets a very fast, very polite correction."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/084efe8a-900d-4be6-9710-501f5ca4a5e9.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

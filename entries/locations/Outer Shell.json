@@ -3,42 +3,49 @@
     "id": "Outer Shell",
     "components": {
       "Location": {
-        "name": "Outer Shell",
-        "region": "The Outer Shell",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Outer Shell is Vexorath's defensive perimeter and the physical record of every attempt to break Contair independence: barriers, threat detection, shelters, countermeasures, and preserved historical layers. Because breach points became new structural layers and temporary defenses became permanent systems, the Shell reads as architecture and archive at once, with the joins between its eras left legible rather than smoothed over. The city's visual register appears here in heavier form—white structural framing over charcoal recesses, cobalt guidance lines along the working walks, restrained internal illumination, and repair channels left open wherever maintenance has to reach. What the barrier is made of, how it works, what it stops, how far it runs, and whether it encloses the whole city are all deliberately unstated, and the Shell offers no answer to any of them. Rezulith holds final authority over the Outer Shell. Stories out here do not require an invasion, and Vexorath is not a constant battlefield: a false classification, hidden damage, forgotten systems, or a disputed evacuation decision carries the same weight. Its tone is calm, formidable, and layered with old memory. Nothing about the perimeter feels urgent, which is the effect a century of revision has on a wall.\n\nWork on offer here: Vexorath — The Layer That Woke (ask Tavris Contair).",
-        "hiddenInfo": "Stories out here do not require an invasion, and Vexorath is not a constant battlefield. A false classification, hidden damage, forgotten systems, old embedded technology, or a disputed evacuation decision carries equal weight. The best and most alarming of those is already canon: an old Shell layer activating for a threat category nobody now remembers creating. The repair crawl network is the natural place to find something where nothing should be, though whether it is human-accessible, drone-only, or mixed is deliberately unstated. Final authority over the Outer Shell sits with Rezulith. The Dravon Attack Archive is the Shell's own record of assaults, embedded directly in the defensive structure that absorbed them—distinct from Chronicle Hall's Restricted Dravon Archive, with no relationship between the two archives asserted. The permanent Contair bar on House Dravon is not softened here, and the Starian Conflict Chronicle records Vexorath's engagements as a failure-analysis series rather than as named battles.\n\nAn old Shell layer has activated for a threat category nobody now remembers creating, and because Vexorath is not a constant battlefield, the alarm itself is the story: a false classification, hidden damage, a forgotten system, or old embedded technology carries the same weight an invasion would.",
-        "x": 140,
-        "y": -120,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9857908f-b300-4cc6-b37f-6525a4771298.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Primary Barrier Spine": true,
-          "Drone Deployment Nodes": true,
-          "Historical Breach Layer": true,
-          "Adaptive Countermeasure Grid": true,
-          "Surface Sensor Field": true,
-          "Emergency Civilian Shelters": true,
-          "Repair Crawl Network": true,
-          "Dravon Attack Archive": true,
-          "Shell Observation Walk": true
-        }
+        "entryAreaId": "Primary Barrier Spine",
+        "parentRegion": "The Outer Shell"
       },
       "Order": {
         "order": 106
+      },
+      "Transform": {
+        "position": {
+          "x": 140,
+          "y": -120
+        }
+      },
+      "Name": {
+        "name": "Outer Shell"
+      },
+      "Description": {
+        "text": "The Outer Shell is Vexorath's defensive perimeter and the physical record of every attempt to break Contair independence: barriers, threat detection, shelters, countermeasures, and preserved historical layers. Because breach points became new structural layers and temporary defenses became permanent systems, the Shell reads as architecture and archive at once, with the joins between its eras left legible rather than smoothed over. The city's visual register appears here in heavier form—white structural framing over charcoal recesses, cobalt guidance lines along the working walks, restrained internal illumination, and repair channels left open wherever maintenance has to reach. What the barrier is made of, how it works, what it stops, how far it runs, and whether it encloses the whole city are all deliberately unstated, and the Shell offers no answer to any of them. Rezulith holds final authority over the Outer Shell. Stories out here do not require an invasion, and Vexorath is not a constant battlefield: a false classification, hidden damage, forgotten systems, or a disputed evacuation decision carries the same weight. Its tone is calm, formidable, and layered with old memory. Nothing about the perimeter feels urgent, which is the effect a century of revision has on a wall.\n\nWork on offer here: Vexorath — The Layer That Woke (ask Tavris Contair)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Stories out here do not require an invasion, and Vexorath is not a constant battlefield. A false classification, hidden damage, forgotten systems, old embedded technology, or a disputed evacuation decision carries equal weight. The best and most alarming of those is already canon: an old Shell layer activating for a threat category nobody now remembers creating. The repair crawl network is the natural place to find something where nothing should be, though whether it is human-accessible, drone-only, or mixed is deliberately unstated. Final authority over the Outer Shell sits with Rezulith. The Dravon Attack Archive is the Shell's own record of assaults, embedded directly in the defensive structure that absorbed them—distinct from Chronicle Hall's Restricted Dravon Archive, with no relationship between the two archives asserted. The permanent Contair bar on House Dravon is not softened here, and the Starian Conflict Chronicle records Vexorath's engagements as a failure-analysis series rather than as named battles.\n\nAn old Shell layer has activated for a threat category nobody now remembers creating, and because Vexorath is not a constant battlefield, the alarm itself is the story: a false classification, hidden damage, a forgotten system, or old embedded technology carries the same weight an invasion would."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9857908f-b300-4cc6-b37f-6525a4771298.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "Cloud-Streak Water",
     "components": {
       "Region": {
-        "x": 7,
-        "y": -1,
-        "name": "Cloud-Streak Water",
-        "basicInfo": "[Transit · Moderate] Thin streaks of high cloud cross an otherwise clear sky, throwing faint moving shadows onto blue water that is uniform beneath them. The shadows slide across the water faster than the swell moves beneath them, and where they pass the blue drops a shade and recovers. The swell is long and slow and slides under itself without breaking. Wind is light. High cloud is drawn out into parallel fibres all running the same way, which is the only indication of wind at that level. Fliers here have no reason to descend and several to stay up, since height buys time to react if the weather ahead thickens.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fedae33-1f4b-4146-97f1-a02204d4e3ef.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under Cloud-Streak Water: a flier who loses a heading here has only the sun to correct it. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 7,
+          "y": -1
+        }
       },
       "Order": {
         "order": 6
+      },
+      "Name": {
+        "name": "Cloud-Streak Water"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Thin streaks of high cloud cross an otherwise clear sky, throwing faint moving shadows onto blue water that is uniform beneath them. The shadows slide across the water faster than the swell moves beneath them, and where they pass the blue drops a shade and recovers. The swell is long and slow and slides under itself without breaking. Wind is light. High cloud is drawn out into parallel fibres all running the same way, which is the only indication of wind at that level. Fliers here have no reason to descend and several to stay up, since height buys time to react if the weather ahead thickens."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under Cloud-Streak Water: a flier who loses a heading here has only the sun to correct it. Ships bound for the Orbital Gate Station pass far above; nothing else uses this sky."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fedae33-1f4b-4146-97f1-a02204d4e3ef.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

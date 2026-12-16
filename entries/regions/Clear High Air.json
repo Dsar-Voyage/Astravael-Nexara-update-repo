@@ -3,33 +3,43 @@
     "id": "Clear High Air",
     "components": {
       "Region": {
-        "x": 18,
-        "y": -1,
-        "name": "Clear High Air",
-        "basicInfo": "[Transit · High] Almost cloudless high air, the blue deep and even, with only a faint haze where the sky meets the distant white of the Silver Peaks southward. Nothing occupies this level but weather. Height changes nothing about the view, since the only thing to see is the white ridge line and it comes no closer for climbing. Wind is consistent in direction and strong, and a flier crossing with it makes easy time while one crossing against it spends the whole span working for it. A thin band of colder blue lies along the top of the frame where the atmosphere runs out of substance.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbb595f5-6034-43eb-a93f-7d474016bd72.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing lives at Clear High Air but wind; the rock is too steep and too broken to walk. Vexorath's approach lanes are marked; everything off them is not.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 18,
+          "y": -1
+        }
       },
       "Order": {
         "order": 17
+      },
+      "Name": {
+        "name": "Clear High Air"
+      },
+      "Description": {
+        "text": "[Transit · High] Almost cloudless high air, the blue deep and even, with only a faint haze where the sky meets the distant white of the Silver Peaks southward. Nothing occupies this level but weather. Height changes nothing about the view, since the only thing to see is the white ridge line and it comes no closer for climbing. Wind is consistent in direction and strong, and a flier crossing with it makes easy time while one crossing against it spends the whole span working for it. A thin band of colder blue lies along the top of the frame where the atmosphere runs out of substance."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing lives at Clear High Air but wind; the rock is too steep and too broken to walk. Vexorath's approach lanes are marked; everything off them is not."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbb595f5-6034-43eb-a93f-7d474016bd72.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

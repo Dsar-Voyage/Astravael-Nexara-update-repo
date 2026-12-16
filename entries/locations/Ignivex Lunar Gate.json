@@ -3,41 +3,49 @@
     "id": "Ignivex Lunar Gate",
     "components": {
       "Location": {
-        "name": "Ignivex Lunar Gate",
-        "region": "The Cooling Terrace",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "basicInfo": "The Ignivex Lunar Gate is the city's gate, with direct destinations to Relstaris and Dustfall only. Heat-armored security, a Volen civic presence and emergency lockdown systems make it heavily monitored and politically sensitive. The gate complex is built heavy and watched: a heat-armored platform, a layered security line with controlled chokepoints, a Volen civic post carrying the city's formal face, staging approaches for each of the two destinations, and a lockdown control able to seal the platform and the approach at short notice. The materials are basalt-black and copper-bronze under muted red lighting, and the armoring on the fittings is not decorative. Traffic is steady rather than heavy, travellers, delegations, cargo and returning residents, and every one of them is checked, noted and, if anyone is waiting to meet them, noted again. The limit on destinations is deliberate and reinforces what Ignivex already is: connected, but not widely open, and dependent on controlled movement. Gate staff ask more than travellers expect and explain considerably less than travellers would like. Arrivals and departures happen under watch, and Cinderline Transit provides the protected access that carries traffic inward.",
-        "hiddenInfo": "A gate with two destinations shapes a city's politics. Ignivex is connected but not widely open, and that limitation reinforces its isolation, its military readiness, and its dependence on controlled movement — while giving Relstaris and Dustfall an outsized importance in Ignivex logistics and political calculation that neither city necessarily earned. Meravil Ash Hall connects here, which means the surrender-leaning house has standing business at the one monitored point where people and information leave, and everyone, including House Volen, is aware of that. The watch rooms are not decorative: under standing Dravon pressure, who arrives, who departs, and who meets them is treated as intelligence. What the gate is not is the only physical way into or out of Ignivex. No such exclusivity is established, and people who assume it make poor assumptions about how goods and travelers actually reach the city.",
-        "x": 118,
-        "y": 162,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/897ff4fe-061f-4f4e-87c9-67865318bcc4.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Gate Platform": true,
-          "The Heat-Armored Security Line": true,
-          "The Volen Civic Post": true,
-          "Emergency Lockdown Control": true,
-          "The Relstaris Approach": true,
-          "The Dustfall Approach": true,
-          "The Arrival Hall": true,
-          "The Watch Rooms": true
-        }
+        "entryAreaId": "The Gate Platform",
+        "parentRegion": "The Cooling Terrace"
       },
       "Order": {
         "order": 24
+      },
+      "Transform": {
+        "position": {
+          "x": 118,
+          "y": 162
+        }
+      },
+      "Name": {
+        "name": "Ignivex Lunar Gate"
+      },
+      "Description": {
+        "text": "The Ignivex Lunar Gate is the city's gate, with direct destinations to Relstaris and Dustfall only. Heat-armored security, a Volen civic presence and emergency lockdown systems make it heavily monitored and politically sensitive. The gate complex is built heavy and watched: a heat-armored platform, a layered security line with controlled chokepoints, a Volen civic post carrying the city's formal face, staging approaches for each of the two destinations, and a lockdown control able to seal the platform and the approach at short notice. The materials are basalt-black and copper-bronze under muted red lighting, and the armoring on the fittings is not decorative. Traffic is steady rather than heavy, travellers, delegations, cargo and returning residents, and every one of them is checked, noted and, if anyone is waiting to meet them, noted again. The limit on destinations is deliberate and reinforces what Ignivex already is: connected, but not widely open, and dependent on controlled movement. Gate staff ask more than travellers expect and explain considerably less than travellers would like. Arrivals and departures happen under watch, and Cinderline Transit provides the protected access that carries traffic inward."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "A gate with two destinations shapes a city's politics. Ignivex is connected but not widely open, and that limitation reinforces its isolation, its military readiness, and its dependence on controlled movement — while giving Relstaris and Dustfall an outsized importance in Ignivex logistics and political calculation that neither city necessarily earned. Meravil Ash Hall connects here, which means the surrender-leaning house has standing business at the one monitored point where people and information leave, and everyone, including House Volen, is aware of that. The watch rooms are not decorative: under standing Dravon pressure, who arrives, who departs, and who meets them is treated as intelligence. What the gate is not is the only physical way into or out of Ignivex. No such exclusivity is established, and people who assume it make poor assumptions about how goods and travelers actually reach the city."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/897ff4fe-061f-4f4e-87c9-67865318bcc4.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

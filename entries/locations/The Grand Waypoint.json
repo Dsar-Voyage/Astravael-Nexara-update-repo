@@ -3,42 +3,49 @@
     "id": "The Grand Waypoint",
     "components": {
       "Location": {
-        "name": "The Grand Waypoint",
-        "region": "Waypoint Sprawl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The flagship Corsair logistics center and the physical hub where Nexara's economy is actively transacted. Standing on the First Terrace within easy walking distance of Routefall Market, the building is a high-roofed hall of controlled chaos: cargo arrives from the Barge Quays below and the Skyhook Docks above while travelers descend from the Gate Hub. Route-boards stack three galleries high above a trade floor that never empties, and overhead smart-cable transfers carry loads out toward the upper terraces. The hall is polished where the public sees it and worn where the real work happens, and loud public argument is simply standard business on the floor. Opening with the barge tide and running without pause, the center keeps route clerks, brokers, permit officers, courier dispatchers, and contract callers working through the day in river-slate blue and rope-tan beneath warm lantern amber, while bright, standardized color-codes for route and cargo mark every counter lane. Both fliers and pedestrians enter at floor level, and nobody is ever turned away just for wanting to look. Corsair runs the floor, the Helvyra Gate Compact governs gate-bound freight, House Varriko holds a standing desk inside the hall, and Contair collaborates on the underlying system infrastructure. Everything passes through here and nothing settles—the city's entire character stated in a single room.\n\nWork on offer here: Helvyra — A Run on the Skyhooks; Helvyra — Three Signed Records (ask Dren Varriko); Trade — A Consignment for the Ashglass Canopies (ask Raxen Caelrix).",
-        "hiddenInfo": "Theft from a Waypoint is the one crime Helvyra punishes without mercy, and everyone in the building knows it—which is precisely why anyone chasing a pattern reads the Lost Cargo Desk's ledger of unclaimed and near-claimed consignments so carefully. By standing agreement, House Varriko holds a desk right inside Corsair's own floor, and the Ledger Court Annex is currently settling far more on-site cargo disputes than usual as forged Common Scale certification begins surfacing in ordinary goods, generating claims that cannot wait for the ferry. Contair collaborates on the underlying system infrastructure, giving its personnel legitimate reasons to occupy rooms Corsair would otherwise control alone. Courier Dispatch serves as the Caelrix firm's working base and remains the fastest way to move an item across the city without its ever appearing on a manifest that anyone reads. Public pressure on Xyren Corsair is applied here rather than obeyed, and the Signmaker's Wall keeps the running record of it. Because Yalven manufacturing orders, Veltrax escort contracts, and the Dustfall supply chain all route through these counters, a single delayed shipment can reach four houses before the day ends.",
-        "x": 29,
-        "y": -58,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/140df15a-592e-436f-9fe2-e0956c3898fb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Central Trade Floor": true,
-          "Route Board Gallery": true,
-          "Shipment Counters": true,
-          "Courier Dispatch": true,
-          "Permit Offices": true,
-          "Lost Cargo Desk": true,
-          "Ledger Court Annex": true,
-          "Signmaker’s Wall": true,
-          "Private Contract Rooms": true
-        }
+        "entryAreaId": "Central Trade Floor",
+        "parentRegion": "Waypoint Sprawl"
       },
       "Order": {
         "order": 10
+      },
+      "Transform": {
+        "position": {
+          "x": 29,
+          "y": -58
+        }
+      },
+      "Name": {
+        "name": "The Grand Waypoint"
+      },
+      "Description": {
+        "text": "The flagship Corsair logistics center and the physical hub where Nexara's economy is actively transacted. Standing on the First Terrace within easy walking distance of Routefall Market, the building is a high-roofed hall of controlled chaos: cargo arrives from the Barge Quays below and the Skyhook Docks above while travelers descend from the Gate Hub. Route-boards stack three galleries high above a trade floor that never empties, and overhead smart-cable transfers carry loads out toward the upper terraces. The hall is polished where the public sees it and worn where the real work happens, and loud public argument is simply standard business on the floor. Opening with the barge tide and running without pause, the center keeps route clerks, brokers, permit officers, courier dispatchers, and contract callers working through the day in river-slate blue and rope-tan beneath warm lantern amber, while bright, standardized color-codes for route and cargo mark every counter lane. Both fliers and pedestrians enter at floor level, and nobody is ever turned away just for wanting to look. Corsair runs the floor, the Helvyra Gate Compact governs gate-bound freight, House Varriko holds a standing desk inside the hall, and Contair collaborates on the underlying system infrastructure. Everything passes through here and nothing settles—the city's entire character stated in a single room.\n\nWork on offer here: Helvyra — A Run on the Skyhooks; Helvyra — Three Signed Records (ask Dren Varriko); Trade — A Consignment for the Ashglass Canopies (ask Raxen Caelrix)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Theft from a Waypoint is the one crime Helvyra punishes without mercy, and everyone in the building knows it—which is precisely why anyone chasing a pattern reads the Lost Cargo Desk's ledger of unclaimed and near-claimed consignments so carefully. By standing agreement, House Varriko holds a desk right inside Corsair's own floor, and the Ledger Court Annex is currently settling far more on-site cargo disputes than usual as forged Common Scale certification begins surfacing in ordinary goods, generating claims that cannot wait for the ferry. Contair collaborates on the underlying system infrastructure, giving its personnel legitimate reasons to occupy rooms Corsair would otherwise control alone. Courier Dispatch serves as the Caelrix firm's working base and remains the fastest way to move an item across the city without its ever appearing on a manifest that anyone reads. Public pressure on Xyren Corsair is applied here rather than obeyed, and the Signmaker's Wall keeps the running record of it. Because Yalven manufacturing orders, Veltrax escort contracts, and the Dustfall supply chain all route through these counters, a single delayed shipment can reach four houses before the day ends."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/140df15a-592e-436f-9fe2-e0956c3898fb.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

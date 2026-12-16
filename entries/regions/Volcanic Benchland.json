@@ -3,33 +3,43 @@
     "id": "Volcanic Benchland",
     "components": {
       "Region": {
-        "x": 12,
-        "y": -12,
-        "name": "Volcanic Benchland",
-        "basicInfo": "[Transit · High] Water fills much of the view on one side, Radiant Strait running bright against a shoreline of black rock with no beach in it. Inland the ground stacks up into low volcanic benches. Glare off the strait makes the stone read darker than it is. The benches are broad-topped and littered with broken slab, and the ground between them holds ash that the onshore wind keeps on the move. Surf works the rock below without ever making a landing place of it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb16ae38-ddd2-4475-af88-3446d91648a8.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Volcanic Benchland is Ashen Wastes country, where the horizon repeats itself and a heading is hard to keep. Smuggling crews working around Ignivex's eastern mountains cut through ground like this by timing and local knowledge.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 12,
+          "y": -12
+        }
       },
       "Order": {
         "order": 187
+      },
+      "Name": {
+        "name": "Volcanic Benchland"
+      },
+      "Description": {
+        "text": "[Transit · High] Water fills much of the view on one side, Radiant Strait running bright against a shoreline of black rock with no beach in it. Inland the ground stacks up into low volcanic benches. Glare off the strait makes the stone read darker than it is. The benches are broad-topped and littered with broken slab, and the ground between them holds ash that the onshore wind keeps on the move. Surf works the rock below without ever making a landing place of it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Volcanic Benchland is Ashen Wastes country, where the horizon repeats itself and a heading is hard to keep. Smuggling crews working around Ignivex's eastern mountains cut through ground like this by timing and local knowledge."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb16ae38-ddd2-4475-af88-3446d91648a8.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

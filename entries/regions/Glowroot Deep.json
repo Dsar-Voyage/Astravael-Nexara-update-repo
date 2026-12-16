@@ -3,33 +3,43 @@
     "id": "Glowroot Deep",
     "components": {
       "Region": {
-        "x": 3,
-        "y": -10,
-        "name": "Glowroot Deep",
-        "basicInfo": "[Transit · Low] Unbroken forest covers nearly the whole cell, bright green from above and close to black beneath, with sandy soil showing in the few gaps where the canopy fails. The ground is broken by low outcrops rather than by any real gradient. Few tracks cross it and those that do are narrow and overgrown at the edges. The glowing growth is thick here and lights the forest floor well enough that moving after dusk needs no lamp. Solvraxis Outskirts lies north past the cover and Verdant Coast holds the shore west. The low outcrops are scattered rather than aligned and the tracks bend round them, which is why nothing in the cell runs straight. Part of Solvraxis.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/726737e9-8b6f-43bb-8a95-4f1f01aab7d3.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 3,
-          "max": 26
-        },
-        "factions": [],
-        "hiddenInfo": "Cross Glowroot Deep to reach Solvraxis's real districts; it holds only what the city overflows. Weapons are unlawful here as everywhere in the city.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 3,
+          "y": -10
+        }
       },
       "Order": {
         "order": 143
+      },
+      "Name": {
+        "name": "Glowroot Deep"
+      },
+      "Description": {
+        "text": "[Transit · Low] Unbroken forest covers nearly the whole cell, bright green from above and close to black beneath, with sandy soil showing in the few gaps where the canopy fails. The ground is broken by low outcrops rather than by any real gradient. Few tracks cross it and those that do are narrow and overgrown at the edges. The glowing growth is thick here and lights the forest floor well enough that moving after dusk needs no lamp. Solvraxis Outskirts lies north past the cover and Verdant Coast holds the shore west. The low outcrops are scattered rather than aligned and the tracks bend round them, which is why nothing in the cell runs straight. Part of Solvraxis."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Cross Glowroot Deep to reach Solvraxis's real districts; it holds only what the city overflows. Weapons are unlawful here as everywhere in the city."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/726737e9-8b6f-43bb-8a95-4f1f01aab7d3.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 26
       }
     }
   }

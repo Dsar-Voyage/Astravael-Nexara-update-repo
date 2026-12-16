@@ -3,33 +3,43 @@
     "id": "Slate Water",
     "components": {
       "Region": {
-        "x": 4,
-        "y": -18,
-        "name": "Slate Water",
-        "basicInfo": "[Transit · Moderate] Slate-blue water, weightier than the sea further north, worked with white where the swell breaks and going almost grey in the shadowed troughs. The white does not travel far before it is taken back into the slate, leaving the ranks cleanly marked at their tops alone. The Verdant Coast closes the frame to the north. Cloud is negligible. The green edge along the northern frame is narrow and sits low, dropping out of sight with any loss of height. The swell runs in long ranks spaced widely enough to be counted from height, and fliers read the wind off its direction before committing to a longer leg.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7dc621b0-a941-4fac-8f59-4e8d2bd1e02d.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing marks Slate Water but swell; the crossing is made on held height and remembered bearing. Distance is the danger; the sea itself is indifferent.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 4,
+          "y": -18
+        }
       },
       "Order": {
         "order": 270
+      },
+      "Name": {
+        "name": "Slate Water"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Slate-blue water, weightier than the sea further north, worked with white where the swell breaks and going almost grey in the shadowed troughs. The white does not travel far before it is taken back into the slate, leaving the ranks cleanly marked at their tops alone. The Verdant Coast closes the frame to the north. Cloud is negligible. The green edge along the northern frame is narrow and sits low, dropping out of sight with any loss of height. The swell runs in long ranks spaced widely enough to be counted from height, and fliers read the wind off its direction before committing to a longer leg."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing marks Slate Water but swell; the crossing is made on held height and remembered bearing. Distance is the danger; the sea itself is indifferent."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7dc621b0-a941-4fac-8f59-4e8d2bd1e02d.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

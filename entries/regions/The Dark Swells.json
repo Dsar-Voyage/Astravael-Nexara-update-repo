@@ -3,33 +3,43 @@
     "id": "The Dark Swells",
     "components": {
       "Region": {
-        "x": 20,
-        "y": -8,
-        "name": "The Dark Swells",
-        "basicInfo": "[Transit · Moderate] Navy water, dark and slow, lifting in heavy swells that show almost no white on them. The swells run wide apart and pass with a long interval between them. The colour takes light in rather than giving it back. Inland westward the dry ground of the North Route carries its freight. Light falls straight into the surface and nothing comes back from below it, so the sea shows shape only where a crest turns an edge to the sun. Air over this sea is cooler than the air over the land, and the boundary between the two is felt as a distinct change when a flier crosses it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/255ea88e-15ae-4010-828b-32970b9bf107.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Over The Dark Swells the wind is the only fixed thing, and it changes. A downed traveller is a rescue only if someone saw them go down.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 20,
+          "y": -8
+        }
       },
       "Order": {
         "order": 124
+      },
+      "Name": {
+        "name": "The Dark Swells"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Navy water, dark and slow, lifting in heavy swells that show almost no white on them. The swells run wide apart and pass with a long interval between them. The colour takes light in rather than giving it back. Inland westward the dry ground of the North Route carries its freight. Light falls straight into the surface and nothing comes back from below it, so the sea shows shape only where a crest turns an edge to the sun. Air over this sea is cooler than the air over the land, and the boundary between the two is felt as a distinct change when a flier crosses it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Over The Dark Swells the wind is the only fixed thing, and it changes. A downed traveller is a rescue only if someone saw them go down."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/255ea88e-15ae-4010-828b-32970b9bf107.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

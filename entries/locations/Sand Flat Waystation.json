@@ -3,37 +3,49 @@
     "id": "Sand Flat Waystation",
     "components": {
       "Location": {
-        "name": "Sand Flat Waystation",
-        "region": "Broad Sand Flats",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 18,
-        "y": -18,
-        "basicInfo": "A Corsair-maintained waystation stands on the broad sand flats south of the Ignivex approaches, marking a route junction where the southern corridor meets the desert crossing toward the coastal settlements. It provides water, shade, and a charging point for drones and equipment. The waystation remains open to all corridor traffic, though Corsair controls the water supply and collects a standard use fee from travelers passing through.",
-        "hiddenInfo": "The waystation's water comes from a buried pipeline tapped directly off the Ignivex geothermal system. House Volen knows about the tap and permits it because Corsair route crews maintain the section of desert road that Volen's own patrols refuse to walk. Meanwhile, The Bent Halo uses the waystation as a regular handoff point for refugee movement, paying Corsair's use fee without questions. A Dustrunner pack that has learned the waystation's resupply schedule raids the water cache on the nights between deliveries.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f8eaaaf-7129-4d6f-b46c-21db1e1b505c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Waystation Yard": true,
-          "Water Cache": true,
-          "Desert Overlook": true,
-          "Junction Marker": true
-        }
+        "entryAreaId": "Waystation Yard",
+        "parentRegion": "Broad Sand Flats"
       },
       "Order": {
         "order": 153
+      },
+      "Transform": {
+        "position": {
+          "x": 18,
+          "y": -18
+        }
+      },
+      "Name": {
+        "name": "Sand Flat Waystation"
+      },
+      "Description": {
+        "text": "A Corsair-maintained waystation stands on the broad sand flats south of the Ignivex approaches, marking a route junction where the southern corridor meets the desert crossing toward the coastal settlements. It provides water, shade, and a charging point for drones and equipment. The waystation remains open to all corridor traffic, though Corsair controls the water supply and collects a standard use fee from travelers passing through."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "The waystation's water comes from a buried pipeline tapped directly off the Ignivex geothermal system. House Volen knows about the tap and permits it because Corsair route crews maintain the section of desert road that Volen's own patrols refuse to walk. Meanwhile, The Bent Halo uses the waystation as a regular handoff point for refugee movement, paying Corsair's use fee without questions. A Dustrunner pack that has learned the waystation's resupply schedule raids the water cache on the nights between deliveries."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f8eaaaf-7129-4d6f-b46c-21db1e1b505c.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

@@ -3,45 +3,49 @@
     "id": "Contair Compound",
     "components": {
       "Location": {
-        "name": "Contair Compound",
-        "region": "The House Precincts",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Contair Compound exists because Relstaris cannot responsibly run its most important technical systems without Contair expertise, and everyone involved finds the arrangement slightly annoying. Functional and precise, the compound holds fewer ceremonial spaces than any other major-house presence: consultation desks, audit halls, a drone bay, and a direct connection to gate coordination. Contair participates without accepting that house politics is thereby legitimate, and says so freely. The compound presents the plainest frontage on the shared ground, showing working metal and unpolished composite where its neighbors built in stone and glass, and the only decoration anywhere on it is the labeling. Like everything here, it stands on old ground, where ancient star-metal footings carry newer structure, and the house has left the reused energy conduits and superseded fittings openly visible on the assumption that hiding a system is how a system gets forgotten. Corelight reaches the yards through the civic markings and shifts with routing, yet the compound treats those shifts as data rather than atmosphere, logging them against the load figures it watches. Contair charges for consultation, audit, and technical work at posted rates, refuses to discount those rates for political reasons, and spends a considerable part of its time explaining that its expertise is a service purchased rather than an allegiance owed.",
-        "hiddenInfo": "The compound's technical authority is a standing political problem in Relstaris. The Systems Audit Hall can order unsafe infrastructure shut down, yet Republic offices have repeatedly postponed repairs for political reasons, producing a growing file in the Independent Failure Archive that records every ignored warning and its eventual cost. The Core Infrastructure Observation Room monitors interfaces between city systems and the Core grid without granting Contair any ownership of the Core. That boundary is restated constantly because it keeps being tested from above. Meanwhile, Dravon continues attempting to obtain indirect technical access through third parties and contractors, which is why the Dravon Exclusion Barrier is enforced as an absolute rule rather than a preference. The Restricted Maintenance Shaft reaches critical systems beneath North and Central Relstaris, making it one of the most security-sensitive doors in the district. Rezulith's office is used only when an error has been large enough to demand her personal attention, and the fact that the office is occupied is itself treated as an alarm signal.",
-        "x": -202,
-        "y": 78,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed610ec9-6895-4277-904a-ac820bea09c6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Independent Technical Office": true,
-          "Systems Audit Hall": true,
-          "Gate Coordination Office": true,
-          "Core Infrastructure Observation Room": true,
-          "Restricted Maintenance Shaft": true,
-          "Technical Dispute Chamber": true,
-          "Vexorath Communications Point": true,
-          "Drone Service Bay": true,
-          "Unauthorized Modification Desk": true,
-          "Rezulith's Unused Meeting Office": true,
-          "Independent Failure Archive": true,
-          "Dravon Exclusion Barrier": true
-        }
+        "entryAreaId": "Independent Technical Office",
+        "parentRegion": "The House Precincts"
       },
       "Order": {
         "order": 57
+      },
+      "Transform": {
+        "position": {
+          "x": -202,
+          "y": 78
+        }
+      },
+      "Name": {
+        "name": "Contair Compound"
+      },
+      "Description": {
+        "text": "The Contair Compound exists because Relstaris cannot responsibly run its most important technical systems without Contair expertise, and everyone involved finds the arrangement slightly annoying. Functional and precise, the compound holds fewer ceremonial spaces than any other major-house presence: consultation desks, audit halls, a drone bay, and a direct connection to gate coordination. Contair participates without accepting that house politics is thereby legitimate, and says so freely. The compound presents the plainest frontage on the shared ground, showing working metal and unpolished composite where its neighbors built in stone and glass, and the only decoration anywhere on it is the labeling. Like everything here, it stands on old ground, where ancient star-metal footings carry newer structure, and the house has left the reused energy conduits and superseded fittings openly visible on the assumption that hiding a system is how a system gets forgotten. Corelight reaches the yards through the civic markings and shifts with routing, yet the compound treats those shifts as data rather than atmosphere, logging them against the load figures it watches. Contair charges for consultation, audit, and technical work at posted rates, refuses to discount those rates for political reasons, and spends a considerable part of its time explaining that its expertise is a service purchased rather than an allegiance owed."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The compound's technical authority is a standing political problem in Relstaris. The Systems Audit Hall can order unsafe infrastructure shut down, yet Republic offices have repeatedly postponed repairs for political reasons, producing a growing file in the Independent Failure Archive that records every ignored warning and its eventual cost. The Core Infrastructure Observation Room monitors interfaces between city systems and the Core grid without granting Contair any ownership of the Core. That boundary is restated constantly because it keeps being tested from above. Meanwhile, Dravon continues attempting to obtain indirect technical access through third parties and contractors, which is why the Dravon Exclusion Barrier is enforced as an absolute rule rather than a preference. The Restricted Maintenance Shaft reaches critical systems beneath North and Central Relstaris, making it one of the most security-sensitive doors in the district. Rezulith's office is used only when an error has been large enough to demand her personal attention, and the fact that the office is occupied is itself treated as an alarm signal."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed610ec9-6895-4277-904a-ac820bea09c6.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

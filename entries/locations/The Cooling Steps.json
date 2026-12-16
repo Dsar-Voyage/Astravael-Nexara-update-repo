@@ -3,43 +3,49 @@
     "id": "The Cooling Steps",
     "components": {
       "Location": {
-        "name": "The Cooling Steps",
-        "region": "The Cooling Terrace",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Cooling Steps is Ignivex's recovery and medical district: a terraced quarter of engineered cooling canals, mist chambers, shaded courtyards and recovery baths. Workers, trainees, visitors and injured citizens come here when the city's heat becomes too much to carry. The district is terraced and its engineering is the point: cooling canals step down through it carrying treated water, mist chambers hold fine regulated vapour, shaded courts sit screened overhead, and sunken baths are held at graded temperatures for bringing a body back in stages. The sound throughout is moving water, which makes this the least loud ground in a loud city. An ordinary day is medical and unglamorous: heat injury, burns, collapse, the wear of industrial work, trainees off the Crucible Yard's floors, visitors the city has simply overwhelmed, and citizens serving a Cooling Oath doing the recovery work the Oath requires alongside the regular staff. Clinical work stays with qualified practitioners. The friction is cultural, since Ignivex patients understate everything and treat needing this district at all as something to be got through quietly. It is one of the quieter parts of Ignivex, and conversations happen here that would never be said aloud in the Emberward.",
-        "hiddenInfo": "Pride has a cost, and this district is where the city pays it. Medics see the same injuries the Crucible Yard produces and the same exhaustion the forges and the Wallworks produce, and they see who refuses treatment until it is nearly too late. House Meravil connects here — the house that counts casualties has business where the casualties are — so Meravil record keepers and continuity officers move through these terraces gathering the numbers that feed the surrender argument. That makes the district politically loaded in a way its calm surface hides: a conversation on the Quiet Terrace can be a genuine kindness or an intelligence visit, and sometimes both. Citizens serving a Cooling Oath perform their recovery work here under public obligation, which puts people who owe the city something in daily contact with people the city has already failed. Outsiders overwhelmed by Ignivex end up in the Outsider Ward, where their first honest impressions of the city get spoken to a stranger.",
-        "x": 0,
-        "y": 8,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0488029f-d34d-4bd6-bdbb-66926aa39ab0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Cooling Canals": true,
-          "The Mist Chambers": true,
-          "The Shaded Courtyards": true,
-          "The Medical Stations": true,
-          "The Recovery Baths": true,
-          "The Outsider Ward": true,
-          "The Quiet Terrace": true,
-          "The Post-Training Rooms": true,
-          "The Cooling Oath Service Rooms": true,
-          "The Held Cup": true
-        }
+        "entryAreaId": "The Cooling Canals",
+        "parentRegion": "The Cooling Terrace"
       },
       "Order": {
         "order": 121
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 8
+        }
+      },
+      "Name": {
+        "name": "The Cooling Steps"
+      },
+      "Description": {
+        "text": "The Cooling Steps is Ignivex's recovery and medical district: a terraced quarter of engineered cooling canals, mist chambers, shaded courtyards and recovery baths. Workers, trainees, visitors and injured citizens come here when the city's heat becomes too much to carry. The district is terraced and its engineering is the point: cooling canals step down through it carrying treated water, mist chambers hold fine regulated vapour, shaded courts sit screened overhead, and sunken baths are held at graded temperatures for bringing a body back in stages. The sound throughout is moving water, which makes this the least loud ground in a loud city. An ordinary day is medical and unglamorous: heat injury, burns, collapse, the wear of industrial work, trainees off the Crucible Yard's floors, visitors the city has simply overwhelmed, and citizens serving a Cooling Oath doing the recovery work the Oath requires alongside the regular staff. Clinical work stays with qualified practitioners. The friction is cultural, since Ignivex patients understate everything and treat needing this district at all as something to be got through quietly. It is one of the quieter parts of Ignivex, and conversations happen here that would never be said aloud in the Emberward."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Pride has a cost, and this district is where the city pays it. Medics see the same injuries the Crucible Yard produces and the same exhaustion the forges and the Wallworks produce, and they see who refuses treatment until it is nearly too late. House Meravil connects here — the house that counts casualties has business where the casualties are — so Meravil record keepers and continuity officers move through these terraces gathering the numbers that feed the surrender argument. That makes the district politically loaded in a way its calm surface hides: a conversation on the Quiet Terrace can be a genuine kindness or an intelligence visit, and sometimes both. Citizens serving a Cooling Oath perform their recovery work here under public obligation, which puts people who owe the city something in daily contact with people the city has already failed. Outsiders overwhelmed by Ignivex end up in the Outsider Ward, where their first honest impressions of the city get spoken to a stranger."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0488029f-d34d-4bd6-bdbb-66926aa39ab0.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

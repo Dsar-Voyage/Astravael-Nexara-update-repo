@@ -3,41 +3,49 @@
     "id": "Genesis Compound",
     "components": {
       "Location": {
-        "name": "Genesis Compound",
-        "region": "Genesis Cliffs",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Genesis Compound is the seat of House Genesis, cut partly into the cliff face above the Arena and visible from most of the city below. It is not a palace. It is a working facility that serves as a family residence, a training center, and the administrative heart of the house, finished in dark green, black, and bronze-gold with storm-metal columns. Access belongs strictly to House Genesis, its staff, and invited guests. Corridors run back into the rock where the weather cannot reach them and open out onto tribunal balconies where the weather has free rein. Reinforced glass gives almost every room the same view of the combat floor below. Arrival is by rooftop landing pad through the restricted approach airspace, which visitors enter only with permission or an escort and never at speed. The daily traffic inside is administrative before it is martial. Staff carry schedules, petitioners wait for a ruling, suppliers deliver to the kitchens, and crews cost out the next round of repairs to the training ground. Training spaces are built like functional working halls rather than showpieces, reflecting a house that treats visible strength as a civic obligation rather than a luxury. Genesis does not rule from a throne, and nothing here is arranged to suggest one. From where the compound sits, the ladder's standard remains permanently in sight of everyone climbing toward it.\n\nWork on offer here: House Genesis — Word for Word (ask Tacitus Genesis).",
-        "hiddenInfo": "Korrvane is actually governed from a single office here. Tacitus handles minor-house disputes, Arena policy, infrastructure, Contair maintenance relationships, visitor problems and citywide emergencies from a desk that never clears, and the city works because he treats administration as seriously as combat. Ark's presence anchors the city's challenge culture but he does not manage daily rule, and the replacement scheduling for the training ground he keeps breaking is now a routine line item. The compound's deeper undercurrents are personal. Aela Castro cannot fight by meaningful Starian standards and is nonetheless central here, which is the clearest ongoing demonstration that Korrvane can recognize strength outside combat even when its instincts favor visible power. Her Castro ties run into a live rivalry that the house does not discuss casually. Old Dravon conflict resurfaces in the compound's records and in Sorvina's and Orvanus's memory, and challenger invitations issued from the Visitor Hall carry political weight that recipients rarely read correctly. Corvinus maintains the armory to a standard that assumes the next emergency is close.",
-        "x": 65,
-        "y": 38,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d0c018e-2632-415c-814d-cd162fb58e73.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Compound": true,
-          "Ark’s Training Ground": true,
-          "Tacitus’s Office": true,
-          "Residential Quarters": true,
-          "The Armory": true,
-          "Visitor Hall": true,
-          "Younger Member Training Court": true,
-          "Household Commons": true
-        }
+        "entryAreaId": "Main Compound",
+        "parentRegion": "Genesis Cliffs"
       },
       "Order": {
         "order": 126
+      },
+      "Transform": {
+        "position": {
+          "x": 65,
+          "y": 38
+        }
+      },
+      "Name": {
+        "name": "Genesis Compound"
+      },
+      "Description": {
+        "text": "The Genesis Compound is the seat of House Genesis, cut partly into the cliff face above the Arena and visible from most of the city below. It is not a palace. It is a working facility that serves as a family residence, a training center, and the administrative heart of the house, finished in dark green, black, and bronze-gold with storm-metal columns. Access belongs strictly to House Genesis, its staff, and invited guests. Corridors run back into the rock where the weather cannot reach them and open out onto tribunal balconies where the weather has free rein. Reinforced glass gives almost every room the same view of the combat floor below. Arrival is by rooftop landing pad through the restricted approach airspace, which visitors enter only with permission or an escort and never at speed. The daily traffic inside is administrative before it is martial. Staff carry schedules, petitioners wait for a ruling, suppliers deliver to the kitchens, and crews cost out the next round of repairs to the training ground. Training spaces are built like functional working halls rather than showpieces, reflecting a house that treats visible strength as a civic obligation rather than a luxury. Genesis does not rule from a throne, and nothing here is arranged to suggest one. From where the compound sits, the ladder's standard remains permanently in sight of everyone climbing toward it.\n\nWork on offer here: House Genesis — Word for Word (ask Tacitus Genesis)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Korrvane is actually governed from a single office here. Tacitus handles minor-house disputes, Arena policy, infrastructure, Contair maintenance relationships, visitor problems and citywide emergencies from a desk that never clears, and the city works because he treats administration as seriously as combat. Ark's presence anchors the city's challenge culture but he does not manage daily rule, and the replacement scheduling for the training ground he keeps breaking is now a routine line item. The compound's deeper undercurrents are personal. Aela Castro cannot fight by meaningful Starian standards and is nonetheless central here, which is the clearest ongoing demonstration that Korrvane can recognize strength outside combat even when its instincts favor visible power. Her Castro ties run into a live rivalry that the house does not discuss casually. Old Dravon conflict resurfaces in the compound's records and in Sorvina's and Orvanus's memory, and challenger invitations issued from the Visitor Hall carry political weight that recipients rarely read correctly. Corvinus maintains the armory to a standard that assumes the next emergency is close."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d0c018e-2632-415c-814d-cd162fb58e73.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

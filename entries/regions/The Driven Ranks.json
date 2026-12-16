@@ -3,33 +3,43 @@
     "id": "The Driven Ranks",
     "components": {
       "Region": {
-        "x": 4,
-        "y": -1,
-        "name": "The Driven Ranks",
-        "basicInfo": "[Transit · Moderate] Swells move in a single direction across the whole of this sea, long ridges of dark blue with shallow troughs between them, and the wind that drives them is steady enough to be read off the surface alone. Foam appears only where two lines cross. Between the ridges the troughs hold a colder shade where the sky cannot reach them, and light dies out of the water within the first lift of a wave face. Crews flying it hold a constant altitude, because there is nothing below to judge height against but the swell itself. Cloud is absent and the horizon runs clean all the way round, offering no feature to hold a bearing on.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3edec748-1a49-4022-b747-2b4fd1ffa06e.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The colour of The Driven Ranks says nothing about what lies beneath, and nothing here will catch a tired flier. Weather arrives from the open quarter with little warning and no shelter.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 4,
+          "y": -1
+        }
       },
       "Order": {
         "order": 3
+      },
+      "Name": {
+        "name": "The Driven Ranks"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Swells move in a single direction across the whole of this sea, long ridges of dark blue with shallow troughs between them, and the wind that drives them is steady enough to be read off the surface alone. Foam appears only where two lines cross. Between the ridges the troughs hold a colder shade where the sky cannot reach them, and light dies out of the water within the first lift of a wave face. Crews flying it hold a constant altitude, because there is nothing below to judge height against but the swell itself. Cloud is absent and the horizon runs clean all the way round, offering no feature to hold a bearing on."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The colour of The Driven Ranks says nothing about what lies beneath, and nothing here will catch a tired flier. Weather arrives from the open quarter with little warning and no shelter."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3edec748-1a49-4022-b747-2b4fd1ffa06e.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

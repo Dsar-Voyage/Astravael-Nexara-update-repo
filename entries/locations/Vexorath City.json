@@ -3,41 +3,49 @@
     "id": "Vexorath City",
     "components": {
       "Location": {
-        "name": "Vexorath City",
-        "region": "The Eastward Face",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Vexorath City is the surface civic hub and the first broad impression of Contair civilization: white structural frames, charcoal recesses, cobalt guidance lines, and repair channels left deliberately open to view. Curved functional surfaces turn where a corner would have been cheaper, illumination stays restrained and internal rather than thrown across a facade, and public worktables sit out in the open beside modular civic spaces and quiet planted terraces. Vexorath is the compact independent city of House Contair and the surface layer of a three-part civilization extending from Nexara into orbit. It is deliberately small by Nexaran standards rather than an incomplete metropolis, drawing its strength from density, redundancy, precision, and the habit of making every failure part of the next design. Residents assemble here, maintain gardens here, and argue about automation here while the city quietly anticipates where everyone is going: doors open before anyone touches them, public furniture adjusts to whoever sits down, and delivery drones reroute around a conversation instead of cutting through it. The city feels compact, exact, observant, safe, and faintly strange to anyone who did not grow up in it. That strangeness is rarely dramatic; it is simply a visitor standing before an entrance that has already decided, while a resident walks through without noticing a decision was made.",
-        "hiddenInfo": "The city behaves like an active participant without anyone treating it as a conscious person, and that gap is where its trouble lives. A civic system can reach a technically correct decision that lands badly on real people; an environmental route can begin favoring the wrong users; a maintenance alert can turn out to be the visible edge of a deeper problem. Residents debate proposed automation changes on the Assembly Floor, and the Assembly does not overrule a genuine systems emergency while it is underway—though technical authority must explain its restrictions once the emergency ends, and the venue for that explanation has never been fixed. Visitors lose arguments with access systems often enough that the city maintains a dedicated orientation space for outsiders meeting its automation. Meanwhile, the Lumina Core Indicator Court remains a standing puzzle: nobody publicly states what the indicator displays, what its states mean, whether it can be wrong, or who is entitled to stand in the court and read it.",
-        "x": -118,
-        "y": 43,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/152a6120-4aff-4ee2-bdc4-26436d658457.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Central Systems Walk": true,
-          "Civic Assembly Floor": true,
-          "Lumina Core Indicator Court": true,
-          "Modular Public Plaza": true,
-          "Environmental Garden": true,
-          "Visitor Systems Orientation": true,
-          "Surface-to-Workshop Transit Ring": true,
-          "Emergency Seal Demonstration Area": true
-        }
+        "entryAreaId": "Central Systems Walk",
+        "parentRegion": "The Eastward Face"
       },
       "Order": {
         "order": 97
+      },
+      "Transform": {
+        "position": {
+          "x": -118,
+          "y": 43
+        }
+      },
+      "Name": {
+        "name": "Vexorath City"
+      },
+      "Description": {
+        "text": "Vexorath City is the surface civic hub and the first broad impression of Contair civilization: white structural frames, charcoal recesses, cobalt guidance lines, and repair channels left deliberately open to view. Curved functional surfaces turn where a corner would have been cheaper, illumination stays restrained and internal rather than thrown across a facade, and public worktables sit out in the open beside modular civic spaces and quiet planted terraces. Vexorath is the compact independent city of House Contair and the surface layer of a three-part civilization extending from Nexara into orbit. It is deliberately small by Nexaran standards rather than an incomplete metropolis, drawing its strength from density, redundancy, precision, and the habit of making every failure part of the next design. Residents assemble here, maintain gardens here, and argue about automation here while the city quietly anticipates where everyone is going: doors open before anyone touches them, public furniture adjusts to whoever sits down, and delivery drones reroute around a conversation instead of cutting through it. The city feels compact, exact, observant, safe, and faintly strange to anyone who did not grow up in it. That strangeness is rarely dramatic; it is simply a visitor standing before an entrance that has already decided, while a resident walks through without noticing a decision was made."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The city behaves like an active participant without anyone treating it as a conscious person, and that gap is where its trouble lives. A civic system can reach a technically correct decision that lands badly on real people; an environmental route can begin favoring the wrong users; a maintenance alert can turn out to be the visible edge of a deeper problem. Residents debate proposed automation changes on the Assembly Floor, and the Assembly does not overrule a genuine systems emergency while it is underway—though technical authority must explain its restrictions once the emergency ends, and the venue for that explanation has never been fixed. Visitors lose arguments with access systems often enough that the city maintains a dedicated orientation space for outsiders meeting its automation. Meanwhile, the Lumina Core Indicator Court remains a standing puzzle: nobody publicly states what the indicator displays, what its states mean, whether it can be wrong, or who is entitled to stand in the court and read it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/152a6120-4aff-4ee2-bdc4-26436d658457.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

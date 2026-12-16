@@ -3,38 +3,49 @@
     "id": "Merchant Row",
     "components": {
       "Location": {
-        "name": "Merchant Row",
-        "region": "Hauler's Row",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The residential face of Helvyra's commerce culture, a mid-level district of handsome stepped terraces where trade families live above their business relationships, mixed with the city's guest houses. Entry halls carry route-boards because visitors check departures before breakfast. Comfortable without being grand: this is prosperity, not aristocracy. It is a walk from the First Terrace, so a guest can be at the Waypoint or the market before the boards have finished their first refresh of the day. The terraces are pale composite and rope-tan with private frontages and doors opening onto the street, stepped so that every house has its own approach and its own view down the slope. Guests are in constant rotation, factors and buyers and house representatives not important enough for the Estate, and business is conducted at dinner as often as at a counter. There is no single authority here: private households and guest-house keepers run their own affairs and the district's discipline is entirely reputational. Corsair guest overflow lands here when the Estate is full, which regularly puts house representatives in the same breakfast room as the people they are negotiating against. The social bridge between the working city and the high terrace runs through these streets, and everyone living on them knows it.",
-        "hiddenInfo": "Guest-house keepers know their regulars' schedules better than the regulars do, and one current guest's movements do not match the manifest they arrived on. The whole economy of the Row runs on hospitality as a commercial instrument: the Dinner Tables produce agreements without minutes or seals, held together by the expectation that they will hold, which turns a withdrawn invitation into a genuine commercial weapon. The Caelrix Courier Office operates here because its clients stay next door. Private commissions taken at this office would look conspicuous if booked through the Waypoint's dispatch room, so the sensitive work passes through the Row. Because Corsair guest overflow lands here whenever the Estate is full, house representatives regularly find themselves sharing a breakfast room with the very people they are negotiating against. A trade family in trouble shows its distress here long before the problem becomes legally visible: guests stop waiting outside its frontage, and the street reads their absence immediately.",
-        "x": -167,
-        "y": 120,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5bf52160-2fdd-403c-ab76-8cac5a1df40f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Guest House Row": true,
-          "Trade Family Terraces": true,
-          "The Dinner Tables": true,
-          "Caelrix Courier Office": true,
-          "Row Landing Steps": true
-        }
+        "entryAreaId": "Guest House Row",
+        "parentRegion": "Hauler's Row"
       },
       "Order": {
         "order": 13
+      },
+      "Transform": {
+        "position": {
+          "x": -167,
+          "y": 120
+        }
+      },
+      "Name": {
+        "name": "Merchant Row"
+      },
+      "Description": {
+        "text": "The residential face of Helvyra's commerce culture, a mid-level district of handsome stepped terraces where trade families live above their business relationships, mixed with the city's guest houses. Entry halls carry route-boards because visitors check departures before breakfast. Comfortable without being grand: this is prosperity, not aristocracy. It is a walk from the First Terrace, so a guest can be at the Waypoint or the market before the boards have finished their first refresh of the day. The terraces are pale composite and rope-tan with private frontages and doors opening onto the street, stepped so that every house has its own approach and its own view down the slope. Guests are in constant rotation, factors and buyers and house representatives not important enough for the Estate, and business is conducted at dinner as often as at a counter. There is no single authority here: private households and guest-house keepers run their own affairs and the district's discipline is entirely reputational. Corsair guest overflow lands here when the Estate is full, which regularly puts house representatives in the same breakfast room as the people they are negotiating against. The social bridge between the working city and the high terrace runs through these streets, and everyone living on them knows it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Guest-house keepers know their regulars' schedules better than the regulars do, and one current guest's movements do not match the manifest they arrived on. The whole economy of the Row runs on hospitality as a commercial instrument: the Dinner Tables produce agreements without minutes or seals, held together by the expectation that they will hold, which turns a withdrawn invitation into a genuine commercial weapon. The Caelrix Courier Office operates here because its clients stay next door. Private commissions taken at this office would look conspicuous if booked through the Waypoint's dispatch room, so the sensitive work passes through the Row. Because Corsair guest overflow lands here whenever the Estate is full, house representatives regularly find themselves sharing a breakfast room with the very people they are negotiating against. A trade family in trouble shows its distress here long before the problem becomes legally visible: guests stop waiting outside its frontage, and the street reads their absence immediately."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5bf52160-2fdd-403c-ab76-8cac5a1df40f.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

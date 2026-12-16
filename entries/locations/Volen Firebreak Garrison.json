@@ -3,38 +3,49 @@
     "id": "Volen Firebreak Garrison",
     "components": {
       "Location": {
-        "name": "Volen Firebreak Garrison",
-        "region": "The Wall Routes",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 13,
-        "y": -13,
-        "basicInfo": "A House Volen garrison post set along the basalt firebreak walls south of Ignivex, where long, straight wall routes divide the city's thermal core from the open volcanic waste beyond. Heavy Caldris-built stonework anchors the fortification. Patrols monitor the surrounding thermal ground for vent activity, unauthorized salvage operations, and any movement crossing the southern desert approaches.",
-        "hiddenInfo": "House Volen maintains this garrison partly for civic protection and partly to control physical access to the surrounding geothermal fields. When Caldris stoneworks constructed the basalt firebreak walls, they also built concealed monitoring points into the structure, which Volen now uses to track Corsair gate traffic without Corsair knowing. The garrison commander answers to both House Volen and the city's civil protection office, and those two chains of command do not always agree on priorities.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aba53be6-a2c5-4771-8b1e-d62931b7f36a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Wall Gate Checkpoint": true,
-          "Wall-Top Walkway": true,
-          "Thermal Observation Post": true,
-          "Garrison Barracks Block": true,
-          "Ash Slope Descent": true
-        }
+        "entryAreaId": "Wall Gate Checkpoint",
+        "parentRegion": "The Wall Routes"
       },
       "Order": {
         "order": 139
+      },
+      "Transform": {
+        "position": {
+          "x": 13,
+          "y": -13
+        }
+      },
+      "Name": {
+        "name": "Volen Firebreak Garrison"
+      },
+      "Description": {
+        "text": "A House Volen garrison post set along the basalt firebreak walls south of Ignivex, where long, straight wall routes divide the city's thermal core from the open volcanic waste beyond. Heavy Caldris-built stonework anchors the fortification. Patrols monitor the surrounding thermal ground for vent activity, unauthorized salvage operations, and any movement crossing the southern desert approaches."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "House Volen maintains this garrison partly for civic protection and partly to control physical access to the surrounding geothermal fields. When Caldris stoneworks constructed the basalt firebreak walls, they also built concealed monitoring points into the structure, which Volen now uses to track Corsair gate traffic without Corsair knowing. The garrison commander answers to both House Volen and the city's civil protection office, and those two chains of command do not always agree on priorities."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aba53be6-a2c5-4771-8b1e-d62931b7f36a.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

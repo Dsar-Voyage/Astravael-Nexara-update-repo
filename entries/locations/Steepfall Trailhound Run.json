@@ -3,37 +3,49 @@
     "id": "Steepfall Trailhound Run",
     "components": {
       "Location": {
-        "name": "Steepfall Trailhound Run",
-        "region": "Steepfall Timber",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 13,
-        "y": -4,
-        "basicInfo": "A dense conifer forest rises on a steep pitch below the Quilrath highlands, where Dravon patrol crews and Dustfall volunteer handlers conduct Trailhound training runs and fauna-tracking exercises. Close-standing timber and a deadfall-covered forest floor keep visibility poor, making scent work essential on the slope. Above the timber, Ridgewing territory begins right at the treeline.",
-        "hiddenInfo": "Dravon security uses this steep, cluttered ground to train Trailhounds for urban search-and-rescue work, since the pitched slope and cluttered terrain closely simulate collapsed blockwork. Unofficial hunts take place in the timber as well, with off-duty patrol officers tracking Dustrunners that have pushed in from the east. The handlers keep those runs quiet because Quilrath's civic code technically prohibits recreational hunting within the city's patrol radius.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45faa520-6c2a-40e2-b8fa-80f637badcf0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Trailhead Clearing": true,
-          "Dense Canopy Track": true,
-          "Deadfall Gully": true,
-          "Ridge Treeline": true
-        }
+        "entryAreaId": "Trailhead Clearing",
+        "parentRegion": "Steepfall Timber"
       },
       "Order": {
         "order": 143
+      },
+      "Transform": {
+        "position": {
+          "x": 13,
+          "y": -4
+        }
+      },
+      "Name": {
+        "name": "Steepfall Trailhound Run"
+      },
+      "Description": {
+        "text": "A dense conifer forest rises on a steep pitch below the Quilrath highlands, where Dravon patrol crews and Dustfall volunteer handlers conduct Trailhound training runs and fauna-tracking exercises. Close-standing timber and a deadfall-covered forest floor keep visibility poor, making scent work essential on the slope. Above the timber, Ridgewing territory begins right at the treeline."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Dravon security uses this steep, cluttered ground to train Trailhounds for urban search-and-rescue work, since the pitched slope and cluttered terrain closely simulate collapsed blockwork. Unofficial hunts take place in the timber as well, with off-duty patrol officers tracking Dustrunners that have pushed in from the east. The handlers keep those runs quiet because Quilrath's civic code technically prohibits recreational hunting within the city's patrol radius."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45faa520-6c2a-40e2-b8fa-80f637badcf0.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

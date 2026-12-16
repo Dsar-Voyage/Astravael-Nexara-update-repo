@@ -3,42 +3,49 @@
     "id": "Solvraxis Residential Wards",
     "components": {
       "Location": {
-        "name": "Solvraxis Residential Wards",
-        "region": "The Academy Sprawl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The living side of Solvraxis spans eight wards of bright, well-kept housing for families, civic workers, shopkeepers, retired defenders, and academy students. White stone and green planting frame garden paths, reflective pools, small bridges, shared courtyards, and child-safe transit stops, alongside rooftop study gardens, evening spaces people actually use, and student houses with curfews nobody quite keeps. Constant maintenance stays quiet enough to be invisible. Each ward keeps its own character: streets of family homes, older hillside terraces stepped above the pools, a livelier commons that runs late, practical transit-adjacent housing full of people moving across the city, a protected outer ward where shelter drills run without drama, and student residences split across two grades of supervision. Movement in and out divides evenly between personal flight and the Public Transit Rings, and nobody reads either choice as a statement. Neighbors notice things and say most of them indirectly, which is both how gossip travels and how a household in difficulty is quietly noticed. The wards are safe, lived-in, and deliberately ordinary, because a protected city is proven by how ordinary people live inside it, and this is where that proof is kept.",
-        "hiddenInfo": "Nothing in the wards is poor, neglected, or dangerous, which is why trouble reads so loudly when it arrives. The residential quarters are also where the city's institutions bleed into one another. Second-Year Student Houses sit under joint Valcoro and Orvessa oversight, while Third-Year Terrace Housing brings together young adults from all four Castro-derived minor Houses—Valcoro, Ravello, Bellovari, and Orvessa—making its quiet debate rooms the fastest conduit for anything a student is not supposed to know yet. On Silverwell Terrace, long-settled families who remember Solvraxis before Castro dominance took hold use observant, indirect conversations to circle a question the city core never asks out loud: whether peace this dependable leans too heavily on one man. Sunrail Court catches Lunar Gate spillover and the occasional suspicious visitor sighting, while Larkglass Commons carries the fastest gossip and most of the student comedy. Further out, Valehome Ward keeps its emergency shelter routes plainly marked and regularly drilled—a haven's quiet way of admitting what it is prepared to face.",
-        "x": 10,
-        "y": 32,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/001181b0-268f-4969-a5d5-2a689e4f303f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Dawnmere Rows": true,
-          "Silverwell Terrace": true,
-          "Larkglass Commons": true,
-          "Sunrail Court": true,
-          "Valehome Ward": true,
-          "Second-Year Student Houses": true,
-          "Third-Year Terrace Housing": true,
-          "Mirrorwater Commons": true,
-          "Player Home — Solvraxis": true
-        }
+        "entryAreaId": "Dawnmere Rows",
+        "parentRegion": "The Academy Sprawl"
       },
       "Order": {
         "order": 96
+      },
+      "Transform": {
+        "position": {
+          "x": 10,
+          "y": 32
+        }
+      },
+      "Name": {
+        "name": "Solvraxis Residential Wards"
+      },
+      "Description": {
+        "text": "The living side of Solvraxis spans eight wards of bright, well-kept housing for families, civic workers, shopkeepers, retired defenders, and academy students. White stone and green planting frame garden paths, reflective pools, small bridges, shared courtyards, and child-safe transit stops, alongside rooftop study gardens, evening spaces people actually use, and student houses with curfews nobody quite keeps. Constant maintenance stays quiet enough to be invisible. Each ward keeps its own character: streets of family homes, older hillside terraces stepped above the pools, a livelier commons that runs late, practical transit-adjacent housing full of people moving across the city, a protected outer ward where shelter drills run without drama, and student residences split across two grades of supervision. Movement in and out divides evenly between personal flight and the Public Transit Rings, and nobody reads either choice as a statement. Neighbors notice things and say most of them indirectly, which is both how gossip travels and how a household in difficulty is quietly noticed. The wards are safe, lived-in, and deliberately ordinary, because a protected city is proven by how ordinary people live inside it, and this is where that proof is kept."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Nothing in the wards is poor, neglected, or dangerous, which is why trouble reads so loudly when it arrives. The residential quarters are also where the city's institutions bleed into one another. Second-Year Student Houses sit under joint Valcoro and Orvessa oversight, while Third-Year Terrace Housing brings together young adults from all four Castro-derived minor Houses—Valcoro, Ravello, Bellovari, and Orvessa—making its quiet debate rooms the fastest conduit for anything a student is not supposed to know yet. On Silverwell Terrace, long-settled families who remember Solvraxis before Castro dominance took hold use observant, indirect conversations to circle a question the city core never asks out loud: whether peace this dependable leans too heavily on one man. Sunrail Court catches Lunar Gate spillover and the occasional suspicious visitor sighting, while Larkglass Commons carries the fastest gossip and most of the student comedy. Further out, Valehome Ward keeps its emergency shelter routes plainly marked and regularly drilled—a haven's quiet way of admitting what it is prepared to face."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/001181b0-268f-4969-a5d5-2a689e4f303f.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Bright Passage",
     "components": {
       "Region": {
-        "x": 11,
-        "y": -12,
-        "name": "The Bright Passage",
-        "basicInfo": "[Transit · Moderate] Hard light and bright water, the channel at its most open, with the dark inland ground of the Ashen Wastes closing off what can be seen to the east. Swells run long and low across it. The air holds steady through the morning and roughens later as the land warms, which sets the working hours for anyone who flies this part of the crossing. Between the water and that dark ground the shore is low and black and gives nothing back to the light. Swells crossing the cell carry no foam at all, and the surface reads as one unbroken sheet of brightness from any height.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6cdecc6b-6403-42d2-9cc8-7b1c9b31f9ac.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The Bright Passage offers no rock, no bar and no rest, and the light off it is the main hazard by midday. A downed traveller is a rescue only if someone saw them go down.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 11,
+          "y": -12
+        }
       },
       "Order": {
         "order": 186
+      },
+      "Name": {
+        "name": "The Bright Passage"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Hard light and bright water, the channel at its most open, with the dark inland ground of the Ashen Wastes closing off what can be seen to the east. Swells run long and low across it. The air holds steady through the morning and roughens later as the land warms, which sets the working hours for anyone who flies this part of the crossing. Between the water and that dark ground the shore is low and black and gives nothing back to the light. Swells crossing the cell carry no foam at all, and the surface reads as one unbroken sheet of brightness from any height."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Bright Passage offers no rock, no bar and no rest, and the light off it is the main hazard by midday. A downed traveller is a rescue only if someone saw them go down."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6cdecc6b-6403-42d2-9cc8-7b1c9b31f9ac.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

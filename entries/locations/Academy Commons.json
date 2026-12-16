@@ -3,48 +3,49 @@
     "id": "Academy Commons",
     "components": {
       "Location": {
-        "name": "Academy Commons",
-        "region": "Academy Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The student commercial and social district where formal Academy education spills into ordinary life: cheap food, clubs, resale stalls, tutors, rumours and small businesses run out of temporary units. It is one of the fastest-changing parts of Relstaris, loud and affordable and never quite the same two terms running. Shops fail, clubs split, and reputations are made and destroyed between cycles. The Commons is built low and dense against the campus edge, older star-metal frames filled in with cheap panel and star-glass, unit fronts repainted by every successive tenant so that the streets carry a dozen colours and no agreement between them. Reused conduit runs along the eaves feeding sign strips that were never in any plan. Corelight reaches the narrow lanes late and leaves them early, so the Commons runs on its own lamps for much of the day and comes properly alive on the evening shift, when classes end and the night counters open. Everything here is transactional and cheap rather than free: pitch fees, term leases, tutoring rates, a charge for the room a club books. Turnover is the one constant, and the empty units between tenants never stay empty long.",
-        "hiddenInfo": "The Commons is where the Academy's official structures lose their grip. Recruitment Lane hosts major houses, public institutions, and underworld scouts working the same crowd, and the scouts are better at it — a current offer circulating among unsponsored students is dressed as ordinary employment and is nothing of the kind. The Questionable Assignment Service is investigated every term and reopens every term, and this cycle the Student News Office has an editor who intends to prove why. A rumor running through the Commons has already damaged one student faster than any evidence can repair, and the target is not the person who started it. A house society is attempting to take effective control of a public space here, booking it out permanently through a friendly club registration, which the Commons manager has noticed and not yet challenged. Meanwhile, a student business has exploded in popularity, and its owners are being approached with investment terms that would quietly take it away from them.",
-        "x": -160,
-        "y": -172,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0952e7c7-ba8e-47d9-aadd-673e09c098f0.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Student Market": true,
-          "Club Registration Hall": true,
-          "Academy Food Court": true,
-          "Used Equipment Row": true,
-          "Student Performance Steps": true,
-          "Recruitment Lane": true,
-          "Study Café Terrace": true,
-          "Student News Office": true,
-          "House Debate Rooms": true,
-          "Night Commons": true,
-          "Independent Tutor Hall": true,
-          "Questionable Assignment Service": true,
-          "Student Enterprise Arcade": true,
-          "Public Match Viewing Hall": true,
-          "Lost Sponsorship Office": true
-        }
+        "entryAreaId": "Student Market",
+        "parentRegion": "Academy Quarter"
       },
       "Order": {
         "order": 66
+      },
+      "Transform": {
+        "position": {
+          "x": -160,
+          "y": -172
+        }
+      },
+      "Name": {
+        "name": "Academy Commons"
+      },
+      "Description": {
+        "text": "The student commercial and social district where formal Academy education spills into ordinary life: cheap food, clubs, resale stalls, tutors, rumours and small businesses run out of temporary units. It is one of the fastest-changing parts of Relstaris, loud and affordable and never quite the same two terms running. Shops fail, clubs split, and reputations are made and destroyed between cycles. The Commons is built low and dense against the campus edge, older star-metal frames filled in with cheap panel and star-glass, unit fronts repainted by every successive tenant so that the streets carry a dozen colours and no agreement between them. Reused conduit runs along the eaves feeding sign strips that were never in any plan. Corelight reaches the narrow lanes late and leaves them early, so the Commons runs on its own lamps for much of the day and comes properly alive on the evening shift, when classes end and the night counters open. Everything here is transactional and cheap rather than free: pitch fees, term leases, tutoring rates, a charge for the room a club books. Turnover is the one constant, and the empty units between tenants never stay empty long."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Commons is where the Academy's official structures lose their grip. Recruitment Lane hosts major houses, public institutions, and underworld scouts working the same crowd, and the scouts are better at it — a current offer circulating among unsponsored students is dressed as ordinary employment and is nothing of the kind. The Questionable Assignment Service is investigated every term and reopens every term, and this cycle the Student News Office has an editor who intends to prove why. A rumor running through the Commons has already damaged one student faster than any evidence can repair, and the target is not the person who started it. A house society is attempting to take effective control of a public space here, booking it out permanently through a friendly club registration, which the Commons manager has noticed and not yet challenged. Meanwhile, a student business has exploded in popularity, and its owners are being approached with investment terms that would quietly take it away from them."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0952e7c7-ba8e-47d9-aadd-673e09c098f0.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

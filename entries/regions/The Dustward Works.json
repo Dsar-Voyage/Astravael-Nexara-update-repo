@@ -3,33 +3,43 @@
     "id": "The Dustward Works",
     "components": {
       "Region": {
-        "x": 17,
-        "y": -15,
-        "name": "The Dustward Works",
-        "basicInfo": "[Transit · Moderate] Scattered works stand on open stone at this edge of Ignivex: a wall length, a gated yard, a low structure or two behind it, with wide unbuilt ground between. Dust reaches across the stone from the south in pale streaks. Lighting is sparse, dull red on the gate frames and nowhere else. The open stone is unlevelled and ridged, holding dust in every hollow, and the made ground stops at the yard kerbs without transition. A flier has the whole of it in sight at once and can come down almost anywhere, while a walker picks a line between the ridges. Part of Ignivex.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ceda54a9-e2de-4119-8ef5-9e93257597a6.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 4,
-          "max": 54
-        },
-        "factions": [],
-        "hiddenInfo": "Cross The Dustward Works to reach Ignivex's real districts; it holds only what the city overflows. Heat grilles, firebreak gates and alert horns reach this far.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 17,
+          "y": -15
+        }
       },
       "Order": {
         "order": 237
+      },
+      "Name": {
+        "name": "The Dustward Works"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Scattered works stand on open stone at this edge of Ignivex: a wall length, a gated yard, a low structure or two behind it, with wide unbuilt ground between. Dust reaches across the stone from the south in pale streaks. Lighting is sparse, dull red on the gate frames and nowhere else. The open stone is unlevelled and ridged, holding dust in every hollow, and the made ground stops at the yard kerbs without transition. A flier has the whole of it in sight at once and can come down almost anywhere, while a walker picks a line between the ridges. Part of Ignivex."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Cross The Dustward Works to reach Ignivex's real districts; it holds only what the city overflows. Heat grilles, firebreak gates and alert horns reach this far."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ceda54a9-e2de-4119-8ef5-9e93257597a6.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 54
       }
     }
   }

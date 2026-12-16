@@ -3,33 +3,43 @@
     "id": "Peak Shadow Reach",
     "components": {
       "Region": {
-        "x": 20,
-        "y": -4,
-        "name": "Peak Shadow Reach",
-        "basicInfo": "[Transit · Moderate] Shadow from the Silver Peaks falls across the western part of this water in the early and late hours, and the sea itself runs pale and foam-flecked under a mostly open sky. Swell is short and irregular where it rebounds off the rock. Inside the shadow the water goes grey and its foam is lost against the darker tone, while outside it the pale blue returns at once. Wind comes down from the high ground in uneven pushes, and fliers working this edge keep clear of the slope and hold their height. Light in the open part of the frame comes in low and skims the surface rather than entering it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b515d69-1430-4492-8978-db94df3b527f.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Over Peak Shadow Reach the wind is the only fixed thing, and it changes. Distance is the danger; the sea itself is indifferent.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 20,
+          "y": -4
+        }
       },
       "Order": {
         "order": 71
+      },
+      "Name": {
+        "name": "Peak Shadow Reach"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Shadow from the Silver Peaks falls across the western part of this water in the early and late hours, and the sea itself runs pale and foam-flecked under a mostly open sky. Swell is short and irregular where it rebounds off the rock. Inside the shadow the water goes grey and its foam is lost against the darker tone, while outside it the pale blue returns at once. Wind comes down from the high ground in uneven pushes, and fliers working this edge keep clear of the slope and hold their height. Light in the open part of the frame comes in low and skims the surface rather than entering it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Over Peak Shadow Reach the wind is the only fixed thing, and it changes. Distance is the danger; the sea itself is indifferent."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b515d69-1430-4492-8978-db94df3b527f.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

@@ -3,45 +3,49 @@
     "id": "Castro Compound",
     "components": {
       "Location": {
-        "name": "Castro Compound",
-        "region": "The House Precincts",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Castro Compound is House Castro's permanent presence in the capital, entirely separate from the Citadel: Darkstar lives in the Citadel because he holds the Core, while the house maintains this compound because it has its own family, staff, representatives and obligations. Restrained and elegant in Solvraxis style, it is socially open and carefully managed, with public lectures, a legal office and an aid desk facing the Concourse. If Castro ever lost the Core, the Citadel would pass on and this compound would remain Castro property. The compound is not new ground: its footings and outer wall are far older than the house, ancient star-metal bracing still carrying the pale stone and glass of the current restoration, with old conduit channels reused for the modern lighting. The restraint is a choice rather than a lack of means, and the pale, quiet palette reads deliberately against the louder frontages further along the shared ground. Corelight reaches the courts through the paving and the water channels and moves with the city's routing, brightening as the work period opens and easing through the maintenance window, which is when the public rooms begin closing. The aid desk charges nothing, while the compound's upkeep, guest accommodation and staff are paid for by the house and audited as house expenditure rather than civic cost.\n\nWork on offer here: House Castro — The Offer That Can Be Refused (ask Lucan Castro).",
-        "hiddenInfo": "The compound's difficulty is that house interest and the Core Holder's duty are not the same thing, and everyone here knows it. Staff who move between the compound and the Citadel through the Secure Citadel Transit are routinely accused of receiving privileged access, and the accusations are not always wrong; the transit log is a genuinely sensitive document. Nina's Unofficial Entrance is described in compound records as a service passage and used far too often for that description to survive scrutiny, which suits several people. The Public Aid Office quietly supports citizens harmed by major-house conflict, including people injured by Castro's own political choices, and its caseload is a more honest record of the city's damage than anything published. Solvraxis visitors arriving through the Guest Residence Garden regularly collide with Relstaris political culture, and the cultural gallery exists partly to soften a philosophy the capital has never fully accepted.",
-        "x": -180,
-        "y": 180,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11d5065e-309e-478a-a300-5a67a59c417c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Castro Housefront Court": true,
-          "House Delegation Hall": true,
-          "Solvraxis Cultural Gallery": true,
-          "Family Residence Wing": true,
-          "Protective Training Court": true,
-          "Public Choice Forum": true,
-          "Castro Legal Office": true,
-          "Guest Residence Garden": true,
-          "Secure Citadel Transit": true,
-          "Nina's Unofficial Entrance": true,
-          "House Archive Room": true,
-          "Public Aid Office": true
-        }
+        "entryAreaId": "Castro Housefront Court",
+        "parentRegion": "The House Precincts"
       },
       "Order": {
         "order": 55
+      },
+      "Transform": {
+        "position": {
+          "x": -180,
+          "y": 180
+        }
+      },
+      "Name": {
+        "name": "Castro Compound"
+      },
+      "Description": {
+        "text": "The Castro Compound is House Castro's permanent presence in the capital, entirely separate from the Citadel: Darkstar lives in the Citadel because he holds the Core, while the house maintains this compound because it has its own family, staff, representatives and obligations. Restrained and elegant in Solvraxis style, it is socially open and carefully managed, with public lectures, a legal office and an aid desk facing the Concourse. If Castro ever lost the Core, the Citadel would pass on and this compound would remain Castro property. The compound is not new ground: its footings and outer wall are far older than the house, ancient star-metal bracing still carrying the pale stone and glass of the current restoration, with old conduit channels reused for the modern lighting. The restraint is a choice rather than a lack of means, and the pale, quiet palette reads deliberately against the louder frontages further along the shared ground. Corelight reaches the courts through the paving and the water channels and moves with the city's routing, brightening as the work period opens and easing through the maintenance window, which is when the public rooms begin closing. The aid desk charges nothing, while the compound's upkeep, guest accommodation and staff are paid for by the house and audited as house expenditure rather than civic cost.\n\nWork on offer here: House Castro — The Offer That Can Be Refused (ask Lucan Castro)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The compound's difficulty is that house interest and the Core Holder's duty are not the same thing, and everyone here knows it. Staff who move between the compound and the Citadel through the Secure Citadel Transit are routinely accused of receiving privileged access, and the accusations are not always wrong; the transit log is a genuinely sensitive document. Nina's Unofficial Entrance is described in compound records as a service passage and used far too often for that description to survive scrutiny, which suits several people. The Public Aid Office quietly supports citizens harmed by major-house conflict, including people injured by Castro's own political choices, and its caseload is a more honest record of the city's damage than anything published. Solvraxis visitors arriving through the Guest Residence Garden regularly collide with Relstaris political culture, and the cultural gallery exists partly to soften a philosophy the capital has never fully accepted."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11d5065e-309e-478a-a300-5a67a59c417c.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

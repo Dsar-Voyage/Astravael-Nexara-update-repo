@@ -3,33 +3,43 @@
     "id": "Chalk Ground",
     "components": {
       "Region": {
-        "x": 19,
-        "y": -18,
-        "name": "Chalk Ground",
-        "basicInfo": "[Transit · Moderate] Chalky pale ground with almost no sand on it fills this stretch, hard under a boot and cut by shallow drainage lines running toward the coast. Scrub is reduced to scattered woody stubs. The drainage lines are shallow, straight-sided and floored with the same pale chip as the ground above them. Glare is severe wherever the surface is lightest. The ground breaks into flat pale chips that grind to dust under weight and coat everything crossing it. Open Ocean shows past the eastern edge, and the light off the water adds to the glare.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11a3380c-15b2-4092-a48c-88ace8169f1a.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Chalk Ground is crossed by crews who know it and avoided by everyone else. Sandstorms are the defining hazard, warned down Dustfall's beacon line when there is time.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 19,
+          "y": -18
+        }
       },
       "Order": {
         "order": 282
+      },
+      "Name": {
+        "name": "Chalk Ground"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Chalky pale ground with almost no sand on it fills this stretch, hard under a boot and cut by shallow drainage lines running toward the coast. Scrub is reduced to scattered woody stubs. The drainage lines are shallow, straight-sided and floored with the same pale chip as the ground above them. Glare is severe wherever the surface is lightest. The ground breaks into flat pale chips that grind to dust under weight and coat everything crossing it. Open Ocean shows past the eastern edge, and the light off the water adds to the glare."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Chalk Ground is crossed by crews who know it and avoided by everyone else. Sandstorms are the defining hazard, warned down Dustfall's beacon line when there is time."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11a3380c-15b2-4092-a48c-88ace8169f1a.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

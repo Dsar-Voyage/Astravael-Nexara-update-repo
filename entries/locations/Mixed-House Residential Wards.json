@@ -3,48 +3,49 @@
     "id": "Mixed-House Residential Wards",
     "components": {
       "Location": {
-        "name": "Mixed-House Residential Wards",
-        "region": "Hundred Houses",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Mixed-House Residential Wards form the capital's primary civilian housing network, home to the majority of residents who are neither visitors nor occupants of major-house compounds. Along the same streets, coreworkers, Republic staff, Academy graduates, multi-generation families, and retired civic workers live side by side under a dozen different lineages. Daily life here feels ordinary in a way the rest of Relstaris does not, anchored by neighborhood schools, markets, gardens, clinics, and neighbors who know one another by name. The wards are not a single place and do not look like one. A lane of low, old houses in warm sandstone gives way to a run of pale new towers, while a terrace of civic housing in blue-gray star-glass backs onto a court painted by its residents in whatever way they agreed upon. Older blocks rest atop star-metal foundations originally laid for something larger, and several ward streets trace the line of a conduit run rather than following any plan. Households read the Corelight to track work and maintenance shifts and complain about the evening routing in the same terms their neighbors use. Rent, tuition, power, and water are all real monthly expenses here, and a desirable address in these wards costs enough that families stay put for generations just to keep one.",
-        "hiddenInfo": "These wards are where Republic decisions stop being abstract. A vote on utility allocation or transit funding reaches residents directly as rent, as clinic waiting times, and as whether the Night Transit Walk is lit for shift workers coming home. The Community Debate Hall fills whenever one of those decisions lands badly. Interhouse Family Services handles the domestic questions the houses would rather not discuss in public. Its work covers marriages, inheritance, and naming across lineages whose customs directly contradict one another, and its caseload is growing faster than any house is willing to acknowledge. Residents are visibly tired of being treated as background by major-house visitors and Academy tourists. Yet the quieter tension here is demographic. Children raised in the wards take house rivalry far less seriously than their parents expect. Older residents are divided over whether the children's attitude is the ward's greatest achievement or the beginning of something being lost.",
-        "x": -138,
-        "y": -153,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/28e06556-b4c8-4f02-940f-df0355e55dd1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Coreworker Terraces": true,
-          "Republic Staff Housing": true,
-          "Young Professional Towers": true,
-          "Old Relstaris Homes": true,
-          "Mixed-House Commons": true,
-          "Public School Court": true,
-          "Family Market Court": true,
-          "Night Transit Walk": true,
-          "Neighborhood Gardens": true,
-          "Local Clinic": true,
-          "Community Debate Hall": true,
-          "Interhouse Family Services": true,
-          "Retired Resident Row": true,
-          "The Unremarkable Street": true,
-          "Player Home — Relstaris": true
-        }
+        "entryAreaId": "Coreworker Terraces",
+        "parentRegion": "Hundred Houses"
       },
       "Order": {
         "order": 85
+      },
+      "Transform": {
+        "position": {
+          "x": -138,
+          "y": -153
+        }
+      },
+      "Name": {
+        "name": "Mixed-House Residential Wards"
+      },
+      "Description": {
+        "text": "The Mixed-House Residential Wards form the capital's primary civilian housing network, home to the majority of residents who are neither visitors nor occupants of major-house compounds. Along the same streets, coreworkers, Republic staff, Academy graduates, multi-generation families, and retired civic workers live side by side under a dozen different lineages. Daily life here feels ordinary in a way the rest of Relstaris does not, anchored by neighborhood schools, markets, gardens, clinics, and neighbors who know one another by name. The wards are not a single place and do not look like one. A lane of low, old houses in warm sandstone gives way to a run of pale new towers, while a terrace of civic housing in blue-gray star-glass backs onto a court painted by its residents in whatever way they agreed upon. Older blocks rest atop star-metal foundations originally laid for something larger, and several ward streets trace the line of a conduit run rather than following any plan. Households read the Corelight to track work and maintenance shifts and complain about the evening routing in the same terms their neighbors use. Rent, tuition, power, and water are all real monthly expenses here, and a desirable address in these wards costs enough that families stay put for generations just to keep one."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "These wards are where Republic decisions stop being abstract. A vote on utility allocation or transit funding reaches residents directly as rent, as clinic waiting times, and as whether the Night Transit Walk is lit for shift workers coming home. The Community Debate Hall fills whenever one of those decisions lands badly. Interhouse Family Services handles the domestic questions the houses would rather not discuss in public. Its work covers marriages, inheritance, and naming across lineages whose customs directly contradict one another, and its caseload is growing faster than any house is willing to acknowledge. Residents are visibly tired of being treated as background by major-house visitors and Academy tourists. Yet the quieter tension here is demographic. Children raised in the wards take house rivalry far less seriously than their parents expect. Older residents are divided over whether the children's attitude is the ward's greatest achievement or the beginning of something being lost."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/28e06556-b4c8-4f02-940f-df0355e55dd1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "Greyed Channel Water",
     "components": {
       "Region": {
-        "x": 3,
-        "y": -18,
-        "name": "Greyed Channel Water",
-        "basicInfo": "[Transit · Moderate] Cooler-toned water, blue but greyed, moving in moderate swells that carry little foam. The swell runs long and rounded, lifting without steepening and passing on unbroken. The light is direct with almost no cloud to interrupt it, and yet the surface gives back less than the brighter seas northward do. Wind holds a steady moderate push across the whole reach. Light goes into the greyed water and is lost early, which is why the colour reads cold under an open sky. There is nothing in the frame to mark a position, and a flier has only heading, time and the set of the swell.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/90fcde77-0f36-452c-96f7-7cae7cda3af9.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under Greyed Channel Water: a flier who loses a heading here has only the sun to correct it. Nothing here needs story evidence except the weather.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 3,
+          "y": -18
+        }
       },
       "Order": {
         "order": 269
+      },
+      "Name": {
+        "name": "Greyed Channel Water"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Cooler-toned water, blue but greyed, moving in moderate swells that carry little foam. The swell runs long and rounded, lifting without steepening and passing on unbroken. The light is direct with almost no cloud to interrupt it, and yet the surface gives back less than the brighter seas northward do. Wind holds a steady moderate push across the whole reach. Light goes into the greyed water and is lost early, which is why the colour reads cold under an open sky. There is nothing in the frame to mark a position, and a flier has only heading, time and the set of the swell."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under Greyed Channel Water: a flier who loses a heading here has only the sun to correct it. Nothing here needs story evidence except the weather."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/90fcde77-0f36-452c-96f7-7cae7cda3af9.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

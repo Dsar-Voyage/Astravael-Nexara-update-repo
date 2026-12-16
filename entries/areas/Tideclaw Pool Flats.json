@@ -3,24 +3,32 @@
     "id": "Tideclaw Pool Flats",
     "components": {
       "Area": {
-        "description": "Broad flats of dark rock stretch out here, pocked with tidal pools that each hold a small ecosystem of trapped marine life between tides. The dark stone lies slick underfoot with salt spray and algae. Tideclaws patrol the wet stone between the pools, scraping and feeding, and the pools themselves are actively defended territory.",
-        "paths": [
+        "parentLocation": "Blackrock Tidal Shelf"
+      },
+      "Name": {
+        "name": "Tideclaw Pool Flats"
+      },
+      "Description": {
+        "text": "Broad flats of dark rock stretch out here, pocked with tidal pools that each hold a small ecosystem of trapped marine life between tides. The dark stone lies slick underfoot with salt spray and algae. Tideclaws patrol the wet stone between the pools, scraping and feeding, and the pools themselves are actively defended territory."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/676fd7d4-e39f-42ba-9fc3-7a2bf2dbb36a.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cliff Base Scramble",
           "Exposed Slab Ridge"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/676fd7d4-e39f-42ba-9fc3-7a2bf2dbb36a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Tideclaw Pool Flats"
+        ]
       }
     }
   }

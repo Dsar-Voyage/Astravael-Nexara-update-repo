@@ -3,33 +3,43 @@
     "id": "Saltbreak Edge",
     "components": {
       "Region": {
-        "x": 8,
-        "y": -7,
-        "name": "Saltbreak Edge",
-        "basicInfo": "[Transit · Low] Gaps in the tree cover open eastward onto water, which holds a narrow but constant part of the view toward Verdant Coast. Most of the ground is cleared or surfaced, with the forest reduced to windbreaks along the tracks. What glows here does so faintly, the growth thinned by exposure and salt. Flight over the cell is straightforward; walking it means keeping to the made tracks, because the open ground between them is churned and soft. The windbreaks stand in single lines and give shelter only directly behind them. Salt reaches the whole of this ground on an onshore wind and shows in the burnt edges of the growth along the eastern margin.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66f10c30-043f-4fc1-a215-69585954b610.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing is built at Saltbreak Edge; the forest here is a thing cities lean on rather than a place they own. The canopy gives no landing; the clearings decide the route.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 8,
+          "y": -7
+        }
       },
       "Order": {
         "order": 104
+      },
+      "Name": {
+        "name": "Saltbreak Edge"
+      },
+      "Description": {
+        "text": "[Transit · Low] Gaps in the tree cover open eastward onto water, which holds a narrow but constant part of the view toward Verdant Coast. Most of the ground is cleared or surfaced, with the forest reduced to windbreaks along the tracks. What glows here does so faintly, the growth thinned by exposure and salt. Flight over the cell is straightforward; walking it means keeping to the made tracks, because the open ground between them is churned and soft. The windbreaks stand in single lines and give shelter only directly behind them. Salt reaches the whole of this ground on an onshore wind and shows in the burnt edges of the growth along the eastern margin."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing is built at Saltbreak Edge; the forest here is a thing cities lean on rather than a place they own. The canopy gives no landing; the clearings decide the route."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66f10c30-043f-4fc1-a215-69585954b610.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

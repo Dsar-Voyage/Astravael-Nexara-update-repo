@@ -3,33 +3,43 @@
     "id": "Terrace Row",
     "components": {
       "Region": {
-        "x": 16,
-        "y": -5,
-        "name": "Terrace Row",
-        "basicInfo": "[Transit · High] Composite terraces continue, broken by strips of low green growth in the service gaps where nothing has been built over. Panels show the pale patching of repeated repair. Overhead lanes are marked with reflective inlay rather than lit, and fliers using them hold the marked height. The green strips are unsurfaced and slightly sunken, and the paving either side of them is swept clean to the panel line. Air between the terrace walls stays still and moves only where a service gap runs through. Part of Quilrath.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/db1b0420-e687-4721-9ab8-94c809960e70.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 3,
-          "max": 31
-        },
-        "factions": [],
-        "hiddenInfo": "Cross Terrace Row to reach Quilrath's real districts; it holds only what the city overflows. Surveillance is total at the gates and thin between them.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 16,
+          "y": -5
+        }
       },
       "Order": {
         "order": 82
+      },
+      "Name": {
+        "name": "Terrace Row"
+      },
+      "Description": {
+        "text": "[Transit · High] Composite terraces continue, broken by strips of low green growth in the service gaps where nothing has been built over. Panels show the pale patching of repeated repair. Overhead lanes are marked with reflective inlay rather than lit, and fliers using them hold the marked height. The green strips are unsurfaced and slightly sunken, and the paving either side of them is swept clean to the panel line. Air between the terrace walls stays still and moves only where a service gap runs through. Part of Quilrath."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Cross Terrace Row to reach Quilrath's real districts; it holds only what the city overflows. Surveillance is total at the gates and thin between them."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/db1b0420-e687-4721-9ab8-94c809960e70.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 31
       }
     }
   }

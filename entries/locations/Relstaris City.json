@@ -3,43 +3,49 @@
     "id": "Relstaris City",
     "components": {
       "Location": {
-        "name": "Relstaris City",
-        "region": "Forum Heights",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Relstaris City is the broad public hub of the planetary capital, where silver and white terraces run beneath the visible blue glow of the Core and no single house owns the street. Academy students, house delegates, traders, service workers, performers, and minor-house families share the same crossings all day and most of the night. The district is monumental without being empty, and it never entirely quiets down. The hub was built in layers that were never meant to match. Pale star-glass frontages and light decking stand on ancient star-metal bracing while old energy conduits run inside modern lighting tracks. A single terrace can carry a foundation from one custodial era, a security corridor from another, expansion balconies from a third, and Republic notices bolted over all of it. Color shifts from street to street rather than holding to one civic palette, so silver gives way to warm stone frontages and then to darker composite within a few crossings. Corelight serves as the hub's clock as much as its illumination. Its intensity changes with city demand, maintenance cycles, and daily routing, letting residents read the work period, the evening, and the maintenance window directly off the strength in the roadbed. Food, transit fares, lodging, and repairs all cost money here, desirable addresses cost a great deal, and much of the hub's daily conversation turns on what can be afforded and who can be asked.\n\nWork on offer here: Relstaris — A Shift at the Civic Desk.",
-        "hiddenInfo": "The hub serves as the city's earliest warning system. Announcements posted in the Public News Gallery are frequently the first public trace of a Republic decision still being argued over inside the Citadel, and gallery curators quietly control how long an inconvenient item stays visible. Hundred Banners Walk is a permanent low-grade political dispute. Banner placement is reviewed by shared-ground administrators, and a minor house raised or dropped a few meters along the processional reads as a political verdict to everyone who works in the district. Inside the Capitol Orientation Hall, orientation staff keep informal notes on which arrivals ask about house compounds rather than Academy directions, while transit coordinators at the Central Transit Ring can tell from lane loading when a compound is preparing to receive a delegation before any formal notice is issued. Because a small incident here becomes citywide news faster than officials can assemble a response, some people deliberately choose to start their trouble out in the open.",
-        "x": -108,
-        "y": -135,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/649c7b1c-5e9e-4313-89e4-da6e65e9b108.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Central Arrival Terrace": true,
-          "Corelight Avenue": true,
-          "Every-House Plaza": true,
-          "Hundred Banners Walk": true,
-          "Public Flight Crossing": true,
-          "Capitol Orientation Hall": true,
-          "Central Transit Ring": true,
-          "Public News Gallery": true,
-          "First Night Promenade": true,
-          "City Overlook": true
-        }
+        "entryAreaId": "Central Arrival Terrace",
+        "parentRegion": "Forum Heights"
       },
       "Order": {
         "order": 48
+      },
+      "Transform": {
+        "position": {
+          "x": -108,
+          "y": -135
+        }
+      },
+      "Name": {
+        "name": "Relstaris City"
+      },
+      "Description": {
+        "text": "Relstaris City is the broad public hub of the planetary capital, where silver and white terraces run beneath the visible blue glow of the Core and no single house owns the street. Academy students, house delegates, traders, service workers, performers, and minor-house families share the same crossings all day and most of the night. The district is monumental without being empty, and it never entirely quiets down. The hub was built in layers that were never meant to match. Pale star-glass frontages and light decking stand on ancient star-metal bracing while old energy conduits run inside modern lighting tracks. A single terrace can carry a foundation from one custodial era, a security corridor from another, expansion balconies from a third, and Republic notices bolted over all of it. Color shifts from street to street rather than holding to one civic palette, so silver gives way to warm stone frontages and then to darker composite within a few crossings. Corelight serves as the hub's clock as much as its illumination. Its intensity changes with city demand, maintenance cycles, and daily routing, letting residents read the work period, the evening, and the maintenance window directly off the strength in the roadbed. Food, transit fares, lodging, and repairs all cost money here, desirable addresses cost a great deal, and much of the hub's daily conversation turns on what can be afforded and who can be asked.\n\nWork on offer here: Relstaris — A Shift at the Civic Desk."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The hub serves as the city's earliest warning system. Announcements posted in the Public News Gallery are frequently the first public trace of a Republic decision still being argued over inside the Citadel, and gallery curators quietly control how long an inconvenient item stays visible. Hundred Banners Walk is a permanent low-grade political dispute. Banner placement is reviewed by shared-ground administrators, and a minor house raised or dropped a few meters along the processional reads as a political verdict to everyone who works in the district. Inside the Capitol Orientation Hall, orientation staff keep informal notes on which arrivals ask about house compounds rather than Academy directions, while transit coordinators at the Central Transit Ring can tell from lane loading when a compound is preparing to receive a delegation before any formal notice is issued. Because a small incident here becomes citywide news faster than officials can assemble a response, some people deliberately choose to start their trouble out in the open."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/649c7b1c-5e9e-4313-89e4-da6e65e9b108.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

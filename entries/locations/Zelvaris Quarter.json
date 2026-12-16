@@ -3,41 +3,49 @@
     "id": "Zelvaris Quarter",
     "components": {
       "Location": {
-        "name": "Zelvaris Quarter",
-        "region": "Zelvaris Fringe",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Zelvaris Quarter feels like a district converted into a training engine, set into Korrvane's lower-middle civic layers where ordinary flight traffic and the nearby Lower Descent Routes keep training and recovery infrastructure close at hand. Walls, platforms, schedules, food routines and sleep spaces are all organized around closing the Genesis gap. The tone is focused, dense and exhausting, and the house is respected for it. The building stock is dark, reinforced and instrumented, stone frames filled with storm-metal and fitted with measuring equipment wherever a load can be recorded, and the district reads as a single working facility rather than a set of separate buildings. Losses are treated as information, which produces admirable discipline and a culture where rest can feel like failure. The Recovery Grind Benches connect directly through to the Zelvaris Recovery Annex in the Recovery Yards, so rehabilitation is part of the daily geography rather than an afterthought. Ordinary life continues around the training: families cook and eat on the posted schedule, children do homework beside a metrics display, and residents with unrelated occupations walk past a session they have watched a hundred times. The house has come closer to pressuring the Genesis ladder than any other, and the quarter is built around the belief that the distance is measurable.",
-        "hiddenInfo": "Zelvaris measures everything, and the measuring is both the house's strength and its danger. The Combat Data Archive holds match analysis on competitors across every district, which other houses find useful, unnerving and occasionally worth acquiring by less than honest means. Recovery is built into the quarter's geography rather than treated as an afterthought: the Recovery Grind Benches connect directly to the Zelvaris Recovery Annex in the Recovery Yards, and Eshmunar moves between the two. That integration is what keeps the house's brutal training loads survivable, and the arguments about where the line sits are constant. Magara's platform pushes contenders past what trainers elsewhere would allow, and Barcavon's method court is where that approach is defended in front of anyone who questions it. Hamilvar observes and records more than he says. The house's ambition is genuine and its evidence is real, but nobody in the quarter has yet produced a result that proves the method works at the top, and everyone here knows exactly how many weeks it has been.",
-        "x": -250,
-        "y": 48,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42f087df-f2cb-4f4f-a963-ce3d4f98d321.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Barcavon’s Method Court": true,
-          "Impact Metrics Hall": true,
-          "Magara’s Burn Platform": true,
-          "Hamilvar’s Observation Room": true,
-          "Recovery Grind Benches": true,
-          "Combat Data Archive": true,
-          "Challenger Sleep Barracks": true,
-          "The Rebuild Table": true
-        }
+        "entryAreaId": "Barcavon’s Method Court",
+        "parentRegion": "Zelvaris Fringe"
       },
       "Order": {
         "order": 34
+      },
+      "Transform": {
+        "position": {
+          "x": -250,
+          "y": 48
+        }
+      },
+      "Name": {
+        "name": "Zelvaris Quarter"
+      },
+      "Description": {
+        "text": "Zelvaris Quarter feels like a district converted into a training engine, set into Korrvane's lower-middle civic layers where ordinary flight traffic and the nearby Lower Descent Routes keep training and recovery infrastructure close at hand. Walls, platforms, schedules, food routines and sleep spaces are all organized around closing the Genesis gap. The tone is focused, dense and exhausting, and the house is respected for it. The building stock is dark, reinforced and instrumented, stone frames filled with storm-metal and fitted with measuring equipment wherever a load can be recorded, and the district reads as a single working facility rather than a set of separate buildings. Losses are treated as information, which produces admirable discipline and a culture where rest can feel like failure. The Recovery Grind Benches connect directly through to the Zelvaris Recovery Annex in the Recovery Yards, so rehabilitation is part of the daily geography rather than an afterthought. Ordinary life continues around the training: families cook and eat on the posted schedule, children do homework beside a metrics display, and residents with unrelated occupations walk past a session they have watched a hundred times. The house has come closer to pressuring the Genesis ladder than any other, and the quarter is built around the belief that the distance is measurable."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Zelvaris measures everything, and the measuring is both the house's strength and its danger. The Combat Data Archive holds match analysis on competitors across every district, which other houses find useful, unnerving and occasionally worth acquiring by less than honest means. Recovery is built into the quarter's geography rather than treated as an afterthought: the Recovery Grind Benches connect directly to the Zelvaris Recovery Annex in the Recovery Yards, and Eshmunar moves between the two. That integration is what keeps the house's brutal training loads survivable, and the arguments about where the line sits are constant. Magara's platform pushes contenders past what trainers elsewhere would allow, and Barcavon's method court is where that approach is defended in front of anyone who questions it. Hamilvar observes and records more than he says. The house's ambition is genuine and its evidence is real, but nobody in the quarter has yet produced a result that proves the method works at the top, and everyone here knows exactly how many weeks it has been."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42f087df-f2cb-4f4f-a963-ce3d4f98d321.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

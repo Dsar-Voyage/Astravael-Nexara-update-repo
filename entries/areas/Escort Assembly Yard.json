@@ -3,8 +3,29 @@
     "id": "Escort Assembly Yard",
     "components": {
       "Area": {
-        "description": "Crews, carriers, passengers, and escorts form up before departure across this open staging yard. The hard standing is fitted with sling frames, shade sheets, and a scatter of crates used as makeshift furniture, noisy with the work of loading and with the arguments that loading produces. Loads are divided by cargo type, terrain, current warnings, and passenger needs, with every division negotiated directly between operators rather than assigned by any authority. Passengers traveling with children, medical cases, and fragile stock all change the plan, and saying so late changes it for the worse. Escorts are hired and refused right out in the open. The yard is at its most honest in the last ten minutes before a departure, when everyone finally says what they are actually carrying.",
-        "paths": [
+        "parentLocation": "The North Routehead"
+      },
+      "Name": {
+        "name": "Escort Assembly Yard"
+      },
+      "Description": {
+        "text": "Crews, carriers, passengers, and escorts form up before departure across this open staging yard. The hard standing is fitted with sling frames, shade sheets, and a scatter of crates used as makeshift furniture, noisy with the work of loading and with the arguments that loading produces. Loads are divided by cargo type, terrain, current warnings, and passenger needs, with every division negotiated directly between operators rather than assigned by any authority. Passengers traveling with children, medical cases, and fragile stock all change the plan, and saying so late changes it for the worse. Escorts are hired and refused right out in the open. The yard is at its most honest in the last ten minutes before a departure, when everyone finally says what they are actually carrying."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3ac01421-b224-43b4-9818-618d807d8980.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Route Marker Post",
           "Cargo Inspection Ramp",
           "Patrol Notice Board",
@@ -12,20 +33,7 @@
           "Claim Camp",
           "Cold Wake Transit",
           "Dust Condition Scanner"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3ac01421-b224-43b4-9818-618d807d8980.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Escort Assembly Yard"
+        ]
       }
     }
   }

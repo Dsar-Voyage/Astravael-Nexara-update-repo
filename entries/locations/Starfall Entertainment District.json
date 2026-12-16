@@ -3,48 +3,49 @@
     "id": "Starfall Entertainment District",
     "components": {
       "Location": {
-        "name": "Starfall Entertainment District",
-        "region": "Starfall Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Starfall is the nightlife hub most visitors picture when they imagine Relstaris after dark: an illuminated promenade, elevated clubs, a busy night market, and a permanent crowd. It runs from late afternoon until well after the rest of the city has begun another workday. Students, performers, off-duty workers, and the occasional representative share the same bright, loud streets. The district wears its history as decoration. Star-glass venue fronts hang on older star-metal frames, and the light bands that give the promenade its color run along energy conduits laid down for something else entirely, now carrying amber, green, and hot magenta across stonework cut in a custodial era nobody here can name. No single palette governs the street, and nobody wants one. Opening hours are read off the Corelight rather than a posted schedule: as its intensity drops toward evening routing, the shutters come up, and the shift back toward morning is treated as closing time. Everything on offer is paid for, from door covers and drink counters to stall food and the lift fare up to a flight-level entrance, making the distance between a cheap night on Student Club Row and an expensive one above the promenade immediately legible from the pavement. Queues build before the doors open, fast flight is held to controlled night lanes, and whatever the evening produces eventually ends up on the late transit platforms.",
-        "hiddenInfo": "Starfall is not corrupt so much as useful to people who are. Legal nightlife supplies noise, cash, anonymity, and private rooms, while underworld recruiters work the district by offering entertainment jobs first and something else later. Information brokers watch the No-Recording Rooms constantly, since the one place in the city where capture is legally blocked is also the place most worth knowing about; at least one venue is suspected of quietly preserving what it promises not to record. Meanwhile, the Fame Verification Office is sitting on a growing file of fabricated performance histories, several of them attached to people now being publicly promoted on the Celebrity Walk. A representative photographed in the wrong company here can lose an entire season of Republic standing before the Forum even opens, and the brokers who decide which version of the night reaches the public are drinking just two streets away on Nightglass Row.",
-        "x": 45,
-        "y": 165,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/08443a45-ca83-4c7c-b2ed-ebf2b4819bff.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Starfall Avenue": true,
-          "Public Dance Hall": true,
-          "Flight-Level Clubs": true,
-          "Celebrity Walk": true,
-          "Night Market": true,
-          "Student Club Row": true,
-          "Public Game Arcade": true,
-          "Performer Recruitment Court": true,
-          "Late Transit Platforms": true,
-          "Morning Recovery Cafés": true,
-          "Public Rooftop Gardens": true,
-          "Fame Verification Office": true,
-          "House Night Pavilions": true,
-          "No-Recording Rooms": true,
-          "The Last Light Corner": true
-        }
+        "entryAreaId": "Starfall Avenue",
+        "parentRegion": "Starfall Quarter"
       },
       "Order": {
         "order": 75
+      },
+      "Transform": {
+        "position": {
+          "x": 45,
+          "y": 165
+        }
+      },
+      "Name": {
+        "name": "Starfall Entertainment District"
+      },
+      "Description": {
+        "text": "Starfall is the nightlife hub most visitors picture when they imagine Relstaris after dark: an illuminated promenade, elevated clubs, a busy night market, and a permanent crowd. It runs from late afternoon until well after the rest of the city has begun another workday. Students, performers, off-duty workers, and the occasional representative share the same bright, loud streets. The district wears its history as decoration. Star-glass venue fronts hang on older star-metal frames, and the light bands that give the promenade its color run along energy conduits laid down for something else entirely, now carrying amber, green, and hot magenta across stonework cut in a custodial era nobody here can name. No single palette governs the street, and nobody wants one. Opening hours are read off the Corelight rather than a posted schedule: as its intensity drops toward evening routing, the shutters come up, and the shift back toward morning is treated as closing time. Everything on offer is paid for, from door covers and drink counters to stall food and the lift fare up to a flight-level entrance, making the distance between a cheap night on Student Club Row and an expensive one above the promenade immediately legible from the pavement. Queues build before the doors open, fast flight is held to controlled night lanes, and whatever the evening produces eventually ends up on the late transit platforms."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Starfall is not corrupt so much as useful to people who are. Legal nightlife supplies noise, cash, anonymity, and private rooms, while underworld recruiters work the district by offering entertainment jobs first and something else later. Information brokers watch the No-Recording Rooms constantly, since the one place in the city where capture is legally blocked is also the place most worth knowing about; at least one venue is suspected of quietly preserving what it promises not to record. Meanwhile, the Fame Verification Office is sitting on a growing file of fabricated performance histories, several of them attached to people now being publicly promoted on the Celebrity Walk. A representative photographed in the wrong company here can lose an entire season of Republic standing before the Forum even opens, and the brokers who decide which version of the night reaches the public are drinking just two streets away on Nightglass Row."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/08443a45-ca83-4c7c-b2ed-ebf2b4819bff.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

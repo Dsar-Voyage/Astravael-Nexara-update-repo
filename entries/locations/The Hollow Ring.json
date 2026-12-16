@@ -3,48 +3,49 @@
     "id": "The Hollow Ring",
     "components": {
       "Location": {
-        "name": "The Hollow Ring",
-        "region": "The Grand Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Hollow Ring is a secretive, illegal combat and training district built for fighters and spectators seeking results that official institutions will not permit. Rather than replacing Korrvane tournament culture, the Academy, or the Open Circuit, it offers money, secrecy, forbidden match conditions, unlicensed technique, and a faster route to building a reputation—or destroying someone else's. Its locations are never advertised, and admission runs strictly through insiders willing to vouch for a newcomer. The district occupies inherited structure rather than purpose-built arenas: heavy old halls with star-metal ribbing overhead, security corridors from a former administration still used exactly as intended, and later partitions thrown up from whatever material was at hand. Almost the entire space lies in shadow, with hard light concentrated directly onto the combat floors where money is being made, so the district reads in stark black and white beneath a red spill from the betting boards. Nothing here follows the Corelight except by inversion; matches are timed to the maintenance windows, when crews are occupied and the city above is at its least attentive. Entry, gear, medical treatment, and information are all paid for, and the most expensive thing on offer is leaving.",
-        "hiddenInfo": "The Ring runs on debt and on reputation, and it manufactures both. The Debt Fight Queue is full of people fighting because they owe the wrong person, and the Match-Fixing Office turns those obligations into outcomes that are sold before the fight begins. Fixing here does not stay here: results have already distorted at least one official competition, and a house reputation was damaged this season by cheating arranged three levels away from anyone who could be named. The Recruitment Balcony is where criminal organizations, private security firms, and major-house intermediaries do their scouting, which is how an Academy prodigy ends up fighting under a second name. Hidden Viewing Rooms hold spectators who cannot be recognized, including at least one public protector. And the Clean Exit Program is real but rationed: fighters can leave, if they are valuable enough and willing to pay what leaving costs.",
-        "x": 143,
-        "y": -18,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9872f6b8-b8e8-4265-9523-76857ad82a43.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Main Illegal Ring": true,
-          "Aerial Cage Volume": true,
-          "Fighter Holding Rooms": true,
-          "Unlicensed Recovery Clinic": true,
-          "Betting Gallery": true,
-          "Private Challenge Chamber": true,
-          "Recruitment Balcony": true,
-          "Equipment Lockers": true,
-          "Hidden Viewing Rooms": true,
-          "Match-Fixing Office": true,
-          "Emergency Escape Route": true,
-          "Ruin Board": true,
-          "Second Name Desk": true,
-          "Debt Fight Queue": true,
-          "Clean Exit Program": true
-        }
+        "entryAreaId": "Main Illegal Ring",
+        "parentRegion": "The Grand Approach"
       },
       "Order": {
         "order": 83
+      },
+      "Transform": {
+        "position": {
+          "x": 143,
+          "y": -18
+        }
+      },
+      "Name": {
+        "name": "The Hollow Ring"
+      },
+      "Description": {
+        "text": "The Hollow Ring is a secretive, illegal combat and training district built for fighters and spectators seeking results that official institutions will not permit. Rather than replacing Korrvane tournament culture, the Academy, or the Open Circuit, it offers money, secrecy, forbidden match conditions, unlicensed technique, and a faster route to building a reputation—or destroying someone else's. Its locations are never advertised, and admission runs strictly through insiders willing to vouch for a newcomer. The district occupies inherited structure rather than purpose-built arenas: heavy old halls with star-metal ribbing overhead, security corridors from a former administration still used exactly as intended, and later partitions thrown up from whatever material was at hand. Almost the entire space lies in shadow, with hard light concentrated directly onto the combat floors where money is being made, so the district reads in stark black and white beneath a red spill from the betting boards. Nothing here follows the Corelight except by inversion; matches are timed to the maintenance windows, when crews are occupied and the city above is at its least attentive. Entry, gear, medical treatment, and information are all paid for, and the most expensive thing on offer is leaving."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Ring runs on debt and on reputation, and it manufactures both. The Debt Fight Queue is full of people fighting because they owe the wrong person, and the Match-Fixing Office turns those obligations into outcomes that are sold before the fight begins. Fixing here does not stay here: results have already distorted at least one official competition, and a house reputation was damaged this season by cheating arranged three levels away from anyone who could be named. The Recruitment Balcony is where criminal organizations, private security firms, and major-house intermediaries do their scouting, which is how an Academy prodigy ends up fighting under a second name. Hidden Viewing Rooms hold spectators who cannot be recognized, including at least one public protector. And the Clean Exit Program is real but rationed: fighters can leave, if they are valuable enough and willing to pay what leaving costs."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9872f6b8-b8e8-4265-9523-76857ad82a43.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

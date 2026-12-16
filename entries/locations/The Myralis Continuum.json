@@ -3,43 +3,49 @@
     "id": "The Myralis Continuum",
     "components": {
       "Location": {
-        "name": "The Myralis Continuum",
-        "region": "Armada Shelf",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Continuum is Vexorath's major medical institution and the home of House Myralis: advanced medicine, public care, recovery, medical ethics and biological-system integration in one building. It does not resemble a hospital. Technology is folded into curved architecture, furniture, lighting and recovery spaces, in pearl white, deep plum, pale mint and restrained rose-gold, with charcoal used sparingly and equipment built to recede when it is not needed. The whole design exists to reduce fear rather than advertise complexity, because a patient who is frightened of the room is already being treated badly. House Myralis is a recognized specialist minor House, minor politically and major medically, and it is not a Contair vassal: Contair supplies fabrication, diagnostics, adaptive systems, artificial organs, prosthetics and infrastructure, while Myralis keeps medical judgment, patient consent, recovery protocols and clinical ethics, and neither House may turn the other's field into a subordinate service. The house belief underneath all of it is that survival is not the same as recovery, and that a treatment is not successful merely because the body survived it. The Continuum is calm, exact and quietly authoritative, and it takes the cases other institutions decline.\n\nWork on offer here: House Myralis — What Living With It Costs (ask Ilyan Myralis).",
-        "hiddenInfo": "The Continuum exists because Contair engineering cannot ethically govern every question involving a living body, memory, identity or consent. House Myralis is a recognized specialist minor House — minor politically, major medically, and not a Contair vassal. Contair supplies fabrication, diagnostics, adaptive systems, artificial organs, prosthetics and infrastructure; Myralis retains authority over medical judgment, patient consent, recovery protocols and clinical ethics, and neither House may convert the other's field into a subordinate service. Avara Myralis's medical veto is intact. The Contair Integration Lab is an area inside this building and confers no Contair medical authority over it; Neris Myralis anchors that lab, and she is the one who challenges both Houses when a support system begins defining the patient without consent. Myralis also holds a standing emergency clinical-response pathway to Lumina Reach, which creates no permanent orbital territory, clinic, routine presence or jurisdiction.",
-        "x": -73,
-        "y": -215,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71ef5bed-3d79-4cd5-bb55-e1472c88fe34.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Open Intake Atrium": true,
-          "Clinical Ethics Chamber": true,
-          "Critical Intervention Theater": true,
-          "Regenerative Medicine Wing": true,
-          "Neural Recovery Suites": true,
-          "Contair Integration Lab": true,
-          "Quiet Recovery Gardens": true,
-          "Family Consultation Rooms": true,
-          "Long-Term Adaptation Floor": true,
-          "Mobile Care Dispatch": true
-        }
+        "entryAreaId": "Open Intake Atrium",
+        "parentRegion": "Armada Shelf"
       },
       "Order": {
         "order": 104
+      },
+      "Transform": {
+        "position": {
+          "x": -73,
+          "y": -215
+        }
+      },
+      "Name": {
+        "name": "The Myralis Continuum"
+      },
+      "Description": {
+        "text": "The Continuum is Vexorath's major medical institution and the home of House Myralis: advanced medicine, public care, recovery, medical ethics and biological-system integration in one building. It does not resemble a hospital. Technology is folded into curved architecture, furniture, lighting and recovery spaces, in pearl white, deep plum, pale mint and restrained rose-gold, with charcoal used sparingly and equipment built to recede when it is not needed. The whole design exists to reduce fear rather than advertise complexity, because a patient who is frightened of the room is already being treated badly. House Myralis is a recognized specialist minor House, minor politically and major medically, and it is not a Contair vassal: Contair supplies fabrication, diagnostics, adaptive systems, artificial organs, prosthetics and infrastructure, while Myralis keeps medical judgment, patient consent, recovery protocols and clinical ethics, and neither House may turn the other's field into a subordinate service. The house belief underneath all of it is that survival is not the same as recovery, and that a treatment is not successful merely because the body survived it. The Continuum is calm, exact and quietly authoritative, and it takes the cases other institutions decline.\n\nWork on offer here: House Myralis — What Living With It Costs (ask Ilyan Myralis)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Continuum exists because Contair engineering cannot ethically govern every question involving a living body, memory, identity or consent. House Myralis is a recognized specialist minor House — minor politically, major medically, and not a Contair vassal. Contair supplies fabrication, diagnostics, adaptive systems, artificial organs, prosthetics and infrastructure; Myralis retains authority over medical judgment, patient consent, recovery protocols and clinical ethics, and neither House may convert the other's field into a subordinate service. Avara Myralis's medical veto is intact. The Contair Integration Lab is an area inside this building and confers no Contair medical authority over it; Neris Myralis anchors that lab, and she is the one who challenges both Houses when a support system begins defining the patient without consent. Myralis also holds a standing emergency clinical-response pathway to Lumina Reach, which creates no permanent orbital territory, clinic, routine presence or jurisdiction."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71ef5bed-3d79-4cd5-bb55-e1472c88fe34.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

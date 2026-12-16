@@ -3,48 +3,49 @@
     "id": "Academy Civic, Cultural, and Professional Campus",
     "components": {
       "Location": {
-        "name": "Academy Civic, Cultural, and Professional Campus",
-        "region": "Academy Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Dedicated to government, law, education, commerce, the arts, food, performance, history, and public service, this Academy campus stands as the clearest proof of Relstaris's claim that anyone may become anything. Here, the strongest student of a generation might study cooking while a student with no combat promise trains to become a renowned teacher or attorney. The atmosphere is social, ambitious, politically active, and creatively competitive. Warm sandstone and amber star-glass buildings enclose planted courtyards in a patchwork of eras: a Genesis foundation carries a Corsair balcony above a Castro-restored colonnade, and the color shifts from street to street because every school has decorated its own frontage and none of them match. Old conduits still run beneath the courtyards, tapped to feed the kitchens and the studio lighting. Corelight serves as the campus clock. Teaching runs while the light is high, rehearsals and public sessions fill the evening shift, and the maintenance window brings the hours when performance halls reset and the newsroom goes to press. A visitor can eat in a student kitchen during posted hours, sit in on a mock court, watch a showcase, or ask a placement clerk for advice. Much of this is open to visitors without charge, though tuition, studio materials, and kitchen fees are not.",
-        "hiddenInfo": "This campus produces more of the capital's working power than the combat campus does, and the campus knows it. Student journalists operating out of the Public Media Hall are currently chasing a scandal that reaches past the Academy, and pressure to have them stopped is being applied quietly through channels rather than in public. A law student has taken up the defense of someone their own house would rather see convicted, making the Arbitration Hall very interesting to watch. Meanwhile, the Student Enterprise Incubator has drawn underworld attention: one funding offer arrived with terms too generous to be honest, and the mentor who noticed has not yet decided whom to tell. A culinary rivalry between two students has grown more famous throughout the city than any Academy match this term, to the visible irritation of the affinity campus. At the same time, the Practical Failure Seminar Hall hosts the campus's real philosophical fight—an ongoing clash over whether a public failure should follow a person forever, argued by the very students who intend to write the laws that decide it.",
-        "x": -105,
-        "y": -8,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/92a78e1a-0d71-4dff-a72d-94ee627284f2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Civic Administration School": true,
-          "Law and Arbitration Hall": true,
-          "Education Institute": true,
-          "Trade and Logistics School": true,
-          "History and Cultural Studies Court": true,
-          "Arts and Design Studios": true,
-          "Performance Conservatory": true,
-          "Culinary Institute": true,
-          "Public Media Hall": true,
-          "Professional Mediation Rooms": true,
-          "Student Enterprise Incubator": true,
-          "Public Service Placement Office": true,
-          "Cultural Translation Forum": true,
-          "Magic, Affinity, and Public Life Seminar": true,
-          "Practical Failure Seminar Hall": true
-        }
+        "entryAreaId": "Civic Administration School",
+        "parentRegion": "Academy Quarter"
       },
       "Order": {
         "order": 64
+      },
+      "Transform": {
+        "position": {
+          "x": -105,
+          "y": -8
+        }
+      },
+      "Name": {
+        "name": "Academy Civic, Cultural, and Professional Campus"
+      },
+      "Description": {
+        "text": "Dedicated to government, law, education, commerce, the arts, food, performance, history, and public service, this Academy campus stands as the clearest proof of Relstaris's claim that anyone may become anything. Here, the strongest student of a generation might study cooking while a student with no combat promise trains to become a renowned teacher or attorney. The atmosphere is social, ambitious, politically active, and creatively competitive. Warm sandstone and amber star-glass buildings enclose planted courtyards in a patchwork of eras: a Genesis foundation carries a Corsair balcony above a Castro-restored colonnade, and the color shifts from street to street because every school has decorated its own frontage and none of them match. Old conduits still run beneath the courtyards, tapped to feed the kitchens and the studio lighting. Corelight serves as the campus clock. Teaching runs while the light is high, rehearsals and public sessions fill the evening shift, and the maintenance window brings the hours when performance halls reset and the newsroom goes to press. A visitor can eat in a student kitchen during posted hours, sit in on a mock court, watch a showcase, or ask a placement clerk for advice. Much of this is open to visitors without charge, though tuition, studio materials, and kitchen fees are not."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "This campus produces more of the capital's working power than the combat campus does, and the campus knows it. Student journalists operating out of the Public Media Hall are currently chasing a scandal that reaches past the Academy, and pressure to have them stopped is being applied quietly through channels rather than in public. A law student has taken up the defense of someone their own house would rather see convicted, making the Arbitration Hall very interesting to watch. Meanwhile, the Student Enterprise Incubator has drawn underworld attention: one funding offer arrived with terms too generous to be honest, and the mentor who noticed has not yet decided whom to tell. A culinary rivalry between two students has grown more famous throughout the city than any Academy match this term, to the visible irritation of the affinity campus. At the same time, the Practical Failure Seminar Hall hosts the campus's real philosophical fight—an ongoing clash over whether a public failure should follow a person forever, argued by the very students who intend to write the laws that decide it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/92a78e1a-0d71-4dff-a72d-94ee627284f2.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

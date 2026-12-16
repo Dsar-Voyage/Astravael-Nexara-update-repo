@@ -3,45 +3,49 @@
     "id": "Corsair Estate",
     "components": {
       "Location": {
-        "name": "Corsair Estate",
-        "region": "The Ledger Terraces",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Corsair's family compound on the high west terrace, looking down over the whole interchange the family made. It is a compound rather than a single mansion: a main house, a row of guest houses, gardens, and a private landing terrace for family flight. Residence, leadership seat, and the family's private face. It stands above the Ledger District and the Forgeworks, reached by the terrace routes up from the working quarters or directly by air, and it is not a fortress and has never needed to be. The buildings are pale composite and weathered copper, comfortable rather than grand, arranged for a family that works and receives in the same rooms. Days run to family life, house business, guests, branch-family visits and the constant low pressure of leading a city by being difficult to replace rather than by title: there is no throne here, no council of lords and no civic crown, and the estate's authority rests entirely on everyone else needing the routes to keep working. The family, branch families, invited guests, staff and house security move through it continuously. From the outer walls the whole interchange is visible at once, quays and terraces and skyhooks, which is the reason the compound stands where it does.\n\nWork on offer here: House Corsair — Three Branches, One Answer (ask Xyren Corsair).",
-        "hiddenInfo": "Xyren leads House Corsair by being difficult to replace rather than by title, carrying Commerce responsibilities he never trained for on top of the Magic Branch duties he did train for, and the Legacy Chamber kept for his father Torvex remains the unresolved center of that strain. What eventually becomes of the room is an inheritance question the family has not been willing to open. Quiet branch tension runs through the guest houses over which branches are thin, which are stationed elsewhere, and who has not been invited back. Because Maelrix is based at the Open Circle and Seryn crosses to the Redcourt, the Estate's own members are embedded in the two institutions most likely to embarrass it. Inside the compound, the Family Vault holds the Corsair end of agreements whose other ends sit in the Varriko bond vaults down the bank—a tie that matters a great deal while a forged bond is circulating. Meanwhile, the Security Wing logs everything that enters a compound that is deliberately not a fortress, and the Private Landing Terrace records who arrived without walking up past the working quarters.",
-        "x": -168,
-        "y": -5,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bdf99f40-d008-4ecd-ac36-5aca18635020.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Corsair House": true,
-          "Xyren’s Office": true,
-          "Family Council Room": true,
-          "Old Route-Map Gallery": true,
-          "Legacy Chamber for Xyren’s father": true,
-          "Family Vault": true,
-          "Estate Gardens": true,
-          "Corsair Estate Guest Row": true,
-          "Branch Family Guest Houses": true,
-          "Staff and Service Quarters": true,
-          "Security Wing": true,
-          "Private Landing Terrace": true
-        }
+        "entryAreaId": "Main Corsair House",
+        "parentRegion": "The Ledger Terraces"
       },
       "Order": {
         "order": 16
+      },
+      "Transform": {
+        "position": {
+          "x": -168,
+          "y": -5
+        }
+      },
+      "Name": {
+        "name": "Corsair Estate"
+      },
+      "Description": {
+        "text": "House Corsair's family compound on the high west terrace, looking down over the whole interchange the family made. It is a compound rather than a single mansion: a main house, a row of guest houses, gardens, and a private landing terrace for family flight. Residence, leadership seat, and the family's private face. It stands above the Ledger District and the Forgeworks, reached by the terrace routes up from the working quarters or directly by air, and it is not a fortress and has never needed to be. The buildings are pale composite and weathered copper, comfortable rather than grand, arranged for a family that works and receives in the same rooms. Days run to family life, house business, guests, branch-family visits and the constant low pressure of leading a city by being difficult to replace rather than by title: there is no throne here, no council of lords and no civic crown, and the estate's authority rests entirely on everyone else needing the routes to keep working. The family, branch families, invited guests, staff and house security move through it continuously. From the outer walls the whole interchange is visible at once, quays and terraces and skyhooks, which is the reason the compound stands where it does.\n\nWork on offer here: House Corsair — Three Branches, One Answer (ask Xyren Corsair)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Xyren leads House Corsair by being difficult to replace rather than by title, carrying Commerce responsibilities he never trained for on top of the Magic Branch duties he did train for, and the Legacy Chamber kept for his father Torvex remains the unresolved center of that strain. What eventually becomes of the room is an inheritance question the family has not been willing to open. Quiet branch tension runs through the guest houses over which branches are thin, which are stationed elsewhere, and who has not been invited back. Because Maelrix is based at the Open Circle and Seryn crosses to the Redcourt, the Estate's own members are embedded in the two institutions most likely to embarrass it. Inside the compound, the Family Vault holds the Corsair end of agreements whose other ends sit in the Varriko bond vaults down the bank—a tie that matters a great deal while a forged bond is circulating. Meanwhile, the Security Wing logs everything that enters a compound that is deliberately not a fortress, and the Private Landing Terrace records who arrived without walking up past the working quarters."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bdf99f40-d008-4ecd-ac36-5aca18635020.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

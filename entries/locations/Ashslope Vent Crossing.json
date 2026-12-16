@@ -3,37 +3,49 @@
     "id": "Ashslope Vent Crossing",
     "components": {
       "Location": {
-        "name": "Ashslope Vent Crossing",
-        "region": "The Ash Slopes",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 14,
-        "y": -12,
-        "basicInfo": "A treacherous traverse cuts across the loose ash slopes south of Ignivex, where active vents break open without warning and the ground shifts underfoot. Corsair route crews use this crossing to bypass the formal gate checkpoints along the wall routes. The ash lies deep, gray, and featureless across the incline. Before every storm, a Glassmidge swarm rises here, and the crossing is impassable until the weather front moves past.",
-        "hiddenInfo": "Corsair smugglers maintain a cached rope line across the worst section of the slope, anchoring it to buried stakes that look like vent markers. The whole point of the trail is that it bypasses Volen's wall gate entirely. Beneath the crossing runs a Ventcrawler gallery system, and the surface ash has collapsed into those tunnels twice this season. The second time the ash gave way, a Corsair runner was on top of it. The runner survived, though the crawler did not appreciate the intrusion.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee63addb-7671-4ed6-b82e-19d395db50b2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Upper Ash Field": true,
-          "Vent Crack Zone": true,
-          "Collapsed Gallery": true,
-          "Lower Ash Runout": true
-        }
+        "entryAreaId": "Upper Ash Field",
+        "parentRegion": "The Ash Slopes"
       },
       "Order": {
         "order": 149
+      },
+      "Transform": {
+        "position": {
+          "x": 14,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "Ashslope Vent Crossing"
+      },
+      "Description": {
+        "text": "A treacherous traverse cuts across the loose ash slopes south of Ignivex, where active vents break open without warning and the ground shifts underfoot. Corsair route crews use this crossing to bypass the formal gate checkpoints along the wall routes. The ash lies deep, gray, and featureless across the incline. Before every storm, a Glassmidge swarm rises here, and the crossing is impassable until the weather front moves past."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Corsair smugglers maintain a cached rope line across the worst section of the slope, anchoring it to buried stakes that look like vent markers. The whole point of the trail is that it bypasses Volen's wall gate entirely. Beneath the crossing runs a Ventcrawler gallery system, and the surface ash has collapsed into those tunnels twice this season. The second time the ash gave way, a Corsair runner was on top of it. The runner survived, though the crawler did not appreciate the intrusion."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee63addb-7671-4ed6-b82e-19d395db50b2.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

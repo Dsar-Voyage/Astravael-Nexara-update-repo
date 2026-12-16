@@ -3,37 +3,49 @@
     "id": "Longreach Farmland Edge",
     "components": {
       "Location": {
-        "name": "Longreach Farmland Edge",
-        "region": "Longreach Farmlands",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 7,
-        "x": 0,
-        "y": 0,
-        "basicInfo": "This forms the boundary between maintained Longreach farmland and open wild ground, where cultivated fields give way to scrub and the problems of agriculture meet those of wilderness. Slowhide Grazers break through fencelines to eat crops, Fieldmoth swarms descend on ripening fields, and Field Hands work the boundary in ongoing conflict with nature.",
-        "hiddenInfo": "The farmland edge serves as a constant, low-level battleground between agricultural interests and steady wildlife pressure. Field Hands are armed with practical tools rather than military weapons, relying on established pest-control methods to deal with crop pests. Slowhide Grazers that learn how to breach the fencelines become persistent problems that require organized drives, while Fieldmoth swarms during Highfire can strip an entire field bare in a matter of hours.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/56caf5b5-054a-44f6-a6bb-8de95227853a.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Fenceline Break": true,
-          "Crop Field Edge": true,
-          "Wild Scrub Margin": true,
-          "Field Hand Rest Shelter": true
-        }
+        "entryAreaId": "Fenceline Break",
+        "parentRegion": "Longreach Farmlands"
       },
       "Order": {
         "order": 137
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Longreach Farmland Edge"
+      },
+      "Description": {
+        "text": "This forms the boundary between maintained Longreach farmland and open wild ground, where cultivated fields give way to scrub and the problems of agriculture meet those of wilderness. Slowhide Grazers break through fencelines to eat crops, Fieldmoth swarms descend on ripening fields, and Field Hands work the boundary in ongoing conflict with nature."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "The farmland edge serves as a constant, low-level battleground between agricultural interests and steady wildlife pressure. Field Hands are armed with practical tools rather than military weapons, relying on established pest-control methods to deal with crop pests. Slowhide Grazers that learn how to breach the fencelines become persistent problems that require organized drives, while Fieldmoth swarms during Highfire can strip an entire field bare in a matter of hours."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/56caf5b5-054a-44f6-a6bb-8de95227853a.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 7
       }
     }
   }

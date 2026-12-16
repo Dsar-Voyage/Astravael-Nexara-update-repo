@@ -3,36 +3,49 @@
     "id": "Perimeter Salvage Ground",
     "components": {
       "Location": {
-        "name": "Perimeter Salvage Ground",
-        "region": "The Outer Scatter",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 5,
-        "x": 0,
-        "y": 0,
-        "basicInfo": "Beyond Dustfall's maintained perimeter lies a scattered salvage ground where decommissioned cargo modules and stripped machinery slowly surrender to wind and sun. Dustrunner packs den inside the larger wrecks, while Trailhound tracking teams out of Dustfall periodically sweep the area for predator control.",
-        "hiddenInfo": "Dustrunner dens inside the cargo wrecks are well-established and defended. Salvage teams out of Dustfall claim specific wrecks and mark them with painted tags — interfering with a claimed wreck creates conflict with the salvagers, not the law. Some wrecks still hold intact components that have not been reached yet, and Perimeter Beacon patrols pass through the ground at irregular intervals.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c5de555-7414-4f13-856d-37237b485d89.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Stripped Module Row": true,
-          "Open Salvage Flat": true,
-          "Deep Wreck Cluster": true
-        }
+        "entryAreaId": "Stripped Module Row",
+        "parentRegion": "The Outer Scatter"
       },
       "Order": {
         "order": 136
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Perimeter Salvage Ground"
+      },
+      "Description": {
+        "text": "Beyond Dustfall's maintained perimeter lies a scattered salvage ground where decommissioned cargo modules and stripped machinery slowly surrender to wind and sun. Dustrunner packs den inside the larger wrecks, while Trailhound tracking teams out of Dustfall periodically sweep the area for predator control."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Dustrunner dens inside the cargo wrecks are well-established and defended. Salvage teams out of Dustfall claim specific wrecks and mark them with painted tags — interfering with a claimed wreck creates conflict with the salvagers, not the law. Some wrecks still hold intact components that have not been reached yet, and Perimeter Beacon patrols pass through the ground at irregular intervals."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c5de555-7414-4f13-856d-37237b485d89.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

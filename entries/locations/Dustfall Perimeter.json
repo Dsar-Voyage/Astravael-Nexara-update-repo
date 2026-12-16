@@ -3,52 +3,49 @@
     "id": "Dustfall Perimeter",
     "components": {
       "Location": {
-        "name": "Dustfall Perimeter",
-        "region": "The Beacon Line",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Perimeter forms Dustfall's immediate defensive edge: a strung boundary of beacon lines, warning markers, barrier controls, and a volunteer patrol yard that Draxen Sol organizes without holding any rank. It is the most exposed ground in the settlement, where open desert scrub and broken pale rock run out toward the corridor, wind carries grit across every surface, and nothing sits overhead except hard desert daylight or the night beacons. Structures here are pieced together from welded salvage, old stone footings, and cargo modules braced against the weather, lit by practical work lamps and strobes rather than anything decorative. The Last Line Company's fortified barracks sits against the Perimeter, while refugees arriving on foot come up the approach lane. Nothing here is a wall: the perimeter holds through observation, warning, and the speed with which volunteers can be raised, keeping town defense voluntary until danger reaches the street. Dustfall claims no corridor territory beyond its own edge, recognizes no outside warrant automatically, and keeps water and shade waiting at the head of the lane because people arrive needing both. It stands exposed, watchful, and improvised out of whatever the settlement could weld together.\n\nWork on offer here: Dustfall — The Contract Tavra Dropped (ask Tavra Korrin).",
-        "hiddenInfo": "Nothing along this edge is a wall, and everyone defending it knows that fact intimately. The perimeter works through observation, warning, and the speed with which volunteers can be raised rather than through fortification, claiming no corridor territory beyond the settlement's own boundary. Draxen has confirmed that the missing Corsair shipment was taken in an organized interception rather than lost to route conditions, shifting the real question from simple recovery to who supplied the intelligence. Tavra Korrin's company remains reliable, expensive, and willing to break a contract when the work becomes indefensible — she recently abandoned an escort after learning the client intended to raid refugee housing, and the client has since gone to the Claimants instead. That decision is still generating enemies. Meanwhile, Bent Halo crews cross the line here on smuggler departures under an understanding nobody has written down. The Captured Equipment Rack holds Dravon hardware whose presence Dustfall has never formally explained, and Iven Torris keeps adding to the rack from checkpoint shells he should probably leave alone.",
-        "x": -115,
-        "y": 130,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/28537814-18f9-41e7-888a-daa778036f8b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Northwatch Platform": true,
-          "Perimeter Beacon Line": true,
-          "Volunteer Patrol Yard": true,
-          "Emergency Barrier Controls": true,
-          "Flight Warning Markers": true,
-          "Refugee Approach Lane": true,
-          "Captured Equipment Rack": true,
-          "Road Condition Board": true,
-          "Torris Salvage Camp": true,
-          "Last Line Barracks": true,
-          "Contract Table": true,
-          "Equipment Wall": true,
-          "Shared Kitchen": true,
-          "Maela's Treatment Room": true,
-          "Joric's Route Deck": true,
-          "Brask's Heavy Bay": true,
-          "Tavra's Office": true,
-          "Sleeping Quarters": true,
-          "Family Visitor Bunks": true
-        }
+        "entryAreaId": "Northwatch Platform",
+        "parentRegion": "The Beacon Line"
       },
       "Order": {
         "order": 5
+      },
+      "Transform": {
+        "position": {
+          "x": -115,
+          "y": 130
+        }
+      },
+      "Name": {
+        "name": "Dustfall Perimeter"
+      },
+      "Description": {
+        "text": "The Perimeter forms Dustfall's immediate defensive edge: a strung boundary of beacon lines, warning markers, barrier controls, and a volunteer patrol yard that Draxen Sol organizes without holding any rank. It is the most exposed ground in the settlement, where open desert scrub and broken pale rock run out toward the corridor, wind carries grit across every surface, and nothing sits overhead except hard desert daylight or the night beacons. Structures here are pieced together from welded salvage, old stone footings, and cargo modules braced against the weather, lit by practical work lamps and strobes rather than anything decorative. The Last Line Company's fortified barracks sits against the Perimeter, while refugees arriving on foot come up the approach lane. Nothing here is a wall: the perimeter holds through observation, warning, and the speed with which volunteers can be raised, keeping town defense voluntary until danger reaches the street. Dustfall claims no corridor territory beyond its own edge, recognizes no outside warrant automatically, and keeps water and shade waiting at the head of the lane because people arrive needing both. It stands exposed, watchful, and improvised out of whatever the settlement could weld together.\n\nWork on offer here: Dustfall — The Contract Tavra Dropped (ask Tavra Korrin)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Nothing along this edge is a wall, and everyone defending it knows that fact intimately. The perimeter works through observation, warning, and the speed with which volunteers can be raised rather than through fortification, claiming no corridor territory beyond the settlement's own boundary. Draxen has confirmed that the missing Corsair shipment was taken in an organized interception rather than lost to route conditions, shifting the real question from simple recovery to who supplied the intelligence. Tavra Korrin's company remains reliable, expensive, and willing to break a contract when the work becomes indefensible — she recently abandoned an escort after learning the client intended to raid refugee housing, and the client has since gone to the Claimants instead. That decision is still generating enemies. Meanwhile, Bent Halo crews cross the line here on smuggler departures under an understanding nobody has written down. The Captured Equipment Rack holds Dravon hardware whose presence Dustfall has never formally explained, and Iven Torris keeps adding to the rack from checkpoint shells he should probably leave alone."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/28537814-18f9-41e7-888a-daa778036f8b.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

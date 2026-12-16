@@ -3,47 +3,49 @@
     "id": "Low Relstaris",
     "components": {
       "Location": {
-        "name": "Low Relstaris",
-        "region": "The Grand Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Low Relstaris is the lower-city residential hub built beneath and between the capital's celebrated districts, holding older foundations, dense affordable housing, utility corridors, and neighborhoods the capital rarely films. Most residents are ordinary people living in the cheaper, older part of the largest city on Nexara, running their own schools, markets, clinics, and festivals. The district is worn and overlooked, and the people who live here are unapologetic about both. The district is built into and around whatever earlier governments left behind. Ancient star-metal supports carry whole blocks of newer housing, old energy conduits run through kitchens and stairwells because building around them was cheaper than removing them, and the thick, scratched star-glass is rarely replaced. Nothing matches. Panels are patched in whatever color was available at the time, so a single frontage can carry four colors at once. From any distance the district reads as mixed rather than poor. Corelight arrives second-hand, cut by the structures overhead, yet residents read their work and maintenance shifts off that light like everyone else in the city while paying ordinary rates for power and water. The stairwells are loud, the repairs are local, and a stranger walking through is noticed and placed within a single block.",
-        "hiddenInfo": "Low Relstaris is the district where civic neglect becomes visible first. Drainage and utility failures along the Flooded Foundation Walk have been reported for cycles without funded repair, the local clinic operates past its capacity on outreach staffing borrowed from the Myralis Capitol Clinic, and the schools run on local effort rather than allocation. A landlord consolidation is currently moving through the Lower Residential Rows, while the Rent Defense Rooms organize against a displacement that would clear several blocks at once. The harder problem is a competition for legitimacy. Criminal protection offers faster help than the city does, forcing the Community Protection Office to keep proving it is the better option without the funding to guarantee it. Officials arrive after a crisis becomes visible from above, a pattern residents note every time. The Deepways surface somewhere in this district, and everyone who lives here knows roughly where they surface.",
-        "x": -30,
-        "y": -79,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/311efac9-62ab-4ded-afc9-e52d985ede7d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Lower Residential Rows": true,
-          "Old Conduit Housing": true,
-          "Community Market": true,
-          "Public Repair Court": true,
-          "Underfunded Clinic": true,
-          "Lower Schools": true,
-          "Worker Gathering Hall": true,
-          "Shared Kitchens": true,
-          "Flooded Foundation Walk": true,
-          "Community Protection Office": true,
-          "Lower Flight Wells": true,
-          "Rent Defense Rooms": true,
-          "Neighborhood Festival Court": true,
-          "The Upper View": true
-        }
+        "entryAreaId": "Lower Residential Rows",
+        "parentRegion": "The Grand Approach"
       },
       "Order": {
         "order": 80
+      },
+      "Transform": {
+        "position": {
+          "x": -30,
+          "y": -79
+        }
+      },
+      "Name": {
+        "name": "Low Relstaris"
+      },
+      "Description": {
+        "text": "Low Relstaris is the lower-city residential hub built beneath and between the capital's celebrated districts, holding older foundations, dense affordable housing, utility corridors, and neighborhoods the capital rarely films. Most residents are ordinary people living in the cheaper, older part of the largest city on Nexara, running their own schools, markets, clinics, and festivals. The district is worn and overlooked, and the people who live here are unapologetic about both. The district is built into and around whatever earlier governments left behind. Ancient star-metal supports carry whole blocks of newer housing, old energy conduits run through kitchens and stairwells because building around them was cheaper than removing them, and the thick, scratched star-glass is rarely replaced. Nothing matches. Panels are patched in whatever color was available at the time, so a single frontage can carry four colors at once. From any distance the district reads as mixed rather than poor. Corelight arrives second-hand, cut by the structures overhead, yet residents read their work and maintenance shifts off that light like everyone else in the city while paying ordinary rates for power and water. The stairwells are loud, the repairs are local, and a stranger walking through is noticed and placed within a single block."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Low Relstaris is the district where civic neglect becomes visible first. Drainage and utility failures along the Flooded Foundation Walk have been reported for cycles without funded repair, the local clinic operates past its capacity on outreach staffing borrowed from the Myralis Capitol Clinic, and the schools run on local effort rather than allocation. A landlord consolidation is currently moving through the Lower Residential Rows, while the Rent Defense Rooms organize against a displacement that would clear several blocks at once. The harder problem is a competition for legitimacy. Criminal protection offers faster help than the city does, forcing the Community Protection Office to keep proving it is the better option without the funding to guarantee it. Officials arrive after a crisis becomes visible from above, a pattern residents note every time. The Deepways surface somewhere in this district, and everyone who lives here knows roughly where they surface."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/311efac9-62ab-4ded-afc9-e52d985ede7d.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

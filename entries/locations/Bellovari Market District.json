@@ -3,43 +3,49 @@
     "id": "Bellovari Market District",
     "components": {
       "Location": {
-        "name": "Bellovari Market District",
-        "region": "The Academy Sprawl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "House Bellovari's district of markets, galleries, pubs, workshops and festival courts, the liveliest non-Castro place in Solvraxis and the city's public warmth made concrete. Star-glass ornaments, Mirrorwater shards, music on the performance steps, Liora Bellovari's pub and a restaurant that refuses to hurry dinner. The district is built of the same white stone and dark star-glass as the rest of the city and is simply busier with it: stalls under light canopies, a balcony running above the market floor, a workshop where heat and careful hands turn star-glass into ornaments, a vendor court laid out with anchor points for festival ribbons. Trade here is selective and unshouted, which visitors from trade cities find strange and then restful. Goods are checked before they reach the stalls, and the weapon-free law arrives at that check as ordinary procedure rather than as security. Errands and rumour move together, so a purchase takes longer than it needs to. Evenings run on music, exhibitions, shared tables and stories everybody has already heard. Polished, social, and not stiff about it: the district is the argument that peace has to be lived rather than stored.\n\nWork on offer here: Solvraxis — Who Left Whom (ask Viaro Bellovari); Trade — Star-Glass for the Hundred-House Market (ask Darian Bellovari).",
-        "hiddenInfo": "Bellovari runs the markets and cultural commerce, which means it also runs the city's rumor traffic. A purchase at Starfall Market takes twice as long as it should because of who you meet, and that delay is the mechanism rather than a side effect. Two pressure points sit in the district. Darian Bellovari's Cargo-Check Station is where the weapon-free law meets imported goods as routine procedure, and a shipment problem here becomes a social embarrassment long before it becomes a civic matter; anyone trying to exploit the law would first have to get past a man who knows every courier by name. And the Corsair Housefront is the careful outsider presence Solvraxis permits, selling travel goods under city rules, deferring to local law, with no named Corsair staff and no claim to being an enclave. Visitor friction is the recurring hook. Elsewhere the district leaves its coincidences unexplained: the Performance Steps share a name with the hub's Starfall Promenade, and the Gallery Salon shares its motif with Mirrorwater Commons in the wards. Canon connects neither pair.",
-        "x": -188,
-        "y": 140,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/50d50d3e-9d35-4e16-9de8-6dd20eafa0d5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Starfall Market": true,
-          "Market Patron Balcony": true,
-          "Mirrorwater Gallery Salon": true,
-          "Silver Cup Pub": true,
-          "Cargo-Check Station": true,
-          "Starfall Promenade Performance Steps": true,
-          "Star-Glass Workshop": true,
-          "Festival Vendor Court": true,
-          "Corsair Housefront": true,
-          "The Unhurried Table": true
-        }
+        "entryAreaId": "Starfall Market",
+        "parentRegion": "The Academy Sprawl"
       },
       "Order": {
         "order": 93
+      },
+      "Transform": {
+        "position": {
+          "x": -188,
+          "y": 140
+        }
+      },
+      "Name": {
+        "name": "Bellovari Market District"
+      },
+      "Description": {
+        "text": "House Bellovari's district of markets, galleries, pubs, workshops and festival courts, the liveliest non-Castro place in Solvraxis and the city's public warmth made concrete. Star-glass ornaments, Mirrorwater shards, music on the performance steps, Liora Bellovari's pub and a restaurant that refuses to hurry dinner. The district is built of the same white stone and dark star-glass as the rest of the city and is simply busier with it: stalls under light canopies, a balcony running above the market floor, a workshop where heat and careful hands turn star-glass into ornaments, a vendor court laid out with anchor points for festival ribbons. Trade here is selective and unshouted, which visitors from trade cities find strange and then restful. Goods are checked before they reach the stalls, and the weapon-free law arrives at that check as ordinary procedure rather than as security. Errands and rumour move together, so a purchase takes longer than it needs to. Evenings run on music, exhibitions, shared tables and stories everybody has already heard. Polished, social, and not stiff about it: the district is the argument that peace has to be lived rather than stored.\n\nWork on offer here: Solvraxis — Who Left Whom (ask Viaro Bellovari); Trade — Star-Glass for the Hundred-House Market (ask Darian Bellovari)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Bellovari runs the markets and cultural commerce, which means it also runs the city's rumor traffic. A purchase at Starfall Market takes twice as long as it should because of who you meet, and that delay is the mechanism rather than a side effect. Two pressure points sit in the district. Darian Bellovari's Cargo-Check Station is where the weapon-free law meets imported goods as routine procedure, and a shipment problem here becomes a social embarrassment long before it becomes a civic matter; anyone trying to exploit the law would first have to get past a man who knows every courier by name. And the Corsair Housefront is the careful outsider presence Solvraxis permits, selling travel goods under city rules, deferring to local law, with no named Corsair staff and no claim to being an enclave. Visitor friction is the recurring hook. Elsewhere the district leaves its coincidences unexplained: the Performance Steps share a name with the hub's Starfall Promenade, and the Gallery Salon shares its motif with Mirrorwater Commons in the wards. Canon connects neither pair."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/50d50d3e-9d35-4e16-9de8-6dd20eafa0d5.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

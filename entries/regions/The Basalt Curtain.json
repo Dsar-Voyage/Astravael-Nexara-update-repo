@@ -3,33 +3,43 @@
     "id": "The Basalt Curtain",
     "components": {
       "Region": {
-        "x": 13,
-        "y": -12,
-        "name": "The Basalt Curtain",
-        "basicInfo": "[Transit · Moderate] Basalt-black wall runs cross this ground in long straight lengths, reinforced at the joints with copper-bronze plating weathered to a dull green-brown. Between them stand squat structures with heavy roofs and few openings. Grilles in the paving carry warm air up from the tunnels beneath, and the stone above them stays dry. The paving is cut block laid tight, and the grille lines are the only break in it. Air standing over the grilles shimmers and lifts grit out of the joints. Walking here means passing from one wall length to the next through gated openings, and the flat roofs are built to take a landing. Part of Ignivex.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a7c45eaf-f10e-493e-858c-5c361f429c54.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 4,
-          "max": 54
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing on The Basalt Curtain is a destination; travel here arrives at the nearest named site of Ignivex. Ash settles on everything level by evening.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 13,
+          "y": -12
+        }
       },
       "Order": {
         "order": 188
+      },
+      "Name": {
+        "name": "The Basalt Curtain"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Basalt-black wall runs cross this ground in long straight lengths, reinforced at the joints with copper-bronze plating weathered to a dull green-brown. Between them stand squat structures with heavy roofs and few openings. Grilles in the paving carry warm air up from the tunnels beneath, and the stone above them stays dry. The paving is cut block laid tight, and the grille lines are the only break in it. Air standing over the grilles shimmers and lifts grit out of the joints. Walking here means passing from one wall length to the next through gated openings, and the flat roofs are built to take a landing. Part of Ignivex."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing on The Basalt Curtain is a destination; travel here arrives at the nearest named site of Ignivex. Ash settles on everything level by evening."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a7c45eaf-f10e-493e-858c-5c361f429c54.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 54
       }
     }
   }

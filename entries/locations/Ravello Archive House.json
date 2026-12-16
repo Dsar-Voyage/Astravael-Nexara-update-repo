@@ -3,41 +3,49 @@
     "id": "Ravello Archive House",
     "components": {
       "Location": {
-        "name": "Ravello Archive House",
-        "region": "The Archive Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Ravello's archive holds public records, lineage research, record integrity, and the city's cultural memory, all kept openly rather than hoarded. The archive has a bright atrium, reading steps used for public history lessons, a genealogy hall, and a cafe where a fair share of the day's real conversations happen. Built of white stone and high light, the archive puts its public spaces first and its working areas behind them, so a visitor arriving without an appointment can get a long way inside before anyone asks what they want. Request desks take record inquiries all day, comparison benches check documents against alteration, and people wanting to find out who they came from read lineage registers at the lecterns. Outside the reading rooms, school groups sit on the steps to learn history in the open, a practice the House treats as its entire argument rather than mere outreach. The staff remain precise, unhurried, and hard to rush. Whatever is refused is turned down courteously and without explanation, and sealed vaults sit beneath the public floors without appearing in any catalog. Still, precise, and more socially powerful than it looks, the archive holds the memory of a city that exports verification and trust—and everyone knows it.\n\nWork on offer here: Solvraxis — The Misfiled Box; Study — The Agreement Nobody Can Find (ask Nessa Ravello).",
-        "hiddenInfo": "House Ravello's position is that peace depends on accurate memory, which makes an archive a civic power rather than a storeroom. That power is contested quietly. Families ask to have lines removed, altered records turn up, and Maereth Ravello answers every question with a document and every document with a caution, while Eloria argues permanently that access, rather than preservation, is what memory is for. Below the public floors, the Sealed Record Vaults hold old house agreements that nobody will itemize. The questions of what was altered, who sealed it, and who may open it all go unanswered. Meanwhile, Nessa Ravello keeps finding material the catalog says does not exist, and Maereth keeps declining to notice how often the difficult requests land on her desk. Veylan's restoration shelf still holds items whose owners never came back. While House Ravello handles record integrity and alteration, House Veyth handles notarial work, seals, and appraisal from its small premises in the hub. No hierarchy is established between the two Houses in either direction, and neither answers to the other.",
-        "x": -98,
-        "y": -181,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8bed0dd-2b87-4bf7-9506-5038946e3a4f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Public Archive Atrium": true,
-          "Chief Archive Steward Chamber": true,
-          "Lineage Records Alcove": true,
-          "Record Integrity Station": true,
-          "Public History Lesson Steps": true,
-          "Archive Cafe": true,
-          "Sealed Record Vaults": true,
-          "Genealogy Display Hall": true
-        }
+        "entryAreaId": "Public Archive Atrium",
+        "parentRegion": "The Archive Quarter"
       },
       "Order": {
         "order": 92
+      },
+      "Transform": {
+        "position": {
+          "x": -98,
+          "y": -181
+        }
+      },
+      "Name": {
+        "name": "Ravello Archive House"
+      },
+      "Description": {
+        "text": "House Ravello's archive holds public records, lineage research, record integrity, and the city's cultural memory, all kept openly rather than hoarded. The archive has a bright atrium, reading steps used for public history lessons, a genealogy hall, and a cafe where a fair share of the day's real conversations happen. Built of white stone and high light, the archive puts its public spaces first and its working areas behind them, so a visitor arriving without an appointment can get a long way inside before anyone asks what they want. Request desks take record inquiries all day, comparison benches check documents against alteration, and people wanting to find out who they came from read lineage registers at the lecterns. Outside the reading rooms, school groups sit on the steps to learn history in the open, a practice the House treats as its entire argument rather than mere outreach. The staff remain precise, unhurried, and hard to rush. Whatever is refused is turned down courteously and without explanation, and sealed vaults sit beneath the public floors without appearing in any catalog. Still, precise, and more socially powerful than it looks, the archive holds the memory of a city that exports verification and trust—and everyone knows it.\n\nWork on offer here: Solvraxis — The Misfiled Box; Study — The Agreement Nobody Can Find (ask Nessa Ravello)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "House Ravello's position is that peace depends on accurate memory, which makes an archive a civic power rather than a storeroom. That power is contested quietly. Families ask to have lines removed, altered records turn up, and Maereth Ravello answers every question with a document and every document with a caution, while Eloria argues permanently that access, rather than preservation, is what memory is for. Below the public floors, the Sealed Record Vaults hold old house agreements that nobody will itemize. The questions of what was altered, who sealed it, and who may open it all go unanswered. Meanwhile, Nessa Ravello keeps finding material the catalog says does not exist, and Maereth keeps declining to notice how often the difficult requests land on her desk. Veylan's restoration shelf still holds items whose owners never came back. While House Ravello handles record integrity and alteration, House Veyth handles notarial work, seals, and appraisal from its small premises in the hub. No hierarchy is established between the two Houses in either direction, and neither answers to the other."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8bed0dd-2b87-4bf7-9506-5038946e3a4f.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

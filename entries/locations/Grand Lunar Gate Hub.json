@@ -3,58 +3,49 @@
     "id": "Grand Lunar Gate Hub",
     "components": {
       "Location": {
-        "name": "Grand Lunar Gate Hub",
-        "region": "The Grand Approach",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "As the largest shared public passenger interchange in the Nexaran capitol, the Grand Lunar Gate Hub connects Relstaris to every major approved planetary destination through dedicated city gate platforms. Arrivals, departures, student intake, delegation movement, and citywide transfers all pass through its concourses, which never fully close. The facility is vast, precise, overwhelming, and in constant motion. Built of pale stone and star-glass over an older star-metal frame, the complex still keeps Dravon-era security corridors running behind its operations floors and shows later restoration wherever a ceiling meets a wall. The whole structure is threaded with reused conduit that feeds guidance light in the distinctive blue the Hub has used for generations. The gates themselves are Contair-built and remain technically distinct from everything around them, drawing on civic power and support infrastructure without belonging to it. Corelight carries through the high glazing and marks the working periods for the staff more reliably than any rota, dropping through the maintenance window when calibration runs. The Hub moves people, whereas the adjacent Waypoint moves goods. Baggage handling, orientation services, and food all cost money here, and the queues stretch longest where the cheapest options are sold.",
-        "hiddenInfo": "The Hub moves people while the Waypoint moves goods, and both operations take care to keep that boundary clear. Routes through the facility are political as much as technical: the Quilrath platform operates under capitol restriction with enhanced review and traveler protections, and running it grants Dravon no access to unrelated Contair technology or support. Restricted Movement Control is currently managing a closure that has not been publicly explained, leaving the Platform Dispute Desk to absorb the resulting anger. The Dustfall route has degraded again as well—component shortages on the far side cause delayed arrivals, which is how the capital first learns that Dustfall is short of something. Meanwhile, a traveler flagged at Security Review is being held on grounds that the Records Office cannot fully document, and Dravon travelers are meeting a mix of justified scrutiny and plain discrimination at the same desks. In the Academy Arrival Hall, a student listed as arriving never reached the housing directions desk, and the Contair Maintenance Annex has an open calibration fault on a platform that is still scheduled to operate.",
-        "x": -30,
-        "y": 123,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb748c54-fcf4-4b4e-ad94-2194bff19292.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Solvraxis Gate": true,
-          "Korrvane Gate": true,
-          "Quilrath Gate": true,
-          "Vexorath Gate": true,
-          "Helvyra Gate": true,
-          "Ignivex Gate": true,
-          "Dustfall Gate": true,
-          "Regional Transfer Gates": true,
-          "Main Arrival Concourse": true,
-          "Grand Departure Hall": true,
-          "Diplomatic Transit Court": true,
-          "Academy Arrival Hall": true,
-          "Visitor Orientation Center": true,
-          "Family Reception Court": true,
-          "Lost Property Hall": true,
-          "Emergency Medical Station": true,
-          "City Transit Exchange": true,
-          "Public Waiting Gardens": true,
-          "Restricted Movement Control": true,
-          "Contair Maintenance Annex": true,
-          "Security Review Court": true,
-          "Emergency Isolation Platforms": true,
-          "Worker Shift Hall": true,
-          "Gate Records Office": true,
-          "Platform Dispute Desk": true
-        }
+        "entryAreaId": "Solvraxis Gate",
+        "parentRegion": "The Grand Approach"
       },
       "Order": {
         "order": 68
+      },
+      "Transform": {
+        "position": {
+          "x": -30,
+          "y": 123
+        }
+      },
+      "Name": {
+        "name": "Grand Lunar Gate Hub"
+      },
+      "Description": {
+        "text": "As the largest shared public passenger interchange in the Nexaran capitol, the Grand Lunar Gate Hub connects Relstaris to every major approved planetary destination through dedicated city gate platforms. Arrivals, departures, student intake, delegation movement, and citywide transfers all pass through its concourses, which never fully close. The facility is vast, precise, overwhelming, and in constant motion. Built of pale stone and star-glass over an older star-metal frame, the complex still keeps Dravon-era security corridors running behind its operations floors and shows later restoration wherever a ceiling meets a wall. The whole structure is threaded with reused conduit that feeds guidance light in the distinctive blue the Hub has used for generations. The gates themselves are Contair-built and remain technically distinct from everything around them, drawing on civic power and support infrastructure without belonging to it. Corelight carries through the high glazing and marks the working periods for the staff more reliably than any rota, dropping through the maintenance window when calibration runs. The Hub moves people, whereas the adjacent Waypoint moves goods. Baggage handling, orientation services, and food all cost money here, and the queues stretch longest where the cheapest options are sold."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Hub moves people while the Waypoint moves goods, and both operations take care to keep that boundary clear. Routes through the facility are political as much as technical: the Quilrath platform operates under capitol restriction with enhanced review and traveler protections, and running it grants Dravon no access to unrelated Contair technology or support. Restricted Movement Control is currently managing a closure that has not been publicly explained, leaving the Platform Dispute Desk to absorb the resulting anger. The Dustfall route has degraded again as well—component shortages on the far side cause delayed arrivals, which is how the capital first learns that Dustfall is short of something. Meanwhile, a traveler flagged at Security Review is being held on grounds that the Records Office cannot fully document, and Dravon travelers are meeting a mix of justified scrutiny and plain discrimination at the same desks. In the Academy Arrival Hall, a student listed as arriving never reached the housing directions desk, and the Contair Maintenance Annex has an open calibration fault on a platform that is still scheduled to operate."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb748c54-fcf4-4b4e-ad94-2194bff19292.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

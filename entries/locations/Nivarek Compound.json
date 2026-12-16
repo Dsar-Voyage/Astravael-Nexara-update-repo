@@ -3,39 +3,49 @@
     "id": "Nivarek Compound",
     "components": {
       "Location": {
-        "name": "Nivarek Compound",
-        "region": "Gateward Compound",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Nivarek makes conquest permanent by recording it, and its compound is the legal-memory engine of Dravon rule: black archive towers, red data columns, glass-floor record chambers, and sound-dampened corridors. Narrow and windowless above their lower floors, the towers enclose ranks of data columns that reach from floor to ceiling. The columns shed a red working light that stays steady no matter what the hour. Loyalty standing, family classification, and citizenship status are all decided here. What enters the compound as a person's difficult year leaves as a classification, a grade, and a file reference. Clerks move along exact routes and nobody raises a voice. Hearings run to a strict timetable in purpose-built chambers, testimony is taken in sealed rooms, and gold-lined legal panels mark the doorways where a decision becomes binding. Summoned citizens wait in corridors furnished only with benches along one wall and are called by reference rather than by name. Throughout the compound, the air is kept cool and dry for the sake of the records rather than the people. Nothing in the building hurries, and the effect of that pace on anyone waiting is well understood by the staff who designed the waiting.",
-        "hiddenInfo": "Nivarek is terrifying because it is precise. People are broken through procedure rather than violence: a loyalty audit can reduce a family's standing, a sealed testimony session can draw out a confession without anyone striking a blow, and the Conquered-Family Registry Wing quietly assigns inherited suspicion marks to children who have done nothing. Red Ledger Prime holds the files that actually matter — elite family records, erased identities, military assignments, and hidden political risk — and records are disappearing out of it. The Erased are the same mystery seen from the other end: they are the people Dravon now claims never existed. The Unbroken Accord's Archive believes it has a friend somewhere inside this record system, though it does not know who that friend is. Myrra Nivarek quietly helps people in the intake queues and has never been confirmed as anything more. Meanwhile, The Correction Archive stores altered records and revised histories before release, making it the one room in Quilrath where the official past and the real one are held side by side.",
-        "x": 0,
-        "y": 40,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1e050228-079d-4dfa-8995-ab15bdd81c97.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Nivarek Record Court": true,
-          "Red Ledger Prime": true,
-          "Loyalty Audit Courts": true,
-          "Conquered-Family Registry Wing": true,
-          "Sealed Testimony Rooms": true,
-          "The Correction Archive": true
-        }
+        "entryAreaId": "Nivarek Record Court",
+        "parentRegion": "Gateward Compound"
       },
       "Order": {
         "order": 41
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 40
+        }
+      },
+      "Name": {
+        "name": "Nivarek Compound"
+      },
+      "Description": {
+        "text": "House Nivarek makes conquest permanent by recording it, and its compound is the legal-memory engine of Dravon rule: black archive towers, red data columns, glass-floor record chambers, and sound-dampened corridors. Narrow and windowless above their lower floors, the towers enclose ranks of data columns that reach from floor to ceiling. The columns shed a red working light that stays steady no matter what the hour. Loyalty standing, family classification, and citizenship status are all decided here. What enters the compound as a person's difficult year leaves as a classification, a grade, and a file reference. Clerks move along exact routes and nobody raises a voice. Hearings run to a strict timetable in purpose-built chambers, testimony is taken in sealed rooms, and gold-lined legal panels mark the doorways where a decision becomes binding. Summoned citizens wait in corridors furnished only with benches along one wall and are called by reference rather than by name. Throughout the compound, the air is kept cool and dry for the sake of the records rather than the people. Nothing in the building hurries, and the effect of that pace on anyone waiting is well understood by the staff who designed the waiting."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Nivarek is terrifying because it is precise. People are broken through procedure rather than violence: a loyalty audit can reduce a family's standing, a sealed testimony session can draw out a confession without anyone striking a blow, and the Conquered-Family Registry Wing quietly assigns inherited suspicion marks to children who have done nothing. Red Ledger Prime holds the files that actually matter — elite family records, erased identities, military assignments, and hidden political risk — and records are disappearing out of it. The Erased are the same mystery seen from the other end: they are the people Dravon now claims never existed. The Unbroken Accord's Archive believes it has a friend somewhere inside this record system, though it does not know who that friend is. Myrra Nivarek quietly helps people in the intake queues and has never been confirmed as anything more. Meanwhile, The Correction Archive stores altered records and revised histories before release, making it the one room in Quilrath where the official past and the real one are held side by side."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1e050228-079d-4dfa-8995-ab15bdd81c97.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

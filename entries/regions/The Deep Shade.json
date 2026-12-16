@@ -3,33 +3,43 @@
     "id": "The Deep Shade",
     "components": {
       "Region": {
-        "x": 8,
-        "y": -9,
-        "name": "The Deep Shade",
-        "basicInfo": "[Transit · Low] Deep shade holds this ground even at midday, the canopy layered and the undergrowth beneath it sparse for want of light. Little has been cleared and less has been surfaced, so the ways through are foot tracks that follow the easiest gradients. The glowing growth is at its most visible where the dark is deepest, in sheets across rock and root. The House Precincts lies south and Relstaris — Corelight Crown west, both close enough that the tracks carry steady foot traffic. The foot tracks are narrow and worn to bare earth, and they follow the lie of the ground rather than any line laid out for them. Part of Relstaris.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b6800e76-aa81-4213-a0bc-d33e6e5fa043.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 3,
-          "max": 27
-        },
-        "factions": [],
-        "hiddenInfo": "The Deep Shade is Relstaris ground by every rule that matters and by no landmark anyone would name. Corelight reaches it thinly and the city's rules reach it fully.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 8,
+          "y": -9
+        }
       },
       "Order": {
         "order": 128
+      },
+      "Name": {
+        "name": "The Deep Shade"
+      },
+      "Description": {
+        "text": "[Transit · Low] Deep shade holds this ground even at midday, the canopy layered and the undergrowth beneath it sparse for want of light. Little has been cleared and less has been surfaced, so the ways through are foot tracks that follow the easiest gradients. The glowing growth is at its most visible where the dark is deepest, in sheets across rock and root. The House Precincts lies south and Relstaris — Corelight Crown west, both close enough that the tracks carry steady foot traffic. The foot tracks are narrow and worn to bare earth, and they follow the lie of the ground rather than any line laid out for them. Part of Relstaris."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Deep Shade is Relstaris ground by every rule that matters and by no landmark anyone would name. Corelight reaches it thinly and the city's rules reach it fully."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b6800e76-aa81-4213-a0bc-d33e6e5fa043.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 27
       }
     }
   }

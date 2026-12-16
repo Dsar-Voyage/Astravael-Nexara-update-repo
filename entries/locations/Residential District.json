@@ -3,43 +3,49 @@
     "id": "Residential District",
     "components": {
       "Location": {
-        "name": "Residential District",
-        "region": "The Residential Tier",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Residential District is clear proof that Vexorath is a community and not a facility: modular family housing, shared meals, gardens, and neighbors who recognize one another by face or family. The building language is the city's own—white structural frames, charcoal recesses, and cobalt guidance lines—but softened here by quiet residential gardens, restrained internal light, and the sort of curved functional surfaces people put their hands on every day without noticing. Doors open before anyone touches them, public furniture adjusts to the user, and structural components repair themselves during normal business, generally in the middle of the afternoon and generally without comment from anyone walking past. Most residents do not know one another personally and still know one another on sight, which is the specific texture of a city that is deliberately small. Not everyone here is an engineer, and the district makes a point of it: educators, caregivers, cooks, artists, historians, mediators, and gardeners live in the same rows as technicians and system testers. The tone is quiet, comfortable, and personal beneath all the precision. The most common complaint on the walk is not surveillance or noise, but that some ordinary manual task still cannot be automated, and that somebody ought to do something about it.\n\nWork on offer here: Vexorath — The Other Architecture (ask Seris Contair).",
-        "hiddenInfo": "Seris Contair lives here rather than inside her mother's Workshop, and the choice is a statement of independence and a practical boundary — not estrangement, and not political conflict. She is an independent inventor, the creator of Lumina Minor, and the strongest internal source of change in Vexorath; her childhood friendship with Nina Castro of Solvraxis and Zephyra Genesis of Korrvane stays personal rather than an alliance between Houses. Where she works, how often, and what her day-to-day relationship with Rezulith looks like are all unestablished. The district's other running tension is the city's worst habit: Vexorath must never become a place where every resident is an engineer, and the Non-Engineer Community Hall is where the educators, cooks, artists, historians, caregivers, and mediators organize against exactly that. Among the drones there is a quieter question — residents know which units follow instructions too literally, and a nickname is not personhood.",
-        "x": 105,
-        "y": -100,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6a45c40a-3f8c-43a4-8f8c-4068f6debca2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Seris's Residence": true,
-          "Modular Family Rows": true,
-          "Shared Meal Court": true,
-          "Residential Fabrication Nooks": true,
-          "Quiet Garden Loop": true,
-          "Civilian Drone Service Hub": true,
-          "Youth Learning Rooms": true,
-          "Non-Engineer Community Hall": true,
-          "Private Repair Alcoves": true,
-          "Player Home — Vexorath": true
-        }
+        "entryAreaId": "Seris's Residence",
+        "parentRegion": "The Residential Tier"
       },
       "Order": {
         "order": 99
+      },
+      "Transform": {
+        "position": {
+          "x": 105,
+          "y": -100
+        }
+      },
+      "Name": {
+        "name": "Residential District"
+      },
+      "Description": {
+        "text": "The Residential District is clear proof that Vexorath is a community and not a facility: modular family housing, shared meals, gardens, and neighbors who recognize one another by face or family. The building language is the city's own—white structural frames, charcoal recesses, and cobalt guidance lines—but softened here by quiet residential gardens, restrained internal light, and the sort of curved functional surfaces people put their hands on every day without noticing. Doors open before anyone touches them, public furniture adjusts to the user, and structural components repair themselves during normal business, generally in the middle of the afternoon and generally without comment from anyone walking past. Most residents do not know one another personally and still know one another on sight, which is the specific texture of a city that is deliberately small. Not everyone here is an engineer, and the district makes a point of it: educators, caregivers, cooks, artists, historians, mediators, and gardeners live in the same rows as technicians and system testers. The tone is quiet, comfortable, and personal beneath all the precision. The most common complaint on the walk is not surveillance or noise, but that some ordinary manual task still cannot be automated, and that somebody ought to do something about it.\n\nWork on offer here: Vexorath — The Other Architecture (ask Seris Contair)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Seris Contair lives here rather than inside her mother's Workshop, and the choice is a statement of independence and a practical boundary — not estrangement, and not political conflict. She is an independent inventor, the creator of Lumina Minor, and the strongest internal source of change in Vexorath; her childhood friendship with Nina Castro of Solvraxis and Zephyra Genesis of Korrvane stays personal rather than an alliance between Houses. Where she works, how often, and what her day-to-day relationship with Rezulith looks like are all unestablished. The district's other running tension is the city's worst habit: Vexorath must never become a place where every resident is an engineer, and the Non-Engineer Community Hall is where the educators, cooks, artists, historians, caregivers, and mediators organize against exactly that. Among the drones there is a quieter question — residents know which units follow instructions too literally, and a nickname is not personhood."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6a45c40a-3f8c-43a4-8f8c-4068f6debca2.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

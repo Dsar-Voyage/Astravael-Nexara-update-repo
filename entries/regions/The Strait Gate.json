@@ -3,33 +3,43 @@
     "id": "The Strait Gate",
     "components": {
       "Region": {
-        "x": 10,
-        "y": -3,
-        "name": "The Strait Gate",
-        "basicInfo": "[Transit · Moderate] Bright blue water runs edge to edge, lifting in long swells that the light rakes into moving silver. This is the northern opening of the channel, where the enclosed brightness gives way to the heavier tone of the Open Ocean, and a grey shoulder of the Silver Peaks stands off to the east. Fliers keep that rock as their one fixed mark, since the surface below offers nothing at all to steer by. The swell arriving from the open side sets against the run of the channel and leaves the surface confused, crests standing rather than travelling.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2d310d9d-66b7-43b9-a3e3-ee946c75e480.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The Strait Gate is transit air over deep water, crossed rather than visited. Nothing here needs story evidence except the weather.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 10,
+          "y": -3
+        }
       },
       "Order": {
         "order": 320
+      },
+      "Name": {
+        "name": "The Strait Gate"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Bright blue water runs edge to edge, lifting in long swells that the light rakes into moving silver. This is the northern opening of the channel, where the enclosed brightness gives way to the heavier tone of the Open Ocean, and a grey shoulder of the Silver Peaks stands off to the east. Fliers keep that rock as their one fixed mark, since the surface below offers nothing at all to steer by. The swell arriving from the open side sets against the run of the channel and leaves the surface confused, crests standing rather than travelling."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Strait Gate is transit air over deep water, crossed rather than visited. Nothing here needs story evidence except the weather."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2d310d9d-66b7-43b9-a3e3-ee946c75e480.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

@@ -3,45 +3,49 @@
     "id": "The Living Archive",
     "components": {
       "Location": {
-        "name": "The Living Archive",
-        "region": "Forum Heights",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Living Archive preserves the political, administrative, architectural, and custodial history of the capital, from recognized Core holders to the governments that left nothing but foundations. It does not duplicate the Ravello Archive House in Solvraxis, which protects cultural memory; this institution holds the record of how Relstaris was governed and by whom. Scholars, representatives, property claimants, and ordinary families researching their own histories work its floors side by side. The building is its own best exhibit, a heavy older shell that has been extended, subdivided, and restored so often that a single corridor can run from defensive stonework through a trade-era gallery into plain modern reading rooms. Star-metal ribs stand exposed where later facing was cut back for cabling, old conduit channels carry the current lighting, and the wings differ in color because each was finished in its own period and never brought into line. Corelight reaches the public floors through upper glass and moves with city routing, so the reading rooms brighten as the work period opens and dim through the maintenance window, which is when the staff begin asking people to finish. Consultation is free, but certified copies, expedited retrieval, and accredited access all carry fees, and those fees decide a great many claims long before any archivist reads the file.",
-        "hiddenInfo": "The Archive is a weapon that everyone pretends is a library. Dravon and Genesis researchers maintain contradictory, professionally argued accounts of the same transitions, and the Contested History Court hears those disputes on an open schedule that both houses treat as a political fixture. Work in the Sol Custodian Archive keeps producing evidence that the ancient Sol holder mattered more than public education suggests, which unsettles several later legitimacy claims. The Property Claim Vault is the quietly explosive holding: housefront and inheritance claims running across multiple governments regularly show that a currently occupied property was acquired through a disputed concession, and a single retrieval can unmake a minor house's standing or make one. Restricted Civic Records exist because Relstaris reclassifies rather than destroys, so material concerning sabotage, mass harm and unresolved challenge legitimacy is still here, held behind authority levels that are themselves contested in the Republic.",
-        "x": 78,
-        "y": -73,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2431ece3-c5c3-49d4-a762-f8aec79dc863.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Core Holder Record Hall": true,
-          "Ancient Government Gallery": true,
-          "Sol Custodian Archive": true,
-          "Genesis Era Vault": true,
-          "Dravon Administration Wing": true,
-          "Corsair Expansion Records": true,
-          "Castro Transition Chamber": true,
-          "Contested History Court": true,
-          "Public Research Floor": true,
-          "Oral History Court": true,
-          "Property Claim Vault": true,
-          "Restricted Civic Records": true
-        }
+        "entryAreaId": "Core Holder Record Hall",
+        "parentRegion": "Forum Heights"
       },
       "Order": {
         "order": 52
+      },
+      "Transform": {
+        "position": {
+          "x": 78,
+          "y": -73
+        }
+      },
+      "Name": {
+        "name": "The Living Archive"
+      },
+      "Description": {
+        "text": "The Living Archive preserves the political, administrative, architectural, and custodial history of the capital, from recognized Core holders to the governments that left nothing but foundations. It does not duplicate the Ravello Archive House in Solvraxis, which protects cultural memory; this institution holds the record of how Relstaris was governed and by whom. Scholars, representatives, property claimants, and ordinary families researching their own histories work its floors side by side. The building is its own best exhibit, a heavy older shell that has been extended, subdivided, and restored so often that a single corridor can run from defensive stonework through a trade-era gallery into plain modern reading rooms. Star-metal ribs stand exposed where later facing was cut back for cabling, old conduit channels carry the current lighting, and the wings differ in color because each was finished in its own period and never brought into line. Corelight reaches the public floors through upper glass and moves with city routing, so the reading rooms brighten as the work period opens and dim through the maintenance window, which is when the staff begin asking people to finish. Consultation is free, but certified copies, expedited retrieval, and accredited access all carry fees, and those fees decide a great many claims long before any archivist reads the file."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Archive is a weapon that everyone pretends is a library. Dravon and Genesis researchers maintain contradictory, professionally argued accounts of the same transitions, and the Contested History Court hears those disputes on an open schedule that both houses treat as a political fixture. Work in the Sol Custodian Archive keeps producing evidence that the ancient Sol holder mattered more than public education suggests, which unsettles several later legitimacy claims. The Property Claim Vault is the quietly explosive holding: housefront and inheritance claims running across multiple governments regularly show that a currently occupied property was acquired through a disputed concession, and a single retrieval can unmake a minor house's standing or make one. Restricted Civic Records exist because Relstaris reclassifies rather than destroys, so material concerning sabotage, mass harm and unresolved challenge legitimacy is still here, held behind authority levels that are themselves contested in the Republic."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2431ece3-c5c3-49d4-a762-f8aec79dc863.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

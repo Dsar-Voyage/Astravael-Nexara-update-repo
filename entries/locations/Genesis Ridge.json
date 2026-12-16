@@ -3,38 +3,49 @@
     "id": "Genesis Ridge",
     "components": {
       "Location": {
-        "name": "Genesis Ridge",
-        "region": "Genesis Cliffs",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Genesis Ridge is the mountainside above the compound, wind-exposed and severe, where House Genesis finds the altitude and privacy the city below cannot offer. Training routes worn across generations climb toward a summit sparring platform, and stone markers record old fights and family moments along the way. The city is visible from almost everywhere here, and the quiet is the point. Access runs through the restricted approach airspace, so the ridge holds nobody who was not invited or escorted, and the absence of an audience changes what happens on it. There is almost no built structure: bare rock, cut steps where the routes needed them, anchor points hammered into stone by people who are no longer alive to explain them, and a few stabilized sections where damage was repaired without being hidden. The wind is constant and shifts without pattern at the switchbacks, which is half of the training value and all of the risk. Matches here are private and serious, conversations here are the ones nobody wants overheard, and the old history the house carries is easier to speak about at this altitude than in any hall below it. The noise of Korrvane arrives thin, late and far away, and the ridge gives that noise back nothing at all.",
-        "hiddenInfo": "The ridge is restricted training and memory ground, reached through Genesis Approach Airspace where visitors need permission or escort. What happens here is deliberately unwitnessed in a city built on witnessing. Ark and Tacitus hold conversations on these paths that neither would have inside the compound. Sorvina uses the summit and the scar path to carry grief through training rather than around it, and her matches up here are private and serious in a way Arena bouts never are. Orvanus knows what most of the old training markers mean and decides case by case whether to explain them; several record injuries and losses the family has never made public. The Dravon Scar Path is the sharpest edge: its repairs deliberately preserve marks from the old conflict, giving the war memory a physical place to live so that the rest of Korrvane does not have to carry it. Anyone brought up here by a Genesis member has been trusted with something, and usually has not been told so directly.",
-        "x": 10,
-        "y": -143,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb04d4ca-0a94-4018-bb55-6fc777aa917c.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Ridge Paths": true,
-          "Summit Platform": true,
-          "Old Training Markers": true,
-          "Windscar Overlook": true,
-          "Dravon Scar Path": true
-        }
+        "entryAreaId": "Ridge Paths",
+        "parentRegion": "Genesis Cliffs"
       },
       "Order": {
         "order": 27
+      },
+      "Transform": {
+        "position": {
+          "x": 10,
+          "y": -143
+        }
+      },
+      "Name": {
+        "name": "Genesis Ridge"
+      },
+      "Description": {
+        "text": "Genesis Ridge is the mountainside above the compound, wind-exposed and severe, where House Genesis finds the altitude and privacy the city below cannot offer. Training routes worn across generations climb toward a summit sparring platform, and stone markers record old fights and family moments along the way. The city is visible from almost everywhere here, and the quiet is the point. Access runs through the restricted approach airspace, so the ridge holds nobody who was not invited or escorted, and the absence of an audience changes what happens on it. There is almost no built structure: bare rock, cut steps where the routes needed them, anchor points hammered into stone by people who are no longer alive to explain them, and a few stabilized sections where damage was repaired without being hidden. The wind is constant and shifts without pattern at the switchbacks, which is half of the training value and all of the risk. Matches here are private and serious, conversations here are the ones nobody wants overheard, and the old history the house carries is easier to speak about at this altitude than in any hall below it. The noise of Korrvane arrives thin, late and far away, and the ridge gives that noise back nothing at all."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The ridge is restricted training and memory ground, reached through Genesis Approach Airspace where visitors need permission or escort. What happens here is deliberately unwitnessed in a city built on witnessing. Ark and Tacitus hold conversations on these paths that neither would have inside the compound. Sorvina uses the summit and the scar path to carry grief through training rather than around it, and her matches up here are private and serious in a way Arena bouts never are. Orvanus knows what most of the old training markers mean and decides case by case whether to explain them; several record injuries and losses the family has never made public. The Dravon Scar Path is the sharpest edge: its repairs deliberately preserve marks from the old conflict, giving the war memory a physical place to live so that the rest of Korrvane does not have to carry it. Anyone brought up here by a Genesis member has been trusted with something, and usually has not been told so directly."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb04d4ca-0a94-4018-bb55-6fc777aa917c.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

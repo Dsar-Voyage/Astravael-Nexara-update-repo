@@ -3,40 +3,49 @@
     "id": "Bankside Care Hall",
     "components": {
       "Location": {
-        "name": "Bankside Care Hall",
-        "region": "Waypoint Sprawl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Helvyra's independent care institution stands on the First Terrace, wide, plain, and chronically busy, with intake doors sized for a crane-injured rigger on a powered stretcher. It stands deliberately close to the working levels, with an emergency lift running straight down to the Barge Quays, so a serious accident at the waterline arrives here before the news of it does. It takes crush injuries off the quays, blade wounds from both sword schools, and whatever travelers arrive carrying. There are no house colors anywhere in the building, and that is deliberate. The palette inside is neutral to the point of being a statement: pale composite, even working light, and plain signage rather than the bright route color-codes that label everything else in the city. It is not Corsair, not house-run, and not for sale, and its neutrality is treated as a civic asset by people who agree on very little else. Anyone who cannot pay is treated anyway. Dock crews, riggers, barge families, students from both banks, and travelers wait in the same court and behave, because the custom is older than any current grievance and the staff enforce it without raising their voices. It is never quiet, and it has never finished being busy.",
-        "hiddenInfo": "Meya Orlin serves as chief physician and has been logging a recurring injury pattern that matches no known blade style—a line of inquiry that puts her in discreet correspondence with Daxor Veltrax's forensic question on the other bank. Neither of them has spoken of the connection publicly. The hall's neutrality is fierce and actively defended: students from Rux's school and the Redcourt wait in the same court and behave, Bank Wardens deliver river casualties without jurisdictional argument, and the staff flatly refuse to confirm that a patient is there at all, whoever asks, including a house. That refusal is currently being tested. Because anyone who cannot pay is treated anyway, the hall sees the city's failures before any ledger does. The injuries that come through the doors during a bad season reveal which trades are being pushed. The Morvane family supplies the facility's botanicals, and the emergency lift drops straight down to the Barge Quays, so a serious quay accident reaches the hall before word of it does.",
-        "x": -82,
-        "y": 118,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7f32ebb0-bf31-4a49-9c02-32916a8a5146.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Intake Hall": true,
-          "Trauma Bays": true,
-          "Recovery Ward": true,
-          "Physician's Office": true,
-          "Dispensary": true,
-          "Quiet Room": true,
-          "Waiting Court": true
-        }
+        "entryAreaId": "Intake Hall",
+        "parentRegion": "Waypoint Sprawl"
       },
       "Order": {
         "order": 17
+      },
+      "Transform": {
+        "position": {
+          "x": -82,
+          "y": 118
+        }
+      },
+      "Name": {
+        "name": "Bankside Care Hall"
+      },
+      "Description": {
+        "text": "Helvyra's independent care institution stands on the First Terrace, wide, plain, and chronically busy, with intake doors sized for a crane-injured rigger on a powered stretcher. It stands deliberately close to the working levels, with an emergency lift running straight down to the Barge Quays, so a serious accident at the waterline arrives here before the news of it does. It takes crush injuries off the quays, blade wounds from both sword schools, and whatever travelers arrive carrying. There are no house colors anywhere in the building, and that is deliberate. The palette inside is neutral to the point of being a statement: pale composite, even working light, and plain signage rather than the bright route color-codes that label everything else in the city. It is not Corsair, not house-run, and not for sale, and its neutrality is treated as a civic asset by people who agree on very little else. Anyone who cannot pay is treated anyway. Dock crews, riggers, barge families, students from both banks, and travelers wait in the same court and behave, because the custom is older than any current grievance and the staff enforce it without raising their voices. It is never quiet, and it has never finished being busy."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Meya Orlin serves as chief physician and has been logging a recurring injury pattern that matches no known blade style—a line of inquiry that puts her in discreet correspondence with Daxor Veltrax's forensic question on the other bank. Neither of them has spoken of the connection publicly. The hall's neutrality is fierce and actively defended: students from Rux's school and the Redcourt wait in the same court and behave, Bank Wardens deliver river casualties without jurisdictional argument, and the staff flatly refuse to confirm that a patient is there at all, whoever asks, including a house. That refusal is currently being tested. Because anyone who cannot pay is treated anyway, the hall sees the city's failures before any ledger does. The injuries that come through the doors during a bad season reveal which trades are being pushed. The Morvane family supplies the facility's botanicals, and the emergency lift drops straight down to the Barge Quays, so a serious quay accident reaches the hall before word of it does."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7f32ebb0-bf31-4a49-9c02-32916a8a5146.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

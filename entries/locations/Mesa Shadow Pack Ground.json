@@ -3,37 +3,49 @@
     "id": "Mesa Shadow Pack Ground",
     "components": {
       "Location": {
-        "name": "Mesa Shadow Pack Ground",
-        "region": "Dark Mesa Country",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 15,
-        "y": -16,
-        "basicInfo": "A cluster of dark mesas rises from the desert south of Ignivex, where Dustrunner packs den in the shadow-side caves and hunt along the mesa edges at night. The mesas offer shade and shelter, as well as high vantage points for pack lookouts. Salvage crews and corridor travelers who camp in the mesa shadows without posting a watch rotation learn why frontier wisdom warns never to sleep in Dustrunner country without a fire burning.",
-        "hiddenInfo": "Three distinct Dustrunner packs share this mesa cluster in an uneasy territorial arrangement. The largest pack — twelve to fifteen runners strong — dens inside the deepest shadow cave and controls the water seep at the mesa base. A smaller pack has learned to trail Derelict Cargo Lifters through the mesa gaps, stripping whatever falls from them along the way. The third pack is a recent arrival, displaced from closer to Ignivex by Volen patrol sweeps, and is actively testing the other two packs.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f09536c-df1d-47af-9e09-ba879f12aec6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Mesa Gap Approach": true,
-          "Shadow-Side Den Caves": true,
-          "Mesa Top Lookout": true,
-          "Water Seep Basin": true
-        }
+        "entryAreaId": "Mesa Gap Approach",
+        "parentRegion": "Dark Mesa Country"
       },
       "Order": {
         "order": 145
+      },
+      "Transform": {
+        "position": {
+          "x": 15,
+          "y": -16
+        }
+      },
+      "Name": {
+        "name": "Mesa Shadow Pack Ground"
+      },
+      "Description": {
+        "text": "A cluster of dark mesas rises from the desert south of Ignivex, where Dustrunner packs den in the shadow-side caves and hunt along the mesa edges at night. The mesas offer shade and shelter, as well as high vantage points for pack lookouts. Salvage crews and corridor travelers who camp in the mesa shadows without posting a watch rotation learn why frontier wisdom warns never to sleep in Dustrunner country without a fire burning."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Three distinct Dustrunner packs share this mesa cluster in an uneasy territorial arrangement. The largest pack — twelve to fifteen runners strong — dens inside the deepest shadow cave and controls the water seep at the mesa base. A smaller pack has learned to trail Derelict Cargo Lifters through the mesa gaps, stripping whatever falls from them along the way. The third pack is a recent arrival, displaced from closer to Ignivex by Volen patrol sweeps, and is actively testing the other two packs."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f09536c-df1d-47af-9e09-ba879f12aec6.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

@@ -3,42 +3,49 @@
     "id": "Routefall Market",
     "components": {
       "Location": {
-        "name": "Routefall Market",
-        "region": "Waypoint Sprawl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The great open market where the routes fall into the city is a broad First Terrace of stall rows under tensioned canopies with food halls along the inner edge. Everything that arrives and is not bound onward is sold here, which makes the market the city's overflow valve as much as its shopfront: produce comes in from the Hauler Yards on the landward approach, river goods come up from the Barge Quays, and whatever the Grand Waypoint does not send onward is on a pitch by mid-morning. Contract callers work raised stones so their voices carry, and route-boards stand at every junction. Loud, crowded, and color-coded, it is where a stranger becomes a Helvyran. Color is the market's working language, with cargo markings, route flashes, and certification marks in bright standardized codes read at a glance against canopy shade and pale composite underfoot. Nobody owns the ground. Stall assignment and vendor peace are the market moderator's work, Common Scale certification governs goods, and Open Circle marks govern charms. Sharing a table with strangers is normal, the Smokeless custom makes a public argument a recognized dispute channel rather than a disturbance, and the noise climbs to its peak by mid-morning and does not really stop until the pitches come down.",
-        "hiddenInfo": "Bareth Kollo assigns every pitch on this terrace and knows every face on it, which is how he noticed that someone is paying rent on stalls that are never worked. The empty frames sit in good positions and nobody has claimed the goodwill, so the money is buying presence rather than trade. At the same time, forged Common Scale seals have started appearing on premium goods moving through the Certified Goods Aisle, and the aisle's whole value is that its marks cannot be wrong, so a single confirmed forgery would push every affected claim across the river to the Ledger District. Open Circle students work the Charm Piecework Edge for fees, and some of that work is being done without certification for reasons the students think are good. The Smokeless custom means a public argument here is a recognized dispute channel rather than a disturbance, so a great deal gets said in the open that would never be written down, and the market moderator hears most of it first.",
-        "x": 0,
-        "y": -105,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fb24a95-af7a-4abb-bb0c-68a449e8d038.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Stall Rows": true,
-          "Food Halls": true,
-          "The Calling Stones": true,
-          "Certified Goods Aisle": true,
-          "Charm Piecework Edge": true,
-          "Morvane Apothecary Stall": true,
-          "Moderator's Post": true,
-          "The Waiting Cup": true,
-          "Three Seats More": true
-        }
+        "entryAreaId": "Stall Rows",
+        "parentRegion": "Waypoint Sprawl"
       },
       "Order": {
         "order": 11
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": -105
+        }
+      },
+      "Name": {
+        "name": "Routefall Market"
+      },
+      "Description": {
+        "text": "The great open market where the routes fall into the city is a broad First Terrace of stall rows under tensioned canopies with food halls along the inner edge. Everything that arrives and is not bound onward is sold here, which makes the market the city's overflow valve as much as its shopfront: produce comes in from the Hauler Yards on the landward approach, river goods come up from the Barge Quays, and whatever the Grand Waypoint does not send onward is on a pitch by mid-morning. Contract callers work raised stones so their voices carry, and route-boards stand at every junction. Loud, crowded, and color-coded, it is where a stranger becomes a Helvyran. Color is the market's working language, with cargo markings, route flashes, and certification marks in bright standardized codes read at a glance against canopy shade and pale composite underfoot. Nobody owns the ground. Stall assignment and vendor peace are the market moderator's work, Common Scale certification governs goods, and Open Circle marks govern charms. Sharing a table with strangers is normal, the Smokeless custom makes a public argument a recognized dispute channel rather than a disturbance, and the noise climbs to its peak by mid-morning and does not really stop until the pitches come down."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Bareth Kollo assigns every pitch on this terrace and knows every face on it, which is how he noticed that someone is paying rent on stalls that are never worked. The empty frames sit in good positions and nobody has claimed the goodwill, so the money is buying presence rather than trade. At the same time, forged Common Scale seals have started appearing on premium goods moving through the Certified Goods Aisle, and the aisle's whole value is that its marks cannot be wrong, so a single confirmed forgery would push every affected claim across the river to the Ledger District. Open Circle students work the Charm Piecework Edge for fees, and some of that work is being done without certification for reasons the students think are good. The Smokeless custom means a public argument here is a recognized dispute channel rather than a disturbance, so a great deal gets said in the open that would never be written down, and the market moderator hears most of it first."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fb24a95-af7a-4abb-bb0c-68a449e8d038.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

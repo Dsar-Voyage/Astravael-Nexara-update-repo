@@ -3,48 +3,49 @@
     "id": "Grand Waypoint and Cargo Exchange",
     "components": {
       "Location": {
-        "name": "Grand Waypoint and Cargo Exchange",
-        "region": "Starfall Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The largest Corsair logistics site outside Helvyra's flagship network center handles cargo, delivery, commercial routing, emergency supply, and the disputes that follow all four. The Lunar Gates move travelers; this complex moves the capital's material life. It is fast, tightly organized, extremely loud, and socially chaotic at every hour of the shift cycle. The site is built for load rather than for looking at, with star-metal decks and ramp halls under a roof of ribbed panels, floors painted in route colors that are relaid as the handling arrangements change, and older conduit runs reused to carry deck lighting and the cold stores. Its bones are older than its function, and a Genesis foundation, a Dravon service corridor, and a Corsair-built gantry all carry traffic in the same building. Corelight enters through high slots and marks the shift pattern, the heaviest movement running before it reaches full daytime intensity and again on the evening change, with maintenance taken in the low window. Everything is charged: shipping, storage, priority, insurance, and the locker a small trader keeps stock in. What arrives here is visible in the Grand Market within days, and what fails to arrive is visible faster.",
-        "hiddenInfo": "Everything the city consumes is legible from these floors before it is visible anywhere else. Route conditions posted in the Commercial Route Gallery are already showing a supply line under strain, and cargo workers in the Commons have worked out what it means several days ahead of any representative. A consignment of emergency medical cargo has gone missing between manifest and pickup, and the Lost Parcel Department's file on it is thinner than it should be. Private house shipments have been misdelivered to the wrong compound twice this season, which is either incompetence or a very cheap way to read a rival's supplies. The Quiet Reroute Office is the site's real vulnerability: legitimate emergency rerouting authority, minimal oversight, and the single access smugglers most want. A legal route has become politically impossible to run, and the workaround being arranged is legal in only the narrowest sense. Xyren interests have again approached the site about modifying or removing the Grand Xyren Sign, and the request was refused in terms nobody bothered to soften.",
-        "x": -122,
-        "y": -110,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66de6ac1-f0b0-4cc9-8cb0-158c7ab331a9.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Grand Relstaris Waypoint": true,
-          "House Cargo Exchange": true,
-          "Courier Flight Deck": true,
-          "Diplomatic Shipment Hall": true,
-          "Independent Cargo Lockers": true,
-          "Emergency Supply Office": true,
-          "Premium Delivery Hall": true,
-          "Lost Parcel Department": true,
-          "Damaged Cargo Court": true,
-          "Commercial Route Gallery": true,
-          "Restricted Goods Review": true,
-          "Cargo Worker Commons": true,
-          "Grand Xyren Sign": true,
-          "Quiet Reroute Office": true,
-          "Public Pickup Hall": true
-        }
+        "entryAreaId": "Grand Relstaris Waypoint",
+        "parentRegion": "Starfall Quarter"
       },
       "Order": {
         "order": 71
+      },
+      "Transform": {
+        "position": {
+          "x": -122,
+          "y": -110
+        }
+      },
+      "Name": {
+        "name": "Grand Waypoint and Cargo Exchange"
+      },
+      "Description": {
+        "text": "The largest Corsair logistics site outside Helvyra's flagship network center handles cargo, delivery, commercial routing, emergency supply, and the disputes that follow all four. The Lunar Gates move travelers; this complex moves the capital's material life. It is fast, tightly organized, extremely loud, and socially chaotic at every hour of the shift cycle. The site is built for load rather than for looking at, with star-metal decks and ramp halls under a roof of ribbed panels, floors painted in route colors that are relaid as the handling arrangements change, and older conduit runs reused to carry deck lighting and the cold stores. Its bones are older than its function, and a Genesis foundation, a Dravon service corridor, and a Corsair-built gantry all carry traffic in the same building. Corelight enters through high slots and marks the shift pattern, the heaviest movement running before it reaches full daytime intensity and again on the evening change, with maintenance taken in the low window. Everything is charged: shipping, storage, priority, insurance, and the locker a small trader keeps stock in. What arrives here is visible in the Grand Market within days, and what fails to arrive is visible faster."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Everything the city consumes is legible from these floors before it is visible anywhere else. Route conditions posted in the Commercial Route Gallery are already showing a supply line under strain, and cargo workers in the Commons have worked out what it means several days ahead of any representative. A consignment of emergency medical cargo has gone missing between manifest and pickup, and the Lost Parcel Department's file on it is thinner than it should be. Private house shipments have been misdelivered to the wrong compound twice this season, which is either incompetence or a very cheap way to read a rival's supplies. The Quiet Reroute Office is the site's real vulnerability: legitimate emergency rerouting authority, minimal oversight, and the single access smugglers most want. A legal route has become politically impossible to run, and the workaround being arranged is legal in only the narrowest sense. Xyren interests have again approached the site about modifying or removing the Grand Xyren Sign, and the request was refused in terms nobody bothered to soften."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66de6ac1-f0b0-4cc9-8cb0-158c7ab331a9.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

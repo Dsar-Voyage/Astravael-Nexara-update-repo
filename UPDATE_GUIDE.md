@@ -1,5 +1,10 @@
 # Updating your save or remix
 
+> **Engine v39.9 (since 12.16).** A record is now split into shared components (`Name`, `Description`, `Place` ...)
+> beside its type component (`NPC`, `Area`, `TriggerDefinition` ...). Each entry file holds the whole entity: replace
+> the entity as a whole, never single components. The easiest way to update a save is still a new game or the
+> experimental Voyage Save Updater (<https://dsar-voyage.github.io/Voyage-save-updater/>).
+
 > **Engine v38 (since 2026-12-02).** Voyage now stores worlds and saves as *entities*: every record (NPC, location,
 > area, trigger, quest, event ...) is one entity `{"id", "components": {"<Type>": {...}}}`. Releases from 11.30 on are
 > written in that layout: each entry file is `{"<id>": <entity>}`, keyed the way the world keys it. What we know about

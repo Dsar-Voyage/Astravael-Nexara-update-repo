@@ -3,53 +3,49 @@
     "id": "Refit Row",
     "components": {
       "Location": {
-        "name": "Refit Row",
-        "region": "Refit Strip",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Refit Row is Dustfall's repair, salvage, and modification district, anchored by Halvora Orvantis's bench and Korrik Caelthorn's Bolt n Break. It runs as a working lane of open frontages, gantried yards, and roofed bays built from cargo modules, alien metal, old stone, and reinforced glass. Work lamps and cutting light illuminate the lane beneath hard desert daylight, while the dust is kept down by hosing that nobody can quite justify. Weapons work, armor refitting, drone repair, and salvage identification happen alongside the Iron Jackals' Vossan Yard compound and quieter specialist shops. The technology handled here is far from crude: the people who open, test, and rebuild advanced Contair and Starian hardware work around missing parts rather than missing knowledge. The real constraint is always compatibility, cost, and whatever the last shipment actually contained. Households come here for domestic systems as often as crews come for weapons, apprentices are taught their trade right on the shop floor, and families live above several of the active yards. Loud, inventive, and indispensable, the Row is also home to the settlement's least defensible interpretation of safety standards.\n\nWork on offer here: Dustfall — Patch It Before Dark; Trade — Parts That Can Take the Heat (ask Halvora Orvantis).",
-        "hiddenInfo": "The Row's deep technical knowledge is both its real asset and its real exposure. Halvora can identify Dravon integration hidden inside modified Contair gear, making her bench the exact place where a supply theft turns into a political problem. Behind the Dead Signal Bay, Sura Venn removes trackers and strips serial markers; she has recently pulled a device that reports to somebody other than Dravon, meaning that a second party has learned the same control architecture. Though she insists she was a technician rather than an enforcer, refugees point out that the systems she maintained still confined people. Meanwhile, Korrik may have bought a component matching the missing Corsair manifest without realizing it. The Iron Jackals may likewise be auctioning stolen parts in complete good faith, and Kaedra Vossan's protection of local families is as real as the debts it creates. Iven Torris's finds arrive here mislabeled often enough that Halvora audits everything he brings in. Refit Row refers domestic work to Pella Mox and sends customers to Hana and Velan Pelorr's business. Their home and workshop stand in Dustfall Residential Rows, and the Row itself contains no second Pelorr Stack.",
-        "x": -148,
-        "y": -32,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4264cdb-7258-48d4-910e-e21258732bc2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Halvora's Main Bench": true,
-          "Bolt n Break": true,
-          "Salvage Identification Stall": true,
-          "Drone Repair Cage": true,
-          "Armor Refit Platform": true,
-          "Contair Parts Lockers": true,
-          "Dravon Component Bin": true,
-          "Test-Fire Barrier": true,
-          "Mox Patchworks": true,
-          "The Dead Signal Bay": true,
-          "Vossan Yard": true,
-          "Main Salvage Floor": true,
-          "Jackal Auction Rail": true,
-          "Messa's Kitchen": true,
-          "Ralven's Ledger Room": true,
-          "Rooftop Lookout Walk": true,
-          "Orenik's Training Corner": true,
-          "Family Cargo Homes": true,
-          "Locked Component Cage": true,
-          "South Scrapwall Court": true
-        }
+        "entryAreaId": "Halvora's Main Bench",
+        "parentRegion": "Refit Strip"
       },
       "Order": {
         "order": 4
+      },
+      "Transform": {
+        "position": {
+          "x": -148,
+          "y": -32
+        }
+      },
+      "Name": {
+        "name": "Refit Row"
+      },
+      "Description": {
+        "text": "Refit Row is Dustfall's repair, salvage, and modification district, anchored by Halvora Orvantis's bench and Korrik Caelthorn's Bolt n Break. It runs as a working lane of open frontages, gantried yards, and roofed bays built from cargo modules, alien metal, old stone, and reinforced glass. Work lamps and cutting light illuminate the lane beneath hard desert daylight, while the dust is kept down by hosing that nobody can quite justify. Weapons work, armor refitting, drone repair, and salvage identification happen alongside the Iron Jackals' Vossan Yard compound and quieter specialist shops. The technology handled here is far from crude: the people who open, test, and rebuild advanced Contair and Starian hardware work around missing parts rather than missing knowledge. The real constraint is always compatibility, cost, and whatever the last shipment actually contained. Households come here for domestic systems as often as crews come for weapons, apprentices are taught their trade right on the shop floor, and families live above several of the active yards. Loud, inventive, and indispensable, the Row is also home to the settlement's least defensible interpretation of safety standards.\n\nWork on offer here: Dustfall — Patch It Before Dark; Trade — Parts That Can Take the Heat (ask Halvora Orvantis)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Row's deep technical knowledge is both its real asset and its real exposure. Halvora can identify Dravon integration hidden inside modified Contair gear, making her bench the exact place where a supply theft turns into a political problem. Behind the Dead Signal Bay, Sura Venn removes trackers and strips serial markers; she has recently pulled a device that reports to somebody other than Dravon, meaning that a second party has learned the same control architecture. Though she insists she was a technician rather than an enforcer, refugees point out that the systems she maintained still confined people. Meanwhile, Korrik may have bought a component matching the missing Corsair manifest without realizing it. The Iron Jackals may likewise be auctioning stolen parts in complete good faith, and Kaedra Vossan's protection of local families is as real as the debts it creates. Iven Torris's finds arrive here mislabeled often enough that Halvora audits everything he brings in. Refit Row refers domestic work to Pella Mox and sends customers to Hana and Velan Pelorr's business. Their home and workshop stand in Dustfall Residential Rows, and the Row itself contains no second Pelorr Stack."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4264cdb-7258-48d4-910e-e21258732bc2.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

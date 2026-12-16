@@ -3,37 +3,49 @@
     "id": "Ventcrawler Plate Fields",
     "components": {
       "Location": {
-        "name": "Ventcrawler Plate Fields",
-        "region": "The Crusted Vents",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 16,
-        "y": -12,
-        "basicInfo": "Active thermal ground lies south of Ignivex, where Ventcrawlers surface to breed and bask across the crusted flow fields. Ignivex smiths travel out here to harvest shed carapace plates for heat shielding, working across unstable ground where the air shimmers with constant heat and the crawlers defend their galleries with territorial violence. Red stakes mark the known burrows across the field, though the map is never current.",
-        "hiddenInfo": "The carapace plate harvest is technically regulated by House Volen, yet enforcement remains sparse this far from the walls. Independent smiths and Refit Row dealers send their own crews out to the fields, and competition for prime shed plates has led to fights — between people, not crawlers. Beneath the crusted rock, a deep gallery system connects several surface openings, and the largest crawler in the field has not been seen on the surface in two seasons, only heard shifting below.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b03b6cf-a5b8-444c-b29a-2f286cdcade3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Crusted Flow Shelf": true,
-          "Gallery Mouth Cluster": true,
-          "Heat Shimmer Flat": true,
-          "Deep Gallery Descent": true
-        }
+        "entryAreaId": "Crusted Flow Shelf",
+        "parentRegion": "The Crusted Vents"
       },
       "Order": {
         "order": 144
+      },
+      "Transform": {
+        "position": {
+          "x": 16,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "Ventcrawler Plate Fields"
+      },
+      "Description": {
+        "text": "Active thermal ground lies south of Ignivex, where Ventcrawlers surface to breed and bask across the crusted flow fields. Ignivex smiths travel out here to harvest shed carapace plates for heat shielding, working across unstable ground where the air shimmers with constant heat and the crawlers defend their galleries with territorial violence. Red stakes mark the known burrows across the field, though the map is never current."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "The carapace plate harvest is technically regulated by House Volen, yet enforcement remains sparse this far from the walls. Independent smiths and Refit Row dealers send their own crews out to the fields, and competition for prime shed plates has led to fights — between people, not crawlers. Beneath the crusted rock, a deep gallery system connects several surface openings, and the largest crawler in the field has not been seen on the surface in two seasons, only heard shifting below."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b03b6cf-a5b8-444c-b29a-2f286cdcade3.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

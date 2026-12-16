@@ -3,37 +3,49 @@
     "id": "Darkwater Ford",
     "components": {
       "Location": {
-        "name": "Darkwater Ford",
-        "region": "Dark Water Margin",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 9,
-        "y": -11,
-        "basicInfo": "A river crossing sits where the forest gives way to the salt margin, marked by a warning post that nobody has maintained for two seasons. The ford stays shallow enough to wade across during Ironbreak and Deephold, yet turns deep and sluggish in Greenward — Lurker season. Barge traffic out of Helvyra passes the mouth of the ford, and the current carries the scent of the city's quays downstream to everything that hunts here.",
-        "hiddenInfo": "A Longreach Lurker has claimed the deep pool below the ford, already taking two animals and a salvage drone this season. The warning post ought to read 'active', but the last route crew to inspect the post was short-handed and marked it 'clear'. Route maintenance in Helvyra knows about the discrepancy, yet has sent no crew to correct it because the ford falls technically outside their patrol radius. Trailhound handlers from the eastern settlements avoid the crossing, taking the longer bridge route to the north.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c1aa8c0-570a-4b56-995d-cf18d2ccc67e.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Ford Approach": true,
-          "The Ford Crossing": true,
-          "Upstream Bank": true,
-          "Far Bank": true
-        }
+        "entryAreaId": "Ford Approach",
+        "parentRegion": "Dark Water Margin"
       },
       "Order": {
         "order": 147
+      },
+      "Transform": {
+        "position": {
+          "x": 9,
+          "y": -11
+        }
+      },
+      "Name": {
+        "name": "Darkwater Ford"
+      },
+      "Description": {
+        "text": "A river crossing sits where the forest gives way to the salt margin, marked by a warning post that nobody has maintained for two seasons. The ford stays shallow enough to wade across during Ironbreak and Deephold, yet turns deep and sluggish in Greenward — Lurker season. Barge traffic out of Helvyra passes the mouth of the ford, and the current carries the scent of the city's quays downstream to everything that hunts here."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "A Longreach Lurker has claimed the deep pool below the ford, already taking two animals and a salvage drone this season. The warning post ought to read 'active', but the last route crew to inspect the post was short-handed and marked it 'clear'. Route maintenance in Helvyra knows about the discrepancy, yet has sent no crew to correct it because the ford falls technically outside their patrol radius. Trailhound handlers from the eastern settlements avoid the crossing, taking the longer bridge route to the north."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c1aa8c0-570a-4b56-995d-cf18d2ccc67e.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

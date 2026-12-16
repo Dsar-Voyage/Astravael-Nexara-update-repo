@@ -3,41 +3,49 @@
     "id": "Castro Citadel",
     "components": {
       "Location": {
-        "name": "Castro Citadel",
-        "region": "Castro Heights",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Castro's protected seat in Solvraxis is a calm expanse of star-glass halls, a family council chamber, private training courts, and terraces open to the air. Built of white stone and dark star-glass like the city around it, the Citadel is older than most of its surroundings and carefully maintained rather than restored, looking impressive without announcing anything about rank. There is no gate and no checkpoint. The approach rises to a threshold where visitors simply walk up and are noticed. This is where Castro's authority actually lives, as family authority exercised by elders and argued over at a shared table. Inside, the halls are large, quiet, and well lit, with footsteps carrying far enough that nobody arrives unannounced. On ordinary days, the household receives guests and answers correspondence, training is worked through in an enclosed court, and family members pass one another on the stairs and stop to talk. Elders set the tone while younger members are expected to listen longer than they would like—a pattern that holds until somebody disrupts it and everyone is relieved. The entire seat is formal without being royal, and at some effort not a palace. Nothing here is a throne, and House Castro works at keeping it that way.",
-        "hiddenInfo": "Nothing here is sovereign, deliberately, yet the Citadel still holds far more than it shows. Darkstar Castro's Solvraxis seat is his seat there rather than a residence. He lives at the Relstaris Citadel as Core Holder and returns to his Solvraxis seat regularly, and the household does not advertise how often the room is used. The Protected Family Archives keep records the family did not lodge with Ravello Archive House. Because the division of archival responsibility between the two has never been written down, pre-Darkstar politics and Relstaris Core history both surface there in fragments. In the private training court, Castro movement is practiced without an audience, and what is worked there that Valcoro Academy does not teach publicly remains implied rather than defined. Vega Castro receives visiting delegations in his own chamber while holding no exclusive citywide diplomatic authority. Most visitors to the Citadel experience none of this directly. What they get instead is the approach, a wait, and a courteous sense of having been assessed by people who never said so.",
-        "x": -4,
-        "y": 106,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/177c16da-061b-4e34-ae99-b678b83adced.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Castro Citadel Approach": true,
-          "Star-Glass Entry Hall": true,
-          "Family Council Chamber": true,
-          "Darkstar's Solvraxis Seat": true,
-          "Vega's Diplomatic Chamber": true,
-          "Castro Private Training Court": true,
-          "Protected Family Archives": true,
-          "North Terrace Overlook": true
-        }
+        "entryAreaId": "Castro Citadel Approach",
+        "parentRegion": "Castro Heights"
       },
       "Order": {
         "order": 90
+      },
+      "Transform": {
+        "position": {
+          "x": -4,
+          "y": 106
+        }
+      },
+      "Name": {
+        "name": "Castro Citadel"
+      },
+      "Description": {
+        "text": "House Castro's protected seat in Solvraxis is a calm expanse of star-glass halls, a family council chamber, private training courts, and terraces open to the air. Built of white stone and dark star-glass like the city around it, the Citadel is older than most of its surroundings and carefully maintained rather than restored, looking impressive without announcing anything about rank. There is no gate and no checkpoint. The approach rises to a threshold where visitors simply walk up and are noticed. This is where Castro's authority actually lives, as family authority exercised by elders and argued over at a shared table. Inside, the halls are large, quiet, and well lit, with footsteps carrying far enough that nobody arrives unannounced. On ordinary days, the household receives guests and answers correspondence, training is worked through in an enclosed court, and family members pass one another on the stairs and stop to talk. Elders set the tone while younger members are expected to listen longer than they would like—a pattern that holds until somebody disrupts it and everyone is relieved. The entire seat is formal without being royal, and at some effort not a palace. Nothing here is a throne, and House Castro works at keeping it that way."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Nothing here is sovereign, deliberately, yet the Citadel still holds far more than it shows. Darkstar Castro's Solvraxis seat is his seat there rather than a residence. He lives at the Relstaris Citadel as Core Holder and returns to his Solvraxis seat regularly, and the household does not advertise how often the room is used. The Protected Family Archives keep records the family did not lodge with Ravello Archive House. Because the division of archival responsibility between the two has never been written down, pre-Darkstar politics and Relstaris Core history both surface there in fragments. In the private training court, Castro movement is practiced without an audience, and what is worked there that Valcoro Academy does not teach publicly remains implied rather than defined. Vega Castro receives visiting delegations in his own chamber while holding no exclusive citywide diplomatic authority. Most visitors to the Citadel experience none of this directly. What they get instead is the approach, a wait, and a courteous sense of having been assessed by people who never said so."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/177c16da-061b-4e34-ae99-b678b83adced.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

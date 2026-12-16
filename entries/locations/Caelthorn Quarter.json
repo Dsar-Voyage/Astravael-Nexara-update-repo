@@ -3,41 +3,49 @@
     "id": "Caelthorn Quarter",
     "components": {
       "Location": {
-        "name": "Caelthorn Quarter",
-        "region": "The Arena Bowl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Caelthorn Quarter is the cleanest district in Korrvane, set into the mid-level civic band near formal tournament and civic traffic, yet cleanly outside the institutions that govern either. Nothing appears out of place and nothing is technically wrong. The tone is polished, pleasant, and exact, though most visitors leave more suspicious than they were when they arrived. Architectural facings pair polished black and ivory with silver detailing, and the proportions are deliberately just a little asymmetric. The quarter's banners are tensioned so that they move less than anyone else's in the same wind. Because maintenance happens before damage is visible, the district shows none of the impact marks that read as ordinary everywhere else in the city. The house does not describe itself as dishonest. Its members locate exact boundaries, exploit allowances, control wording, and weaponize social expectation. Tournament authorities have reviewed those methods repeatedly and left the house eligible, an outcome that frustrates the city more than a clear verdict would. Business here runs through reception, filing, and quiet conversation rather than the training floor, even though the house still competes and wins. Caelthorn is sometimes simply correct, which is the part rivals find hardest to bear. Every request brought here is logged, acknowledged, and answered, yet nobody leaves with quite what they came for.",
-        "hiddenInfo": "The quarter sits beside the procedures it studies and exploits rather than inside them, which is the entire point of its design. Adherix's archive holds every version of every Arena rule, including superseded language that can still be argued from, and the Legal Challenge Office turns those readings into formal filings that arrive at the Judges' Dais already complete. Caelthorn regularly challenges tournament seeding language, and the running debate in The Ascent over whether the house should remain tournament-eligible is not idle. Inside the district, Giscara's reception hall converts civic access into obligation without ever naming a price, while the Quiet Agreement Rooms exist so that the resulting arrangements leave no public trace. Favor trading and blackmail both operate here in forms that stay carefully inside the rules. The visible fracture within the household is Sophavel, whose discomfort with the house's methods is genuine and whose quiet connection with Vaelris Orvantis crosses a line his family would not sanction. The most difficult cases involving this quarter are the ones where Caelthorn is technically correct and still clearly awful.",
-        "x": -141,
-        "y": -81,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/26595cb1-5660-451f-b14e-31041627b9c1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Polished Rule Court": true,
-          "Giscara’s Reception Hall": true,
-          "Adherix’s Rule Archive": true,
-          "Legal Challenge Office": true,
-          "Witness Balcony": true,
-          "Quiet Agreement Rooms": true,
-          "Sophavel’s Side Garden": true,
-          "The Courtesy Desk": true
-        }
+        "entryAreaId": "Polished Rule Court",
+        "parentRegion": "The Arena Bowl"
       },
       "Order": {
         "order": 35
+      },
+      "Transform": {
+        "position": {
+          "x": -141,
+          "y": -81
+        }
+      },
+      "Name": {
+        "name": "Caelthorn Quarter"
+      },
+      "Description": {
+        "text": "Caelthorn Quarter is the cleanest district in Korrvane, set into the mid-level civic band near formal tournament and civic traffic, yet cleanly outside the institutions that govern either. Nothing appears out of place and nothing is technically wrong. The tone is polished, pleasant, and exact, though most visitors leave more suspicious than they were when they arrived. Architectural facings pair polished black and ivory with silver detailing, and the proportions are deliberately just a little asymmetric. The quarter's banners are tensioned so that they move less than anyone else's in the same wind. Because maintenance happens before damage is visible, the district shows none of the impact marks that read as ordinary everywhere else in the city. The house does not describe itself as dishonest. Its members locate exact boundaries, exploit allowances, control wording, and weaponize social expectation. Tournament authorities have reviewed those methods repeatedly and left the house eligible, an outcome that frustrates the city more than a clear verdict would. Business here runs through reception, filing, and quiet conversation rather than the training floor, even though the house still competes and wins. Caelthorn is sometimes simply correct, which is the part rivals find hardest to bear. Every request brought here is logged, acknowledged, and answered, yet nobody leaves with quite what they came for."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The quarter sits beside the procedures it studies and exploits rather than inside them, which is the entire point of its design. Adherix's archive holds every version of every Arena rule, including superseded language that can still be argued from, and the Legal Challenge Office turns those readings into formal filings that arrive at the Judges' Dais already complete. Caelthorn regularly challenges tournament seeding language, and the running debate in The Ascent over whether the house should remain tournament-eligible is not idle. Inside the district, Giscara's reception hall converts civic access into obligation without ever naming a price, while the Quiet Agreement Rooms exist so that the resulting arrangements leave no public trace. Favor trading and blackmail both operate here in forms that stay carefully inside the rules. The visible fracture within the household is Sophavel, whose discomfort with the house's methods is genuine and whose quiet connection with Vaelris Orvantis crosses a line his family would not sanction. The most difficult cases involving this quarter are the ones where Caelthorn is technically correct and still clearly awful."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/26595cb1-5660-451f-b14e-31041627b9c1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Heavy Surf",
     "components": {
       "Region": {
-        "x": 20,
-        "y": -11,
-        "name": "The Heavy Surf",
-        "basicInfo": "[Transit · Low] Surf drives into the rock along this whole stretch, white where it enters the gaps and dark the moment it draws back, with heavy navy water beyond. Land takes the greater part of the cell and is black stone throughout. Nothing softens the edge, neither sand nor beach nor growth, and the only usable landing ground is the flat back from the splash. The gaps are narrow and run well back into the stone, and the water inside them rises and falls with each set like something driven rather than poured. Between them the rock is level and dry, dark enough to hold the day's heat and rough enough to grip a boot.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/255b2867-7d1d-4678-8096-bc62873606da.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Where The Heavy Surf meets the water there is stone to stand on and little else; landings are possible and rarely worth it. Nothing crosses here on any schedule.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 20,
+          "y": -11
+        }
       },
       "Order": {
         "order": 177
+      },
+      "Name": {
+        "name": "The Heavy Surf"
+      },
+      "Description": {
+        "text": "[Transit · Low] Surf drives into the rock along this whole stretch, white where it enters the gaps and dark the moment it draws back, with heavy navy water beyond. Land takes the greater part of the cell and is black stone throughout. Nothing softens the edge, neither sand nor beach nor growth, and the only usable landing ground is the flat back from the splash. The gaps are narrow and run well back into the stone, and the water inside them rises and falls with each set like something driven rather than poured. Between them the rock is level and dry, dark enough to hold the day's heat and rough enough to grip a boot."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Where The Heavy Surf meets the water there is stone to stand on and little else; landings are possible and rarely worth it. Nothing crosses here on any schedule."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/255b2867-7d1d-4678-8096-bc62873606da.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

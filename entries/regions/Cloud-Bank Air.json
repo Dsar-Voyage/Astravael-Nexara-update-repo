@@ -3,33 +3,43 @@
     "id": "Cloud-Bank Air",
     "components": {
       "Region": {
-        "x": 16,
-        "y": -1,
-        "name": "Cloud-Bank Air",
-        "basicInfo": "[Transit · Low] Banks of torn cloud drift through otherwise clear high air, catching on the flank of Vexorath to the west and shredding out behind it. The blue here is sky, not sea. Between the banks the air is glass-clear and the rock beyond them shows every fracture and ledge. Light is strong and arrives without softening at this level. Cold comes with that clarity and does not lift through the day at this level. Anything flying through is either crossing the shoulder of the mountain deliberately or being pushed sideways by the air coming off it. Part of Vexorath.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/97cc6f7c-fb58-45b4-98b0-5b36910956ff.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 4,
-          "max": 28
-        },
-        "factions": [],
-        "hiddenInfo": "Cloud-Bank Air carries Vexorath's ordinary life outward without any place of its own. Approach lanes are marked in cobalt; off them is rock and air.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 16,
+          "y": -1
+        }
       },
       "Order": {
         "order": 15
+      },
+      "Name": {
+        "name": "Cloud-Bank Air"
+      },
+      "Description": {
+        "text": "[Transit · Low] Banks of torn cloud drift through otherwise clear high air, catching on the flank of Vexorath to the west and shredding out behind it. The blue here is sky, not sea. Between the banks the air is glass-clear and the rock beyond them shows every fracture and ledge. Light is strong and arrives without softening at this level. Cold comes with that clarity and does not lift through the day at this level. Anything flying through is either crossing the shoulder of the mountain deliberately or being pushed sideways by the air coming off it. Part of Vexorath."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Cloud-Bank Air carries Vexorath's ordinary life outward without any place of its own. Approach lanes are marked in cobalt; off them is rock and air."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/97cc6f7c-fb58-45b4-98b0-5b36910956ff.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 28
       }
     }
   }

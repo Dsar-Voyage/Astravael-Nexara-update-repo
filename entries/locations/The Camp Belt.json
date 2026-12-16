@@ -3,40 +3,49 @@
     "id": "The Camp Belt",
     "components": {
       "Location": {
-        "name": "The Camp Belt",
-        "region": "The Camp Line",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "Ring 4: relocation blocks and work camps hold classified conquered-house populations, built as camp construction rather than city construction. The distinction is visible in everything: prefabricated blocks are set in rows on prepared ground, service runs above the surface rather than buried, perimeter before amenity, and nothing is built to outlast the arrangement it serves. Grade 5 Ashfeet live on restricted labor, ration allotments, and movement by work order only, fed by the Labor Transit Systems Office in the Balrath compound. The day begins at a muster and ends when a crew is released; between those two points a resident's location is a matter of record rather than of choice. Healthcare is thin and family life is conducted under classification. Classification is Nivarek's, the transit system is Balrath's, and the work orders, allotments, and clinic coordination are processed by Kathvar staff, so no single authority is present to appeal to. Crews formed by assignment often stay together for years and become something like neighbors. Meals are cooked, children are taught what their parents can teach them, and old work rhythms carry songs older than the camps. The conditions are uniform; the people living in them are not, and nothing here reads as a single mood.",
-        "hiddenInfo": "No single House governs the ring, and none is invented: classification is Nivarek's, the labor transit system is Balrath's, and ordinary paperwork and service routing are Kathvar's — an arrangement that allows a family to be crushed by three separate offices, none of which considers itself accountable. Nor does the ring carry a single collective mood; its residents are not uniformly exhausted, resigned, or rebellious, and the procedurally dystopian rule applies here as everywhere else. Maru Sorn keeps the old survey route-songs alive as shared work rhythms. While the Archive knows every verse is a map, those verses have lately been reaching them incomplete because someone inside the camps is editing the lines. Varda Olm refused promotion to keep her posting and treats patients beyond her ration allotment, leaving the Standing Office to decide what that makes her. Meanwhile, the Erased are not a camp population at all — erasure means removal from the records entirely, not a lower rung, and the people living here are still on the ladder.",
-        "x": -162,
-        "y": 175,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/318d8ab2-a467-408e-b66e-4e0c5344fc1f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "The Relocation Blocks": true,
-          "The Work Camps": true,
-          "The Labor Transit Intake": true,
-          "The Camp Infirmary": true,
-          "The Ration Allotment Post": true,
-          "The Work-Order Muster": true,
-          "The Camp Perimeter": true
-        }
+        "entryAreaId": "The Relocation Blocks",
+        "parentRegion": "The Camp Line"
       },
       "Order": {
         "order": 45
+      },
+      "Transform": {
+        "position": {
+          "x": -162,
+          "y": 175
+        }
+      },
+      "Name": {
+        "name": "The Camp Belt"
+      },
+      "Description": {
+        "text": "Ring 4: relocation blocks and work camps hold classified conquered-house populations, built as camp construction rather than city construction. The distinction is visible in everything: prefabricated blocks are set in rows on prepared ground, service runs above the surface rather than buried, perimeter before amenity, and nothing is built to outlast the arrangement it serves. Grade 5 Ashfeet live on restricted labor, ration allotments, and movement by work order only, fed by the Labor Transit Systems Office in the Balrath compound. The day begins at a muster and ends when a crew is released; between those two points a resident's location is a matter of record rather than of choice. Healthcare is thin and family life is conducted under classification. Classification is Nivarek's, the transit system is Balrath's, and the work orders, allotments, and clinic coordination are processed by Kathvar staff, so no single authority is present to appeal to. Crews formed by assignment often stay together for years and become something like neighbors. Meals are cooked, children are taught what their parents can teach them, and old work rhythms carry songs older than the camps. The conditions are uniform; the people living in them are not, and nothing here reads as a single mood."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "No single House governs the ring, and none is invented: classification is Nivarek's, the labor transit system is Balrath's, and ordinary paperwork and service routing are Kathvar's — an arrangement that allows a family to be crushed by three separate offices, none of which considers itself accountable. Nor does the ring carry a single collective mood; its residents are not uniformly exhausted, resigned, or rebellious, and the procedurally dystopian rule applies here as everywhere else. Maru Sorn keeps the old survey route-songs alive as shared work rhythms. While the Archive knows every verse is a map, those verses have lately been reaching them incomplete because someone inside the camps is editing the lines. Varda Olm refused promotion to keep her posting and treats patients beyond her ration allotment, leaving the Standing Office to decide what that makes her. Meanwhile, the Erased are not a camp population at all — erasure means removal from the records entirely, not a lower rung, and the people living here are still on the ladder."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/318d8ab2-a467-408e-b66e-4e0c5344fc1f.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

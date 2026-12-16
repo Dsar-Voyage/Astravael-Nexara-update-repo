@@ -29,6 +29,11 @@ The files use Voyage's current layout, engine v38 (since 2026-12-02): the world 
 record's name; it is an 8-character id where the name collides with another record type. Releases up to 10.23 used
 the older layout (`parties.quests` and so on); they are in this repository's git history.
 
+Since 12.16 the files are in engine **v39.9** (heroesVersion 39, compatibilityRevision 9). Each entity's record is split
+into shared components (`Name`, `Description`, `Place`, `Discovery`, `Secrets`, `SceneImages` ...) next to the
+component that names its type (`NPC`, `Area`, `Location`, `TriggerDefinition` ...). Entry files hold the whole entity,
+so copy an entry file as a whole.
+
 ## Updating your own save or remix
 
 **The easiest way to get an update is to start a new game.** To keep a save going, or to update your own remix,

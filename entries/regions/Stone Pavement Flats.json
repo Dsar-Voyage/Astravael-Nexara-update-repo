@@ -3,33 +3,43 @@
     "id": "Stone Pavement Flats",
     "components": {
       "Region": {
-        "x": 16,
-        "y": -16,
-        "name": "Stone Pavement Flats",
-        "basicInfo": "[Transit · Moderate] Stone pavement shows through the sand across much of this ground, dark and flat, with drifts collected against every rise. Scrub is thinner here than further west and lower. Glare off the pale patches is sharp enough to matter. The pavement is set tight, its stones pressed level into the ground and polished on their upper faces, and it carries weight anywhere across its width. The Gate Apron stands beyond the northern edge.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4aa5bb24-1948-4741-be0d-1b75ec2ee5bd.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing at Stone Pavement Flats is built, marked or watered; the beacon line is the nearest made thing. Anything lost here is found by the Claimants or by no one.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 16,
+          "y": -16
+        }
       },
       "Order": {
         "order": 249
+      },
+      "Name": {
+        "name": "Stone Pavement Flats"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Stone pavement shows through the sand across much of this ground, dark and flat, with drifts collected against every rise. Scrub is thinner here than further west and lower. Glare off the pale patches is sharp enough to matter. The pavement is set tight, its stones pressed level into the ground and polished on their upper faces, and it carries weight anywhere across its width. The Gate Apron stands beyond the northern edge."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing at Stone Pavement Flats is built, marked or watered; the beacon line is the nearest made thing. Anything lost here is found by the Claimants or by no one."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4aa5bb24-1948-4741-be0d-1b75ec2ee5bd.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Stepped Descent",
     "components": {
       "Region": {
-        "x": 18,
-        "y": -4,
-        "name": "The Stepped Descent",
-        "basicInfo": "[Transit · High] Broken cloud hangs at the level of the outer ridges, and the gaps in it show grey stone falling away eastward in steps. Light comes through in hard moving patches that change what the ground looks like minute by minute. Beneath, the slope eases southward until it meets The North Route, which gives a flier a line to follow down out of the high air when the weather closes above. West of the broken cloud the ground falls into the timber of Highland Forest, dark and continuous where the stone runs out.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d1c5066-d205-4627-9ef5-34052c45413e.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Nothing lives at The Stepped Descent but wind; the rock is too steep and too broken to walk. Rescue at this height is a Contair drone or nothing.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 18,
+          "y": -4
+        }
       },
       "Order": {
         "order": 70
+      },
+      "Name": {
+        "name": "The Stepped Descent"
+      },
+      "Description": {
+        "text": "[Transit · High] Broken cloud hangs at the level of the outer ridges, and the gaps in it show grey stone falling away eastward in steps. Light comes through in hard moving patches that change what the ground looks like minute by minute. Beneath, the slope eases southward until it meets The North Route, which gives a flier a line to follow down out of the high air when the weather closes above. West of the broken cloud the ground falls into the timber of Highland Forest, dark and continuous where the stone runs out."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Nothing lives at The Stepped Descent but wind; the rock is too steep and too broken to walk. Rescue at this height is a Contair drone or nothing."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d1c5066-d205-4627-9ef5-34052c45413e.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

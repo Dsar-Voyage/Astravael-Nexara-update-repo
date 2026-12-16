@@ -3,42 +3,49 @@
     "id": "Lunar Gate Yard",
     "components": {
       "Location": {
-        "name": "Lunar Gate Yard",
-        "region": "The Gate Apron",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Lunar Gate Yard holds Dustfall's connection to the wider world: a patched, dust-scored gate with confirmed links to Relstaris, Ignivex, and Helvyra. Around it lies open plated ground bounded by salvaged structures and old stone footings, scoured by wind coming off the desert. When the gate cycles, its own light washes across everything in the yard; when it does not, hard daylight does the rest. The gate works only intermittently, kept running through local improvisation rather than by any operator. Contair maintains no permanent presence here, no single person serves as the official gatekeeper, and gate repair is a standing negotiation between local expertise, rare contracted visits, and whatever components can be obtained. The gate moves travelers with their personal effects and bounded accompanied consignments; ordinary commercial stock remains logistics traffic handled elsewhere, and the handling strip beside the platform does not change that boundary. Nobody checks documents, a fact arrivals notice immediately. Arrivals, departures, and the settlement's quiet anxiety over isolation all collect on these platforms, alongside people waiting for someone who was due back and has yet to come through.",
-        "hiddenInfo": "Contair maintains no permanent presence here and no one person is the official gatekeeper, which means gate repair is a standing negotiation between Halvora Orvantis's expertise, Tiva Nhalor's smaller work, Sura Venn's tracking knowledge, rare contracted technicians, and whatever components Veyra Corsair can obtain. The missing Corsair shipment included gate components, and if the failed part is not locally replaceable, the gate will begin degrading in a way nobody here can arrest. That raises the question no one calls to a vote: whether Dustfall should deliberately close the gate for a period under Dravon pressure, isolating itself to stay unmonitored. Respected locals, gangs, households, and crews would all have to live with the decision, and none of them can make it. The Unregistered Arrival Bench exists because people arrive who cannot be recorded anywhere, and the settlement has chosen not to build a process that would make them recordable. The Cargo Transfer Strip handles luggage, handoffs, and mode transfers only; it establishes no bulk-freight Gate service, and attempts to treat it as one are refused.",
-        "x": -32,
-        "y": -138,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/916f646b-f898-407b-afb8-cda4bda1294b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Lunar Gate": true,
-          "Patched Stabilizer Ring": true,
-          "Arrival Platform": true,
-          "Local Repair Console": true,
-          "Unregistered Arrival Bench": true,
-          "Cargo Transfer Strip": true,
-          "Emergency Shutdown Lever": true,
-          "Old Contair Service Alcove": true,
-          "Gate Component Lockup": true
-        }
+        "entryAreaId": "Main Lunar Gate",
+        "parentRegion": "The Gate Apron"
       },
       "Order": {
         "order": 6
+      },
+      "Transform": {
+        "position": {
+          "x": -32,
+          "y": -138
+        }
+      },
+      "Name": {
+        "name": "Lunar Gate Yard"
+      },
+      "Description": {
+        "text": "The Lunar Gate Yard holds Dustfall's connection to the wider world: a patched, dust-scored gate with confirmed links to Relstaris, Ignivex, and Helvyra. Around it lies open plated ground bounded by salvaged structures and old stone footings, scoured by wind coming off the desert. When the gate cycles, its own light washes across everything in the yard; when it does not, hard daylight does the rest. The gate works only intermittently, kept running through local improvisation rather than by any operator. Contair maintains no permanent presence here, no single person serves as the official gatekeeper, and gate repair is a standing negotiation between local expertise, rare contracted visits, and whatever components can be obtained. The gate moves travelers with their personal effects and bounded accompanied consignments; ordinary commercial stock remains logistics traffic handled elsewhere, and the handling strip beside the platform does not change that boundary. Nobody checks documents, a fact arrivals notice immediately. Arrivals, departures, and the settlement's quiet anxiety over isolation all collect on these platforms, alongside people waiting for someone who was due back and has yet to come through."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Contair maintains no permanent presence here and no one person is the official gatekeeper, which means gate repair is a standing negotiation between Halvora Orvantis's expertise, Tiva Nhalor's smaller work, Sura Venn's tracking knowledge, rare contracted technicians, and whatever components Veyra Corsair can obtain. The missing Corsair shipment included gate components, and if the failed part is not locally replaceable, the gate will begin degrading in a way nobody here can arrest. That raises the question no one calls to a vote: whether Dustfall should deliberately close the gate for a period under Dravon pressure, isolating itself to stay unmonitored. Respected locals, gangs, households, and crews would all have to live with the decision, and none of them can make it. The Unregistered Arrival Bench exists because people arrive who cannot be recorded anywhere, and the settlement has chosen not to build a process that would make them recordable. The Cargo Transfer Strip handles luggage, handoffs, and mode transfers only; it establishes no bulk-freight Gate service, and attempts to treat it as one are refused."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/916f646b-f898-407b-afb8-cda4bda1294b.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

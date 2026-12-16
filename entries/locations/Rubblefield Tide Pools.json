@@ -3,36 +3,49 @@
     "id": "Rubblefield Tide Pools",
     "components": {
       "Location": {
-        "name": "Rubblefield Tide Pools",
-        "region": "Rubblefield Shore",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 20,
-        "y": -15,
-        "basicInfo": "A stretch of broken volcanic coast south of Ignivex where black rubble fragments trap tidal pools in which Tideclaws breed in enormous numbers. Coastal salvage crews avoid this shore at night. The rubble field extends from the high-tide line inland, creating a maze of wet channels, trapped pools, and unstable footing where the claws have the advantage.",
-        "hiddenInfo": "An old salvage platform stands at the edge of the shore, abandoned after a fierce tide-season infestation drove the working crew off the site. The upper deck still holds functional gear—a winch, a cargo crane, and salvage racks—but Tideclaws have thoroughly colonized the substructure beneath it. A massive old specimen the size of a small cargo crate lairs directly under the platform and has already broken the ankle of the last person who tried to reclaim the installation.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab79e2bb-1b42-4cf7-af96-55d6deed12a2.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Rubble Maze": true,
-          "Tide Pool Cluster": true,
-          "Abandoned Salvage Platform": true
-        }
+        "entryAreaId": "Rubble Maze",
+        "parentRegion": "Rubblefield Shore"
       },
       "Order": {
         "order": 146
+      },
+      "Transform": {
+        "position": {
+          "x": 20,
+          "y": -15
+        }
+      },
+      "Name": {
+        "name": "Rubblefield Tide Pools"
+      },
+      "Description": {
+        "text": "A stretch of broken volcanic coast south of Ignivex where black rubble fragments trap tidal pools in which Tideclaws breed in enormous numbers. Coastal salvage crews avoid this shore at night. The rubble field extends from the high-tide line inland, creating a maze of wet channels, trapped pools, and unstable footing where the claws have the advantage."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "An old salvage platform stands at the edge of the shore, abandoned after a fierce tide-season infestation drove the working crew off the site. The upper deck still holds functional gear—a winch, a cargo crane, and salvage racks—but Tideclaws have thoroughly colonized the substructure beneath it. A massive old specimen the size of a small cargo crate lairs directly under the platform and has already broken the ankle of the last person who tried to reclaim the installation."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab79e2bb-1b42-4cf7-af96-55d6deed12a2.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

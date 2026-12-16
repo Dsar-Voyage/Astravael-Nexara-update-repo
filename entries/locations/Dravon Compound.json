@@ -3,45 +3,49 @@
     "id": "Dravon Compound",
     "components": {
       "Location": {
-        "name": "Dravon Compound",
-        "region": "The House Precincts",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Dravon Compound is legal, active, and deeply controversial. House Dravon retains a Republic seat because Dravon citizens, students, businesses, and interests exist inside Relstaris, and removing that representation would push all of it out of sight. Controlled, severe, and constantly watched, the compound operates under strict capitol agreements that govern weapons, personnel movement, cargo, and access to shared systems. It is not a prison, and its staff take care to make that point in public. The buildings themselves are older than the current arrangement, and the house has adapted them rather than rebuilding them. Ancient star-metal footings carry corridors laid out for control rather than comfort, old conduit runs feed the modern monitoring fittings, and civic inspection gear is bolted directly to walls that were never designed to be watched from outside. Its exterior palette is deliberately unlike that of its neighbors, presenting dark stone and narrow glazing in a district of bright frontages, and that stark contrast is understood on both sides to be a deliberate statement. Corelight reaches the compound through the boundary markings and the cargo lane, shifting with the city routing that the inspection rota is timed against. The compound pays civic fees for its inspections, its cargo clearance, and its accord filings, and the legal specialists who contest those costs are among its busiest staff.",
-        "hiddenInfo": "Kaldor's campaign against Castro legitimacy is run from here as law and public argument rather than open threat, and every genuine civic failure becomes evidence in the next filing from the Formal Petition Chamber. The Capitol Accord Office works continuously to contest the restrictions placed on the compound, treating each concession as precedent. Legal cargo arriving through the Watched Cargo Entrance passes inspection and still serves an influence operation, because what moves is usually information, money and obligation rather than contraband. Internal Strategy Hall coordination stays carefully inside the accords, which is exactly what makes it effective. The Quiet Defection Room is the compound's most delicate space: Dravon citizens seek help there without publicly renouncing their families, and both loyalists and hostile outsiders would act on that list if it ever escaped. Ordinary Dravon students and workers in the capital carry collective suspicion they did not earn, and the Cultural Court exists because of it.",
-        "x": -60,
-        "y": 90,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6e2bc94-73de-4637-9641-fc50436d3690.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Dravon Delegation Hall": true,
-          "Formal Petition Chamber": true,
-          "Historical Claim Gallery": true,
-          "Restricted Security Court": true,
-          "Diplomatic Residence": true,
-          "Loyalist Reception Rooms": true,
-          "Internal Strategy Hall": true,
-          "Watched Cargo Entrance": true,
-          "Dravon Cultural Court": true,
-          "Public Statement Balcony": true,
-          "Capitol Accord Office": true,
-          "Quiet Defection Room": true
-        }
+        "entryAreaId": "Dravon Delegation Hall",
+        "parentRegion": "The House Precincts"
       },
       "Order": {
         "order": 56
+      },
+      "Transform": {
+        "position": {
+          "x": -60,
+          "y": 90
+        }
+      },
+      "Name": {
+        "name": "Dravon Compound"
+      },
+      "Description": {
+        "text": "The Dravon Compound is legal, active, and deeply controversial. House Dravon retains a Republic seat because Dravon citizens, students, businesses, and interests exist inside Relstaris, and removing that representation would push all of it out of sight. Controlled, severe, and constantly watched, the compound operates under strict capitol agreements that govern weapons, personnel movement, cargo, and access to shared systems. It is not a prison, and its staff take care to make that point in public. The buildings themselves are older than the current arrangement, and the house has adapted them rather than rebuilding them. Ancient star-metal footings carry corridors laid out for control rather than comfort, old conduit runs feed the modern monitoring fittings, and civic inspection gear is bolted directly to walls that were never designed to be watched from outside. Its exterior palette is deliberately unlike that of its neighbors, presenting dark stone and narrow glazing in a district of bright frontages, and that stark contrast is understood on both sides to be a deliberate statement. Corelight reaches the compound through the boundary markings and the cargo lane, shifting with the city routing that the inspection rota is timed against. The compound pays civic fees for its inspections, its cargo clearance, and its accord filings, and the legal specialists who contest those costs are among its busiest staff."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Kaldor's campaign against Castro legitimacy is run from here as law and public argument rather than open threat, and every genuine civic failure becomes evidence in the next filing from the Formal Petition Chamber. The Capitol Accord Office works continuously to contest the restrictions placed on the compound, treating each concession as precedent. Legal cargo arriving through the Watched Cargo Entrance passes inspection and still serves an influence operation, because what moves is usually information, money and obligation rather than contraband. Internal Strategy Hall coordination stays carefully inside the accords, which is exactly what makes it effective. The Quiet Defection Room is the compound's most delicate space: Dravon citizens seek help there without publicly renouncing their families, and both loyalists and hostile outsiders would act on that list if it ever escaped. Ordinary Dravon students and workers in the capital carry collective suspicion they did not earn, and the Cultural Court exists because of it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6e2bc94-73de-4637-9641-fc50436d3690.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

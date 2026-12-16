@@ -3,38 +3,51 @@
     "id": "The Academy Sprawl",
     "components": {
       "Region": {
-        "x": 4,
-        "y": -9,
-        "name": "The Academy Sprawl",
-        "basicInfo": "[Lv 2-69 · Low] Hillside housing steps down through here in white terraces, reflective pools set at the turns where the ground levels off. Valcoro Academy holds the high side, the Bellovari Market District and Orvessa Welfare District the lower, all of it under the same silver-blue lighting rather than signage or colour. Gardens run between the Solvraxis Residential Wards and greenery pushes close against the southern edge. Stairs between terraces are shallow and broad, worked from the same white stone as the walls, so the fall of the hillside is taken gradually. Movement is unhurried and mostly at ground level, the air still enough that the pools hold a flat reflection. Part of Solvraxis, not Relstaris; nothing here belongs to Relstaris Academy.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 4,
+          "y": -9
+        }
+      },
+      "Order": {
+        "order": 379
+      },
+      "Name": {
+        "name": "The Academy Sprawl"
+      },
+      "Description": {
+        "text": "[Lv 2-69 · Low] Hillside housing steps down through here in white terraces, reflective pools set at the turns where the ground levels off. Valcoro Academy holds the high side, the Bellovari Market District and Orvessa Welfare District the lower, all of it under the same silver-blue lighting rather than signage or colour. Gardens run between the Solvraxis Residential Wards and greenery pushes close against the southern edge. Stairs between terraces are shallow and broad, worked from the same white stone as the walls, so the fall of the hillside is taken gradually. Movement is unhurried and mostly at ground level, the air still enough that the pools hold a flat reflection. Part of Solvraxis, not Relstaris; nothing here belongs to Relstaris Academy."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "Secrets": {
+        "text": "Marcon Valcoro assigned Marea Valcoro her first student group a full year early, on purpose; she has not worked out why and he has not said, and the group's first assessment sits on the timetable Tavian Valcoro is perpetually one crisis behind. Down the hill, Darian Bellovari's Cargo-Check Station is where the weapon-free law meets imported goods as routine, so a shipment problem becomes a social embarrassment long before it is a civic matter. House Orvessa is the city's early warning: Jovian, Renzo and Amara Orvessa see arriving families' problems before anyone else, and the reserve count now being taken will show whether the shelters are as full as the running joke pretends. On Silverwell Terrace, families who remember Solvraxis before Castro dominance settled keep circling the question the core does not ask aloud: whether peace this dependable depends too much on one man."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
             },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/694b0907-a649-4b15-8470-310976d13040.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 2,
-          "max": 69
-        },
-        "factions": [
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/694b0907-a649-4b15-8470-310976d13040.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 69
+      },
+      "FactionPresence": {
+        "factionIds": [
           "House Castro",
           "House Bellovari",
           "House Valcoro",
           "House Orvessa"
-        ],
-        "hiddenInfo": "Marcon Valcoro assigned Marea Valcoro her first student group a full year early, on purpose; she has not worked out why and he has not said, and the group's first assessment sits on the timetable Tavian Valcoro is perpetually one crisis behind. Down the hill, Darian Bellovari's Cargo-Check Station is where the weapon-free law meets imported goods as routine, so a shipment problem becomes a social embarrassment long before it is a civic matter. House Orvessa is the city's early warning: Jovian, Renzo and Amara Orvessa see arriving families' problems before anyone else, and the reserve count now being taken will show whether the shelters are as full as the running joke pretends. On Silverwell Terrace, families who remember Solvraxis before Castro dominance settled keep circling the question the core does not ask aloud: whether peace this dependable depends too much on one man.",
-        "initialKnown": true
-      },
-      "Order": {
-        "order": 379
+        ]
       }
     }
   }

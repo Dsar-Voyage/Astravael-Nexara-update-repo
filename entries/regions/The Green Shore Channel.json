@@ -3,33 +3,43 @@
     "id": "The Green Shore Channel",
     "components": {
       "Region": {
-        "x": 9,
-        "y": -14,
-        "name": "The Green Shore Channel",
-        "basicInfo": "[Transit · Low] Green forest comes nearly to the waterline on the western side, the dark canopy of the Luminous Forest standing above a short broken shore. Water off it is clear and bright, paling over the near bottom. Air on this flank carries more moisture than the open middle, and low cloud forms over the trees early before drifting out across the channel. North of this reach the shore turns to the rock of the Verdant Coast, so the tree line ends and the margin hardens within sight of it. The low cloud lies in a flat layer that thins as it crosses and is gone before it reaches the middle of the channel.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e3f7036a-f416-4932-be27-a3886db176eb.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Fliers use The Green Shore Channel as a coast mark; walkers find the going slow and the shelter poor. A stranded hull or a lost load washes up here before anyone reports it missing.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 9,
+          "y": -14
+        }
       },
       "Order": {
         "order": 343
+      },
+      "Name": {
+        "name": "The Green Shore Channel"
+      },
+      "Description": {
+        "text": "[Transit · Low] Green forest comes nearly to the waterline on the western side, the dark canopy of the Luminous Forest standing above a short broken shore. Water off it is clear and bright, paling over the near bottom. Air on this flank carries more moisture than the open middle, and low cloud forms over the trees early before drifting out across the channel. North of this reach the shore turns to the rock of the Verdant Coast, so the tree line ends and the margin hardens within sight of it. The low cloud lies in a flat layer that thins as it crosses and is gone before it reaches the middle of the channel."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Fliers use The Green Shore Channel as a coast mark; walkers find the going slow and the shelter poor. A stranded hull or a lost load washes up here before anyone reports it missing."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e3f7036a-f416-4932-be27-a3886db176eb.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

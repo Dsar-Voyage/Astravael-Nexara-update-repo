@@ -3,43 +3,49 @@
     "id": "Veltrax Redcourt District",
     "components": {
       "Location": {
-        "name": "Veltrax Redcourt District",
-        "region": "Forgeworks Ground",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "House Veltrax's martial district on the west bank, angular and red-toned and forward-driving, with training lanes built long and direct and courtyards built to encourage public challenge. Challenges are taken in the open and escort contracts are negotiated on the premises. It is loud by design, and it wants an audience. It stands near but deliberately not directly beside Rux's school across the water, reached by ferry and by bridge, and the crossing itself is socially loaded in both directions. Nothing here is curved or decorative: red-toned stone, hard floors, straight lanes, and galleries built so that work can be watched from above. It is not lawless. The district is formal, proud and competitive, with procedure around every challenge and a written record of every result posted where clients can read it. Days run to aggressive open training, challenges answered in front of whoever is standing there, and escort contracts drafted and priced on the premises. House Veltrax operates all of it. Contracts tie back through the Grand Waypoint across the river, and injuries beyond what the district treats itself go up to Bankside Care Hall, where they are logged beside the other school's.\n\nWork on offer here: Helvyra — The Escort Proof (ask Sava Veltrax).",
-        "hiddenInfo": "Daxor Veltrax is working through a forensic question that pairs exactly with Meya Orlin's unexplained injury pattern across the river, and the raw material for it is sitting in this district's own Recovery Room log. Neither bank has formally compared notes, because doing so would mean admitting that the wounds did not come from either school. Meanwhile, the House Veltrax Office is drafting escort commissions, and at least one of them is a provocation wearing a contract's clothes: the client wants a route walked, visibly, past people who will read the demonstration correctly. Because escort contracts here tie back through the Grand Waypoint, a Veltrax escalation becomes a Corsair scheduling problem within a day. The Pressure Hall is where students are trained to fail and keep going, and it is also where a proportion of them privately decide they want out of the house entirely—a much harder choice to act on in a district built to be watched. Arvessa, Kaelen, Mireth, and Sava all hold positions that a defection would embarrass.",
-        "x": 8,
-        "y": 8,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ec52d965-dc10-460b-af71-f2b78bb09501.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Veltrax Redcourt": true,
-          "Public Challenge Floor": true,
-          "Red Practice Lanes": true,
-          "Instructor Gallery": true,
-          "Student Sparring Yard": true,
-          "Blade Maintenance Room": true,
-          "House Veltrax Office": true,
-          "Recovery Room": true,
-          "Trophy Wall": true,
-          "The Pressure Hall": true
-        }
+        "entryAreaId": "Veltrax Redcourt",
+        "parentRegion": "Forgeworks Ground"
       },
       "Order": {
         "order": 14
+      },
+      "Transform": {
+        "position": {
+          "x": 8,
+          "y": 8
+        }
+      },
+      "Name": {
+        "name": "Veltrax Redcourt District"
+      },
+      "Description": {
+        "text": "House Veltrax's martial district on the west bank, angular and red-toned and forward-driving, with training lanes built long and direct and courtyards built to encourage public challenge. Challenges are taken in the open and escort contracts are negotiated on the premises. It is loud by design, and it wants an audience. It stands near but deliberately not directly beside Rux's school across the water, reached by ferry and by bridge, and the crossing itself is socially loaded in both directions. Nothing here is curved or decorative: red-toned stone, hard floors, straight lanes, and galleries built so that work can be watched from above. It is not lawless. The district is formal, proud and competitive, with procedure around every challenge and a written record of every result posted where clients can read it. Days run to aggressive open training, challenges answered in front of whoever is standing there, and escort contracts drafted and priced on the premises. House Veltrax operates all of it. Contracts tie back through the Grand Waypoint across the river, and injuries beyond what the district treats itself go up to Bankside Care Hall, where they are logged beside the other school's.\n\nWork on offer here: Helvyra — The Escort Proof (ask Sava Veltrax)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Daxor Veltrax is working through a forensic question that pairs exactly with Meya Orlin's unexplained injury pattern across the river, and the raw material for it is sitting in this district's own Recovery Room log. Neither bank has formally compared notes, because doing so would mean admitting that the wounds did not come from either school. Meanwhile, the House Veltrax Office is drafting escort commissions, and at least one of them is a provocation wearing a contract's clothes: the client wants a route walked, visibly, past people who will read the demonstration correctly. Because escort contracts here tie back through the Grand Waypoint, a Veltrax escalation becomes a Corsair scheduling problem within a day. The Pressure Hall is where students are trained to fail and keep going, and it is also where a proportion of them privately decide they want out of the house entirely—a much harder choice to act on in a district built to be watched. Arvessa, Kaelen, Mireth, and Sava all hold positions that a defection would embarrass."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ec52d965-dc10-460b-af71-f2b78bb09501.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

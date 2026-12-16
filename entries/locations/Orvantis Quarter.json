@@ -3,41 +3,49 @@
     "id": "Orvantis Quarter",
     "components": {
       "Location": {
-        "name": "Orvantis Quarter",
-        "region": "The Bronze Tiers",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Orvantis Quarter is one of Korrvane's oldest continuously maintained districts, occupying quiet upper-middle terraces set back from the Arena's loudest post-match traffic and the Commerce Layer's constant trade. Its bronze-black architecture is worn but carefully preserved, and its tone is weathered, formal and respected. The house's long presence here reflects continuity rather than current privilege. Old stone carries the terraces, ivory facings have gone soft-edged with weather, and the banner lines are re-rigged rather than replaced when the wind takes them. Repair here means patching what exists, which is visible everywhere and is the point. The quarter runs to a settled rhythm: training in the morning, house business at midday, the bracket watched from the balconies, and a competitor prepared for the week with the same ceremony whether the house expects a win or not. Families live here who have never competed and have no intention of starting, alongside members who compete every week because appearing is understood as an obligation. The district carries losses in public and inscribes them with the same care as victories. Whether that continuity is a foundation or a burden is argued in this quarter more sharply than anywhere else in the city, and nobody has settled it.",
-        "hiddenInfo": "Orvantis has remained physically steady while its civic standing shifted around it, and the house has genuinely not decided whether that continuity is a foundation or a burden. That unresolved argument runs through every generation currently living in the quarter. Sophira's frustration is the sharpest edge of the divide: she trains against a standard of dignified defeat that she did not choose and refuses to accept, and her practice platform sees more work than the family hall sees visitors. Hannovar carries the older position from the viewing balcony, where watching has become a substitute for competing. Hasdrovex holds a corner table that functions as the quarter's real forum, and a great deal of Orvantis policy is decided over it without anything being written down. Meanwhile, Vaelris and Sophavel Caelthorn maintain a quiet connection across a house line that neither family would endorse openly, creating its own slow-burning complication. Visitors are received warmly and assessed carefully, as the house measures newcomers against records that most of the city has forgotten.\n\nOrvantis has stayed physically steady while its standing shifted and has not decided whether continuity is foundation or burden: Sophira trains against a standard of dignified defeat she rejects, Hannovar watches from the balcony instead of competing, Hasdrovex decides policy over a corner table, and Vaelris keeps a connection with Sophavel Caelthorn that neither family would endorse.",
-        "x": 58,
-        "y": -114,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cd620050-d84b-49d0-a250-31046f91ff8d.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Old Honor Walk": true,
-          "Orvantis Family Hall": true,
-          "Weathered Training Court": true,
-          "Ancestor Stone Gallery": true,
-          "Quiet Recovery Garden": true,
-          "Sophira’s Practice Platform": true,
-          "Hasdrovex’s Corner Table": true,
-          "Hannovar’s Viewing Balcony": true
-        }
+        "entryAreaId": "Old Honor Walk",
+        "parentRegion": "The Bronze Tiers"
       },
       "Order": {
         "order": 33
+      },
+      "Transform": {
+        "position": {
+          "x": 58,
+          "y": -114
+        }
+      },
+      "Name": {
+        "name": "Orvantis Quarter"
+      },
+      "Description": {
+        "text": "Orvantis Quarter is one of Korrvane's oldest continuously maintained districts, occupying quiet upper-middle terraces set back from the Arena's loudest post-match traffic and the Commerce Layer's constant trade. Its bronze-black architecture is worn but carefully preserved, and its tone is weathered, formal and respected. The house's long presence here reflects continuity rather than current privilege. Old stone carries the terraces, ivory facings have gone soft-edged with weather, and the banner lines are re-rigged rather than replaced when the wind takes them. Repair here means patching what exists, which is visible everywhere and is the point. The quarter runs to a settled rhythm: training in the morning, house business at midday, the bracket watched from the balconies, and a competitor prepared for the week with the same ceremony whether the house expects a win or not. Families live here who have never competed and have no intention of starting, alongside members who compete every week because appearing is understood as an obligation. The district carries losses in public and inscribes them with the same care as victories. Whether that continuity is a foundation or a burden is argued in this quarter more sharply than anywhere else in the city, and nobody has settled it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Orvantis has remained physically steady while its civic standing shifted around it, and the house has genuinely not decided whether that continuity is a foundation or a burden. That unresolved argument runs through every generation currently living in the quarter. Sophira's frustration is the sharpest edge of the divide: she trains against a standard of dignified defeat that she did not choose and refuses to accept, and her practice platform sees more work than the family hall sees visitors. Hannovar carries the older position from the viewing balcony, where watching has become a substitute for competing. Hasdrovex holds a corner table that functions as the quarter's real forum, and a great deal of Orvantis policy is decided over it without anything being written down. Meanwhile, Vaelris and Sophavel Caelthorn maintain a quiet connection across a house line that neither family would endorse openly, creating its own slow-burning complication. Visitors are received warmly and assessed carefully, as the house measures newcomers against records that most of the city has forgotten.\n\nOrvantis has stayed physically steady while its standing shifted and has not decided whether continuity is foundation or burden: Sophira trains against a standard of dignified defeat she rejects, Hannovar watches from the balcony instead of competing, Hasdrovex decides policy over a corner table, and Vaelris keeps a connection with Sophavel Caelthorn that neither family would endorse."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cd620050-d84b-49d0-a250-31046f91ff8d.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,37 +3,49 @@
     "id": "Longreach Lurker Bend",
     "components": {
       "Location": {
-        "name": "Longreach Lurker Bend",
-        "region": "Barge Country",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 6,
-        "x": 0,
-        "y": 0,
-        "basicInfo": "A wide bend in the Longreach where the river slows and the water deepens against an undercut bank. Longreach Lurkers favor the still water beneath the overhang, while the opposite bank's gravel shallows attract drinking fauna from the surrounding forest. Passing barge traffic gives this bend a wide berth.",
-        "hiddenInfo": "Longreach Lurkers are ambush predators that strike from beneath the undercut bank, and the deep pool holds multiple adults. Across the channel, the gravel shallows on the far bank form a natural chokepoint — animals drinking there are vulnerable to both Lurkers from the water and Trailhound packs from the forest edge. Barge crews regularly report sightings here.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/afa751c9-1fe7-47a3-9043-ba928f54d8fb.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Undercut Bank": true,
-          "Gravel Shallows": true,
-          "Elevated Bank Trail": true,
-          "Forest Edge Blind": true
-        }
+        "entryAreaId": "Undercut Bank",
+        "parentRegion": "Barge Country"
       },
       "Order": {
         "order": 132
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Longreach Lurker Bend"
+      },
+      "Description": {
+        "text": "A wide bend in the Longreach where the river slows and the water deepens against an undercut bank. Longreach Lurkers favor the still water beneath the overhang, while the opposite bank's gravel shallows attract drinking fauna from the surrounding forest. Passing barge traffic gives this bend a wide berth."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Longreach Lurkers are ambush predators that strike from beneath the undercut bank, and the deep pool holds multiple adults. Across the channel, the gravel shallows on the far bank form a natural chokepoint — animals drinking there are vulnerable to both Lurkers from the water and Trailhound packs from the forest edge. Barge crews regularly report sightings here."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/afa751c9-1fe7-47a3-9043-ba928f54d8fb.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 6
       }
     }
   }

@@ -3,42 +3,49 @@
     "id": "Frontier Care House",
     "components": {
       "Location": {
-        "name": "Frontier Care House",
-        "region": "Frontier Edge",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "basicInfo": "The Frontier Care House is Dustfall's medical and civilian support location, set apart from the bars and the repair district. It is a low building of cargo modules and old stone with reinforced glass along one side, sealed harder than anything else in the settlement because dust and clinical work do not mix, and lit evenly by good lamps rather than by the hard daylight outside. It handles treatment, recovery, trauma care, and refugee assistance with no major-house institution behind it, surviving because people keep bringing supplies, labor, and patients. The equipment is advanced and maintained by people who have no manufacturer to call, so what runs short is stock and consumables rather than capability. Ordinary work fills most days: a child's fever, a crushed hand out of a salvage yard, a pregnancy followed through, an elderly resident whose systems failed and who came in cold. Emergency work prioritizes stabilization, care follows clinical need rather than standing or payment, and nothing anyone did before they walked in changes what happens next. It is practical, compassionate, exhausted, and under-supplied.",
-        "hiddenInfo": "The current supply failure has forced rationing, leaving staff to make explicit, difficult decisions about limited medicine right in front of the people affected. Eyla Marris works here quietly despite living inside the Black Pennant's compound, while Maela Drin covers whatever the Last Line Company can spare. Neither arrangement is formal, and both would collapse under scrutiny. Patients arrive while they are being pursued, and staff regularly identify restraint damage on people who have not said where they came from. Emergency work prioritizes stabilization. Onward referral follows clinical need and patient choice where feasible, with receiving capacity and safe transport confirmed. Needing advanced care does not trigger an automatic Vexorath referral or transfer control of a patient to a House. The house's hardest recurring tension is the collision between gang loyalty and patient protection. Treating someone does not oblige the staff to surrender them, yet refusing to hand someone over carries consequences the building cannot absorb. Stealing medical supplies from this building is among the few acts that reliably end a person's welcome in Dustfall.",
-        "x": 52,
-        "y": 65,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbaf8b17-fb01-4296-9800-df9659816a50.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Treatment Room": true,
-          "Modification Injury Bench": true,
-          "Recovery Cots": true,
-          "Quiet Consultation Room": true,
-          "Medical Supply Locker": true,
-          "Refugee Intake Corner": true,
-          "Prosthetic Repair Table": true,
-          "Emergency Flight Landing Pad": true,
-          "Volunteer Treatment Station": true
-        }
+        "entryAreaId": "Main Treatment Room",
+        "parentRegion": "Frontier Edge"
       },
       "Order": {
         "order": 8
+      },
+      "Transform": {
+        "position": {
+          "x": 52,
+          "y": 65
+        }
+      },
+      "Name": {
+        "name": "Frontier Care House"
+      },
+      "Description": {
+        "text": "The Frontier Care House is Dustfall's medical and civilian support location, set apart from the bars and the repair district. It is a low building of cargo modules and old stone with reinforced glass along one side, sealed harder than anything else in the settlement because dust and clinical work do not mix, and lit evenly by good lamps rather than by the hard daylight outside. It handles treatment, recovery, trauma care, and refugee assistance with no major-house institution behind it, surviving because people keep bringing supplies, labor, and patients. The equipment is advanced and maintained by people who have no manufacturer to call, so what runs short is stock and consumables rather than capability. Ordinary work fills most days: a child's fever, a crushed hand out of a salvage yard, a pregnancy followed through, an elderly resident whose systems failed and who came in cold. Emergency work prioritizes stabilization, care follows clinical need rather than standing or payment, and nothing anyone did before they walked in changes what happens next. It is practical, compassionate, exhausted, and under-supplied."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The current supply failure has forced rationing, leaving staff to make explicit, difficult decisions about limited medicine right in front of the people affected. Eyla Marris works here quietly despite living inside the Black Pennant's compound, while Maela Drin covers whatever the Last Line Company can spare. Neither arrangement is formal, and both would collapse under scrutiny. Patients arrive while they are being pursued, and staff regularly identify restraint damage on people who have not said where they came from. Emergency work prioritizes stabilization. Onward referral follows clinical need and patient choice where feasible, with receiving capacity and safe transport confirmed. Needing advanced care does not trigger an automatic Vexorath referral or transfer control of a patient to a House. The house's hardest recurring tension is the collision between gang loyalty and patient protection. Treating someone does not oblige the staff to surrender them, yet refusing to hand someone over carries consequences the building cannot absorb. Stealing medical supplies from this building is among the few acts that reliably end a person's welcome in Dustfall."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbaf8b17-fb01-4296-9800-df9659816a50.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

@@ -3,7 +3,6 @@
     "id": "Race",
     "components": {
       "TraitCategory": {
-        "name": "Race",
         "maxSelections": 1,
         "traits": [
           "Starian",
@@ -13,12 +12,17 @@
           "zwlIrWWV",
           "Zencadian",
           "qZBV7Nph"
-        ],
-        "description": "🧬 Choose one of seven biological species.\n\nSuggested aptitudes are shown; optional alternatives can be specified in Background."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 0
+      },
+      "Name": {
+        "name": "Race"
+      },
+      "Description": {
+        "text": "🧬 Choose one of seven biological species.\n\nSuggested aptitudes are shown; optional alternatives can be specified in Background."
       }
     }
   },
@@ -26,7 +30,6 @@
     "id": "Origin",
     "components": {
       "TraitCategory": {
-        "name": "Origin",
         "maxSelections": 1,
         "traits": [
           "Starian — Nexara",
@@ -42,12 +45,17 @@
           "Olyth — Xeon",
           "Zencadian — Vigil",
           "Elyri — Aethrys"
-        ],
-        "description": "🌍 Choose an origin supported by your species.\n\nDefault bonuses are shown; alternatives remain within that origin’s approved pool."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 1
+      },
+      "Name": {
+        "name": "Origin"
+      },
+      "Description": {
+        "text": "🌍 Choose an origin supported by your species.\n\nDefault bonuses are shown; alternatives remain within that origin’s approved pool."
       }
     }
   },
@@ -55,7 +63,6 @@
     "id": "Faction",
     "components": {
       "TraitCategory": {
-        "name": "Faction",
         "maxSelections": 1,
         "traits": [
           "Castro",
@@ -120,12 +127,17 @@
           "General Starian",
           "No House",
           "Colonist on Pilgrimage"
-        ],
-        "description": "🏛️ Choose a formative House or culture.\n\nStarians raised on Nexara may also choose General Starian or No House; Starians raised on Xeon take Colonist on Pilgrimage. Current affiliation is separate; no automatic kinship or rank."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 2
+      },
+      "Name": {
+        "name": "Faction"
+      },
+      "Description": {
+        "text": "🏛️ Choose a formative House or culture.\n\nStarians raised on Nexara may also choose General Starian or No House; Starians raised on Xeon take Colonist on Pilgrimage. Current affiliation is separate; no automatic kinship or rank."
       }
     }
   },
@@ -133,19 +145,23 @@
     "id": "Age",
     "components": {
       "TraitCategory": {
-        "name": "Age",
         "maxSelections": 1,
         "traits": [
           "Teenager",
           "Young adult",
           "Adult",
           "Older adult"
-        ],
-        "description": "🌱 Choose a life stage and enter a species-appropriate exact age in Background."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 3
+      },
+      "Name": {
+        "name": "Age"
+      },
+      "Description": {
+        "text": "🌱 Choose a life stage and enter a species-appropriate exact age in Background."
       }
     }
   },
@@ -153,10 +169,8 @@
     "id": "Affinity",
     "components": {
       "TraitCategory": {
-        "name": "Affinity",
         "maxSelections": 1,
         "traits": [],
-        "description": "✨ Choose an eligible affinity expression or Elyri embodiment.",
         "subcategories": [
           {
             "name": "Starian affinity",
@@ -228,6 +242,12 @@
       "Template": {},
       "Order": {
         "order": 4
+      },
+      "Name": {
+        "name": "Affinity"
+      },
+      "Description": {
+        "text": "✨ Choose an eligible affinity expression or Elyri embodiment."
       }
     }
   },
@@ -235,7 +255,6 @@
     "id": "Magic",
     "components": {
       "TraitCategory": {
-        "name": "Magic",
         "maxSelections": 1,
         "traits": [
           "No prior magic study",
@@ -250,12 +269,17 @@
           "Route marks and movement assistance",
           "Authentication and working upkeep",
           "Ice workings — Corsair tradition"
-        ],
-        "description": "✨ Choose one eligible learned discipline, or No prior magic study.\n\nStarian starting access requires Corsair or Sol."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 5
+      },
+      "Name": {
+        "name": "Magic"
+      },
+      "Description": {
+        "text": "✨ Choose one eligible learned discipline, or No prior magic study.\n\nStarian starting access requires Corsair or Sol."
       }
     }
   },
@@ -263,7 +287,6 @@
     "id": "Combat Style",
     "components": {
       "TraitCategory": {
-        "name": "Combat Style",
         "maxSelections": 1,
         "traits": [
           "No formal style",
@@ -300,12 +323,17 @@
           "Luxaryn / Vorreth power striking",
           "Thovex / Yalven ambush practice",
           "Orvessa / Veyth counterstrike method"
-        ],
-        "description": "🥋 Choose actual prior training or No formal style.\n\nHouse traditions require the appropriate formative history."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 6
+      },
+      "Name": {
+        "name": "Combat Style"
+      },
+      "Description": {
+        "text": "🥋 Choose actual prior training or No formal style.\n\nHouse traditions require the appropriate formative history."
       }
     }
   },
@@ -313,7 +341,6 @@
     "id": "Upbringing",
     "components": {
       "TraitCategory": {
-        "name": "Upbringing",
         "maxSelections": 1,
         "traits": [
           "Civic neighborhood",
@@ -328,12 +355,17 @@
           "Competitive household",
           "Displaced household",
           "Technical habitat household"
-        ],
-        "description": "🏠 Choose the circumstances that shaped you.\n\nDefault bonuses are shown."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 7
+      },
+      "Name": {
+        "name": "Upbringing"
+      },
+      "Description": {
+        "text": "🏠 Choose the circumstances that shaped you.\n\nDefault bonuses are shown."
       }
     }
   },
@@ -341,10 +373,8 @@
     "id": "Occupation",
     "components": {
       "TraitCategory": {
-        "name": "Occupation",
         "maxSelections": 1,
         "traits": [],
-        "description": "🛠️ Choose one current, former or learning role. Each choice grants its listed skills directly. Beginners use the training version; teenagers have supervised junior preparation. A role supplies no employer, wages or license.",
         "subcategories": [
           {
             "name": "General roles",
@@ -449,6 +479,12 @@
       "Template": {},
       "Order": {
         "order": 8
+      },
+      "Name": {
+        "name": "Occupation"
+      },
+      "Description": {
+        "text": "🛠️ Choose one current, former or learning role. Each choice grants its listed skills directly. Beginners use the training version; teenagers have supervised junior preparation. A role supplies no employer, wages or license."
       }
     }
   },
@@ -456,7 +492,6 @@
     "id": "Skills Studied",
     "components": {
       "TraitCategory": {
-        "name": "Skills Studied",
         "maxSelections": 2,
         "traits": [
           "Studied: Climbing",
@@ -633,12 +668,17 @@
           "Studied: Invocation",
           "Studied: Arcane Inspection",
           "Studied: Arcane Upkeep"
-        ],
-        "description": "📚 Optional: choose up to two actual prior studies.\n\nTeenagers skip this field."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 9
+      },
+      "Name": {
+        "name": "Skills Studied"
+      },
+      "Description": {
+        "text": "📚 Optional: choose up to two actual prior studies.\n\nTeenagers skip this field."
       }
     }
   },
@@ -646,7 +686,6 @@
     "id": "Personal Traits",
     "components": {
       "TraitCategory": {
-        "name": "Personal Traits",
         "maxSelections": 1,
         "traits": [
           "Calm",
@@ -665,12 +704,17 @@
           "Steady",
           "Precise",
           "Forceful"
-        ],
-        "description": "💬 Choose one weighted tendency.\n\nYou may describe a second unweighted tendency in Background."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 10
+      },
+      "Name": {
+        "name": "Personal Traits"
+      },
+      "Description": {
+        "text": "💬 Choose one weighted tendency.\n\nYou may describe a second unweighted tendency in Background."
       }
     }
   },
@@ -678,7 +722,6 @@
     "id": "Motivation",
     "components": {
       "TraitCategory": {
-        "name": "Motivation",
         "maxSelections": 1,
         "traits": [
           "Independence",
@@ -693,12 +736,17 @@
           "Prosperity",
           "Repair a wrong",
           "q2QKKbG8"
-        ],
-        "description": "🧭 Choose what you currently want.\n\nIt guides opportunities without deciding your actions."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 11
+      },
+      "Name": {
+        "name": "Motivation"
+      },
+      "Description": {
+        "text": "🧭 Choose what you currently want.\n\nIt guides opportunities without deciding your actions."
       }
     }
   },
@@ -706,7 +754,6 @@
     "id": "Gear Set",
     "components": {
       "TraitCategory": {
-        "name": "Gear Set",
         "maxSelections": 1,
         "traits": [
           "Decline optional bundle",
@@ -730,12 +777,17 @@
           "fdlLg5d0",
           "AWOSjoFo",
           "Hx7dJifB"
-        ],
-        "description": "🎒 Choose one compatible optional bundle or decline.\n\nThe story start controls actual possession, custody and duplicate items."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 12
+      },
+      "Name": {
+        "name": "Gear Set"
+      },
+      "Description": {
+        "text": "🎒 Choose one compatible optional bundle or decline.\n\nThe story start controls actual possession, custody and duplicate items."
       }
     }
   },
@@ -743,7 +795,6 @@
     "id": "Appearance Builder",
     "components": {
       "TraitCategory": {
-        "name": "Appearance Builder",
         "maxSelections": 25,
         "traits": [],
         "subcategories": [
@@ -1584,12 +1635,17 @@
               "Expression - Blank Stare"
             ]
           }
-        ],
-        "description": "🎨 Create your character's look.\n\nChoose up to 25 details across style, hair, eyes, clothing, pose and more. Pick only what matters to you—you can leave any group blank. If you skip this step, your portrait will use Dsar's Modern Anime style and a three-quarter-body view.\n\nSome looks depend on species: Starians keep natural skin tones, and Zencadians are grey-skinned, tall and narrow."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 13
+      },
+      "Name": {
+        "name": "Appearance Builder"
+      },
+      "Description": {
+        "text": "🎨 Create your character's look.\n\nChoose up to 25 details across style, hair, eyes, clothing, pose and more. Pick only what matters to you—you can leave any group blank. If you skip this step, your portrait will use Dsar's Modern Anime style and a three-quarter-body view.\n\nSome looks depend on species: Starians keep natural skin tones, and Zencadians are grey-skinned, tall and narrow."
       }
     }
   }

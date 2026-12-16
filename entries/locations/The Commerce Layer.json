@@ -3,41 +3,49 @@
     "id": "The Commerce Layer",
     "components": {
       "Location": {
-        "name": "The Commerce Layer",
-        "region": "The Arena Bowl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 5,
-        "basicInfo": "The Commerce Layer runs through Korrvane's middle elevation as a dense, loud band of trade and social life. Shops stack vertically along layered stone-and-storm-metal terraces, vendors clamp their stalls directly to platform edges, and goods move through both foot traffic and open flight lanes at once. Suspended bridges cross between the terraces, while the whole vertical stretch is strung with banners, awnings, and delivery lines that move continuously in the high wind. Couriers work the layer hard, dropping to counter height and lifting away without landing, while lifts and ramps bring up everyone arriving from the Lower Grounds with heavy cargo or without personal flight. It is where the city shops, drinks, prepares for brackets, trades with Corsairs, and argues about matches long after they end. The commercial rhythm follows the tournament bracket: supply stalls swell before a major week, food routes fill as soon as the Arena empties, and the bars stay loud until the arguments have been settled or abandoned. Away from that rhythm, it is simply where residents buy training clothes, replace a broken tool, eat between shifts, and complain about the price of everything. Deliveries are refused politely when a manifest looks wrong, and everyone along the rail hears about it before the day is out.",
-        "hiddenInfo": "Information is the layer's most valuable commodity and the least regulated. The Public Rumor Rail moves news faster than official notices, which makes it useful to commentators, vendors, and anyone who needs a story circulating before the judges rule. The Gray Area is Caelthorn's bar: the drinks are excellent, the prices fair, and the staff know more than they should, which is precisely the service being sold. Across the layer, The Ascent draws the opposite crowd: Zelvaris fighters and technical regulars locked in a running argument over whether Caelthorn should remain tournament-eligible at all. Betting rumors, blackmail leverage, and bracket-week price manipulation all pass through here before they reach anywhere that keeps records. The Corsair post rotates cargo that nobody inventories publicly, and the Bracket Supply Market's expansion before a major bracket is a reliable early indicator of how large the crowd expects the event to be. Luxaryn's grip on the food route is relational rather than legal, and it holds because breaking it would cost more relationships than it would gain.",
-        "x": 130,
-        "y": 108,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1d620f3-6587-43ad-bb99-4bd95bee4838.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Ascent": true,
-          "The Gray Area": true,
-          "Short Shock Express": true,
-          "Platform Vendor Rows": true,
-          "Bracket Supply Market": true,
-          "Mid-Layer Food Flight": true,
-          "Second Landing": true,
-          "Public Rumor Rail": true
-        }
+        "entryAreaId": "The Ascent",
+        "parentRegion": "The Arena Bowl"
       },
       "Order": {
         "order": 28
+      },
+      "Transform": {
+        "position": {
+          "x": 130,
+          "y": 108
+        }
+      },
+      "Name": {
+        "name": "The Commerce Layer"
+      },
+      "Description": {
+        "text": "The Commerce Layer runs through Korrvane's middle elevation as a dense, loud band of trade and social life. Shops stack vertically along layered stone-and-storm-metal terraces, vendors clamp their stalls directly to platform edges, and goods move through both foot traffic and open flight lanes at once. Suspended bridges cross between the terraces, while the whole vertical stretch is strung with banners, awnings, and delivery lines that move continuously in the high wind. Couriers work the layer hard, dropping to counter height and lifting away without landing, while lifts and ramps bring up everyone arriving from the Lower Grounds with heavy cargo or without personal flight. It is where the city shops, drinks, prepares for brackets, trades with Corsairs, and argues about matches long after they end. The commercial rhythm follows the tournament bracket: supply stalls swell before a major week, food routes fill as soon as the Arena empties, and the bars stay loud until the arguments have been settled or abandoned. Away from that rhythm, it is simply where residents buy training clothes, replace a broken tool, eat between shifts, and complain about the price of everything. Deliveries are refused politely when a manifest looks wrong, and everyone along the rail hears about it before the day is out."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Information is the layer's most valuable commodity and the least regulated. The Public Rumor Rail moves news faster than official notices, which makes it useful to commentators, vendors, and anyone who needs a story circulating before the judges rule. The Gray Area is Caelthorn's bar: the drinks are excellent, the prices fair, and the staff know more than they should, which is precisely the service being sold. Across the layer, The Ascent draws the opposite crowd: Zelvaris fighters and technical regulars locked in a running argument over whether Caelthorn should remain tournament-eligible at all. Betting rumors, blackmail leverage, and bracket-week price manipulation all pass through here before they reach anywhere that keeps records. The Corsair post rotates cargo that nobody inventories publicly, and the Bracket Supply Market's expansion before a major bracket is a reliable early indicator of how large the crowd expects the event to be. Luxaryn's grip on the food route is relational rather than legal, and it holds because breaking it would cost more relationships than it would gain."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1d620f3-6587-43ad-bb99-4bd95bee4838.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

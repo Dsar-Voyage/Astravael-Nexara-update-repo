@@ -3,33 +3,43 @@
     "id": "Inshore Turquoise",
     "components": {
       "Region": {
-        "x": 2,
-        "y": -5,
-        "name": "Inshore Turquoise",
-        "basicInfo": "[Transit · Moderate] Close to land on two sides, this water still reads as open sea: pale turquoise where the light gets into it, darker in the troughs, foam-laced at the tops. The green of the Verdant Coast shows south and east. The turquoise is strongest in the middle of the frame and gives way to a heavier tone where the water runs out toward the open side. Cloud is light. Light reaches through the pale water far enough to come back with a faint yellow in it. Fliers making the coast have the shoreline in sight for the rest of the run and usually lose height over water before crossing it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7063f491-bb9e-4f18-b339-3780ca94b252.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under Inshore Turquoise: a flier who loses a heading here has only the sun to correct it. A downed traveller is a rescue only if someone saw them go down.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 2,
+          "y": -5
+        }
       },
       "Order": {
         "order": 73
+      },
+      "Name": {
+        "name": "Inshore Turquoise"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Close to land on two sides, this water still reads as open sea: pale turquoise where the light gets into it, darker in the troughs, foam-laced at the tops. The green of the Verdant Coast shows south and east. The turquoise is strongest in the middle of the frame and gives way to a heavier tone where the water runs out toward the open side. Cloud is light. Light reaches through the pale water far enough to come back with a faint yellow in it. Fliers making the coast have the shoreline in sight for the rest of the run and usually lose height over water before crossing it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under Inshore Turquoise: a flier who loses a heading here has only the sun to correct it. A downed traveller is a rescue only if someone saw them go down."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7063f491-bb9e-4f18-b339-3780ca94b252.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

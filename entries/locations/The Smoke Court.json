@@ -3,41 +3,49 @@
     "id": "The Smoke Court",
     "components": {
       "Location": {
-        "name": "The Smoke Court",
-        "region": "Cinderline Junction",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "basicInfo": "The Smoke Court is Ignivex's dispute-settlement chamber — a civic institution rather than a royal court, where people are expected to speak plainly and accept the heat of the truth. Citizens bring personal conflicts, family grievances, public insults, broken agreements, and honor disputes here to be settled. The Court is a working chamber rather than a palace: it is built around a level speaking floor with benches ringing it, side rooms for family matters, an antechamber hazed with warm smoke from low vents, and a record desk where everything said on the floor is written down. The stone is dark, the light is muted red, and the acoustics are built to carry a raised voice cleanly to the back rows rather than to soften it. Ordinary days bring merchants whose dispute outgrew a market bench, neighbors whose argument outgrew a row step, families with grievances they cannot hold at home, and citizens facing public accountability in front of people who know them. What the chamber demands is plain speech, and what it refuses is evasion: a party found at fault is expected to stand and say plainly what they did rather than have it said for them. Every proceeding generates written records that go on to the city's archive vaults. Selyra Volen serves and speaks in the chamber, and she lets people shout.",
-        "hiddenInfo": "Selyra's method is deliberate: anger reveals the truth faster than politeness, so she permits the shouting and waits for what comes out in the heat of it. Once the truth surfaces, she expects accountability immediately, and excuses do not survive long in her chamber — which is why some parties arrive having carefully rehearsed their defense and leave having admitted something they never meant to say aloud. Ignivex culture backs this directness up; public argument is not shameful here, and it is normal for two people to shout at each other across the Speaking Floor and eat together afterward if the truth was reached. The Court is also where the city's wider frictions converge. Market disputes that outgrew the Dispute Bench, neighborhood grievances that outgrew the Row Step, and forge accusations of sabotage all arrive as private conflicts with political shadows attached. Every proceeding generates formal records, and the city's archive vaults sit in Meravil Ash Hall, which connects here — meaning the house that counts casualties also holds what was said.",
-        "x": -34,
-        "y": -234,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ceb4625-4ece-41ce-a8ea-f2a59a5d9c2b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Speaking Floor": true,
-          "Selyra’s Chamber": true,
-          "The Grievance Benches": true,
-          "The Family Rooms": true,
-          "The Accountability Step": true,
-          "The Waiting Smoke": true,
-          "The Record Desk": true,
-          "The Verbal Duel Ring": true
-        }
+        "entryAreaId": "The Speaking Floor",
+        "parentRegion": "Cinderline Junction"
       },
       "Order": {
         "order": 124
+      },
+      "Transform": {
+        "position": {
+          "x": -34,
+          "y": -234
+        }
+      },
+      "Name": {
+        "name": "The Smoke Court"
+      },
+      "Description": {
+        "text": "The Smoke Court is Ignivex's dispute-settlement chamber — a civic institution rather than a royal court, where people are expected to speak plainly and accept the heat of the truth. Citizens bring personal conflicts, family grievances, public insults, broken agreements, and honor disputes here to be settled. The Court is a working chamber rather than a palace: it is built around a level speaking floor with benches ringing it, side rooms for family matters, an antechamber hazed with warm smoke from low vents, and a record desk where everything said on the floor is written down. The stone is dark, the light is muted red, and the acoustics are built to carry a raised voice cleanly to the back rows rather than to soften it. Ordinary days bring merchants whose dispute outgrew a market bench, neighbors whose argument outgrew a row step, families with grievances they cannot hold at home, and citizens facing public accountability in front of people who know them. What the chamber demands is plain speech, and what it refuses is evasion: a party found at fault is expected to stand and say plainly what they did rather than have it said for them. Every proceeding generates written records that go on to the city's archive vaults. Selyra Volen serves and speaks in the chamber, and she lets people shout."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Selyra's method is deliberate: anger reveals the truth faster than politeness, so she permits the shouting and waits for what comes out in the heat of it. Once the truth surfaces, she expects accountability immediately, and excuses do not survive long in her chamber — which is why some parties arrive having carefully rehearsed their defense and leave having admitted something they never meant to say aloud. Ignivex culture backs this directness up; public argument is not shameful here, and it is normal for two people to shout at each other across the Speaking Floor and eat together afterward if the truth was reached. The Court is also where the city's wider frictions converge. Market disputes that outgrew the Dispute Bench, neighborhood grievances that outgrew the Row Step, and forge accusations of sabotage all arrive as private conflicts with political shadows attached. Every proceeding generates formal records, and the city's archive vaults sit in Meravil Ash Hall, which connects here — meaning the house that counts casualties also holds what was said."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ceb4625-4ece-41ce-a8ea-f2a59a5d9c2b.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

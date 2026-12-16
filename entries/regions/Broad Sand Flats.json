@@ -3,33 +3,43 @@
     "id": "Broad Sand Flats",
     "components": {
       "Region": {
-        "x": 18,
-        "y": -18,
-        "name": "Broad Sand Flats",
-        "basicInfo": "[Transit · Moderate] Broad sand flats run through this part of the barrens, broken by weathered rock stubs and shallow dry channels that carry nothing at all. Scrub grows thinly along the channel margins. The light is unrelenting and the ground gives its heat back long after the glare has gone. Channel floors are smooth pale grit, firm and set a little below the flats, and the rock stubs are rounded, pitted and too low to shelter anything. A flier has level ground the whole way across and no reason to use it.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/13f9e754-f01d-4a66-974b-3fa7fbdfda04.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "Sand at Broad Sand Flats is firm on the flats, laborious in the drifts, and dust rides every gust. Water stations do not exist out here; the Routehead has the last one.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 18,
+          "y": -18
+        }
       },
       "Order": {
         "order": 281
+      },
+      "Name": {
+        "name": "Broad Sand Flats"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Broad sand flats run through this part of the barrens, broken by weathered rock stubs and shallow dry channels that carry nothing at all. Scrub grows thinly along the channel margins. The light is unrelenting and the ground gives its heat back long after the glare has gone. Channel floors are smooth pale grit, firm and set a little below the flats, and the rock stubs are rounded, pitted and too low to shelter anything. A flier has level ground the whole way across and no reason to use it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Sand at Broad Sand Flats is firm on the flats, laborious in the drifts, and dust rides every gust. Water stations do not exist out here; the Routehead has the last one."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/13f9e754-f01d-4a66-974b-3fa7fbdfda04.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

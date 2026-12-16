@@ -3,41 +3,49 @@
     "id": "The Recovery Yards",
     "components": {
       "Location": {
-        "name": "The Recovery Yards",
-        "region": "The Stacked City",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Recovery Yards sit downhill from the Arena and make Korrvane's combat culture believable, because the city does not pretend injuries vanish once the crowd leaves. Clinics, open benches, rehabilitation platforms and consultation rooms handle tournament, training and flight injuries alike, alongside ordinary civilian wellness. It is quieter than the Arena, practical, honest and socially exposed. The yards are low, wide and sheltered, built in stone and storm-metal with windbreaks around the open courts so treatment is not conducted in a gale, and the emergency drop lane from the Medic Gate comes down directly into them. Natural Starian healing carries much of the work, supported by medics, trainers and suitable healing practice, and the pace of it is slower than anyone competing would like. Traffic runs heaviest after a bracket closes and never falls to nothing: flight-lane injuries, training strains, work injuries from the Lower Grounds and residents managing long-standing damage all arrive on ordinary days. Families wait in the open courts, house representatives argue readiness in the consultation rooms, and the registry desk quietly decides who is competing next week. Required rest is recorded and enforced, a fighter who refuses treatment risks suspension, and nobody here is impressed by an argument about standing.\n\nWork on offer here: Korrvane — Wounds That Don't Match (ask Bostarix Orvantis).",
-        "hiddenInfo": "Post-match traffic funnels straight here from the Medic Gate, which puts people who just fought each other in the same waiting areas while the adrenaline is still burning off. The Rival Waiting Steps are notorious for exactly this, and some of the city's longest friendships and worst feuds started on them. The Injury Registry Desk does more than schedule rest: it tracks required recovery periods, medical restrictions and suspicious damage patterns, and a fighter turning up repeatedly with injuries that do not match their declared matches becomes a name the desk watches. Trainers argue in the consultation rooms over whether a contender is genuinely ready, and houses lean on those arguments when a bracket slot is at stake. Concealed injuries and illegal preparation both surface here first, usually because a medic noticed something that a registrar did not. The Zelvaris Recovery Annex runs a harder rehabilitation program under Eshmunar Zelvaris's frequent oversight, connected to but deliberately distinct from the Recovery Grind Benches inside Zelvaris Quarter.",
-        "x": 211,
-        "y": -27,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b824d34-bd10-4954-9760-2d7e62bb7322.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Impact Clinic": true,
-          "Ice-Wrap Benches": true,
-          "Quiet Stretch Platforms": true,
-          "Public Recovery Court": true,
-          "Trainer Consultation Rooms": true,
-          "Injury Registry Desk": true,
-          "Rival Waiting Steps": true,
-          "Zelvaris Recovery Annex": true
-        }
+        "entryAreaId": "Impact Clinic",
+        "parentRegion": "The Stacked City"
       },
       "Order": {
         "order": 32
+      },
+      "Transform": {
+        "position": {
+          "x": 211,
+          "y": -27
+        }
+      },
+      "Name": {
+        "name": "The Recovery Yards"
+      },
+      "Description": {
+        "text": "The Recovery Yards sit downhill from the Arena and make Korrvane's combat culture believable, because the city does not pretend injuries vanish once the crowd leaves. Clinics, open benches, rehabilitation platforms and consultation rooms handle tournament, training and flight injuries alike, alongside ordinary civilian wellness. It is quieter than the Arena, practical, honest and socially exposed. The yards are low, wide and sheltered, built in stone and storm-metal with windbreaks around the open courts so treatment is not conducted in a gale, and the emergency drop lane from the Medic Gate comes down directly into them. Natural Starian healing carries much of the work, supported by medics, trainers and suitable healing practice, and the pace of it is slower than anyone competing would like. Traffic runs heaviest after a bracket closes and never falls to nothing: flight-lane injuries, training strains, work injuries from the Lower Grounds and residents managing long-standing damage all arrive on ordinary days. Families wait in the open courts, house representatives argue readiness in the consultation rooms, and the registry desk quietly decides who is competing next week. Required rest is recorded and enforced, a fighter who refuses treatment risks suspension, and nobody here is impressed by an argument about standing.\n\nWork on offer here: Korrvane — Wounds That Don't Match (ask Bostarix Orvantis)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Post-match traffic funnels straight here from the Medic Gate, which puts people who just fought each other in the same waiting areas while the adrenaline is still burning off. The Rival Waiting Steps are notorious for exactly this, and some of the city's longest friendships and worst feuds started on them. The Injury Registry Desk does more than schedule rest: it tracks required recovery periods, medical restrictions and suspicious damage patterns, and a fighter turning up repeatedly with injuries that do not match their declared matches becomes a name the desk watches. Trainers argue in the consultation rooms over whether a contender is genuinely ready, and houses lean on those arguments when a bracket slot is at stake. Concealed injuries and illegal preparation both surface here first, usually because a medic noticed something that a registrar did not. The Zelvaris Recovery Annex runs a harder rehabilitation program under Eshmunar Zelvaris's frequent oversight, connected to but deliberately distinct from the Recovery Grind Benches inside Zelvaris Quarter."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b824d34-bd10-4954-9760-2d7e62bb7322.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

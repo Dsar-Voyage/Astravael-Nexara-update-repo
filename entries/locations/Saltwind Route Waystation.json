@@ -3,36 +3,49 @@
     "id": "Saltwind Route Waystation",
     "components": {
       "Location": {
-        "name": "Saltwind Route Waystation",
-        "region": "Saltwind Fringe",
-        "complexityType": "wilderness",
-        "detailType": "detailed",
-        "radius": 4,
-        "x": 0,
-        "y": 0,
-        "basicInfo": "An unmanned waystation along the coastal freight corridor gives route teamsters a place to rest and check their loads. The station itself is a reinforced composite shelter equipped with a basic water supply, though the surrounding salt scrub attracts Tideclaws from the nearby shore and Trailhounds from the inland routes.",
-        "hiddenInfo": "The waystation is officially maintained by Helvyra's route administration, though their visits are infrequent. Tideclaws scavenge among dropped cargo and food waste left on the ground, while Trailhound packs treat the station perimeter as a territorial boundary — they do not enter the shelter grounds, but they patrol the surrounding approaches. Occasional smuggler crews also use the station as a quiet transfer point outside city jurisdiction.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ec1a9cb-df45-4a12-83db-2152512c8be6.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Waystation Shelter": true,
-          "Cargo Staging Flat": true,
-          "Salt Scrub Perimeter": true
-        }
+        "entryAreaId": "Waystation Shelter",
+        "parentRegion": "Saltwind Fringe"
       },
       "Order": {
         "order": 135
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Saltwind Route Waystation"
+      },
+      "Description": {
+        "text": "An unmanned waystation along the coastal freight corridor gives route teamsters a place to rest and check their loads. The station itself is a reinforced composite shelter equipped with a basic water supply, though the surrounding salt scrub attracts Tideclaws from the nearby shore and Trailhounds from the inland routes."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "The waystation is officially maintained by Helvyra's route administration, though their visits are infrequent. Tideclaws scavenge among dropped cargo and food waste left on the ground, while Trailhound packs treat the station perimeter as a territorial boundary — they do not enter the shelter grounds, but they patrol the surrounding approaches. Occasional smuggler crews also use the station as a quiet transfer point outside city jurisdiction."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ec1a9cb-df45-4a12-83db-2152512c8be6.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 4
       }
     }
   }

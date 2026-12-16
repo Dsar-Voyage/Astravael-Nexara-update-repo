@@ -3,39 +3,49 @@
     "id": "The Curfew Corridors",
     "components": {
       "Location": {
-        "name": "The Curfew Corridors",
-        "region": "WXZolOXs",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 1,
-        "x": 13,
-        "y": -6,
-        "basicInfo": "Dense residential blockwork grows tighter as it approaches the inner city, where heavy curfew gates stand across the through-routes and close strictly on schedule. Gray panels rise four and five stories tall, joined above the ground-level passages by enclosed walkways and served by stair towers set at the corners. Everything in this district is controlled by the clock—the gates open at shift-start, seal shut at curfew, and the hours in between offer the only freedom of movement that residents have. Outside the inner circle, the corridors form Quilrath's most tightly regulated residential ground.",
-        "hiddenInfo": "The curfew gate schedule maintains a deliberate fifteen-minute gap between the closing of the eastern and western gates, an arrangement Dravon uses to funnel late movement through a single monitored corridor. Nivarek installed this timing asymmetry and tracks everyone who uses the gap; it functions as a loyalty test disguised as an administrative oversight. Three residents have already been quietly relocated to outer housing after being flagged by the gap-monitoring system. The gate operators know about the asymmetry, treating it as a professional hazard they cannot openly discuss.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/61035a71-acbe-48a1-9bfd-8afe20791cb5.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "East Curfew Gate": true,
-          "Central Corridor": true,
-          "West Curfew Gate": true,
-          "Block 9 Stair Tower": true,
-          "Walkway Junction": true,
-          "Curfew Administration Office": true
-        }
+        "entryAreaId": "East Curfew Gate",
+        "parentRegion": "WXZolOXs"
       },
       "Order": {
         "order": 156
+      },
+      "Transform": {
+        "position": {
+          "x": 13,
+          "y": -6
+        }
+      },
+      "Name": {
+        "name": "The Curfew Corridors"
+      },
+      "Description": {
+        "text": "Dense residential blockwork grows tighter as it approaches the inner city, where heavy curfew gates stand across the through-routes and close strictly on schedule. Gray panels rise four and five stories tall, joined above the ground-level passages by enclosed walkways and served by stair towers set at the corners. Everything in this district is controlled by the clock—the gates open at shift-start, seal shut at curfew, and the hours in between offer the only freedom of movement that residents have. Outside the inner circle, the corridors form Quilrath's most tightly regulated residential ground."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The curfew gate schedule maintains a deliberate fifteen-minute gap between the closing of the eastern and western gates, an arrangement Dravon uses to funnel late movement through a single monitored corridor. Nivarek installed this timing asymmetry and tracks everyone who uses the gap; it functions as a loyalty test disguised as an administrative oversight. Three residents have already been quietly relocated to outer housing after being flagged by the gap-monitoring system. The gate operators know about the asymmetry, treating it as a professional hazard they cannot openly discuss."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/61035a71-acbe-48a1-9bfd-8afe20791cb5.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

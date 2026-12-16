@@ -3,33 +3,43 @@
     "id": "The Barge Watch",
     "components": {
       "Region": {
-        "x": 5,
-        "y": -12,
-        "name": "The Barge Watch",
-        "basicInfo": "[Transit · Low] A wide band of water runs through the eastern part of the frame, the forest standing back from it on firmer ground with worked strips laid out between the two. The canopy is moderate and broken by tracks running down toward The Barge Terrace. Barge traffic is visible on the water from the higher ground. Glow off the growth under the trees counts for little here beside the working lights along the bank. The Longreach lies east beyond the water, worked and open on that side. Ground between the forest and the bank is laid out in strips that drain toward the water and stay firm to walk on.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2502c42a-d748-4230-b294-6dd946e01edd.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "The Barge Watch is walkable, crossable on foot in a day and easier from the air, where the canopy reads as one surface. Wildlife is the ordinary hazard; Starian bandits the less ordinary one, and both need story evidence.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 5,
+          "y": -12
+        }
       },
       "Order": {
         "order": 388
+      },
+      "Name": {
+        "name": "The Barge Watch"
+      },
+      "Description": {
+        "text": "[Transit · Low] A wide band of water runs through the eastern part of the frame, the forest standing back from it on firmer ground with worked strips laid out between the two. The canopy is moderate and broken by tracks running down toward The Barge Terrace. Barge traffic is visible on the water from the higher ground. Glow off the growth under the trees counts for little here beside the working lights along the bank. The Longreach lies east beyond the water, worked and open on that side. Ground between the forest and the bank is laid out in strips that drain toward the water and stay firm to walk on."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Barge Watch is walkable, crossable on foot in a day and easier from the air, where the canopy reads as one surface. Wildlife is the ordinary hazard; Starian bandits the less ordinary one, and both need story evidence."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2502c42a-d748-4230-b294-6dd946e01edd.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

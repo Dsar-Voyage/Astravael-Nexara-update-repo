@@ -3,40 +3,49 @@
     "id": "The Gate Plazas",
     "components": {
       "Location": {
-        "name": "The Gate Plazas",
-        "region": "The Arena Bowl",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Korrvane is too large for a single gate hub, so its Lunar Gates are distributed across upper, middle and lower elevations as a linked set of plazas. Each sorts a different kind of traveler, from invited Genesis traffic at the top to newcomers, non-fliers and heavy cargo at the bottom. The tone is busy, layered and precise, civic rather than militarized. The plazas are wide decks of heavy stone with bronze-black trim, built to absorb arrivals from the air and the ground at once, and each is ringed with directional lighting that sorts departing traffic before it reaches a live lane. Nothing resembling a challenge is permitted in gate approach airspace, and that rule is one of the few every district enforces identically. Contair personnel maintain the calibration and transit systems on a standing arrangement with the city, and they have opinions about the amount of impact damage Korrvane files under normal wear. Around the arrival cycles the plazas fill with porters, guides, house attendants meeting a representative, Corsair operators collecting sealed cargo and families waiting for someone who should have come through by now. Traffic swells and contracts with the bracket, overflow structure appears and goes dark again, and between cycles the decks are quiet enough to hear the banner lines working.",
-        "hiddenInfo": "The plazas are where Korrvane's self-image meets everyone else's expectations, and the friction is constant. Contair personnel maintain gate calibration and transit systems, and they are regularly exasperated by how much impact damage this city files under normal wear; the maintenance relationship runs through Tacitus's office and is more politically delicate than the technicians would like. Traveler sorting has its own quiet judgments, since routing someone to the Upper rather than the Mid plaza is a statement about their standing. Tournament Day Overflow platforms come online for major brackets and go dark again, which makes them a convenient place to arrive without joining the main record of the day. Corsair shipment lockers hold tournament goods and commercial deliveries under seal, and cargo problems here have a way of becoming everyone's problem by evening. Visitors who skip the orientation deck and walk straight into an active flight lane are a recurring source of both civic incident reports and local comedy.",
-        "x": -4,
-        "y": -199,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/46f566be-cf43-4b61-9cab-c6808e039de1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Upper Gate Plaza": true,
-          "Mid Gate Plaza": true,
-          "Lower Gate Plaza": true,
-          "Tournament Day Overflow": true,
-          "Visitor Orientation Deck": true,
-          "Contair Maintenance Alcove": true,
-          "Corsair Shipment Lockers": true
-        }
+        "entryAreaId": "Upper Gate Plaza",
+        "parentRegion": "The Arena Bowl"
       },
       "Order": {
         "order": 30
+      },
+      "Transform": {
+        "position": {
+          "x": -4,
+          "y": -199
+        }
+      },
+      "Name": {
+        "name": "The Gate Plazas"
+      },
+      "Description": {
+        "text": "Korrvane is too large for a single gate hub, so its Lunar Gates are distributed across upper, middle and lower elevations as a linked set of plazas. Each sorts a different kind of traveler, from invited Genesis traffic at the top to newcomers, non-fliers and heavy cargo at the bottom. The tone is busy, layered and precise, civic rather than militarized. The plazas are wide decks of heavy stone with bronze-black trim, built to absorb arrivals from the air and the ground at once, and each is ringed with directional lighting that sorts departing traffic before it reaches a live lane. Nothing resembling a challenge is permitted in gate approach airspace, and that rule is one of the few every district enforces identically. Contair personnel maintain the calibration and transit systems on a standing arrangement with the city, and they have opinions about the amount of impact damage Korrvane files under normal wear. Around the arrival cycles the plazas fill with porters, guides, house attendants meeting a representative, Corsair operators collecting sealed cargo and families waiting for someone who should have come through by now. Traffic swells and contracts with the bracket, overflow structure appears and goes dark again, and between cycles the decks are quiet enough to hear the banner lines working."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The plazas are where Korrvane's self-image meets everyone else's expectations, and the friction is constant. Contair personnel maintain gate calibration and transit systems, and they are regularly exasperated by how much impact damage this city files under normal wear; the maintenance relationship runs through Tacitus's office and is more politically delicate than the technicians would like. Traveler sorting has its own quiet judgments, since routing someone to the Upper rather than the Mid plaza is a statement about their standing. Tournament Day Overflow platforms come online for major brackets and go dark again, which makes them a convenient place to arrive without joining the main record of the day. Corsair shipment lockers hold tournament goods and commercial deliveries under seal, and cargo problems here have a way of becoming everyone's problem by evening. Visitors who skip the orientation deck and walk straight into an active flight lane are a recurring source of both civic incident reports and local comedy."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/46f566be-cf43-4b61-9cab-c6808e039de1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

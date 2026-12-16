@@ -3,46 +3,49 @@
     "id": "Nightglass Row",
     "components": {
       "Location": {
-        "name": "Nightglass Row",
-        "region": "Starfall Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Nightglass Row is the capital's high-end private nightlife district, an elevated promenade of invitation-only clubs, diplomatic lounges, and dining rooms with negotiated guest lists. Public figures come here to be seen by the right people and remain unseen by everyone else. It is elegant, expensive, and considerably more dangerous socially than Starfall is physically. The Row is built for quiet. Its frontages are smoked star-glass in grays and near-blacks with almost no signage, set into an older star-metal colonnade that was clearly raised for some other purpose and refitted rather than replaced. The lighting is kept low and warm so that a face at a distance remains only a shape. Corelight barely enters at street level, which is the point; the venues run their own lighting and take their hours from the district rather than the city's routing, opening as the Corelight drops and closing well before it turns. Everything on the Row carries a price, and most of it is charged twice: once for the service and once for the discretion. Admission is strictly by invitation, membership, or the word of somebody already inside, while refusal is delivered courteously at the door by staff who never explain it. Arrivals are received rather than merely let in, and noise is a sign that something has gone wrong.",
-        "hiddenInfo": "Privacy on the Row is a product: promised, priced, negotiated, and regularly breached. More Republic business is settled in the Diplomatic Lounge and the Confidential Contract Suites than in any Forum committee room, while representatives who refuse to enter one another's compounds meet in the Major-House Bars instead. Reputation brokers sit one table away from outright information brokerage, where the difference is a matter of paperwork rather than conduct. The Closed Window's absolute ban on recording made its reputation, though the persistent suspicion is that the club has preserved far more private evidence than it ever destroyed. Blackmail here rarely arrives as a threat; it arrives as a favor. Meanwhile, at least one major-house member is running underworld business through the Row's private suites, using legitimate venue security to keep out the very people who would notice.",
-        "x": 28,
-        "y": -13,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/043df295-d569-41e4-9e79-651ba6c50559.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Nightglass Promenade": true,
-          "Diplomatic Lounge": true,
-          "Private Gaming Hall": true,
-          "Restricted Performance Club": true,
-          "Major-House Bars": true,
-          "Invitation Dining Rooms": true,
-          "Rooftop Flight Lounge": true,
-          "Private Security Court": true,
-          "Quiet Exit Passage": true,
-          "Reputation Broker's Table": true,
-          "Confidential Contract Suites": true,
-          "The Closed Window": true,
-          "Morning Denial Office": true
-        }
+        "entryAreaId": "Nightglass Promenade",
+        "parentRegion": "Starfall Quarter"
       },
       "Order": {
         "order": 77
+      },
+      "Transform": {
+        "position": {
+          "x": 28,
+          "y": -13
+        }
+      },
+      "Name": {
+        "name": "Nightglass Row"
+      },
+      "Description": {
+        "text": "Nightglass Row is the capital's high-end private nightlife district, an elevated promenade of invitation-only clubs, diplomatic lounges, and dining rooms with negotiated guest lists. Public figures come here to be seen by the right people and remain unseen by everyone else. It is elegant, expensive, and considerably more dangerous socially than Starfall is physically. The Row is built for quiet. Its frontages are smoked star-glass in grays and near-blacks with almost no signage, set into an older star-metal colonnade that was clearly raised for some other purpose and refitted rather than replaced. The lighting is kept low and warm so that a face at a distance remains only a shape. Corelight barely enters at street level, which is the point; the venues run their own lighting and take their hours from the district rather than the city's routing, opening as the Corelight drops and closing well before it turns. Everything on the Row carries a price, and most of it is charged twice: once for the service and once for the discretion. Admission is strictly by invitation, membership, or the word of somebody already inside, while refusal is delivered courteously at the door by staff who never explain it. Arrivals are received rather than merely let in, and noise is a sign that something has gone wrong."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Privacy on the Row is a product: promised, priced, negotiated, and regularly breached. More Republic business is settled in the Diplomatic Lounge and the Confidential Contract Suites than in any Forum committee room, while representatives who refuse to enter one another's compounds meet in the Major-House Bars instead. Reputation brokers sit one table away from outright information brokerage, where the difference is a matter of paperwork rather than conduct. The Closed Window's absolute ban on recording made its reputation, though the persistent suspicion is that the club has preserved far more private evidence than it ever destroyed. Blackmail here rarely arrives as a threat; it arrives as a favor. Meanwhile, at least one major-house member is running underworld business through the Row's private suites, using legitimate venue security to keep out the very people who would notice."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/043df295-d569-41e4-9e79-651ba6c50559.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

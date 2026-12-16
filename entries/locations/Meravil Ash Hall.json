@@ -3,45 +3,49 @@
     "id": "Meravil Ash Hall",
     "components": {
       "Location": {
-        "name": "Meravil Ash Hall",
-        "region": "The Pale Yards",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "Meravil Ash Hall is House Meravil's district and Ignivex's civic-administrative quarter, handling casualty records, continuity planning, ration forecasting and political meetings. Ash-gray stone, black glass, muted bronze and pale ember lighting give it a cooler, more controlled feel than the Volen and Caldris districts, helped by cooling channels that make it easier on outsiders. The district is built low and screened, lit in a pale ember light that never reaches the brightness of a Volen plaza, and its cooling channels give a relief outsiders notice within a few steps. Its ordinary business is paperwork with consequences: casualty records consulted daily by families searching for a name, continuity offices planning what still runs after a bad week, ration and displacement scenarios modelled against damage reports, archive vaults holding proceedings sent on from across the city. The thin red ring and pale ash spiral of the Meravil emblem mark record halls, archive doors and administrative seals, while public Volen emblems still stand in the district's city-facing spaces. The district does not feel cowardly; it feels exhausted, and the suspicion attached to it is about its politics and its Dravon ties rather than its comfort. Where Volen districts shout and Caldris districts brace, Meravil calculates.\n\nWork on offer here: Ignivex — Rows After the Raid (ask Ilvara Meravil).",
-        "hiddenInfo": "The district does not feel cowardly; it feels exhausted. House Meravil's surrender-leaning politics grow out of casualty lists, grieving families, damaged homes, civilian exhaustion, and grim ration forecasts rather than treachery by default — and the house is far from a monolith. Seralyne Meravil leads it as a mother afraid that continued resistance will kill her child, while Vennik Meravil operates politically. Auralis Meravil dissents against surrender from inside the house, making the Controlled Meeting Rooms genuinely contested ground rather than a rubber stamp. Meanwhile, Caevan Meravil's marriage to Nyssara Dravon turns the entire district into a living pressure point. Suspicion in Ignivex attaches to precisely that family tie and to Meravil's politics — not to the district's physical comfort, whatever people say in the Emberward. Ilvara Meravil maintains the casualty records and the civic continuity function, so families searching for a name come to the district, and the numbers they are given become the political argument.",
-        "x": 130,
-        "y": 239,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fff157a-b4a2-4392-b629-d407882bb3e1.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Meravil Family Hall": true,
-          "Casualty Record Chambers": true,
-          "Civic Continuity Offices": true,
-          "Ration And Displacement Planning Rooms": true,
-          "Quiet Negotiation Salons": true,
-          "Heat-Moderated Interior Courtyards": true,
-          "Archive Vaults": true,
-          "Memorial Record Walls": true,
-          "Controlled Meeting Rooms": true,
-          "Intermediary Corridors": true,
-          "Ilvara’s Record Desk": true,
-          "The Ash Spiral Court": true
-        }
+        "entryAreaId": "Meravil Family Hall",
+        "parentRegion": "The Pale Yards"
       },
       "Order": {
         "order": 21
+      },
+      "Transform": {
+        "position": {
+          "x": 130,
+          "y": 239
+        }
+      },
+      "Name": {
+        "name": "Meravil Ash Hall"
+      },
+      "Description": {
+        "text": "Meravil Ash Hall is House Meravil's district and Ignivex's civic-administrative quarter, handling casualty records, continuity planning, ration forecasting and political meetings. Ash-gray stone, black glass, muted bronze and pale ember lighting give it a cooler, more controlled feel than the Volen and Caldris districts, helped by cooling channels that make it easier on outsiders. The district is built low and screened, lit in a pale ember light that never reaches the brightness of a Volen plaza, and its cooling channels give a relief outsiders notice within a few steps. Its ordinary business is paperwork with consequences: casualty records consulted daily by families searching for a name, continuity offices planning what still runs after a bad week, ration and displacement scenarios modelled against damage reports, archive vaults holding proceedings sent on from across the city. The thin red ring and pale ash spiral of the Meravil emblem mark record halls, archive doors and administrative seals, while public Volen emblems still stand in the district's city-facing spaces. The district does not feel cowardly; it feels exhausted, and the suspicion attached to it is about its politics and its Dravon ties rather than its comfort. Where Volen districts shout and Caldris districts brace, Meravil calculates.\n\nWork on offer here: Ignivex — Rows After the Raid (ask Ilvara Meravil)."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The district does not feel cowardly; it feels exhausted. House Meravil's surrender-leaning politics grow out of casualty lists, grieving families, damaged homes, civilian exhaustion, and grim ration forecasts rather than treachery by default — and the house is far from a monolith. Seralyne Meravil leads it as a mother afraid that continued resistance will kill her child, while Vennik Meravil operates politically. Auralis Meravil dissents against surrender from inside the house, making the Controlled Meeting Rooms genuinely contested ground rather than a rubber stamp. Meanwhile, Caevan Meravil's marriage to Nyssara Dravon turns the entire district into a living pressure point. Suspicion in Ignivex attaches to precisely that family tie and to Meravil's politics — not to the district's physical comfort, whatever people say in the Emberward. Ilvara Meravil maintains the casualty records and the civic continuity function, so families searching for a name come to the district, and the numbers they are given become the political argument."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fff157a-b4a2-4392-b629-d407882bb3e1.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

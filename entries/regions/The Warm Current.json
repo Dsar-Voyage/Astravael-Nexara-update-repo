@@ -3,33 +3,43 @@
     "id": "The Warm Current",
     "components": {
       "Region": {
-        "x": 10,
-        "y": -14,
-        "name": "The Warm Current",
-        "basicInfo": "[Transit · Moderate] Open channel water, uniformly lit, holding the thin shallow blue that makes the strait look crossable at a glance. The eastern limit is a dark shelf of the Ashen Coast; to the west there is water to the edge of sight. Nothing out here gives shelter, and a flier caught by a shift in the wind either finishes the crossing or turns back the whole way. The shelf on that side runs straight for the whole length of the cell without a bay or a break in it. Light passes into the water and comes back weakly, so the shallow reading is a matter of colour rather than of anything actually visible beneath.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42af78f3-73bc-4ae7-9228-19d870cbb776.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "The Warm Current is transit air over deep water, crossed rather than visited. Distance is the danger; the sea itself is indifferent.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 10,
+          "y": -14
+        }
       },
       "Order": {
         "order": 215
+      },
+      "Name": {
+        "name": "The Warm Current"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Open channel water, uniformly lit, holding the thin shallow blue that makes the strait look crossable at a glance. The eastern limit is a dark shelf of the Ashen Coast; to the west there is water to the edge of sight. Nothing out here gives shelter, and a flier caught by a shift in the wind either finishes the crossing or turns back the whole way. The shelf on that side runs straight for the whole length of the cell without a bay or a break in it. Light passes into the water and comes back weakly, so the shallow reading is a matter of colour rather than of anything actually visible beneath."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Warm Current is transit air over deep water, crossed rather than visited. Distance is the danger; the sea itself is indifferent."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42af78f3-73bc-4ae7-9228-19d870cbb776.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

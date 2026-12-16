@@ -3,33 +3,43 @@
     "id": "The Sand Strand",
     "components": {
       "Region": {
-        "x": 2,
-        "y": -14,
-        "name": "The Sand Strand",
-        "basicInfo": "[Transit · Low] Ridges of stone run out through the vegetation toward the water, each one carrying growth on its back and ending in bare rock. Between them the ground is soft and green. Surf comes in against the ridge ends and drains out of the hollows behind, and fliers use the ridge tops, which stay dry and level where the hollows do neither. Open Ocean holds the view west beyond the ridge ends, and inland east the cover thickens and closes into Luminous Forest. The soft ground in the hollows takes a boot in and lets it out slowly, and it closes behind a walker so that no track holds.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d181417b-24ed-4907-8f26-a7cd622831f6.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "factions": [],
-        "hiddenInfo": "The Sand Strand is a margin rather than a place: salt, rock and the swell working at both. Wildlife works the tideline; a careless camp attracts it.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 2,
+          "y": -14
+        }
       },
       "Order": {
         "order": 211
+      },
+      "Name": {
+        "name": "The Sand Strand"
+      },
+      "Description": {
+        "text": "[Transit · Low] Ridges of stone run out through the vegetation toward the water, each one carrying growth on its back and ending in bare rock. Between them the ground is soft and green. Surf comes in against the ridge ends and drains out of the hollows behind, and fliers use the ridge tops, which stay dry and level where the hollows do neither. Open Ocean holds the view west beyond the ridge ends, and inland east the cover thickens and closes into Luminous Forest. The soft ground in the hollows takes a boot in and lets it out slowly, and it closes behind a walker so that no track holds."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "The Sand Strand is a margin rather than a place: salt, rock and the swell working at both. Wildlife works the tideline; a careless camp attracts it."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d181417b-24ed-4907-8f26-a7cd622831f6.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "The Greyed Swells",
     "components": {
       "Region": {
-        "x": 5,
-        "y": -19,
-        "name": "The Greyed Swells",
-        "basicInfo": "[Transit · Moderate] Greyed blue water lifting in moderate swells, veined with foam where the crests turn over and duller in colour than the brighter seas further out. The lit faces stand out pale against troughs that keep no light at all. High cloud is slight. Light falls at an angle and picks out the swell faces on one side only. Foam breaks into short veins that follow the run of the swell and fade within a few crests. Wind is steady and moderate, and the crossing is unremarkable except for the absence of anything to fix on.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bd186023-9d2e-4c39-a045-8d96ee0ae696.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Open water with no landing under The Greyed Swells: a flier who loses a heading here has only the sun to correct it. Wildlife under the surface is possible and rarely seen; bandits do not work water this open.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 5,
+          "y": -19
+        }
       },
       "Order": {
         "order": 288
+      },
+      "Name": {
+        "name": "The Greyed Swells"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Greyed blue water lifting in moderate swells, veined with foam where the crests turn over and duller in colour than the brighter seas further out. The lit faces stand out pale against troughs that keep no light at all. High cloud is slight. Light falls at an angle and picks out the swell faces on one side only. Foam breaks into short veins that follow the run of the swell and fade within a few crests. Wind is steady and moderate, and the crossing is unremarkable except for the absence of anything to fix on."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Open water with no landing under The Greyed Swells: a flier who loses a heading here has only the sun to correct it. Wildlife under the surface is possible and rarely seen; bandits do not work water this open."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bd186023-9d2e-4c39-a045-8d96ee0ae696.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

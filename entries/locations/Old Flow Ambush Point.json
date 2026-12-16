@@ -3,37 +3,49 @@
     "id": "Old Flow Ambush Point",
     "components": {
       "Location": {
-        "name": "Old Flow Ambush Point",
-        "region": "Old Flow Road",
-        "complexityType": "wilderness",
-        "detailType": "basic",
-        "radius": 8,
-        "x": 19,
-        "y": -11,
-        "basicInfo": "Old Flow Ambush Point is a tight bend in the old flow road where lava sheets pinch the corridor route down to the width of a single hauler. Every faction with interests along the corridor knows this bottleneck well. As the most reliable ambush point on the southern route, the bend has been used at different times by the Black Pennant, the Claimants, and the Last Line Company. Convoy escorts treat the approach with the respect its history has earned.",
-        "hiddenInfo": "Control of this bend has changed hands four times this season alone. Currently, the Claimants hold the high ground with a three-person team under contract to intercept a specific Dravon courier run. The Bent Halo has also used this same bottleneck to pull refugees out of convoys by prior arrangement with sympathetic drivers. The Last Line Company carries standing orders to clear any faction blockade at the bend for paying clients and has already done so twice. Nobody owns this ground; they only borrow it.",
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d4235c6-6e2c-4d2b-b6aa-a417662dc66b.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Flow Road Approach": true,
-          "The Narrows Bend": true,
-          "Ridge Observation Post": true,
-          "Lava Ridge High Ground": true
-        }
+        "entryAreaId": "Flow Road Approach",
+        "parentRegion": "Old Flow Road"
       },
       "Order": {
         "order": 150
+      },
+      "Transform": {
+        "position": {
+          "x": 19,
+          "y": -11
+        }
+      },
+      "Name": {
+        "name": "Old Flow Ambush Point"
+      },
+      "Description": {
+        "text": "Old Flow Ambush Point is a tight bend in the old flow road where lava sheets pinch the corridor route down to the width of a single hauler. Every faction with interests along the corridor knows this bottleneck well. As the most reliable ambush point on the southern route, the bend has been used at different times by the Black Pennant, the Claimants, and the Last Line Company. Convoy escorts treat the approach with the respect its history has earned."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "basic",
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Control of this bend has changed hands four times this season alone. Currently, the Claimants hold the high ground with a three-person team under contract to intercept a specific Dravon courier run. The Bent Halo has also used this same bottleneck to pull refugees out of convoys by prior arrangement with sympathetic drivers. The Last Line Company carries standing orders to clear any faction blockade at the bend for paying clients and has already done so twice. Nobody owns this ground; they only borrow it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d4235c6-6e2c-4d2b-b6aa-a417662dc66b.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 8
       }
     }
   }

@@ -3,33 +3,43 @@
     "id": "Low Swell Passage",
     "components": {
       "Region": {
-        "x": 4,
-        "y": -3,
-        "name": "Low Swell Passage",
-        "basicInfo": "[Transit · Moderate] Steady low swell under a mostly open sky, the water pale at the crests and darkening in the troughs where the light does not reach. Scattered cloud drifts high enough to cast only faint shadow. The crests carry no foam at all, only a change of tone where the water thins near the top. Nothing breaks the surface. Light comes down at an angle and lays a broad soft sheen across the frame without concentrating anywhere. Air is even and the flying easy, which mainly means that a crossing here is a matter of endurance rather than of skill.",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/be687cfc-152b-47a0-8466-e964b5b770e0.jpg"
-          }
-        },
-        "realm": "Nexara",
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "factions": [],
-        "hiddenInfo": "Low Swell Passage is transit air over deep water, crossed rather than visited. Weather arrives from the open quarter with little warning and no shelter.",
-        "initialKnown": false
+        "parentRealm": "Nexara",
+        "gridPosition": {
+          "x": 4,
+          "y": -3
+        }
       },
       "Order": {
         "order": 41
+      },
+      "Name": {
+        "name": "Low Swell Passage"
+      },
+      "Description": {
+        "text": "[Transit · Moderate] Steady low swell under a mostly open sky, the water pale at the crests and darkening in the troughs where the light does not reach. Scattered cloud drifts high enough to cast only faint shadow. The crests carry no foam at all, only a change of tone where the water thins near the top. Nothing breaks the surface. Light comes down at an angle and lays a broad soft sheen across the frame without concentrating anywhere. Air is even and the flying easy, which mainly means that a crossing here is a matter of endurance rather than of skill."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "Secrets": {
+        "text": "Low Swell Passage is transit air over deep water, crossed rather than visited. Weather arrives from the open quarter with little warning and no shelter."
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/be687cfc-152b-47a0-8466-e964b5b770e0.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
       }
     }
   }

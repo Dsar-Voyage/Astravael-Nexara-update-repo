@@ -3,49 +3,49 @@
     "id": "Academy Affinity and Combat Campus",
     "components": {
       "Location": {
-        "name": "Academy Affinity and Combat Campus",
-        "region": "Academy Quarter",
-        "complexityType": "complex",
-        "detailType": "detailed",
-        "radius": 2,
-        "basicInfo": "The Academy's training campus for affinity control, combat disciplines, and formal student competition is built so that students training here encounter counters and techniques they were never taught in their home cities. Sparring forums, aerial volumes, and control chambers run from early morning to closed examinations at night. The campus is demanding, highly visible, and driven by reputation. The halls are broad and low-shouldered, floored in dark sand-colored resin over star-metal frames, with older energy conduits carried openly along the ceilings and repurposed to feed the chambers that absorb what students cannot yet aim. Little of it is decorative: the color comes from lane markings, equipment racks, and the amber safety lamps that hold steady while a floor is live. Corelight reaches the interior through high slots and is read as a clock, brightening through the teaching periods and dimming across the maintenance window when the control chambers are recalibrated and the aerial nets are checked. Combat is one field among many here, and strength without control, ethics, recovery, or judgment is treated as an incomplete education. Floor time is booked, paid for, and rationed; a student who misses a slot waits days for another. Instructors, examiners, clinicians, equipment assessors, and visiting teachers from several traditions work the same corridors, and the noise of a scheduled match carries through most of them.",
-        "hiddenInfo": "The campus fights a constant institutional battle not to become a smaller Korrvane. Its faculty teach that strength without control, ethics, recovery, or judgment is an incomplete education, and they enforce that principle through the Ethics Chamber and the Recovery Wing as firmly as through the ring. Not everyone agrees: house instructors are pressured to advance sponsored students, and at least one instructor is currently weighing an offer that would cost a rival student a ranking. Illegal betting has attached itself to the student match calendar, which is why the Closed Examination Floor exists and why bookmakers keep finding ways onto the observation gallery regardless. A celebrated prodigy lost publicly here recently and has not returned to the sparring forum since. A second student is hiding an injury from the Recovery and Return Wing to protect a ranking, and a third — powerful enough that their house considers the matter settled — wants to leave combat training entirely for another campus. Cross-house technique rooms regularly expose the cultural assumptions behind a family style, and the accusation that someone reproduced a protected tradition without permission is never far away.\n\nOn the combat campus, a house instructor is weighing an offer that would cost a rival student a ranking, one student is hiding an injury from the Recovery and Return Wing, and bookmakers keep finding the observation gallery; Aurex and Auria Genesis, Jorrix Corsair and Saren Valcoro teach across those lines.",
-        "x": -105,
-        "y": 145,
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1a86859-7722-4f7f-ab56-ca5595c7e4db.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Central Sparring Forum": true,
-          "Affinity Control Chambers": true,
-          "Aerial Combat Volume": true,
-          "Grounded Counter Court": true,
-          "Power Restraint Hall": true,
-          "Cross-House Technique Rooms": true,
-          "Weapon and Wayline Court": true,
-          "Magical Practice Chamber": true,
-          "Public Challenge Ring": true,
-          "Instructor Observation Gallery": true,
-          "Recovery and Return Wing": true,
-          "Equipment Testing Court": true,
-          "Team Coordination Arena": true,
-          "Professional Protector Track": true,
-          "Combat Ethics Chamber": true,
-          "Closed Examination Floor": true
-        }
+        "entryAreaId": "Central Sparring Forum",
+        "parentRegion": "Academy Quarter"
       },
       "Order": {
         "order": 62
+      },
+      "Transform": {
+        "position": {
+          "x": -105,
+          "y": 145
+        }
+      },
+      "Name": {
+        "name": "Academy Affinity and Combat Campus"
+      },
+      "Description": {
+        "text": "The Academy's training campus for affinity control, combat disciplines, and formal student competition is built so that students training here encounter counters and techniques they were never taught in their home cities. Sparring forums, aerial volumes, and control chambers run from early morning to closed examinations at night. The campus is demanding, highly visible, and driven by reputation. The halls are broad and low-shouldered, floored in dark sand-colored resin over star-metal frames, with older energy conduits carried openly along the ceilings and repurposed to feed the chambers that absorb what students cannot yet aim. Little of it is decorative: the color comes from lane markings, equipment racks, and the amber safety lamps that hold steady while a floor is live. Corelight reaches the interior through high slots and is read as a clock, brightening through the teaching periods and dimming across the maintenance window when the control chambers are recalibrated and the aerial nets are checked. Combat is one field among many here, and strength without control, ethics, recovery, or judgment is treated as an incomplete education. Floor time is booked, paid for, and rationed; a student who misses a slot waits days for another. Instructors, examiners, clinicians, equipment assessors, and visiting teachers from several traditions work the same corridors, and the noise of a scheduled match carries through most of them."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The campus fights a constant institutional battle not to become a smaller Korrvane. Its faculty teach that strength without control, ethics, recovery, or judgment is an incomplete education, and they enforce that principle through the Ethics Chamber and the Recovery Wing as firmly as through the ring. Not everyone agrees: house instructors are pressured to advance sponsored students, and at least one instructor is currently weighing an offer that would cost a rival student a ranking. Illegal betting has attached itself to the student match calendar, which is why the Closed Examination Floor exists and why bookmakers keep finding ways onto the observation gallery regardless. A celebrated prodigy lost publicly here recently and has not returned to the sparring forum since. A second student is hiding an injury from the Recovery and Return Wing to protect a ranking, and a third — powerful enough that their house considers the matter settled — wants to leave combat training entirely for another campus. Cross-house technique rooms regularly expose the cultural assumptions behind a family style, and the accusation that someone reproduced a protected tradition without permission is never far away.\n\nOn the combat campus, a house instructor is weighing an offer that would cost a rival student a ranking, one student is hiding an injury from the Recovery and Return Wing, and bookmakers keep finding the observation gallery; Aurex and Auria Genesis, Jorrix Corsair and Saren Valcoro teach across those lines."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1a86859-7722-4f7f-ab56-ca5595c7e4db.png",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }
