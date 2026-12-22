@@ -3,23 +3,11 @@
     "id": "d698hGh2",
     "components": {
       "Trait": {
-        "name": "Resonance service set",
-        "description": "for a character working with magical or resonance-based systems. Includes a resonance service aid (tuning fork, field probe or calibration tool) and a personal notes medium. Common clothing and bag are supplied separately.\n\nGood for magic practitioners, resonance technicians and anyone who maintains or works with magical infrastructure.",
-        "traitNarrativeEffects": "The character carries a resonance service aid — a tool for interacting with magical fields and resonance systems at a basic maintenance level. The aid detects field presence, checks calibration and assists with routine resonance work. It is a service tool, not a weapon or a casting focus.",
+        "traitNarrativeEffects": "Core: The character carries a Resonance service aid for basic magical field and resonance system maintenance.\nHard limits: The aid is not a weapon or casting focus and maintains only systems it can service.\nUse: It detects field presence, checks calibration, and assists routine resonance work.\nCost: Ordinary maintenance costs no stamina. Learned magic spends Vitality.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Resonance service aid",
-            "quantity": 1
-          },
-          {
-            "item": "Personal notes medium",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Reservoir service worker",
           "Resonance craft worker",
@@ -41,6 +29,24 @@
       "Template": {},
       "Order": {
         "order": 1817
+      },
+      "Name": {
+        "name": "Resonance service set"
+      },
+      "Description": {
+        "text": "for a character working with magical or resonance-based systems. Includes a resonance service aid (tuning fork, field probe or calibration tool) and a personal notes medium. Common clothing and bag are supplied separately.\n\nGood for magic practitioners, resonance technicians and anyone who maintains or works with magical infrastructure."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Resonance service aid",
+            "quantity": 1
+          },
+          {
+            "item": "Personal notes medium",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

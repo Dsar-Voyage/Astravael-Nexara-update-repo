@@ -9,6 +9,81 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.22 — Steady Clock (published 2026-12-22, publish 27)
+
+📬 The clock fix you asked for, plus clearer rules for 616 traits.
+
+- ⏰ Days pass when you sleep, and the story's clock no longer runs backward.
+- 🧬 616 gameplay traits now spell out what they do, what they cost and where they stop.
+- 🎬 Cleaner openings: no code line in the Academy starts, and Market Day opens on a real date.
+
+💾 Public update repo (every changed file, update guide): <https://github.com/Dsar-Voyage/Astravael-Nexara-update-repo>
+
+### ⏰ 1. The clock moves forward
+
+🙏 Thank you to **Wefearia**, **Ouan** and **Xris_TM** for reporting this one.
+
+😵 **Stuck on day 2.** If you wrote something like "I spend the day at the market, then go to sleep", the clock read "spend the day" and missed the sleep. The night never passed, and the time kept snapping back to the same evening.
+- 🌙 **Now the night passes** when your action ends in sleep or going to bed.
+
+⏪ **Time running backward.** The narrator sometimes got ahead of the clock. The story said 09:55, then the next turn said 09:00.
+- ➡️ **If the story moves ahead within the same day, the clock now follows it** instead of pulling you back.
+
+🧪 I tested both in live singleplayer games: three clean runs for sleeping through the night, and three clean runs of short, timed actions with no backward time.
+
+### 🧬 2. Traits that tell the story what they do
+
+Traits used to reach the narrator as a short paragraph. I rewrote 616 of them with labeled rules, using what each trait already said:
+
+- ⚙️ **Core and Use:** what the trait does, and the ability it gives you.
+- 🛑 **Hard limits:** what it can't do.
+- 💧 **Cost:** whether it spends stamina, Vitality or nothing.
+- 📈 **Scaling:** what gets better with practice.
+- 💥 **Failure and Counters:** what goes wrong, and what stops it.
+
+🧾 A trait only gets the lines that fit it. They cover affinities, magic, combat styles, studied skills, factions, gear sets, origins, upbringings and more. Appearance traits are unchanged.
+
+🪨 **An example, Gravity and vectors:** you can shift the weight of something you're holding, redirect a fall or brace against a push. It costs stamina, never Vitality, and it won't throw a crate you aren't touching.
+
+👀 The card you see in the character creator is the same as before. The new rules are what the narrator reads.
+
+🧪 I tested three different powers in live games. Normal use and costs worked every time. Limits held too, except once: a beginner light mage got a brighter flash than they should have. When I played the same scene again, the flash failed as it should.
+
+### 🎬 3. Cleaner openings
+
+- 🎓 **Academy starts:** the code line `NX-ACADEMY` is gone from the Quilrath, Relstaris and Valcoro first days.
+- 🛍️ **Market Day** opens on a real calendar date: Year 1, Brightrise, tenday 2, day 9. Before, the narrator could invent a date, and the clock would jump back to day 2.
+- 🕰️ **Opening date line:** the stray period at the end is gone.
+
+### 💾 Your saves
+
+- 🧳 **Your saves keep working.** A game started before this update keeps the old clock.
+- 🔄 To get the clock fix and the new trait rules, start a new game or bring the update in with the Save Updater.
+- 🔎 The Save Updater may ask you to confirm your version. Pick the release your game started on, or the last one you updated it to.
+
+### 💾 Sections changed (for save and remix updaters)
+
+- ⚙️ `triggerDefinitions`: 3 scripts (calendar_day_advance, calendar_days_pass, nx_clock_bootstrap).
+- 🧠 `aiInstructions`: generateInitialStart ("Opening Structure").
+- 🎬 `storyStarts`: Market Day and the first days at Quilrath, Relstaris and Valcoro.
+- 🧬 `traits`: 616 traits, only their `traitNarrativeEffects`.
+- 🛠️ The files are now in Voyage engine v39.24. Moving to that format changed how records are laid out, not what they say. Nothing was added or removed.
+- 📂 Full list: [releases/12.22.changes.md](releases/12.22.changes.md).
+
+### 🔜 Known issues
+
+- 🕰️ Now and then an opening leaves out its date line. The clock then starts at 07:00 and catches up with the story.
+- ⏩ The clock can still jump ahead by an hour or more after a short action. It moves forward, never back.
+- 🏟️ The Arena bracket and Quilrath checkpoint lines (`NX-BRACKET-…`, `NX-QUILRATH-CLEAR`) still look like code.
+
+### 🌐 Public server
+
+🎮 Voyage has Nexara on an official public multiplayer server through December 24. I only test in singleplayer, so if the clock acts up there, please tell me with /feedback.
+
+📨 Send **/feedback** in game on the turn where something went wrong, or leave a comment on the world.
+
+💜 Thank you for playing Nexara, and keep the reports coming!
+
 ## 12.16 — Clear Calls (published 2026-12-16, publish 26)
 
 📬 A fix release, and the first Nexara build on Voyage's new world format (v39.9).

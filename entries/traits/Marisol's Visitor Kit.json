@@ -3,15 +3,27 @@
     "id": "Marisol's Visitor Kit",
     "components": {
       "Trait": {
-        "name": "Marisol's Visitor Kit",
         "skills": [],
         "abilities": [],
         "resources": [],
         "attributes": [],
         "excludedBy": [],
         "unlockedBy": [],
-        "description": "A visitor's honest luggage: a civic reference bought at the arrival desk, her own computing interface with the offworld files still on it, a longline city coat for a colder planet than expected, and the bag that carried all of it through orbit.",
-        "startingItems": [
+        "traitNarrativeEffects": "Core: Marisol is a visibly offworld guest with temporary papers, a booked room, and a confirmed return berth.\nHard limits: Nothing she carries grants residence, employment, or standing; leaving Nexara requires orbital infrastructure or a ship route, never Lunar Gates.\nUse: Her civic reference explains city life, and her coat handles Nexara's cold.",
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1747
+      },
+      "Name": {
+        "name": "Marisol's Visitor Kit"
+      },
+      "Description": {
+        "text": "A visitor's honest luggage: a civic reference bought at the arrival desk, her own computing interface with the offworld files still on it, a longline city coat for a colder planet than expected, and the bag that carried all of it through orbit."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Republic civic reference",
             "quantity": 1
@@ -24,13 +36,7 @@
             "item": "Nexara — Longline City Coat",
             "quantity": 1
           }
-        ],
-        "traitNarrativeEffects": "Marisol is a guest, and she is visibly one. Her papers are temporary, her room is booked and her return berth is real. The coat and the reference are how she copes with a city that does not explain itself; nothing she carries grants residence, employment or standing.",
-        "requirements": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 1747
+        ]
       }
     }
   }

@@ -3,23 +3,11 @@
     "id": "hxslaV-S",
     "components": {
       "Trait": {
-        "name": "Study set",
-        "description": "for a character actively learning. Includes a personal notes medium and learning notes (structured study materials for their current subject). Common clothing and bag are supplied separately.\n\nGood for students, apprentices and anyone pursuing structured learning.",
-        "traitNarrativeEffects": "The character carries study materials appropriate to their current learning. The notes medium records their own work; the learning notes contain structured reference material from their course of study. These are personal educational property, not institutional credentials or restricted texts.",
+        "traitNarrativeEffects": "Core: The character carries personal educational materials: a Personal notes medium and structured Learning notes.\nHard limits: They confer no institutional credentials and hold no restricted texts.\nUse: The character records their work and consults reference material for their subject.\nFailure and backlash: Attendance or study access alone grants no mastery.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Personal notes medium",
-            "quantity": 1
-          },
-          {
-            "item": "Learning notes",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Student",
           "Teacher",
@@ -205,6 +193,24 @@
       "Template": {},
       "Order": {
         "order": 1804
+      },
+      "Name": {
+        "name": "Study set"
+      },
+      "Description": {
+        "text": "for a character actively learning. Includes a personal notes medium and learning notes (structured study materials for their current subject). Common clothing and bag are supplied separately.\n\nGood for students, apprentices and anyone pursuing structured learning."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Personal notes medium",
+            "quantity": 1
+          },
+          {
+            "item": "Learning notes",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

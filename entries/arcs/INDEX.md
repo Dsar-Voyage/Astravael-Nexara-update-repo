@@ -1,4 +1,4 @@
-# arcs: 1 entries (12.16)
+# arcs: 1 entries (12.22)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

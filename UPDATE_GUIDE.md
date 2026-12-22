@@ -1,6 +1,6 @@
 # Updating your save or remix
 
-> **Engine v39.9 (since 12.16).** A record is now split into shared components (`Name`, `Description`, `Place` ...)
+> **Engine v39.24 (since 12.22; 12.16 used v39.9).** A record is now split into shared components (`Name`, `Description`, `Place` ...)
 > beside its type component (`NPC`, `Area`, `TriggerDefinition` ...). Each entry file holds the whole entity: replace
 > the entity as a whole, never single components. The easiest way to update a save is still a new game or the
 > experimental Voyage Save Updater (<https://dsar-voyage.github.io/Voyage-save-updater/>).

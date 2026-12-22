@@ -3,27 +3,11 @@
     "id": "ehzbTBqD",
     "components": {
       "Trait": {
-        "name": "Portable repair set",
-        "description": "for a character who fixes things. Includes a small hand-tool roll, an inspection aid (magnifier, probe or diagnostic light) and a personal notes medium. Common clothing and bag are supplied separately.\n\nGood for mechanics, handyworkers and anyone who keeps things running.",
-        "traitNarrativeEffects": "The character carries basic hand tools suitable for common repairs — fastener drivers, cutters, grips, a small pry tool, plus an inspection aid for close examination. The tools are portable and general-purpose, not specialised or industrial. They can attempt basic repairs on household and personal equipment without needing to find tools first.",
+        "traitNarrativeEffects": "Core: The Small hand-tool roll holds fastener drivers, cutters, grips, and a small pry tool for common household and personal repairs.\nHard limits: These tools are general-purpose, not specialized or industrial; repair restores only original function.\nUse: The Inspection aid supports close examination; the Personal notes medium keeps repair notes.\nCost: Replacement parts and worn tips may require purchase.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Small hand-tool roll",
-            "quantity": 1
-          },
-          {
-            "item": "Inspection aid",
-            "quantity": 1
-          },
-          {
-            "item": "Personal notes medium",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Apprentice",
           "Fabricator",
@@ -50,6 +34,28 @@
       "Template": {},
       "Order": {
         "order": 1805
+      },
+      "Name": {
+        "name": "Portable repair set"
+      },
+      "Description": {
+        "text": "for a character who fixes things. Includes a small hand-tool roll, an inspection aid (magnifier, probe or diagnostic light) and a personal notes medium. Common clothing and bag are supplied separately.\n\nGood for mechanics, handyworkers and anyone who keeps things running."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Small hand-tool roll",
+            "quantity": 1
+          },
+          {
+            "item": "Inspection aid",
+            "quantity": 1
+          },
+          {
+            "item": "Personal notes medium",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

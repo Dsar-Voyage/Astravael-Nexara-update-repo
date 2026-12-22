@@ -1,4 +1,4 @@
-# triggerDefinitions: 896 entries (12.16)
+# triggerDefinitions: 896 entries (12.22)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

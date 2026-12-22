@@ -3,27 +3,11 @@
     "id": "DkMa8PXv",
     "components": {
       "Trait": {
-        "name": "Diagnostic set",
-        "description": "for a character who troubleshoots technical systems. Includes a civilian diagnostic reader, compatible diagnostic leads and a personal notes medium. Common clothing and bag are supplied separately.\n\nGood for technicians, engineers and system troubleshooters.",
-        "traitNarrativeEffects": "The character carries a civilian-grade diagnostic reader and leads — equipment for reading system status, identifying faults and checking connections on standard civilian technology. The reader is not military-grade, not restricted and not a hacking tool. It reads what systems are designed to report.",
+        "traitNarrativeEffects": "Core: A Civilian diagnostic reader and Compatible diagnostic leads check status, faults, and connections on standard civilian technology.\nHard limits: The reader is unrestricted, reads what systems are designed to report, lacks military-grade or hacking capability, and grants no Gate qualification or interlock bypass.\nUse: The Personal notes medium logs diagnostic and repair notes.\nCost: Calibration and damaged lead replacement carry expenses.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Civilian diagnostic reader",
-            "quantity": 1
-          },
-          {
-            "item": "Compatible diagnostic leads",
-            "quantity": 1
-          },
-          {
-            "item": "Personal notes medium",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Utilities technician",
           "Climate technician",
@@ -58,6 +42,28 @@
       "Template": {},
       "Order": {
         "order": 1806
+      },
+      "Name": {
+        "name": "Diagnostic set"
+      },
+      "Description": {
+        "text": "for a character who troubleshoots technical systems. Includes a civilian diagnostic reader, compatible diagnostic leads and a personal notes medium. Common clothing and bag are supplied separately.\n\nGood for technicians, engineers and system troubleshooters."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Civilian diagnostic reader",
+            "quantity": 1
+          },
+          {
+            "item": "Compatible diagnostic leads",
+            "quantity": 1
+          },
+          {
+            "item": "Personal notes medium",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

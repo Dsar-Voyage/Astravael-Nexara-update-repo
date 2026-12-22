@@ -3,15 +3,27 @@
     "id": "Aurelith's Reserve Kit",
     "components": {
       "Trait": {
-        "name": "Aurelith's Reserve Kit",
         "skills": [],
         "abilities": [],
         "resources": [],
         "attributes": [],
         "excludedBy": [],
         "unlockedBy": [],
-        "description": "A visiting Elyri's preparation: recovery supplies for after any use of embodiment, plain Nexaran layers cut to hide the channel-glow when they want to, a notes medium of studies, a pouch and a travel bag packed by someone who does not plan to be rescued.",
-        "startingItems": [
+        "traitNarrativeEffects": "Core: Nexara's field sustains Aurelith without Reservoir Charge; this temporary guest with a return set packs recovery supplies.\nHard limits: Exertion, recovery, and core limits hold.\nCost: Practiced Resonant Architecture spends Light, Demanding, Heavy, or Exceptional Core Stability, never Vitality.\nFailure and backlash: Cost shows in their eyes first. If Core Stability empties, safe embodiment stops.",
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1750
+      },
+      "Name": {
+        "name": "Aurelith's Reserve Kit"
+      },
+      "Description": {
+        "text": "A visiting Elyri's preparation: recovery supplies for after any use of embodiment, plain Nexaran layers cut to hide the channel-glow when they want to, a notes medium of studies, a pouch and a travel bag packed by someone who does not plan to be rescued."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Recovery supplies",
             "quantity": 1
@@ -28,13 +40,7 @@
             "item": "Reusable storage pouch",
             "quantity": 1
           }
-        ],
-        "traitNarrativeEffects": "Nexara's field sustains Aurelith, so the ordinary offworld supply clock does not run; exertion, recovery and core stability still do. Every practiced use of Resonant Architecture costs them and shows in the eyes first. They are a temporary guest with a return arranged, not a resident, and they keep the reserve packed anyway.",
-        "requirements": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 1750
+        ]
       }
     }
   }

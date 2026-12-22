@@ -3,23 +3,11 @@
     "id": "VOj0rr3g",
     "components": {
       "Trait": {
-        "name": "Food craft set",
-        "description": "for a character who prepares food and drink. Includes small food-preparation tools (knife, measuring implements, basic utensils) and recipe and brew notes. Common clothing and bag are supplied separately.\n\nGood for cooks, brewers and anyone whose craft involves food.",
-        "traitNarrativeEffects": "The character carries portable food-preparation tools and personal recipe notes. The tools are suitable for preparing meals and drinks in a variety of settings — kitchen, field, galley. The recipe notes are their own collection, reflecting their training and preferences.",
+        "traitNarrativeEffects": "Core: The character carries Small food-preparation tools and Recipe and brew notes, their own personal collection reflecting their training and preferences.\nHard limits: Starian-safe food is not automatically safe for other species, and Starian resistance gives no absolute immunity to foodborne illness.\nUse: Portable tools prepare meals and drinks in kitchens, field settings, and galleys.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Small food-preparation tools",
-            "quantity": 1
-          },
-          {
-            "item": "Recipe and brew notes",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Cook",
           "Cyrra brewer",
@@ -40,6 +28,24 @@
       "Template": {},
       "Order": {
         "order": 1808
+      },
+      "Name": {
+        "name": "Food craft set"
+      },
+      "Description": {
+        "text": "for a character who prepares food and drink. Includes small food-preparation tools (knife, measuring implements, basic utensils) and recipe and brew notes. Common clothing and bag are supplied separately.\n\nGood for cooks, brewers and anyone whose craft involves food."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Small food-preparation tools",
+            "quantity": 1
+          },
+          {
+            "item": "Recipe and brew notes",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

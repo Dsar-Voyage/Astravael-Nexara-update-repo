@@ -3,23 +3,11 @@
     "id": "38yuf_Sd",
     "components": {
       "Trait": {
-        "name": "Fieldwork set",
-        "description": "for a character who works outdoors or in the field. Includes a personal notes medium and a field observation aid (distance viewer, sample container or environmental sensor). Common clothing and bag are supplied separately.\n\nGood for scouts, surveyors, researchers and anyone working outside controlled environments.",
-        "traitNarrativeEffects": "The character carries a field observation aid — equipment for examining, measuring or recording conditions in the field. The specific tool depends on their field of work (distance viewer for scouts, sample kit for researchers, sensor for environmental workers). Paired with their notes medium for recording observations.",
+        "traitNarrativeEffects": "Core: The character's Field observation aid examines, measures, or records outdoor conditions.\nHard limits: Its function limits findings; observations stay distinct from suspected causes.\nUse: Scouts use a distance viewer, researchers use sampling gear, and environmental workers use a sensor. The Personal notes medium logs findings.\nCounters: Terrain, weather, and available data affect fieldwork.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Personal notes medium",
-            "quantity": 1
-          },
-          {
-            "item": "Field observation aid",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Grower",
           "Fisher",
@@ -45,6 +33,24 @@
       "Template": {},
       "Order": {
         "order": 1809
+      },
+      "Name": {
+        "name": "Fieldwork set"
+      },
+      "Description": {
+        "text": "for a character who works outdoors or in the field. Includes a personal notes medium and a field observation aid (distance viewer, sample container or environmental sensor). Common clothing and bag are supplied separately.\n\nGood for scouts, surveyors, researchers and anyone working outside controlled environments."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Personal notes medium",
+            "quantity": 1
+          },
+          {
+            "item": "Field observation aid",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

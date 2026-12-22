@@ -3,15 +3,27 @@
     "id": "Devressa's Bench Kit",
     "components": {
       "Trait": {
-        "name": "Devressa's Bench Kit",
         "skills": [],
         "abilities": [],
         "resources": [],
         "attributes": [],
         "excludedBy": [],
         "unlockedBy": [],
-        "description": "A robotics technician's own bench in a bag: a roll of small hand tools, a box of salvaged drone components she is not supposed to still have, her personal computing interface, reinforced gloves and the modular everyday set she wears when she is not on the floor.",
-        "startingItems": [
+        "traitNarrativeEffects": "Core: Devressa is a robotics technician who owns her tools, not the drones.\nHard limits: Credentials fit only her assigned scope; salvaged drone parts are for study, and building anything that flies needs sign-off.\nUse: She checks machines by touch and verifies them with a reader.\nFailure and backlash: A reader can report a fault without proving its complete cause.",
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1751
+      },
+      "Name": {
+        "name": "Devressa's Bench Kit"
+      },
+      "Description": {
+        "text": "A robotics technician's own bench in a bag: a roll of small hand tools, a box of salvaged drone components she is not supposed to still have, her personal computing interface, reinforced gloves and the modular everyday set she wears when she is not on the floor."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Small hand-tool roll",
             "quantity": 1
@@ -32,13 +44,7 @@
             "item": "Vexorath — Modular Everyday",
             "quantity": 1
           }
-        ],
-        "traitNarrativeEffects": "Devressa's tools are hers; the drones are not. She can read a machine's state by touch and prove it with the reader, but she holds no workplace credentials beyond her assigned scope, and the salvaged components are for study, not for building anything that flies without sign-off.",
-        "requirements": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 1751
+        ]
       }
     }
   }

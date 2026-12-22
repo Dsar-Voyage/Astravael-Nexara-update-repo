@@ -3,15 +3,27 @@
     "id": "Caivra's Salon Kit",
     "components": {
       "Trait": {
-        "name": "Caivra's Salon Kit",
         "skills": [],
         "abilities": [],
         "resources": [],
         "attributes": [],
         "excludedBy": [],
         "unlockedBy": [],
-        "description": "A host's own service set: a Rillmark Tablebound of nested washable pieces, their recipe and pour notes from Liora's pub, a star-glass evening outfit that belongs to them and not the salon, a pouch for order slips and the bag that goes from Solvraxis to Relstaris and back.",
-        "startingItems": [
+        "traitNarrativeEffects": "Core: Caivra can manage a room, bar, and guest list; their voice carries or settles a hall.\nHard limits: They do not own the salon or manage the pub; employers keep custody of what is served. Their affinity is courtesy, not obedience.\nUse: They host by the family's instructions and work the Table's kitchen shift.\nCost: Routine service costs no stamina; Starian affinity spends no Vitality.",
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1763
+      },
+      "Name": {
+        "name": "Caivra's Salon Kit"
+      },
+      "Description": {
+        "text": "A host's own service set: a Rillmark Tablebound of nested washable pieces, their recipe and pour notes from Liora's pub, a star-glass evening outfit that belongs to them and not the salon, a pouch for order slips and the bag that goes from Solvraxis to Relstaris and back."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Rillmark Tablebound",
             "quantity": 1
@@ -28,13 +40,7 @@
             "item": "Reusable storage pouch",
             "quantity": 1
           }
-        ],
-        "traitNarrativeEffects": "Caivra can run a room, a bar and a guest list, and their voice can carry or settle a hall. None of it makes them the salon's owner or the pub's manager; they host on the family's brief and work the kitchen on the Table's shift, and both employers keep the custody of what they serve. The affinity is manners, not command.",
-        "requirements": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 1763
+        ]
       }
     }
   }

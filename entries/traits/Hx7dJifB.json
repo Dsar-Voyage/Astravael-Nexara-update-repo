@@ -3,23 +3,11 @@
     "id": "Hx7dJifB",
     "components": {
       "Trait": {
-        "name": "Magic craft set",
-        "description": "for a character practising learned magic. Includes basic inscription supplies (stylus, ink, prepared surfaces) and learning notes (structured reference for their magical discipline). Common clothing and bag are supplied separately.\n\nGood for magic students, inscription practitioners and anyone studying the learned craft.",
-        "traitNarrativeEffects": "The character carries basic inscription supplies — the physical tools needed to create magical inscriptions and practise workings — and learning notes from their magical discipline. The supplies are student-grade and field-portable, not master-quality or restricted materials. They can practise inscriptions, study technique and attempt basic workings with what they carry.",
+        "traitNarrativeEffects": "Core: The character carries Learning notes from their magical discipline and field-portable Basic inscription supplies.\nHard limits: The supplies are student-grade, not master-quality or restricted.\nUse: The character can study technique, practice inscriptions, and attempt basic workings.\nCost: Inscription spends Vitality once; invocation does not.\nFailure and backlash: Careless inscription can discharge stored energy into its maker.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Basic inscription supplies",
-            "quantity": 1
-          },
-          {
-            "item": "Learning notes",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Magical craft apprentice",
           "Studied: Inscription",
@@ -43,6 +31,24 @@
       "Template": {},
       "Order": {
         "order": 1822
+      },
+      "Name": {
+        "name": "Magic craft set"
+      },
+      "Description": {
+        "text": "for a character practising learned magic. Includes basic inscription supplies (stylus, ink, prepared surfaces) and learning notes (structured reference for their magical discipline). Common clothing and bag are supplied separately.\n\nGood for magic students, inscription practitioners and anyone studying the learned craft."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Basic inscription supplies",
+            "quantity": 1
+          },
+          {
+            "item": "Learning notes",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

@@ -3,9 +3,7 @@
     "id": "Firearm fundamentals",
     "components": {
       "Trait": {
-        "name": "Firearm fundamentals",
-        "description": "trained marksmanship and weapon safety with a familiar firearm class. You can take deliberate, controlled shots after assessing the situation.\n\nNo permit is granted by this trait. ⚔️ Starting action: Controlled Shot. 🎯 Skills: Firearms +15, Inspection +10. 🎒 Starts with: Personal sidearm, Sidearm charge pack.",
-        "traitNarrativeEffects": "Actual prior training in firearm fundamentals. The character can handle, maintain and fire a familiar weapon class with trained discipline — checking target, line of fire and surroundings before shooting. Their training emphasises safety and controlled fire, not rapid engagement. They inspect and maintain their weapon by habit. An unfamiliar weapon class requires retraining.",
+        "traitNarrativeEffects": "Core: The character trained in marksmanship and safety with a familiar firearm class, emphasizing control.\nHard limits: No permit or rapid-engagement expertise is granted, and unfamiliar classes need retraining.\nUse: Before Controlled Shot, the character checks the target, line of fire, and surroundings. The character handles, inspects, and maintains familiar weapons with trained discipline.\nCost: Brief exertion spends Brief stamina, while observation costs none.\nScaling: Firearms and Inspection improve judgment and competence.\nFailure and backlash: Outcomes are never guaranteed; injuries or equipment damage persist.\nCounters: Foes keep their biological durability and protection.",
         "attributes": [],
         "skills": [
           {
@@ -21,7 +19,22 @@
         "abilities": [
           "Controlled Shot"
         ],
-        "startingItems": [
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 840
+      },
+      "Name": {
+        "name": "Firearm fundamentals"
+      },
+      "Description": {
+        "text": "trained marksmanship and weapon safety with a familiar firearm class. You can take deliberate, controlled shots after assessing the situation.\n\nNo permit is granted by this trait. ⚔️ Starting action: Controlled Shot. 🎯 Skills: Firearms +15, Inspection +10. 🎒 Starts with: Personal sidearm, Sidearm charge pack."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Personal sidearm",
             "quantity": 1
@@ -30,14 +43,7 @@
             "item": "Sidearm charge pack",
             "quantity": 1
           }
-        ],
-        "unlockedBy": [],
-        "excludedBy": [],
-        "requirements": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 840
+        ]
       }
     }
   }

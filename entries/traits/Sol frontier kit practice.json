@@ -3,9 +3,7 @@
     "id": "Sol frontier kit practice",
     "components": {
       "Trait": {
-        "name": "Sol frontier kit practice",
-        "description": "⚔️ Sol and frontier practice: guns for distance, a sword for close and quiet work, armor chosen because it works, and protecting the people behind you.\n\nRequires Starian + Sol background. ⚔️ Starting action: Draw What Works. 🎯 Skills: Firearms +15, Swordsmanship +10. 🎒 Starts with: Starian plasma revolver, Plasma cartridge pack, Frontier salvage blade.",
-        "traitNarrativeEffects": "Actual prior training in Sol frontier practice. The character fights with the whole kit and no pride about it: a gun for distance, a blade for close and quiet work, cover and armor because they work. The honour rule is to protect the people behind you. It relies on actually carried weapons; unarmed and without cover it is ordinary.",
+        "traitNarrativeEffects": "Core: Prior Sol frontier training values gear, cover, armor, and protecting those behind the character over pride.\nHard limits: This requires a Starian with a Sol background and carried gear; it grants no ammo refill or replacement.\nUse: With Draw What Works, the character uses a gun for distance and a blade for close, quiet work.\nCost: Effort spends stamina by exertion; gear condition stays separate.\nScaling: Firearms and Swordsmanship advance to Whole Kit.\nFailure and backlash: If the character is unarmed without cover, the style is ordinary.\nCounters: Lacking carried gear limits this practice.",
         "attributes": [],
         "skills": [
           {
@@ -20,20 +18,6 @@
         "resources": [],
         "abilities": [
           "Draw What Works"
-        ],
-        "startingItems": [
-          {
-            "item": "Starian plasma revolver",
-            "quantity": 1
-          },
-          {
-            "item": "Plasma cartridge pack",
-            "quantity": 1
-          },
-          {
-            "item": "Frontier salvage blade",
-            "quantity": 1
-          }
         ],
         "unlockedBy": [
           "Sol"
@@ -51,6 +35,28 @@
       "Template": {},
       "Order": {
         "order": 1794
+      },
+      "Name": {
+        "name": "Sol frontier kit practice"
+      },
+      "Description": {
+        "text": "⚔️ Sol and frontier practice: guns for distance, a sword for close and quiet work, armor chosen because it works, and protecting the people behind you.\n\nRequires Starian + Sol background. ⚔️ Starting action: Draw What Works. 🎯 Skills: Firearms +15, Swordsmanship +10. 🎒 Starts with: Starian plasma revolver, Plasma cartridge pack, Frontier salvage blade."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Starian plasma revolver",
+            "quantity": 1
+          },
+          {
+            "item": "Plasma cartridge pack",
+            "quantity": 1
+          },
+          {
+            "item": "Frontier salvage blade",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

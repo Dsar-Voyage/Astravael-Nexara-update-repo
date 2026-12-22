@@ -3,23 +3,11 @@
     "id": "bZZ_4FTf",
     "components": {
       "Trait": {
-        "name": "Textile set",
-        "description": "for a character who works with fabrics and materials. Includes textile fitting tools (measuring, cutting and pinning implements) and mending supplies. Common clothing and bag are supplied separately.\n\nGood for tailors, armour fitters, sailmakers and anyone who works with fabric or flexible materials.",
-        "traitNarrativeEffects": "The character carries textile fitting tools and mending supplies — everything needed for measuring, cutting, fitting and repairing fabric, leather and flexible materials. These are portable craft tools, not industrial equipment. They can alter clothing, repair damage to flexible gear and create basic textile items in the field.",
+        "traitNarrativeEffects": "Core: Textile fitting tools and Mending supplies work fabric, leather, and flexible materials to alter clothing, mend gear, or make basic textiles.\nHard limits: Portable craft gear is not industrial; better fit gives no superior material or new power.\nUse: The character measures, cuts, and pins to fit clothing or gear.\nFailure and backlash: Partial repair can leave damaged functions or defects.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Textile fitting tools",
-            "quantity": 1
-          },
-          {
-            "item": "Mending supplies",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Tailor",
           "Studied: Tailoring",
@@ -36,6 +24,24 @@
       "Template": {},
       "Order": {
         "order": 1810
+      },
+      "Name": {
+        "name": "Textile set"
+      },
+      "Description": {
+        "text": "for a character who works with fabrics and materials. Includes textile fitting tools (measuring, cutting and pinning implements) and mending supplies. Common clothing and bag are supplied separately.\n\nGood for tailors, armour fitters, sailmakers and anyone who works with fabric or flexible materials."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Textile fitting tools",
+            "quantity": 1
+          },
+          {
+            "item": "Mending supplies",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

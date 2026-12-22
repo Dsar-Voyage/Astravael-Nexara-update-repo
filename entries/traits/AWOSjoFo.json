@@ -3,23 +3,11 @@
     "id": "AWOSjoFo",
     "components": {
       "Trait": {
-        "name": "Training set",
-        "description": "for a character who trains regularly. Includes a padded training vest (impact protection for drills and sparring) and personal training notes (routines, progress records). Common clothing and bag are supplied separately.\n\nGood for martial artists, athletes, combat students and anyone in structured physical training.",
-        "traitNarrativeEffects": "The character carries a padded training vest — protective gear for drills and sparring that reduces impact without restricting movement — and personal training notes recording their routines, progress and techniques. The vest is practice equipment, not combat armour. They are equipped to train safely in a variety of settings.",
+        "traitNarrativeEffects": "Core: The character carries Personal training notes and a Padded training vest that reduces impact without restricting movement.\nHard limits: The vest is not combat armor.\nUse: The notes record routines, progress, and techniques. The gear equips the character to train safely through drills and sparring in a variety of settings.\nCost: Physical exertion sets stamina cost.\nScaling: Practice can improve the skill exercised.\nFailure and backlash: Sparring can still cause injuries that affect health.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Padded training vest",
-            "quantity": 1
-          },
-          {
-            "item": "Personal training notes",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Arena trainee",
           "Studied: Dodging",
@@ -46,6 +34,24 @@
       "Template": {},
       "Order": {
         "order": 1821
+      },
+      "Name": {
+        "name": "Training set"
+      },
+      "Description": {
+        "text": "for a character who trains regularly. Includes a padded training vest (impact protection for drills and sparring) and personal training notes (routines, progress records). Common clothing and bag are supplied separately.\n\nGood for martial artists, athletes, combat students and anyone in structured physical training."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Padded training vest",
+            "quantity": 1
+          },
+          {
+            "item": "Personal training notes",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

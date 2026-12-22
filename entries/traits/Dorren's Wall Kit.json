@@ -3,15 +3,27 @@
     "id": "Dorren's Wall Kit",
     "components": {
       "Trait": {
-        "name": "Dorren's Wall Kit",
         "skills": [],
         "abilities": [],
         "resources": [],
         "attributes": [],
         "excludedBy": [],
         "unlockedBy": [],
-        "description": "A wall escort's personal issue: an emergency field kit for breach injuries, reinforced boots and gloves rated for hot corridors, warm-climate casuals for the hours off the platforms and a carry bag with Caldris ember-lines stitched by his mother.",
-        "startingItems": [
+        "traitNarrativeEffects": "Core: Dorren can hold a line, move people through a firebreak, and stabilize the injured until the aid station takes over.\nHard limits: Trained for escort and rescue, not assault, he has no police authority, command, or wall of his own. His field kit is finite; his barrier holds briefly under fire.\nCost: Difficult rescues cost Heavy stamina; barrier use costs stamina and requires rest.",
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1764
+      },
+      "Name": {
+        "name": "Dorren's Wall Kit"
+      },
+      "Description": {
+        "text": "A wall escort's personal issue: an emergency field kit for breach injuries, reinforced boots and gloves rated for hot corridors, warm-climate casuals for the hours off the platforms and a carry bag with Caldris ember-lines stitched by his mother."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Emergency field kit",
             "quantity": 1
@@ -28,13 +40,7 @@
             "item": "Ignivex — Warm-Climate Casual",
             "quantity": 1
           }
-        ],
-        "traitNarrativeEffects": "Dorren can hold a line, move people through a firebreak and stabilize the injured until the aid station takes them. The field kit is finite and his training is escort and rescue, not assault; he has no police authority, no command and no wall of his own. The barrier affinity buys seconds under fire, then costs him rest.",
-        "requirements": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 1764
+        ]
       }
     }
   }

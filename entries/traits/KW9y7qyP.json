@@ -3,27 +3,11 @@
     "id": "KW9y7qyP",
     "components": {
       "Trait": {
-        "name": "Trade set",
-        "description": "for a character involved in commerce. Includes a personal trade ledger, an appraisal and measuring aid and a reusable storage pouch. Common clothing and bag are supplied separately.\n\nGood for traders, merchants, appraisers and anyone who buys, sells or evaluates goods.",
-        "traitNarrativeEffects": "The character carries trade tools — a ledger for recording transactions and debts, an appraisal aid for measuring and evaluating goods (scales, rulers, testing implements), and a secure pouch for samples or small valuables. These are the tools of everyday commerce, not restricted financial instruments.",
+        "traitNarrativeEffects": "Core: Everyday commercial tools include a Personal trade ledger for transactions and debts.\nHard limits: They lack restricted financial functions; appraisal needs evidence to prove provenance.\nUse: An Appraisal and measuring aid evaluates goods; a Reusable storage pouch securely carries samples or small valuables.\nCost: Prices depend on local supply, quality, and agreed terms.",
         "attributes": [],
         "skills": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Personal trade ledger",
-            "quantity": 1
-          },
-          {
-            "item": "Appraisal and measuring aid",
-            "quantity": 1
-          },
-          {
-            "item": "Reusable storage pouch",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [
           "Merchant",
           "Studied: Bargaining",
@@ -40,6 +24,28 @@
       "Template": {},
       "Order": {
         "order": 1812
+      },
+      "Name": {
+        "name": "Trade set"
+      },
+      "Description": {
+        "text": "for a character involved in commerce. Includes a personal trade ledger, an appraisal and measuring aid and a reusable storage pouch. Common clothing and bag are supplied separately.\n\nGood for traders, merchants, appraisers and anyone who buys, sells or evaluates goods."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Personal trade ledger",
+            "quantity": 1
+          },
+          {
+            "item": "Appraisal and measuring aid",
+            "quantity": 1
+          },
+          {
+            "item": "Reusable storage pouch",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

@@ -3,15 +3,27 @@
     "id": "Kellvar's Route Kit",
     "components": {
       "Trait": {
-        "name": "Kellvar's Route Kit",
         "skills": [],
         "abilities": [],
         "resources": [],
         "attributes": [],
         "excludedBy": [],
         "unlockedBy": [],
-        "description": "A travelling technician's certified load-out: a Contair Workline repair roll, a civilian diagnostic reader with compatible leads, a Contair Aperture work visor and the bag that makes it all one carry between Vexorath and the frontier.",
-        "startingItems": [
+        "traitNarrativeEffects": "Core: Kellvar diagnoses, plans, and makes limited authorized route repairs.\nHard limits: His reader serves only cleared classes; he cannot open Gate cores, override consoles, or speak for Contair.\nUse: His Contair Aperture visor keeps dust from his eyes.\nFailure and backlash: Reported faults may hide deeper causes.\nCounters: The visor cannot clear obstacles or prove terrain safe.",
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1756
+      },
+      "Name": {
+        "name": "Kellvar's Route Kit"
+      },
+      "Description": {
+        "text": "A travelling technician's certified load-out: a Contair Workline repair roll, a civilian diagnostic reader with compatible leads, a Contair Aperture work visor and the bag that makes it all one carry between Vexorath and the frontier."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Contair Workline",
             "quantity": 1
@@ -28,13 +40,7 @@
             "item": "Contair Aperture",
             "quantity": 1
           }
-        ],
-        "traitNarrativeEffects": "Kellvar's reader talks to the equipment classes he is cleared for and nothing else. He can diagnose, plan and execute limited repairs within an authorized task; he cannot open a gate's core systems, override a console or speak for Contair. The visor keeps dust out of his eyes and nothing out of his way.",
-        "requirements": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 1756
+        ]
       }
     }
   }
